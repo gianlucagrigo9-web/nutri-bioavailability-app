@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Formaggio cheddar o colby, a basso contenuto di grassi — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_cheddar_lowfat_raw` (nuovo — distinto da `food_formaggio_cheddar_raw` (normale, già eseguito) e da `food_formaggio_cheddar_nonfat_raw` (senza grassi, FDC 171295, diverso — qui "low fat" con 7g grassi/100g, non "nonfat"). Verificato con `grep`, zero occorrenze). FDC ID 173439 (**SR Legacy**, "Cheese, low fat, cheddar or colby" — pagina `getfoodfacts.com/food/cheese-low-fat-cheddar-or-colby-173439` dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 173kcal, proteine 24,4g, grassi 7,00g, carboidrati 1,91g, fibra 0g esplicito, calcio 415mg, ferro 0,42mg, magnesio 16,0mg, zinco 1,82mg, rame 0,021mg, selenio 14,5µg, folato totale 11,0µg, acido folico 0µg esplicito, vitamina B12 0,49µg, vitamina C 0mg esplicito, vitamina K (fillochinone) 0,60µg, beta-carotene 4,00µg.
+- **Analogia usata**: `food_formaggio_cheddar_raw` (cheddar normale, già eseguito sul DB reale — stesso formaggio base, variante a ridotto contenuto di grassi).
+- **Categoria dieta**: `egg_dairy` (latticino).
+- **Matrice**: nuova `formaggio_cheddar_lowfat`.
+- **Attributi**: `is_heme_iron` omesso (false), `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL — prodotto animale, convenzione già usata per gli altri formaggi), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=raw`, `is_fortified_folate` omesso (false — acido folico 0µg esplicito).
+
+```
+npm run add-food -- --fdc-id=173439 --food-id=food_formaggio_cheddar_lowfat_raw \
+  --name-it="Formaggio cheddar o colby, a basso contenuto di grassi" \
+  --matrix-id=formaggio_cheddar_lowfat --matrix-description-it="Formaggio cheddar o colby, a basso contenuto di grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173439 --food-id=food_formaggio_cheddar_lowfat_raw \
+  --name-it="Formaggio cheddar o colby, a basso contenuto di grassi" \
+  --matrix-id=formaggio_cheddar_lowfat --matrix-description-it="Formaggio cheddar o colby, a basso contenuto di grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+```
+
 ### Prosciutto (ham and water product), stinco, con osso, magro e grasso, arrosto — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_prosciutto_stinco_prodotto_acqua_cotto` (nuovo — categoria USDA "ham AND WATER PRODUCT", taglio stinco/shank, arrosto; distinto da `food_prosciutto_stinco_cotto` (categoria "ham -- water added", FDC 167917). Verificato con `grep`, zero occorrenze). FDC ID 168351 (**SR Legacy**, "Pork, cured, ham and water product, shank, bone-in, separable lean and fat, heated, roasted" — pagina `getfoodfacts.com/food/pork-cured-ham-and-water-product-shank-bone-in-separable-lean-and-fat-heated-roa-168351` dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30).
