@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Prosciutto (ham and water product), girello, con osso, magro, crudo (non riscaldato) — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_girello_prodotto_acqua_magro_non_riscaldato` (nuovo — trim "separable lean only" della categoria USDA "ham AND WATER PRODUCT", girello, non riscaldato; distinto sia da `food_prosciutto_girello_non_riscaldato` (categoria "ham -- water added", FDC 168348) sia da `food_prosciutto_girello_prodotto_acqua_cotto` (stessa categoria "and water product" ma lean+fat, arrosto, FDC 168350, già in coda non ancora eseguito). Verificato con `grep`, zero occorrenze). FDC ID 169152 (**SR Legacy**, "Pork, cured, ham and water product, rump, bone-in, separable lean only, unheated" — pagina `getfoodfacts.com/food/pork-cured-ham-and-water-product-rump-bone-in-separable-lean-only-unheated-169152` dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 107kcal, proteine 17,9g, grassi 3,38g, carboidrati 1,24g, fibra 0g esplicito, calcio 10,0mg, ferro 0,67mg, magnesio 18,0mg, zinco 1,65mg, rame 0,12mg, selenio 40,3µg, folato totale 2,00µg, acido folico 0µg esplicito, vitamina B12 0,58µg, vitamina C 0mg esplicito, vitamina K (fillochinone) 0µg esplicito, beta-carotene 0µg esplicito.
+- **Analogia usata**: `food_prosciutto_cotto` (già eseguito sul DB reale — stessa convenzione delle altre varianti "prosciutto" di questa pipeline; non uso `food_prosciutto_girello_prodotto_acqua_cotto` perché ancora solo "Pronto", non eseguito).
+- **Categoria dieta**: `meat_fish` (salume di maiale).
+- **Matrice**: nuova `prosciutto_girello_prodotto_acqua_magro_non_riscaldato`.
+- **Attributi**: `is_heme_iron` presente, `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL — prodotto animale, beta-carotene 0µg esplicito), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=unheated`, `is_fortified_folate` omesso (false — acido folico 0µg esplicito).
+
+```
+npm run add-food -- --fdc-id=169152 --food-id=food_prosciutto_girello_prodotto_acqua_magro_non_riscaldato \
+  --name-it="Prosciutto (ham and water product), girello, con osso, magro, crudo (non riscaldato)" \
+  --matrix-id=prosciutto_girello_prodotto_acqua_magro_non_riscaldato --matrix-description-it="Prosciutto ham and water product, girello, magro, crudo/non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169152 --food-id=food_prosciutto_girello_prodotto_acqua_magro_non_riscaldato \
+  --name-it="Prosciutto (ham and water product), girello, con osso, magro, crudo (non riscaldato)" \
+  --matrix-id=prosciutto_girello_prodotto_acqua_magro_non_riscaldato --matrix-description-it="Prosciutto ham and water product, girello, magro, crudo/non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Formaggio cremoso/spalmabile, fat free, fresco — preparato 2026-11-27 dal task (235° lotto, dalla lista USDA)
 
 - **food_id**: `food_formaggio_cremoso_fatfree_raw` (nuovo, distinto da `food_formaggio_cremoso_raw` (FDC 173418, versione normale, già eseguita sul DB reale). Verificato con `grep`, zero occorrenze). FDC ID 172207 (**SR Legacy**, "Cheese, cream, fat free" — pagina `getfoodfacts.com/food/cheese-cream-fat-free-172207` dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30).
