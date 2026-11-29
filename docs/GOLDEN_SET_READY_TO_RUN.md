@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Formaggio messicano, queso asadero — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_queso_asadero_raw` (nuovo — formaggio messicano mai coperto in questa pipeline, distinto dal queso seco scartato nello stesso turno (vedi coda). Verificato con `grep`, zero occorrenze). FDC ID 173437 (**SR Legacy**, "Cheese, mexican, queso asadero" — pagina `triagemethod.com/tools/human-nutrition-explorer/food/cheese-mexican-queso-asadero.html`, nome e dataType "SR (USDA Standard Reference Legacy)" espliciti, pannello 17/17 completo. **Nota di trasparenza**: la pagina non mostra l'FDC ID 173437 esplicitamente (solo nome+SR Legacy) — accettato per coerenza con la convenzione già usata in questo stesso turno (vedi pasta all'uovo agli spinaci, sotto) e in lotti precedenti (es. cheddar "sharp" a fette, FDC 170899) per pagine triagemethod.com con nome esatto e pannello completo senza incongruenze interne.
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 356kcal, proteine 22,6g, grassi 25,0g, carboidrati 4,1g, fibra 0g esplicito, calcio 661mg, ferro 0,51mg, magnesio 26,0mg, zinco 3,0mg, rame 0,03mg, selenio 14,5µg, folato totale 8,0µg, acido folico 0µg esplicito, vitamina B12 1,0µg, vitamina C 0mg esplicito, vitamina K1 2,4µg, beta-carotene 4,0µg.
+- **Analogia usata**: `food_formaggio_cheddar_raw` (analogia **funzionale**, non di stile — formaggio vaccino semiduro già eseguito sul DB reale; nessun formaggio messicano preesistente eseguito a cui ancorarsi — `food_formaggio_messicano_misto` risulta solo "in coda", non eseguito).
+- **Categoria dieta**: `egg_dairy` (latticino).
+- **Matrice**: nuova `formaggio_queso_asadero`.
+- **Attributi**: `is_heme_iron` omesso (false), `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=raw`, `is_fortified_folate` omesso (false).
+
+```
+npm run add-food -- --fdc-id=173437 --food-id=food_formaggio_queso_asadero_raw \
+  --name-it="Formaggio messicano, queso asadero" \
+  --matrix-id=formaggio_queso_asadero --matrix-description-it="Formaggio messicano, queso asadero" \
+  --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173437 --food-id=food_formaggio_queso_asadero_raw \
+  --name-it="Formaggio messicano, queso asadero" \
+  --matrix-id=formaggio_queso_asadero --matrix-description-it="Formaggio messicano, queso asadero" \
+  --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+```
+
 ### Formaggio cheddar o colby, a basso contenuto di grassi — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_formaggio_cheddar_lowfat_raw` (nuovo — distinto da `food_formaggio_cheddar_raw` (normale, già eseguito) e da `food_formaggio_cheddar_nonfat_raw` (senza grassi, FDC 171295, diverso — qui "low fat" con 7g grassi/100g, non "nonfat"). Verificato con `grep`, zero occorrenze). FDC ID 173439 (**SR Legacy**, "Cheese, low fat, cheddar or colby" — pagina `getfoodfacts.com/food/cheese-low-fat-cheddar-or-colby-173439` dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30).
