@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Margarina spalmabile con yogurt, circa 40% grassi, a vaschetta, salata — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_margarina_spalmabile_yogurt_salata_raw` (nuovo, categoria interamente nuova per questo DB — margarina/spread con yogurt aggiunto, mai coperta. Verificato con `grep`, zero occorrenze). FDC ID 173586 (**SR Legacy**, "Margarine-like spread with yogurt, approximately 40% fat, tub, with salt" — pagina `getfoodfacts.com/food/margarine-like-spread-with-yogurt-approximately-40-fat-tub-with-salt-173586` dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 330kcal, proteine 2,00g, grassi 35,0g, carboidrati 2,00g, fibra 0g esplicito, calcio 50,0mg, ferro 0,020mg, magnesio 5,00mg, zinco 0,24mg, rame 0,0040mg, selenio 1,00µg, folato totale 3,00µg, acido folico 0µg esplicito, vitamina B12 0,15µg, vitamina C 0,20mg, vitamina K (fillochinone) 93,0µg, beta-carotene 610µg.
+- **Analogia usata**: `food_formaggio_cremoso_raw` (analogia **funzionale**, già eseguito sul DB reale — prodotto spalmabile a base di grasso con componente lattiero-casearia, non un olio vegetale puro).
+- **Categoria dieta**: `egg_dairy` — **non** `plant_non_fruit`: contiene yogurt (latticino) nel nome FDC, quindi non vegano (vegetariano sì), stessa logica già usata per la pasta all'uovo (ingrediente animale secondario che sposta la categoria rispetto a un prodotto altrimenti vegetale).
+- **Matrice**: nuova `margarina_spalmabile_yogurt_salata`.
+- **Attributi**: `is_heme_iron` omesso (false), `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=raw`, `is_fortified_folate` omesso (false — folato 3,00µg, valore basso).
+
+```
+npm run add-food -- --fdc-id=173586 --food-id=food_margarina_spalmabile_yogurt_salata_raw \
+  --name-it="Margarina spalmabile con yogurt, circa 40% grassi, a vaschetta, salata" \
+  --matrix-id=margarina_spalmabile_yogurt_salata --matrix-description-it="Margarina spalmabile con yogurt, circa 40% grassi, salata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cremoso_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173586 --food-id=food_margarina_spalmabile_yogurt_salata_raw \
+  --name-it="Margarina spalmabile con yogurt, circa 40% grassi, a vaschetta, salata" \
+  --matrix-id=margarina_spalmabile_yogurt_salata --matrix-description-it="Margarina spalmabile con yogurt, circa 40% grassi, salata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cremoso_raw --diet-category=egg_dairy --apply
+```
+
 ### Margarina, dura, a panetto, olio di soia idrogenato — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_margarina_dura_soia_idrogenata_raw` (nuovo — distinta da `food_margarina_classica_salata` (tub, salata, FDC 172346, già in coda) e da `food_margarina_industriale_dolciaria` (FDC 172369) — qui forma "dura" (stick), olio di soia idrogenato puro. Verificato con `grep`, zero occorrenze). FDC ID 171018 (**SR Legacy**, "Margarine, regular, hard, soybean (hydrogenated)" — pagina `getfoodfacts.com/food/margarine-regular-hard-soybean-hydrogenated-171018` dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30).
