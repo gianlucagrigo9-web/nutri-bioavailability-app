@@ -16,6 +16,30 @@
 
 ## Pronti
 
+### Pasta all'uovo agli spinaci, cotta, arricchita — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pasta_uovo_spinaci_cotta` (nuovo — distinta da `food_pasta_uovo_cotta` (uovo semplice, FDC 168919) e `food_pasta_uovo_non_arricchita_cotta` (FDC 169762), entrambe già in coda stesso 235° lotto, non ancora eseguite; qui versione agli spinaci. Verificato con `grep`, zero occorrenze). FDC ID 169734 (**SR Legacy**, "Noodles, egg, spinach, enriched, cooked" — pagina `triagemethod.com/tools/human-nutrition-explorer/food/noodles-egg-spinach-enriched-cooked.html`, nome e dataType "SR (USDA Standard Reference Legacy)" espliciti, pannello 17/17 completo. **Nota di trasparenza**: FDC ID non mostrato esplicitamente in pagina (solo nome+SR Legacy), accettato per la stessa convenzione usata altrove in questo turno/lotti precedenti per pagine triagemethod.com con nome esatto e pannello completo senza incongruenze interne).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 132kcal, proteine 5,0g, grassi 1,6g, carboidrati 24,2g, fibra 2,3g, calcio 19,0mg, ferro 1,1mg, magnesio 24,0mg, zinco 0,63mg, rame 0,08mg, selenio 21,8µg, folato totale 64,0µg (94,0µg DFE), acido folico 43,0µg esplicito (firma di arricchimento), vitamina B12 0,14µg, vitamina C 0mg esplicito, vitamina K1 101µg, beta-carotene 51,0µg.
+- **Analogia usata**: `food_pasta_enriched_cooked` (pasta di semola arricchita cotta, già eseguita sul DB reale — non uso `food_pasta_uovo_cotta` perché ancora solo "Pronta", non eseguita; stessa analogia già usata per quella voce).
+- **Categoria dieta**: `egg_dairy` (contiene uovo — non vegana, vegetariana sì — stessa logica delle altre paste all'uovo di questa pipeline).
+- **Matrice**: nuova `pasta_uovo_spinaci_cotta`.
+- **Attributi**: `is_heme_iron` omesso (false), `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state=cooked_or_disrupted` (beta-carotene reale non nullo da uovo+spinaci, matrice cotta — stessa convenzione di `food_pasta_uovo_cotta`), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL — impasto misto grano+uovo+spinaci), `baseline_cooking_state=boiled`, `is_fortified_folate=true` (acido folico 43,0µg esplicito).
+
+```
+npm run add-food -- --fdc-id=169734 --food-id=food_pasta_uovo_spinaci_cotta \
+  --name-it="Pasta all'uovo agli spinaci, cotta, arricchita" \
+  --matrix-id=pasta_uovo_spinaci_cotta --matrix-description-it="Pasta all'uovo agli spinaci, cotta, arricchita" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_pasta_enriched_cooked \
+  --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169734 --food-id=food_pasta_uovo_spinaci_cotta \
+  --name-it="Pasta all'uovo agli spinaci, cotta, arricchita" \
+  --matrix-id=pasta_uovo_spinaci_cotta --matrix-description-it="Pasta all'uovo agli spinaci, cotta, arricchita" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_pasta_enriched_cooked \
+  --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
 ### Margarina spalmabile con yogurt, circa 40% grassi, a vaschetta, salata — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_margarina_spalmabile_yogurt_salata_raw` (nuovo, categoria interamente nuova per questo DB — margarina/spread con yogurt aggiunto, mai coperta. Verificato con `grep`, zero occorrenze). FDC ID 173586 (**SR Legacy**, "Margarine-like spread with yogurt, approximately 40% fat, tub, with salt" — pagina `getfoodfacts.com/food/margarine-like-spread-with-yogurt-approximately-40-fat-tub-with-salt-173586` dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30).
