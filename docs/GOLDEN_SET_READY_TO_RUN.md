@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Prosciutto (ham and water product), stinco, con osso, magro e grasso, arrosto — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_stinco_prodotto_acqua_cotto` (nuovo — categoria USDA "ham AND WATER PRODUCT", taglio stinco/shank, arrosto; distinto da `food_prosciutto_stinco_cotto` (categoria "ham -- water added", FDC 167917). Verificato con `grep`, zero occorrenze). FDC ID 168351 (**SR Legacy**, "Pork, cured, ham and water product, shank, bone-in, separable lean and fat, heated, roasted" — pagina `getfoodfacts.com/food/pork-cured-ham-and-water-product-shank-bone-in-separable-lean-and-fat-heated-roa-168351` dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 234kcal, proteine 18,2g, grassi 17,3g, carboidrati 1,42g, fibra 0g esplicito, calcio 8,00mg, ferro 1,00mg, magnesio 15,0mg, zinco 2,36mg, rame 0,16mg, selenio 37,3µg, folato totale 1,00µg, acido folico 0µg esplicito, vitamina B12 0,42µg, vitamina C 0mg esplicito, vitamina K (fillochinone) 0µg esplicito, beta-carotene 0µg esplicito.
+- **Analogia usata**: `food_prosciutto_cotto` (già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish` (salume di maiale).
+- **Matrice**: nuova `prosciutto_stinco_prodotto_acqua_cotto`.
+- **Attributi**: `is_heme_iron` presente, `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=roasted`, `is_fortified_folate` omesso (false).
+
+```
+npm run add-food -- --fdc-id=168351 --food-id=food_prosciutto_stinco_prodotto_acqua_cotto \
+  --name-it="Prosciutto (ham and water product), stinco, con osso, magro e grasso, arrosto" \
+  --matrix-id=prosciutto_stinco_prodotto_acqua_cotto --matrix-description-it="Prosciutto ham and water product, stinco, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168351 --food-id=food_prosciutto_stinco_prodotto_acqua_cotto \
+  --name-it="Prosciutto (ham and water product), stinco, con osso, magro e grasso, arrosto" \
+  --matrix-id=prosciutto_stinco_prodotto_acqua_cotto --matrix-description-it="Prosciutto ham and water product, stinco, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Prosciutto (ham and water product), girello, con osso, magro, crudo (non riscaldato) — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_prosciutto_girello_prodotto_acqua_magro_non_riscaldato` (nuovo — trim "separable lean only" della categoria USDA "ham AND WATER PRODUCT", girello, non riscaldato; distinto sia da `food_prosciutto_girello_non_riscaldato` (categoria "ham -- water added", FDC 168348) sia da `food_prosciutto_girello_prodotto_acqua_cotto` (stessa categoria "and water product" ma lean+fat, arrosto, FDC 168350, già in coda non ancora eseguito). Verificato con `grep`, zero occorrenze). FDC ID 169152 (**SR Legacy**, "Pork, cured, ham and water product, rump, bone-in, separable lean only, unheated" — pagina `getfoodfacts.com/food/pork-cured-ham-and-water-product-rump-bone-in-separable-lean-only-unheated-169152` dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30).
