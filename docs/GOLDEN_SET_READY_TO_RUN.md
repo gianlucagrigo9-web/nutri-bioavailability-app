@@ -16,6 +16,51 @@
 
 ## Pronti
 
+### Formaggio messicano, queso cotija — preparato 2026-11-29 dal task (237° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_queso_cotija_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 170898 (**SR Legacy**, "Cheese, mexican, queso cotija" — pagina `triagemethod.com/tools/human-nutrition-explorer/food/cheese-mexican-queso-cotija.html`, nome esatto, tutte le righe etichettate "SR (USDA Standard Reference Legacy)", **17/17 nutrienti completo, nessuna incongruenza interna**. FDC ID non mostrato esplicitamente in pagina; accettato per la stessa convenzione già usata in questa pipeline per pagine triagemethod.com con nome esatto, dataType uniforme SR Legacy e pannello completo senza incongruenze).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 366kcal, proteine 20,0g, grassi 30,0g, carboidrati 4,0g, fibra 0g, calcio 800mg, ferro 0mg, magnesio 38,0mg, zinco 3,9mg, rame 0,24mg, selenio 17,7µg, folato totale 10,0µg, acido folico 0µg, vitamina B12 2,3µg, vitamina C 0mg, vitamina K1 1,9µg, beta-carotene 73,0µg.
+- **Analogia usata**: `food_parmigiano_reggiano` (stessa analogia già usata per formaggi stagionati/semi-duri di questa pipeline: cheddar, svizzero, gruyère).
+- **Categoria dieta**: `egg_dairy` (formaggio).
+- **Matrice**: nuova `formaggio_queso_cotija`.
+- **Attributi**: nessun flag categorico aggiuntivo (coerente con cheddar/svizzero/gruyère già eseguiti), `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=170898 --food-id=food_formaggio_queso_cotija_raw \
+  --name-it="Formaggio messicano, queso cotija" \
+  --matrix-id=formaggio_queso_cotija --matrix-description-it="Formaggio messicano, queso cotija" \
+  --baseline-cooking-state=raw --analogy-food-id=food_parmigiano_reggiano --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170898 --food-id=food_formaggio_queso_cotija_raw \
+  --name-it="Formaggio messicano, queso cotija" \
+  --matrix-id=formaggio_queso_cotija --matrix-description-it="Formaggio messicano, queso cotija" \
+  --baseline-cooking-state=raw --analogy-food-id=food_parmigiano_reggiano --diet-category=egg_dairy --apply
+```
+
+### Formaggio messicano, queso chihuahua — preparato 2026-11-29 dal task (237° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_queso_chihuahua_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173438 (**SR Legacy**, "Cheese, mexican, queso chihuahua" — pagina `triagemethod.com/tools/human-nutrition-explorer/food/cheese-mexican-queso-chihuahua.html`, nome esatto, tutte le righe etichettate "SR (USDA Standard Reference Legacy)", **17/17 nutrienti completo, nessuna incongruenza interna**. FDC ID non mostrato esplicitamente in pagina; stessa convenzione di accettazione usata per queso cotija sopra e per altre pagine triagemethod.com in lotti precedenti).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 374kcal, proteine 21,6g, grassi 29,7g, carboidrati 5,6g, fibra 0g, calcio 651mg, ferro 0,47mg, magnesio 23,0mg, zinco 3,5mg, rame 0,02mg, selenio 14,5µg, folato totale 2,0µg, acido folico 0µg, vitamina B12 1,0µg, vitamina C 0mg, vitamina K1 2,5µg, beta-carotene 4,0µg.
+- **Analogia usata**: `food_parmigiano_reggiano` (stessa analogia di queso cotija sopra).
+- **Categoria dieta**: `egg_dairy` (formaggio).
+- **Matrice**: nuova `formaggio_queso_chihuahua`.
+- **Attributi**: nessun flag categorico aggiuntivo, `baseline_cooking_state=raw`.
+- **Variante NON preparata in questo turno**: FDC 173440 "Cheese, low-sodium, cheddar or colby" — variante a basso sodio di `food_formaggio_cheddar_raw` già nel DB (il sodio non è fra i 17 nutrienti tracciati), non ripetuta.
+
+```
+npm run add-food -- --fdc-id=173438 --food-id=food_formaggio_queso_chihuahua_raw \
+  --name-it="Formaggio messicano, queso chihuahua" \
+  --matrix-id=formaggio_queso_chihuahua --matrix-description-it="Formaggio messicano, queso chihuahua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_parmigiano_reggiano --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173438 --food-id=food_formaggio_queso_chihuahua_raw \
+  --name-it="Formaggio messicano, queso chihuahua" \
+  --matrix-id=formaggio_queso_chihuahua --matrix-description-it="Formaggio messicano, queso chihuahua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_parmigiano_reggiano --diet-category=egg_dairy --apply
+```
+
 ### Salmone rosa, in scatola, contenuto totale della lattina (con lische e pelle, liquido incluso) — preparato 2026-11-29 dal task (237° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_salmone_rosa_in_scatola_totale` (nuovo — distinto da `food_salmone_rosa_in_scatola` già nel DB, FDC 173724, "drained solids without skin and bones"; qui invece "total can contents" con lische, pelle e liquido, FDC diverso. Verificato con `grep`, zero occorrenze). FDC ID 173690 (**SR Legacy**, "Fish, salmon, pink, canned, total can contents" — pagina `tools.myfooddata.com/nutrition-facts/173690/100g/1`, nome esatto citato in pagina, FDC ID presente solo nell'URL non nel testo, **17/17 nutrienti completo, nessuna incongruenza interna**).
