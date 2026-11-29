@@ -16,6 +16,162 @@
 
 ## Pronti
 
+### Chicken breast, meat and skin, raw — preparato 2026-11-29 dal task (238° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_petto_pelle_crudo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171474 (**SR Legacy**, "Chicken, broilers or fryers, breast, meat and skin, raw" — pagina `recipal.com/ingredients/876-...`, nome esatto, NDB 5057 corrispondente a FDC 171474 nella checklist USDA, **15/17 nutrienti**: manca acido folico, beta-carotene). Valori minerali/vitaminici derivati aritmeticamente dalla porzione da 87g riportata in pagina (dato originale non in formato per-100g diretto); energia/proteine/grassi/carboidrati dalla tabella per-100g della stessa pagina.
+- **Nutrienti**: **15/17**. Per 100g: energia 172kcal, proteine 20,85g, grassi 9,25g, carboidrati 0g, fibra 0g, calcio 11,5mg, ferro 0,69mg, magnesio 23,0mg, zinco 0,80mg, rame 0,034mg, selenio 16,1µg, folato totale 5,7µg, vitamina B12 0,34µg, vitamina C 0mg, vitamina K 0µg.
+- **Analogia usata**: `food_petto_di_tacchino_cotto` (petto di volatile, stessa famiglia anatomica/funzionale; stato crudo vs cotto dichiarato, nessun'altra analogia più vicina disponibile).
+- **Categoria dieta**: `meat_fish` (carne di pollame).
+- **Matrice**: nuova `pollo_petto_pelle`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=171474 --food-id=food_pollo_petto_pelle_crudo \
+  --name-it="Pollo, petto, carne e pelle, crudo" \
+  --matrix-id=pollo_petto_pelle --matrix-description-it="Pollo, petto con pelle" --baseline-cooking-state=raw \
+  --analogy-food-id=food_petto_di_tacchino_cotto --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=171474 --food-id=food_pollo_petto_pelle_crudo \
+  --name-it="Pollo, petto, carne e pelle, crudo" \
+  --matrix-id=pollo_petto_pelle --matrix-description-it="Pollo, petto con pelle" --baseline-cooking-state=raw \
+  --analogy-food-id=food_petto_di_tacchino_cotto --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Lamb, Australian, leg hindshank heel-on bone-in, lean and fat, raw — preparato 2026-11-29 dal task (238° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_stinco_australiano_crudo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174894 (**SR Legacy**, "Lamb, Australian, imported, fresh, leg, hindshank, heel on, bone-in, separable lean and fat, trimmed to 1/8\" fat, raw" — pagina `recipal.com/ingredients/177815-...`, nome esatto, NDB 17456 corrispondente a FDC 174894 nella checklist USDA, **13/17 nutrienti**: mancano folato totale, acido folico, vitamina K, beta-carotene). Valori minerali/B12 derivati aritmeticamente dalla porzione da 114g riportata in pagina; energia/proteine/grassi/carboidrati dalla tabella per-100g della stessa pagina (coerenti fra loro: 196kcal/100g vs 223kcal/114g).
+- **Nutrienti**: **13/17**. Per 100g: energia 196kcal, proteine 20,58g, grassi 12,68g, carboidrati 0g, fibra 0g, calcio 8,8mg, ferro 1,49mg, magnesio 17,5mg, zinco 3,07mg, rame 0,088mg, selenio 10,5µg, vitamina B12 1,23µg, vitamina C 0mg.
+- **Analogia usata**: `food_agnello_raw` (stesso animale, taglio generico vs taglio specifico stinco/heel, nessun'altra analogia più vicina disponibile).
+- **Categoria dieta**: `meat_fish` (carne ovina).
+- **Variante NON preparata in questo turno** (stesso taglio, solo lean/senza grasso, sia raw che cooked, e taglio "shank half" diverso): FDC 174886/174887 (lean only) e 172579 (shank half) — vedi coda PRD.
+- **Matrice**: nuova `agnello_stinco_heel`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=174894 --food-id=food_agnello_stinco_australiano_crudo \
+  --name-it="Agnello, Australia, stinco (hindshank), con osso, magro e grasso, crudo" \
+  --matrix-id=agnello_stinco_heel --matrix-description-it="Agnello, stinco (hindshank)" --baseline-cooking-state=raw \
+  --analogy-food-id=food_agnello_raw --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=174894 --food-id=food_agnello_stinco_australiano_crudo \
+  --name-it="Agnello, Australia, stinco (hindshank), con osso, magro e grasso, crudo" \
+  --matrix-id=agnello_stinco_heel --matrix-description-it="Agnello, stinco (hindshank)" --baseline-cooking-state=raw \
+  --analogy-food-id=food_agnello_raw --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Beef, New Zealand, brisket point end, lean and fat, raw — preparato 2026-11-29 dal task (238° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_brisket_nz_crudo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174742 (**SR Legacy**, "Beef, New Zealand, imported, brisket point end, separable lean and fat, raw" — pagina `getfoodfacts.com/food/beef-new-zealand-imported-brisket-point-end-separable-lean-and-fat-raw-174742`, FDC ID esplicito, **14/17 nutrienti**: mancano folato totale, acido folico, vitamina K). Nota: la pagina mostra anche un'etichetta per porzione 4oz non perfettamente coerente con la tabella per-100g (differenza di arrotondamento) — usati i valori della tabella "ogni nutriente", non dell'etichetta.
+- **Nutrienti**: **14/17**. Per 100g: energia 163kcal, proteine 20,1g, grassi 9,23g, carboidrati 0g, fibra 0g, calcio 5,00mg, ferro 1,94mg, magnesio 20,0mg, zinco 2,51mg, rame 0,095mg, selenio 2,60µg, vitamina B12 1,31µg, vitamina C 0mg, beta-carotene 0µg.
+- **Analogia usata**: `food_beef_ground_raw` (stesso animale, taglio diverso, stato crudo; nessun'altra analogia di manzo crudo più vicina disponibile).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Variante NON preparata in questo turno** (stesso taglio, lean only, sia raw che cooked, e stato cotto braised della versione lean+fat): FDC 173073/173074 (lean only) e 174741 (lean+fat, cooked braised) — vedi coda PRD.
+- **Matrice**: nuova `manzo_brisket_nz`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=174742 --food-id=food_manzo_brisket_nz_crudo \
+  --name-it="Manzo, Nuova Zelanda, punta di petto (brisket), magro e grasso, crudo" \
+  --matrix-id=manzo_brisket_nz --matrix-description-it="Manzo, punta di petto (brisket), Nuova Zelanda" --baseline-cooking-state=raw \
+  --analogy-food-id=food_beef_ground_raw --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=174742 --food-id=food_manzo_brisket_nz_crudo \
+  --name-it="Manzo, Nuova Zelanda, punta di petto (brisket), magro e grasso, crudo" \
+  --matrix-id=manzo_brisket_nz --matrix-description-it="Manzo, punta di petto (brisket), Nuova Zelanda" --baseline-cooking-state=raw \
+  --analogy-food-id=food_beef_ground_raw --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Noodles, egg, spinach, enriched, dry — preparato 2026-11-29 dal task (238° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_noodles_uovo_spinaci_secchi` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169733 (**SR Legacy**, "Noodles, egg, spinach, enriched, dry" — pagina `getfoodfacts.com/food/noodles-egg-spinach-enriched-dry-169733`, FDC ID esplicito, **14/17 nutrienti**: mancano selenio, vitamina K, beta-carotene).
+- **Nutrienti**: **14/17**. Per 100g: energia 382kcal, proteine 14,6g, grassi 4,55g, carboidrati 70,3g, fibra 6,80g, calcio 56,0mg, ferro 4,20mg, magnesio 82,0mg, zinco 1,83mg, rame 0,26mg, folato totale 245µg, acido folico 157µg, vitamina B12 0,40µg, vitamina C 0mg.
+- **Analogia usata**: `food_pasta_integrale_raw` (pasta di grano a base di uovo/spinaci, stato secco/crudo, stessa logica funzionale di matrice amidacea).
+- **Categoria dieta**: `egg_dairy` (contiene uovo come ingrediente — vegetariano sì, vegano no; non `plant_non_fruit` come la pasta semplice).
+- **Matrice**: nuova `pasta_uovo_spinaci`.
+- **Attributi**: `botanical_family=Poaceae` (grano), `baseline_cooking_state=raw`, `is_fortified_folate` (acido folico 157µg = farina arricchita).
+
+```
+npm run add-food -- --fdc-id=169733 --food-id=food_noodles_uovo_spinaci_secchi \
+  --name-it="Noodles, uovo, spinaci, arricchiti, secchi" \
+  --matrix-id=pasta_uovo_spinaci --matrix-description-it="Pasta all'uovo con spinaci, secca" --baseline-cooking-state=raw \
+  --analogy-food-id=food_pasta_integrale_raw --diet-category=egg_dairy --botanical-family=Poaceae --is-fortified-folate
+```
+```
+npm run add-food -- --fdc-id=169733 --food-id=food_noodles_uovo_spinaci_secchi \
+  --name-it="Noodles, uovo, spinaci, arricchiti, secchi" \
+  --matrix-id=pasta_uovo_spinaci --matrix-description-it="Pasta all'uovo con spinaci, secca" --baseline-cooking-state=raw \
+  --analogy-food-id=food_pasta_integrale_raw --diet-category=egg_dairy --botanical-family=Poaceae --is-fortified-folate --apply
+```
+
+### Cheese, monterey, low fat — preparato 2026-11-29 dal task (238° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_monterey_light` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168098 (**SR Legacy**, "Cheese, monterey, low fat" — pagina `getfoodfacts.com/food/cheese-monterey-low-fat-168098`, FDC ID esplicito, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 313kcal, proteine 28,2g, grassi 21,6g, carboidrati 0,70g, fibra 0g, calcio 705mg, ferro 0,72mg, magnesio 27,0mg, zinco 3,00mg, rame 0,032mg, selenio 14,5µg, folato totale 18,0µg, acido folico 0µg, vitamina B12 0,83µg, vitamina C 0mg, vitamina K 1,80µg, beta-carotene 55,0µg.
+- **Analogia usata**: `food_formaggio_cheddar_raw` (formaggio semiduro americano, stessa famiglia funzionale del Monterey Jack).
+- **Categoria dieta**: `egg_dairy` (formaggio).
+- **Matrice**: nuova `formaggio_monterey`.
+- **Attributi**: `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=168098 --food-id=food_formaggio_monterey_light \
+  --name-it="Formaggio Monterey, a basso contenuto di grassi" \
+  --matrix-id=formaggio_monterey --matrix-description-it="Formaggio Monterey Jack, light" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168098 --food-id=food_formaggio_monterey_light \
+  --name-it="Formaggio Monterey, a basso contenuto di grassi" \
+  --matrix-id=formaggio_monterey --matrix-description-it="Formaggio Monterey Jack, light" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+```
+
+### Margarine-like, butter-margarine blend, 80% fat, stick, without salt — preparato 2026-11-29 dal task (238° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_margarina_burro_80_senza_sale` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169052 (**SR Legacy**, "Margarine-like, butter-margarine blend, 80% fat, stick, without salt" — pagina `getfoodfacts.com/food/margarine-like-butter-margarine-blend-80-fat-stick-without-salt-169052`, FDC ID esplicito, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 718kcal, proteine 0,90g, grassi 80,7g, carboidrati 0,60g, fibra 0g, calcio 28,0mg, ferro 0,090mg, magnesio 2,00mg, zinco 0,020mg, rame 0,0050mg, selenio 0,50µg, folato totale 2,00µg, acido folico 0µg, vitamina B12 0,10µg, vitamina C 0,10mg, vitamina K 70,9µg, beta-carotene 610µg.
+- **Analogia usata**: `food_olio_di_mais_raw` (matrice grassa vegetale, componente principale della miscela; `food_burro` non ancora verificato come esistente).
+- **Categoria dieta**: `egg_dairy` (contiene burro/grasso del latte — vegetariano sì, vegano no).
+- **Matrice**: nuova `margarina_burro_blend`.
+- **Attributi**: `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=169052 --food-id=food_margarina_burro_80_senza_sale \
+  --name-it="Margarina, miscela burro-margarina, 80% grassi, panetto, senza sale" \
+  --matrix-id=margarina_burro_blend --matrix-description-it="Margarina, miscela burro-margarina 80% grassi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_mais_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169052 --food-id=food_margarina_burro_80_senza_sale \
+  --name-it="Margarina, miscela burro-margarina, 80% grassi, panetto, senza sale" \
+  --matrix-id=margarina_burro_blend --matrix-description-it="Margarina, miscela burro-margarina 80% grassi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_mais_raw --diet-category=egg_dairy --apply
+```
+
+### Blackberries, canned, heavy syrup, solids and liquids — preparato 2026-11-29 dal task (238° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_more_in_scatola_sciroppo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171709 (**SR Legacy**, "Blackberries, canned, heavy syrup, solids and liquids" — pagina `getfoodfacts.com/food/blackberries-canned-heavy-syrup-solids-and-liquids-171709`, FDC ID esplicito, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 92,0kcal, proteine 1,31g, grassi 0,14g, carboidrati 23,1g, fibra 3,40g, calcio 21,0mg, ferro 0,65mg, magnesio 17,0mg, zinco 0,18mg, rame 0,13mg, selenio 0,30µg, folato totale 27,0µg, acido folico 0µg, vitamina B12 0µg, vitamina C 2,80mg, vitamina K 13,3µg, beta-carotene 131µg.
+- **Analogia usata**: `food_lamponi_raw` (stesso genere botanico Rubus, bacca simile; stato conservato/cotto vs fresco dichiarato).
+- **Categoria dieta**: `plant_non_fruit` (in scatola con sciroppo = non "frutta fresca" nella definizione restrittiva PRD §4.9, stessa logica della frutta secca).
+- **Matrice**: nuova `more`.
+- **Attributi**: `botanical_family=Rosaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (processo di inscatolamento a caldo), `baseline_cooking_state=canned`.
+
+```
+npm run add-food -- --fdc-id=171709 --food-id=food_more_in_scatola_sciroppo \
+  --name-it="More, in scatola, sciroppo denso" \
+  --matrix-id=more --matrix-description-it="More (blackberries)" --baseline-cooking-state=canned \
+  --analogy-food-id=food_lamponi_raw --diet-category=plant_non_fruit --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted
+```
+```
+npm run add-food -- --fdc-id=171709 --food-id=food_more_in_scatola_sciroppo \
+  --name-it="More, in scatola, sciroppo denso" \
+  --matrix-id=more --matrix-description-it="More (blackberries)" --baseline-cooking-state=canned \
+  --analogy-food-id=food_lamponi_raw --diet-category=plant_non_fruit --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted --apply
+```
+
 ### Fagioli kidney, tutti i tipi, in scatola — preparato 2026-11-29 dal task (237° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_fagioli_kidney_in_scatola` (nuovo — distinto da `food_fagioli_kidney_california_red_raw`/`food_fagioli_kidney_royal_red_bolliti` (varietà specifiche) e da `food_kidney_beans_raw`/`_boiled` (generici, legacy demo); qui prodotto in scatola, mai coperto. Verificato con `grep`, zero occorrenze). FDC ID 173741 (**SR Legacy**, "Beans, kidney, all types, mature seeds, canned" — pagina `getfoodfacts.com/food/beans-kidney-all-types-mature-seeds-canned-173741`, FDC ID esplicito, **16/17 nutrienti** — manca solo beta-carotene).
