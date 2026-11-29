@@ -16,6 +16,73 @@
 
 ## Pronti
 
+### Fagioli kidney, tutti i tipi, in scatola — preparato 2026-11-29 dal task (237° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_kidney_in_scatola` (nuovo — distinto da `food_fagioli_kidney_california_red_raw`/`food_fagioli_kidney_royal_red_bolliti` (varietà specifiche) e da `food_kidney_beans_raw`/`_boiled` (generici, legacy demo); qui prodotto in scatola, mai coperto. Verificato con `grep`, zero occorrenze). FDC ID 173741 (**SR Legacy**, "Beans, kidney, all types, mature seeds, canned" — pagina `getfoodfacts.com/food/beans-kidney-all-types-mature-seeds-canned-173741`, FDC ID esplicito, **16/17 nutrienti** — manca solo beta-carotene).
+- **Nutrienti**: **16/17**. Per 100g: energia 84,0kcal, proteine 5,22g, grassi 0,60g, carboidrati 14,5g, fibra 4,30g, calcio 34,0mg, ferro 1,17mg, magnesio 27,0mg, zinco 0,46mg, rame 0,14mg, selenio 0,90µg, folato totale 36,0µg, acido folico 0µg, vitamina B12 0µg, vitamina C 1,20mg, vitamina K (fillochinone) 4,10µg.
+- **Analogia usata**: `food_kidney_beans_boiled` (stesso fagiolo, stato cotto/pronto all'uso più vicino al prodotto in scatola).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Matrice**: `legumes` (stessa convenzione di cannellini/azuki/borlotti già eseguiti).
+- **Attributi**: `botanical_family=Fabaceae`, `baseline_cooking_state=canned`.
+- **Variante NON preparata in questo turno** (stesso fagiolo, cotto in casa anziché in scatola, con sale): FDC 173792 "cooked, boiled, with salt" — vedi coda PRD.
+
+```
+npm run add-food -- --fdc-id=173741 --food-id=food_fagioli_kidney_in_scatola \
+  --name-it="Fagioli kidney, tutti i tipi, in scatola" \
+  --matrix-id=legumes --baseline-cooking-state=canned \
+  --analogy-food-id=food_kidney_beans_boiled --diet-category=plant_non_fruit --botanical-family=Fabaceae
+```
+```
+npm run add-food -- --fdc-id=173741 --food-id=food_fagioli_kidney_in_scatola \
+  --name-it="Fagioli kidney, tutti i tipi, in scatola" \
+  --matrix-id=legumes --baseline-cooking-state=canned \
+  --analogy-food-id=food_kidney_beans_boiled --diet-category=plant_non_fruit --botanical-family=Fabaceae --apply
+```
+
+### Semi di cotone, farina, a basso contenuto di grassi (glandless) — preparato 2026-11-29 dal task (237° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_farina_di_semi_di_cotone_lowfat` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 170146 (**SR Legacy**, "Seeds, cottonseed flour, low fat (glandless)" — pagina `tools.myfooddata.com/nutrition-facts/170146/100g/1`, nome esatto citato in pagina, FDC ID presente solo nell'URL, **13/17 nutrienti** — mancano fibra, selenio, vitamina K, beta-carotene, non assunti zero).
+- **Nutrienti**: **13/17**. Per 100g: energia 332kcal, proteine 49,8g, grassi 1,4g, carboidrati 36,1g, calcio 474mg, ferro 12,6mg, magnesio 716mg, zinco 11,6mg, rame 1,2mg, folato totale 228µg, acido folico 0µg, vitamina B12 0µg, vitamina C 2,4mg.
+- **Analogia usata**: `food_semi_di_sesamo_raw` (altro seme oleoso macinato/farina ad alta proteina, stessa logica funzionale).
+- **Categoria dieta**: `plant_non_fruit` (seme/farina vegetale).
+- **Matrice**: nuova `farina_semi_di_cotone`.
+- **Attributi**: `botanical_family=Malvaceae` (cotone, *Gossypium*), `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=170146 --food-id=food_farina_di_semi_di_cotone_lowfat \
+  --name-it="Semi di cotone, farina, a basso contenuto di grassi (glandless)" \
+  --matrix-id=farina_semi_di_cotone --matrix-description-it="Farina di semi di cotone, a basso contenuto di grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_semi_di_sesamo_raw --diet-category=plant_non_fruit --botanical-family=Malvaceae
+```
+```
+npm run add-food -- --fdc-id=170146 --food-id=food_farina_di_semi_di_cotone_lowfat \
+  --name-it="Semi di cotone, farina, a basso contenuto di grassi (glandless)" \
+  --matrix-id=farina_semi_di_cotone --matrix-description-it="Farina di semi di cotone, a basso contenuto di grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_semi_di_sesamo_raw --diet-category=plant_non_fruit --botanical-family=Malvaceae --apply
+```
+
+### Fagioli navy, germogliati, crudi — preparato 2026-11-29 dal task (237° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_navy_germogliati_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169139 (**SR Legacy**, "Beans, navy, mature seeds, sprouted, raw" — pagina `triagemethod.com/tools/human-nutrition-explorer/food/beans-navy-mature-seeds-sprouted-raw.html`, nome esatto, tutte le righe "SR (USDA Standard Reference Legacy)", **15/17 nutrienti** — mancano vitamina K e beta-carotene, non assunti zero. FDC ID non mostrato esplicitamente in pagina, stessa convenzione di accettazione già usata altrove in questo turno).
+- **Nutrienti**: **15/17**. Per 100g: energia 67,0kcal, proteine 6,2g, grassi 0,70g, carboidrati 13,1g, fibra 0g, calcio 15,0mg, ferro 1,9mg, magnesio 101mg, zinco 0,89mg, rame 0,36mg, selenio 0,60µg, folato totale 132µg, acido folico 0µg, vitamina B12 0µg, vitamina C 18,8mg.
+- **Analogia usata**: `food_kidney_beans_raw` (stessa analogia già usata per `food_fagioli_cannellini_secchi_raw`, altro fagiolo bianco/chiaro).
+- **Categoria dieta**: `plant_non_fruit` (legume germogliato).
+- **Matrice**: nuova `fagioli_navy_germogliati` (distinta dai fagioli secchi non germogliati per stato della matrice).
+- **Attributi**: `botanical_family=Fabaceae`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=169139 --food-id=food_fagioli_navy_germogliati_raw \
+  --name-it="Fagioli navy, germogliati, crudi" \
+  --matrix-id=fagioli_navy_germogliati --matrix-description-it="Fagioli navy, germogliati, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_kidney_beans_raw --diet-category=plant_non_fruit --botanical-family=Fabaceae
+```
+```
+npm run add-food -- --fdc-id=169139 --food-id=food_fagioli_navy_germogliati_raw \
+  --name-it="Fagioli navy, germogliati, crudi" \
+  --matrix-id=fagioli_navy_germogliati --matrix-description-it="Fagioli navy, germogliati, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_kidney_beans_raw --diet-category=plant_non_fruit --botanical-family=Fabaceae --apply
+```
+
 ### Formaggio messicano, queso cotija — preparato 2026-11-29 dal task (237° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_formaggio_queso_cotija_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 170898 (**SR Legacy**, "Cheese, mexican, queso cotija" — pagina `triagemethod.com/tools/human-nutrition-explorer/food/cheese-mexican-queso-cotija.html`, nome esatto, tutte le righe etichettate "SR (USDA Standard Reference Legacy)", **17/17 nutrienti completo, nessuna incongruenza interna**. FDC ID non mostrato esplicitamente in pagina; accettato per la stessa convenzione già usata in questa pipeline per pagine triagemethod.com con nome esatto, dataType uniforme SR Legacy e pannello completo senza incongruenze).
