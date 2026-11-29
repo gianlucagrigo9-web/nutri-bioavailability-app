@@ -16,6 +16,52 @@
 
 ## Pronti
 
+### Salmone rosa, in scatola, contenuto totale della lattina (con lische e pelle, liquido incluso) — preparato 2026-11-29 dal task (237° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_salmone_rosa_in_scatola_totale` (nuovo — distinto da `food_salmone_rosa_in_scatola` già nel DB, FDC 173724, "drained solids without skin and bones"; qui invece "total can contents" con lische, pelle e liquido, FDC diverso. Verificato con `grep`, zero occorrenze). FDC ID 173690 (**SR Legacy**, "Fish, salmon, pink, canned, total can contents" — pagina `tools.myfooddata.com/nutrition-facts/173690/100g/1`, nome esatto citato in pagina, FDC ID presente solo nell'URL non nel testo, **17/17 nutrienti completo, nessuna incongruenza interna**).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 129kcal, proteine 19,7g, grassi 5g, carboidrati 0g, fibra 0g, calcio 215mg, ferro 0,64mg, magnesio 30mg, zinco 0,76mg, rame 0,07mg, selenio 33,2µg, folato totale 15µg, acido folico 0µg, vitamina B12 4,4µg, vitamina C 0mg, vitamina K 0,5µg, beta-carotene 0µg.
+- **Analogia usata**: `food_salmon_cooked` (stessa analogia già usata per `food_salmone_in_scatola`/FDC 175135, eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish` (pesce in scatola).
+- **Matrice**: nuova `salmone_rosa_in_scatola_totale`.
+- **Attributi**: `is_heme_iron` presente, `matrix_category_calcium` omesso (NULL — prodotto animale), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=canned`, `is_fortified_folate` omesso (false).
+- **Variante NON preparata in questo turno** (stesso salmone pink in scatola, senza sale): FDC 174225 "without salt, solids with bone and liquid" — vedi coda PRD.
+
+```
+npm run add-food -- --fdc-id=173690 --food-id=food_salmone_rosa_in_scatola_totale \
+  --name-it="Salmone rosa, in scatola, contenuto totale della lattina (con lische e pelle, liquido incluso)" \
+  --matrix-id=salmone_rosa_in_scatola_totale --matrix-description-it="Salmone rosa, in scatola, contenuto totale" \
+  --baseline-cooking-state=canned --analogy-food-id=food_salmon_cooked --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173690 --food-id=food_salmone_rosa_in_scatola_totale \
+  --name-it="Salmone rosa, in scatola, contenuto totale della lattina (con lische e pelle, liquido incluso)" \
+  --matrix-id=salmone_rosa_in_scatola_totale --matrix-description-it="Salmone rosa, in scatola, contenuto totale" \
+  --baseline-cooking-state=canned --analogy-food-id=food_salmon_cooked --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, Nuova Zelanda, importato, brisket navel end (punta di petto), con osso escluso, magro e grasso, crudo — preparato 2026-11-29 dal task (237° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_brisket_navel_end_nz_raw` (nuovo — taglio "brisket navel end" distinto da `food_manzo_bolar_blade_nz_raw` (236° lotto) e dal chuck USA (`food_manzo_spalla_raw`). Verificato con `grep`, zero occorrenze). FDC ID 174740 (**SR Legacy**, "Beef, New Zealand, imported, brisket navel end, separable lean and fat, raw" — pagina `getfoodfacts.com/food/beef-new-zealand-imported-brisket-navel-end-separable-lean-and-fat-raw-174740`, FDC ID e dataType "SR Legacy" espliciti in pagina).
+- **Nutrienti**: **14/17** (mancano folato totale, acido folico, vitamina K — nessuna riga in pagina, non assunti zero). Per 100g: energia 345kcal, proteine 15,8g, grassi 31,3g, carboidrati 0g, fibra 0g, calcio 9,0mg, ferro 1,11mg, magnesio 13,0mg, zinco 2,66mg, rame 0,037mg, selenio 2,50µg, vitamina B12 1,38µg, vitamina C 0mg, beta-carotene 0µg.
+- **Analogia usata**: `food_beef_raw` (manzo generico crudo, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Matrice**: nuova `manzo_brisket_navel_end_nz_raw`.
+- **Attributi**: `is_heme_iron` presente, `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=raw`, `is_fortified_folate` omesso (false).
+- **Varianti NON preparate in questo turno** (stesso taglio, altro trim/stato — vedi coda PRD): FDC 174739 (lean and fat, cooked braised — ⚠ nessuna pagina con valori per 100g trovata), FDC 174717 (lean only, cooked, braised), FDC 174718 (lean only, raw).
+
+```
+npm run add-food -- --fdc-id=174740 --food-id=food_manzo_brisket_navel_end_nz_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, brisket navel end (punta di petto), con osso escluso, magro e grasso, crudo" \
+  --matrix-id=manzo_brisket_navel_end_nz_raw --matrix-description-it="Manzo, Nuova Zelanda, brisket navel end, magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174740 --food-id=food_manzo_brisket_navel_end_nz_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, brisket navel end (punta di petto), con osso escluso, magro e grasso, crudo" \
+  --matrix-id=manzo_brisket_navel_end_nz_raw --matrix-description-it="Manzo, Nuova Zelanda, brisket navel end, magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, Nuova Zelanda, importato, bolar blade (spalla), con osso escluso, magro e grasso, crudo — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_bolar_blade_nz_raw` (nuovo — taglio "bolar blade" (spalla) di manzo neozelandese mai coperto in questa pipeline, distinto da `food_manzo_spalla_raw`/`cotta` (chuck USA, FDC 169491/168667, ancora solo "Pronti" non eseguiti). Verificato con `grep`, zero occorrenze. **Risolve un ⚠ aperto due volte** (218° lotto: "nessuna pagina dedicata trovata"; 232° lotto: stesso esito per il gemello cotto FDC 173097) — quei tentativi avevano cercato solo getfoodfacts.com; qui trovata una pagina triagemethod.com SR-labeled con nome e pannello completo, stessa convenzione già usata per sbloccare `food_fagioli_francesi_raw` nel 235° lotto). FDC ID 173098 (**SR Legacy**, "Beef, New Zealand, imported, bolar blade, separable lean and fat, raw" — pagina `triagemethod.com/tools/human-nutrition-explorer/food/beef-new-zealand-imported-bolar-blade-separable-lean-and-fat-raw.html`, nome e dataType "SR (USDA Standard Reference Legacy)" espliciti. **Nota di trasparenza**: FDC ID non mostrato esplicitamente in pagina; accettato per la stessa convenzione usata altrove in questo turno).
