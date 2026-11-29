@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Manzo, Nuova Zelanda, importato, bolar blade (spalla), con osso escluso, magro e grasso, crudo — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_bolar_blade_nz_raw` (nuovo — taglio "bolar blade" (spalla) di manzo neozelandese mai coperto in questa pipeline, distinto da `food_manzo_spalla_raw`/`cotta` (chuck USA, FDC 169491/168667, ancora solo "Pronti" non eseguiti). Verificato con `grep`, zero occorrenze). FDC ID 173098 (**SR Legacy**, "Beef, New Zealand, imported, bolar blade, separable lean and fat, raw" — pagina `triagemethod.com/tools/human-nutrition-explorer/food/beef-new-zealand-imported-bolar-blade-separable-lean-and-fat-raw.html`, nome e dataType "SR (USDA Standard Reference Legacy)" espliciti. **Nota di trasparenza**: FDC ID non mostrato esplicitamente in pagina; accettato per la stessa convenzione usata altrove in questo turno).
+- **Nutrienti**: **14/17** (mancano folato totale, acido folico e vitamina K — nessuna riga nelle tabelle della pagina, non assunti zero). Per 100g: energia 159kcal, proteine 21,3g, grassi 8,2g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 4,0mg, ferro 2,0mg, magnesio 22,0mg, zinco 3,5mg, rame 0,14mg, selenio 1,1µg, folato totale non riportato, acido folico non riportato, vitamina B12 1,7µg, vitamina C 0mg esplicito, vitamina K non riportata, beta-carotene 0µg esplicito.
+- **Analogia usata**: `food_beef_raw` (manzo generico crudo, già eseguito sul DB reale — non uso `food_manzo_spalla_raw` perché ancora solo "Pronta", non eseguita).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Matrice**: nuova `manzo_bolar_blade_nz_raw`.
+- **Attributi**: `is_heme_iron` presente, `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL — prodotto animale), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=raw`, `is_fortified_folate` omesso (false).
+- **Varianti NON preparate in questo turno** (stesso taglio, altro trim/stato — vedi coda PRD): FDC 173097 (lean and fat, cooked, fast roasted), FDC 174715 (lean only, cooked, fast roasted), FDC 174716 (lean only, raw).
+
+```
+npm run add-food -- --fdc-id=173098 --food-id=food_manzo_bolar_blade_nz_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, bolar blade (spalla), con osso escluso, magro e grasso, crudo" \
+  --matrix-id=manzo_bolar_blade_nz_raw --matrix-description-it="Manzo, Nuova Zelanda, bolar blade, magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173098 --food-id=food_manzo_bolar_blade_nz_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, bolar blade (spalla), con osso escluso, magro e grasso, crudo" \
+  --matrix-id=manzo_bolar_blade_nz_raw --matrix-description-it="Manzo, Nuova Zelanda, bolar blade, magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Pasta all'uovo agli spinaci, cotta, arricchita — preparato 2026-11-29 dal task (236° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pasta_uovo_spinaci_cotta` (nuovo — distinta da `food_pasta_uovo_cotta` (uovo semplice, FDC 168919) e `food_pasta_uovo_non_arricchita_cotta` (FDC 169762), entrambe già in coda stesso 235° lotto, non ancora eseguite; qui versione agli spinaci. Verificato con `grep`, zero occorrenze). FDC ID 169734 (**SR Legacy**, "Noodles, egg, spinach, enriched, cooked" — pagina `triagemethod.com/tools/human-nutrition-explorer/food/noodles-egg-spinach-enriched-cooked.html`, nome e dataType "SR (USDA Standard Reference Legacy)" espliciti, pannello 17/17 completo. **Nota di trasparenza**: FDC ID non mostrato esplicitamente in pagina (solo nome+SR Legacy), accettato per la stessa convenzione usata altrove in questo turno/lotti precedenti per pagine triagemethod.com con nome esatto e pannello completo senza incongruenze interne).
