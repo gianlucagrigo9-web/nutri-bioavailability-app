@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Beef, New Zealand, imported, brisket point end, lean and fat, cooked, braised — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_petto_punta_neozelandese_cotta` (nuovo, verificato con `grep`, zero occorrenze; NON riusare `food_manzo_punta_di_petto_cotta`, già assegnato in questa stessa coda a FDC 170612, taglio USA diverso). FDC ID 174741 (**SR Legacy**, NDB 23450 corrispondente nella checklist, nome esatto confermato su recipal.com, **14/17 nutrienti**: manca folato totale, vitamina K, beta-carotene).
+- **Nutrienti**: **14/17**. Per 100g: energia 250kcal, proteine 31,94g, grassi 13,6g, carboidrati 0g, fibra 0g, calcio 11,8mg, ferro 2,6mg, magnesio 17,6mg, zinco 4,7mg, rame 0,12mg, selenio 4,7µg, vitamina B12 1,06µg, vitamina C 0mg (micronutrienti convertiti dalla porzione 85g riportata in pagina).
+- **Analogia usata**: `food_bistecca_di_manzo_cotta` (manzo, cotto, stessa specie).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Matrice**: nuova `manzo_petto_punta_nz`.
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=174741 --food-id=food_manzo_petto_punta_neozelandese_cotta \
+  --name-it="Manzo, Nuova Zelanda, punta di petto, magro e grasso, cotto, brasato" \
+  --matrix-id=manzo_petto_punta_nz --matrix-description-it="Manzo, punta di petto neozelandese" --baseline-cooking-state=braised \
+  --analogy-food-id=food_bistecca_di_manzo_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=174741 --food-id=food_manzo_petto_punta_neozelandese_cotta \
+  --name-it="Manzo, Nuova Zelanda, punta di petto, magro e grasso, cotto, brasato" \
+  --matrix-id=manzo_petto_punta_nz --matrix-description-it="Manzo, punta di petto neozelandese" --baseline-cooking-state=braised \
+  --analogy-food-id=food_bistecca_di_manzo_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
 ### Chicken breast, meat and skin, raw — preparato 2026-11-29 dal task (238° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_petto_pelle_crudo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171474 (**SR Legacy**, "Chicken, broilers or fryers, breast, meat and skin, raw" — pagina `recipal.com/ingredients/876-...`, nome esatto, NDB 5057 corrispondente a FDC 171474 nella checklist USDA, **15/17 nutrienti**: manca acido folico, beta-carotene). Valori minerali/vitaminici derivati aritmeticamente dalla porzione da 87g riportata in pagina (dato originale non in formato per-100g diretto); energia/proteine/grassi/carboidrati dalla tabella per-100g della stessa pagina.
