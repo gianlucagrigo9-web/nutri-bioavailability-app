@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Cheese, roquefort — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_roquefort_raw` (nuovo, verificato con `grep`, zero occorrenze; primo roquefort in pipeline). FDC ID 171250 (**SR Legacy**, NDB 1039 confermato esplicitamente su recipal.com come "NBD ID: 1039" — stesso numero del checklist USDA —, **14/17 nutrienti**: mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **14/17**. Per 100g (macro dalla meta-descrizione diretta per 100g della fonte; micro convertiti dall'etichetta per porzione 1oz=28g, stesso rapporto, nessun valore stimato): energia 369,0kcal, proteine 21,54g, grassi 30,64g, carboidrati 2,0g, fibra 0g, calcio 679mg, ferro 0,71mg, magnesio 35,7mg, zinco 2,14mg, rame 0,036mg, selenio 14,3µg, folato 53,6µg (DFE), vitamina B12 0,71µg, vitamina C 0mg.
+- **Analogia usata**: `food_formaggio_cheddar_raw` (formaggio vaccino stagionato, confermato eseguito in `lotti_alimenti/esito_lotto_11_applica.txt`).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `formaggio_roquefort`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171250 --food-id=food_formaggio_roquefort_raw \
+  --name-it="Formaggio roquefort" \
+  --matrix-id=formaggio_roquefort --matrix-description-it="Formaggio roquefort" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171250 --food-id=food_formaggio_roquefort_raw \
+  --name-it="Formaggio roquefort" \
+  --matrix-id=formaggio_roquefort --matrix-description-it="Formaggio roquefort" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+```
+
 ### Cheese, provolone, reduced fat — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_formaggio_provolone_light_raw` (nuovo, verificato con `grep`, zero occorrenze; primo provolone in pipeline). FDC ID 172215 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
