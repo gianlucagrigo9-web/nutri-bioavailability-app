@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Chicken, breast, meat only, cooked, fried — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_petto_senza_pelle_fritto` (nuovo, verificato con `grep`, zero occorrenze; distinto dal `food_pollo_petto_pelle_fritto_farina` preparato in questo stesso lotto — qui senza pelle, senza impanatura dichiarata). FDC ID 171078 confermato esplicitamente in pagina getfoodfacts.com ("FDC 171078", SR Legacy, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 187kcal, proteine 33,4g, grassi 4,71g, carboidrati 0,51g, fibra 0g, calcio 16,0mg, ferro 1,14mg, magnesio 31,0mg, zinco 1,08mg, rame 0,054mg, selenio 26,2µg, folato totale 4,00µg, acido folico 0µg esplicito, vitamina B12 0,37µg, vitamina C 0mg, vitamina K 2,40µg, beta-carotene 0µg.
+- **Analogia usata**: `food_coscia_di_pollo_cotta` (pollo cotto, già nel DB reale).
+- **Categoria dieta**: `meat_fish` (pollo).
+- **Matrice**: nuova `pollo_petto_senza_pelle_fritto`.
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=171078 --food-id=food_pollo_petto_senza_pelle_fritto \
+  --name-it="Pollo, petto, solo carne, fritto" \
+  --matrix-id=pollo_petto_senza_pelle_fritto --matrix-description-it="Pollo, petto senza pelle, fritto" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171078 --food-id=food_pollo_petto_senza_pelle_fritto \
+  --name-it="Pollo, petto, solo carne, fritto" \
+  --matrix-id=pollo_petto_senza_pelle_fritto --matrix-description-it="Pollo, petto senza pelle, fritto" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Prosciutto (ham and water product), stinco, con osso, magro e grasso, crudo (non riscaldato) — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_prosciutto_stinco_prodotto_acqua_non_riscaldato` (nuovo, verificato con `grep`, zero occorrenze; completa la coppia con `food_prosciutto_stinco_prodotto_acqua_cotto` (FDC 168351, lean+fat, heated/roasted, già in coda non ancora eseguito) — questa è la stessa combinazione lean+fat ma stato "unheated"). FDC ID 169162 confermato esplicitamente in pagina getfoodfacts.com ("FDC 169162", SR Legacy, **17/17 nutrienti completo**).
