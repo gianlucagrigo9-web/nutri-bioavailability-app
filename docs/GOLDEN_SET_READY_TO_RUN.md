@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Beef, New Zealand, imported, inside, raw — preparato 2026-11-30 dal task (247° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_nz_interno_raw` (nuovo, verificato con `grep`, zero occorrenze; `food_beef_raw` è riservato/vietato come nome naturale). FDC ID 174726 (**SR Legacy**, pagina `getfoodfacts.com/food/beef-new-zealand-imported-inside-raw-174726` dedicata, FDC ID e dataType citati esplicitamente, nome pagina corrispondente esatto).
+- **Nutrienti**: **15/17**. Per 100g: energia 128kcal, proteine 22,2g, grassi 4,36g, carboidrati 0,10g, fibra 0g, calcio 4,00mg, ferro 2,27mg, magnesio 22,0mg, zinco 2,93mg, rame 0,079mg, selenio 1,40µg, vitamina B12 1,65µg, vitamina C 0mg, beta-carotene 0µg, altri carotenoidi (alfa-carotene/beta-criptoxantina/licopene/luteina+zeaxantina) tutti 0µg. Mancano: folato (DFE), vitamina K (assenti dalla pagina, non assunti zero).
+- **Analogia usata**: `food_beef_ground_raw` (manzo macinato crudo, Golden Set originale, già eseguito sul DB reale — stessa specie, crudo).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Matrice**: nuova `manzo_nz_interno_raw`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174726 --food-id=food_manzo_nz_interno_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, taglio interno (inside), crudo" \
+  --matrix-id=manzo_nz_interno_raw --matrix-description-it="Manzo Nuova Zelanda, taglio interno, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174726 --food-id=food_manzo_nz_interno_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, taglio interno (inside), crudo" \
+  --matrix-id=manzo_nz_interno_raw --matrix-description-it="Manzo Nuova Zelanda, taglio interno, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Cream substitute, liquid, with hydrogenated vegetable oil and soy protein — preparato 2026-11-30 dal task (246° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_crema_sostitutiva_liquida_oli_vegetali_soia` (nuovo, verificato con `grep`, zero occorrenze; distinto dalla versione in polvere `food_crema_sostitutiva_polvere_aromatizzata` FDC 172214 e dalla versione liquida aromatizzata FDC 173453, entrambe classificate `egg_dairy` perché a base di **sodio caseinato** (derivato del latte) — questa invece è esplicitamente "con olio vegetale idrogenato e PROTEINA DI SOIA", nessun derivato animale nel nome USDA). FDC ID 171261 (**SR Legacy**, pagina `getfoodfacts.com/food/cream-substitute-liquid-with-hydrogenated-vegetable-oil-and-soy-protein-171261` dedicata, "FDC 171261" citato esplicitamente in pagina (non solo URL), nome esatto, **17/17 nutrienti completo**).
