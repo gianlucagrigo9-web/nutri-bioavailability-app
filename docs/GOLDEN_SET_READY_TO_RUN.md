@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Cheese, mozzarella, nonfat — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_mozzarella_senza_grassi` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_mozzarella` già nel DB reale, FDC diverso). FDC ID 169051 (**SR Legacy**, NDB 42304 corrispondente nella checklist, nome esatto, pagina recipal.com, **15/17 nutrienti**: mancano acido folico (solo folato DFE totale disponibile) e beta-carotene).
+- **Nutrienti**: **15/17**. Per 100g: energia 141kcal, proteine 31,7g, grassi 0g, carboidrati 3,5g, fibra 1,8g, calcio 965mg, ferro 0,35mg, magnesio 31mg, zinco 3,9mg, rame 0,035mg, selenio 18,6µg, folato ~8,8µg, vitamina B12 0,88µg, vitamina C 0mg, vitamina K 1,8µg (micronutrienti convertiti dalla porzione 1 cup/113g di pagina).
+- **Analogia usata**: `food_mozzarella` (stesso formaggio, già nel DB reale, solo variante senza grassi).
+- **Categoria dieta**: `egg_dairy` (formaggio).
+- **Matrice**: nuova `mozzarella_nonfat`.
+- **Attributi**: `baseline-cooking-state=raw` (nessun flag minerale aggiuntivo, per coerenza con l'analogia).
+
+```
+npm run add-food -- --fdc-id=169051 --food-id=food_mozzarella_senza_grassi \
+  --name-it="Formaggio, mozzarella, senza grassi" \
+  --matrix-id=mozzarella_nonfat --matrix-description-it="Mozzarella, senza grassi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_mozzarella --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169051 --food-id=food_mozzarella_senza_grassi \
+  --name-it="Formaggio, mozzarella, senza grassi" \
+  --matrix-id=mozzarella_nonfat --matrix-description-it="Mozzarella, senza grassi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_mozzarella --diet-category=egg_dairy --apply
+```
+
 ### Noodles, flat, crunchy, Chinese restaurant — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_noodles_piatti_croccanti_cinesi` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_noodles_chow_mein` già in coda, FDC 168905, descrizione USDA diversa "chow mein" generico vs questo "flat, crunchy, restaurant"). FDC ID 169735 (**SR Legacy**, NDB 20118 corrispondente nella checklist, nome esatto su recipal.com, **15/17 nutrienti**: mancano acido folico e beta-carotene; il folato mostrato è "DFE" quindi preso come folato totale con margine di incertezza).
