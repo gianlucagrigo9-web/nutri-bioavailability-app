@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Margarine-like, margarine-butter blend, soybean oil and butter — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_margarina_burro_olio_soia` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_margarina_burro_80_senza_sale`, FDC 169052, già in coda, stesso tipo di prodotto ma record USDA diverso — qui matrice "margarine-butter blend, soybean oil and butter"). FDC ID 172339 confermato esplicitamente in pagina getfoodfacts.com ("SR Legacy, FDC 172339", **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 727kcal, proteine 0,31g, grassi 80,3g, carboidrati 0,77g, fibra 0g, calcio 10,0mg, ferro 0,040mg, magnesio 1,00mg, zinco 0,030mg, rame 0,010mg, selenio 0,20µg, folato totale 2,00µg, vitamina B12 0µg, vitamina C 0,10mg, vitamina K 160,5µg (somma delle tre forme riportate in pagina: fillochinone 86,5 + diidrofillochinone 72,3 + menachinone-4 1,70), beta-carotene 610µg.
+- **Analogia usata**: `food_olio_di_mais_raw` (matrice grassa vegetale, stessa convenzione già usata per `food_margarina_burro_80_senza_sale`).
+- **Categoria dieta**: `egg_dairy` (contiene burro — vegetariano sì, vegano no).
+- **Matrice**: nuova `margarina_burro_olio_soia`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172339 --food-id=food_margarina_burro_olio_soia \
+  --name-it="Margarina, miscela burro-margarina, olio di soia e burro" \
+  --matrix-id=margarina_burro_olio_soia --matrix-description-it="Margarina, miscela burro-margarina (olio di soia e burro)" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_mais_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172339 --food-id=food_margarina_burro_olio_soia \
+  --name-it="Margarina, miscela burro-margarina, olio di soia e burro" \
+  --matrix-id=margarina_burro_olio_soia --matrix-description-it="Margarina, miscela burro-margarina (olio di soia e burro)" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_mais_raw --diet-category=egg_dairy --apply
+```
+
 ### Noodles, japanese, somen, dry — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_noodles_somen_secchi` (nuovo, verificato con `grep`, zero occorrenze; compagno secco di `food_noodles_somen_cotti` già in coda, FDC 168909, solo "Pronto" non ancora eseguito). FDC ID 168908 confermato esplicitamente in pagina getfoodfacts.com ("FDC 168908", SR Legacy, **15/17 nutrienti**: mancano vitamina K e beta-carotene; acido folico 0µg esplicito).
