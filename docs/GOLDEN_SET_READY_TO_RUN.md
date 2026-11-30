@@ -18,23 +18,23 @@
 
 ### Beef, New Zealand, imported, brisket point end, lean and fat, cooked, braised — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
-- **food_id**: `food_manzo_petto_punta_neozelandese_cotta` (nuovo, verificato con `grep`, zero occorrenze; NON riusare `food_manzo_punta_di_petto_cotta`, già assegnato in questa stessa coda a FDC 170612, taglio USA diverso). FDC ID 174741 (**SR Legacy**, NDB 23450 corrispondente nella checklist, nome esatto confermato su recipal.com, **14/17 nutrienti**: manca folato totale, vitamina K, beta-carotene).
+- **food_id**: `food_manzo_brisket_nz_cotto` (nuovo, verificato con `grep`, zero occorrenze). Compagno cotto del `food_manzo_brisket_nz_crudo` già in coda poco sopra (stesso taglio/trim, FDC 174742, preparato da una sessione precedente lo stesso giorno) — stesso `matrix_id`, così risultano la stessa matrice in due stati di cottura. FDC ID 174741 (**SR Legacy**, NDB 23450 corrispondente nella checklist, nome esatto confermato su recipal.com, **14/17 nutrienti**: manca folato totale, vitamina K, beta-carotene).
 - **Nutrienti**: **14/17**. Per 100g: energia 250kcal, proteine 31,94g, grassi 13,6g, carboidrati 0g, fibra 0g, calcio 11,8mg, ferro 2,6mg, magnesio 17,6mg, zinco 4,7mg, rame 0,12mg, selenio 4,7µg, vitamina B12 1,06µg, vitamina C 0mg (micronutrienti convertiti dalla porzione 85g riportata in pagina).
-- **Analogia usata**: `food_bistecca_di_manzo_cotta` (manzo, cotto, stessa specie).
+- **Analogia usata**: `food_bistecca_di_manzo_cotta` (manzo, cotto, stessa specie; NON uso `food_manzo_brisket_nz_crudo` come analogia perché è solo "Pronto", non ancora nel database).
 - **Categoria dieta**: `meat_fish` (carne bovina).
-- **Matrice**: nuova `manzo_petto_punta_nz`.
+- **Matrice**: `manzo_brisket_nz` (stessa del compagno crudo FDC 174742, non nuova).
 - **Attributi**: `is_heme_iron`, `baseline-cooking-state=braised`.
 
 ```
-npm run add-food -- --fdc-id=174741 --food-id=food_manzo_petto_punta_neozelandese_cotta \
+npm run add-food -- --fdc-id=174741 --food-id=food_manzo_brisket_nz_cotto \
   --name-it="Manzo, Nuova Zelanda, punta di petto, magro e grasso, cotto, brasato" \
-  --matrix-id=manzo_petto_punta_nz --matrix-description-it="Manzo, punta di petto neozelandese" --baseline-cooking-state=braised \
+  --matrix-id=manzo_brisket_nz --matrix-description-it="Manzo, punta di petto (brisket), Nuova Zelanda" --baseline-cooking-state=braised \
   --analogy-food-id=food_bistecca_di_manzo_cotta --diet-category=meat_fish --is-heme-iron
 ```
 ```
-npm run add-food -- --fdc-id=174741 --food-id=food_manzo_petto_punta_neozelandese_cotta \
+npm run add-food -- --fdc-id=174741 --food-id=food_manzo_brisket_nz_cotto \
   --name-it="Manzo, Nuova Zelanda, punta di petto, magro e grasso, cotto, brasato" \
-  --matrix-id=manzo_petto_punta_nz --matrix-description-it="Manzo, punta di petto neozelandese" --baseline-cooking-state=braised \
+  --matrix-id=manzo_brisket_nz --matrix-description-it="Manzo, punta di petto (brisket), Nuova Zelanda" --baseline-cooking-state=braised \
   --analogy-food-id=food_bistecca_di_manzo_cotta --diet-category=meat_fish --is-heme-iron --apply
 ```
 
