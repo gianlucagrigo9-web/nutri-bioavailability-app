@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Noodles, japanese, somen, dry — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_noodles_somen_secchi` (nuovo, verificato con `grep`, zero occorrenze; compagno secco di `food_noodles_somen_cotti` già in coda, FDC 168909, solo "Pronto" non ancora eseguito). FDC ID 168908 confermato esplicitamente in pagina getfoodfacts.com ("FDC 168908", SR Legacy, **15/17 nutrienti**: mancano vitamina K e beta-carotene; acido folico 0µg esplicito).
+- **Nutrienti**: **15/17**. Per 100g: energia 356kcal, proteine 11,3g, grassi 0,81g, carboidrati 74,1g, fibra 4,30g, calcio 23,0mg, ferro 1,32mg, magnesio 28,0mg, zinco 0,45mg, rame 0,14mg, selenio 8,30µg, folato totale 14,0µg, acido folico 0µg esplicito, vitamina B12 0µg, vitamina C 0mg.
+- **Analogia usata**: `food_pasta_enriched_cooked` (stessa categoria funzionale "pasta di grano", già eseguita sul DB reale — stessa analogia già usata per il compagno cotto; non uso `food_noodles_somen_cotti` perché solo "Pronto").
+- **Categoria dieta**: `plant_non_fruit` (pasta di grano, nessun ingrediente animale dichiarato).
+- **Matrice**: nuova `noodles_somen_secchi`.
+- **Attributi**: `baseline-cooking-state=raw` (secco, non cotto; acido folico 0µg esplicito quindi nessun flag di arricchimento).
+
+```
+npm run add-food -- --fdc-id=168908 --food-id=food_noodles_somen_secchi \
+  --name-it="Noodles giapponesi, somen, secchi" \
+  --matrix-id=noodles_somen_secchi --matrix-description-it="Noodles giapponesi, somen, secchi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_pasta_enriched_cooked --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168908 --food-id=food_noodles_somen_secchi \
+  --name-it="Noodles giapponesi, somen, secchi" \
+  --matrix-id=noodles_somen_secchi --matrix-description-it="Noodles giapponesi, somen, secchi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_pasta_enriched_cooked --diet-category=plant_non_fruit --apply
+```
+
 ### Beef, New Zealand, imported, chuck eye roll, lean and fat, raw — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_chuck_eye_roll_nz_crudo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173100 (**SR Legacy**, NDB 23453 corrispondente nella checklist, nome esatto, pagina recipal.com, **13/17 nutrienti**: mancano folato totale, acido folico, vitamina K, beta-carotene).
