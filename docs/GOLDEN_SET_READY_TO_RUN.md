@@ -16,6 +16,94 @@
 
 ## Pronti
 
+### Egg, whole, dried — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_uovo_intero_essiccato` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172188 (SR Legacy, tools.myfooddata.com, URL con "172188" esplicito, nome pagina "Dried Eggs").
+- **Nutrienti**: 17/17 (record completo).
+- **Analogia**: `food_uovo_intero_grado_a_raw` (stesso alimento, uovo intero di gallina, forma diversa — essiccato vs crudo).
+- **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=172188 --food-id=food_uovo_intero_essiccato \
+  --name-it="Uovo, intero, essiccato" \
+  --matrix-id=uovo_intero_essiccato --matrix-description-it="Uovo intero essiccato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172188 --food-id=food_uovo_intero_essiccato \
+  --name-it="Uovo, intero, essiccato" \
+  --matrix-id=uovo_intero_essiccato --matrix-description-it="Uovo intero essiccato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Oil, industrial, canola, high oleic — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_olio_di_colza_alto_oleico_industriale_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_olio_di_colza_industriale_raw`: qui variante ad alto contenuto di acido oleico). FDC ID 171042 (SR Legacy, foodstruct.com, link in bibliografia a fdc.nal.usda.gov/food-details/171042).
+- **Nutrienti**: profilo lipidico coerente fra le sezioni della pagina (grassi 100g, saturi 6,8g, monoinsaturi 73g, polinsaturi 16g); vitamina E/K con valori discordanti fra sezioni della pagina (non bloccante, micronutrienti minori per un olio puro — i valori reali verranno comunque presi da FDC al momento dell'esecuzione).
+- **Analogia**: `food_olio_di_colza_industriale_raw` (stesso olio industriale, variante standard già in DB).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Brassicaceae.
+
+```
+npm run add-food -- --fdc-id=171042 --food-id=food_olio_di_colza_alto_oleico_industriale_raw \
+  --name-it="Olio di colza industriale, alto oleico" \
+  --matrix-id=olio_di_colza_alto_oleico_industriale --matrix-description-it="Olio di colza industriale alto oleico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_colza_industriale_raw \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171042 --food-id=food_olio_di_colza_alto_oleico_industriale_raw \
+  --name-it="Olio di colza industriale, alto oleico" \
+  --matrix-id=olio_di_colza_alto_oleico_industriale --matrix-description-it="Olio di colza industriale alto oleico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_colza_industriale_raw \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
+### Oil, industrial, coconut (hydrogenated), used for whipped toppings and coffee whiteners — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_olio_di_cocco_idrogenato_industriale_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_olio_di_cocco_raw`: qui versione industriale idrogenata). FDC ID 172367 (SR Legacy, foodstruct.com, link in bibliografia a fdc.nal.usda.gov/food-details/172367).
+- **Nutrienti**: profilo lipidico coerente (grassi ~100g, saturi ~94g, come atteso per olio di cocco idrogenato); micronutrienti in tracce con piccole discordanze fra sezioni pagina, non bloccante.
+- **Analogia**: `food_olio_di_cocco_raw` (stesso olio, versione non idrogenata già in DB).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Arecaceae (Cocos nucifera).
+
+```
+npm run add-food -- --fdc-id=172367 --food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --name-it="Olio di cocco industriale idrogenato (per creme montate e schiarenti da caffè)" \
+  --matrix-id=olio_di_cocco_idrogenato_industriale --matrix-description-it="Olio di cocco industriale idrogenato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_raw \
+  --botanical-family=Arecaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172367 --food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --name-it="Olio di cocco industriale idrogenato (per creme montate e schiarenti da caffè)" \
+  --matrix-id=olio_di_cocco_idrogenato_industriale --matrix-description-it="Olio di cocco industriale idrogenato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_raw \
+  --botanical-family=Arecaceae --diet-category=plant_non_fruit --apply
+```
+
+### Oil, industrial, cottonseed, fully hydrogenated — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_olio_di_semi_di_cotone_idrogenato_raw` (nuovo, verificato con `grep`, zero occorrenze — primo olio di semi di cotone nel DB). FDC ID 171441 (SR Legacy, recipal.com, "NDB ID: 4702" esplicito — coincide con `ndb_number` della checklist USDA per questo FDC).
+- **Nutrienti**: profilo lipidico coerente (884 kcal/100g, 100g grassi, 0 proteine/carboidrati — atteso per grasso totalmente idrogenato).
+- **Analogia**: `food_farina_di_semi_di_cotone_lowfat` (stessa specie, *Gossypium*, già in DB).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Malvaceae.
+
+```
+npm run add-food -- --fdc-id=171441 --food-id=food_olio_di_semi_di_cotone_idrogenato_raw \
+  --name-it="Olio di semi di cotone industriale, completamente idrogenato" \
+  --matrix-id=olio_di_semi_di_cotone_idrogenato --matrix-description-it="Olio di semi di cotone completamente idrogenato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_semi_di_cotone_lowfat \
+  --botanical-family=Malvaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171441 --food-id=food_olio_di_semi_di_cotone_idrogenato_raw \
+  --name-it="Olio di semi di cotone industriale, completamente idrogenato" \
+  --matrix-id=olio_di_semi_di_cotone_idrogenato --matrix-description-it="Olio di semi di cotone completamente idrogenato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_semi_di_cotone_lowfat \
+  --botanical-family=Malvaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Rice, white, short-grain, enriched, cooked — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_riso_bianco_grano_corto_arricchito_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168882 (SR Legacy, tools.myfooddata.com, URL con "168882" esplicito nel path; nome pagina "Rice, white, short-grain, enriched, cooked" coerente, dati senza conflitti interni).
