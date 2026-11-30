@@ -16,6 +16,50 @@
 
 ## Pronti
 
+### Chicken, broilers or fryers, drumstick, meat and skin, raw — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_fuso_pelle_raw` (nuovo — controparte cruda di `food_pollo_fuso_pelle_arrosto` (FDC 173612, stesso lotto). Verificato con `grep`, zero occorrenze). FDC ID 172373 (SR Legacy per etichettatura; pagina `triagemethod.com/tools/human-nutrition-explorer/food/chicken-broilers-or-fryers-drumstick-meat-and-skin-raw.html`, nome esatto e dataType "SR (USDA Standard Reference Legacy)" su ogni riga, pannello 17/17 completo).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 161kcal, proteine 18,1g, grassi 9,2g, carboidrati 0,11g, fibra 0g, calcio 8,0mg, ferro 0,71mg, magnesio 18,0mg, zinco 1,9mg, rame 0,06mg, selenio 20,2µg, beta-carotene 0µg esplicito, altri carotenoidi (alfa-carotene, beta-criptoxantina) entrambi 0µg espliciti, vitamina C 0mg, folato (DFE) 3,0µg, vitamina B12 0,53µg, vitamina K1 2,5µg.
+- **Analogia usata**: `food_coscia_di_pollo_raw` (coscia di pollo cruda, Golden Set pipeline, già eseguita sul DB reale — stesso animale, carne scura con pelle cruda).
+- **Categoria dieta**: `meat_fish` (pollame).
+- **Matrice**: nuova `pollo_fuso_pelle_raw`.
+- **Attributi**: `is_heme_iron` presente, `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=raw`, `is_fortified_folate` omesso (false).
+
+```
+npm run add-food -- --fdc-id=172373 --food-id=food_pollo_fuso_pelle_raw \
+  --name-it="Pollo, fuso (drumstick), con pelle, crudo" \
+  --matrix-id=pollo_fuso_pelle_raw --matrix-description-it="Pollo, fuso, con pelle, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_coscia_di_pollo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172373 --food-id=food_pollo_fuso_pelle_raw \
+  --name-it="Pollo, fuso (drumstick), con pelle, crudo" \
+  --matrix-id=pollo_fuso_pelle_raw --matrix-description-it="Pollo, fuso, con pelle, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_coscia_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Cream, whipped, cream topping, pressurized — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_panna_montata_spray_pressurizzata` (nuovo — distinta da `food_panna_densa_raw` (panna fresca da montare, FDC 170859, già eseguita): qui prodotto già montato e zuccherato in bomboletta pressurizzata. Verificato con `grep`, zero occorrenze). FDC ID 170860 (SR Legacy per etichettatura; pagina `triagemethod.com/tools/human-nutrition-explorer/food/cream-whipped-cream-topping-pressurized.html`, nome esatto e dataType "SR (USDA Standard Reference Legacy)" su ogni riga, pannello 17/17 completo).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 257kcal, proteine 3,2g, grassi 22,2g, carboidrati 12,5g, fibra 0g, calcio 101mg, ferro 0,05mg, magnesio 11,0mg, zinco 0,37mg, rame 0,01mg, selenio 1,4µg, beta-carotene 43,0µg, altri carotenoidi (alfa-carotene, beta-criptoxantina) entrambi 0µg espliciti, vitamina C 0mg esplicito, folato (DFE) 3,0µg, vitamina B12 0,29µg, vitamina K1 1,9µg.
+- **Analogia usata**: `food_panna_densa_raw` (panna fresca da montare, Golden Set pipeline, già eseguita sul DB reale — stessa base lattiero-casearia, qui zuccherata e montata sotto pressione).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `panna_montata_spray_pressurizzata`.
+- **Attributi**: nessun attributo categorico aggiuntivo oltre ai default, `baseline-cooking-state=raw` (prodotto non cotto, solo montato/pressurizzato).
+
+```
+npm run add-food -- --fdc-id=170860 --food-id=food_panna_montata_spray_pressurizzata \
+  --name-it="Panna montata in bomboletta spray, pressurizzata" \
+  --matrix-id=panna_montata_spray_pressurizzata --matrix-description-it="Panna montata in bomboletta, pressurizzata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_panna_densa_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170860 --food-id=food_panna_montata_spray_pressurizzata \
+  --name-it="Panna montata in bomboletta spray, pressurizzata" \
+  --matrix-id=panna_montata_spray_pressurizzata --matrix-description-it="Panna montata in bomboletta, pressurizzata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_panna_densa_raw --diet-category=egg_dairy --apply
+```
+
 ### Cream, sour, reduced fat, cultured — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_panna_acida_light_raw` (nuovo — distinta da `food_panna_acida_raw` (panna acida normale, FDC 171257, già eseguita sul DB reale). Verificato con `grep`, zero occorrenze). FDC ID 171256 (**SR Legacy** per nome/etichettatura, pagina `triagemethod.com/tools/human-nutrition-explorer/food/cream-sour-reduced-fat-cultured.html`, nome esatto e dataType "SR (USDA Standard Reference Legacy)" su ogni riga, pannello 17/17 completo. **Nota di trasparenza — riapertura di un ⚠ precedente**: questo stesso FDC/alimento risulta valutato ⚠ in un lotto precedente non numerato esplicitamente (citato in `docs/PRD.md` come "panna acida reduced fat", scartato allora perché triagemethod.com "non dichiara un FDC ID univoco" e nessuna pagina getfoodfacts.com alternativa per la variante reduced-fat) — mai scritto come `FDC 171256` letterale, quindi non intercettato dallo script di copertura. Riaperto qui perché lotti successivi di questa stessa pipeline (dal 237° lotto in poi) hanno esplicitamente accettato la convenzione "triagemethod.com con nome esatto e pannello coerente, FDC non mostrato" come fonte sufficiente quando il pannello è completo e coerente — stesso standard già applicato al riso UNCLE BEN'S in questo stesso lotto).
