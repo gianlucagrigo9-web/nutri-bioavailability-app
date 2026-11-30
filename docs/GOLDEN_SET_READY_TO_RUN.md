@@ -16,6 +16,72 @@
 
 ## Pronti
 
+### Broccoli, frozen, spears, unprepared — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_broccoli_surgelato_spighe_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_broccoli_surgelato_tritato_con_sale`/`_senza_sale` (tritato, FDC diversi) e da `food_broccoli_raw` (fresco): qui spighe (spears) surgelate, non preparate). FDC ID 169970 (SR Legacy, getfoodfacts.com, "FDC 169970" esplicito).
+- **Nutrienti**: 17/17 (record completo, beta-carotene reale e non nullo).
+- **Analogia**: `food_broccoli_raw` (stesso ortaggio, fresco, già eseguito sul DB reale).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Brassicaceae.
+
+```
+npm run add-food -- --fdc-id=169970 --food-id=food_broccoli_surgelato_spighe_raw \
+  --name-it="Broccoli, surgelati, a spighe, non preparati" \
+  --matrix-id=broccoli_surgelato_spighe_raw --matrix-description-it="Broccoli surgelati a spighe, non preparati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_broccoli_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169970 --food-id=food_broccoli_surgelato_spighe_raw \
+  --name-it="Broccoli, surgelati, a spighe, non preparati" \
+  --matrix-id=broccoli_surgelato_spighe_raw --matrix-description-it="Broccoli surgelati a spighe, non preparati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_broccoli_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
+### Broccoli, frozen, spears, cooked, boiled, drained, without salt — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_broccoli_surgelato_spighe_bolliti` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 170380 (SR Legacy, NDB 11095 — coincide con `ndb_number` della checklist; tools.myfooddata.com, nome pagina esatto).
+- **Nutrienti**: 10/17 (mancano magnesio, zinco, rame, manganese, selenio, vitamina A, vitamina K — assenti dalla pagina consultata).
+- **Analogia**: `food_broccoli_surgelato_spighe_raw` (stesso alimento, crudo, voce sopra nello stesso turno).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Brassicaceae.
+
+```
+npm run add-food -- --fdc-id=170380 --food-id=food_broccoli_surgelato_spighe_bolliti \
+  --name-it="Broccoli, surgelati, a spighe, bolliti e scolati, senza sale" \
+  --matrix-id=broccoli_surgelato_spighe_bolliti --matrix-description-it="Broccoli surgelati a spighe, bolliti e scolati" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_broccoli_surgelato_spighe_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170380 --food-id=food_broccoli_surgelato_spighe_bolliti \
+  --name-it="Broccoli, surgelati, a spighe, bolliti e scolati, senza sale" \
+  --matrix-id=broccoli_surgelato_spighe_bolliti --matrix-description-it="Broccoli surgelati a spighe, bolliti e scolati" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_broccoli_surgelato_spighe_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
+### Beef, New Zealand, imported, striploin, separable lean and fat, raw — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_controfiletto_neozelandese_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_manzo_controfiletto_raw` FDC 746759 "top loin" (lombo, USA, solo "pronto" non eseguito) e da `food_bistecca_di_manzo_raw` FDC 174055 "top sirloin" (già eseguito): qui striploin neozelandese importato, lean+fat). FDC ID 173107 (SR Legacy, getfoodfacts.com, "FDC 173107" esplicito).
+- **Nutrienti**: 16/17 (manca solo vitamina K).
+- **Analogia**: `food_bistecca_di_manzo_raw` (manzo, taglio del lombo/sirloin, stesso trim "lean" di riferimento, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=173107 --food-id=food_manzo_controfiletto_neozelandese_raw \
+  --name-it="Manzo, controfiletto (striploin), Nuova Zelanda, importato, magro e grasso, crudo" \
+  --matrix-id=manzo_controfiletto_neozelandese_raw --matrix-description-it="Manzo controfiletto neozelandese, magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173107 --food-id=food_manzo_controfiletto_neozelandese_raw \
+  --name-it="Manzo, controfiletto (striploin), Nuova Zelanda, importato, magro e grasso, crudo" \
+  --matrix-id=manzo_controfiletto_neozelandese_raw --matrix-description-it="Manzo controfiletto neozelandese, magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
 ### Pork, cured, ham, center slice, separable lean and fat, unheated — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_prosciutto_fetta_centrale_non_riscaldato` (nuovo, verificato con `grep`, zero occorrenze — taglio "center slice" (fetta centrale, disossata) distinto dai tagli girello/stinco/fetta "water added" già coperti). FDC ID 168283 (SR Legacy, getfoodfacts.com, "FDC 168283" esplicito).
