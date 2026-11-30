@@ -16,6 +16,72 @@
 
 ## Pronti
 
+### Rice, brown, parboiled, cooked, UNCLE BEN'S — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_integrale_parboiled_unclebens_cotto` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_integrale_cotto` (grano lungo, già eseguito) e da `food_riso_integrale_grano_medio_cotto` (247° lotto, ancora solo "Pronta"): qui è la varietà parboiled di marca). FDC ID 173263 (**SR Legacy**, pagina `triagemethod.com/tools/human-nutrition-explorer/food/rice-brown-parboiled-cooked-uncle-bens.html`, nome esatto incl. marca e dataType "USDA Standard Reference Legacy" espliciti. **Nota di trasparenza**: FDC ID non mostrato esplicitamente in pagina, accettato per la stessa convenzione già usata altrove in questa pipeline per pagine triagemethod.com con nome esatto e pannello coerente).
+- **Nutrienti**: **13/17** (mancano beta-carotene e altri carotenoidi, vitamina C, vitamina B12 — nessuna riga in pagina, non assunti zero). Per 100g: energia 147kcal, proteine 3,1g, grassi 0,85g, carboidrati 31,3g, fibra 1,7g, calcio 3,0mg, ferro 0,53mg, magnesio 39,0mg, zinco 0,77mg, rame 0,13mg, selenio 9,4µg, folato 4,0µg (etichettato "Folate"/"Folate (food)", non DFE esplicito — nessuna firma di arricchimento, acido folico non riportato separatamente), vitamina K1 0,40µg.
+- **Analogia usata**: `food_riso_integrale_cotto` (riso integrale a grano lungo cotto, Golden Set pipeline, già eseguito sul DB reale — stessa specie *Oryza sativa*, metodo di cottura/varietà diversi).
+- **Categoria dieta**: `plant_non_fruit` (cereale).
+- **Matrice**: nuova `riso_integrale_parboiled_unclebens_cotto`.
+- **Attributi**: `botanical_family=Poaceae`, `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL — nessun carotenoide riportato), `zinc_bioaccessibility_bucket` default `none`, `baseline_cooking_state=boiled` (parboiled+cotto, stessa convenzione cottura in acqua), `is_fortified_folate` omesso (false, nessuna firma di arricchimento).
+
+```
+npm run add-food -- --fdc-id=173263 --food-id=food_riso_integrale_parboiled_unclebens_cotto \
+  --name-it="Riso integrale parboiled, cotto (UNCLE BEN'S)" \
+  --matrix-id=riso_integrale_parboiled_unclebens_cotto --matrix-description-it="Riso integrale parboiled, cotto" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_riso_integrale_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173263 --food-id=food_riso_integrale_parboiled_unclebens_cotto \
+  --name-it="Riso integrale parboiled, cotto (UNCLE BEN'S)" \
+  --matrix-id=riso_integrale_parboiled_unclebens_cotto --matrix-description-it="Riso integrale parboiled, cotto" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_riso_integrale_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Beans, pinto, mature seeds, cooked, boiled, without salt — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_pinto_bolliti_senza_sale` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_fagioli_pinto_in_scatola` (247° lotto, prodotto in scatola, ancora solo "Pronta"): qui fagioli secchi bolliti in casa). FDC ID 175200 (SR Legacy presunto per continuità con la serie fagioli pinto di questa checklist; pagina `recipal.com/ingredients/4649-...` nome esatto "Beans, pinto, mature seeds, cooked, boiled, without salt", **NDB ID 16043** citato in pagina come fonte USDA — stessa convenzione di verifica incrociata NDB già accettata altrove in questa pipeline quando l'FDC numerico non compare esplicitamente in pagina).
+- **Nutrienti**: **15/17** (mancano beta-carotene e altri carotenoidi — pagina non riporta scomposizione vitamina A). Per 100g (valori diretti della pagina per calorie/proteine/grassi/carboidrati, gli altri derivati dalla porzione 1 cup=171g dichiarata, arrotondamento atteso): energia 143,0kcal, proteine 9,01g, grassi 0,65g, carboidrati 26,22g, fibra 8,8g, calcio 46,8mg, ferro 2,1mg, magnesio 49,7mg, zinco 1,0mg, rame 0,23mg, selenio 6,4µg, vitamina C 0,6mg, folato (DFE) 172µg, vitamina B12 0µg esplicito, vitamina K 3,5µg.
+- **Analogia usata**: `food_fagioli_cannellini_bolliti` (fagioli bianchi bolliti senza sale, Golden Set pipeline, già eseguito sul DB reale — stesso genere *Phaseolus*, legume bollito senza sale).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Matrice**: nuova `fagioli_pinto_bolliti_senza_sale`.
+- **Attributi**: `botanical_family=Fabaceae`, `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `baseline_cooking_state=boiled`, `is_fortified_folate` omesso (false).
+
+```
+npm run add-food -- --fdc-id=175200 --food-id=food_fagioli_pinto_bolliti_senza_sale \
+  --name-it="Fagioli pinto, semi maturi, bolliti, senza sale" \
+  --matrix-id=fagioli_pinto_bolliti_senza_sale --matrix-description-it="Fagioli pinto, bolliti, senza sale" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagioli_cannellini_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175200 --food-id=food_fagioli_pinto_bolliti_senza_sale \
+  --name-it="Fagioli pinto, semi maturi, bolliti, senza sale" \
+  --matrix-id=fagioli_pinto_bolliti_senza_sale --matrix-description-it="Fagioli pinto, bolliti, senza sale" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagioli_cannellini_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_fuso_pelle_arrosto` (nuovo — primo "drumstick"/fuso di pollo in pipeline, distinto da `food_pollo_coscia_pelle_arrosto` (coscia/thigh, 243° lotto). Verificato con `grep`, zero occorrenze). FDC ID 173612 (SR Legacy; pagina `recipal.com/ingredients/888-...` nome esatto "Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted", **NDB ID 5069** citato come fonte USDA).
+- **Nutrienti**: **15/17** (mancano beta-carotene e altri carotenoidi — pagina non riporta scomposizione vitamina A). Per 100g (calorie/grassi/proteine/carboidrati diretti dalla pagina, altri derivati dalla porzione 1 cup=140g dichiarata): energia 191,0kcal, proteine 23,35g, grassi 10,15g, carboidrati 0g, fibra 0g, calcio 14,3mg, ferro 1,14mg, magnesio 21,4mg, zinco 2,36mg, rame 0,07mg, selenio 27,1µg, vitamina C 0mg, folato (DFE) 3,6µg, vitamina B12 0,36µg, vitamina K 2,9µg.
+- **Analogia usata**: `food_coscia_di_pollo_cotta` (coscia di pollo cotta, Golden Set pipeline, già eseguita sul DB reale — stesso animale, carne scura con pelle cotta).
+- **Categoria dieta**: `meat_fish` (pollame).
+- **Matrice**: nuova `pollo_fuso_pelle_arrosto`.
+- **Attributi**: `is_heme_iron` presente, `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=roasted`, `is_fortified_folate` omesso (false).
+
+```
+npm run add-food -- --fdc-id=173612 --food-id=food_pollo_fuso_pelle_arrosto \
+  --name-it="Pollo, fuso (drumstick), con pelle, cotto, arrosto" \
+  --matrix-id=pollo_fuso_pelle_arrosto --matrix-description-it="Pollo, fuso, con pelle, arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173612 --food-id=food_pollo_fuso_pelle_arrosto \
+  --name-it="Pollo, fuso (drumstick), con pelle, cotto, arrosto" \
+  --matrix-id=pollo_fuso_pelle_arrosto --matrix-description-it="Pollo, fuso, con pelle, arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Beef, New Zealand, imported, knuckle, cooked, fast fried — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_knuckle_nz_cotto` (nuovo — primo taglio "knuckle" di manzo neozelandese in pipeline, distinto dal "knuckle"/tip round USA già discusso nei lotti 60-61 come fraction scartata; qui è un taglio NZ pieno. Verificato con `grep`, zero occorrenze). FDC ID 173085 (**SR Legacy**, pagina `getfoodfacts.com/food/beef-new-zealand-imported-knuckle-cooked-fast-fried-173085` dedicata, FDC ID e dataType "SR Legacy" espliciti in pagina, release 2026-04-30).
