@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Steelhead trout, dried, flesh (Shoshone Bannock) — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_trota_steelhead_essiccata_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168059 (SR Legacy, NDB 35180 confermato su recipal.com, "NBD ID: 35180" esplicito).
+- **Nutrienti**: 16/17 (manca folato DFE, assente dalla pagina). Sodio molto alto (2850mg/100g), plausibile per pesce tradizionalmente essiccato/conservato (American Indian/Alaska Native foods), non un errore di fonte.
+- **Analogia**: `food_branzino_raw` (pesce generico crudo — già eseguita, verificata in `lotti_alimenti/lotto_02_applica.txt`).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=168059 --food-id=food_trota_steelhead_essiccata_raw \
+  --name-it="Trota steelhead, essiccata, polpa (tradizione Shoshone Bannock)" \
+  --matrix-id=trota_steelhead_essiccata --matrix-description-it="Trota steelhead essiccata" \
+  --baseline-cooking-state=dried --analogy-food-id=food_branzino_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168059 --food-id=food_trota_steelhead_essiccata_raw \
+  --name-it="Trota steelhead, essiccata, polpa (tradizione Shoshone Bannock)" \
+  --matrix-id=trota_steelhead_essiccata --matrix-description-it="Trota steelhead essiccata" \
+  --baseline-cooking-state=dried --analogy-food-id=food_branzino_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Chicken, broilers or fryers, leg, meat and skin, raw — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_coscia_intera_pollo_pelle_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_coscia_di_pollo_con_pelle_raw` FDC 172385 "thigh" (solo la coscia superiore) e da `food_coscia_di_pollo_raw` FDC 173627 "leg, meat only" (senza pelle): qui "leg" = coscia intera con pelle, taglio anatomico diverso dalla sola thigh). FDC ID 172378 (SR Legacy, NDB 5075 confermato su recipal.com, "NBD ID: 5075" esplicito).
