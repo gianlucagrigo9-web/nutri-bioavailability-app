@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Cheese, provolone, reduced fat — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_provolone_light_raw` (nuovo, verificato con `grep`, zero occorrenze; primo provolone in pipeline). FDC ID 172215 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 274kcal, proteine 24,7g, grassi 17,6g, carboidrati 3,50g, fibra 0g, calcio 756mg, ferro 0,52mg, magnesio 28,0mg, zinco 3,23mg, rame 0,026mg, selenio 14,5µg, folato 10,0µg (DFE), vitamina B12 1,46µg, vitamina C 0mg, vitamina K 1,50µg, beta-carotene 45,0µg, altri carotenoidi 0µg (alfa-carotene, beta-criptoxantina, licopene, luteina/zeaxantina tutti 0).
+- **Analogia usata**: `food_formaggio_cheddar_raw` (formaggio vaccino stagionato, confermato eseguito in `lotti_alimenti/esito_lotto_11_applica.txt`).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `formaggio_provolone_light`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172215 --food-id=food_formaggio_provolone_light_raw \
+  --name-it="Formaggio provolone, a ridotto contenuto di grassi" \
+  --matrix-id=formaggio_provolone_light --matrix-description-it="Formaggio provolone a ridotto contenuto di grassi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172215 --food-id=food_formaggio_provolone_light_raw \
+  --name-it="Formaggio provolone, a ridotto contenuto di grassi" \
+  --matrix-id=formaggio_provolone_light --matrix-description-it="Formaggio provolone a ridotto contenuto di grassi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+```
+
 ### Beans, snap, green, frozen, cooked, boiled, drained without salt — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_fagiolini_surgelati_bolliti_senza_sale` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagiolini_surgelati_microonde` appena pronto — stesso surgelato, metodo di cottura diverso (bollitura vs microonde); gemella con sale FDC 169325 in coda ⚠). FDC ID 169963 (**SR Legacy**, NDB 11061 confermato esplicitamente su recipal.com come "NBD ID: 11061" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi).
