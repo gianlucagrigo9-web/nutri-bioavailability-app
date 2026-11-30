@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Cream substitute, liquid, with hydrogenated vegetable oil and soy protein — preparato 2026-11-30 dal task (246° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_crema_sostitutiva_liquida_oli_vegetali_soia` (nuovo, verificato con `grep`, zero occorrenze; distinto dalla versione in polvere `food_crema_sostitutiva_polvere_aromatizzata` FDC 172214 e dalla versione liquida aromatizzata FDC 173453, entrambe classificate `egg_dairy` perché a base di **sodio caseinato** (derivato del latte) — questa invece è esplicitamente "con olio vegetale idrogenato e PROTEINA DI SOIA", nessun derivato animale nel nome USDA). FDC ID 171261 (**SR Legacy**, pagina `getfoodfacts.com/food/cream-substitute-liquid-with-hydrogenated-vegetable-oil-and-soy-protein-171261` dedicata, "FDC 171261" citato esplicitamente in pagina (non solo URL), nome esatto, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 136kcal, proteine 1,00g, grassi 9,97g, carboidrati 11,4g, fibra 0g, calcio 9,00mg, ferro 0,030mg, magnesio 0mg, zinco 0,020mg, rame 0mg, selenio 1,10µg, folato 0µg (DFE), vitamina B12 0µg, vitamina C 0mg, vitamina K (fillochinone) 2,50µg, beta-carotene 9,00µg, altri carotenoidi (alfa-carotene/beta-criptoxantina/licopene/luteina+zeaxantina) tutti 0µg.
+- **Analogia usata**: `food_olio_di_girasole_raw` (prodotto a base di olio vegetale, vegano, confermato eseguito sul DB reale nel 2° lotto — non uso le analogie "crema sostitutiva" già citate per le versioni con caseinato perché qui l'ingrediente dichiarato è diverso, proteina di soia non caseinato).
+- **Categoria dieta**: `plant_non_fruit` (**nota di trasparenza, scostamento dal precedente**: le due versioni "crema sostitutiva" già pronte in questo file sono state classificate `egg_dairy` sulla base del sodio caseinato tipico di questi creamer; questa variante FDC 171261 dichiara esplicitamente nel nome USDA "con olio vegetale idrogenato e proteina di soia", senza menzione di caseinato o altro derivato del latte — composizione vegetale esplicita, non un'ipotesi: classificata vegana `plant_non_fruit`, diversa dalle sorelle per questo motivo specifico, non per errore).
+- **Matrice**: nuova `crema_sostitutiva_liquida_oli_vegetali_soia`.
+- **Attributi**: nessun attributo categorico aggiuntivo.
+
+```
+npm run add-food -- --fdc-id=171261 --food-id=food_crema_sostitutiva_liquida_oli_vegetali_soia \
+  --name-it="Sostituto della panna, liquido, con olio vegetale idrogenato e proteina di soia" \
+  --matrix-id=crema_sostitutiva_liquida_oli_vegetali_soia --matrix-description-it="Sostituto della panna liquido, olio vegetale idrogenato e proteina di soia" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_girasole_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171261 --food-id=food_crema_sostitutiva_liquida_oli_vegetali_soia \
+  --name-it="Sostituto della panna, liquido, con olio vegetale idrogenato e proteina di soia" \
+  --matrix-id=crema_sostitutiva_liquida_oli_vegetali_soia --matrix-description-it="Sostituto della panna liquido, olio vegetale idrogenato e proteina di soia" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_girasole_raw --diet-category=plant_non_fruit --apply
+```
+
 ### Pork, cured, ham with natural juices, shank, bone-in, separable lean and fat, heated, roasted — preparato 2026-11-30 dal task (246° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_prosciutto_stinco_succhi_naturali_cotto` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_prosciutto_stinco_cotto` FDC 167917, categoria USDA "ham -- water added" non "with natural juices", e da `food_prosciutto_stinco_prodotto_acqua_cotto` FDC 168351, categoria "ham and water product" — tre categorie USDA diverse per lo stesso taglio "stinco"). FDC ID 169171 (**SR Legacy**, pagina `getfoodfacts.com/food/pork-cured-ham-with-natural-juices-shank-bone-in-separable-lean-and-fat-heated-r-169171` dedicata, "FDC 169171" e "FoodData Central 169171, SR Legacy" citati esplicitamente in pagina (non solo URL), nome pagina corrisponde esattamente incluse le qualifiche "with natural juices"/"separable lean and fat", **17/17 nutrienti**).
