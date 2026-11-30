@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Beans, snap, green, frozen, all styles, microwaved — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagiolini_surgelati_microonde` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagiolini_raw`/`food_fagiolini_cotti` già eseguiti e dalle varianti bollite con/senza sale dello stesso congelato, FDC 169963/169325, in coda ⚠). FDC ID 169964 (**SR Legacy**, NDB 11062 confermato esplicitamente su recipal.com come "NBD ID: 11062" — stesso numero del checklist USDA —, **14/17 nutrienti**: mancano vitamina B12, beta-carotene e altri carotenoidi).
+- **Nutrienti**: **14/17**. Per 100g (macro dalla meta-descrizione diretta per 100g della fonte; micro convertiti dall'etichetta per porzione 1 tazza=111g, stesso rapporto, nessun valore stimato): energia 33,0kcal, proteine 1,98g, grassi 0,41g, carboidrati 6,98g, fibra 3,60g, calcio 63,1mg, ferro 0,81mg, magnesio 27,0mg, zinco 0,27mg, rame 0,09mg, selenio 0,90µg, folato 13,5µg (DFE), vitamina C 10,8mg, vitamina K 57,7µg.
+- **Analogia usata**: `food_fagiolini_raw` (stessa matrice, confermata eseguita in `lotti_alimenti/esito_lotto_01_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit` (verdura, stessa logica delle altre matrici di fagiolini già eseguite).
+- **Matrice**: nuova `fagiolini_surgelati_microonde`.
+- **Attributi**: `baseline-cooking-state=microwaved`, `botanical-family=Fabaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=169964 --food-id=food_fagiolini_surgelati_microonde \
+  --name-it="Fagiolini surgelati, cotti al microonde" \
+  --matrix-id=fagiolini_surgelati_microonde --matrix-description-it="Fagiolini surgelati, cotti al microonde" --baseline-cooking-state=microwaved \
+  --analogy-food-id=food_fagiolini_raw --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169964 --food-id=food_fagiolini_surgelati_microonde \
+  --name-it="Fagiolini surgelati, cotti al microonde" \
+  --matrix-id=fagiolini_surgelati_microonde --matrix-description-it="Fagiolini surgelati, cotti al microonde" --baseline-cooking-state=microwaved \
+  --analogy-food-id=food_fagiolini_raw --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Seeds, sesame seed kernels, toasted, with salt added (decorticated) — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_semi_sesamo_decorticati_tostati_salati` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_semi_di_sesamo_tostati` già eseguito — qui decorticato e con sale, rappresentante scelto del cluster salato/non salato, gemella senza sale FDC 170152 in coda ⚠). FDC ID 169416 (**SR Legacy**, NDB 12529 confermato esplicitamente su recipal.com come "NBD ID: 12529" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi).
