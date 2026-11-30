@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Egg, whole, cooked, hard-boiled — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_uovo_sodo_cotto` (nuovo, verificato con `grep`, zero occorrenze — primo "uovo intero" in pipeline, distinto da `food_albume_uovo_raw`/`food_tuorlo_uovo_raw` già eseguiti, che sono le componenti separate crude). FDC ID 173424 (SR Legacy, NDB 1129 confermato su recipal.com, "NBD ID: 1129" esplicito).
+- **Nutrienti**: 17/17 (macro per 100g diretti dalla meta description, micro convertiti dalla porzione 1 cup/136g).
+- **Analogia**: `food_albume_uovo_raw` (stessa categoria base uovo — già eseguita, verificata in `lotti_alimenti/lotto_14_applica.txt`; nessun uovo INTERO ancora eseguito, analogia cross-componente solo per attributi categorici banali: niente ferro eme, niente famiglia botanica).
+- **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=173424 --food-id=food_uovo_sodo_cotto \
+  --name-it="Uovo intero, cotto, sodo" \
+  --matrix-id=uovo_sodo --matrix-description-it="Uovo sodo" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173424 --food-id=food_uovo_sodo_cotto \
+  --name-it="Uovo intero, cotto, sodo" \
+  --matrix-id=uovo_sodo --matrix-description-it="Uovo sodo" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Steelhead trout, dried, flesh (Shoshone Bannock) — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_trota_steelhead_essiccata_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168059 (SR Legacy, NDB 35180 confermato su recipal.com, "NBD ID: 35180" esplicito).
