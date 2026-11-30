@@ -16,6 +16,186 @@
 
 ## Pronti
 
+### Rice, white, long-grain, regular, raw, enriched — preparato 2026-11-30 dal task (250° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_arricchito_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_bianco_raw`, FDC 169756 "raw, UNENRICHED", già eseguito). FDC ID 168877 (SR Legacy, getfoodfacts.com, "FDC 168877" esplicito).
+- **Nutrienti**: 17/17.
+- **Analogia**: `food_riso_bianco_raw` (stesso cereale, stesso stato crudo, differisce solo per arricchimento — già eseguita).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=168877 --food-id=food_riso_bianco_arricchito_raw \
+  --name-it="Riso bianco, chicco lungo, comune, arricchito, crudo" \
+  --matrix-id=riso_bianco_arricchito --matrix-description-it="Riso bianco arricchito, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168877 --food-id=food_riso_bianco_arricchito_raw \
+  --name-it="Riso bianco, chicco lungo, comune, arricchito, crudo" \
+  --matrix-id=riso_bianco_arricchito --matrix-description-it="Riso bianco arricchito, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Rice, white, long-grain, regular, enriched, cooked — preparato 2026-11-30 dal task (250° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_arricchito_cotto` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_bianco_cotto`, FDC 168935 "bollito con sale", già eseguito). FDC ID 168878 (SR Legacy, getfoodfacts.com, "FDC 168878" esplicito).
+- **Nutrienti**: 17/17.
+- **Analogia**: `food_riso_bianco_raw` (stesso cereale, già eseguita).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Poaceae.
+- **Variante accodata** (stesso prodotto, con sale): ⚠ FDC 169753 "cooked, enriched, with salt" — vedi coda del lotto.
+
+```
+npm run add-food -- --fdc-id=168878 --food-id=food_riso_bianco_arricchito_cotto \
+  --name-it="Riso bianco, chicco lungo, comune, arricchito, cotto" \
+  --matrix-id=riso_bianco_arricchito_cotto --matrix-description-it="Riso bianco arricchito, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168878 --food-id=food_riso_bianco_arricchito_cotto \
+  --name-it="Riso bianco, chicco lungo, comune, arricchito, cotto" \
+  --matrix-id=riso_bianco_arricchito_cotto --matrix-description-it="Riso bianco arricchito, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Beef, New Zealand, imported, ribs prepared, raw — preparato 2026-11-30 dal task (250° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_nz_costole_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174731 (SR Legacy, getfoodfacts.com, "FDC 174731" esplicito).
+- **Nutrienti**: 15/17 (mancano folato DFE e vitamina K1, non riportati in pagina).
+- **Analogia**: `food_bistecca_di_manzo_raw` (manzo, taglio magro, già eseguita — nessuna analogia bovina NZ più specifica disponibile).
+- **Categoria dieta**: `meat_fish`. `is_heme_iron` presente.
+
+```
+npm run add-food -- --fdc-id=174731 --food-id=food_manzo_nz_costole_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, costole preparate, crudo" \
+  --matrix-id=manzo_nz_costole --matrix-description-it="Manzo, Nuova Zelanda, costole, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174731 --food-id=food_manzo_nz_costole_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, costole preparate, crudo" \
+  --matrix-id=manzo_nz_costole --matrix-description-it="Manzo, Nuova Zelanda, costole, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beef, New Zealand, imported, rump centre, separable lean and fat, raw — preparato 2026-11-30 dal task (250° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_nz_rump_centre_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174750 (SR Legacy, getfoodfacts.com, "FDC 174750" esplicito).
+- **Nutrienti**: 15/17 (mancano folato DFE e vitamina K1, non riportati).
+- **Analogia**: `food_bistecca_di_manzo_raw` (già eseguita).
+- **Categoria dieta**: `meat_fish`. `is_heme_iron` presente.
+- **Variante accodata** (taglio identico, solo magro separabile): ⚠ FDC 174732 "separable lean only, cooked, fast fried" — vedi coda del lotto.
+
+```
+npm run add-food -- --fdc-id=174750 --food-id=food_manzo_nz_rump_centre_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, rump centre, magro e grasso separabile, crudo" \
+  --matrix-id=manzo_nz_rump_centre --matrix-description-it="Manzo, Nuova Zelanda, rump centre, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174750 --food-id=food_manzo_nz_rump_centre_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, rump centre, magro e grasso separabile, crudo" \
+  --matrix-id=manzo_nz_rump_centre --matrix-description-it="Manzo, Nuova Zelanda, rump centre, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pork, cured, ham with natural juices, whole, boneless, separable lean and fat, heated, roasted — preparato 2026-11-30 dal task (250° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_cotto_naturale` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168355 (SR Legacy, getfoodfacts.com, "FDC 168355" esplicito).
+- **Nutrienti**: 17/17.
+- **Analogia**: `food_lonza_di_maiale_cotta` (carne di maiale cotta, magro+grasso, già eseguita).
+- **Categoria dieta**: `meat_fish`. `is_heme_iron` presente.
+- **Varianti accodate** (stesso prodotto "ham with natural juices", trim/stato diversi — non moltiplicate): ⚠ FDC 169159 "lean and fat, unheated", ⚠ FDC 168334 "lean only, heated, roasted", ⚠ FDC 168335 "lean only, unheated" — vedi coda del lotto.
+
+```
+npm run add-food -- --fdc-id=168355 --food-id=food_prosciutto_cotto_naturale \
+  --name-it="Prosciutto di maiale, con succhi naturali, intero, disossato, magro e grasso, scaldato, arrosto" \
+  --matrix-id=prosciutto_cotto_naturale --matrix-description-it="Prosciutto di maiale con succhi naturali, scaldato" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168355 --food-id=food_prosciutto_cotto_naturale \
+  --name-it="Prosciutto di maiale, con succhi naturali, intero, disossato, magro e grasso, scaldato, arrosto" \
+  --matrix-id=prosciutto_cotto_naturale --matrix-description-it="Prosciutto di maiale con succhi naturali, scaldato" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Egg substitute, liquid or frozen, fat free — preparato 2026-11-30 dal task (250° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_sostituto_uovo_liquido` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173462 (SR Legacy, getfoodfacts.com, "FDC 173462" esplicito).
+- **Nutrienti**: 17/17.
+- **Analogia**: `food_albume_uovo_raw` (il sostituto d'uovo liquido è prevalentemente albume + coloranti/addensanti, più vicino all'albume che all'uovo intero — già eseguita).
+- **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=173462 --food-id=food_sostituto_uovo_liquido \
+  --name-it="Sostituto d'uovo, liquido o surgelato, senza grassi" \
+  --matrix-id=sostituto_uovo_liquido --matrix-description-it="Sostituto d'uovo, liquido senza grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173462 --food-id=food_sostituto_uovo_liquido \
+  --name-it="Sostituto d'uovo, liquido o surgelato, senza grassi" \
+  --matrix-id=sostituto_uovo_liquido --matrix-description-it="Sostituto d'uovo, liquido senza grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Oil, corn, peanut, and olive — preparato 2026-11-30 dal task (250° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_olio_mais_arachide_oliva_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 167737 (SR Legacy, getfoodfacts.com, "FDC 167737" esplicito).
+- **Nutrienti**: 17/17 (tutti i micronutrienti a 0 esplicito tranne ferro, zinco e vitamina K1, coerente con un olio vegetale puro).
+- **Analogia**: `food_olio_di_mais_raw` (componente principale della miscela, già eseguita). Nessuna famiglia botanica unica dichiarata (miscela di tre specie — mais, arachide, oliva).
+- **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=167737 --food-id=food_olio_mais_arachide_oliva_raw \
+  --name-it="Olio, miscela di mais, arachide e oliva" \
+  --matrix-id=olio_mais_arachide_oliva --matrix-description-it="Olio, miscela di mais, arachide e oliva" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167737 --food-id=food_olio_mais_arachide_oliva_raw \
+  --name-it="Olio, miscela di mais, arachide e oliva" \
+  --matrix-id=olio_mais_arachide_oliva --matrix-description-it="Olio, miscela di mais, arachide e oliva" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, heavy syrup, solids and liquids — preparato 2026-11-30 dal task (250° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_macedonia_sciroppo_pesante` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173028 (SR Legacy, getfoodfacts.com, "FDC 173028" esplicito).
+- **Nutrienti**: 17/17.
+- **Analogia**: `food_succo_di_mela_raw` (frutta trasformata/sciroppata, nessuna analogia di frutta in scatola più specifica disponibile — già eseguita).
+- **Categoria dieta**: `plant_non_fruit` (frutta IN SCATOLA/sciroppata, non frutta fresca per la definizione restrittiva PRD §4.9). `carotenoid_matrix_state=cooked_or_disrupted` (inscatolamento termico disgrega la matrice).
+- **Varianti accodate** (stesso prodotto composito, solo mezzo di governo diverso — non moltiplicate): ⚠ FDC 174668 "juice pack", ⚠ FDC 173027 "light syrup", ⚠ FDC 174667 "water pack" — vedi coda del lotto.
+
+```
+npm run add-food -- --fdc-id=173028 --food-id=food_macedonia_sciroppo_pesante \
+  --name-it="Macedonia di frutta (pesca, ananas, pera, uva, ciliegia), in scatola, sciroppo denso" \
+  --matrix-id=macedonia_sciroppo_pesante --matrix-description-it="Macedonia di frutta in scatola, sciroppo denso" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173028 --food-id=food_macedonia_sciroppo_pesante \
+  --name-it="Macedonia di frutta (pesca, ananas, pera, uva, ciliegia), in scatola, sciroppo denso" \
+  --matrix-id=macedonia_sciroppo_pesante --matrix-description-it="Macedonia di frutta in scatola, sciroppo denso" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Seal, bearded (Oogruk), meat, partially dried (Alaska Native) — preparato 2026-11-30 dal task (249° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_foca_barbuta_semisecca` (nuovo — distinto da `food_foca_barbuta_raw` (FDC 168053, "low quadrant, raw", solo "pronto" dal 153° lotto, non eseguito) e da `food_foca_barbuta_secca_olio` (FDC 168051, "dried, in oil", solo "pronto" dal 184° lotto, non eseguito): qui FDC diverso, preparazione "parzialmente essiccata" senza olio. Verificato con `grep`, zero occorrenze). FDC ID 167650 (SR Legacy, pagina `getfoodfacts.com` dedicata, "FDC 167650" e "SR Legacy" citati esplicitamente nel testo).
