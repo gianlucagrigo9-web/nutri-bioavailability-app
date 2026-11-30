@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Beef, New Zealand, imported, flank, separable lean and fat, raw — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_flank_nz_crudo` (nuovo, verificato con `grep`, zero occorrenze; primo "flank" in pipeline, distinto da eye round/brisket già pronti). FDC ID 174746 (**SR Legacy**, NDB 23459 confermato dal checklist USDA, nome esatto su triagemethod.com (dati "USDA FoodData Central (CC0)", riga "SR (USDA Standard Reference Legacy)"), **15/17 nutrienti**: mancano folato e vitamina K).
+- **Nutrienti**: **15/17**. Per 100g: energia 161kcal, proteine 20,1g, grassi 8,9g, carboidrati 0g, fibra 0g, calcio 4,0mg, ferro 1,5mg, magnesio 19,0mg, zinco 4,2mg, rame 0,04mg, selenio 3,4µg, vitamina B12 1,5µg, vitamina C 0mg, beta-carotene 0µg, altri carotenoidi 0µg (alfa-carotene, beta-criptoxantina, licopene, luteina/zeaxantina tutti 0).
+- **Analogia usata**: `food_bistecca_di_manzo_raw` (bovino crudo, confermato eseguito).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `manzo_flank_nz_crudo`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174746 --food-id=food_manzo_flank_nz_crudo \
+  --name-it="Manzo, Nuova Zelanda, flank, magro e grasso, crudo" \
+  --matrix-id=manzo_flank_nz_crudo --matrix-description-it="Manzo NZ flank, lean and fat" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174746 --food-id=food_manzo_flank_nz_crudo \
+  --name-it="Manzo, Nuova Zelanda, flank, magro e grasso, crudo" \
+  --matrix-id=manzo_flank_nz_crudo --matrix-description-it="Manzo NZ flank, lean and fat" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Oil, bearded seal (Oogruk) (Alaska Native) — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_olio_foca_barbata` (nuovo, verificato con `grep`, zero occorrenze; primo grasso/olio di mammifero marino in pipeline, distinto dagli oli vegetali già fatti). FDC ID 167611 (**SR Legacy**, USDA# 35057 su recipetips.com, stesso NDB del checklist USDA, nome esatto, **14/17 nutrienti**: mancano fibra, beta-carotene, altri carotenoidi — valori per lo più a 0 coerenti con un grasso puro).
