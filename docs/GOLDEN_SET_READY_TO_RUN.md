@@ -16,6 +16,30 @@
 
 ## Pronti
 
+### Seeds, pumpkin and squash seeds, whole, roasted, without salt — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_semi_di_zucca_interi_tostati` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_semi_di_zucca_tostati` già eseguito sul DB reale, che è FDC 170557 "seed **kernels**" sgusciati — questo record è invece il seme **intero** con guscio, FDC diverso, composizione diversa). FDC ID 170188 (**SR Legacy**, NDB 12163 corrispondente nella checklist, nome esatto, pagina recipal.com, **13/17 nutrienti**: mancano selenio, vitamina K, beta-carotene, acido folico).
+- **Nutrienti**: **13/17**. Per 100g (convertiti da porzione 1 cup/64g): energia ~445kcal, proteine ~18,8g, grassi ~18,8g, carboidrati ~53,1g, fibra ~18,8g, calcio ~62,5mg, ferro ~3,3mg, magnesio ~266mg, zinco ~10,3mg, rame ~0,63mg, folato ~7,8µg (DFE), vitamina B12 0µg, vitamina C 0mg.
+- **Analogia usata**: `food_semi_di_zucca_tostati` (stesso seme, stessa famiglia botanica, variante kernel già nel DB reale).
+- **Categoria dieta**: `plant_non_fruit` (semi).
+- **Matrice**: nuova `semi_di_zucca_interi_tostati`.
+- **Attributi**: `botanical-family=Cucurbitaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (per analogia con il kernel tostato), `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=170188 --food-id=food_semi_di_zucca_interi_tostati \
+  --name-it="Semi di zucca, interi, tostati, senza sale" \
+  --matrix-id=semi_di_zucca_interi_tostati --matrix-description-it="Semi di zucca interi, tostati" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_semi_di_zucca_tostati --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170188 --food-id=food_semi_di_zucca_interi_tostati \
+  --name-it="Semi di zucca, interi, tostati, senza sale" \
+  --matrix-id=semi_di_zucca_interi_tostati --matrix-description-it="Semi di zucca interi, tostati" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_semi_di_zucca_tostati --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Beans, kidney, california red, mature seeds, cooked, boiled, without salt — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_fagioli_kidney_california_red_bolliti` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagioli_kidney_california_red_raw`/`food_fagioli_kidney_royal_red_bolliti` già citati in coda, varietà/stati diversi). FDC ID 173743 (**SR Legacy**, NDB 16031 corrispondente nella checklist, nome esatto, pagina recipal.com, **14/17 nutrienti**: mancano vitamina K, beta-carotene, acido folico — folato mostrato come "DFE"). **Variante NON preparata in questo turno** (stesso taglio, con sale): FDC 173793 (NDB 16331) — vedi coda PRD.
