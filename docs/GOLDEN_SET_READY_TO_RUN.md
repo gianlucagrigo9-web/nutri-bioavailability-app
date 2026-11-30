@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Oil, industrial, canola (partially hydrogenated) oil for deep fat frying — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_olio_di_colza_idrogenato_frittura` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_olio_di_colza_raw` FDC 172336 non idrogenato, già eseguito). FDC ID 172360 (SR Legacy, NDB 4645 confermato su recipal.com, "NBD ID: 4645" esplicito).
+- **Nutrienti**: 17/17 (quasi tutti a zero come atteso per un olio puro — solo energia, grassi e vitamina K diversi da zero; valori per 100g derivati dalla porzione 1 cup/218g, calorie/grassi/carboidrati/proteine dati direttamente per 100g dalla meta description).
+- **Analogia**: `food_olio_di_colza_raw` (stessa specie, Brassica napus, solo parzialmente idrogenato — già eseguita, verificata in `lotti_alimenti/lotto_06_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Brassicaceae.
+
+```
+npm run add-food -- --fdc-id=172360 --food-id=food_olio_di_colza_idrogenato_frittura \
+  --name-it="Olio di colza (canola), industriale, parzialmente idrogenato, per friggitura" \
+  --matrix-id=olio_di_colza_idrogenato --matrix-description-it="Olio di colza parzialmente idrogenato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_colza_raw \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172360 --food-id=food_olio_di_colza_idrogenato_frittura \
+  --name-it="Olio di colza (canola), industriale, parzialmente idrogenato, per friggitura" \
+  --matrix-id=olio_di_colza_idrogenato --matrix-description-it="Olio di colza parzialmente idrogenato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_colza_raw \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Egg, white, dried, stabilized, glucose reduced — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_albume_uovo_essiccato_glucosio_ridotto` (nuovo, verificato con `grep`, zero occorrenze — distinto dalle varianti "flakes" FDC 173426 e "powder" FDC 173427, entrambe ancora solo accodate come ⚠ in lotti precedenti, non eseguite: questo è un terzo NDB/FDC separato, "dried" senza qualificatore di forma). FDC ID 170895 (SR Legacy, NDB 1258 confermato su recipal.com, "NBD ID: 1258" esplicito).
