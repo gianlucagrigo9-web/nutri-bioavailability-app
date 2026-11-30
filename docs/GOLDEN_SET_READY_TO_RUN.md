@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Fruit cocktail, canned, heavy syrup, drained — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_macedonia_sciroppo_pesante_sgocciolata` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_macedonia_sciroppo_pesante` FDC 173028 "solids and liquids" già pronto, qui invece **sgocciolata**: differenza nutrizionale reale, non un trim banale). FDC ID 168178 (SR Legacy, getfoodfacts.com, "FDC 168178" esplicito).
+- **Nutrienti**: 17/17.
+- **Analogia**: `food_albicocche_sciroppo_pesante_senza_buccia_in_scatola` (stessa preparazione, frutta in scatola con sciroppo denso — già eseguita, verificata in `lotti_alimenti/lotto_11_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit` (frutta IN SCATOLA, non fresh_fruit per definizione PRD §4.9). **Carotenoid matrix state**: cooked_or_disrupted (frutta in scatola, matrice cellulare disgregata).
+
+```
+npm run add-food -- --fdc-id=168178 --food-id=food_macedonia_sciroppo_pesante_sgocciolata \
+  --name-it="Macedonia di frutta in scatola, sciroppo denso, sgocciolata" \
+  --matrix-id=macedonia_sciroppo_pesante_sgocciolata --matrix-description-it="Macedonia in scatola sgocciolata" \
+  --baseline-cooking-state=canned --analogy-food-id=food_albicocche_sciroppo_pesante_senza_buccia_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168178 --food-id=food_macedonia_sciroppo_pesante_sgocciolata \
+  --name-it="Macedonia di frutta in scatola, sciroppo denso, sgocciolata" \
+  --matrix-id=macedonia_sciroppo_pesante_sgocciolata --matrix-description-it="Macedonia in scatola sgocciolata" \
+  --baseline-cooking-state=canned --analogy-food-id=food_albicocche_sciroppo_pesante_senza_buccia_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Oil, industrial, canola (partially hydrogenated) oil for deep fat frying — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_olio_di_colza_idrogenato_frittura` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_olio_di_colza_raw` FDC 172336 non idrogenato, già eseguito). FDC ID 172360 (SR Legacy, NDB 4645 confermato su recipal.com, "NBD ID: 4645" esplicito).
