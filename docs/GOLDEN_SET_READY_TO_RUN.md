@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Seeds, sesame seed kernels, toasted, with salt added (decorticated) — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_semi_sesamo_decorticati_tostati_salati` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_semi_di_sesamo_tostati` già eseguito — qui decorticato e con sale, rappresentante scelto del cluster salato/non salato, gemella senza sale FDC 170152 in coda ⚠). FDC ID 169416 (**SR Legacy**, NDB 12529 confermato esplicitamente su recipal.com come "NBD ID: 12529" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi).
+- **Nutrienti**: **15/17**. Per 100g (macro dalla meta-descrizione diretta per 100g della fonte; micro convertiti dall'etichetta per porzione 1 tazza=128g, stesso rapporto, nessun valore stimato): energia 567,0kcal, proteine 16,96g, grassi 48,0g, carboidrati 26,04g, fibra 17,2g, calcio 132,8mg, ferro 7,81mg, magnesio 347,7mg, zinco 10,23mg, rame 1,48mg, selenio 34,4µg, folato 97,7µg (DFE), vitamina B12 0µg, vitamina C 0mg, vitamina K 0µg. Beta-carotene e altri carotenoidi: non riportati dalla fonte, lasciati `null`.
+- **Analogia usata**: `food_semi_di_sesamo_tostati` (semi di sesamo tostati, confermata eseguita in `lotti_alimenti/esito_lotto_12_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `semi_sesamo_decorticati_tostati_salati`.
+- **Attributi**: `baseline-cooking-state=roasted`, `botanical-family=Pedaliaceae`.
+
+```
+npm run add-food -- --fdc-id=169416 --food-id=food_semi_sesamo_decorticati_tostati_salati \
+  --name-it="Semi di sesamo decorticati, tostati, salati" \
+  --matrix-id=semi_sesamo_decorticati_tostati_salati --matrix-description-it="Semi di sesamo decorticati, tostati, salati" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_semi_di_sesamo_tostati --botanical-family=Pedaliaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169416 --food-id=food_semi_sesamo_decorticati_tostati_salati \
+  --name-it="Semi di sesamo decorticati, tostati, salati" \
+  --matrix-id=semi_sesamo_decorticati_tostati_salati --matrix-description-it="Semi di sesamo decorticati, tostati, salati" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_semi_di_sesamo_tostati --botanical-family=Pedaliaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Cherries, sour, canned, water pack, drained — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_amarene_scatola_acqua_sgocciolate` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_ciliegie_raw` crude, già eseguite — rappresentante scelto del cluster "amarene in scatola" per tipo di liquido di governo, il meno zuccherato; altre confezioni sciroppate dello stesso cluster in coda ⚠). FDC ID 167769 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **12/17 nutrienti**: mancano rame, selenio, folato, beta-carotene, altri carotenoidi).
