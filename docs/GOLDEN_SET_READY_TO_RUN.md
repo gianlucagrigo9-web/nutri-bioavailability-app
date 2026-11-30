@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Beans, kidney, california red, mature seeds, cooked, boiled, without salt — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_kidney_california_red_bolliti` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagioli_kidney_california_red_raw`/`food_fagioli_kidney_royal_red_bolliti` già citati in coda, varietà/stati diversi). FDC ID 173743 (**SR Legacy**, NDB 16031 corrispondente nella checklist, nome esatto, pagina recipal.com, **14/17 nutrienti**: mancano vitamina K, beta-carotene, acido folico — folato mostrato come "DFE"). **Variante NON preparata in questo turno** (stesso taglio, con sale): FDC 173793 (NDB 16331) — vedi coda PRD.
+- **Nutrienti**: **14/17**. Per 100g: energia 123,7kcal, proteine 9,0g, grassi 0g, carboidrati 22,6g, fibra 9,0g, calcio 67,8mg, ferro 3,0mg, magnesio 48,0mg, zinco 0,85mg, rame 0,28mg, selenio 1,1µg, folato ~73,4µg (DFE), vitamina B12 0µg, vitamina C 1,1mg (convertiti dalla porzione 1 cup/177g di pagina).
+- **Analogia usata**: `food_fagioli_neri_cotti` (legume cotto bollito, stessa famiglia botanica, già eseguito sul DB reale).
+- **Categoria dieta**: `plant_non_fruit` (legumi).
+- **Matrice**: nuova `fagioli_kidney_california_red_cotti`.
+- **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=173743 --food-id=food_fagioli_kidney_california_red_bolliti \
+  --name-it="Fagioli, kidney, california red, semi maturi, cotti, bolliti, senza sale" \
+  --matrix-id=fagioli_kidney_california_red_cotti --matrix-description-it="Fagioli kidney california red, cotti" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagioli_neri_cotti --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173743 --food-id=food_fagioli_kidney_california_red_bolliti \
+  --name-it="Fagioli, kidney, california red, semi maturi, cotti, bolliti, senza sale" \
+  --matrix-id=fagioli_kidney_california_red_cotti --matrix-description-it="Fagioli kidney california red, cotti" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagioli_neri_cotti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Blueberries, dried, sweetened — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_mirtilli_essiccati_zuccherati` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_mirtilli_raw` già nel DB reale, FDC diverso). FDC ID 168158 (**SR Legacy**, confermato esplicitamente in pagina getfoodfacts.com con "FDC 168158" e "SR Legacy", **16/17 nutrienti**: manca solo acido folico).
