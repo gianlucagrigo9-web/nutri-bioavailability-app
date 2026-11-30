@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Noodles, flat, crunchy, Chinese restaurant — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_noodles_piatti_croccanti_cinesi` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_noodles_chow_mein` già in coda, FDC 168905, descrizione USDA diversa "chow mein" generico vs questo "flat, crunchy, restaurant"). FDC ID 169735 (**SR Legacy**, NDB 20118 corrispondente nella checklist, nome esatto su recipal.com, **15/17 nutrienti**: mancano acido folico e beta-carotene; il folato mostrato è "DFE" quindi preso come folato totale con margine di incertezza).
+- **Nutrienti**: **15/17**. Per 100g (ricalcolati da porzione 1 cup/45g, quindi approssimati): energia 521kcal, proteine 10,33g, grassi 31,72g, carboidrati 51,9g, fibra 2,2g, calcio 22mg, ferro 1,8mg, magnesio 22mg, zinco 0,7mg, rame 0,2mg, selenio 31µg, folato ~22µg, vitamina B12 0µg, vitamina C 0mg, vitamina K 6,7µg.
+- **Analogia usata**: `food_pasta_enriched_cooked` (pasta di grano arricchita, già eseguita sul DB reale).
+- **Categoria dieta**: `plant_non_fruit` (noodles di grano, nessun ingrediente animale dichiarato in descrizione).
+- **Matrice**: nuova `noodles_cinesi_croccanti`.
+- **Attributi**: `baseline-cooking-state=fried` (noodles croccanti = fritti).
+
+```
+npm run add-food -- --fdc-id=169735 --food-id=food_noodles_piatti_croccanti_cinesi \
+  --name-it="Noodles, piatti, croccanti, tipo ristorante cinese" \
+  --matrix-id=noodles_cinesi_croccanti --matrix-description-it="Noodles cinesi croccanti/fritti" --baseline-cooking-state=fried \
+  --analogy-food-id=food_pasta_enriched_cooked --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169735 --food-id=food_noodles_piatti_croccanti_cinesi \
+  --name-it="Noodles, piatti, croccanti, tipo ristorante cinese" \
+  --matrix-id=noodles_cinesi_croccanti --matrix-description-it="Noodles cinesi croccanti/fritti" --baseline-cooking-state=fried \
+  --analogy-food-id=food_pasta_enriched_cooked --diet-category=plant_non_fruit --apply
+```
+
 ### Beef, New Zealand, imported, brisket point end, lean and fat, cooked, braised — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_brisket_nz_cotto` (nuovo, verificato con `grep`, zero occorrenze). Compagno cotto del `food_manzo_brisket_nz_crudo` già in coda poco sopra (stesso taglio/trim, FDC 174742, preparato da una sessione precedente lo stesso giorno) — stesso `matrix_id`, così risultano la stessa matrice in due stati di cottura. FDC ID 174741 (**SR Legacy**, NDB 23450 corrispondente nella checklist, nome esatto confermato su recipal.com, **14/17 nutrienti**: manca folato totale, vitamina K, beta-carotene).
