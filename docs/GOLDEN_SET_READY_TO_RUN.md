@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Chicken, breast, meat and skin, cooked, fried, flour — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_petto_pelle_fritto_farina` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_pollo_petto_pelle_crudo` (FDC 171474, solo "Pronto" in questa stessa coda, non ancora nel database) — stato di cottura diverso, fritto impanato nella farina). FDC ID 171476 confermato direttamente sulla pagina ufficiale `fdc.nal.usda.gov/portal-data/external/171476` (**SR Legacy**, foodClass FinalFood, **15/17 nutrienti**: mancano vitamina K e beta-carotene).
+- **Nutrienti**: **15/17**. Per 100g: energia 222kcal, proteine 31,8g, grassi 8,87g, carboidrati 1,64g, fibra 0,1g, calcio 16mg, ferro 1,19mg, magnesio 30,0mg, zinco 1,10mg, rame 0,057mg, selenio 23,9µg, folato totale 6µg, acido folico 2µg (esplicito, non zero — farina di frumento presumibilmente arricchita), vitamina B12 0,34µg, vitamina C 0mg (assunto zero dalla fonte).
+- **Analogia usata**: `food_coscia_di_pollo_cotta` (pollo cotto, già nel DB reale; non uso `food_pollo_petto_pelle_crudo` perché solo "Pronto").
+- **Categoria dieta**: `meat_fish` (pollo).
+- **Matrice**: nuova `pollo_petto_pelle_fritto_farina`.
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=fried`, `is-fortified-folate` (acido folico 2µg esplicito, non zero).
+
+```
+npm run add-food -- --fdc-id=171476 --food-id=food_pollo_petto_pelle_fritto_farina \
+  --name-it="Pollo, petto, carne e pelle, fritto, impanato nella farina" \
+  --matrix-id=pollo_petto_pelle_fritto_farina --matrix-description-it="Pollo, petto con pelle, fritto (impanato farina)" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171476 --food-id=food_pollo_petto_pelle_fritto_farina \
+  --name-it="Pollo, petto, carne e pelle, fritto, impanato nella farina" \
+  --matrix-id=pollo_petto_pelle_fritto_farina --matrix-description-it="Pollo, petto con pelle, fritto (impanato farina)" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
 ### Prosciutto (ham and water product), girello, con osso, magro e grasso, crudo (non riscaldato) — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_prosciutto_girello_prodotto_acqua_non_riscaldato` (nuovo, verificato con `grep`, zero occorrenze; completa il quartetto già iniziato da altre sessioni sullo stesso taglio "rump"/girello categoria "ham AND WATER PRODUCT": `food_prosciutto_girello_prodotto_acqua_magro_non_riscaldato` FDC 169152 (lean only, unheated) e `food_prosciutto_girello_prodotto_acqua_cotto` FDC 168350 (lean+fat, heated/roasted) sono già in coda; questa è la combinazione lean+fat/unheated mancante). FDC ID 169163 (**SR Legacy**, NDB 10908 corrispondente nella checklist, nome esatto, pagina recipal.com, **15/17 nutrienti**: mancano acido folico e beta-carotene).
