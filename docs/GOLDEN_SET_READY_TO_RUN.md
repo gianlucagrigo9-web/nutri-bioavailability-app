@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Cherries, sour, canned, water pack, drained — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_amarene_scatola_acqua_sgocciolate` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_ciliegie_raw` crude, già eseguite — rappresentante scelto del cluster "amarene in scatola" per tipo di liquido di governo, il meno zuccherato; altre confezioni sciroppate dello stesso cluster in coda ⚠). FDC ID 167769 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **12/17 nutrienti**: mancano rame, selenio, folato, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **12/17**. Per 100g: energia 42,0kcal, proteine 0,69g, grassi 0,21g, carboidrati 10,4g, fibra 1,20g, calcio 11,0mg, ferro 0,64mg, magnesio 8,00mg, zinco 0,070mg, vitamina B12 0µg, vitamina C 0,30mg, vitamina K 8,10µg (fillochinone; menachinone-4 e diidrofillochinone 0).
+- **Analogia usata**: `food_ciliegie_raw` (stessa specie/matrice, crude, confermate eseguite in `lotti_alimenti/esito_lotto_01_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit` (frutta in scatola, non fresca — stessa logica di `food_more_boysen_congelate` del 241° lotto per i surgelati).
+- **Matrice**: nuova `amarene_scatola_acqua`.
+- **Attributi**: `baseline-cooking-state=canned`, `botanical-family=Rosaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (lavorazione in scatola, calore).
+
+```
+npm run add-food -- --fdc-id=167769 --food-id=food_amarene_scatola_acqua_sgocciolate \
+  --name-it="Amarene (ciliegie acide) in scatola, al naturale, sgocciolate" \
+  --matrix-id=amarene_scatola_acqua --matrix-description-it="Amarene in scatola, al naturale, sgocciolate" --baseline-cooking-state=canned \
+  --analogy-food-id=food_ciliegie_raw --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167769 --food-id=food_amarene_scatola_acqua_sgocciolate \
+  --name-it="Amarene (ciliegie acide) in scatola, al naturale, sgocciolate" \
+  --matrix-id=amarene_scatola_acqua --matrix-description-it="Amarene in scatola, al naturale, sgocciolate" --baseline-cooking-state=canned \
+  --analogy-food-id=food_ciliegie_raw --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Fish, tuna, white, canned in water, drained solids — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_tonno_bianco_scatola_acqua_canned` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_tonno_in_scatola_acqua` (chiaro, generico) e dal bianco in olio `food_tonno_bianco_scatola_olio` già pronto 241° lotto — primo "bianco in acqua" in pipeline). FDC ID 175158 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
