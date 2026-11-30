@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Cream, half and half, fat free — preparato 2026-11-30 dal task (247° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_panna_half_and_half_fatfree_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172212 (**SR Legacy**, pagina `getfoodfacts.com/food/cream-half-and-half-fat-free-172212` dedicata, FDC ID e dataType citati esplicitamente).
+- **Nutrienti**: **17/17**. Per 100g: energia 59,0kcal, proteine 2,60g, grassi 1,40g, carboidrati 9,00g, fibra 0g, calcio 96,0mg, ferro 0mg, magnesio 16,0mg, zinco 0,81mg, rame 0,016mg, selenio 2,90µg, folato (DFE) 4,00µg, vitamina B12 0,52µg, vitamina C 0,70mg, vitamina K (fillochinone) 0,20µg, beta-carotene 3,00µg, altri carotenoidi (alfa-carotene/beta-criptoxantina/licopene/luteina+zeaxantina) tutti 0µg.
+- **Analogia usata**: `food_latte_scremato_raw` (latte scremato, Golden Set pipeline, già eseguito sul DB reale — **nota di trasparenza**: non esiste ancora in pipeline un'analogia "panna"/crema dedicata già eseguita; latte scremato scelto come liquido lattiero-caseario più vicino per contenuto di grassi a questa versione "fat free", in attesa di un'analogia più specifica in futuro).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `panna_half_and_half_fatfree_raw`.
+- **Attributi**: nessun attributo categorico aggiuntivo, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172212 --food-id=food_panna_half_and_half_fatfree_raw \
+  --name-it="Panna da caffè half and half (metà panna, metà latte), senza grassi" \
+  --matrix-id=panna_half_and_half_fatfree_raw --matrix-description-it="Half and half, senza grassi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_latte_scremato_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172212 --food-id=food_panna_half_and_half_fatfree_raw \
+  --name-it="Panna da caffè half and half (metà panna, metà latte), senza grassi" \
+  --matrix-id=panna_half_and_half_fatfree_raw --matrix-description-it="Half and half, senza grassi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_latte_scremato_raw --diet-category=egg_dairy --apply
+```
+
 ### Rice, brown, medium-grain, cooked / raw — coppia preparata 2026-11-30 dal task (247° lotto, dalla lista USDA checklist)
 
 - **food_id (cotto)**: `food_riso_integrale_grano_medio_cotto` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_riso_integrale_cotto` già eseguito, che è la varietà a grano lungo). FDC ID 168875 (**SR Legacy**, pagina `getfoodfacts.com/food/rice-brown-medium-grain-cooked-includes-foods-for-usdas-food-distribution-progra-168875` dedicata, FDC ID e dataType citati esplicitamente).
