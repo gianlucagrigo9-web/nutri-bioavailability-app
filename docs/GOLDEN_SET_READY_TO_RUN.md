@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Prosciutto (ham and water product), girello, con osso, magro e grasso, crudo (non riscaldato) — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_girello_prodotto_acqua_non_riscaldato` (nuovo, verificato con `grep`, zero occorrenze; completa il quartetto già iniziato da altre sessioni sullo stesso taglio "rump"/girello categoria "ham AND WATER PRODUCT": `food_prosciutto_girello_prodotto_acqua_magro_non_riscaldato` FDC 169152 (lean only, unheated) e `food_prosciutto_girello_prodotto_acqua_cotto` FDC 168350 (lean+fat, heated/roasted) sono già in coda; questa è la combinazione lean+fat/unheated mancante). FDC ID 169163 (**SR Legacy**, NDB 10908 corrispondente nella checklist, nome esatto, pagina recipal.com, **15/17 nutrienti**: mancano acido folico e beta-carotene).
+- **Variante NON preparata in questo turno** (stesso taglio, lean only, heated/roasted — quarta combinazione, ridondante con le tre già coperte): FDC 168332 — vedi coda PRD.
+- **Nutrienti**: **15/17**. Per 100g: energia 179kcal, proteine 16,09g, grassi 12,13g, carboidrati 1,35g, fibra 0g, calcio ~0mg (etichetta arrotonda a 0), ferro ~0,7mg, magnesio ~18mg, zinco ~1,4mg, rame ~0,11mg, selenio ~36µg, folato ~0µg (etichetta arrotonda a 0), vitamina B12 ~0,7µg, vitamina C 0mg, vitamina K 0µg (valori scalati dalla porzione 1oz/28g di pagina).
+- **Analogia usata**: `food_prosciutto_cotto` (stessa convenzione di tutte le varianti "prosciutto" di questa pipeline, già eseguito sul DB reale; non uso le due varianti sorelle perché solo "Pronte").
+- **Categoria dieta**: `meat_fish` (salume di maiale).
+- **Matrice**: nuova `prosciutto_girello_prodotto_acqua_non_riscaldato`.
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=unheated`.
+
+```
+npm run add-food -- --fdc-id=169163 --food-id=food_prosciutto_girello_prodotto_acqua_non_riscaldato \
+  --name-it="Prosciutto (ham and water product), girello, con osso, magro e grasso, crudo (non riscaldato)" \
+  --matrix-id=prosciutto_girello_prodotto_acqua_non_riscaldato --matrix-description-it="Prosciutto ham and water product, girello, magro e grasso, crudo/non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169163 --food-id=food_prosciutto_girello_prodotto_acqua_non_riscaldato \
+  --name-it="Prosciutto (ham and water product), girello, con osso, magro e grasso, crudo (non riscaldato)" \
+  --matrix-id=prosciutto_girello_prodotto_acqua_non_riscaldato --matrix-description-it="Prosciutto ham and water product, girello, magro e grasso, crudo/non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Seeds, pumpkin and squash seeds, whole, roasted, without salt — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_semi_di_zucca_interi_tostati` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_semi_di_zucca_tostati` già eseguito sul DB reale, che è FDC 170557 "seed **kernels**" sgusciati — questo record è invece il seme **intero** con guscio, FDC diverso, composizione diversa). FDC ID 170188 (**SR Legacy**, NDB 12163 corrispondente nella checklist, nome esatto, pagina recipal.com, **13/17 nutrienti**: mancano selenio, vitamina K, beta-carotene, acido folico).
