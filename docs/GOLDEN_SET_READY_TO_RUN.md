@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Chicken, broilers or fryers, dark meat, meat and skin, raw — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_scuro_pelle_crudo` (nuovo, verificato con `grep`, zero occorrenze; distinto da coscia/petto già fatti — qui "dark meat" generico con pelle, crudo, baseline per le varianti cotte fritta/arrosto/stufata già pronte o in coda). FDC ID 171463 (**SR Legacy**, NDB 5034 confermato esplicitamente su recipal.com come "NBD ID: 5034" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi).
+- **Nutrienti**: **15/17**. Per 100g (macro dalla meta-descrizione diretta per 100g della fonte; micro convertiti dall'etichetta per porzione 160g, stesso rapporto, nessun valore stimato): energia 237kcal, proteine 16,69g, grassi 18,34g, carboidrati 0g, fibra 0g, calcio 12,5mg, ferro 1,0mg, magnesio 18,75mg, zinco 1,56mg, rame 0,06mg, selenio 12,5µg, folato 6,25µg (DFE), vitamina B12 0,31µg, vitamina C 0mg, vitamina K 2,5µg.
+- **Analogia usata**: `food_petto_di_pollo_raw` (pollo crudo, già usata come analogia in più lotti eseguiti con successo — es. `lotti_alimenti/esito_lotto_02_applica.txt` — confermandone la presenza nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_scuro_pelle_crudo`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171463 --food-id=food_pollo_scuro_pelle_crudo \
+  --name-it="Pollo, carne scura, con pelle, crudo" \
+  --matrix-id=pollo_scuro_pelle_crudo --matrix-description-it="Pollo, carne scura con pelle, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171463 --food-id=food_pollo_scuro_pelle_crudo \
+  --name-it="Pollo, carne scura, con pelle, crudo" \
+  --matrix-id=pollo_scuro_pelle_crudo --matrix-description-it="Pollo, carne scura con pelle, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Lamb, Australian, imported, fresh, leg, trotter off, bone-in, separable lean and fat, trimmed to 1/8" fat, raw — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_agnello_coscia_trotter_off_crudo` (nuovo, verificato con `grep`, zero occorrenze; gemella cruda del cotto arrosto FDC 174895 appena pronto). FDC ID 174896 (**SR Legacy**, NDB 17458 confermato esplicitamente su recipal.com come "NBD ID: 17458" — stesso numero del checklist USDA —, **13/17 nutrienti**: mancano folato, vitamina K, beta-carotene, altri carotenoidi).
