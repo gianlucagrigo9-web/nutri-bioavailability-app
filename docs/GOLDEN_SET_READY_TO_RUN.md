@@ -16,6 +16,78 @@
 
 ## Pronti
 
+### Mollusks, oyster, eastern, wild, cooked, dry heat — preparato 2026-11-30 dal task (245° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_ostriche_selvatiche_cotte` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_ostriche_raw`/`food_ostriche_cotte`, già eseguiti sul DB reale ma riferiti alla varietà **allevata** — FDC 175172/175173 — mentre qui la varietà **selvatica**, FDC diverso). FDC ID 175171 (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/175171/wt1`, nome pagina "Cooked Eastern Oysters (Wild)" — corrisponde al nome USDA salvo parafrasi, FDC ID solo in URL non in pagina, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 78,8kcal, proteine 8,80g, grassi 2,70g, carboidrati 4,20g, fibra 0g, calcio 92,0mg, ferro 7,20mg, magnesio 28,0mg, zinco 61,1mg (valore elevato ma coerente con il noto altissimo contenuto di zinco delle ostriche), rame 4,50mg, selenio 30,7µg, folato 10,0µg (DFE), vitamina B12 12,9µg, vitamina C 0mg, vitamina K 1,50µg, beta-carotene 0µg, altri carotenoidi tutti 0.
+- **Analogia usata**: `food_ostriche_cotte` (ostrica allevata cotta a calore secco, confermata eseguita sul DB reale — stessa specie, stesso stato di cottura, differisce solo per wild/farmed).
+- **Categoria dieta**: `meat_fish` (mollusco).
+- **Matrice**: nuova `ostriche_selvatiche_cotte`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=dry_heat_cooked`.
+
+```
+npm run add-food -- --fdc-id=175171 --food-id=food_ostriche_selvatiche_cotte \
+  --name-it="Ostriche, selvatiche, cotte a calore secco" \
+  --matrix-id=ostriche_selvatiche_cotte --matrix-description-it="Ostriche selvatiche, cotte a calore secco" \
+  --baseline-cooking-state=dry_heat_cooked --analogy-food-id=food_ostriche_cotte \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=175171 --food-id=food_ostriche_selvatiche_cotte \
+  --name-it="Ostriche, selvatiche, cotte a calore secco" \
+  --matrix-id=ostriche_selvatiche_cotte --matrix-description-it="Ostriche selvatiche, cotte a calore secco" \
+  --baseline-cooking-state=dry_heat_cooked --analogy-food-id=food_ostriche_cotte \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beef, New Zealand, imported, hind shin, separable lean and fat, cooked, braised — preparato 2026-11-30 dal task (245° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_stinco_posteriore_nz_cotto` (nuovo, verificato con `grep`, zero occorrenze; nessun taglio "hind shin"/stinco posteriore neozelandese ancora coperto in questa pipeline). FDC ID 173104 (**SR Legacy**, pagina `getfoodfacts.com/food/beef-new-zealand-imported-hind-shin-separable-lean-and-fat-cooked-braised-173104` dedicata, FDC ID esplicito in pagina — "FDC 173104", anche nel link diretto a fdc.nal.usda.gov —, **15/17 nutrienti**: mancano folato DFE e vitamina K).
+- **Nutrienti**: **15/17**. Per 100g: energia 196kcal, proteine 29,8g, grassi 8,50g, carboidrati 0,070g, fibra 0g, calcio 7,00mg, ferro 2,60mg, magnesio 19,0mg, zinco 5,85mg, rame 0,11mg, selenio 2,10µg, vitamina B12 1,21µg, vitamina C 0mg, beta-carotene 0µg, altri carotenoidi tutti 0.
+- **Analogia usata**: `food_bistecca_di_manzo_cotta` (bovino cotto generico, confermato eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `manzo_stinco_posteriore_nz_cotto`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=173104 --food-id=food_manzo_stinco_posteriore_nz_cotto \
+  --name-it="Manzo, Nuova Zelanda, stinco posteriore, magro e grasso, cotto (brasato)" \
+  --matrix-id=manzo_stinco_posteriore_nz_cotto --matrix-description-it="Manzo, Nuova Zelanda, stinco posteriore, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173104 --food-id=food_manzo_stinco_posteriore_nz_cotto \
+  --name-it="Manzo, Nuova Zelanda, stinco posteriore, magro e grasso, cotto (brasato)" \
+  --matrix-id=manzo_stinco_posteriore_nz_cotto --matrix-description-it="Manzo, Nuova Zelanda, stinco posteriore, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beef, New Zealand, imported, hind shin, separable lean and fat, raw — preparato 2026-11-30 dal task (245° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_stinco_posteriore_nz_raw` (nuovo, verificato con `grep`, zero occorrenze; controparte cruda di `food_manzo_stinco_posteriore_nz_cotto` sopra, stesso taglio/trim). FDC ID 173105 (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173105/wt1`, nome pagina corrisponde esattamente al nome USDA, FDC ID solo in URL non in pagina, **15/17 nutrienti**: mancano folato DFE e vitamina K).
+- **Nutrienti**: **15/17**. Per 100g: energia 147kcal, proteine 20,6g, grassi 7,20g, carboidrati 0g, fibra 0g, calcio 5,00mg, ferro 1,90mg, magnesio 20,0mg, zinco 3,60mg, rame 0,06mg, selenio 2,00µg, vitamina B12 1,40µg, vitamina C 0mg, beta-carotene 0µg, altri carotenoidi tutti 0.
+- **Analogia usata**: `food_bistecca_di_manzo_raw` (bovino crudo generico, confermato eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `manzo_stinco_posteriore_nz_crudo`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173105 --food-id=food_manzo_stinco_posteriore_nz_raw \
+  --name-it="Manzo, Nuova Zelanda, stinco posteriore, magro e grasso, crudo" \
+  --matrix-id=manzo_stinco_posteriore_nz_crudo --matrix-description-it="Manzo, Nuova Zelanda, stinco posteriore, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173105 --food-id=food_manzo_stinco_posteriore_nz_raw \
+  --name-it="Manzo, Nuova Zelanda, stinco posteriore, magro e grasso, crudo" \
+  --matrix-id=manzo_stinco_posteriore_nz_crudo --matrix-description-it="Manzo, Nuova Zelanda, stinco posteriore, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Cheese, swiss, low sodium — preparato 2026-11-30 dal task (244° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_formaggio_svizzero_basso_sodio` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168124 (**SR Legacy**, getfoodfacts.com FDC esplicito in pagina, **17/17 nutrienti completo**).
