@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Salmon, sockeye, canned, total can contents — preparato 2026-11-30 dal task (247° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_salmone_sockeye_in_scatola_contenuto_totale` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_salmone_sockeye_in_scatola` FDC 173693 "drained solids" già preparato/eseguito in questa pipeline — qui invece "total can contents" include liquido e lische, dati diversi, es. calcio 198mg contro 232mg del drenato, non un doppione, stessa convenzione già adottata per altre specie/forme di salmone/tonno in scatola in questa pipeline). FDC ID 175174 (**SR Legacy**, pagina `getfoodfacts.com/food/salmon-sockeye-canned-total-can-contents-175174` dedicata, FDC ID e dataType citati esplicitamente).
+- **Nutrienti**: **17/17**. Per 100g: energia 153kcal, proteine 20,6g, grassi 7,17g, carboidrati 0g, fibra 0g, calcio 198mg, ferro 0,57mg, magnesio 30,0mg, zinco 0,67mg, rame 0,061mg, selenio 30,1µg, folato (DFE) 3,00µg, vitamina B12 0,40µg, vitamina C 0mg, vitamina K (fillochinone) 0,10µg, beta-carotene 0µg, altri carotenoidi tutti 0µg.
+- **Analogia usata**: `food_tonno_in_scatola_acqua` (tonno in scatola al naturale, già eseguito sul DB reale — stessa categoria "pesce in scatola", stessa convenzione analogia già usata per altre specie di salmone in scatola in questa pipeline).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `salmone_sockeye_in_scatola_totale`.
+- **Attributi**: `is-heme-iron` (convenzione pesce già adottata altrove in pipeline), `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=175174 --food-id=food_salmone_sockeye_in_scatola_contenuto_totale \
+  --name-it="Salmone sockeye, in scatola, contenuto totale (con liquido e lische)" \
+  --matrix-id=salmone_sockeye_in_scatola_totale --matrix-description-it="Salmone sockeye in scatola, contenuto totale della latta" --baseline-cooking-state=canned \
+  --analogy-food-id=food_tonno_in_scatola_acqua --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=175174 --food-id=food_salmone_sockeye_in_scatola_contenuto_totale \
+  --name-it="Salmone sockeye, in scatola, contenuto totale (con liquido e lische)" \
+  --matrix-id=salmone_sockeye_in_scatola_totale --matrix-description-it="Salmone sockeye in scatola, contenuto totale della latta" --baseline-cooking-state=canned \
+  --analogy-food-id=food_tonno_in_scatola_acqua --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Beef, New Zealand, imported, inside, raw — preparato 2026-11-30 dal task (247° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_nz_interno_raw` (nuovo, verificato con `grep`, zero occorrenze; `food_beef_raw` è riservato/vietato come nome naturale). FDC ID 174726 (**SR Legacy**, pagina `getfoodfacts.com/food/beef-new-zealand-imported-inside-raw-174726` dedicata, FDC ID e dataType citati esplicitamente, nome pagina corrispondente esatto).
