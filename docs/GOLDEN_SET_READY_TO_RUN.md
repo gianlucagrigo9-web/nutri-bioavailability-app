@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Beef, New Zealand, imported, knuckle, cooked, fast fried — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_knuckle_nz_cotto` (nuovo — primo taglio "knuckle" di manzo neozelandese in pipeline, distinto dal "knuckle"/tip round USA già discusso nei lotti 60-61 come fraction scartata; qui è un taglio NZ pieno. Verificato con `grep`, zero occorrenze). FDC ID 173085 (**SR Legacy**, pagina `getfoodfacts.com/food/beef-new-zealand-imported-knuckle-cooked-fast-fried-173085` dedicata, FDC ID e dataType "SR Legacy" espliciti in pagina, release 2026-04-30).
+- **Nutrienti**: **15/17** (mancano folato totale e vitamina K — nessuna riga in pagina, non assunti zero). Per 100g: energia 178kcal, proteine 27,5g, grassi 7,58g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 5,00mg (**nota di trasparenza**: il pannello "Nutrition Facts"/porzione della stessa pagina mostra invece "Calcio 0mg" — valore preso dalla tabella dettagliata per 100g, più affidabile della sintesi arrotondata), ferro 2,25mg, magnesio 26,0mg, zinco 4,66mg, rame 0,093mg, selenio 1,80µg, vitamina B12 1,88µg, vitamina C 0mg esplicito, beta-carotene 0µg esplicito, altri carotenoidi (alfa-carotene, beta-criptoxantina, licopene, luteina+zeaxantina) tutti 0µg espliciti.
+- **Analogia usata**: `food_bistecca_di_manzo_cotta` (bistecca di manzo cotta, già eseguita sul DB reale — verificata OK nel controllo indipendente `check_alimenti_serie2.sql`).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Matrice**: nuova `manzo_knuckle_nz_cotto`.
+- **Attributi**: `is_heme_iron` presente, `matrix_category_calcium` omesso (NULL, prodotto animale), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=fried` (metodo USDA "fast fried", calore alto e tempo breve), `is_fortified_folate` omesso (false).
+
+```
+npm run add-food -- --fdc-id=173085 --food-id=food_manzo_knuckle_nz_cotto \
+  --name-it="Manzo, Nuova Zelanda, importato, knuckle (noce), cotto, saltato in padella rapidamente" \
+  --matrix-id=manzo_knuckle_nz_cotto --matrix-description-it="Manzo, Nuova Zelanda, knuckle, cotto" --baseline-cooking-state=fried \
+  --analogy-food-id=food_bistecca_di_manzo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173085 --food-id=food_manzo_knuckle_nz_cotto \
+  --name-it="Manzo, Nuova Zelanda, importato, knuckle (noce), cotto, saltato in padella rapidamente" \
+  --matrix-id=manzo_knuckle_nz_cotto --matrix-description-it="Manzo, Nuova Zelanda, knuckle, cotto" --baseline-cooking-state=fried \
+  --analogy-food-id=food_bistecca_di_manzo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Cream, half and half, fat free — preparato 2026-11-30 dal task (247° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_panna_half_and_half_fatfree_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172212 (**SR Legacy**, pagina `getfoodfacts.com/food/cream-half-and-half-fat-free-172212` dedicata, FDC ID e dataType citati esplicitamente).
