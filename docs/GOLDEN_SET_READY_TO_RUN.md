@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Pasta, gluten-free, brown rice flour, cooked, TINKYADA — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pasta_riso_integrale_senza_glutine_cotta` (nuovo, verificato con `grep`, zero occorrenze; distinta da `food_pasta_di_riso_raw`, ancora solo "Pronta" e non eseguita, quindi non usabile come analogia). FDC ID 172026 (**SR Legacy**, NDB 20654 confermato esplicitamente su recipal.com come "NBD ID: 20654" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi, non riportati separatamente dalla fonte, solo "vitamina A 0mcg" complessivo non scomposto).
+- **Nutrienti**: **15/17**. Per 100g (macro dirette dalla fonte; micro convertiti dalla porzione dichiarata 169g=1 tazza, stesso rapporto, nessun valore stimato): energia 138kcal, proteine 3,46g, grassi 1,67g, carboidrati 32,2g, fibra 1,78g, calcio 5,92mg, ferro 0,53mg, magnesio 35,5mg, zinco 0,83mg, rame 0,059mg, selenio 11,24µg, folato 2,96µg (DFE), vitamina B12 0µg, vitamina C 0mg, vitamina K 0,59µg. Beta-carotene e altri carotenoidi: non riportati dalla fonte, lasciati `null`.
+- **Analogia usata**: `food_farina_di_riso_integrale_raw` (farina di riso integrale, creata/draft confermata in `lotti_alimenti/esito_lotto_06_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit` (pasta di cereali, nessun ingrediente animale).
+- **Matrice**: nuova `pasta_riso_integrale_senza_glutine`.
+- **Attributi**: `baseline-cooking-state=cooked`, `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=172026 --food-id=food_pasta_riso_integrale_senza_glutine_cotta \
+  --name-it="Pasta di riso integrale senza glutine, cotta (TINKYADA)" \
+  --matrix-id=pasta_riso_integrale_senza_glutine --matrix-description-it="Pasta di riso integrale senza glutine, cotta" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172026 --food-id=food_pasta_riso_integrale_senza_glutine_cotta \
+  --name-it="Pasta di riso integrale senza glutine, cotta (TINKYADA)" \
+  --matrix-id=pasta_riso_integrale_senza_glutine --matrix-description-it="Pasta di riso integrale senza glutine, cotta" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Beef, New Zealand, imported, eye round, separable lean and fat, raw — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_eye_round_nz_crudo` (nuovo, verificato con `grep`, zero occorrenze; primo "eye round" in pipeline, distinto da chuck eye roll/cube roll già fatti). FDC ID 174744 (**SR Legacy**, FDC esplicito in pagina getfoodfacts.com, nome esatto, **15/17 nutrienti**: mancano folato, vitamina K; variante lean-only FDC 174719 e cotta FDC 174743/174721 non aperte separatamente, vedi coda ⚠).
