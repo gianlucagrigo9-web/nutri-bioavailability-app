@@ -16,6 +16,137 @@
 
 ## Pronti
 
+### Beans, snap, yellow, canned, no salt added, drained solids — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagiolini_gialli_in_scatola_senza_sale` (nuovo, verificato con `grep`, zero occorrenze; primo fagiolino giallo/cera in pipeline). FDC ID 169375 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 20,0kcal, proteine 1,15g, grassi 0,10g, carboidrati 4,50g, fibra 1,30g, calcio 26,0mg, ferro 0,90mg, magnesio 13,0mg, zinco 0,29mg, rame 0,038mg, selenio 0,40µg, folato 32,0µg (DFE), vitamina B12 0µg, vitamina C 4,80mg, vitamina K 38,9µg, beta-carotene 122µg, altri carotenoidi: alpha-carotene 156µg, beta-criptoxantina 24,0µg, luteina+zeaxantina 452µg, licopene 0µg.
+- **Analogia usata**: `food_fagiolini_cotti` (fagiolini verdi cotti, confermati eseguiti sul DB reale — stessa specie *Phaseolus vulgaris*, colore baccello diverso).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `fagiolini_gialli_in_scatola_senza_sale`.
+- **Attributi**: `baseline-cooking-state=canned`, `botanical-family=Fabaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (in scatola, carotenoidi reali e non nulli).
+
+```
+npm run add-food -- --fdc-id=169375 --food-id=food_fagiolini_gialli_in_scatola_senza_sale \
+  --name-it="Fagiolini gialli (cera), in scatola, senza sale aggiunto" \
+  --matrix-id=fagiolini_gialli_in_scatola_senza_sale --matrix-description-it="Fagiolini gialli in scatola, senza sale" --baseline-cooking-state=canned \
+  --analogy-food-id=food_fagiolini_cotti --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169375 --food-id=food_fagiolini_gialli_in_scatola_senza_sale \
+  --name-it="Fagiolini gialli (cera), in scatola, senza sale aggiunto" \
+  --matrix-id=fagiolini_gialli_in_scatola_senza_sale --matrix-description-it="Fagiolini gialli in scatola, senza sale" --baseline-cooking-state=canned \
+  --analogy-food-id=food_fagiolini_cotti --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Margarine-like, vegetable oil spread, stick or tub, sweetened — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_margarina_vegetale_stick_tub_zuccherata` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169860 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 534kcal, proteine 0g, grassi 52,0g, carboidrati 16,7g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 0µg, folato 0µg (DFE), vitamina B12 0µg, vitamina C 0mg, vitamina K 93,0µg (fillochinone, valore alto ma plausibile per un grasso vegetale, riportato così dalla fonte), beta-carotene 610µg (colorante naturale tipico delle margarine), altri carotenoidi 0.
+- **Analogia usata**: `food_olio_di_cocco_raw` (altro grasso vegetale puro, confermato eseguito — stessa convenzione delle altre margarine di questo lotto).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `margarina_vegetale_stick_tub_zuccherata`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169860 --food-id=food_margarina_vegetale_stick_tub_zuccherata \
+  --name-it="Margarina vegetale, a panetto o in vaschetta, zuccherata" \
+  --matrix-id=margarina_vegetale_stick_tub_zuccherata --matrix-description-it="Margarina vegetale zuccherata, stick/tub" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_cocco_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169860 --food-id=food_margarina_vegetale_stick_tub_zuccherata \
+  --name-it="Margarina vegetale, a panetto o in vaschetta, zuccherata" \
+  --matrix-id=margarina_vegetale_stick_tub_zuccherata --matrix-description-it="Margarina vegetale zuccherata, stick/tub" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_cocco_raw --diet-category=plant_non_fruit --apply
+```
+
+### Cream substitute, flavored, liquid — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_crema_sostitutiva_liquida_aromatizzata` (nuovo, verificato con `grep`, zero occorrenze; primo sostituto della panna/creamer in pipeline). FDC ID 173453 (**SR Legacy**, NDB 1205 confermato esplicitamente nel titolo pagina mirror ("01205"), stesso numero del checklist USDA, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 251kcal, proteine 0,69g, grassi 13,5g, carboidrati 35,07g, fibra 1,1g, calcio 6mg, ferro 0,59mg, magnesio 19mg, zinco 0,25mg, rame 0,142mg, selenio 0,7µg, folato 1µg (DFE), vitamina B12 0µg, vitamina C 0mg, vitamina K 3,3µg, beta-carotene 0µg, altri carotenoidi: luteina+zeaxantina 1µg, alpha-carotene/beta-criptoxantina/licopene 0µg.
+- **Analogia usata**: `food_formaggio_cremoso_raw` (prodotto cremoso a base di derivati del latte — sodio caseinato —, confermato eseguito sul DB reale; categoria matrice "cremoso lattiero", non lattiero-caseario puro).
+- **Categoria dieta**: `egg_dairy` (contiene sodio caseinato, derivato del latte — non vegano, vegetariano sì).
+- **Matrice**: nuova `crema_sostitutiva_liquida_aromatizzata`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173453 --food-id=food_crema_sostitutiva_liquida_aromatizzata \
+  --name-it="Sostituto della panna, liquido, aromatizzato" \
+  --matrix-id=crema_sostitutiva_liquida_aromatizzata --matrix-description-it="Sostituto della panna liquido aromatizzato" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cremoso_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173453 --food-id=food_crema_sostitutiva_liquida_aromatizzata \
+  --name-it="Sostituto della panna, liquido, aromatizzato" \
+  --matrix-id=crema_sostitutiva_liquida_aromatizzata --matrix-description-it="Sostituto della panna liquido aromatizzato" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cremoso_raw --diet-category=egg_dairy --apply
+```
+
+### Lamb, Australian, imported, fresh, leg, trotter off, bone-in, separable lean only, trimmed to 1/8" fat, raw — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_coscia_trotter_off_magro_raw` (nuovo, verificato con `grep`, zero occorrenze; gemella cruda del cotto FDC 172654 appena pronto sopra, stesso taglio/trim "lean only"). FDC ID 172655 (**SR Legacy**, NDB 17446 nel checklist — pagina myfooddata con titolo abbreviato che omette "separable lean only" ma stesso FDC nell'URL, numero coerente con la sequenza NDB 17446/17457/17458 dei tagli "trotter off" già note, **15/17 nutrienti**: mancano folato, vitamina K).
+- **Nutrienti**: **15/17**. Per 100g: energia 130,7kcal, proteine 23,07g, grassi 4,30g, carboidrati 0g, fibra 0g, calcio 2,98mg, ferro 2,28mg, magnesio 22,98mg, zinco 2,98mg, rame 0,13mg, selenio 7,11µg, vitamina B12 1,84µg, vitamina C 0mg, beta-carotene 0µg, altri carotenoidi 0.
+- **Analogia usata**: `food_agnello_raw` (agnello generico crudo, confermato eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `agnello_coscia_trotter_off_magro_raw`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172655 --food-id=food_agnello_coscia_trotter_off_magro_raw \
+  --name-it="Agnello australiano, coscio (trotter off), magro, crudo" \
+  --matrix-id=agnello_coscia_trotter_off_magro_raw --matrix-description-it="Agnello australiano coscio trotter off, lean only, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_agnello_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172655 --food-id=food_agnello_coscia_trotter_off_magro_raw \
+  --name-it="Agnello australiano, coscio (trotter off), magro, crudo" \
+  --matrix-id=agnello_coscia_trotter_off_magro_raw --matrix-description-it="Agnello australiano coscio trotter off, lean only, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_agnello_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pork, cured, ham with natural juices, rump, bone-in, separable lean and fat, unheated — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_cotto_succo_naturale_magro_grasso_non_riscaldato` (nuovo, verificato con `grep`, zero occorrenze; gemella non riscaldata del cotto/arrosto FDC 169170 appena pronto sopra). FDC ID 168344 (**SR Legacy**, nome confermato nelle didascalie della pagina myfooddata, FDC coerente con l'URL dedicato, **17/17 nutrienti**, valori derivati per proporzione da una porzione etichetta 1oz=28g, fattore /0,28, nessun valore stimato oltre la proporzione).
+- **Nutrienti**: **17/17**. Per 100g: energia 204kcal, proteine 20,0g, grassi 13,6g, carboidrati 0,43g, fibra 0g, calcio 8,2mg, ferro 0,96mg, magnesio 19,3mg, zinco 2,18mg, rame 0,11mg, selenio 36,4µg, folato 1,0µg (DFE), vitamina B12 0,46µg, vitamina C 0mg, vitamina K 0µg, beta-carotene 0µg, altri carotenoidi 0.
+- **Analogia usata**: `food_bistecca_di_manzo_raw` (carne cruda generica, confermata eseguita — stesso stato "non riscaldato/crudo").
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `prosciutto_cotto_succo_naturale_magro_grasso_non_riscaldato`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168344 --food-id=food_prosciutto_cotto_succo_naturale_magro_grasso_non_riscaldato \
+  --name-it="Prosciutto cotto con succhi naturali (noce), magro e grasso, non riscaldato" \
+  --matrix-id=prosciutto_cotto_succo_naturale_magro_grasso_non_riscaldato --matrix-description-it="Prosciutto con succhi naturali, lean and fat, non riscaldato" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168344 --food-id=food_prosciutto_cotto_succo_naturale_magro_grasso_non_riscaldato \
+  --name-it="Prosciutto cotto con succhi naturali (noce), magro e grasso, non riscaldato" \
+  --matrix-id=prosciutto_cotto_succo_naturale_magro_grasso_non_riscaldato --matrix-description-it="Prosciutto con succhi naturali, lean and fat, non riscaldato" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Cherries, sweet, canned, pitted, heavy syrup pack, solids and liquids — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_ciliegie_dolci_sciroppo_pesante_scatola` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_ciliegie_in_scatola` (FDC 173959, "light syrup pack" — qui "heavy syrup", sciroppo più concentrato, carboidrati diversi, non una variante trascurabile ma prodotto distinto)). FDC ID 173960 (**SR Legacy**, NDB 9074 confermato esplicitamente su recipal.com come "NBD ID: 9074" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene, altri carotenoidi).
+- **Nutrienti**: **15/17**. Per 100g (micro convertiti dall'etichetta per porzione 1 cup=253g, nessun valore stimato oltre la proporzione): energia 83,0kcal, proteine 0,6g, grassi 0,15g, carboidrati 21,27g, fibra 1,6g, calcio 7,9mg, ferro 0,36mg, magnesio 9,9mg, zinco 0,12mg, rame 0,16mg, selenio 0µg, folato 4µg (DFE), vitamina B12 0µg, vitamina C 3,6mg, vitamina K 0,8µg.
+- **Analogia usata**: `food_ciliegie_raw` (ciliegie dolci crude, confermate eseguite sul DB reale).
+- **Categoria dieta**: `fresh_fruit`.
+- **Matrice**: nuova `ciliegie_dolci_sciroppo_pesante_scatola`.
+- **Attributi**: `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=173960 --food-id=food_ciliegie_dolci_sciroppo_pesante_scatola \
+  --name-it="Ciliegie dolci, in scatola, denocciolate, con sciroppo pesante" \
+  --matrix-id=ciliegie_dolci_sciroppo_pesante_scatola --matrix-description-it="Ciliegie dolci in scatola con sciroppo pesante" --baseline-cooking-state=canned \
+  --analogy-food-id=food_ciliegie_raw --diet-category=fresh_fruit
+```
+```
+npm run add-food -- --fdc-id=173960 --food-id=food_ciliegie_dolci_sciroppo_pesante_scatola \
+  --name-it="Ciliegie dolci, in scatola, denocciolate, con sciroppo pesante" \
+  --matrix-id=ciliegie_dolci_sciroppo_pesante_scatola --matrix-description-it="Ciliegie dolci in scatola con sciroppo pesante" --baseline-cooking-state=canned \
+  --analogy-food-id=food_ciliegie_raw --diet-category=fresh_fruit --apply
+```
 ### Beans, navy, mature seeds, canned (SR Legacy) — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_fagioli_navy_sr_in_scatola` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagioli_navy_in_scatola` già "pronto" — quello è FDC 2644286 Foundation Foods "sodium added, drained and rinsed", questo è un record SR Legacy diverso, FDC 173747, "canned" generico). FDC ID 173747 (**SR Legacy**, NDB 16039 confermato esplicitamente in due fonti indipendenti — titolo pagina `gopherproxy.meulie.net/.../Beans-navy-mature-seeds-canned-16039.txt` e URL myfooddata — stesso numero del checklist USDA, **17/17 nutrienti completo**).
