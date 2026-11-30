@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Cheese, port de salut — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_port_de_salut_raw` (nuovo, verificato con `grep`, zero occorrenze; primo "port de salut" in pipeline). FDC ID 170849 (**SR Legacy**, NDB 1034 confermato esplicitamente su recipal.com come "NBD ID: 1034" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi).
+- **Nutrienti**: **15/17**. Per 100g (macro dalla meta-descrizione diretta per 100g della fonte; micro convertiti dall'etichetta per porzione 1 tazza a dadini=132g, stesso rapporto, nessun valore stimato): energia 352,0kcal, proteine 23,78g, grassi 28,2g, carboidrati 0,57g, fibra 0g, calcio 651,5mg, ferro 0,45mg, magnesio 22,7mg, zinco 2,58mg, rame 0,02mg, selenio 14,4µg, folato 18,9µg (DFE), vitamina B12 1,52µg, vitamina C 0mg, vitamina K 2,27µg.
+- **Analogia usata**: `food_formaggio_cheddar_raw` (formaggio vaccino stagionato, confermato eseguito in `lotti_alimenti/esito_lotto_11_applica.txt`).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `formaggio_port_de_salut`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170849 --food-id=food_formaggio_port_de_salut_raw \
+  --name-it="Formaggio port de salut" \
+  --matrix-id=formaggio_port_de_salut --matrix-description-it="Formaggio port de salut" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170849 --food-id=food_formaggio_port_de_salut_raw \
+  --name-it="Formaggio port de salut" \
+  --matrix-id=formaggio_port_de_salut --matrix-description-it="Formaggio port de salut" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+```
+
 ### Pasta, gluten-free, corn and rice flour, cooked — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pasta_mais_riso_senza_glutine_cotta` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_pasta_riso_integrale_senza_glutine_cotta` già pronto (TINKYADA, solo riso) — qui miscela mais+riso). FDC ID 173265 (**SR Legacy**, NDB 20657 confermato esplicitamente su recipal.com come "NBD ID: 20657" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi).
