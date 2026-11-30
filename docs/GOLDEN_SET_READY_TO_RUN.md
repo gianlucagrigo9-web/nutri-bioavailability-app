@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Fish, trout, brook, raw, New York State — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_trota_di_torrente_ny_raw` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_trota_raw`/`food_trota_cotta`, trota iridea d'allevamento già nel DB reale — qui specie/rilevamento diverso, "brook trout"/salmerino di fonte, rilevamento New York State). FDC ID 175181 (**SR Legacy**, NDB 15274 corrispondente nella checklist, nome esatto, pagina recipal.com, **11/17 nutrienti**: mancano selenio, folato totale, vitamina C, vitamina K, beta-carotene, acido folico).
+- **Nutrienti**: **11/17**. Per 100g (convertiti da porzione 1 filetto/149g, energia/proteine/grassi/carboidrati dalla tabella per-100g diretta): energia 110kcal, proteine 21,23g, grassi 2,73g, carboidrati 0g, fibra 0g, calcio ~26,8mg, ferro ~0,40mg, magnesio ~26,8mg, zinco ~0,54mg, rame ~0,067mg, vitamina B12 ~2,75µg.
+- **Analogia usata**: `food_trota_cotta` (stesso genere ittico "trota"/famiglia Salmonidae, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish` (pesce).
+- **Matrice**: nuova `trota_di_torrente_ny`.
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=175181 --food-id=food_trota_di_torrente_ny_raw \
+  --name-it="Pesce, trota di torrente, cruda, New York State" \
+  --matrix-id=trota_di_torrente_ny --matrix-description-it="Trota di torrente (New York State)" --baseline-cooking-state=raw \
+  --analogy-food-id=food_trota_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=175181 --food-id=food_trota_di_torrente_ny_raw \
+  --name-it="Pesce, trota di torrente, cruda, New York State" \
+  --matrix-id=trota_di_torrente_ny --matrix-description-it="Trota di torrente (New York State)" --baseline-cooking-state=raw \
+  --analogy-food-id=food_trota_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Beans, pinto, mature seeds, sprouted, cooked, boiled, drained, without salt — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_fagioli_pinto_germogliati_bolliti` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagioli_pinto_immaturi_congelati` preparato in questo stesso lotto, `food_fagioli_pinto_secchi_raw` e `food_fagioli_pinto_in_scatola` già in coda — qui semi maturi germogliati, cotti). FDC ID 170087 confermato esplicitamente in pagina getfoodfacts.com ("FDC 170087", SR Legacy, **13/17 nutrienti**: mancano fibra, vitamina K, beta-carotene, acido folico). **Variante NON preparata in questo turno** (stesso tipo, con sale): FDC 169319 — vedi coda PRD.
