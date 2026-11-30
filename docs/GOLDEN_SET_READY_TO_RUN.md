@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Fish, tuna, white, canned in water, drained solids — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_tonno_bianco_scatola_acqua_canned` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_tonno_in_scatola_acqua` (chiaro, generico) e dal bianco in olio `food_tonno_bianco_scatola_olio` già pronto 241° lotto — primo "bianco in acqua" in pipeline). FDC ID 175158 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 128kcal, proteine 23,6g, grassi 2,97g, carboidrati 0g, fibra 0g, calcio 14,0mg, ferro 0,97mg, magnesio 33,0mg, zinco 0,48mg, rame 0,039mg, selenio 65,7µg, folato 2,00µg (DFE), vitamina B12 1,17µg, vitamina C 0mg, vitamina K 2,50µg, beta-carotene 0µg, altri carotenoidi 0µg (tutti e quattro 0).
+- **Analogia usata**: `food_tonno_in_scatola_acqua` (tonno in scatola acqua, confermato eseguito in `lotti_alimenti/esito_lotto_12_applica.txt`).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `tonno_bianco_scatola_acqua`.
+- **Attributi**: `baseline-cooking-state=canned` (stessa convenzione di `food_tonno_in_scatola_acqua`).
+
+```
+npm run add-food -- --fdc-id=175158 --food-id=food_tonno_bianco_scatola_acqua_canned \
+  --name-it="Tonno bianco in scatola, in acqua, sgocciolato" \
+  --matrix-id=tonno_bianco_scatola_acqua --matrix-description-it="Tonno bianco in scatola, in acqua, sgocciolato" --baseline-cooking-state=canned \
+  --analogy-food-id=food_tonno_in_scatola_acqua --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=175158 --food-id=food_tonno_bianco_scatola_acqua_canned \
+  --name-it="Tonno bianco in scatola, in acqua, sgocciolato" \
+  --matrix-id=tonno_bianco_scatola_acqua --matrix-description-it="Tonno bianco in scatola, in acqua, sgocciolato" --baseline-cooking-state=canned \
+  --analogy-food-id=food_tonno_in_scatola_acqua --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Cheese, pasteurized process, pimento — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_formaggio_pimento_processato_raw` (nuovo, verificato con `grep`, zero occorrenze; primo formaggio "pimento" in pipeline, distinto da americano/cheddar/edam/gruyère/svizzero già fatti). FDC ID 170854 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
