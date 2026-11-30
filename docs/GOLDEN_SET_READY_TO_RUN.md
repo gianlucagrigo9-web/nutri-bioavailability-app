@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Beans, pinto, immature seeds, frozen, unprepared — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_pinto_immaturi_congelati` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagioli_pinto_secchi_raw` (FDC 175199, semi maturi secchi) e `food_fagioli_pinto_in_scatola` (FDC 175201, in scatola), entrambi solo "Pronti" e semi maturi — qui invece semi immaturi congelati, mai coperto). FDC ID 169958 confermato esplicitamente in pagina getfoodfacts.com ("FDC 169958", SR Legacy, **15/17 nutrienti**: mancano vitamina K e beta-carotene).
+- **Nutrienti**: **15/17**. Per 100g: energia 170kcal, proteine 9,80g, grassi 0,50g, carboidrati 32,5g, fibra 5,70g, calcio 58,0mg, ferro 3,00mg, magnesio 60,0mg, zinco 0,77mg, rame 0,098mg, selenio 1,50µg, folato totale 50,0µg, acido folico 0µg esplicito, vitamina B12 0µg, vitamina C 1,00mg.
+- **Analogia usata**: `food_fagioli_borlotti_secchi_raw` (legume crudo/non cotto, stessa famiglia botanica, già eseguito sul DB reale).
+- **Categoria dieta**: `plant_non_fruit` (legumi).
+- **Matrice**: nuova `fagioli_pinto_immaturi_congelati`.
+- **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=raw` (congelato, non preparato/non cotto).
+
+```
+npm run add-food -- --fdc-id=169958 --food-id=food_fagioli_pinto_immaturi_congelati \
+  --name-it="Fagioli, pinto, semi immaturi, congelati, non preparati" \
+  --matrix-id=fagioli_pinto_immaturi_congelati --matrix-description-it="Fagioli pinto, semi immaturi congelati" --baseline-cooking-state=raw \
+  --analogy-food-id=food_fagioli_borlotti_secchi_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169958 --food-id=food_fagioli_pinto_immaturi_congelati \
+  --name-it="Fagioli, pinto, semi immaturi, congelati, non preparati" \
+  --matrix-id=fagioli_pinto_immaturi_congelati --matrix-description-it="Fagioli pinto, semi immaturi congelati" --baseline-cooking-state=raw \
+  --analogy-food-id=food_fagioli_borlotti_secchi_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Chicken, breast, meat and skin, cooked, fried, flour — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_petto_pelle_fritto_farina` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_pollo_petto_pelle_crudo` (FDC 171474, solo "Pronto" in questa stessa coda, non ancora nel database) — stato di cottura diverso, fritto impanato nella farina). FDC ID 171476 confermato direttamente sulla pagina ufficiale `fdc.nal.usda.gov/portal-data/external/171476` (**SR Legacy**, foodClass FinalFood, **15/17 nutrienti**: mancano vitamina K e beta-carotene).
