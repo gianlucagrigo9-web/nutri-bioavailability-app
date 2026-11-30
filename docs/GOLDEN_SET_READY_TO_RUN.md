@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Pork, cured, ham, boneless, extra lean (approximately 5% fat), roasted — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_disossato_magro_extra_cotto` (nuovo, verificato con `grep`, zero occorrenze — **rappresentante** del cluster "prosciutto disossato cotto" (FDC 167871 extra lean roasted; varianti accodate non aperte separatamente: 168296 extra lean+regular roasted, 168295 extra lean+regular unheated, 168111 low sodium extra lean roasted, 169906 low sodium extra lean+regular roasted — stesso prodotto, solo trim grasso/sodio/riscaldamento diversi, vedi coda). FDC ID 167871 (SR Legacy, NDB 10134 confermato su recipal.com, "NBD ID: 10134" esplicito).
+- **Nutrienti**: 17/17 (macro per 100g diretti dalla meta description, micro convertiti dalla porzione 1 cup/140g).
+- **Analogia**: `food_lonza_di_maiale_cotta` (stesso animale, taglio di maiale cotto — già eseguita, verificata in `lotti_alimenti/lotto_08_applica.txt`).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=167871 --food-id=food_prosciutto_disossato_magro_extra_cotto \
+  --name-it="Prosciutto disossato, stagionato/cotto, extra magro (circa 5% grasso), arrosto" \
+  --matrix-id=prosciutto_disossato_magro_extra_cotto --matrix-description-it="Prosciutto disossato extra magro, cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167871 --food-id=food_prosciutto_disossato_magro_extra_cotto \
+  --name-it="Prosciutto disossato, stagionato/cotto, extra magro (circa 5% grasso), arrosto" \
+  --matrix-id=prosciutto_disossato_magro_extra_cotto --matrix-description-it="Prosciutto disossato extra magro, cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_ceci_cotti_con_sale` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_ceci_in_scatola` FDC 173800 (in scatola) e da `food_chickpeas_raw` FDC 173756 (crudo): qui bolliti freschi con sale aggiunto). FDC ID 173799 (SR Legacy, getfoodfacts.com, "FDC 173799" esplicito).
