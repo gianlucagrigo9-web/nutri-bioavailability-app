@@ -16,6 +16,50 @@
 
 ## Pronti
 
+### Cowpeas, catjang, mature seeds, raw — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagiolo_occhio_catjang_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_fagioli_dall_occhio_raw`: catjang è una sottospecie/varietà distinta di *Vigna unguiculata* da quella "black-eyed pea" già in DB). FDC ID 175208 (SR Legacy, NDB 16060 — coincide con `ndb_number` della checklist; tools.myfooddata.com + recipeland.com, nome pagina esatto su entrambe).
+- **Nutrienti**: 10/17 (mancano magnesio, zinco, rame, manganese, selenio, vitamina K — assenti dalle pagine consultate; vitamina A stimata ~33 IU/100g da fonte secondaria con conversione non ufficiale, non contata come affidabile).
+- **Analogia**: `food_fagioli_dall_occhio_raw` (stessa specie *Vigna unguiculata*, varietà diversa).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Fabaceae.
+
+```
+npm run add-food -- --fdc-id=175208 --food-id=food_fagiolo_occhio_catjang_raw \
+  --name-it="Fagiolo dall'occhio, varieta catjang, semi maturi, crudo" \
+  --matrix-id=fagiolo_occhio_catjang_raw --matrix-description-it="Fagiolo dall'occhio catjang, semi maturi, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fagioli_dall_occhio_raw \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175208 --food-id=food_fagiolo_occhio_catjang_raw \
+  --name-it="Fagiolo dall'occhio, varieta catjang, semi maturi, crudo" \
+  --matrix-id=fagiolo_occhio_catjang_raw --matrix-description-it="Fagiolo dall'occhio catjang, semi maturi, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fagioli_dall_occhio_raw \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Cowpeas, catjang, mature seeds, cooked, boiled, without salt — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagiolo_occhio_catjang_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 175209 (SR Legacy, NDB 16061 — coincide con `ndb_number` della checklist; recipal.com, "NBD ID: 16061" esplicito).
+- **Nutrienti**: 16/17 (manca solo vitamina K).
+- **Analogia**: `food_fagiolo_occhio_catjang_raw` (stesso alimento, crudo, voce sopra nello stesso turno).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Fabaceae.
+
+```
+npm run add-food -- --fdc-id=175209 --food-id=food_fagiolo_occhio_catjang_cotto \
+  --name-it="Fagiolo dall'occhio, varieta catjang, semi maturi, bollito, senza sale" \
+  --matrix-id=fagiolo_occhio_catjang_cotto --matrix-description-it="Fagiolo dall'occhio catjang, semi maturi, bollito" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagiolo_occhio_catjang_raw \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175209 --food-id=food_fagiolo_occhio_catjang_cotto \
+  --name-it="Fagiolo dall'occhio, varieta catjang, semi maturi, bollito, senza sale" \
+  --matrix-id=fagiolo_occhio_catjang_cotto --matrix-description-it="Fagiolo dall'occhio catjang, semi maturi, bollito" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagiolo_occhio_catjang_raw \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Egg, whole, dried — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_uovo_intero_essiccato` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172188 (SR Legacy, tools.myfooddata.com, URL con "172188" esplicito, nome pagina "Dried Eggs").
