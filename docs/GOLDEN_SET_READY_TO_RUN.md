@@ -16,6 +16,72 @@
 
 ## Pronti
 
+### Pork, cured, ham, center slice, separable lean and fat, unheated — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_fetta_centrale_non_riscaldato` (nuovo, verificato con `grep`, zero occorrenze — taglio "center slice" (fetta centrale, disossata) distinto dai tagli girello/stinco/fetta "water added" già coperti). FDC ID 168283 (SR Legacy, getfoodfacts.com, "FDC 168283" esplicito).
+- **Nutrienti**: 16/17 (manca solo vitamina K).
+- **Analogia**: `food_prosciutto_cotto` (prosciutto di maiale, cotto/affettato, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=168283 --food-id=food_prosciutto_fetta_centrale_non_riscaldato \
+  --name-it="Prosciutto di maiale, fetta centrale, magro e grasso, non riscaldato" \
+  --matrix-id=prosciutto_fetta_centrale --matrix-description-it="Prosciutto fetta centrale, non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_prosciutto_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168283 --food-id=food_prosciutto_fetta_centrale_non_riscaldato \
+  --name-it="Prosciutto di maiale, fetta centrale, magro e grasso, non riscaldato" \
+  --matrix-id=prosciutto_fetta_centrale --matrix-description-it="Prosciutto fetta centrale, non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_prosciutto_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Chicken, broilers or fryers, leg, meat only, raw — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_coscia_intera_carne_raw` (nuovo, verificato con `grep`, zero occorrenze — "leg" USDA = coscia intera (thigh+drumstick), senza pelle; distinto da `food_coscia_di_pollo_raw` FDC 173627 "thigh, meat only" (solo coscia superiore) e da `food_coscia_intera_pollo_pelle_raw` FDC 172378 "pronto" ma non eseguito (con pelle)). FDC ID 173619 (SR Legacy, NDB 5080 — coincide con `ndb_number` della checklist; recipal.com, "NBD ID: 5080" esplicito).
+- **Nutrienti**: 17/17 (record completo, alcuni valori derivati per arrotondamento dalla pagina ma coerenti).
+- **Analogia**: `food_coscia_di_pollo_raw` (pollo, carne scura senza pelle, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=173619 --food-id=food_pollo_coscia_intera_carne_raw \
+  --name-it="Pollo, coscia intera, solo carne, cruda" \
+  --matrix-id=pollo_coscia_intera_carne_raw --matrix-description-it="Pollo coscia intera, solo carne, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_pollo_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173619 --food-id=food_pollo_coscia_intera_carne_raw \
+  --name-it="Pollo, coscia intera, solo carne, cruda" \
+  --matrix-id=pollo_coscia_intera_carne_raw --matrix-description-it="Pollo coscia intera, solo carne, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_pollo_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Chicken, broilers or fryers, leg, meat only, cooked, roasted — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_coscia_intera_carne_arrosto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172380 (SR Legacy, NDB 5082 — coincide con `ndb_number` della checklist; recipal.com, "NBD ID: 5082" esplicito).
+- **Nutrienti**: 17/17 (record completo, alcuni valori derivati per arrotondamento dalla pagina ma coerenti).
+- **Analogia**: `food_coscia_di_pollo_cotta` (pollo, carne scura senza pelle, cotta, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=172380 --food-id=food_pollo_coscia_intera_carne_arrosto \
+  --name-it="Pollo, coscia intera, solo carne, arrosto" \
+  --matrix-id=pollo_coscia_intera_carne_arrosto --matrix-description-it="Pollo coscia intera, solo carne, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172380 --food-id=food_pollo_coscia_intera_carne_arrosto \
+  --name-it="Pollo, coscia intera, solo carne, arrosto" \
+  --matrix-id=pollo_coscia_intera_carne_arrosto --matrix-description-it="Pollo coscia intera, solo carne, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
 ### Cowpeas, catjang, mature seeds, raw — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_fagiolo_occhio_catjang_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_fagioli_dall_occhio_raw`: catjang è una sottospecie/varietà distinta di *Vigna unguiculata* da quella "black-eyed pea" già in DB). FDC ID 175208 (SR Legacy, NDB 16060 — coincide con `ndb_number` della checklist; tools.myfooddata.com + recipeland.com, nome pagina esatto su entrambe).
