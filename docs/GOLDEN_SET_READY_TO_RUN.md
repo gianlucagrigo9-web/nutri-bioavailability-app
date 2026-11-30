@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Egg, white, dried, stabilized, glucose reduced — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_albume_uovo_essiccato_glucosio_ridotto` (nuovo, verificato con `grep`, zero occorrenze — distinto dalle varianti "flakes" FDC 173426 e "powder" FDC 173427, entrambe ancora solo accodate come ⚠ in lotti precedenti, non eseguite: questo è un terzo NDB/FDC separato, "dried" senza qualificatore di forma). FDC ID 170895 (SR Legacy, NDB 1258 confermato su recipal.com, "NBD ID: 1258" esplicito).
+- **Nutrienti**: 17/17 (valori per 100g dati direttamente per i 4 macro dalla meta description della pagina, resto convertito dalla porzione 1 cup/107g).
+- **Analogia**: `food_albume_uovo_raw` (stesso prodotto base, albume crudo — già eseguita, verificata in `lotti_alimenti/lotto_14_applica.txt`).
+- **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=170895 --food-id=food_albume_uovo_essiccato_glucosio_ridotto \
+  --name-it="Albume d'uovo, essiccato, stabilizzato, a ridotto contenuto di glucosio" \
+  --matrix-id=albume_uovo_essiccato --matrix-description-it="Albume d'uovo essiccato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170895 --food-id=food_albume_uovo_essiccato_glucosio_ridotto \
+  --name-it="Albume d'uovo, essiccato, stabilizzato, a ridotto contenuto di glucosio" \
+  --matrix-id=albume_uovo_essiccato --matrix-description-it="Albume d'uovo essiccato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Rice, white, long-grain, regular, unenriched, cooked without salt — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_riso_bianco_non_arricchito_cotto` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_bianco_cotto` FDC 168935 "bollito CON sale", e da `food_riso_bianco_arricchito_cotto` FDC 168878 "arricchito", voce pronta sopra: qui invece non arricchito e senza sale). FDC ID 169757 (SR Legacy, NDB 20445 confermato su recipal.com, "NBD ID: 20445" esplicito).
