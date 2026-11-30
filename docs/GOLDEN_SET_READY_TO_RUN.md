@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Fish, sucker, white, cooked, dry heat — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pesce_sucker_bianco_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172002 (**SR Legacy**, NDB 15217 corrispondente nella checklist, nome esatto, pagina recipal.com, **14/17 nutrienti**: mancano vitamina K, beta-carotene, acido folico — folato mostrato come "DFE").
+- **Nutrienti**: **14/17**. Per 100g: energia 119,0kcal, proteine 21,49g, grassi 2,97g, carboidrati 0g, fibra 0g, calcio 88,7mg, ferro 1,69mg, magnesio 36,3mg, zinco 0,97mg, rame 0,24mg, selenio 16,1µg, folato ~16,1µg (DFE), vitamina B12 2,34µg, vitamina C 0mg (micronutrienti convertiti dalla porzione 124g di pagina).
+- **Analogia usata**: `food_merluzzo_cotto` (merluzzo, pesce magro bianco cotto, già eseguito sul DB reale — stessa convenzione usata per il pesce spot cotto in questo stesso lotto).
+- **Categoria dieta**: `meat_fish` (pesce).
+- **Matrice**: nuova `pesce_sucker_bianco`.
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=dry_heat_cooked`.
+
+```
+npm run add-food -- --fdc-id=172002 --food-id=food_pesce_sucker_bianco_cotto \
+  --name-it="Pesce sucker, bianco, cotto, calore secco" \
+  --matrix-id=pesce_sucker_bianco --matrix-description-it="Pesce sucker, bianco" --baseline-cooking-state=dry_heat_cooked \
+  --analogy-food-id=food_merluzzo_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172002 --food-id=food_pesce_sucker_bianco_cotto \
+  --name-it="Pesce sucker, bianco, cotto, calore secco" \
+  --matrix-id=pesce_sucker_bianco --matrix-description-it="Pesce sucker, bianco" --baseline-cooking-state=dry_heat_cooked \
+  --analogy-food-id=food_merluzzo_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Margarine-like, margarine-butter blend, soybean oil and butter — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_margarina_burro_olio_soia` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_margarina_burro_80_senza_sale`, FDC 169052, già in coda, stesso tipo di prodotto ma record USDA diverso — qui matrice "margarine-butter blend, soybean oil and butter"). FDC ID 172339 confermato esplicitamente in pagina getfoodfacts.com ("SR Legacy, FDC 172339", **17/17 nutrienti completo**).
