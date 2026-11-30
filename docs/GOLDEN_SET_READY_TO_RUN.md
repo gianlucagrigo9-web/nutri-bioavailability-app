@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Pasta, gluten-free, corn and rice flour, cooked — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pasta_mais_riso_senza_glutine_cotta` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_pasta_riso_integrale_senza_glutine_cotta` già pronto (TINKYADA, solo riso) — qui miscela mais+riso). FDC ID 173265 (**SR Legacy**, NDB 20657 confermato esplicitamente su recipal.com come "NBD ID: 20657" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi).
+- **Nutrienti**: **15/17**. Per 100g (macro dalla meta-descrizione diretta per 100g della fonte; micro convertiti dall'etichetta per porzione 1 tazza=141g, stesso rapporto, nessun valore stimato): energia 179,0kcal, proteine 3,2g, grassi 1,0g, carboidrati 38,05g, fibra 1,4g, calcio 0mg (arrotondato in etichetta), ferro 0,21mg, magnesio 10,6mg, zinco 0,28mg, rame 0,021mg, selenio 2,1µg, folato 3,5µg (DFE), vitamina B12 0µg, vitamina C 0mg, vitamina K 0µg.
+- **Analogia usata**: `food_farina_di_riso_integrale_raw` (stessa categoria matrice cereali/pasta a base di riso, confermata eseguita in `lotti_alimenti/esito_lotto_06_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `pasta_mais_riso_senza_glutine`.
+- **Attributi**: `baseline-cooking-state=cooked`, `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=173265 --food-id=food_pasta_mais_riso_senza_glutine_cotta \
+  --name-it="Pasta di mais e riso senza glutine, cotta" \
+  --matrix-id=pasta_mais_riso_senza_glutine --matrix-description-it="Pasta di mais e riso senza glutine, cotta" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173265 --food-id=food_pasta_mais_riso_senza_glutine_cotta \
+  --name-it="Pasta di mais e riso senza glutine, cotta" \
+  --matrix-id=pasta_mais_riso_senza_glutine --matrix-description-it="Pasta di mais e riso senza glutine, cotta" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Beef, New Zealand, imported, flank, separable lean and fat, raw — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_flank_nz_crudo` (nuovo, verificato con `grep`, zero occorrenze; primo "flank" in pipeline, distinto da eye round/brisket già pronti). FDC ID 174746 (**SR Legacy**, NDB 23459 confermato dal checklist USDA, nome esatto su triagemethod.com (dati "USDA FoodData Central (CC0)", riga "SR (USDA Standard Reference Legacy)"), **15/17 nutrienti**: mancano folato e vitamina K).
