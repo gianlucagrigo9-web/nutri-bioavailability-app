@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Beef, New Zealand, imported, chuck eye roll, lean and fat, raw — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_chuck_eye_roll_nz_crudo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173100 (**SR Legacy**, NDB 23453 corrispondente nella checklist, nome esatto, pagina recipal.com, **13/17 nutrienti**: mancano folato totale, acido folico, vitamina K, beta-carotene).
+- **Variante NON preparata in questo turno** (stesso taglio: lean+fat cooked braised e lean only cooked braised — ridondanti con questo crudo rappresentativo): FDC 173099 e 173076 — vedi coda PRD.
+- **Nutrienti**: **13/17**. Per 100g: energia 181kcal, proteine 19,38g, grassi 11,45g, carboidrati 0g, fibra 0g, calcio ~8,8mg, ferro ~1,9mg, magnesio ~17,5mg, zinco ~4,5mg, rame ~0,09mg, selenio ~1,8µg, vitamina B12 ~2,1µg, vitamina C 0mg (micronutrienti convertiti dalla porzione 4oz/114g di pagina).
+- **Analogia usata**: `food_bistecca_di_manzo_raw` (manzo, crudo, stessa specie, già nel DB reale).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Matrice**: nuova `manzo_chuck_eye_roll_nz`.
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173100 --food-id=food_manzo_chuck_eye_roll_nz_crudo \
+  --name-it="Manzo, Nuova Zelanda, chuck eye roll, magro e grasso, crudo" \
+  --matrix-id=manzo_chuck_eye_roll_nz --matrix-description-it="Manzo, chuck eye roll neozelandese" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173100 --food-id=food_manzo_chuck_eye_roll_nz_crudo \
+  --name-it="Manzo, Nuova Zelanda, chuck eye roll, magro e grasso, crudo" \
+  --matrix-id=manzo_chuck_eye_roll_nz --matrix-description-it="Manzo, chuck eye roll neozelandese" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Beans, pinto, immature seeds, frozen, unprepared — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_fagioli_pinto_immaturi_congelati` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagioli_pinto_secchi_raw` (FDC 175199, semi maturi secchi) e `food_fagioli_pinto_in_scatola` (FDC 175201, in scatola), entrambi solo "Pronti" e semi maturi — qui invece semi immaturi congelati, mai coperto). FDC ID 169958 confermato esplicitamente in pagina getfoodfacts.com ("FDC 169958", SR Legacy, **15/17 nutrienti**: mancano vitamina K e beta-carotene).
