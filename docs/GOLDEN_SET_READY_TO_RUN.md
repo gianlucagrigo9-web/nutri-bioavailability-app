@@ -16,6 +16,291 @@
 
 ## Pronti
 
+### Beans, navy, mature seeds, canned (SR Legacy) — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_navy_sr_in_scatola` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagioli_navy_in_scatola` già "pronto" — quello è FDC 2644286 Foundation Foods "sodium added, drained and rinsed", questo è un record SR Legacy diverso, FDC 173747, "canned" generico). FDC ID 173747 (**SR Legacy**, NDB 16039 confermato esplicitamente in due fonti indipendenti — titolo pagina `gopherproxy.meulie.net/.../Beans-navy-mature-seeds-canned-16039.txt` e URL myfooddata — stesso numero del checklist USDA, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 113kcal, proteine 7,53g, grassi 0,43g, carboidrati 20,45g, fibra 5,1g, calcio 47mg, ferro 1,85mg, magnesio 47mg (nota di trasparenza: stesso valore numerico del calcio in entrambe le fonti indipendenti consultate — coincidenza plausibile per questo specifico record SR Legacy, non un errore di conversione nostro, dato riportato così com'è), zinco 0,77mg, rame 0,208mg, selenio 5,8µg, folato 62µg (DFE), vitamina B12 0µg, vitamina C 0,7mg, vitamina K 2,9µg, beta-carotene 0µg, altri carotenoidi 0 (alpha-carotene, beta-criptoxantina, licopene, luteina+zeaxantina).
+- **Analogia usata**: `food_fagioli_cannellini_bolliti` (legume bianco cotto, confermato eseguito in `docs/GOLDEN_SET_READY_TO_RUN.md` sezione Eseguiti — stessa categoria "fagiolo bianco cotto", navy e cannellini sono entrambi *Phaseolus vulgaris* bianchi).
+- **Categoria dieta**: `plant_non_fruit` (legume in scatola, nessun ingrediente animale).
+- **Matrice**: nuova `fagioli_navy_sr_in_scatola`.
+- **Attributi**: `baseline-cooking-state=canned`, `botanical-family=Fabaceae`.
+
+```
+npm run add-food -- --fdc-id=173747 --food-id=food_fagioli_navy_sr_in_scatola \
+  --name-it="Fagioli navy, in scatola" \
+  --matrix-id=fagioli_navy_sr_in_scatola --matrix-description-it="Fagioli navy in scatola" --baseline-cooking-state=canned \
+  --analogy-food-id=food_fagioli_cannellini_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173747 --food-id=food_fagioli_navy_sr_in_scatola \
+  --name-it="Fagioli navy, in scatola" \
+  --matrix-id=fagioli_navy_sr_in_scatola --matrix-description-it="Fagioli navy in scatola" --baseline-cooking-state=canned \
+  --analogy-food-id=food_fagioli_cannellini_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Pork, cured, ham with natural juices, rump, bone-in, separable lean and fat, heated, roasted — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_cotto_succo_naturale_magro_grasso` (nuovo, verificato con `grep`, zero occorrenze; primo prosciutto cotto con succhi naturali in pipeline). FDC ID 169170 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 177kcal, proteine 22,5g, grassi 9,39g, carboidrati 0,60g, fibra 0g, calcio 10,0mg, ferro 0,99mg, magnesio 21,0mg, zinco 2,35mg, rame 0,12mg, selenio 46,2µg, folato 1,00µg (DFE), vitamina B12 0,58µg, vitamina C 0mg, vitamina K 8,60µg (come menachinone-4, non fillochinone — forma tipica della carne, riportata così dalla fonte), beta-carotene 0µg, altri carotenoidi 0.
+- **Analogia usata**: `food_bistecca_di_manzo_cotta` (carne muscolare cotta, categoria generale heme-iron — stessa convenzione di analogie cross-specie già usata per trippa/lingua/rognone con `food_beef_liver_cooked`, nessun taglio di maiale ancora eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `prosciutto_cotto_succo_naturale_magro_grasso`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=169170 --food-id=food_prosciutto_cotto_succo_naturale_magro_grasso \
+  --name-it="Prosciutto cotto con succhi naturali (noce), magro e grasso, arrosto" \
+  --matrix-id=prosciutto_cotto_succo_naturale_magro_grasso --matrix-description-it="Prosciutto cotto con succhi naturali, lean and fat, arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_bistecca_di_manzo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169170 --food-id=food_prosciutto_cotto_succo_naturale_magro_grasso \
+  --name-it="Prosciutto cotto con succhi naturali (noce), magro e grasso, arrosto" \
+  --matrix-id=prosciutto_cotto_succo_naturale_magro_grasso --matrix-description-it="Prosciutto cotto con succhi naturali, lean and fat, arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_bistecca_di_manzo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Chicken, broilers or fryers, dark meat, meat and skin, cooked, roasted — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_coscia_pelle_arrosto` (nuovo, verificato con `grep`, zero occorrenze; carne scura con pelle, distinta dal petto già eseguito). FDC ID 171065 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **14/17 nutrienti**: mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **14/17**. Per 100g: energia 253kcal, proteine 26,0g, grassi 15,8g, carboidrati 0g, fibra 0g, calcio 15,0mg, ferro 1,36mg, magnesio 22,0mg, zinco 2,49mg, rame 0,077mg, selenio 20,2µg, folato 7,00µg (DFE), vitamina B12 0,29µg, vitamina C 0mg.
+- **Analogia usata**: `food_coscia_di_pollo_cotta` (coscia di pollo cotta, confermata eseguita sul DB reale — stesso taglio "carne scura", stesso stato di cottura).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_coscia_pelle_arrosto`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=171065 --food-id=food_pollo_coscia_pelle_arrosto \
+  --name-it="Pollo, carne scura (coscia/fuso), con pelle, cotto (arrosto)" \
+  --matrix-id=pollo_coscia_pelle_arrosto --matrix-description-it="Pollo carne scura con pelle, arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171065 --food-id=food_pollo_coscia_pelle_arrosto \
+  --name-it="Pollo, carne scura (coscia/fuso), con pelle, cotto (arrosto)" \
+  --matrix-id=pollo_coscia_pelle_arrosto --matrix-description-it="Pollo carne scura con pelle, arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Lamb, Australian, imported, fresh, leg, trotter off, bone-in, separable lean only, trimmed to 1/8" fat, cooked, roasted — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_coscia_trotter_off_magro_cotto` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_agnello_coscia_trotter_off_cotto`/`_crudo` (FDC 174895/174896, trim "lean and fat" — qui invece "lean only", FDC diverso)). FDC ID 172654 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **15/17 nutrienti**: mancano folato, vitamina K).
+- **Nutrienti**: **15/17**. Per 100g: energia 215kcal, proteine 32,1g, grassi 9,59g, carboidrati 0g, fibra 0g, calcio 4,00mg, ferro 2,55mg, magnesio 25,0mg, zinco 4,15mg, rame 0,15mg, selenio 8,80µg, vitamina B12 2,75µg, vitamina C 0mg, beta-carotene 0µg, altri carotenoidi 0.
+- **Analogia usata**: `food_agnello_cotto` (agnello generico cotto, confermato eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `agnello_coscia_trotter_off_magro_cotto`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=172654 --food-id=food_agnello_coscia_trotter_off_magro_cotto \
+  --name-it="Agnello australiano, coscio (trotter off), magro, cotto (arrosto)" \
+  --matrix-id=agnello_coscia_trotter_off_magro_cotto --matrix-description-it="Agnello australiano coscio trotter off, lean only, arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172654 --food-id=food_agnello_coscia_trotter_off_magro_cotto \
+  --name-it="Agnello australiano, coscio (trotter off), magro, cotto (arrosto)" \
+  --matrix-id=agnello_coscia_trotter_off_magro_cotto --matrix-description-it="Agnello australiano coscio trotter off, lean only, arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beef, New Zealand, imported, flank, separable lean only, raw — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_flank_nz_magro_raw` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_manzo_flank_nz_crudo` (FDC 174746, trim "lean and fat" — qui "lean only", FDC diverso)). FDC ID 173078 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **15/17 nutrienti**: mancano folato, vitamina K).
+- **Nutrienti**: **15/17**. Per 100g: energia 142kcal, proteine 20,5g, grassi 6,67g, carboidrati 0g, fibra 0g, calcio 4,00mg, ferro 1,57mg, magnesio 20,0mg, zinco 4,33mg, rame 0,046mg, selenio 3,50µg, vitamina B12 1,56µg, vitamina C 0mg, beta-carotene 0µg, altri carotenoidi 0.
+- **Analogia usata**: `food_bistecca_di_manzo_raw` (manzo crudo generico, confermato eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `manzo_flank_nz_magro`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173078 --food-id=food_manzo_flank_nz_magro_raw \
+  --name-it="Manzo, Nuova Zelanda, flank, magro (senza grasso visibile), crudo" \
+  --matrix-id=manzo_flank_nz_magro --matrix-description-it="Manzo NZ flank, lean only" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173078 --food-id=food_manzo_flank_nz_magro_raw \
+  --name-it="Manzo, Nuova Zelanda, flank, magro (senza grasso visibile), crudo" \
+  --matrix-id=manzo_flank_nz_magro --matrix-description-it="Manzo NZ flank, lean only" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Cherries, sour, red, raw — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_ciliegie_acide_raw` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_ciliegie_raw` (ciliegie dolci) già eseguito). FDC ID 173954 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 50,0kcal, proteine 1,00g, grassi 0,30g, carboidrati 12,2g, fibra 1,60g, calcio 16,0mg, ferro 0,32mg, magnesio 9,00mg, zinco 0,10mg, rame 0,10mg, selenio 0µg, folato 8,00µg (DFE), vitamina B12 0µg, vitamina C 10,0mg, vitamina K 2,10µg, beta-carotene 770µg, altri carotenoidi: luteina+zeaxantina 85,0µg, alpha-carotene 0µg, beta-criptoxantina 0µg, licopene 0µg.
+- **Analogia usata**: `food_ciliegie_raw` (ciliegie dolci crude, confermate eseguite sul DB reale — stesso frutto, cultivar diversa).
+- **Categoria dieta**: `fresh_fruit`.
+- **Matrice**: nuova `ciliegie_acide`.
+- **Attributi**: `carotenoid-matrix-state=raw_intact` (beta-carotene reale e non nullo, crudo), `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173954 --food-id=food_ciliegie_acide_raw \
+  --name-it="Ciliegie acide (amarene), crude" \
+  --matrix-id=ciliegie_acide --matrix-description-it="Ciliegie acide crude" --baseline-cooking-state=raw \
+  --analogy-food-id=food_ciliegie_raw --carotenoid-matrix-state=raw_intact --diet-category=fresh_fruit
+```
+```
+npm run add-food -- --fdc-id=173954 --food-id=food_ciliegie_acide_raw \
+  --name-it="Ciliegie acide (amarene), crude" \
+  --matrix-id=ciliegie_acide --matrix-description-it="Ciliegie acide crude" --baseline-cooking-state=raw \
+  --analogy-food-id=food_ciliegie_raw --carotenoid-matrix-state=raw_intact --diet-category=fresh_fruit --apply
+```
+
+### Cheese, swiss, low fat — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_svizzero_lowfat_raw` (nuovo, verificato con `grep`, zero occorrenze; primo formaggio svizzero in pipeline). FDC ID 168141 (**SR Legacy**, NDB 43589 confermato esplicitamente su recipetips.com/recipal.com come "NBD ID: 43589" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene, altri carotenoidi).
+- **Nutrienti**: **15/17**. Per 100g (micro convertiti dall'etichetta per porzione 1 cup diced=132g, stesso rapporto 0,758 verificato anche sui macro contro la meta-descrizione diretta per 100g, nessun valore stimato): energia 179,0kcal, proteine 28,4g, grassi 5,1g, carboidrati 3,4g, fibra 0g, calcio 962mg, ferro 0,15mg, magnesio 37,9mg, zinco 3,86mg, rame 0,030mg, selenio 12,9µg, folato 7,58µg (DFE), vitamina B12 1,67µg, vitamina C 0mg, vitamina K 0,76µg.
+- **Analogia usata**: `food_formaggio_cheddar_raw` (formaggio stagionato, confermato eseguito sul DB reale — `food_formaggio_cheddar_lowfat_raw` esiste ma risulta solo "pronto", non ancora eseguito, quindi non utilizzabile come analogia).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `formaggio_svizzero_lowfat`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168141 --food-id=food_formaggio_svizzero_lowfat_raw \
+  --name-it="Formaggio svizzero, a ridotto contenuto di grassi" \
+  --matrix-id=formaggio_svizzero_lowfat --matrix-description-it="Formaggio svizzero light" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168141 --food-id=food_formaggio_svizzero_lowfat_raw \
+  --name-it="Formaggio svizzero, a ridotto contenuto di grassi" \
+  --matrix-id=formaggio_svizzero_lowfat --matrix-description-it="Formaggio svizzero light" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+```
+
+### Margarine-like, vegetable oil spread, fat-free, tub — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_margarina_vegetale_senza_grassi_vaschetta` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172353 (**SR Legacy**, NDB 4631 confermato esplicitamente su recipal.com come "NBD ID: 4631" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene, altri carotenoidi).
+- **Nutrienti**: **15/17**. Per 100g: energia 44,0kcal, proteine 0,1g, grassi 3,04g, carboidrati 4,34g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 0µg, folato 0µg (DFE), vitamina B12 0µg, vitamina C 0mg, vitamina K 0µg.
+- **Analogia usata**: `food_olio_di_cocco_raw` (altro grasso vegetale puro, confermato eseguito — stessa convenzione già usata per l'olio di foca barbata: analogia di categoria matrice, non di specie).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `margarina_vegetale_senza_grassi_vaschetta`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172353 --food-id=food_margarina_vegetale_senza_grassi_vaschetta \
+  --name-it="Margarina vegetale, senza grassi, in vaschetta" \
+  --matrix-id=margarina_vegetale_senza_grassi_vaschetta --matrix-description-it="Margarina vegetale senza grassi, vaschetta" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_cocco_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172353 --food-id=food_margarina_vegetale_senza_grassi_vaschetta \
+  --name-it="Margarina vegetale, senza grassi, in vaschetta" \
+  --matrix-id=margarina_vegetale_senza_grassi_vaschetta --matrix-description-it="Margarina vegetale senza grassi, vaschetta" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_cocco_raw --diet-category=plant_non_fruit --apply
+```
+
+### Pasta, gluten-free, corn, dry — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pasta_mais_senza_glutine_secca` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_pasta_mais_riso_senza_glutine_cotta` (mais+riso, cotta) — qui solo mais, secca/cruda; distinto anche dalle varianti di marca ANCIENT HARVEST/DE BOLES della stessa categoria USDA, non lavorate in questo turno, vedi coda ⚠). FDC ID 168899 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **14/17 nutrienti**: mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **14/17**. Per 100g: energia 357kcal, proteine 7,46g, grassi 2,08g, carboidrati 79,3g, fibra 11,0g, calcio 4,00mg, ferro 0,93mg, magnesio 119mg, zinco 1,79mg, rame 0,20mg, selenio 7,90µg, folato 25,0µg (DFE), vitamina B12 0µg, vitamina C 0mg.
+- **Analogia usata**: `food_pasta_integrale_raw` (pasta di cereale cruda/secca, confermata eseguita sul DB reale).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `pasta_mais_senza_glutine`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168899 --food-id=food_pasta_mais_senza_glutine_secca \
+  --name-it="Pasta di mais, senza glutine, secca" \
+  --matrix-id=pasta_mais_senza_glutine --matrix-description-it="Pasta di mais senza glutine" --baseline-cooking-state=raw \
+  --analogy-food-id=food_pasta_integrale_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168899 --food-id=food_pasta_mais_senza_glutine_secca \
+  --name-it="Pasta di mais, senza glutine, secca" \
+  --matrix-id=pasta_mais_senza_glutine --matrix-description-it="Pasta di mais senza glutine" --baseline-cooking-state=raw \
+  --analogy-food-id=food_pasta_integrale_raw --diet-category=plant_non_fruit --apply
+```
+
+### Beans, snap, green, microwaved — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagiolini_microonde` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagiolini_surgelati_microonde` (FDC 169964, "frozen, all styles, microwaved", già pronto) — qui record diverso, non surgelato). FDC ID 169965 (**SR Legacy**, NDB 11063 confermato nel checklist USDA, nome "Beans, snap, green, microwaved" — pagina recipal.com, **12/17 nutrienti**: valori micro derivati per proporzione da una porzione in etichetta arrotondata (1 cup, 116g, fattore /1,16) — mancano selenio, vitamina B12, vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **12/17**. Per 100g (macro dalla meta-descrizione diretta, micro derivati dalla porzione etichetta, arrotondamento nell'ordine del 5-10%, nessun valore inventato): energia 33,0kcal, proteine 2,31g, grassi 0,5g, carboidrati 6,41g, fibra ~3,4g, calcio ~52mg, ferro ~0,9mg, magnesio ~26mg, zinco ~0,34mg, rame ~0,09mg, folato ~47µg (DFE), vitamina C ~6,9mg.
+- **Analogia usata**: `food_fagiolini_cotti` (fagiolini verdi cotti, confermati eseguiti sul DB reale — stesso alimento, stato cotto).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `fagiolini_microonde`.
+- **Attributi**: `baseline-cooking-state=microwaved`, `botanical-family=Fabaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (stessa convenzione della gemella surgelata).
+
+```
+npm run add-food -- --fdc-id=169965 --food-id=food_fagiolini_microonde \
+  --name-it="Fagiolini verdi, cotti al microonde" \
+  --matrix-id=fagiolini_microonde --matrix-description-it="Fagiolini cotti al microonde" --baseline-cooking-state=microwaved \
+  --analogy-food-id=food_fagiolini_cotti --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169965 --food-id=food_fagiolini_microonde \
+  --name-it="Fagiolini verdi, cotti al microonde" \
+  --matrix-id=fagiolini_microonde --matrix-description-it="Fagiolini cotti al microonde" --baseline-cooking-state=microwaved \
+  --analogy-food-id=food_fagiolini_cotti --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Seeds, sunflower seed butter, with salt added — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_burro_semi_girasole_salato` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_burro_di_semi_di_girasole_raw` (senza sale, FDC diverso, già in coda)). FDC ID 168595 (**SR Legacy**, FDC esplicito nell'URL dedicato caloriefriend.azurewebsites.net (`168595-seeds-sunflower-seed-butter...`), NDB 12540 nel checklist, **14/17 nutrienti**: valori derivati per proporzione da porzione etichetta (1 tbsp=16g, fattore x6,25) — mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **14/17**. Per 100g (derivati dalla porzione etichetta, nessun valore stimato oltre la proporzione): energia 619kcal, proteine 17,5g, grassi 55g, carboidrati 23,1g, fibra 5,69g, calcio 63,8mg, ferro 4,13mg, magnesio 311mg, zinco 4,88mg, rame 1,63mg, selenio 104µg, folato 237µg (DFE), vitamina B12 0µg, vitamina C 2,69mg.
+- **Analogia usata**: `food_semi_di_girasole_tostati` (semi di girasole tostati, confermati eseguiti sul DB reale — stessa pianta, forma trasformata).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `burro_semi_girasole_salato`.
+- **Attributi**: `baseline-cooking-state=raw`, `botanical-family=Asteraceae`.
+
+```
+npm run add-food -- --fdc-id=168595 --food-id=food_burro_semi_girasole_salato \
+  --name-it="Burro di semi di girasole, con sale aggiunto" \
+  --matrix-id=burro_semi_girasole_salato --matrix-description-it="Burro di semi di girasole con sale" --baseline-cooking-state=raw \
+  --analogy-food-id=food_semi_di_girasole_tostati --botanical-family=Asteraceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168595 --food-id=food_burro_semi_girasole_salato \
+  --name-it="Burro di semi di girasole, con sale aggiunto" \
+  --matrix-id=burro_semi_girasole_salato --matrix-description-it="Burro di semi di girasole con sale" --baseline-cooking-state=raw \
+  --analogy-food-id=food_semi_di_girasole_tostati --botanical-family=Asteraceae --diet-category=plant_non_fruit --apply
+```
+
+### Oil, spotted seal (Alaska Native) — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_olio_foca_maculata_raw` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_olio_foca_barbata` (specie diversa, bearded seal/Oogruk, FDC 167611, già pronto)). FDC ID 167641 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo** — valori per lo più a 0, coerenti con un grasso puro).
+- **Nutrienti**: **17/17**. Per 100g: energia 894kcal, proteine 0g, grassi 99,3g, carboidrati 0g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 2,20µg, folato 0µg (DFE), vitamina B12 0µg, vitamina C 0mg, vitamina K 2,10µg (come menachinone-4; fillochinone 0µg), beta-carotene 0µg, altri carotenoidi 0 (luteina+zeaxantina, alpha-carotene, beta-criptoxantina, licopene tutti 0). Nota: retinolo/vitamina A RAE 1044µg riportati dalla fonte ma non tracciati nei 17 nutrienti dell'app.
+- **Analogia usata**: `food_olio_di_cocco_raw` (altro grasso puro ~100% lipidi, confermato eseguito — stessa convenzione già usata per l'olio di foca barbata: analogia di categoria matrice, non di specie).
+- **Categoria dieta**: `meat_fish` (grasso di mammifero marino, prodotto animale).
+- **Matrice**: nuova `olio_foca_maculata`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167641 --food-id=food_olio_foca_maculata_raw \
+  --name-it="Olio di foca maculata, alimentazione tradizionale Alaska Native" \
+  --matrix-id=olio_foca_maculata --matrix-description-it="Olio di foca maculata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_cocco_raw --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167641 --food-id=food_olio_foca_maculata_raw \
+  --name-it="Olio di foca maculata, alimentazione tradizionale Alaska Native" \
+  --matrix-id=olio_foca_maculata --matrix-description-it="Olio di foca maculata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_cocco_raw --diet-category=meat_fish --apply
+```
+
+### Seeds, sisymbrium sp. seeds, whole, dried — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_semi_sisymbrium_essiccati` (nuovo, seme mai coperto in questa pipeline, famiglia botanica Brassicaceae mai usata per un seme — solo per oli vegetali finora). FDC ID 168587 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **12/17 nutrienti**: mancano fibra (non riportata in forma affidabile), selenio, vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **12/17**. Per 100g: energia 318kcal, proteine 12,1g, grassi 4,60g, carboidrati 58,3g, calcio 1633mg (molto alto, coerente con un seme oleoso di piccole dimensioni), ferro 0,11mg, magnesio 314mg, zinco 0,30mg, rame 0,11mg, folato 95,0µg (DFE), vitamina B12 0µg, vitamina C 30,7mg.
+- **Analogia usata**: `food_semi_di_sesamo_raw` (piccolo seme oleoso essiccato, confermato eseguito sul DB reale — stessa convenzione già usata per i semi di papavero, categoria matrice "piccolo seme", non famiglia botanica).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `semi_sisymbrium_essiccati`.
+- **Attributi**: `botanical-family=Brassicaceae` (genere reale, famiglia senape/rucola selvatica); `matrix-category-calcium` e `carotenoid-matrix-state` omessi (NULL — nessuna analogia solida per la bioaccessibilità del calcio di questo seme di nicchia, non assunta).
+
+```
+npm run add-food -- --fdc-id=168587 --food-id=food_semi_sisymbrium_essiccati \
+  --name-it="Semi di sisymbrium (senape selvatica/khakshir), interi, essiccati" \
+  --matrix-id=semi_sisymbrium_essiccati --matrix-description-it="Semi di sisymbrium essiccati" --baseline-cooking-state=raw \
+  --analogy-food-id=food_semi_di_sesamo_raw --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168587 --food-id=food_semi_sisymbrium_essiccati \
+  --name-it="Semi di sisymbrium (senape selvatica/khakshir), interi, essiccati" \
+  --matrix-id=semi_sisymbrium_essiccati --matrix-description-it="Semi di sisymbrium essiccati" --baseline-cooking-state=raw \
+  --analogy-food-id=food_semi_di_sesamo_raw --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
 ### Mollusks, oyster, eastern, cooked, breaded and fried — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_ostriche_impanate_fritte` (nuovo, verificato con `grep`, zero occorrenze; distinta da `food_ostriche_raw`/`food_ostriche_cotte` già eseguite). FDC ID 171979 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **13/17 nutrienti**: mancano fibra, vitamina K, beta-carotene, altri carotenoidi).
