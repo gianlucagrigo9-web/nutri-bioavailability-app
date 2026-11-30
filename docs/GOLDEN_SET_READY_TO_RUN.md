@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Mollusks, oyster, eastern, cooked, breaded and fried — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_ostriche_impanate_fritte` (nuovo, verificato con `grep`, zero occorrenze; distinta da `food_ostriche_raw`/`food_ostriche_cotte` già eseguite). FDC ID 171979 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **13/17 nutrienti**: mancano fibra, vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **13/17**. Per 100g: energia 199kcal, proteine 8,77g, grassi 12,6g, carboidrati 11,6g (dovuti alla panatura), calcio 62,0mg, ferro 6,95mg, magnesio 58,0mg, zinco 87,1mg (valore elevato ma coerente con il noto altissimo contenuto di zinco delle ostriche, confermato dalla fonte), rame 4,29mg, selenio 66,5µg, folato 43,0µg (DFE), vitamina B12 15,6µg, vitamina C 3,80mg.
+- **Analogia usata**: `food_ostriche_raw` (ostriche crude, confermate eseguite in `lotti_alimenti/esito_lotto_07_applica.txt`).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `ostriche_impanate_fritte`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=171979 --food-id=food_ostriche_impanate_fritte \
+  --name-it="Ostriche, cotte, impanate e fritte" \
+  --matrix-id=ostriche_impanate_fritte --matrix-description-it="Ostriche impanate e fritte" --baseline-cooking-state=fried \
+  --analogy-food-id=food_ostriche_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171979 --food-id=food_ostriche_impanate_fritte \
+  --name-it="Ostriche, cotte, impanate e fritte" \
+  --matrix-id=ostriche_impanate_fritte --matrix-description-it="Ostriche impanate e fritte" --baseline-cooking-state=fried \
+  --analogy-food-id=food_ostriche_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Cheese, roquefort — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_formaggio_roquefort_raw` (nuovo, verificato con `grep`, zero occorrenze; primo roquefort in pipeline). FDC ID 171250 (**SR Legacy**, NDB 1039 confermato esplicitamente su recipal.com come "NBD ID: 1039" — stesso numero del checklist USDA —, **14/17 nutrienti**: mancano vitamina K, beta-carotene, altri carotenoidi).
