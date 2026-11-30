@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Lamb, Australian, imported, fresh, leg, trotter off, bone-in, separable lean and fat, trimmed to 1/8" fat, raw — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_coscia_trotter_off_crudo` (nuovo, verificato con `grep`, zero occorrenze; gemella cruda del cotto arrosto FDC 174895 appena pronto). FDC ID 174896 (**SR Legacy**, NDB 17458 confermato esplicitamente su recipal.com come "NBD ID: 17458" — stesso numero del checklist USDA —, **13/17 nutrienti**: mancano folato, vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **13/17**. Per 100g (macro dalla meta-descrizione diretta per 100g della fonte; micro convertiti dall'etichetta per porzione 4oz=114g, stesso rapporto, nessun valore stimato): energia 175,0kcal, proteine 21,95g, grassi 9,73g, carboidrati 0,0g, fibra 0g, calcio 0mg, ferro 2,1mg, magnesio 21,9mg, zinco 2,7mg, rame 0,09mg, selenio 7,0µg, vitamina B12 1,6µg, vitamina C 0mg.
+- **Analogia usata**: `food_agnello_raw` (agnello crudo, confermato eseguito in `lotti_alimenti/esito_lotto_02_applica.txt`).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `agnello_coscia_trotter_off_crudo`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174896 --food-id=food_agnello_coscia_trotter_off_crudo \
+  --name-it="Agnello australiano, coscia (trotter off), con osso, magro e grasso, crudo" \
+  --matrix-id=agnello_coscia_trotter_off_crudo --matrix-description-it="Agnello australiano, coscia trotter off, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_agnello_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174896 --food-id=food_agnello_coscia_trotter_off_crudo \
+  --name-it="Agnello australiano, coscia (trotter off), con osso, magro e grasso, crudo" \
+  --matrix-id=agnello_coscia_trotter_off_crudo --matrix-description-it="Agnello australiano, coscia trotter off, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_agnello_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Lamb, Australian, imported, fresh, leg, trotter off, bone-in, separable lean and fat, trimmed to 1/8" fat, cooked, roasted — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_agnello_coscia_trotter_off_cotto` (nuovo, verificato con `grep`, zero occorrenze; taglio "trotter off" distinto dal "sirloin half" già pronto FDC 174407 — gemella cruda FDC 174896 in coda ⚠, stesso taglio/trim, solo stato di cottura diverso, preparata in un prossimo turno). FDC ID 174895 (**SR Legacy**, NDB 17457 confermato esplicitamente su recipal.com come "NBD ID: 17457" — stesso numero del checklist USDA —, **13/17 nutrienti**: mancano folato, vitamina K, beta-carotene, altri carotenoidi).
