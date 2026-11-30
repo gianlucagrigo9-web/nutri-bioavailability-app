@@ -16,6 +16,50 @@
 
 ## Pronti
 
+### Beef, New Zealand, imported, rump centre, separable lean only, raw — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_nz_rump_centre_magro_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_manzo_nz_rump_centre_raw` FDC 174750 lean+fat, ancora solo "Pronto" non eseguito, quindi non usabile come analogia). FDC ID 174749 (SR Legacy, NDB 23466 confermato su recipal.com, "NBD ID: 23466" esplicito).
+- **Nutrienti**: 15/17 (mancano folato DFE, vitamina K; dati per 100g dedotti dalla porzione 113g di etichetta).
+- **Analogia**: `food_bistecca_di_manzo_raw` (manzo magro crudo generico, già eseguita — verificata in `lotti_alimenti/lotto_07_applica.txt`).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=174749 --food-id=food_manzo_nz_rump_centre_magro_raw \
+  --name-it="Manzo neozelandese, rump centre, magro, crudo" \
+  --matrix-id=manzo_nz_rump_centre_magro_raw --matrix-description-it="Manzo NZ rump centre, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174749 --food-id=food_manzo_nz_rump_centre_magro_raw \
+  --name-it="Manzo neozelandese, rump centre, magro, crudo" \
+  --matrix-id=manzo_nz_rump_centre_magro_raw --matrix-description-it="Manzo NZ rump centre, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beef, New Zealand, imported, rump centre, separable lean and fat, cooked, fast fried — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_nz_rump_centre_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174748 (SR Legacy, NDB 23465 confermato su recipal.com, "NBD ID: 23465" esplicito).
+- **Nutrienti**: 15/17 (mancano folato DFE, vitamina K; dati per 100g dedotti dalla porzione 85g di etichetta).
+- **Analogia**: `food_bistecca_di_manzo_cotta` (manzo magro cotto generico, già eseguita — verificata in `lotti_alimenti/lotto_09_applica.txt`).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=174748 --food-id=food_manzo_nz_rump_centre_cotto \
+  --name-it="Manzo neozelandese, rump centre, magro+grasso, cotto (fritto)" \
+  --matrix-id=manzo_nz_rump_centre_cotto --matrix-description-it="Manzo NZ rump centre, magro+grasso, cotto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174748 --food-id=food_manzo_nz_rump_centre_cotto \
+  --name-it="Manzo neozelandese, rump centre, magro+grasso, cotto (fritto)" \
+  --matrix-id=manzo_nz_rump_centre_cotto --matrix-description-it="Manzo NZ rump centre, magro+grasso, cotto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Rice, white, long-grain, regular, raw, enriched — preparato 2026-11-30 dal task (250° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_riso_bianco_arricchito_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_bianco_raw`, FDC 169756 "raw, UNENRICHED", già eseguito). FDC ID 168877 (SR Legacy, getfoodfacts.com, "FDC 168877" esplicito).
