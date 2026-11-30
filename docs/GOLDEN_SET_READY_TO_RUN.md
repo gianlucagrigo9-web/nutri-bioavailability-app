@@ -16,6 +16,30 @@
 
 ## Pronti
 
+### Blueberries, wild, canned, heavy syrup, drained — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_mirtilli_selvatici_sciroppo` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_mirtilli_raw` (esecuito), `food_mirtilli_essiccati_zuccherati`/`food_mirtilli_congelati_zuccherati` (preparati in questo stesso lotto) e `food_mirtilli_selvatici_alaska_raw` (solo "Pronto", FDC diverso) — qui selvatici in scatola, sciroppo denso). FDC ID 168180 (**SR Legacy**, NDB 9353 corrispondente nella checklist, nome esatto, pagina recipal.com, **12/17 nutrienti**: mancano rame, selenio, vitamina B12, beta-carotene, acido folico).
+- **Nutrienti**: **12/17**. Per 100g (convertiti da porzione 1 cup/319g): energia 107kcal, proteine 0,56g, grassi 0,34g, carboidrati 28,32g, fibra 5,0g, calcio 18,8mg, ferro 2,2mg, magnesio 6,3mg, zinco 0,13mg, folato ~7,8µg (DFE), vitamina C 0,31mg, vitamina K 14,7µg.
+- **Analogia usata**: `food_mirtilli_raw` (stessa specie/famiglia botanica, già nel DB reale).
+- **Categoria dieta**: `plant_non_fruit` (frutta in scatola/sciroppata — esclusa da `fresh_fruit`, stessa logica già usata per i mirtilli essiccati/congelati in questo lotto).
+- **Matrice**: nuova `mirtilli_selvatici_sciroppo`.
+- **Attributi**: `botanical-family=Ericaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (inscatolamento/trattamento termico disgrega la matrice), `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=168180 --food-id=food_mirtilli_selvatici_sciroppo \
+  --name-it="Mirtilli, selvatici, in scatola, sciroppo denso, scolati" \
+  --matrix-id=mirtilli_selvatici_sciroppo --matrix-description-it="Mirtilli selvatici in scatola, sciroppo" --baseline-cooking-state=canned \
+  --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168180 --food-id=food_mirtilli_selvatici_sciroppo \
+  --name-it="Mirtilli, selvatici, in scatola, sciroppo denso, scolati" \
+  --matrix-id=mirtilli_selvatici_sciroppo --matrix-description-it="Mirtilli selvatici in scatola, sciroppo" --baseline-cooking-state=canned \
+  --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Fish, trout, brook, raw, New York State — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_trota_di_torrente_ny_raw` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_trota_raw`/`food_trota_cotta`, trota iridea d'allevamento già nel DB reale — qui specie/rilevamento diverso, "brook trout"/salmerino di fonte, rilevamento New York State). FDC ID 175181 (**SR Legacy**, NDB 15274 corrispondente nella checklist, nome esatto, pagina recipal.com, **11/17 nutrienti**: mancano selenio, folato totale, vitamina C, vitamina K, beta-carotene, acido folico).
