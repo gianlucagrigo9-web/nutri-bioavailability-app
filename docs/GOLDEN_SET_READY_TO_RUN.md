@@ -16,6 +16,50 @@
 
 ## Pronti
 
+### Rice, white, short-grain, raw, unenriched — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_grano_corto_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_bianco_raw` (chicco lungo) e da `food_riso_bianco_grano_medio_raw` (chicco medio): qui chicco corto, bianco, non arricchito). FDC ID 168931 (SR Legacy, tools.myfooddata.com, URL con "168931" esplicito nel path).
+- **Nutrienti**: 13/17 (mancano fibra, vitamina A, vitamina K, selenio — assenti dal record).
+- **Analogia**: `food_riso_bianco_raw` (stesso riso bianco non arricchito, chicco lungo — già eseguita).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=168931 --food-id=food_riso_bianco_grano_corto_raw \
+  --name-it="Riso bianco, chicco corto, non arricchito, crudo" \
+  --matrix-id=riso_bianco_grano_corto_raw --matrix-description-it="Riso bianco chicco corto, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168931 --food-id=food_riso_bianco_grano_corto_raw \
+  --name-it="Riso bianco, chicco corto, non arricchito, crudo" \
+  --matrix-id=riso_bianco_grano_corto_raw --matrix-description-it="Riso bianco chicco corto, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Rice, white, short-grain, cooked, unenriched — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_grano_corto_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168932 (SR Legacy, getfoodfacts.com, "FDC 168932" esplicito).
+- **Nutrienti**: 13/17 (mancano fibra -dato in conflitto sulla pagina-, vitamina A, vitamina K, selenio — assenti dal record).
+- **Analogia**: `food_riso_bianco_grano_corto_raw` (stesso riso, crudo, voce sopra nello stesso turno).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=168932 --food-id=food_riso_bianco_grano_corto_cotto \
+  --name-it="Riso bianco, chicco corto, non arricchito, cotto" \
+  --matrix-id=riso_bianco_grano_corto_cotto --matrix-description-it="Riso bianco chicco corto, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_grano_corto_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168932 --food-id=food_riso_bianco_grano_corto_cotto \
+  --name-it="Riso bianco, chicco corto, non arricchito, cotto" \
+  --matrix-id=riso_bianco_grano_corto_cotto --matrix-description-it="Riso bianco chicco corto, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_grano_corto_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Rice, white, medium-grain, raw, unenriched — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_riso_bianco_grano_medio_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_bianco_raw` (chicco lungo) e da `food_riso_integrale_grano_medio_raw` (integrale): qui chicco medio, bianco, non arricchito). FDC ID 169760 (SR Legacy, getfoodfacts.com, "FDC 169760" esplicito).
