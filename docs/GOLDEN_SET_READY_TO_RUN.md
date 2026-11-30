@@ -16,6 +16,160 @@
 
 ## Pronti
 
+### Cheese, swiss, low sodium — preparato 2026-11-30 dal task (244° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_svizzero_basso_sodio` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168124 (**SR Legacy**, getfoodfacts.com FDC esplicito in pagina, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 374kcal, proteine 28,4g, grassi 27,4g, carboidrati 3,40g, fibra 0g, calcio 961mg, ferro 0,17mg, magnesio 36,0mg, zinco 3,90mg, rame 0,032mg, selenio 12,5µg, folato 6,00µg (DFE), vitamina B12 1,68µg, vitamina C 0mg, vitamina K 2,40µg, beta-carotene 69,0µg, altri carotenoidi (alpha-carotene/beta-criptoxantina/licopene/luteina+zeaxantina) tutti 0.
+- **Analogia usata**: `food_formaggio_svizzero_raw` (stesso tipo di formaggio, FDC 171251, confermato eseguito sul DB reale).
+- **Categoria dieta**: `egg_dairy` (formaggio).
+- **Matrice**: nuova `formaggio_svizzero_basso_sodio`.
+- **Attributi**: nessun attributo categorico aggiuntivo (dairy, nessuna analogia calcio/carotenoidi applicabile).
+
+```
+npm run add-food -- --fdc-id=168124 --food-id=food_formaggio_svizzero_basso_sodio \
+  --name-it="Formaggio svizzero, a basso contenuto di sodio" \
+  --matrix-id=formaggio_svizzero_basso_sodio --matrix-description-it="Formaggio svizzero, basso sodio" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_svizzero_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168124 --food-id=food_formaggio_svizzero_basso_sodio \
+  --name-it="Formaggio svizzero, a basso contenuto di sodio" \
+  --matrix-id=formaggio_svizzero_basso_sodio --matrix-description-it="Formaggio svizzero, basso sodio" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_svizzero_raw --diet-category=egg_dairy --apply
+```
+
+### Seeds, sunflower seed flour, partially defatted — preparato 2026-11-30 dal task (244° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_farina_semi_girasole_parz_sgrassata` (nuovo, verificato con `grep`, zero occorrenze; prima farina di semi della pipeline). FDC ID 170156 (**SR Legacy**, getfoodfacts.com FDC esplicito in pagina, **14/17 nutrienti**: mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **14/17**. Per 100g: energia 326kcal, proteine 48,1g, grassi 1,61g, carboidrati 35,8g, fibra 5,20g, calcio 114mg, ferro 6,62mg, magnesio 346mg, zinco 4,95mg, rame 1,71mg, selenio 58,2µg, folato 222µg (DFE), vitamina B12 0µg, vitamina C 1,30mg.
+- **Analogia usata**: `food_semi_di_girasole_tostati` (stesso seme, *Helianthus annuus*, confermato eseguito sul DB reale).
+- **Categoria dieta**: `plant_non_fruit` (seme/farina).
+- **Matrice**: nuova `farina_semi_girasole_parz_sgrassata`.
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted` (farina, matrice disgregata dalla macinazione/sgrassatura), `botanical-family=Asteraceae`.
+
+```
+npm run add-food -- --fdc-id=170156 --food-id=food_farina_semi_girasole_parz_sgrassata \
+  --name-it="Farina di semi di girasole, parzialmente sgrassata" \
+  --matrix-id=farina_semi_girasole_parz_sgrassata --matrix-description-it="Farina di semi di girasole, parzialmente sgrassata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_semi_di_girasole_tostati --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Asteraceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170156 --food-id=food_farina_semi_girasole_parz_sgrassata \
+  --name-it="Farina di semi di girasole, parzialmente sgrassata" \
+  --matrix-id=farina_semi_girasole_parz_sgrassata --matrix-description-it="Farina di semi di girasole, parzialmente sgrassata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_semi_di_girasole_tostati --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Asteraceae --diet-category=plant_non_fruit --apply
+```
+
+### Lamb, Australian, imported, fresh, leg, whole (shank and sirloin), separable lean and fat, trimmed to 1/8" fat, cooked, roasted — preparato 2026-11-30 dal task (244° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_coscia_lombata_australiano_trim18_cotto` (nuovo, verificato con `grep`, zero occorrenze; distinto dall'omonimo "coscia_lombata_australiano_cotto" senza indicazione di trim già citato in coda di lotti precedenti ma mai eseguito). FDC ID 174404 (**SR Legacy**, getfoodfacts.com FDC esplicito in pagina — nota: il checklist tronca la descrizione a "separable lean and fat,"; la pagina conferma che il record completo è "...trimmed to 1/8\" fat, cooked, roasted", non crudo come ipotizzabile dal solo troncamento, **11/17 nutrienti**: mancano fibra (dichiarata "not declared" sulla fonte), folato, vitamina C, vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **11/17**. Per 100g: energia 244kcal, proteine 25,2g, grassi 15,1g, carboidrati 0g, calcio 11,0mg, ferro 2,03mg, magnesio 23,0mg, zinco 4,43mg, rame 0,15mg, selenio 5,70µg, vitamina B12 3,03µg.
+- **Analogia usata**: `food_agnello_cotto` (agnello generico cotto, confermato eseguito sul DB reale — stesso stato di cottura).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `agnello_coscia_lombata_australiano_trim18_cotto`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=174404 --food-id=food_agnello_coscia_lombata_australiano_trim18_cotto \
+  --name-it="Agnello australiano, coscio (lombata), trimmato a 1/8 di pollice di grasso, cotto, arrosto" \
+  --matrix-id=agnello_coscia_lombata_australiano_trim18_cotto --matrix-description-it="Agnello australiano coscio lombata, trim 1/8, arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174404 --food-id=food_agnello_coscia_lombata_australiano_trim18_cotto \
+  --name-it="Agnello australiano, coscio (lombata), trimmato a 1/8 di pollice di grasso, cotto, arrosto" \
+  --matrix-id=agnello_coscia_lombata_australiano_trim18_cotto --matrix-description-it="Agnello australiano coscio lombata, trim 1/8, arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beef, New Zealand, imported, flat, separable lean only, raw — preparato 2026-11-30 dal task (244° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_flat_nz_magro_raw` (nuovo, verificato con `grep`, zero occorrenze; primo taglio "flat" della pipeline). FDC ID 173080 (**SR Legacy**, getfoodfacts.com FDC esplicito in pagina, **15/17 nutrienti**: mancano folato, vitamina K).
+- **Nutrienti**: **15/17**. Per 100g: energia 154kcal, proteine 21,3g, grassi 7,69g, carboidrati 0g, fibra 0g, calcio 5,00mg, ferro 1,90mg, magnesio 20,0mg, zinco 5,44mg, rame 0,12mg, selenio 1,00µg, vitamina B12 2,85µg, vitamina C 0mg, beta-carotene 0µg, altri carotenoidi tutti 0.
+- **Analogia usata**: `food_bistecca_di_manzo_raw` (manzo crudo generico, confermato eseguito sul DB reale — stesso stato crudo).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `manzo_flat_nz_magro_raw`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173080 --food-id=food_manzo_flat_nz_magro_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, taglio flat, magro (separable lean only), crudo" \
+  --matrix-id=manzo_flat_nz_magro_raw --matrix-description-it="Manzo NZ flat, lean only, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173080 --food-id=food_manzo_flat_nz_magro_raw \
+  --name-it="Manzo, Nuova Zelanda, importato, taglio flat, magro (separable lean only), crudo" \
+  --matrix-id=manzo_flat_nz_magro_raw --matrix-description-it="Manzo NZ flat, lean only, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Cream substitute, flavored, powdered — preparato 2026-11-30 dal task (244° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_crema_sostitutiva_polvere_aromatizzata` (nuovo, verificato con `grep`, zero occorrenze; distinto dalla versione liquida `food_crema_sostitutiva_liquida_aromatizzata` FDC 173453 già pronta nel 243° lotto — forma in polvere, FDC diverso). FDC ID 172214 (**SR Legacy**, NDB 1206 confermato esplicitamente nel titolo pagina mirror ("01206"), stesso numero del checklist USDA — FDC non mostrato nella pagina ma NDB coerente con `ndb_number` del checklist, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 482kcal, proteine 0,68g, grassi 21,47g, carboidrati 75,42g, fibra 1,2g, calcio 5mg, ferro 0,63mg, magnesio 17mg, zinco 0,23mg, rame 0,135mg, selenio 1,3µg, folato 1µg (DFE), vitamina B12 0µg, vitamina C 0mg, vitamina K 9,1µg, beta-carotene 0µg, altri carotenoidi: luteina+zeaxantina 1µg, resto 0.
+- **Analogia usata**: `food_formaggio_cremoso_raw` (prodotto cremoso a base di derivati del latte — sodio caseinato tipico di questi creamer —, confermato eseguito sul DB reale; stessa logica del creamer liquido già pronto).
+- **Categoria dieta**: `egg_dairy` (contiene tipicamente sodio caseinato, derivato del latte — non vegano, vegetariano sì — stessa motivazione della versione liquida FDC 173453).
+- **Matrice**: nuova `crema_sostitutiva_polvere_aromatizzata`.
+- **Attributi**: nessun attributo categorico aggiuntivo.
+
+```
+npm run add-food -- --fdc-id=172214 --food-id=food_crema_sostitutiva_polvere_aromatizzata \
+  --name-it="Sostituto della panna, aromatizzato, in polvere" \
+  --matrix-id=crema_sostitutiva_polvere_aromatizzata --matrix-description-it="Sostituto della panna in polvere, aromatizzato" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cremoso_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172214 --food-id=food_crema_sostitutiva_polvere_aromatizzata \
+  --name-it="Sostituto della panna, aromatizzato, in polvere" \
+  --matrix-id=crema_sostitutiva_polvere_aromatizzata --matrix-description-it="Sostituto della panna in polvere, aromatizzato" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cremoso_raw --diet-category=egg_dairy --apply
+```
+
+### Cherries, tart, dried, sweetened (Includes foods for USDA's Food Distribution Program) — preparato 2026-11-30 dal task (244° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_ciliegie_acide_secche_zuccherate` (nuovo, verificato con `grep`, zero occorrenze; prima ciliegia essiccata della pipeline, distinta dalla ciliegia acida cruda FDC 173954 già eseguita). FDC ID 171708 (**SR Legacy**, getfoodfacts.com FDC esplicito in pagina, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 333kcal, proteine 1,25g, grassi 0,73g, carboidrati 80,5g, fibra 2,50g, calcio 38,0mg, ferro 0,68mg, magnesio 22,0mg, zinco 0,25mg, rame 0,23mg, selenio 0,40µg, folato 11,0µg (DFE), vitamina B12 0µg, vitamina C 19,3mg, vitamina K 5,10µg, beta-carotene 1697µg, altri carotenoidi: luteina+zeaxantina 173µg, resto 0.
+- **Analogia usata**: `food_prugne_secche_raw` (frutta essiccata stesso genere botanico *Prunus*, stessa categoria di processo — essiccazione —, confermata eseguita sul DB reale).
+- **Categoria dieta**: `plant_non_fruit` (frutta SECCA: esclusa esplicitamente dalla definizione ristretta di `fresh_fruit` — non `fresh_fruit` nonostante sia frutta, per analogia con la congelata già trattata come `plant_non_fruit` nel 240° lotto).
+- **Matrice**: nuova `ciliegie_acide_secche_zuccherate`.
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted` (essiccazione, matrice disgregata), `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=171708 --food-id=food_ciliegie_acide_secche_zuccherate \
+  --name-it="Ciliegie acide, essiccate, zuccherate" \
+  --matrix-id=ciliegie_acide_secche_zuccherate --matrix-description-it="Ciliegie acide essiccate, zuccherate" --baseline-cooking-state=raw \
+  --analogy-food-id=food_prugne_secche_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171708 --food-id=food_ciliegie_acide_secche_zuccherate \
+  --name-it="Ciliegie acide, essiccate, zuccherate" \
+  --matrix-id=ciliegie_acide_secche_zuccherate --matrix-description-it="Ciliegie acide essiccate, zuccherate" --baseline-cooking-state=raw \
+  --analogy-food-id=food_prugne_secche_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+```
+
+### Pasta, whole grain, 51% whole wheat, remaining enriched semolina, dry (Includes foods for USDA's Food Distribution Program) — preparato 2026-11-30 dal task (244° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pasta_51_integrale_secca` (nuovo, verificato con `grep`, zero occorrenze; distinta dalla pasta integrale non arricchita FDC 169738 già eseguita — qui 51% integrale con semola rimanente arricchita). FDC ID 172025 (**SR Legacy**, getfoodfacts.com FDC esplicito in pagina, **13/17 nutrienti**: mancano vitamina B12, vitamina C, beta-carotene, altri carotenoidi — assenti, non cercati nella pagina).
+- **Nutrienti**: **13/17**. Per 100g: energia 361kcal, proteine 13,2g, grassi 2,55g, carboidrati 73,3g, fibra 11,3g, calcio 25,0mg, ferro 3,41mg, magnesio 94,0mg, zinco 2,20mg, rame 0,39mg, selenio 76,8µg, folato 114µg (totale, DFE 153µg), vitamina K 0,90µg.
+- **Analogia usata**: `food_pasta_integrale_raw` (pasta integrale cruda/secca, confermata eseguita sul DB reale — stesso stato "secco/crudo").
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `pasta_51_integrale_secca`.
+- **Attributi**: `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=172025 --food-id=food_pasta_51_integrale_secca \
+  --name-it="Pasta integrale 51% (semola rimanente arricchita), secca" \
+  --matrix-id=pasta_51_integrale_secca --matrix-description-it="Pasta integrale 51%, secca" --baseline-cooking-state=raw \
+  --analogy-food-id=food_pasta_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172025 --food-id=food_pasta_51_integrale_secca \
+  --name-it="Pasta integrale 51% (semola rimanente arricchita), secca" \
+  --matrix-id=pasta_51_integrale_secca --matrix-description-it="Pasta integrale 51%, secca" --baseline-cooking-state=raw \
+  --analogy-food-id=food_pasta_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Beans, snap, yellow, canned, no salt added, drained solids — preparato 2026-11-30 dal task (243° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_fagiolini_gialli_in_scatola_senza_sale` (nuovo, verificato con `grep`, zero occorrenze; primo fagiolino giallo/cera in pipeline). FDC ID 169375 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
