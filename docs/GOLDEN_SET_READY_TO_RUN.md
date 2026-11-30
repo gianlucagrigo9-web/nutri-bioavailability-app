@@ -16,6 +16,50 @@
 
 ## Pronti
 
+### Broccoli, frozen, chopped, cooked, boiled, drained, without salt — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_broccoli_surgelato_tritato_senza_sale` (nuovo, verificato con `grep`, zero occorrenze — primo broccolo in pipeline). FDC ID 169969 (SR Legacy, NDB 11093 confermato su recipal.com, "NBD ID: 11093" esplicito).
+- **Nutrienti**: 17/17.
+- **Analogia**: `food_cavolfiore_cotto` (stessa famiglia Brassicaceae, verdura cotta — già eseguita).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Brassicaceae. **Carotenoid matrix state**: cooked_or_disrupted.
+
+```
+npm run add-food -- --fdc-id=169969 --food-id=food_broccoli_surgelato_tritato_senza_sale \
+  --name-it="Broccoli, surgelati, tritati, cotti (bolliti), sgocciolati, senza sale" \
+  --matrix-id=broccoli_surgelato_tritato --matrix-description-it="Broccoli surgelati tritati cotti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_cavolfiore_cotto \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169969 --food-id=food_broccoli_surgelato_tritato_senza_sale \
+  --name-it="Broccoli, surgelati, tritati, cotti (bolliti), sgocciolati, senza sale" \
+  --matrix-id=broccoli_surgelato_tritato --matrix-description-it="Broccoli surgelati tritati cotti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_cavolfiore_cotto \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
+### Broccoli, frozen, chopped, cooked, boiled, drained, with salt — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_broccoli_surgelato_tritato_con_sale` (nuovo, verificato con `grep`, zero occorrenze — distinto dalla voce "senza sale" sopra: sodio 260mg/100g contro 10,9mg/100g, differenza reale). FDC ID 168511 (SR Legacy, NDB 11743 confermato su recipal.com, "NBD ID: 11743" esplicito).
+- **Nutrienti**: 17/17.
+- **Analogia**: `food_cavolfiore_cotto` (stessa famiglia Brassicaceae, verdura cotta — già eseguita).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Brassicaceae. **Carotenoid matrix state**: cooked_or_disrupted.
+
+```
+npm run add-food -- --fdc-id=168511 --food-id=food_broccoli_surgelato_tritato_con_sale \
+  --name-it="Broccoli, surgelati, tritati, cotti (bolliti), sgocciolati, con sale" \
+  --matrix-id=broccoli_surgelato_tritato_con_sale --matrix-description-it="Broccoli surgelati tritati cotti, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_cavolfiore_cotto \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168511 --food-id=food_broccoli_surgelato_tritato_con_sale \
+  --name-it="Broccoli, surgelati, tritati, cotti (bolliti), sgocciolati, con sale" \
+  --matrix-id=broccoli_surgelato_tritato_con_sale --matrix-description-it="Broccoli surgelati tritati cotti, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_cavolfiore_cotto \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Egg, whole, cooked, hard-boiled — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_uovo_sodo_cotto` (nuovo, verificato con `grep`, zero occorrenze — primo "uovo intero" in pipeline, distinto da `food_albume_uovo_raw`/`food_tuorlo_uovo_raw` già eseguiti, che sono le componenti separate crude). FDC ID 173424 (SR Legacy, NDB 1129 confermato su recipal.com, "NBD ID: 1129" esplicito).
