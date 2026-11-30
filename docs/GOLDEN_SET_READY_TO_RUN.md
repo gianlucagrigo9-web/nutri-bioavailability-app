@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Cheese, pasteurized process, pimento — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_pimento_processato_raw` (nuovo, verificato con `grep`, zero occorrenze; primo formaggio "pimento" in pipeline, distinto da americano/cheddar/edam/gruyère/svizzero già fatti). FDC ID 170854 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 375kcal, proteine 22,1g, grassi 31,2g, carboidrati 1,73g, fibra 0,10g, calcio 614mg, ferro 0,42mg, magnesio 22,0mg, zinco 2,98mg, rame 0,033mg, selenio 14,5µg, folato 8,00µg (DFE), vitamina B12 0,70µg, vitamina C 2,30mg, vitamina K 2,90µg, beta-carotene 150µg, altri carotenoidi 30µg (alfa-carotene 12 + luteina/zeaxantina 18, beta-criptoxantina e licopene 0).
+- **Analogia usata**: `food_formaggio_cheddar_raw` (formaggio vaccino processato/stagionato, confermato eseguito in `lotti_alimenti/esito_lotto_11_applica.txt`).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `formaggio_pimento_processato`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170854 --food-id=food_formaggio_pimento_processato_raw \
+  --name-it="Formaggio fuso pastorizzato, al pimento" \
+  --matrix-id=formaggio_pimento_processato --matrix-description-it="Formaggio fuso pastorizzato, al pimento" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170854 --food-id=food_formaggio_pimento_processato_raw \
+  --name-it="Formaggio fuso pastorizzato, al pimento" \
+  --matrix-id=formaggio_pimento_processato --matrix-description-it="Formaggio fuso pastorizzato, al pimento" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+```
+
 ### Pasta, gluten-free, brown rice flour, cooked, TINKYADA — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pasta_riso_integrale_senza_glutine_cotta` (nuovo, verificato con `grep`, zero occorrenze; distinta da `food_pasta_di_riso_raw`, ancora solo "Pronta" e non eseguita, quindi non usabile come analogia). FDC ID 172026 (**SR Legacy**, NDB 20654 confermato esplicitamente su recipal.com come "NBD ID: 20654" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi, non riportati separatamente dalla fonte, solo "vitamina A 0mcg" complessivo non scomposto).
