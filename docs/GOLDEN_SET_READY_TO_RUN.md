@@ -16,6 +16,50 @@
 
 ## Pronti
 
+### Cream, sour, reduced fat, cultured — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_panna_acida_light_raw` (nuovo — distinta da `food_panna_acida_raw` (panna acida normale, FDC 171257, già eseguita sul DB reale). Verificato con `grep`, zero occorrenze). FDC ID 171256 (**SR Legacy** per nome/etichettatura, pagina `triagemethod.com/tools/human-nutrition-explorer/food/cream-sour-reduced-fat-cultured.html`, nome esatto e dataType "SR (USDA Standard Reference Legacy)" su ogni riga, pannello 17/17 completo. **Nota di trasparenza — riapertura di un ⚠ precedente**: questo stesso FDC/alimento risulta valutato ⚠ in un lotto precedente non numerato esplicitamente (citato in `docs/PRD.md` come "panna acida reduced fat", scartato allora perché triagemethod.com "non dichiara un FDC ID univoco" e nessuna pagina getfoodfacts.com alternativa per la variante reduced-fat) — mai scritto come `FDC 171256` letterale, quindi non intercettato dallo script di copertura. Riaperto qui perché lotti successivi di questa stessa pipeline (dal 237° lotto in poi) hanno esplicitamente accettato la convenzione "triagemethod.com con nome esatto e pannello coerente, FDC non mostrato" come fonte sufficiente quando il pannello è completo e coerente — stesso standard già applicato al riso UNCLE BEN'S in questo stesso lotto).
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 135kcal, proteine 2,9g, grassi 12,0g, carboidrati 4,3g, fibra 0g, calcio 104mg, ferro 0,07mg, magnesio 10,0mg, zinco 0,50mg, rame 0,02mg, selenio 2,1µg, beta-carotene 23,0µg, altri carotenoidi (alfa-carotene, beta-criptoxantina) entrambi 0µg espliciti, vitamina C 0,90mg, folato (DFE) 11,0µg, vitamina B12 0,30µg, vitamina K1 0,60µg.
+- **Analogia usata**: `food_panna_acida_raw` (panna acida normale, stesso prodotto fermentato, già eseguita sul DB reale).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `panna_acida_light_raw`.
+- **Attributi**: nessun attributo categorico aggiuntivo oltre ai default, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171256 --food-id=food_panna_acida_light_raw \
+  --name-it="Panna acida, a basso contenuto di grassi, fermentata" \
+  --matrix-id=panna_acida_light_raw --matrix-description-it="Panna acida, a basso contenuto di grassi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_panna_acida_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171256 --food-id=food_panna_acida_light_raw \
+  --name-it="Panna acida, a basso contenuto di grassi, fermentata" \
+  --matrix-id=panna_acida_light_raw --matrix-description-it="Panna acida, a basso contenuto di grassi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_panna_acida_raw --diet-category=egg_dairy --apply
+```
+
+### Salmon, red (sockeye), filets with skin, smoked (Alaska Native) — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_salmone_sockeye_affumicato_pelle_raw` (nuovo — distinto dal salmone sockeye in scatola (FDC 175174/173693, 247° lotto) e dall'aringa affumicata (kippered) già eseguita: qui filetto affumicato con pelle, non in scatola. Verificato con `grep`, zero occorrenze). FDC ID 169813 (SR Legacy presunto, serie American Indian/Alaska Native; pagina `recipal.com/ingredients/7206-...` nome esatto "Salmon, red (sockeye), filets with skin, smoked (Alaska Native)", **NDB ID 35190** citato come fonte USDA).
+- **Nutrienti**: **15/17** (mancano beta-carotene e altri carotenoidi — pagina non riporta scomposizione vitamina A, solo "Vitamin A 30mcg" non attribuibile al beta-carotene). Per 100g: energia 345kcal, proteine 61g (60,62g da meta-dati), grassi 11g (11,43g da meta-dati), carboidrati 0g esplicito, fibra 0g esplicito, calcio 60mg, ferro 1,1mg, magnesio 60mg, zinco 1,1mg, rame 0,1mg, selenio 76µg, vitamina C 0mg esplicito, folato (DFE) 10µg, vitamina B12 18,1µg, vitamina K 0µg esplicito.
+- **Analogia usata**: `food_salmon_cooked` (Golden Set originale, già eseguito sul DB reale — stessa convenzione "pesce affumicato" già usata per altri pesci affumicati in questa pipeline).
+- **Categoria dieta**: `meat_fish` (pesce).
+- **Matrice**: nuova `salmone_sockeye_affumicato_pelle_raw`.
+- **Attributi**: `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `botanical_family` omesso (NULL), `baseline_cooking_state=smoked`, `is_fortified_folate` omesso (false), `is_heme_iron` non forzato (pesce, ferro prevalentemente non-eme, stessa convenzione già usata per altri pesci in questa pipeline).
+
+```
+npm run add-food -- --fdc-id=169813 --food-id=food_salmone_sockeye_affumicato_pelle_raw \
+  --name-it="Salmone rosso (sockeye), filetti con pelle, affumicato (Alaska Native)" \
+  --matrix-id=salmone_sockeye_affumicato_pelle_raw --matrix-description-it="Salmone sockeye, filetti con pelle, affumicato" --baseline-cooking-state=smoked \
+  --analogy-food-id=food_salmon_cooked --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169813 --food-id=food_salmone_sockeye_affumicato_pelle_raw \
+  --name-it="Salmone rosso (sockeye), filetti con pelle, affumicato (Alaska Native)" \
+  --matrix-id=salmone_sockeye_affumicato_pelle_raw --matrix-description-it="Salmone sockeye, filetti con pelle, affumicato" --baseline-cooking-state=smoked \
+  --analogy-food-id=food_salmon_cooked --diet-category=meat_fish --apply
+```
+
 ### Rice, brown, parboiled, cooked, UNCLE BEN'S — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_riso_integrale_parboiled_unclebens_cotto` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_integrale_cotto` (grano lungo, già eseguito) e da `food_riso_integrale_grano_medio_cotto` (247° lotto, ancora solo "Pronta"): qui è la varietà parboiled di marca). FDC ID 173263 (**SR Legacy**, pagina `triagemethod.com/tools/human-nutrition-explorer/food/rice-brown-parboiled-cooked-uncle-bens.html`, nome esatto incl. marca e dataType "USDA Standard Reference Legacy" espliciti. **Nota di trasparenza**: FDC ID non mostrato esplicitamente in pagina, accettato per la stessa convenzione già usata altrove in questa pipeline per pagine triagemethod.com con nome esatto e pannello coerente).
