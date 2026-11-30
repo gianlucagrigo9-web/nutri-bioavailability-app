@@ -16,6 +16,94 @@
 
 ## Pronti
 
+### Rice, white, medium-grain, raw, unenriched — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_grano_medio_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_bianco_raw` (chicco lungo) e da `food_riso_integrale_grano_medio_raw` (integrale): qui chicco medio, bianco, non arricchito). FDC ID 169760 (SR Legacy, getfoodfacts.com, "FDC 169760" esplicito).
+- **Nutrienti**: 13/17 (mancano fibra -dato in conflitto sulla pagina-, vitamina A, vitamina K, selenio — assenti dal record).
+- **Analogia**: `food_riso_bianco_raw` (stesso riso bianco non arricchito, chicco lungo — già eseguita).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=169760 --food-id=food_riso_bianco_grano_medio_raw \
+  --name-it="Riso bianco, chicco medio, non arricchito, crudo" \
+  --matrix-id=riso_bianco_grano_medio_raw --matrix-description-it="Riso bianco chicco medio, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169760 --food-id=food_riso_bianco_grano_medio_raw \
+  --name-it="Riso bianco, chicco medio, non arricchito, crudo" \
+  --matrix-id=riso_bianco_grano_medio_raw --matrix-description-it="Riso bianco chicco medio, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Rice, white, medium-grain, cooked, unenriched — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_grano_medio_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168930 (SR Legacy, NDB 20451 confermato su recipal.com, "NBD ID: 20451" esplicito).
+- **Nutrienti**: 15/17 (mancano vitamina K e selenio, assenti dalla pagina).
+- **Analogia**: `food_riso_bianco_grano_medio_raw` (stesso riso, crudo, voce sopra nello stesso turno).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=168930 --food-id=food_riso_bianco_grano_medio_cotto \
+  --name-it="Riso bianco, chicco medio, non arricchito, cotto" \
+  --matrix-id=riso_bianco_grano_medio_cotto --matrix-description-it="Riso bianco chicco medio, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_grano_medio_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168930 --food-id=food_riso_bianco_grano_medio_cotto \
+  --name-it="Riso bianco, chicco medio, non arricchito, cotto" \
+  --matrix-id=riso_bianco_grano_medio_cotto --matrix-description-it="Riso bianco chicco medio, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_grano_medio_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Rice, white, medium-grain, raw, enriched — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_grano_medio_arricchito_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto dalla voce "non arricchito" sopra: folato DFE 386µg/100g contro 9µg/100g, differenza da arricchimento). FDC ID 168879 (SR Legacy, getfoodfacts.com, "FDC 168879" esplicito).
+- **Nutrienti**: 16/17 (manca solo vitamina K).
+- **Analogia**: `food_riso_bianco_grano_medio_raw` (stesso riso, non arricchito, voce sopra nello stesso turno).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=168879 --food-id=food_riso_bianco_grano_medio_arricchito_raw \
+  --name-it="Riso bianco, chicco medio, arricchito, crudo" \
+  --matrix-id=riso_bianco_grano_medio_arricchito_raw --matrix-description-it="Riso bianco chicco medio arricchito, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_grano_medio_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168879 --food-id=food_riso_bianco_grano_medio_arricchito_raw \
+  --name-it="Riso bianco, chicco medio, arricchito, crudo" \
+  --matrix-id=riso_bianco_grano_medio_arricchito_raw --matrix-description-it="Riso bianco chicco medio arricchito, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_grano_medio_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Rice, white, medium-grain, enriched, cooked — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_grano_medio_arricchito_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168880 (SR Legacy, getfoodfacts.com, "FDC 168880" esplicito).
+- **Nutrienti**: 16/17 (manca solo vitamina K).
+- **Analogia**: `food_riso_bianco_grano_medio_arricchito_raw` (stesso riso arricchito, crudo, voce sopra nello stesso turno).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=168880 --food-id=food_riso_bianco_grano_medio_arricchito_cotto \
+  --name-it="Riso bianco, chicco medio, arricchito, cotto" \
+  --matrix-id=riso_bianco_grano_medio_arricchito_cotto --matrix-description-it="Riso bianco chicco medio arricchito, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_grano_medio_arricchito_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168880 --food-id=food_riso_bianco_grano_medio_arricchito_cotto \
+  --name-it="Riso bianco, chicco medio, arricchito, cotto" \
+  --matrix-id=riso_bianco_grano_medio_arricchito_cotto --matrix-description-it="Riso bianco chicco medio arricchito, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_grano_medio_arricchito_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Broccoli, frozen, chopped, cooked, boiled, drained, without salt — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_broccoli_surgelato_tritato_senza_sale` (nuovo, verificato con `grep`, zero occorrenze — primo broccolo in pipeline). FDC ID 169969 (SR Legacy, NDB 11093 confermato su recipal.com, "NBD ID: 11093" esplicito).
