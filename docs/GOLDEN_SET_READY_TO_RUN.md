@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Beans, pinto, mature seeds, sprouted, cooked, boiled, drained, without salt — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_pinto_germogliati_bolliti` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagioli_pinto_immaturi_congelati` preparato in questo stesso lotto, `food_fagioli_pinto_secchi_raw` e `food_fagioli_pinto_in_scatola` già in coda — qui semi maturi germogliati, cotti). FDC ID 170087 confermato esplicitamente in pagina getfoodfacts.com ("FDC 170087", SR Legacy, **13/17 nutrienti**: mancano fibra, vitamina K, beta-carotene, acido folico). **Variante NON preparata in questo turno** (stesso tipo, con sale): FDC 169319 — vedi coda PRD.
+- **Nutrienti**: **13/17**. Per 100g: energia 22,0kcal, proteine 1,86g, grassi 0,32g, carboidrati 4,10g, calcio 15,0mg, ferro 0,66mg, magnesio 18,0mg, zinco 0,17mg, rame 0,11mg, selenio 0,60µg, folato totale 29,0µg, vitamina B12 0µg, vitamina C 6,10mg.
+- **Analogia usata**: `food_fagioli_neri_cotti` (legume cotto bollito, stessa famiglia botanica, già eseguito sul DB reale).
+- **Categoria dieta**: `plant_non_fruit` (legumi).
+- **Matrice**: nuova `fagioli_pinto_germogliati_cotti`.
+- **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=170087 --food-id=food_fagioli_pinto_germogliati_bolliti \
+  --name-it="Fagioli, pinto, semi maturi, germogliati, cotti, bolliti, scolati, senza sale" \
+  --matrix-id=fagioli_pinto_germogliati_cotti --matrix-description-it="Fagioli pinto germogliati, cotti" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagioli_neri_cotti --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170087 --food-id=food_fagioli_pinto_germogliati_bolliti \
+  --name-it="Fagioli, pinto, semi maturi, germogliati, cotti, bolliti, scolati, senza sale" \
+  --matrix-id=fagioli_pinto_germogliati_cotti --matrix-description-it="Fagioli pinto germogliati, cotti" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagioli_neri_cotti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Chicken, breast, meat only, cooked, fried — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_petto_senza_pelle_fritto` (nuovo, verificato con `grep`, zero occorrenze; distinto dal `food_pollo_petto_pelle_fritto_farina` preparato in questo stesso lotto — qui senza pelle, senza impanatura dichiarata). FDC ID 171078 confermato esplicitamente in pagina getfoodfacts.com ("FDC 171078", SR Legacy, **17/17 nutrienti completo**).
