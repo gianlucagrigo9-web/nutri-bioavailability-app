@@ -16,6 +16,41 @@
 
 ## Pronti
 
+### Rice, brown, medium-grain, cooked / raw — coppia preparata 2026-11-30 dal task (247° lotto, dalla lista USDA checklist)
+
+- **food_id (cotto)**: `food_riso_integrale_grano_medio_cotto` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_riso_integrale_cotto` già eseguito, che è la varietà a grano lungo). FDC ID 168875 (**SR Legacy**, pagina `getfoodfacts.com/food/rice-brown-medium-grain-cooked-includes-foods-for-usdas-food-distribution-progra-168875` dedicata, FDC ID e dataType citati esplicitamente).
+- **food_id (crudo)**: `food_riso_integrale_grano_medio_raw` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_riso_integrale_raw` già eseguito, grano lungo). FDC ID 169706 (**SR Legacy**, pagina `getfoodfacts.com/food/rice-brown-medium-grain-raw-includes-foods-for-usdas-food-distribution-program-169706` dedicata, FDC ID e dataType citati esplicitamente).
+- **Nutrienti (entrambi)**: **13/17**. Cotto, per 100g: energia 112kcal, proteine 2,32g, grassi 0,83g, carboidrati 23,5g, fibra 1,80g, calcio 10,0mg, ferro 0,53mg, magnesio 44,0mg, zinco 0,62mg, rame 0,081mg, folato (DFE) 4,00µg, vitamina B12 0µg, vitamina C 0mg. Crudo, per 100g: energia 362kcal, proteine 7,50g, grassi 2,68g, carboidrati 76,2g, fibra 3,40g, calcio 33,0mg, ferro 1,80mg, magnesio 143mg, zinco 2,02mg, rame 0,28mg, folato (DFE) 20,0µg, vitamina B12 0µg, vitamina C 0mg. Mancano per entrambi: selenio, vitamina K, beta-carotene, altri carotenoidi (assenti dalla pagina, non assunti zero).
+- **Analogia usata**: `food_riso_integrale_cotto` per il cotto, `food_riso_integrale_raw` per il crudo (riso integrale a grano lungo, Golden Set pipeline, entrambi già eseguiti sul DB reale — stessa specie *Oryza sativa*, varietà a grano diverso).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuove `riso_integrale_grano_medio_cotto` e `riso_integrale_grano_medio_raw`.
+- **Attributi**: `botanical-family=Poaceae`, `baseline-cooking-state=boiled` (cotto) / `raw` (crudo).
+
+```
+npm run add-food -- --fdc-id=168875 --food-id=food_riso_integrale_grano_medio_cotto \
+  --name-it="Riso integrale, grano medio, cotto (bollito)" \
+  --matrix-id=riso_integrale_grano_medio_cotto --matrix-description-it="Riso integrale a grano medio, cotto" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_riso_integrale_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168875 --food-id=food_riso_integrale_grano_medio_cotto \
+  --name-it="Riso integrale, grano medio, cotto (bollito)" \
+  --matrix-id=riso_integrale_grano_medio_cotto --matrix-description-it="Riso integrale a grano medio, cotto" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_riso_integrale_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+```
+npm run add-food -- --fdc-id=169706 --food-id=food_riso_integrale_grano_medio_raw \
+  --name-it="Riso integrale, grano medio, crudo" \
+  --matrix-id=riso_integrale_grano_medio_raw --matrix-description-it="Riso integrale a grano medio, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_riso_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169706 --food-id=food_riso_integrale_grano_medio_raw \
+  --name-it="Riso integrale, grano medio, crudo" \
+  --matrix-id=riso_integrale_grano_medio_raw --matrix-description-it="Riso integrale a grano medio, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_riso_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Salmon, sockeye, canned, total can contents — preparato 2026-11-30 dal task (247° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_salmone_sockeye_in_scatola_contenuto_totale` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_salmone_sockeye_in_scatola` FDC 173693 "drained solids" già preparato/eseguito in questa pipeline — qui invece "total can contents" include liquido e lische, dati diversi, es. calcio 198mg contro 232mg del drenato, non un doppione, stessa convenzione già adottata per altre specie/forme di salmone/tonno in scatola in questa pipeline). FDC ID 175174 (**SR Legacy**, pagina `getfoodfacts.com/food/salmon-sockeye-canned-total-can-contents-175174` dedicata, FDC ID e dataType citati esplicitamente).
