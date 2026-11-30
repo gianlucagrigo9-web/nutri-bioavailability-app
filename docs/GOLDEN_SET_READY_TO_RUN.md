@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Beans, small white, mature seeds, cooked, boiled, without salt — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_bianchi_piccoli_bolliti_senza_sale` (nuovo — distinta da `food_fagioli_cannellini_bolliti` (fagioli bianchi grandi/cannellini già eseguiti) e da `food_fagioli_pinto_bolliti_senza_sale` (stesso lotto): "small white" è una classe di mercato distinta (tipo navy bean), non un sinonimo. Verificato con `grep`, zero occorrenze). FDC ID 173750 (SR Legacy presunto per continuità di serie; pagina `tools.myfooddata.com/nutrition-facts/173750/100g/1`, nome "Cooked Small White Beans" compatibile, base dichiarata 100g).
+- **Nutrienti**: **14/17** (mancano beta-carotene, altri carotenoidi e vitamina K — pagina non li riporta, non assunti zero). Per 100g: energia 142kcal, proteine 9g, grassi 0,64g, carboidrati 25,8g, fibra 10,4g, calcio 73mg, ferro 2,8mg, magnesio 68mg, zinco 1,1mg, rame 0,15mg, selenio 1,3µg, vitamina C 0mg esplicito, folato (DFE) 137µg, vitamina B12 0µg esplicito.
+- **Analogia usata**: `food_fagioli_cannellini_bolliti` (fagioli bianchi bolliti senza sale, Golden Set pipeline, già eseguito sul DB reale — stesso genere *Phaseolus*, legume bianco bollito senza sale).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Matrice**: nuova `fagioli_bianchi_piccoli_bolliti_senza_sale`.
+- **Attributi**: `botanical_family=Fabaceae`, `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `baseline_cooking_state=boiled`, `is_fortified_folate` omesso (false).
+
+```
+npm run add-food -- --fdc-id=173750 --food-id=food_fagioli_bianchi_piccoli_bolliti_senza_sale \
+  --name-it="Fagioli bianchi piccoli (navy), semi maturi, bolliti, senza sale" \
+  --matrix-id=fagioli_bianchi_piccoli_bolliti_senza_sale --matrix-description-it="Fagioli bianchi piccoli, bolliti, senza sale" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagioli_cannellini_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173750 --food-id=food_fagioli_bianchi_piccoli_bolliti_senza_sale \
+  --name-it="Fagioli bianchi piccoli (navy), semi maturi, bolliti, senza sale" \
+  --matrix-id=fagioli_bianchi_piccoli_bolliti_senza_sale --matrix-description-it="Fagioli bianchi piccoli, bolliti, senza sale" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagioli_cannellini_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Chicken, broilers or fryers, drumstick, meat and skin, raw — preparato 2026-11-30 dal task (248° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_fuso_pelle_raw` (nuovo — controparte cruda di `food_pollo_fuso_pelle_arrosto` (FDC 173612, stesso lotto). Verificato con `grep`, zero occorrenze). FDC ID 172373 (SR Legacy per etichettatura; pagina `triagemethod.com/tools/human-nutrition-explorer/food/chicken-broilers-or-fryers-drumstick-meat-and-skin-raw.html`, nome esatto e dataType "SR (USDA Standard Reference Legacy)" su ogni riga, pannello 17/17 completo).
