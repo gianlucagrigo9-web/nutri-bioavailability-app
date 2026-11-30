@@ -16,6 +16,72 @@
 
 ## Pronti
 
+### Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_ceci_cotti_con_sale` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_ceci_in_scatola` FDC 173800 (in scatola) e da `food_chickpeas_raw` FDC 173756 (crudo): qui bolliti freschi con sale aggiunto). FDC ID 173799 (SR Legacy, getfoodfacts.com, "FDC 173799" esplicito).
+- **Nutrienti**: 17/17.
+- **Analogia**: `food_chickpeas_raw` (stesso legume, già nel DB — seed originale del Golden Set, FDC 173756 verificato in `add_fdc_id_to_foods_raw.sql`).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Fabaceae. **Carotenoid matrix state**: cooked_or_disrupted.
+
+```
+npm run add-food -- --fdc-id=173799 --food-id=food_ceci_cotti_con_sale \
+  --name-it="Ceci, cotti (bolliti) con sale" \
+  --matrix-id=ceci_cotti_con_sale --matrix-description-it="Ceci cotti, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_chickpeas_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173799 --food-id=food_ceci_cotti_con_sale \
+  --name-it="Ceci, cotti (bolliti) con sale" \
+  --matrix-id=ceci_cotti_con_sale --matrix-description-it="Ceci cotti, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_chickpeas_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, solids and liquids, low sodium — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_ceci_in_scatola_liquido_basso_sodio` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_ceci_in_scatola` FDC 173800 (sgocciolati) e dalla voce "solids and liquids" normale sotto: qui sodio ridotto, sodio 132mg/100g contro 278mg/100g). FDC ID 175250 (SR Legacy, NDB 16360 confermato su recipal.com, "NBD ID: 16360" esplicito).
+- **Nutrienti**: 17/17.
+- **Analogia**: `food_ceci_in_scatola` (stesso prodotto, in scatola — già eseguita, verificata in `lotti_alimenti/esito_lotto_12_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Fabaceae. **Carotenoid matrix state**: cooked_or_disrupted.
+
+```
+npm run add-food -- --fdc-id=175250 --food-id=food_ceci_in_scatola_liquido_basso_sodio \
+  --name-it="Ceci, in scatola con liquido di governo, a basso contenuto di sodio" \
+  --matrix-id=ceci_in_scatola_liquido_basso_sodio --matrix-description-it="Ceci in scatola con liquido, basso sodio" \
+  --baseline-cooking-state=canned --analogy-food-id=food_ceci_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175250 --food-id=food_ceci_in_scatola_liquido_basso_sodio \
+  --name-it="Ceci, in scatola con liquido di governo, a basso contenuto di sodio" \
+  --matrix-id=ceci_in_scatola_liquido_basso_sodio --matrix-description-it="Ceci in scatola con liquido, basso sodio" \
+  --baseline-cooking-state=canned --analogy-food-id=food_ceci_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, solids and liquids — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_ceci_in_scatola_liquido` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_ceci_in_scatola` FDC 173800 "drained solids": qui con liquido di governo, sodio 278mg/100g contro il drenato). FDC ID 175206 (SR Legacy, NDB 16058 confermato su recipal.com, "NBD ID: 16058" esplicito).
+- **Nutrienti**: 16/17 (manca vitamina K, assente dalla pagina).
+- **Analogia**: `food_ceci_in_scatola` (stesso prodotto, in scatola — già eseguita, verificata in `lotti_alimenti/esito_lotto_12_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Fabaceae. **Carotenoid matrix state**: cooked_or_disrupted.
+
+```
+npm run add-food -- --fdc-id=175206 --food-id=food_ceci_in_scatola_liquido \
+  --name-it="Ceci, in scatola con liquido di governo" \
+  --matrix-id=ceci_in_scatola_liquido --matrix-description-it="Ceci in scatola con liquido" \
+  --baseline-cooking-state=canned --analogy-food-id=food_ceci_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175206 --food-id=food_ceci_in_scatola_liquido \
+  --name-it="Ceci, in scatola con liquido di governo" \
+  --matrix-id=ceci_in_scatola_liquido --matrix-description-it="Ceci in scatola con liquido" \
+  --baseline-cooking-state=canned --analogy-food-id=food_ceci_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Lamb, Australian, imported, fresh, shoulder, arm, separable lean only, trimmed to 1/8" fat, raw — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_agnello_au_spalla_arm_magro_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174419 (SR Legacy, getfoodfacts.com, "FDC 174419" esplicito).
