@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Prosciutto (ham and water product), stinco, con osso, magro e grasso, crudo (non riscaldato) — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_stinco_prodotto_acqua_non_riscaldato` (nuovo, verificato con `grep`, zero occorrenze; completa la coppia con `food_prosciutto_stinco_prodotto_acqua_cotto` (FDC 168351, lean+fat, heated/roasted, già in coda non ancora eseguito) — questa è la stessa combinazione lean+fat ma stato "unheated"). FDC ID 169162 confermato esplicitamente in pagina getfoodfacts.com ("FDC 169162", SR Legacy, **17/17 nutrienti completo**).
+- **Variante NON preparata in questo turno** (stesso taglio, lean only, heated/roasted — ridondante con le combinazioni già coperte): FDC 169150 — vedi coda PRD.
+- **Nutrienti**: **17/17 completo**. Per 100g: energia 243kcal, proteine 14,3g, grassi 20,0g, carboidrati 1,42g, fibra 0g, calcio 6,00mg, ferro 0,82mg, magnesio 14,0mg, zinco 1,85mg, rame 0,12mg, selenio 24,1µg, folato totale 1,00µg, acido folico 0µg, vitamina B12 0,47µg, vitamina C 0mg, vitamina K 0µg, beta-carotene 0µg.
+- **Analogia usata**: `food_prosciutto_cotto` (stessa convenzione di tutte le varianti "prosciutto" di questa pipeline, già eseguito sul DB reale; non uso `food_prosciutto_stinco_prodotto_acqua_cotto` perché solo "Pronto").
+- **Categoria dieta**: `meat_fish` (salume di maiale).
+- **Matrice**: nuova `prosciutto_stinco_prodotto_acqua_non_riscaldato`.
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=unheated`.
+
+```
+npm run add-food -- --fdc-id=169162 --food-id=food_prosciutto_stinco_prodotto_acqua_non_riscaldato \
+  --name-it="Prosciutto (ham and water product), stinco, con osso, magro e grasso, crudo (non riscaldato)" \
+  --matrix-id=prosciutto_stinco_prodotto_acqua_non_riscaldato --matrix-description-it="Prosciutto ham and water product, stinco, magro e grasso, crudo/non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169162 --food-id=food_prosciutto_stinco_prodotto_acqua_non_riscaldato \
+  --name-it="Prosciutto (ham and water product), stinco, con osso, magro e grasso, crudo (non riscaldato)" \
+  --matrix-id=prosciutto_stinco_prodotto_acqua_non_riscaldato --matrix-description-it="Prosciutto ham and water product, stinco, magro e grasso, crudo/non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Blueberries, frozen, sweetened — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_mirtilli_congelati_zuccherati` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_mirtilli_raw` e da `food_mirtilli_essiccati_zuccherati` preparato in questo stesso lotto — qui congelati, non essiccati). FDC ID 173951 (**SR Legacy**, NDB 9055 corrispondente nella checklist, nome esatto, pagina recipal.com, **15/17 nutrienti**: mancano beta-carotene e acido folico — folato mostrato come "DFE").
