@@ -16,6 +16,322 @@
 
 ## Pronti
 
+### Beef, New Zealand, imported, eye round, separable lean and fat, raw — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_eye_round_nz_crudo` (nuovo, verificato con `grep`, zero occorrenze; primo "eye round" in pipeline, distinto da chuck eye roll/cube roll già fatti). FDC ID 174744 (**SR Legacy**, FDC esplicito in pagina getfoodfacts.com, nome esatto, **15/17 nutrienti**: mancano folato, vitamina K; variante lean-only FDC 174719 e cotta FDC 174743/174721 non aperte separatamente, vedi coda ⚠).
+- **Nutrienti**: **15/17**. Per 100g: energia 129kcal, proteine 19,9g, grassi 4,92g, carboidrati 1,32g, fibra 0g, calcio 4mg, ferro 1,37mg, magnesio 21mg, zinco 2,72mg, rame 0,047mg, selenio 1,1µg, vitamina B12 1,12µg, vitamina C 0mg, beta-carotene 0µg, altri carotenoidi 0µg (alfa-carotene, beta-criptoxantina, licopene, luteina+zeaxantina tutti 0).
+- **Analogia usata**: `food_bistecca_di_manzo_raw` (bovino crudo, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `manzo_eye_round_nz_crudo`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174744 --food-id=food_manzo_eye_round_nz_crudo \
+  --name-it="Manzo, Nuova Zelanda, eye round, magro e grasso, crudo" \
+  --matrix-id=manzo_eye_round_nz_crudo --matrix-description-it="Manzo NZ eye round, lean and fat" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174744 --food-id=food_manzo_eye_round_nz_crudo \
+  --name-it="Manzo, Nuova Zelanda, eye round, magro e grasso, crudo" \
+  --matrix-id=manzo_eye_round_nz_crudo --matrix-description-it="Manzo NZ eye round, lean and fat" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Cheese, pasteurized process, American, fortified with vitamin D — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_formaggio_americano_processato_vitd` (nuovo, verificato con `grep`, zero occorrenze; primo formaggio "processo pastorizzato americano" in pipeline, distinto da mozzarella/parmigiano/cheddar/queso già fatti). FDC ID 170853 (**SR Legacy**, FDC esplicito in pagina getfoodfacts.com, nome esatto, **17/17 nutrienti completo**; varianti "low fat" FDC 169080, "without added vitamin D" FDC 171290 e "cheddar/American low sodium" FDC 168121 non aperte separatamente, vedi coda ⚠).
+- **Nutrienti**: **17/17**. Per 100g: energia 366kcal, proteine 18,1g, grassi 30,7g, carboidrati 4,78g, fibra 0g, calcio 1045mg, ferro 0,63mg, magnesio 26mg, zinco 2,49mg, rame 0,046mg, selenio 20,2µg, folato 8µg (DFE), vitamina B12 1,5µg, vitamina C 0mg, vitamina K 17,8µg (fillochinone 3,7 + menachinone-4 14,1), beta-carotene 49µg, altri carotenoidi 28µg (criptoxantina 7 + luteina/zeaxantina 21, licopene e alfa-carotene 0).
+- **Analogia usata**: `food_formaggio_cheddar_raw` (formaggio vaccino stagionato, già eseguito sul DB reale).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `formaggio_americano_processato_vitd`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170853 --food-id=food_formaggio_americano_processato_vitd \
+  --name-it="Formaggio, processo pastorizzato, americano, fortificato con vitamina D" \
+  --matrix-id=formaggio_americano_processato_vitd --matrix-description-it="Formaggio processato americano, fortificato vit D" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170853 --food-id=food_formaggio_americano_processato_vitd \
+  --name-it="Formaggio, processo pastorizzato, americano, fortificato con vitamina D" \
+  --matrix-id=formaggio_americano_processato_vitd --matrix-description-it="Formaggio processato americano, fortificato vit D" --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+```
+
+### Fish, trout, mixed species, cooked, dry heat — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_trota_mista_cotta` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_trota_di_ruscello_raw` (specie/stato diverso, pronto 239° lotto, non eseguito)). FDC ID 172004 (**SR Legacy**, FDC esplicito in pagina getfoodfacts.com, nome esatto, **14/17 nutrienti**: mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **14/17**. Per 100g: energia 190kcal, proteine 26,6g, grassi 8,47g, carboidrati 0g, fibra 0g, calcio 55mg, ferro 1,92mg, magnesio 28mg, zinco 0,85mg, rame 0,24mg, selenio 16,2µg, folato 15µg, vitamina B12 7,49µg, vitamina C 0,5mg.
+- **Analogia usata**: `food_pesce_spada_cotto` (pesce cotto a calore secco, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `trota_mista_cotta`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=dry_heat_cooked`.
+
+```
+npm run add-food -- --fdc-id=172004 --food-id=food_trota_mista_cotta \
+  --name-it="Trota, specie miste, cotta (calore secco)" \
+  --matrix-id=trota_mista_cotta --matrix-description-it="Trota mista, cotta" --baseline-cooking-state=dry_heat_cooked \
+  --analogy-food-id=food_pesce_spada_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172004 --food-id=food_trota_mista_cotta \
+  --name-it="Trota, specie miste, cotta (calore secco)" \
+  --matrix-id=trota_mista_cotta --matrix-description-it="Trota mista, cotta" --baseline-cooking-state=dry_heat_cooked \
+  --analogy-food-id=food_pesce_spada_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beans, snap, green, cooked, boiled, drained, with salt — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagiolini_cotti_con_sale` (nuovo, verificato con `grep`, zero occorrenze; gemella CON sale di `food_fagiolini_cotti` (FDC 169141, SENZA sale, già eseguito sul DB reale) — prima volta fresco/cotto con sale in pipeline, finora solo in scatola). FDC ID 169321 (**SR Legacy**, FDC esplicito in pagina getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 35kcal, proteine 1,89g, grassi 0,28g, carboidrati 7,88g, fibra 3,2g, calcio 44mg, ferro 0,65mg, magnesio 18mg, zinco 0,25mg, rame 0,057mg, selenio 0,2µg, folato 33µg (DFE), vitamina B12 0µg, vitamina C 9,7mg, vitamina K 47,9µg, beta-carotene 380µg, altri carotenoidi 711µg (alfa-carotene 70 + luteina/zeaxantina 641, criptoxantina e licopene 0).
+- **Analogia usata**: `food_fagiolini_cotti` (gemella senza sale, già eseguito sul DB reale).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `fagiolini_cotti_con_sale`.
+- **Attributi**: `botanical-family=Fabaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=169321 --food-id=food_fagiolini_cotti_con_sale \
+  --name-it="Fagiolini, verdi, cotti, bolliti, scolati, con sale" \
+  --matrix-id=fagiolini_cotti_con_sale --matrix-description-it="Fagiolini cotti, con sale" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagiolini_cotti --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169321 --food-id=food_fagiolini_cotti_con_sale \
+  --name-it="Fagiolini, verdi, cotti, bolliti, scolati, con sale" \
+  --matrix-id=fagiolini_cotti_con_sale --matrix-description-it="Fagiolini cotti, con sale" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagiolini_cotti --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Fish, tuna, light, canned in water, drained solids — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_tonno_scatola_acqua_con_sale` (nuovo, verificato con `grep`, zero occorrenze; gemella CON sale di `food_tonno_in_scatola_acqua` (FDC 171986, SENZA sale, già eseguito sul DB reale)). FDC ID 173709 (**SR Legacy**, NDB 15121 corrispondente nella checklist e sulla pagina recipal.com, nome esatto, **15/17 nutrienti**: mancano beta-carotene, altri carotenoidi; valori derivati da porzione 154g arrotondata in etichetta, energia/proteine/grassi/carboidrati confermati anche dalla meta-description per-100g della pagina).
+- **Nutrienti**: **15/17**. Per 100g: energia 86kcal, proteine 19,44g, grassi 0,96g, carboidrati 0g, fibra 0g, calcio 19,5mg, ferro 1,6mg, magnesio 22,7mg, zinco 0,71mg, rame 0,065mg, selenio 70,8µg, folato 3,2µg (DFE), vitamina B12 2,5µg, vitamina C 0mg, vitamina K 0µg.
+- **Analogia usata**: `food_tonno_in_scatola_acqua` (gemella senza sale, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `tonno_scatola_acqua_con_sale`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=173709 --food-id=food_tonno_scatola_acqua_con_sale \
+  --name-it="Tonno, chiaro, in scatola, al naturale (in acqua), sgocciolato, con sale" \
+  --matrix-id=tonno_scatola_acqua_con_sale --matrix-description-it="Tonno in acqua, con sale" --baseline-cooking-state=canned \
+  --analogy-food-id=food_tonno_in_scatola_acqua --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173709 --food-id=food_tonno_scatola_acqua_con_sale \
+  --name-it="Tonno, chiaro, in scatola, al naturale (in acqua), sgocciolato, con sale" \
+  --matrix-id=tonno_scatola_acqua_con_sale --matrix-description-it="Tonno in acqua, con sale" --baseline-cooking-state=canned \
+  --analogy-food-id=food_tonno_in_scatola_acqua --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Fish, tuna, white, canned in oil, drained solids — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_tonno_bianco_scatola_olio` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_tonno_bianco_in_scatola_acqua` (FDC 171988, in acqua, già eseguito — qui sott'olio) e da `food_tonno_in_scatola_olio_raw` (FDC 174227, tonno "light", specie diversa)). FDC ID 175157 (**SR Legacy**, NDB 15124 corrispondente nella checklist e sulla pagina recipal.com, nome esatto, **15/17 nutrienti**: mancano beta-carotene, altri carotenoidi; valori derivati da porzione 178g arrotondata in etichetta, energia/proteine/grassi/carboidrati confermati anche dalla meta-description per-100g).
+- **Nutrienti**: **15/17**. Per 100g: energia 186kcal, proteine 26,53g, grassi 8,08g, carboidrati 0g, fibra 0g, calcio 5,6mg, ferro 0,67mg, magnesio 33,7mg, zinco 0,45mg, rame 0,11mg, selenio 60,1µg, folato 5,6µg (DFE), vitamina B12 2,19µg, vitamina C 0mg, vitamina K 6,7µg.
+- **Analogia usata**: `food_tonno_in_scatola_olio_raw` (tonno sott'olio, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `tonno_bianco_scatola_olio`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=175157 --food-id=food_tonno_bianco_scatola_olio \
+  --name-it="Tonno, bianco (alalunga), in scatola, sott'olio, sgocciolato" \
+  --matrix-id=tonno_bianco_scatola_olio --matrix-description-it="Tonno bianco sott'olio" --baseline-cooking-state=canned \
+  --analogy-food-id=food_tonno_in_scatola_olio_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=175157 --food-id=food_tonno_bianco_scatola_olio \
+  --name-it="Tonno, bianco (alalunga), in scatola, sott'olio, sgocciolato" \
+  --matrix-id=tonno_bianco_scatola_olio --matrix-description-it="Tonno bianco sott'olio" --baseline-cooking-state=canned \
+  --analogy-food-id=food_tonno_in_scatola_olio_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Boysenberries, frozen, unsweetened — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_more_boysen_congelate` (nuovo, verificato con `grep`, zero occorrenze; prima volta boysenberry in pipeline, distinta da mirtilli/more/lamponi già fatti). FDC ID 171713 (**SR Legacy**, NDB 9057 corrispondente nella checklist e sulla pagina recipal.com, nome esatto, **15/17 nutrienti**: mancano beta-carotene, altri carotenoidi; valori derivati da porzione 132g arrotondata in etichetta, energia/proteine/grassi/carboidrati confermati anche dalla meta-description per-100g; variante sciroppata FDC 171712 non aperta separatamente, vedi coda ⚠).
+- **Nutrienti**: **15/17**. Per 100g: energia 50kcal, proteine 1,1g, grassi 0,26g, carboidrati 12,19g, fibra 5,3g, calcio 30mg, ferro 0,83mg, magnesio 15mg, zinco 0,23mg, rame 0,08mg, selenio 0µg, folato 64µg (DFE), vitamina B12 0µg, vitamina C 3mg, vitamina K 7,6µg.
+- **Analogia usata**: `food_mirtilli_raw` (frutto di bosco, già eseguito sul DB reale).
+- **Categoria dieta**: `plant_non_fruit` (congelato, non frutta fresca nella definizione restrittiva — stessa logica già usata per mirtilli congelati/in scatola).
+- **Matrice**: nuova `more_boysen_congelate`.
+- **Attributi**: `botanical-family=Rosaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (congelamento disgrega la matrice), `baseline-cooking-state=frozen`.
+
+```
+npm run add-food -- --fdc-id=171713 --food-id=food_more_boysen_congelate \
+  --name-it="More di Boysen, congelate, non zuccherate" \
+  --matrix-id=more_boysen_congelate --matrix-description-it="Boysenberries congelate" --baseline-cooking-state=frozen \
+  --analogy-food-id=food_mirtilli_raw --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171713 --food-id=food_more_boysen_congelate \
+  --name-it="More di Boysen, congelate, non zuccherate" \
+  --matrix-id=more_boysen_congelate --matrix-description-it="Boysenberries congelate" --baseline-cooking-state=frozen \
+  --analogy-food-id=food_mirtilli_raw --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Beans, snap, green, canned, no salt added, solids and liquids — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagiolini_scatola_senza_sale_con_liquido` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagiolini_in_scatola_senza_sale` (FDC 168505, SOLIDI SCOLATI, pronto nel 240° lotto non ancora eseguito) — qui con il liquido di governo incluso, stato diverso non banale per vitamine idrosolubili/sodio). FDC ID 168502 (**SR Legacy**, NDB 11726 corrispondente nella checklist e sulla pagina recipal.com, nome esatto, **14/17 nutrienti**: mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti**: **14/17**. Per 100g: energia 15kcal, proteine 0,8g, grassi 0,1g, carboidrati 3,5g, fibra 1,7g, calcio 25mg, ferro 0,92mg, magnesio 12,5mg, zinco 0,17mg, rame 0,08mg, selenio 0µg, folato 16,7µg (DFE), vitamina B12 0µg, vitamina C 3,3mg.
+- **Analogia usata**: `food_fagiolini_in_scatola` (in scatola scolato, già eseguito sul DB reale).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `fagiolini_scatola_senza_sale_con_liquido`.
+- **Attributi**: `botanical-family=Fabaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=168502 --food-id=food_fagiolini_scatola_senza_sale_con_liquido \
+  --name-it="Fagiolini, verdi, in scatola, senza sale aggiunto, solidi e liquido" \
+  --matrix-id=fagiolini_scatola_senza_sale_con_liquido --matrix-description-it="Fagiolini in scatola senza sale, con liquido" --baseline-cooking-state=canned \
+  --analogy-food-id=food_fagiolini_in_scatola --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168502 --food-id=food_fagiolini_scatola_senza_sale_con_liquido \
+  --name-it="Fagiolini, verdi, in scatola, senza sale aggiunto, solidi e liquido" \
+  --matrix-id=fagiolini_scatola_senza_sale_con_liquido --matrix-description-it="Fagiolini in scatola senza sale, con liquido" --baseline-cooking-state=canned \
+  --analogy-food-id=food_fagiolini_in_scatola --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Chicken, broilers or fryers, dark meat, drumstick, meat only, raw — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_fuso_senza_pelle_crudo` (nuovo, verificato con `grep`, zero occorrenze; primo "fuso/drumstick" in pipeline, distinto da coscia/petto già fatti). FDC ID 173614 (**SR Legacy**, NDB 5071 corrispondente nella checklist e sulla pagina recipal.com, nome esatto, **15/17 nutrienti**: mancano beta-carotene, altri carotenoidi; valori derivati da porzione 130g, energia/proteine/grassi/carboidrati confermati anche dalla meta-description per-100g).
+- **Nutrienti**: **15/17**. Per 100g: energia 116kcal, proteine 19,41g, grassi 3,71g, carboidrati 0g, fibra 0g, calcio 7,7mg, ferro 0,77mg, magnesio 19,2mg, zinco 2,1mg, rame 0,08mg, selenio 21,5µg, folato 3,8µg (DFE), vitamina B12 0,54µg, vitamina C 0mg, vitamina K 3,1µg.
+- **Analogia usata**: `food_coscia_di_pollo_raw` (pollo scuro crudo, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_fuso_senza_pelle_crudo`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173614 --food-id=food_pollo_fuso_senza_pelle_crudo \
+  --name-it="Pollo, fuso (drumstick), senza pelle, crudo" \
+  --matrix-id=pollo_fuso_senza_pelle_crudo --matrix-description-it="Pollo fuso senza pelle, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_coscia_di_pollo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173614 --food-id=food_pollo_fuso_senza_pelle_crudo \
+  --name-it="Pollo, fuso (drumstick), senza pelle, crudo" \
+  --matrix-id=pollo_fuso_senza_pelle_crudo --matrix-description-it="Pollo fuso senza pelle, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_coscia_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Chicken, broilers or fryers, dark meat, drumstick, meat and skin, cooked, braised — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_fuso_pelle_cotto_brasato` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174497 (**SR Legacy**, NDB 5676 corrispondente nella checklist e sulla pagina recipal.com, nome esatto, **15/17 nutrienti**: mancano beta-carotene, altri carotenoidi; micronutrienti derivati da porzione 95g, macro confermati anche dalla meta-description per-100g; variante panata/fritta FDC 171063 non aperta separatamente, vedi coda ⚠).
+- **Nutrienti**: **15/17**. Per 100g: energia 187kcal, proteine 22,72g, grassi 10,73g, carboidrati 0g, fibra 0g, calcio 10,5mg, ferro 0,95mg, magnesio 21,1mg, zinco 2,32mg, rame 0,105mg, selenio 26,3µg, folato 5,26µg (DFE), vitamina B12 0,42µg, vitamina C 0mg, vitamina K 0µg.
+- **Analogia usata**: `food_coscia_di_pollo_cotta` (pollo scuro cotto, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_fuso_pelle_cotto_brasato`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=174497 --food-id=food_pollo_fuso_pelle_cotto_brasato \
+  --name-it="Pollo, fuso (drumstick), con pelle, cotto, brasato" \
+  --matrix-id=pollo_fuso_pelle_cotto_brasato --matrix-description-it="Pollo fuso con pelle, cotto brasato" --baseline-cooking-state=braised \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174497 --food-id=food_pollo_fuso_pelle_cotto_brasato \
+  --name-it="Pollo, fuso (drumstick), con pelle, cotto, brasato" \
+  --matrix-id=pollo_fuso_pelle_cotto_brasato --matrix-description-it="Pollo fuso con pelle, cotto brasato" --baseline-cooking-state=braised \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Lamb, Australian, leg, sirloin half, boneless, separable lean and fat, trimmed to 1/8" fat, cooked, roasted — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_coscia_lombata_australiano_cotto` (nuovo, verificato con `grep`, zero occorrenze; gemella cotta di `food_agnello_coscia_lombata_australiano_raw` (sirloin "chops", FDC 172582, pronto 240° lotto, non ancora eseguito) — stesso taglio/trim, forma "half" invece di "chops", prima cottura per questo taglio in pipeline). FDC ID 174407 (**SR Legacy**, nome esatto su myfooddata.com (pagina senza FDC esplicito, confermato dal nome completo e identico alla checklist, incluso "trimmed to 1/8\" fat"), **11/17 nutrienti**: mancano fibra, folato, vitamina C, vitamina K, beta-carotene, altri carotenoidi; valori derivati da porzione 85g arrotondata in etichetta; variante lean-only FDC 174408/172583 non aperta separatamente, vedi coda ⚠).
+- **Nutrienti**: **11/17**. Per 100g: energia 281,2kcal, proteine 24,8g, grassi 19,4g, carboidrati 0g, calcio 15,1mg, ferro 2,1mg, magnesio 23,1mg, zinco 4,2mg, rame 0,18mg, selenio 11,6µg, vitamina B12 2,9µg.
+- **Analogia usata**: `food_agnello_cotto` (agnello cotto, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `agnello_coscia_lombata_australiano_cotto`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=174407 --food-id=food_agnello_coscia_lombata_australiano_cotto \
+  --name-it="Agnello, Australiano, coscia, lombata (half), senza osso, magro e grasso, cotto, arrosto" \
+  --matrix-id=agnello_coscia_lombata_australiano_cotto --matrix-description-it="Agnello australiano lombata leg half, cotto arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174407 --food-id=food_agnello_coscia_lombata_australiano_cotto \
+  --name-it="Agnello, Australiano, coscia, lombata (half), senza osso, magro e grasso, cotto, arrosto" \
+  --matrix-id=agnello_coscia_lombata_australiano_cotto --matrix-description-it="Agnello australiano lombata leg half, cotto arrosto" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Chicken, broilers or fryers, dark meat, drumstick, meat only, cooked, braised — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_fuso_senza_pelle_cotto_brasato` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172852 (**SR Legacy**, NDB 5671 corrispondente nella checklist e sulla pagina recipal.com, nome esatto, **15/17 nutrienti**: mancano beta-carotene, altri carotenoidi; micronutrienti derivati da porzione 95g, macro confermati anche dalla meta-description per-100g).
+- **Nutrienti**: **15/17**. Per 100g: energia 149kcal, proteine 23,93g, grassi 5,95g, carboidrati 0g, fibra 0g, calcio 10,5mg, ferro 0,95mg, magnesio 21,05mg, zinco 2,53mg, rame 0,105mg, selenio 28,4µg, folato 5,26µg (DFE), vitamina B12 0,42µg, vitamina C 0mg, vitamina K 0µg.
+- **Analogia usata**: `food_coscia_di_pollo_cotta` (pollo scuro cotto, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_fuso_senza_pelle_cotto_brasato`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=172852 --food-id=food_pollo_fuso_senza_pelle_cotto_brasato \
+  --name-it="Pollo, fuso (drumstick), senza pelle, cotto, brasato" \
+  --matrix-id=pollo_fuso_senza_pelle_cotto_brasato --matrix-description-it="Pollo fuso senza pelle, cotto brasato" --baseline-cooking-state=braised \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172852 --food-id=food_pollo_fuso_senza_pelle_cotto_brasato \
+  --name-it="Pollo, fuso (drumstick), senza pelle, cotto, brasato" \
+  --matrix-id=pollo_fuso_senza_pelle_cotto_brasato --matrix-description-it="Pollo fuso senza pelle, cotto brasato" --baseline-cooking-state=braised \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beans, snap, green variety, canned, regular pack, solids and liquids — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagiolini_scatola_normale_con_liquido` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagiolini_in_scatola` (FDC 169143, SOLIDI SCOLATI, già eseguito) — qui con il liquido di governo incluso). FDC ID 169142 (**SR Legacy**, NDB 11054 corrispondente nella checklist e sulla pagina recipal.com (nome con "variety" inserito, stesso NDB), **15/17 nutrienti**: mancano beta-carotene, altri carotenoidi).
+- **Nutrienti**: **15/17**. Per 100g: energia 15kcal, proteine 0,72g, grassi 0,17g, carboidrati 3,27g, fibra 1,67g, calcio 25mg, ferro 1mg, magnesio 12,5mg, zinco 0,33mg, rame 0,033mg, selenio 0µg, folato 25µg (DFE), vitamina B12 0µg, vitamina C 2,5mg, vitamina K 29,2µg.
+- **Analogia usata**: `food_fagiolini_in_scatola` (in scatola scolato, già eseguito sul DB reale).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `fagiolini_scatola_normale_con_liquido`.
+- **Attributi**: `botanical-family=Fabaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=169142 --food-id=food_fagiolini_scatola_normale_con_liquido \
+  --name-it="Fagiolini, verdi, in scatola, confezione standard, solidi e liquido" \
+  --matrix-id=fagiolini_scatola_normale_con_liquido --matrix-description-it="Fagiolini in scatola normale, con liquido" --baseline-cooking-state=canned \
+  --analogy-food-id=food_fagiolini_in_scatola --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169142 --food-id=food_fagiolini_scatola_normale_con_liquido \
+  --name-it="Fagiolini, verdi, in scatola, confezione standard, solidi e liquido" \
+  --matrix-id=fagiolini_scatola_normale_con_liquido --matrix-description-it="Fagiolini in scatola normale, con liquido" --baseline-cooking-state=canned \
+  --analogy-food-id=food_fagiolini_in_scatola --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Carissa, (natal-plum), raw — preparato 2026-11-30 dal task (241° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_carissa_raw` (nuovo, verificato con `grep`, zero occorrenze; primo frutto esotico "carissa/natal-plum" in pipeline). FDC ID 173952 (**SR Legacy**, NDB 9061 corrispondente nella checklist e sulla pagina recipal.com, nome esatto, **11/17 nutrienti**: mancano zinco, selenio, folato, vitamina K, beta-carotene, altri carotenoidi; valori derivati da porzione 150g arrotondata in etichetta, macro confermati anche dalla meta-description per-100g).
+- **Nutrienti**: **11/17**. Per 100g: energia 62kcal, proteine 0,5g, grassi 1,3g, carboidrati 13,63g, fibra 2g, calcio 13,3mg, ferro 1,33mg, magnesio 16,7mg, rame 0,2mg, vitamina B12 0µg, vitamina C 38mg.
+- **Analogia usata**: `food_lamponi_raw` (piccolo frutto di bosco ricco di vitamina C, già eseguito sul DB reale).
+- **Categoria dieta**: `fresh_fruit`.
+- **Matrice**: nuova `carissa_raw`.
+- **Attributi**: `botanical-family=Apocynaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173952 --food-id=food_carissa_raw \
+  --name-it="Carissa (natal-plum), cruda" \
+  --matrix-id=carissa_raw --matrix-description-it="Carissa, natal-plum, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_lamponi_raw --botanical-family=Apocynaceae --diet-category=fresh_fruit
+```
+```
+npm run add-food -- --fdc-id=173952 --food-id=food_carissa_raw \
+  --name-it="Carissa (natal-plum), cruda" \
+  --matrix-id=carissa_raw --matrix-description-it="Carissa, natal-plum, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_lamponi_raw --botanical-family=Apocynaceae --diet-category=fresh_fruit --apply
+```
+
 ### Beef, New Zealand, chuck eye roll, separable lean only, raw — preparato 2026-11-30 dal task (240° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_chuck_eye_roll_nz_magro_raw` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_manzo_chuck_eye_roll_nz_crudo` (lean+fat, preparato nel 239° lotto, non ancora eseguito) — qui "separable lean only"). FDC ID 173075 (**SR Legacy**, NDB 23404 corrispondente nella checklist e sulla pagina recipal.com, nome esatto, **13/17 nutrienti**: mancano folato, acido folico, vitamina K, beta-carotene, altri carotenoidi provitamina A).
