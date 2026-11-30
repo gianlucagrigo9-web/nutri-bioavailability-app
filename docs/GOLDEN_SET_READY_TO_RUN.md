@@ -16,6 +16,54 @@
 
 ## Pronti
 
+### Pork, cured, ham with natural juices, shank, bone-in, separable lean and fat, heated, roasted — preparato 2026-11-30 dal task (246° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_stinco_succhi_naturali_cotto` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_prosciutto_stinco_cotto` FDC 167917, categoria USDA "ham -- water added" non "with natural juices", e da `food_prosciutto_stinco_prodotto_acqua_cotto` FDC 168351, categoria "ham and water product" — tre categorie USDA diverse per lo stesso taglio "stinco"). FDC ID 169171 (**SR Legacy**, pagina `getfoodfacts.com/food/pork-cured-ham-with-natural-juices-shank-bone-in-separable-lean-and-fat-heated-r-169171` dedicata, "FDC 169171" e "FoodData Central 169171, SR Legacy" citati esplicitamente in pagina (non solo URL), nome pagina corrisponde esattamente incluse le qualifiche "with natural juices"/"separable lean and fat", **17/17 nutrienti**).
+- **Nutrienti**: **17/17**. Per 100g: energia 191kcal, proteine 22,9g, grassi 10,9g, carboidrati 0,33g, fibra 0g, calcio 7,00mg, ferro 1,11mg, magnesio 20,0mg, zinco 2,82mg, rame 0,19mg, selenio 44,5µg, folato 3,00µg (DFE), vitamina B12 0,64µg, vitamina C 0mg, vitamina K (fillochinone) 0µg (nota trasparenza: la pagina riporta anche menachinone-4 6,20µg, forma diversa dal fillochinone standard usato altrove in questa pipeline — valore non usato per non introdurre un'incoerenza di definizione fra alimenti), beta-carotene 0µg, altri carotenoidi tutti 0µg.
+- **Analogia usata**: `food_lonza_di_maiale_cotta` (suino cotto generico, confermato eseguito sul DB reale in 8° lotto — nessun'analogia "prosciutto" verificabile con i tre metodi richiesti era disponibile: `food_prosciutto_cotto`, citato in voci precedenti di questo file come "già eseguito", non risulta né come `--food-id` in nessun lotto applicato, né in `golden_set_foods.sql`, né come `--analogy-food-id` in un lotto eseguito — possibile imprecisione di sessioni precedenti, non riutilizzata qui).
+- **Categoria dieta**: `meat_fish` (carne suina).
+- **Matrice**: nuova `prosciutto_stinco_succhi_naturali_cotto`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=169171 --food-id=food_prosciutto_stinco_succhi_naturali_cotto \
+  --name-it="Prosciutto cotto con succhi naturali, stinco, arrosto" \
+  --matrix-id=prosciutto_stinco_succhi_naturali_cotto --matrix-description-it="Prosciutto con succhi naturali, stinco, cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169171 --food-id=food_prosciutto_stinco_succhi_naturali_cotto \
+  --name-it="Prosciutto cotto con succhi naturali, stinco, arrosto" \
+  --matrix-id=prosciutto_stinco_succhi_naturali_cotto --matrix-description-it="Prosciutto con succhi naturali, stinco, cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pork, cured, ham with natural juices, shank, bone-in, separable lean and fat, unheated — preparato 2026-11-30 dal task (246° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_stinco_succhi_naturali_non_riscaldato` (nuovo, verificato con `grep`, zero occorrenze; controparte non riscaldata di `food_prosciutto_stinco_succhi_naturali_cotto` sopra, stesso taglio/categoria). FDC ID 168343 (**SR Legacy**, pagina `getfoodfacts.com/food/pork-cured-ham-with-natural-juices-shank-bone-in-separable-lean-and-fat-unheated-168343` dedicata, "FDC 168343" citato esplicitamente in pagina, nome esatto incluse le qualifiche, **17/17 nutrienti**).
+- **Nutrienti**: **17/17**. Per 100g: energia 191kcal, proteine 22,4g, grassi 11,1g, carboidrati 0,32g, fibra 0g, calcio 6,00mg, ferro 1,01mg, magnesio 19,0mg, zinco 2,53mg, rame 0,11mg, selenio 46,6µg, folato 3,00µg (DFE), vitamina B12 0,36µg, vitamina C 0mg, vitamina K (fillochinone) 0µg, beta-carotene 0µg, altri carotenoidi tutti 0µg.
+- **Analogia usata**: `food_lonza_di_maiale_raw` (suino crudo generico, verificato come analogia già usata con successo in due lotti eseguiti — 8° e 15° — quindi presente nel DB reale pur non essendo mai stato lui stesso il target di un comando).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `prosciutto_stinco_succhi_naturali_non_riscaldato`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=unheated`.
+
+```
+npm run add-food -- --fdc-id=168343 --food-id=food_prosciutto_stinco_succhi_naturali_non_riscaldato \
+  --name-it="Prosciutto cotto con succhi naturali, stinco, non riscaldato" \
+  --matrix-id=prosciutto_stinco_succhi_naturali_non_riscaldato --matrix-description-it="Prosciutto con succhi naturali, stinco, non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_lonza_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168343 --food-id=food_prosciutto_stinco_succhi_naturali_non_riscaldato \
+  --name-it="Prosciutto cotto con succhi naturali, stinco, non riscaldato" \
+  --matrix-id=prosciutto_stinco_succhi_naturali_non_riscaldato --matrix-description-it="Prosciutto con succhi naturali, stinco, non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_lonza_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Mollusks, oyster, eastern, wild, cooked, dry heat — preparato 2026-11-30 dal task (245° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_ostriche_selvatiche_cotte` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_ostriche_raw`/`food_ostriche_cotte`, già eseguiti sul DB reale ma riferiti alla varietà **allevata** — FDC 175172/175173 — mentre qui la varietà **selvatica**, FDC diverso). FDC ID 175171 (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/175171/wt1`, nome pagina "Cooked Eastern Oysters (Wild)" — corrisponde al nome USDA salvo parafrasi, FDC ID solo in URL non in pagina, **17/17 nutrienti completo**). **Nota di trasparenza (Regola 6), riapertura esplicita**: il 244° lotto (stesso giorno, turno 06:12) aveva scartato ⚠ questo stesso FDC ID per "nome pagina discorde, no conferma ID", senza però contestare la completezza dei nutrienti. Qui la pagina (stessa fonte, sotto-percorso `/nutrition-facts/` anziché `/print/`) riporta il pannello completo 17/17 con valori coerenti con la letteratura nota sulle ostriche (zinco/B12 elevati), e il nome "Cooked Eastern Oysters (Wild)" è una parafrasi del nome USDA (specie/stato selvatico/cottura tutti presenti), non un prodotto diverso come nel caso del prosciutto "lean only" scartato più sotto — riapertura motivata, non un'inversione arbitraria del giudizio precedente.
