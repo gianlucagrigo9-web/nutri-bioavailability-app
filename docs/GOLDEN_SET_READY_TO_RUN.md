@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Rice, white, long-grain, regular, unenriched, cooked without salt — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_non_arricchito_cotto` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_bianco_cotto` FDC 168935 "bollito CON sale", e da `food_riso_bianco_arricchito_cotto` FDC 168878 "arricchito", voce pronta sopra: qui invece non arricchito e senza sale). FDC ID 169757 (SR Legacy, NDB 20445 confermato su recipal.com, "NBD ID: 20445" esplicito).
+- **Nutrienti**: 17/17 (tutti presenti, inclusa folato DFE; valori per 100g derivati per lo più dalla porzione 1 cup/158g di etichetta, calorie/proteine/carboidrati/grassi dati direttamente per 100g).
+- **Analogia**: `food_riso_bianco_raw` (stesso riso, non arricchito, crudo — già eseguita, verificata in `lotti_alimenti/lotto_12_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=169757 --food-id=food_riso_bianco_non_arricchito_cotto \
+  --name-it="Riso bianco, chicco lungo, comune, non arricchito, cotto senza sale" \
+  --matrix-id=riso_bianco_non_arricchito_cotto --matrix-description-it="Riso bianco non arricchito, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169757 --food-id=food_riso_bianco_non_arricchito_cotto \
+  --name-it="Riso bianco, chicco lungo, comune, non arricchito, cotto senza sale" \
+  --matrix-id=riso_bianco_non_arricchito_cotto --matrix-description-it="Riso bianco non arricchito, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Beef, New Zealand, imported, rump centre, separable lean only, raw — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_nz_rump_centre_magro_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_manzo_nz_rump_centre_raw` FDC 174750 lean+fat, ancora solo "Pronto" non eseguito, quindi non usabile come analogia). FDC ID 174749 (SR Legacy, NDB 23466 confermato su recipal.com, "NBD ID: 23466" esplicito).
