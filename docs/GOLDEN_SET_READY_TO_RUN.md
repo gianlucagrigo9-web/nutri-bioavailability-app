@@ -16,6 +16,30 @@
 
 ## Pronti
 
+### Blueberries, frozen, sweetened — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_mirtilli_congelati_zuccherati` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_mirtilli_raw` e da `food_mirtilli_essiccati_zuccherati` preparato in questo stesso lotto — qui congelati, non essiccati). FDC ID 173951 (**SR Legacy**, NDB 9055 corrispondente nella checklist, nome esatto, pagina recipal.com, **15/17 nutrienti**: mancano beta-carotene e acido folico — folato mostrato come "DFE").
+- **Nutrienti**: **15/17**. Per 100g: energia 85,0kcal, proteine 0,4g, grassi 0,13g, carboidrati 21,95g, fibra ~2,2g, calcio ~4,3mg, ferro ~0,39mg, magnesio ~2,2mg, zinco ~0,04mg, rame ~0,04mg, selenio ~0µg, folato ~6,5µg (DFE), vitamina B12 0µg, vitamina C ~0,9mg, vitamina K ~17,8µg (convertiti dalla porzione 1 cup/230g di pagina).
+- **Analogia usata**: `food_mirtilli_raw` (stessa specie/famiglia botanica, già nel DB reale).
+- **Categoria dieta**: `plant_non_fruit` (frutta congelata/zuccherata — esclusa da `fresh_fruit` per definizione restrittiva, stessa logica già usata per i mirtilli essiccati in questo lotto).
+- **Matrice**: nuova `mirtilli_congelati`.
+- **Attributi**: `botanical-family=Ericaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (congelamento disgrega la matrice), `baseline-cooking-state=frozen`.
+
+```
+npm run add-food -- --fdc-id=173951 --food-id=food_mirtilli_congelati_zuccherati \
+  --name-it="Mirtilli, congelati, zuccherati" \
+  --matrix-id=mirtilli_congelati --matrix-description-it="Mirtilli congelati zuccherati" --baseline-cooking-state=frozen \
+  --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173951 --food-id=food_mirtilli_congelati_zuccherati \
+  --name-it="Mirtilli, congelati, zuccherati" \
+  --matrix-id=mirtilli_congelati --matrix-description-it="Mirtilli congelati zuccherati" --baseline-cooking-state=frozen \
+  --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Fish, sucker, white, cooked, dry heat — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pesce_sucker_bianco_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172002 (**SR Legacy**, NDB 15217 corrispondente nella checklist, nome esatto, pagina recipal.com, **14/17 nutrienti**: mancano vitamina K, beta-carotene, acido folico — folato mostrato come "DFE").
