@@ -16,6 +16,30 @@
 
 ## Pronti
 
+### Blueberries, dried, sweetened — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_mirtilli_essiccati_zuccherati` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_mirtilli_raw` già nel DB reale, FDC diverso). FDC ID 168158 (**SR Legacy**, confermato esplicitamente in pagina getfoodfacts.com con "FDC 168158" e "SR Legacy", **16/17 nutrienti**: manca solo acido folico).
+- **Nutrienti**: **16/17**. Per 100g: energia 317kcal, proteine 2,50g, grassi 2,50g, carboidrati 80,0g, fibra 7,50g, calcio 19,0mg, ferro 0,90mg, magnesio 18,0mg, zinco 0,49mg, rame 0,16mg, selenio 0,60µg, folato totale 12,0µg, vitamina B12 0µg, vitamina C 23,8mg, vitamina K 59,4µg, beta-carotene 84,0µg.
+- **Analogia usata**: `food_mirtilli_raw` (stessa specie/famiglia botanica, già nel DB reale).
+- **Categoria dieta**: `plant_non_fruit` (frutta essiccata — esclusa da `fresh_fruit` per definizione restrittiva PRD §4.9/`lib/fdc/dietCategory.ts`, che riserva "frutta secca" a `plant_non_fruit`; fruttariano=no).
+- **Matrice**: nuova `mirtilli_essiccati`.
+- **Attributi**: `botanical-family=Ericaceae` (per analogia), `carotenoid-matrix-state=cooked_or_disrupted` (essiccazione disgrega la matrice, a differenza del crudo intatto), `baseline-cooking-state=dried`.
+
+```
+npm run add-food -- --fdc-id=168158 --food-id=food_mirtilli_essiccati_zuccherati \
+  --name-it="Mirtilli, essiccati, zuccherati" \
+  --matrix-id=mirtilli_essiccati --matrix-description-it="Mirtilli essiccati zuccherati" --baseline-cooking-state=dried \
+  --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168158 --food-id=food_mirtilli_essiccati_zuccherati \
+  --name-it="Mirtilli, essiccati, zuccherati" \
+  --matrix-id=mirtilli_essiccati --matrix-description-it="Mirtilli essiccati zuccherati" --baseline-cooking-state=dried \
+  --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Fish, spot, cooked, dry heat — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pesce_spot_cotto` (nuovo, verificato con `grep`, zero occorrenze). Compagno cotto di `food_pesce_spot_raw` (FDC 173700, solo "Pronto", non ancora nel database) — stessa matrice `pesce_spot`. FDC ID 174244 (**SR Legacy**, NDB 15216 corrispondente nella checklist, nome esatto, pagina recipal.com, **14/17 nutrienti**: mancano vitamina K, beta-carotene, acido folico — il folato mostrato è "DFE").
