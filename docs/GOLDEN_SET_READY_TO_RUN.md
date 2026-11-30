@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Mollusks, clam, mixed species, canned, liquid — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_liquido_vongole_scatola` (nuovo, verificato con `grep`, zero occorrenze; non è la polpa ma il liquido di governo/brodo delle vongole in scatola, prodotto a sé con proprio record FDC). FDC ID 171977 (**SR Legacy**, FDC esplicito su getfoodfacts.com, nome esatto, **17/17 nutrienti completo**).
+- **Nutrienti**: **17/17**. Per 100g: energia 2,00kcal, proteine 0,40g, grassi 0,020g, carboidrati 0,10g, fibra 0g, calcio 13,0mg, ferro 0,30mg, magnesio 11,0mg, zinco 0,10mg, rame 0,39mg, selenio 4,10µg, folato 2,00µg (DFE), vitamina B12 5,00µg, vitamina C 1,00mg, vitamina K 0,20µg, beta-carotene 0µg, altri carotenoidi 0µg (tutti e quattro 0).
+- **Analogia usata**: `food_vongole_raw` (vongole crude, già usata come analogia in un lotto eseguito — `lotti_alimenti/esito_lotto_02_applica.txt` — confermandone la presenza nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `liquido_vongole_scatola`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=171977 --food-id=food_liquido_vongole_scatola \
+  --name-it="Liquido di governo di vongole in scatola" \
+  --matrix-id=liquido_vongole_scatola --matrix-description-it="Liquido di governo di vongole in scatola" --baseline-cooking-state=canned \
+  --analogy-food-id=food_vongole_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171977 --food-id=food_liquido_vongole_scatola \
+  --name-it="Liquido di governo di vongole in scatola" \
+  --matrix-id=liquido_vongole_scatola --matrix-description-it="Liquido di governo di vongole in scatola" --baseline-cooking-state=canned \
+  --analogy-food-id=food_vongole_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Cheese, port de salut — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_formaggio_port_de_salut_raw` (nuovo, verificato con `grep`, zero occorrenze; primo "port de salut" in pipeline). FDC ID 170849 (**SR Legacy**, NDB 1034 confermato esplicitamente su recipal.com come "NBD ID: 1034" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi).
