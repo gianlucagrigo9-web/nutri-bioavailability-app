@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Oil, bearded seal (Oogruk) (Alaska Native) — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_olio_foca_barbata` (nuovo, verificato con `grep`, zero occorrenze; primo grasso/olio di mammifero marino in pipeline, distinto dagli oli vegetali già fatti). FDC ID 167611 (**SR Legacy**, USDA# 35057 su recipetips.com, stesso NDB del checklist USDA, nome esatto, **14/17 nutrienti**: mancano fibra, beta-carotene, altri carotenoidi — valori per lo più a 0 coerenti con un grasso puro).
+- **Nutrienti**: **14/17**. Per 100g: energia 899kcal, proteine 0g, grassi 99g, carboidrati 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 3µg, folato 2µg, vitamina B12 0µg, vitamina C 0mg, vitamina K 0µg. Beta-carotene e altri carotenoidi: non riportati dalla fonte, lasciati `null`.
+- **Analogia usata**: `food_olio_di_cocco_raw` (altro grasso/olio puro ~100% lipidi, confermato eseguito in `lotti_alimenti/esito_lotto_03_applica.txt`) — non un'analogia di specie ma di categoria matrice (grasso puro, nessun micronutriente apprezzabile salvo tracce).
+- **Categoria dieta**: `meat_fish` (grasso di mammifero marino, prodotto animale).
+- **Matrice**: nuova `olio_foca_barbata`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167611 --food-id=food_olio_foca_barbata \
+  --name-it="Olio di foca barbata (Oogruk), alimentazione tradizionale Alaska Native" \
+  --matrix-id=olio_foca_barbata --matrix-description-it="Olio di foca barbata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_cocco_raw --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167611 --food-id=food_olio_foca_barbata \
+  --name-it="Olio di foca barbata (Oogruk), alimentazione tradizionale Alaska Native" \
+  --matrix-id=olio_foca_barbata --matrix-description-it="Olio di foca barbata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_olio_di_cocco_raw --diet-category=meat_fish --apply
+```
+
 ### Beans, snap, green, frozen, all styles, microwaved — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_fagiolini_surgelati_microonde` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagiolini_raw`/`food_fagiolini_cotti` già eseguiti e dalle varianti bollite con/senza sale dello stesso congelato, FDC 169963/169325, in coda ⚠). FDC ID 169964 (**SR Legacy**, NDB 11062 confermato esplicitamente su recipal.com come "NBD ID: 11062" — stesso numero del checklist USDA —, **14/17 nutrienti**: mancano vitamina B12, beta-carotene e altri carotenoidi).
