@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Fish, spot, cooked, dry heat — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pesce_spot_cotto` (nuovo, verificato con `grep`, zero occorrenze). Compagno cotto di `food_pesce_spot_raw` (FDC 173700, solo "Pronto", non ancora nel database) — stessa matrice `pesce_spot`. FDC ID 174244 (**SR Legacy**, NDB 15216 corrispondente nella checklist, nome esatto, pagina recipal.com, **14/17 nutrienti**: mancano vitamina K, beta-carotene, acido folico — il folato mostrato è "DFE").
+- **Nutrienti**: **14/17**. Per 100g: energia 158kcal, proteine ~23,7g, grassi ~6,3g, carboidrati 0g, fibra 0g, calcio 20mg, ferro 0,4mg, magnesio 50mg, zinco 0,6mg, rame 0,06mg, selenio 46µg, folato ~10µg (DFE), vitamina B12 3,4µg, vitamina C 0mg.
+- **Analogia usata**: `food_merluzzo_cotto` (merluzzo, pesce magro bianco cotto, già eseguito sul DB reale — stessa convenzione usata per il compagno crudo con `food_merluzzo_raw`; NON uso `food_pesce_spot_raw` come analogia perché solo "Pronto").
+- **Categoria dieta**: `meat_fish` (pesce).
+- **Matrice**: `pesce_spot` (stessa del compagno crudo FDC 173700, non nuova).
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=dry_heat_cooked`.
+
+```
+npm run add-food -- --fdc-id=174244 --food-id=food_pesce_spot_cotto \
+  --name-it="Pesce spot (Leiostomus xanthurus), cotto, calore secco" \
+  --matrix-id=pesce_spot --matrix-description-it="Pesce spot (Leiostomus xanthurus)" --baseline-cooking-state=dry_heat_cooked \
+  --analogy-food-id=food_merluzzo_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174244 --food-id=food_pesce_spot_cotto \
+  --name-it="Pesce spot (Leiostomus xanthurus), cotto, calore secco" \
+  --matrix-id=pesce_spot --matrix-description-it="Pesce spot (Leiostomus xanthurus)" --baseline-cooking-state=dry_heat_cooked \
+  --analogy-food-id=food_merluzzo_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Cheese, mozzarella, nonfat — preparato 2026-11-30 dal task (239° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_mozzarella_senza_grassi` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_mozzarella` già nel DB reale, FDC diverso). FDC ID 169051 (**SR Legacy**, NDB 42304 corrispondente nella checklist, nome esatto, pagina recipal.com, **15/17 nutrienti**: mancano acido folico (solo folato DFE totale disponibile) e beta-carotene).
