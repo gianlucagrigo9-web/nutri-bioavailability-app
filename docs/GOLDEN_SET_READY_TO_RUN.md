@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Rice, white, short-grain, enriched, cooked — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_grano_corto_arricchito_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168882 (SR Legacy, tools.myfooddata.com, URL con "168882" esplicito nel path; nome pagina "Rice, white, short-grain, enriched, cooked" coerente, dati senza conflitti interni).
+- **Nutrienti**: 15/17 (mancano fibra e vitamina K). Folato 59µg/100g (DFE ~99µg), tiamina 0,17mg, niacina 1,51mg — valori da arricchimento, coerenti in ordine di grandezza con il riso arricchito chicco medio cotto già in coda.
+- **Analogia**: `food_riso_bianco_grano_corto_cotto` (stesso riso, non arricchito, voce sopra nello stesso turno). **is-fortified-folate**: sì.
+- **Categoria dieta**: `plant_non_fruit`. **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=168882 --food-id=food_riso_bianco_grano_corto_arricchito_cotto \
+  --name-it="Riso bianco, chicco corto, arricchito, cotto" \
+  --matrix-id=riso_bianco_grano_corto_arricchito_cotto --matrix-description-it="Riso bianco chicco corto arricchito, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_grano_corto_cotto \
+  --is-fortified-folate --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168882 --food-id=food_riso_bianco_grano_corto_arricchito_cotto \
+  --name-it="Riso bianco, chicco corto, arricchito, cotto" \
+  --matrix-id=riso_bianco_grano_corto_arricchito_cotto --matrix-description-it="Riso bianco chicco corto arricchito, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_riso_bianco_grano_corto_cotto \
+  --is-fortified-folate --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Rice, white, short-grain, raw, unenriched — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_riso_bianco_grano_corto_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_bianco_raw` (chicco lungo) e da `food_riso_bianco_grano_medio_raw` (chicco medio): qui chicco corto, bianco, non arricchito). FDC ID 168931 (SR Legacy, tools.myfooddata.com, URL con "168931" esplicito nel path).
