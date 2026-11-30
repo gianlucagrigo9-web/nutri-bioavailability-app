@@ -16,6 +16,50 @@
 
 ## Pronti
 
+### Lamb, Australian, imported, fresh, shoulder, arm, separable lean only, trimmed to 1/8" fat, raw — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_au_spalla_arm_magro_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174419 (SR Legacy, getfoodfacts.com, "FDC 174419" esplicito).
+- **Nutrienti**: 13/17 (mancano fibra, vitamina C, folato DFE, vitamina A, vitamina K — assenti dalla pagina, non zero).
+- **Analogia**: `food_agnello_raw` (agnello generico crudo, cross-taglio — già eseguita, verificata in `lotti_alimenti/lotto_02_applica.txt`).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=174419 --food-id=food_agnello_au_spalla_arm_magro_raw \
+  --name-it="Agnello australiano, spalla, arm, magro, rifilato a 1/8 di pollice di grasso, crudo" \
+  --matrix-id=agnello_au_spalla_arm_magro_raw --matrix-description-it="Agnello australiano, spalla arm, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174419 --food-id=food_agnello_au_spalla_arm_magro_raw \
+  --name-it="Agnello australiano, spalla, arm, magro, rifilato a 1/8 di pollice di grasso, crudo" \
+  --matrix-id=agnello_au_spalla_arm_magro_raw --matrix-description-it="Agnello australiano, spalla arm, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Lamb, Australian, imported, fresh, shoulder, arm, separable lean only, trimmed to 1/8" fat, cooked, braised — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_au_spalla_arm_magro_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174420 (SR Legacy, recipetips.com "USDA#17325" esplicito = ndb_number da checklist).
+- **Nutrienti**: 12/17 (mancano fibra, vitamina C, folato DFE, vitamina A, vitamina K — assenti dalla pagina; valori a porzione 3oz senza peso in grammi dichiarato, non convertiti).
+- **Analogia**: `food_agnello_cotto` (agnello generico cotto, cross-taglio — già eseguita, verificata in `lotti_alimenti/lotto_08_applica.txt`).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=174420 --food-id=food_agnello_au_spalla_arm_magro_cotto \
+  --name-it="Agnello australiano, spalla, arm, magro, rifilato a 1/8 di pollice di grasso, cotto (brasato)" \
+  --matrix-id=agnello_au_spalla_arm_magro_cotto --matrix-description-it="Agnello australiano, spalla arm, magro, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_agnello_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174420 --food-id=food_agnello_au_spalla_arm_magro_cotto \
+  --name-it="Agnello australiano, spalla, arm, magro, rifilato a 1/8 di pollice di grasso, cotto (brasato)" \
+  --matrix-id=agnello_au_spalla_arm_magro_cotto --matrix-description-it="Agnello australiano, spalla arm, magro, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_agnello_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Fruit cocktail, canned, heavy syrup, drained — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_macedonia_sciroppo_pesante_sgocciolata` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_macedonia_sciroppo_pesante` FDC 173028 "solids and liquids" già pronto, qui invece **sgocciolata**: differenza nutrizionale reale, non un trim banale). FDC ID 168178 (SR Legacy, getfoodfacts.com, "FDC 168178" esplicito).
