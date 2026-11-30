@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Beans, snap, green, frozen, cooked, boiled, drained without salt — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagiolini_surgelati_bolliti_senza_sale` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_fagiolini_surgelati_microonde` appena pronto — stesso surgelato, metodo di cottura diverso (bollitura vs microonde); gemella con sale FDC 169325 in coda ⚠). FDC ID 169963 (**SR Legacy**, NDB 11061 confermato esplicitamente su recipal.com come "NBD ID: 11061" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi).
+- **Nutrienti**: **15/17**. Per 100g (macro dalla meta-descrizione diretta per 100g della fonte; micro convertiti dall'etichetta per porzione 1 tazza=135g, stesso rapporto, nessun valore stimato): energia 28,0kcal, proteine 1,49g, grassi 0,17g, carboidrati 6,45g, fibra 2,96g, calcio 44,4mg, ferro 0,67mg, magnesio 18,5mg, zinco 0,22mg, rame 0,074mg, selenio 0,74µg, folato 22,2µg (DFE), vitamina B12 0µg, vitamina C 4,44mg, vitamina K 37,8µg.
+- **Analogia usata**: `food_fagiolini_raw` (stessa matrice, confermata eseguita in `lotti_alimenti/esito_lotto_01_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `fagiolini_surgelati_bolliti`.
+- **Attributi**: `baseline-cooking-state=boiled`, `botanical-family=Fabaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=169963 --food-id=food_fagiolini_surgelati_bolliti_senza_sale \
+  --name-it="Fagiolini surgelati, bolliti e scolati, senza sale" \
+  --matrix-id=fagiolini_surgelati_bolliti --matrix-description-it="Fagiolini surgelati, bolliti e scolati" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagiolini_raw --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169963 --food-id=food_fagiolini_surgelati_bolliti_senza_sale \
+  --name-it="Fagiolini surgelati, bolliti e scolati, senza sale" \
+  --matrix-id=fagiolini_surgelati_bolliti --matrix-description-it="Fagiolini surgelati, bolliti e scolati" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagiolini_raw --botanical-family=Fabaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Chicken, broilers or fryers, dark meat, meat and skin, raw — preparato 2026-11-30 dal task (242° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_scuro_pelle_crudo` (nuovo, verificato con `grep`, zero occorrenze; distinto da coscia/petto già fatti — qui "dark meat" generico con pelle, crudo, baseline per le varianti cotte fritta/arrosto/stufata già pronte o in coda). FDC ID 171463 (**SR Legacy**, NDB 5034 confermato esplicitamente su recipal.com come "NBD ID: 5034" — stesso numero del checklist USDA —, **15/17 nutrienti**: mancano beta-carotene e altri carotenoidi).
