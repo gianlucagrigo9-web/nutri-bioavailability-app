@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Chicken, broilers or fryers, leg, meat and skin, raw — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_coscia_intera_pollo_pelle_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_coscia_di_pollo_con_pelle_raw` FDC 172385 "thigh" (solo la coscia superiore) e da `food_coscia_di_pollo_raw` FDC 173627 "leg, meat only" (senza pelle): qui "leg" = coscia intera con pelle, taglio anatomico diverso dalla sola thigh). FDC ID 172378 (SR Legacy, NDB 5075 confermato su recipal.com, "NBD ID: 5075" esplicito).
+- **Nutrienti**: 17/17 (macro per 100g diretti dalla meta description, micro convertiti dalla porzione 1 leg/101g).
+- **Analogia**: `food_coscia_di_pollo_cotta` (stesso animale e famiglia di taglio, pollo — già eseguita, verificata in `lotti_alimenti/lotto_09_applica.txt`; nessun pollo CRUDO ancora eseguito sul DB reale, analogia cross-stato di cottura solo per attributi categorici).
+- **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=172378 --food-id=food_coscia_intera_pollo_pelle_raw \
+  --name-it="Pollo, coscia intera, carne e pelle, crudo" \
+  --matrix-id=coscia_intera_pollo_pelle_raw --matrix-description-it="Coscia intera di pollo con pelle, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_pollo_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172378 --food-id=food_coscia_intera_pollo_pelle_raw \
+  --name-it="Pollo, coscia intera, carne e pelle, crudo" \
+  --matrix-id=coscia_intera_pollo_pelle_raw --matrix-description-it="Coscia intera di pollo con pelle, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_pollo_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Pork, cured, ham, boneless, extra lean (approximately 5% fat), roasted — preparato 2026-11-30 dal task (251° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_prosciutto_disossato_magro_extra_cotto` (nuovo, verificato con `grep`, zero occorrenze — **rappresentante** del cluster "prosciutto disossato cotto" (FDC 167871 extra lean roasted; varianti accodate non aperte separatamente: 168296 extra lean+regular roasted, 168295 extra lean+regular unheated, 168111 low sodium extra lean roasted, 169906 low sodium extra lean+regular roasted — stesso prodotto, solo trim grasso/sodio/riscaldamento diversi, vedi coda). FDC ID 167871 (SR Legacy, NDB 10134 confermato su recipal.com, "NBD ID: 10134" esplicito).
