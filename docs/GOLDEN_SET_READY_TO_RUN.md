@@ -16,6 +16,72 @@
 
 ## Pronti
 
+### Pork, cured, ham with natural juices, spiral slice, boneless, separable lean and fat, heated, roasted — preparato 2026-12-01 dal task (253° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_cotto_spirale_magro_grasso` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168354 (SR Legacy, NDB 10927 — coincide esattamente con `ndb_number` della checklist per questo FDC; pagina `recipal.com/ingredients/2812-...`, nome esatto). **Nota di trasparenza — riapertura di un ⚠ del 249° lotto**: questo stesso FDC era stato lasciato ⚠ nel lotto precedente ("foodstruct.com senza FDC/dataType, recipal.com solo macro per 100g, il resto solo per porzione 145g"). Riaperto qui perché la pagina recipal.com riporta esplicitamente **NDB ID: 10927** (non l'FDC numerico, ma l'NDB — univoco 1:1 con l'FDC per i record SR Legacy, verificato di persona contro la riga del checklist), e perché i micronutrienti non macro sono calcolabili in modo lineare dalla porzione dichiarata di 145 g (valori di pagina ÷ 1.45), metodo aritmetico non un'estrapolazione.
+- **Nutrienti**: **15/17** (mancano beta-carotene e altri carotenoidi — pagina non li riporta, non assunti zero; vitamina K, folato e vitamina C sono invece zero esplicito in pagina). Per 100g: energia 139,0 kcal; proteine 22,18 g; grassi 5,1 g; carboidrati 1,06 g; fibra 0 g (esplicito); calcio 6,9 mg; ferro 0,83 mg; magnesio 20,7 mg; zinco 1,79 mg; rame 0,21 mg; selenio 41,4 µg; vitamina C 0 mg (esplicito); folato (DFE) 0 µg (esplicito); vitamina B12 0,48 µg; vitamina K 0 µg (esplicito).
+- **Analogia usata**: `food_lonza_di_maiale_cotta` (prosciutto/lonza di maiale cotta, stessa specie *Sus scrofa domesticus*, muscolo magro cotto — verificato eseguito sul DB reale via `lotti_alimenti/esito_lotto_*_applica.txt`).
+- **Categoria dieta**: `meat_fish` (carne suina).
+- **Matrice**: nuova `prosciutto_cotto_spirale_magro_grasso`.
+- **Attributi**: `is_heme_iron` impostato (carne), `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `baseline_cooking_state=roasted`, `is_fortified_folate` omesso (false).
+
+```
+npm run add-food -- --fdc-id=168354 --food-id=food_prosciutto_cotto_spirale_magro_grasso \
+  --name-it="Prosciutto cotto con succhi naturali, fetta a spirale, disossato, magro e grasso, riscaldato arrosto" \
+  --matrix-id=prosciutto_cotto_spirale_magro_grasso --matrix-description-it="Prosciutto cotto a fetta spirale, magro e grasso, riscaldato" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168354 --food-id=food_prosciutto_cotto_spirale_magro_grasso \
+  --name-it="Prosciutto cotto con succhi naturali, fetta a spirale, disossato, magro e grasso, riscaldato arrosto" \
+  --matrix-id=prosciutto_cotto_spirale_magro_grasso --matrix-description-it="Prosciutto cotto a fetta spirale, magro e grasso, riscaldato" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beets, pickled, canned, solids and liquids — preparato 2026-12-01 dal task (253° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_barbabietole_sott_aceto` (nuovo, verificato con `grep`, zero occorrenze — distinta da `food_barbabietola_harvard_scatola` (FDC 170479, salsa dolce, già pronto dal 249° lotto): qui in agrodolce/sottaceto, non salsa harvard). FDC ID 170480 (SR Legacy, FDC esplicito in pagina `getfoodfacts.com/food/beets-pickled-canned-solids-and-liquids-170480`).
+- **Nutrienti**: **16/17** (manca solo "altri carotenoidi" oltre al beta-carotene, non riportato distintamente dalla fonte). Per 100g: energia 65,0 kcal; proteine 0,80 g; grassi 0,080 g; carboidrati 16,3 g; fibra 0,80 g; calcio 11,0 mg; ferro 0,41 mg; magnesio 15,0 mg; zinco 0,26 mg; rame 0,12 mg; selenio 1,00 µg; vitamina C 2,30 mg; folato (DFE) 27,0 µg; vitamina B12 0 µg (esplicito); beta-carotene 29,0 µg; vitamina K 0,30 µg.
+- **Analogia usata**: `food_cipolle_cotte` (ortaggio a radice/bulbo cotto, stessa macro-categoria di verdura processata al calore — verificato eseguito sul DB reale via `lotti_alimenti/esito_lotto_*_applica.txt`; nessuna analogia più specifica di barbabietola già eseguita disponibile a questo turno).
+- **Categoria dieta**: `plant_non_fruit` (ortaggio a radice).
+- **Matrice**: nuova `barbabietole_sott_aceto`.
+- **Attributi**: `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `baseline_cooking_state=boiled` (prodotto in scatola, pastorizzato/cotto prima dell'inscatolamento), `is_fortified_folate` omesso (false).
+
+```
+npm run add-food -- --fdc-id=170480 --food-id=food_barbabietole_sott_aceto \
+  --name-it="Barbabietole, sottaceto agrodolce, in scatola, con liquido di governo" \
+  --matrix-id=barbabietole_sott_aceto --matrix-description-it="Barbabietole in scatola sottaceto, con liquido di governo" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_cipolle_cotte --botanical-family=Amaranthaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170480 --food-id=food_barbabietole_sott_aceto \
+  --name-it="Barbabietole, sottaceto agrodolce, in scatola, con liquido di governo" \
+  --matrix-id=barbabietole_sott_aceto --matrix-description-it="Barbabietole in scatola sottaceto, con liquido di governo" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_cipolle_cotte --botanical-family=Amaranthaceae --diet-category=plant_non_fruit --apply
+```
+
+### Rice, white, long-grain, precooked or instant, enriched, prepared — preparato 2026-12-01 dal task (253° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_riso_bianco_precotto_istantaneo_cotto` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_riso_integrale_parboiled_unclebens_raw`/`_cotto` (integrale, marca, già eseguiti) e da `food_riso_parboiled_non_arricchito_cotto` (parboiled non arricchito, FDC 169759, già pronto dal 249° lotto): qui riso bianco precotto/istantaneo arricchito, preparazione generica). FDC ID 169710 (SR Legacy, FDC esplicito in pagina `getfoodfacts.com/food/rice-white-long-grain-precooked-or-instant-enriched-prepared-169710`). Completa idealmente la coppia con il secco FDC 169709, lasciato ⚠ dal 249° lotto (nessuna fonte con FDC esplicito trovata per quello, non riaperto qui).
+- **Nutrienti**: **15/17** (mancano "altri carotenoidi" e vitamina K, non riportati dalla fonte). Per 100g: energia 124 kcal; proteine 2,18 g; grassi 0,50 g; carboidrati 26,8 g; fibra 0,60 g; calcio 8,00 mg; ferro 1,77 mg; magnesio 5,00 mg; zinco 0,49 mg; rame 0,037 mg; selenio 4,80 µg; vitamina C 0 mg (esplicito); folato (DFE) 118 µg (arricchito, totale 70,0 µg); vitamina B12 0 µg (esplicito); beta-carotene 0 µg (esplicito).
+- **Analogia usata**: `food_riso_bianco_cotto` (riso bianco cotto generico, già eseguito sul DB reale via `lotti_alimenti/esito_lotto_12_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit` (cereale).
+- **Matrice**: nuova `riso_bianco_precotto_istantaneo_cotto`.
+- **Attributi**: `botanical_family=Poaceae`, `matrix_category_calcium` omesso (NULL), `carotenoid_matrix_state` omesso (NULL), `zinc_bioaccessibility_bucket` default `none`, `baseline_cooking_state=boiled`, `is_fortified_folate` impostato (riso arricchito, folato di sintesi — valore DFE 118µg coerente con fortificazione).
+
+```
+npm run add-food -- --fdc-id=169710 --food-id=food_riso_bianco_precotto_istantaneo_cotto \
+  --name-it="Riso bianco, a grani lunghi, precotto/istantaneo, arricchito, preparato" \
+  --matrix-id=riso_bianco_precotto_istantaneo_cotto --matrix-description-it="Riso bianco precotto istantaneo, preparato con acqua" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_riso_bianco_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --is-fortified-folate
+```
+```
+npm run add-food -- --fdc-id=169710 --food-id=food_riso_bianco_precotto_istantaneo_cotto \
+  --name-it="Riso bianco, a grani lunghi, precotto/istantaneo, arricchito, preparato" \
+  --matrix-id=riso_bianco_precotto_istantaneo_cotto --matrix-description-it="Riso bianco precotto istantaneo, preparato con acqua" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_riso_bianco_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --is-fortified-folate --apply
+```
+
 ### Broccoli, frozen, spears, unprepared — preparato 2026-11-30 dal task (252° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_broccoli_surgelato_spighe_raw` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_broccoli_surgelato_tritato_con_sale`/`_senza_sale` (tritato, FDC diversi) e da `food_broccoli_raw` (fresco): qui spighe (spears) surgelate, non preparate). FDC ID 169970 (SR Legacy, getfoodfacts.com, "FDC 169970" esplicito).
