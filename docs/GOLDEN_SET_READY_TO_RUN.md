@@ -16,6 +16,190 @@
 
 ## Pronti
 
+### Pork, cured, ham, extra lean (approximately 4% fat), canned, roasted — preparato 2026-12-05 dal task (254° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_in_scatola_magro_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168280 (SR Legacy, confermato direttamente su `getfoodfacts.com/food/pork-cured-ham-extra-lean-approximately-4-fat-canned-roasted-168280`, nome esatto). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 136 kcal; proteine 21,2 g; grassi 4,88 g; carboidrati 0,52 g; fibra 0 g; calcio 6,0 mg; ferro 0,92 mg; magnesio 21,0 mg; zinco 2,23 mg; rame 0,050 mg; selenio 17,4 µg; vitamina C 0 mg (esplicito); folato 5,0 µg; vitamina B12 0,71 µg.
+- **Analogia**: `food_lonza_di_maiale_cotta` (suino, cotto, già eseguito — stesso tipo di analogia usata nel 253° lotto per il prodotto di maiale in scatola precedente).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `prosciutto_in_scatola_magro`.
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=168280 --food-id=food_prosciutto_in_scatola_magro_cotto \
+  --name-it="Prosciutto di maiale in scatola, magro (circa 4% di grasso), arrosto" \
+  --matrix-id=prosciutto_in_scatola_magro --matrix-description-it="Prosciutto di maiale in scatola, magro" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168280 --food-id=food_prosciutto_in_scatola_magro_cotto \
+  --name-it="Prosciutto di maiale in scatola, magro (circa 4% di grasso), arrosto" \
+  --matrix-id=prosciutto_in_scatola_magro --matrix-description-it="Prosciutto di maiale in scatola, magro" --baseline-cooking-state=roasted \
+  --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Chicken, broilers or fryers, light meat, meat and skin, raw — preparato 2026-12-05 dal task (254° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_carne_chiara_pelle_cruda` (nuovo, verificato con `grep`; distinto da `food_pollo_petto_pelle_crudo`, FDC 171474, che è il solo taglio petto — questo FDC 171062 è la categoria più ampia "carne chiara" generica). FDC ID 171062 confermato direttamente su `getfoodfacts.com/food/chicken-broilers-or-fryers-light-meat-meat-and-skin-raw-171062`. **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 186 kcal; proteine 20,3 g; grassi 11,1 g; carboidrati 0 g; fibra 0 g; calcio 11,0 mg; ferro 0,79 mg; magnesio 23,0 mg; zinco 0,93 mg; rame 0,040 mg; selenio 16,4 µg; vitamina C 0 mg (esplicito); folato 4,0 µg; vitamina B12 0,34 µg; vitamina K 2,40 µg; beta-carotene 0 µg (esplicito); altri carotenoidi 0 (alfa-carotene e beta-criptoxantina entrambi 0, espliciti).
+- **Analogia**: `food_cuore_di_pollo_raw` (stessa specie *Gallus gallus domesticus*, stato crudo; nessun'altra carne di pollo cruda disponibile nel DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_carne_chiara_pelle`.
+- **Attributi**: `is_heme_iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171062 --food-id=food_pollo_carne_chiara_pelle_cruda \
+  --name-it="Pollo, carne chiara (petto/ali), con pelle, crudo" \
+  --matrix-id=pollo_carne_chiara_pelle --matrix-description-it="Pollo, carne chiara con pelle" --baseline-cooking-state=raw \
+  --analogy-food-id=food_cuore_di_pollo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171062 --food-id=food_pollo_carne_chiara_pelle_cruda \
+  --name-it="Pollo, carne chiara (petto/ali), con pelle, crudo" \
+  --matrix-id=pollo_carne_chiara_pelle --matrix-description-it="Pollo, carne chiara con pelle" --baseline-cooking-state=raw \
+  --analogy-food-id=food_cuore_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt — preparato 2026-12-05 dal task (254° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_cowpeas_comuni_bolliti` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173759 (SR Legacy, NDB 16063 — coincide con `ndb_number` della checklist per questo FDC; pagina `recipal.com/ingredients/4669-...`, nome esatto). **15/17 nutrienti** (mancano beta-carotene e altri carotenoidi, non assunti zero). Valori minerali/vitaminici derivati aritmeticamente dalla porzione da 1 cup (171g) riportata in pagina; energia/proteine/grassi/carboidrati dalla sezione per-100g della stessa pagina (metodo già usato per il prosciutto spirale del 253° lotto).
+- **Nutrienti** (per 100g): energia 116,0 kcal; proteine 7,73 g; grassi 0,53 g; carboidrati 20,76 g; fibra 6,43 g; calcio 23,4 mg; ferro 2,52 mg; magnesio 52,6 mg; zinco 1,29 mg; rame 0,29 mg; selenio 2,34 µg; vitamina C 0,59 mg; folato (DFE) 207,6 µg; vitamina B12 0 µg (esplicito); vitamina K 1,75 µg.
+- **Analogia**: `food_fagioli_neri_cotti` (legume a seme maturo, bollito, stessa famiglia *Fabaceae*, già eseguito).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `cowpeas_comuni_bolliti`.
+- **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=boiled` (nessun `carotenoid-matrix-state`/`matrix-category-calcium`, coerente con l'analogia `food_fagioli_neri_cotti` che non li imposta).
+
+```
+npm run add-food -- --fdc-id=173759 --food-id=food_cowpeas_comuni_bolliti \
+  --name-it="Fagioli dall'occhio comuni (blackeyes/crowder/southern), semi maturi, cotti, bolliti, senza sale" \
+  --matrix-id=cowpeas_comuni_bolliti --matrix-description-it="Fagioli dall'occhio, cotti" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagioli_neri_cotti --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173759 --food-id=food_cowpeas_comuni_bolliti \
+  --name-it="Fagioli dall'occhio comuni (blackeyes/crowder/southern), semi maturi, cotti, bolliti, senza sale" \
+  --matrix-id=cowpeas_comuni_bolliti --matrix-description-it="Fagioli dall'occhio, cotti" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_fagioli_neri_cotti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Brussels sprouts, frozen, cooked, boiled, drained, without salt — preparato 2026-12-05 dal task (254° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_cavoletti_bruxelles_surgelati_bolliti` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169973 (SR Legacy, NDB 11101 — coincide con `ndb_number` della checklist; pagina `recipal.com/ingredients/2923-...`, nome esatto, cross-check su bodbot `Foods/11101`). **15/17 nutrienti** (mancano beta-carotene e altri carotenoidi). Valori derivati aritmeticamente dalla porzione da 1 cup (155g).
+- **Nutrienti** (per 100g): energia 42,0 kcal; proteine 3,64 g; grassi 0,39 g; carboidrati 8,32 g; fibra 3,87 g; calcio 25,8 mg; ferro 0,45 mg; magnesio 19,4 mg; zinco 0,26 mg; rame 0,065 mg; selenio 0,65 µg; vitamina C 45,8 mg; folato (DFE) 100,0 µg; vitamina B12 0 µg (esplicito); vitamina K 193,6 µg.
+- **Analogia**: `food_brussels_sprouts_boiled` (versione fresca già nel DB reale — stessi attributi categorici riusati: `Brassicaceae`, `matrix_category_calcium` NULL, bucket zinco `brussels_sprouts_boiled`).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `cavoletti_bruxelles_surgelati` (condivisa con la voce "frozen, unprepared" sotto).
+- **Attributi**: `botanical-family=Brassicaceae`, `baseline-cooking-state=boiled`, `carotenoid-matrix-state=cooked_or_disrupted`, `zinc-bioaccessibility-bucket=brussels_sprouts_boiled`.
+
+```
+npm run add-food -- --fdc-id=169973 --food-id=food_cavoletti_bruxelles_surgelati_bolliti \
+  --name-it="Cavoletti di Bruxelles, surgelati, cotti, bolliti e scolati, senza sale" \
+  --matrix-id=cavoletti_bruxelles_surgelati --matrix-description-it="Cavoletti di Bruxelles, surgelati" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_brussels_sprouts_boiled --botanical-family=Brassicaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --zinc-bioaccessibility-bucket=brussels_sprouts_boiled --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169973 --food-id=food_cavoletti_bruxelles_surgelati_bolliti \
+  --name-it="Cavoletti di Bruxelles, surgelati, cotti, bolliti e scolati, senza sale" \
+  --matrix-id=cavoletti_bruxelles_surgelati --matrix-description-it="Cavoletti di Bruxelles, surgelati" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_brussels_sprouts_boiled --botanical-family=Brassicaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --zinc-bioaccessibility-bucket=brussels_sprouts_boiled --diet-category=plant_non_fruit --apply
+```
+
+### Brussels sprouts, frozen, unprepared — preparato 2026-12-05 dal task (254° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_cavoletti_bruxelles_surgelati_crudi` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169972 (SR Legacy, NDB 11100 — coincide con `ndb_number` della checklist; pagina `recipal.com/ingredients/2922-...`, nome esatto). **15/17 nutrienti** (mancano beta-carotene e altri carotenoidi). Valori derivati aritmeticamente dalla porzione da 1 package (284g).
+- **Nutrienti** (per 100g): energia 41,0 kcal; proteine 3,78 g; grassi 0,41 g; carboidrati 7,86 g; fibra 3,87 g; calcio 24,6 mg; ferro 0,92 mg; magnesio 19,4 mg; zinco 0,32 mg; rame 0,035 mg; selenio 1,41 µg; vitamina C 73,9 mg; folato (DFE) 123,2 µg; vitamina B12 0 µg (esplicito); vitamina K 188,7 µg.
+- **Analogia**: `food_brussels_sprouts_raw` (versione fresca cruda già nel DB reale).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: `cavoletti_bruxelles_surgelati` (esiste già, creata dalla voce precedente in questo stesso lotto — eseguire quella prima).
+- **Attributi**: `botanical-family=Brassicaceae`, `baseline-cooking-state=raw`, `carotenoid-matrix-state=raw_intact` (bucket zinco omesso = `none`, default corretto per crudo).
+
+```
+npm run add-food -- --fdc-id=169972 --food-id=food_cavoletti_bruxelles_surgelati_crudi \
+  --name-it="Cavoletti di Bruxelles, surgelati, non preparati" \
+  --matrix-id=cavoletti_bruxelles_surgelati --matrix-description-it="Cavoletti di Bruxelles, surgelati" --baseline-cooking-state=raw \
+  --analogy-food-id=food_brussels_sprouts_raw --botanical-family=Brassicaceae --carotenoid-matrix-state=raw_intact \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169972 --food-id=food_cavoletti_bruxelles_surgelati_crudi \
+  --name-it="Cavoletti di Bruxelles, surgelati, non preparati" \
+  --matrix-id=cavoletti_bruxelles_surgelati --matrix-description-it="Cavoletti di Bruxelles, surgelati" --baseline-cooking-state=raw \
+  --analogy-food-id=food_brussels_sprouts_raw --botanical-family=Brassicaceae --carotenoid-matrix-state=raw_intact \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Burdock root, cooked, boiled, drained, without salt — preparato 2026-12-05 dal task (254° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_radice_di_bardana_bollita` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 170384 confermato direttamente su `getfoodfacts.com/food/burdock-root-cooked-boiled-drained-without-salt-170384`. **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 88,0 kcal; proteine 2,09 g; grassi 0,14 g; carboidrati 21,1 g; fibra 1,80 g; calcio 49,0 mg; ferro 0,77 mg; magnesio 39,0 mg; zinco 0,38 mg; rame 0,089 mg; selenio 0,90 µg; vitamina C 2,60 mg; folato 20,0 µg; vitamina B12 0 µg (esplicito); vitamina K 2,00 µg; beta-carotene 0 µg (esplicito); altri carotenoidi 0 (alfa-carotene e beta-criptoxantina entrambi 0, espliciti).
+- **Analogia**: `food_topinambur_raw` (unica radice/tubero già nel DB reale della stessa famiglia botanica *Asteraceae* della bardana — *Arctium lappa*; stato di cottura dichiarato raw vs boiled qui, nessun'altra analogia più vicina disponibile).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `radice_di_bardana_bollita`.
+- **Attributi**: `botanical-family=Asteraceae`, `baseline-cooking-state=boiled`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=170384 --food-id=food_radice_di_bardana_bollita \
+  --name-it="Radice di bardana, cotta, bollita e scolata, senza sale" \
+  --matrix-id=radice_di_bardana_bollita --matrix-description-it="Radice di bardana, cotta" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_topinambur_raw --botanical-family=Asteraceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170384 --food-id=food_radice_di_bardana_bollita \
+  --name-it="Radice di bardana, cotta, bollita e scolata, senza sale" \
+  --matrix-id=radice_di_bardana_bollita --matrix-description-it="Radice di bardana, cotta" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_topinambur_raw --botanical-family=Asteraceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Sorghum flour, refined, unenriched — preparato 2026-12-05 dal task (254° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_farina_di_sorgo_raffinata_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173262 confermato direttamente su `getfoodfacts.com/food/sorghum-flour-refined-unenriched-173262`. **11/17 nutrienti** (mancano selenio, folato, vitamina B12, vitamina K, beta-carotene, altri carotenoidi — non presenti in pagina, non assunti zero).
+- **Nutrienti** (per 100g): energia 357 kcal; proteine 9,53 g; grassi 1,24 g; carboidrati 76,8 g; fibra 1,90 g; calcio 6,0 mg; ferro 0,97 mg; magnesio 31,0 mg; zinco 0,47 mg; rame 0,0090 mg; vitamina C 0,60 mg.
+- **Analogia**: `food_sorgo_raw` (stesso cereale *Sorghum bicolor*, granella integrale cruda, già eseguito — stesso schema di flag usato per quella voce).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `farina_di_sorgo_raffinata`.
+- **Attributi**: `botanical-family=Poaceae`, `baseline-cooking-state=raw` (nessun `carotenoid-matrix-state`, coerente con `food_sorgo_raw` che non lo imposta).
+
+```
+npm run add-food -- --fdc-id=173262 --food-id=food_farina_di_sorgo_raffinata_raw \
+  --name-it="Farina di sorgo, raffinata, non arricchita" \
+  --matrix-id=farina_di_sorgo_raffinata --matrix-description-it="Farina di sorgo, raffinata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_sorgo_raw --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173262 --food-id=food_farina_di_sorgo_raffinata_raw \
+  --name-it="Farina di sorgo, raffinata, non arricchita" \
+  --matrix-id=farina_di_sorgo_raffinata --matrix-description-it="Farina di sorgo, raffinata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_sorgo_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Rye flour, medium — preparato 2026-12-05 dal task (254° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_farina_di_segale_media_raw` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_farina_di_segale_integrale_raw` già eseguito — macinazione "media" non integrale). FDC ID 168886 confermato direttamente su `getfoodfacts.com/food/rye-flour-medium-168886`. **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 349 kcal; proteine 10,9 g; grassi 1,52 g; carboidrati 75,4 g; fibra 11,8 g; calcio 24,0 mg; ferro 2,54 mg; magnesio 63,0 mg; zinco 2,17 mg; rame 0,33 mg; selenio 14,4 µg; vitamina C 0 mg (esplicito); folato 34,0 µg; vitamina B12 0 µg (esplicito); vitamina K 5,90 µg; beta-carotene 0 µg (esplicito); altri carotenoidi 0 (alfa-carotene e beta-criptoxantina entrambi 0, espliciti).
+- **Analogia**: `food_farina_di_segale_integrale_raw` (stesso cereale *Secale cereale*, farina cruda, già eseguito — stesso schema di flag riusato).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `farina_di_segale_media`.
+- **Attributi**: `botanical-family=Poaceae`, `baseline-cooking-state=raw`, `carotenoid-matrix-state=raw_intact`.
+
+```
+npm run add-food -- --fdc-id=168886 --food-id=food_farina_di_segale_media_raw \
+  --name-it="Farina di segale, macinazione media, cruda" \
+  --matrix-id=farina_di_segale_media --matrix-description-it="Farina di segale, macinazione media" --baseline-cooking-state=raw \
+  --analogy-food-id=food_farina_di_segale_integrale_raw --carotenoid-matrix-state=raw_intact --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168886 --food-id=food_farina_di_segale_media_raw \
+  --name-it="Farina di segale, macinazione media, cruda" \
+  --matrix-id=farina_di_segale_media --matrix-description-it="Farina di segale, macinazione media" --baseline-cooking-state=raw \
+  --analogy-food-id=food_farina_di_segale_integrale_raw --carotenoid-matrix-state=raw_intact --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Pork, cured, ham with natural juices, spiral slice, boneless, separable lean and fat, heated, roasted — preparato 2026-12-01 dal task (253° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_prosciutto_cotto_spirale_magro_grasso` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168354 (SR Legacy, NDB 10927 — coincide esattamente con `ndb_number` della checklist per questo FDC; pagina `recipal.com/ingredients/2812-...`, nome esatto). **Nota di trasparenza — riapertura di un ⚠ del 249° lotto**: questo stesso FDC era stato lasciato ⚠ nel lotto precedente ("foodstruct.com senza FDC/dataType, recipal.com solo macro per 100g, il resto solo per porzione 145g"). Riaperto qui perché la pagina recipal.com riporta esplicitamente **NDB ID: 10927** (non l'FDC numerico, ma l'NDB — univoco 1:1 con l'FDC per i record SR Legacy, verificato di persona contro la riga del checklist), e perché i micronutrienti non macro sono calcolabili in modo lineare dalla porzione dichiarata di 145 g (valori di pagina ÷ 1.45), metodo aritmetico non un'estrapolazione.
