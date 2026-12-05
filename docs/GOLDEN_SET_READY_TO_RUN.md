@@ -16,6 +16,52 @@
 
 ## Pronti
 
+### Agnello neozelandese, sella di lombata, magra e grassa, cruda — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_nz_sella_lombata_crudo` (nuovo, verificato zero occorrenze). FDC ID 174463 (SR Legacy, "Lamb, New Zealand, imported, loin saddle, separable lean and fat, raw" — fonte `tools.myfooddata.com/print/174463/100g`, FDC confermato da URL e link sorgente USDA diretto). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K).
+- **Nutrienti** (per 100g): energia 273kcal, proteine 16,6g, grassi 22,9g, carboidrati 0,2g, fibra 0g, calcio 6mg, ferro 1,3mg, magnesio 19mg, zinco 2mg, rame 0,09mg, selenio 3,5µg, vitamina C 0mg, vitamina B12 0,95µg, beta-carotene 0µg.
+- **Analogia**: `food_agnello_domestico_raw` (gia' eseguito, stessa specie, crudo).
+- **Categoria dieta**: `meat_fish` (carne ovina).
+- **Attributi**: `baseline-cooking-state=raw`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=174463 --food-id=food_agnello_nz_sella_lombata_crudo \
+  --name-it="Agnello neozelandese, sella di lombata, magra e grassa, cruda" \
+  --matrix-id=agnello_nz_sella_lombata --matrix-description-it="Agnello neozelandese, sella di lombata, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_domestico_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174463 --food-id=food_agnello_nz_sella_lombata_crudo \
+  --name-it="Agnello neozelandese, sella di lombata, magra e grassa, cruda" \
+  --matrix-id=agnello_nz_sella_lombata --matrix-description-it="Agnello neozelandese, sella di lombata, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_domestico_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Agnello neozelandese, sella di lombata, magra e grassa, cotta arrosto veloce — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_nz_sella_lombata_cotta` (nuovo, verificato zero occorrenze; gemella cotta della voce cruda sopra). FDC ID 174462 (SR Legacy, "Lamb, New Zealand, imported, loin saddle, separable lean and fat, cooked, fast roasted" — pagina `getfoodfacts.com/food/lamb-new-zealand-imported-loin-saddle-separable-lean-and-fat-cooked-fast-roasted-174462` dedicata, FDC ID citato esplicitamente). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K).
+- **Nutrienti** (per 100g): energia 274kcal, proteine 21,1g, grassi 21,0g, carboidrati 0,10g, fibra 0g, calcio 7,00mg, ferro 1,44mg, magnesio 21,0mg, zinco 2,61mg, rame 0,11mg, selenio 3,60µg, vitamina C 0mg, vitamina B12 1,42µg, beta-carotene 0µg.
+- **Analogia**: `food_agnello_domestico_cotto` (gia' eseguito, stessa specie, cotto).
+- **Categoria dieta**: `meat_fish` (carne ovina).
+- **Attributi**: `baseline-cooking-state=cooked`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=174462 --food-id=food_agnello_nz_sella_lombata_cotta \
+  --name-it="Agnello neozelandese, sella di lombata, magra e grassa, cotta arrosto veloce" \
+  --matrix-id=agnello_nz_sella_lombata --matrix-description-it="Agnello neozelandese, sella di lombata, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_agnello_domestico_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174462 --food-id=food_agnello_nz_sella_lombata_cotta \
+  --name-it="Agnello neozelandese, sella di lombata, magra e grassa, cotta arrosto veloce" \
+  --matrix-id=agnello_nz_sella_lombata --matrix-description-it="Agnello neozelandese, sella di lombata, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_agnello_domestico_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Succo di lime, in scatola o in bottiglia, non zuccherato — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_succo_lime_in_scatola_non_zuccherato` (nuovo, verificato zero occorrenze). FDC ID 168157 (SR Legacy, "Lime juice, canned or bottled, unsweetened" — fonte `tools.myfooddata.com/print/168157/100g`, FDC confermato da URL e link sorgente USDA diretto). **17/17 nutrienti completo**.
