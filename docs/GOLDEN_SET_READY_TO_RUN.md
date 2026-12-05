@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Agnello, Nuova Zelanda, importato, collo (neck chops), magro e grasso, crudo — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_collo_chops_magro_grasso_raw` (nuovo, verificato zero occorrenze; rappresentante del cluster "neck chops" — variante trim lean-only/cottura diversa scartata in coda). FDC ID 172637 (SR Legacy, "Lamb, New Zealand, imported, neck chops, separable lean and fat, raw" — `tools.myfooddata.com/print/172637/100g`, FDC confermato da URL e link sorgente USDA). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 231kcal, proteine 17,4g, grassi 17,9g, carboidrati 0,14g, fibra 0g, calcio 20mg, ferro 1,1mg, magnesio 18mg, zinco 3,1mg, rame 0,08mg, selenio 4,3µg, vitamina C 0mg, vitamina B12 2,5µg, beta-carotene 0µg.
+- **Analogia**: `food_agnello_spalla_raw` (verificato in `lotti_alimenti/lotto_*_applica.txt`, taglio di agnello magro e grasso, crudo, famiglia simile collo/spalla).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172637 --food-id=food_agnello_nz_collo_chops_magro_grasso_raw \
+  --name-it="Agnello, Nuova Zelanda, importato, collo (neck chops), magro e grasso, crudo" \
+  --matrix-id=agnello_nz_collo_magro_grasso --matrix-description-it="Agnello NZ, collo, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_spalla_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172637 --food-id=food_agnello_nz_collo_chops_magro_grasso_raw \
+  --name-it="Agnello, Nuova Zelanda, importato, collo (neck chops), magro e grasso, crudo" \
+  --matrix-id=agnello_nz_collo_magro_grasso --matrix-description-it="Agnello NZ, collo, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_spalla_raw \
+  --diet-category=meat_fish --apply
+```
+
 ### Maiale, lonza, blade (roasts), bone-in, magro e grasso, cotta (arrosto) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_maiale_lonza_blade_roast_bonein_magra_grassa_cotta` (nuovo, verificato zero occorrenze; rappresentante del cluster "blade roasts bone-in" — varianti trim/osso scartate in coda). FDC ID 167825 (SR Legacy, "Pork, fresh, loin, blade (roasts), bone-in, separable lean and fat, cooked, roasted" — `tools.myfooddata.com/print/167825/100g/1`, FDC confermato da URL e link sorgente USDA). **17/17 nutrienti completo**.
