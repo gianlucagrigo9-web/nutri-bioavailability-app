@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Latte fluido, 1% grassi, proteine fortificate, con vitamina A e D aggiunte — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_latte_1_proteine_fortificato_vitad_raw` (nuovo, verificato zero occorrenze). FDC ID 171268 (SR Legacy, "Milk, lowfat, fluid, 1% milkfat, protein fortified, with added vitamin A and vitamin D" — pagina `getfoodfacts.com/food/milk-lowfat-fluid-1-milkfat-protein-fortified-with-added-vitamin-a-and-vitamin-d-171268` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano beta-carotene e vitamina K).
+- **Nutrienti** (per 100g): energia 48,0kcal, proteine 3,93g, grassi 1,17g, carboidrati 5,52g, fibra 0g, calcio 142mg, ferro 0,060mg, magnesio 16,0mg, zinco 0,45mg, rame 0,010mg, selenio 2,50µg, vitamina C 1,20mg, folato totale 6,00µg, acido folico 0µg, vitamina B12 0,43µg.
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (gia' eseguito, stessa categoria latte fluido 1%, qui con proteine fortificate e vitamine aggiunte).
+- **Categoria dieta**: `egg_dairy` (latte).
+- **Attributi**: `baseline-cooking-state=raw`, `matrix-category-calcium=medium_oxalate` (stessa convenzione gia' usata per altri latti fluidi).
+
+```
+npm run add-food -- --fdc-id=171268 --food-id=food_latte_1_proteine_fortificato_vitad_raw \
+  --name-it="Latte fluido, 1% grassi, proteine fortificate, con vitamina A e D aggiunte" \
+  --matrix-id=latte_1_proteine_fortificato_vitad --matrix-description-it="Latte fluido 1% grassi, proteine fortificate, vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171268 --food-id=food_latte_1_proteine_fortificato_vitad_raw \
+  --name-it="Latte fluido, 1% grassi, proteine fortificate, con vitamina A e D aggiunte" \
+  --matrix-id=latte_1_proteine_fortificato_vitad --matrix-description-it="Latte fluido 1% grassi, proteine fortificate, vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
 ### Pollo, carne scura, fuso (drumstick) con pelle, con soluzione aggiunta, cotto arrosto — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_fuso_scuro_soluzione_cotto_arrosto` (nuovo, verificato zero occorrenze). FDC ID 172861 (SR Legacy, "Chicken, dark meat, drumstick, meat and skin, with added solution, cooked, roasted" — pagina `getfoodfacts.com/food/chicken-dark-meat-drumstick-meat-and-skin-with-added-solution-cooked-roasted-172861` dedicata, FDC ID citato esplicitamente). **16/17 nutrienti** (manca il totale di vitamina K; il record elenca solo menachinone-4 13,5µg e fillochinone 0µg, senza totale combinato).
