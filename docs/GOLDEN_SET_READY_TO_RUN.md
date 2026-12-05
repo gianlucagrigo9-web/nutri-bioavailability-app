@@ -16,6 +16,351 @@
 
 ## Pronti
 
+### Agnello, Nuova Zelanda, carré (rack) completamente frenched, magro e grasso, crudo — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_carre_fully_frenched_magra_grassa_raw` (nuovo, verificato zero occorrenze; distinto da `food_agnello_carre_raw` generico, eseguito, e da `food_agnello_nz_carre_partly_frenched_magra_grassa_cotto` sotto — qui "fully frenched", crudo). FDC ID 172641 (SR Legacy, "Lamb, New Zealand, imported, rack - fully frenched, separable lean and fat, raw" — `tools.myfooddata.com/print/172641/100g/1`, FDC confermato). **15/17 nutrienti** (mancano folato totale e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 169kcal, proteine 19,9g, grassi 10g, carboidrati 0,05g, fibra 0g, calcio 8mg, ferro 1,4mg, magnesio 22mg, zinco 2,2mg, rame 0,1mg, selenio 2,8µg, vitamina C 0mg, vitamina B12 1µg, beta-carotene 0µg, vitamina A 7µg RAE.
+- **Analogia**: `food_agnello_carre_raw` (eseguito, stesso taglio concettuale carré/rack).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172641 --food-id=food_agnello_nz_carre_fully_frenched_magra_grassa_raw \
+  --name-it="Agnello, Nuova Zelanda, carré (rack) completamente frenched, disossato, magro e grasso, crudo" \
+  --matrix-id=agnello_nz_carre_fully_frenched --matrix-description-it="Agnello NZ, carré fully frenched, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_carre_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172641 --food-id=food_agnello_nz_carre_fully_frenched_magra_grassa_raw \
+  --name-it="Agnello, Nuova Zelanda, carré (rack) completamente frenched, disossato, magro e grasso, crudo" \
+  --matrix-id=agnello_nz_carre_fully_frenched --matrix-description-it="Agnello NZ, carré fully frenched, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_carre_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello, Nuova Zelanda, carré (rack) parzialmente frenched, magro e grasso, cotto (arrosto rapido) — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_carre_partly_frenched_magra_grassa_cotto` (nuovo, verificato zero occorrenze). FDC ID 173813 (SR Legacy, "Lamb, New Zealand, imported, rack - partly frenched, separable lean and fat, cooked, fast roasted" — `getfoodfacts.com/food/lamb-new-zealand-imported-rack-partly-frenched-separable-lean-and-fat-cooked-fas-173813`, FDC confermato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 253kcal, proteine 22,1g, grassi 18,3g, carboidrati 0,04g, fibra 0g, calcio 20,0mg, ferro 1,57mg, magnesio 22,0mg, zinco 2,69mg, rame 0,11mg, selenio 4,00µg, vitamina C 0mg, folato totale 0µg, vitamina B12 1,17µg, vitamina K 3,10µg, beta-carotene 0µg, vitamina A 10,0µg RAE.
+- **Analogia**: `food_agnello_carre_cotta` (eseguito, stesso taglio concettuale carré/rack, cotto).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173813 --food-id=food_agnello_nz_carre_partly_frenched_magra_grassa_cotto \
+  --name-it="Agnello, Nuova Zelanda, carré (rack) parzialmente frenched, magro e grasso, cotto (arrosto rapido)" \
+  --matrix-id=agnello_nz_carre_partly_frenched --matrix-description-it="Agnello NZ, carré partly frenched, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_carre_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173813 --food-id=food_agnello_nz_carre_partly_frenched_magra_grassa_cotto \
+  --name-it="Agnello, Nuova Zelanda, carré (rack) parzialmente frenched, magro e grasso, cotto (arrosto rapido)" \
+  --matrix-id=agnello_nz_carre_partly_frenched --matrix-description-it="Agnello NZ, carré partly frenched, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_carre_cotta \
+  --diet-category=meat_fish --apply
+```
+
+### Maiale, lonza, centro lombo (braciola), con osso, magro e grasso, cotto alla griglia — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_centro_bonein_magra_grassa_cotta_griglia` (nuovo, verificato zero occorrenze). FDC ID 167827 (SR Legacy, "Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, cooked, broiled" — `getfoodfacts.com/food/pork-fresh-loin-center-loin-chops-bone-in-separable-lean-and-fat-cooked-broiled-167827`, FDC confermato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 209kcal, proteine 25,6g, grassi 11,1g, carboidrati 0g, fibra 0g, calcio 24,0mg, ferro 0,79mg, magnesio 25,0mg, zinco 2,14mg, rame 0,078mg, selenio 43,6µg, vitamina C 0mg, folato totale 0µg, vitamina B12 0,59µg, vitamina K 0µg, beta-carotene 0µg, vitamina A 2,00µg RAE.
+- **Analogia**: `food_maiale_lonza_sirloin_cotta` (eseguito, stessa regione lonza/loin, disossata vs con osso qui, cotta).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167827 --food-id=food_maiale_lonza_centro_bonein_magra_grassa_cotta_griglia \
+  --name-it="Maiale, lonza, centro lombo (braciola), con osso, magro e grasso, cotto alla griglia" \
+  --matrix-id=maiale_lonza_centro_bonein --matrix-description-it="Maiale, lonza centro, con osso, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_sirloin_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167827 --food-id=food_maiale_lonza_centro_bonein_magra_grassa_cotta_griglia \
+  --name-it="Maiale, lonza, centro lombo (braciola), con osso, magro e grasso, cotto alla griglia" \
+  --matrix-id=maiale_lonza_centro_bonein --matrix-description-it="Maiale, lonza centro, con osso, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_sirloin_cotta \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo da arrosto (roasting hen), carne (chiara e scura), solo carne, crudo — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_tipo_roasting_carne_raw` (nuovo, verificato zero occorrenze; distinto da `food_pollo_tipo_roasting_carne_chiara_raw`/`_scura_raw` già eseguiti — qui la carne combinata, non separata per colore). FDC ID 173636 (SR Legacy, "Chicken, roasting, meat only, raw" — `getfoodfacts.com/food/chicken-roasting-meat-only-raw-173636`, FDC confermato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 111kcal, proteine 20,3g, grassi 2,70g, carboidrati 0g, fibra 0g, calcio 10,0mg, ferro 1,03mg, magnesio 23,0mg, zinco 1,19mg, rame 0,050mg, selenio 16,9µg, vitamina C 0mg, folato totale 7,00µg, vitamina B12 0,36µg, vitamina K 2,40µg, beta-carotene 0µg, vitamina A 13,0µg RAE.
+- **Analogia**: `food_pollo_tipo_roasting_carne_chiara_raw` (eseguito, stessa serie "roasting", stesso stato crudo).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173636 --food-id=food_pollo_tipo_roasting_carne_raw \
+  --name-it="Pollo da arrosto (roasting hen), carne (chiara e scura), solo carne, crudo" \
+  --matrix-id=pollo_tipo_roasting_carne --matrix-description-it="Pollo da arrosto, carne mista, solo carne" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_pollo_tipo_roasting_carne_chiara_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173636 --food-id=food_pollo_tipo_roasting_carne_raw \
+  --name-it="Pollo da arrosto (roasting hen), carne (chiara e scura), solo carne, crudo" \
+  --matrix-id=pollo_tipo_roasting_carne --matrix-description-it="Pollo da arrosto, carne mista, solo carne" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_pollo_tipo_roasting_carne_chiara_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo da arrosto (roasting hen), carne (chiara e scura), solo carne, cotta (arrosto) — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_tipo_roasting_carne_cotta` (nuovo, verificato zero occorrenze; distinto da `food_pollo_tipo_roasting_carne_e_pelle_cotta` già eseguito — qui solo carne, senza pelle). FDC ID 172395 (SR Legacy, "Chicken, roasting, meat only, cooked, roasted" — `tools.myfooddata.com/nutrition-facts/172395/wt1`, FDC confermato; **valori convertiti da porzione 140g a 100g (fattore 100/140), non lettura diretta della tabella 100g** — limite dichiarato). **15/17 nutrienti** (mancano vitamina K e beta-carotene, non riportati dalla fonte per questa porzione). Variante "solo carne chiara" dello stesso record USDA (FDC 173637, "Chicken, roasting, light meat, meat only, cooked, roasted") scartata come variante di trim, non ricercata separatamente.
+- **Nutrienti** (per 100g, derivati): energia 167kcal, proteine 25,0g, grassi 6,6g, carboidrati 0g, fibra 0g, calcio 12,0mg, ferro 1,2mg, magnesio 21,0mg, zinco 1,5mg, rame 0,06mg, selenio 24,6µg, vitamina C 0mg, folato totale 5,0µg, vitamina B12 0,29µg, vitamina A 12,0µg RAE.
+- **Analogia**: `food_pollo_tipo_roasting_carne_e_pelle_cotta` (eseguito, stessa serie "roasting", cotta).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172395 --food-id=food_pollo_tipo_roasting_carne_cotta \
+  --name-it="Pollo da arrosto (roasting hen), carne (chiara e scura), solo carne, cotta (arrosto)" \
+  --matrix-id=pollo_tipo_roasting_carne --matrix-description-it="Pollo da arrosto, carne mista, solo carne" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_tipo_roasting_carne_e_pelle_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172395 --food-id=food_pollo_tipo_roasting_carne_cotta \
+  --name-it="Pollo da arrosto (roasting hen), carne (chiara e scura), solo carne, cotta (arrosto)" \
+  --matrix-id=pollo_tipo_roasting_carne --matrix-description-it="Pollo da arrosto, carne mista, solo carne" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_tipo_roasting_carne_e_pelle_cotta \
+  --diet-category=meat_fish --apply
+```
+
+### Fagioli dall'occhio (cowpea), semi immaturi, crudi — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cowpeas_semi_immaturi_raw` (nuovo, verificato zero occorrenze; distinto da `food_cowpeas_comuni_bolliti` già eseguito, qui semi immaturi freschi, crudi — non i semi maturi secchi). FDC ID 169220 (SR Legacy, "Cowpeas (blackeyes), immature seeds, raw" — `getfoodfacts.com/food/cowpeas-blackeyes-immature-seeds-raw-169220`, FDC confermato esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene, non riportati dalla fonte). Variante "stesso alimento surgelato non preparato" (FDC 168403, "Cowpeas (blackeyes), immature seeds, frozen, unprepared") scartata come variante di conservazione, stesso stato nutrizionale sostanzialmente crudo, non ricercata separatamente.
+- **Nutrienti** (per 100g): energia 90,0kcal, proteine 2,95g, grassi 0,35g, carboidrati 18,8g, fibra 5,00g, calcio 126mg, ferro 1,10mg, magnesio 51,0mg, zinco 1,01mg, rame 0,13mg, selenio 2,30µg, vitamina C 2,50mg, folato totale 168µg, vitamina B12 0µg, vitamina A 41,0µg RAE.
+- **Analogia**: `food_cowpeas_comuni_bolliti` (eseguito, stessa specie Vigna unguiculata).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Attributi**: `carotenoid-matrix-state=raw_intact`, `botanical-family=Fabaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169220 --food-id=food_cowpeas_semi_immaturi_raw \
+  --name-it="Fagioli dall'occhio (cowpea), semi immaturi, crudi" \
+  --matrix-id=cowpeas_semi_immaturi --matrix-description-it="Fagioli dall'occhio, semi immaturi" \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Fabaceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_cowpeas_comuni_bolliti --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169220 --food-id=food_cowpeas_semi_immaturi_raw \
+  --name-it="Fagioli dall'occhio (cowpea), semi immaturi, crudi" \
+  --matrix-id=cowpeas_semi_immaturi --matrix-description-it="Fagioli dall'occhio, semi immaturi" \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Fabaceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_cowpeas_comuni_bolliti --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli dall'occhio (cowpea), foglie (cime), crude — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cowpeas_foglie_raw` (nuovo, verificato zero occorrenze; prima volta che si tratta la parte foglia cruda, non cotta). FDC ID 169224 (SR Legacy, "Cowpeas, leafy tips, raw" — `tools.myfooddata.com/print/169224/100g/1`, FDC confermato). **14/17 nutrienti** (mancano fibra, vitamina K e beta-carotene, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 29kcal, proteine 4,1g, grassi 0,25g, carboidrati 4,8g, calcio 63mg, ferro 1,9mg, magnesio 43mg, zinco 0,29mg, rame 0,19mg, selenio 0,9µg, vitamina C 36mg, folato totale 101µg, vitamina B12 0µg, vitamina A 36µg RAE.
+- **Analogia**: `food_cowpeas_comuni_bolliti` (eseguito, stessa specie Vigna unguiculata, parte diversa).
+- **Categoria dieta**: `plant_non_fruit` (verdura a foglia).
+- **Attributi**: `carotenoid-matrix-state=raw_intact`, `botanical-family=Fabaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169224 --food-id=food_cowpeas_foglie_raw \
+  --name-it="Fagioli dall'occhio (cowpea), foglie (cime), crude" \
+  --matrix-id=cowpeas_foglie --matrix-description-it="Fagioli dall'occhio, foglie" \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Fabaceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_cowpeas_comuni_bolliti --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169224 --food-id=food_cowpeas_foglie_raw \
+  --name-it="Fagioli dall'occhio (cowpea), foglie (cime), crude" \
+  --matrix-id=cowpeas_foglie --matrix-description-it="Fagioli dall'occhio, foglie" \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Fabaceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_cowpeas_comuni_bolliti --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli dall'occhio (cowpea), foglie (cime), cotte, bollite, scolate, senza sale — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cowpeas_foglie_bollite_senza_sale` (nuovo, verificato zero occorrenze; distinto da `food_cowpeas_foglie_bollite_sale` (FDC 168529, con sale) già pronto — qui senza sale aggiunto). FDC ID 168406 (SR Legacy, "Cowpeas, leafy tips, cooked, boiled, drained, without salt" — `getfoodfacts.com/food/cowpeas-leafy-tips-cooked-boiled-drained-without-salt-168406`, FDC confermato esplicitamente). **14/17 nutrienti** (mancano fibra, vitamina K e beta-carotene, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 22,0kcal, proteine 4,67g, grassi 0,10g, carboidrati 2,80g, calcio 69,0mg, ferro 1,09mg, magnesio 62,0mg, zinco 0,24mg, rame 0,15mg, selenio 0,90µg, vitamina C 18,4mg, folato totale 60,0µg, vitamina B12 0µg, vitamina A 29,0µg RAE.
+- **Analogia**: `food_cowpeas_comuni_bolliti` (eseguito, stessa specie Vigna unguiculata, parte diversa).
+- **Categoria dieta**: `plant_non_fruit` (verdura a foglia).
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Fabaceae`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=168406 --food-id=food_cowpeas_foglie_bollite_senza_sale \
+  --name-it="Fagioli dall'occhio (cowpea), foglie (cime), cotte, bollite, scolate, senza sale" \
+  --matrix-id=cowpeas_foglie --matrix-description-it="Fagioli dall'occhio, foglie, cotte" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --baseline-cooking-state=boiled \
+  --analogy-food-id=food_cowpeas_comuni_bolliti --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168406 --food-id=food_cowpeas_foglie_bollite_senza_sale \
+  --name-it="Fagioli dall'occhio (cowpea), foglie (cime), cotte, bollite, scolate, senza sale" \
+  --matrix-id=cowpeas_foglie --matrix-description-it="Fagioli dall'occhio, foglie, cotte" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --baseline-cooking-state=boiled \
+  --analogy-food-id=food_cowpeas_comuni_bolliti --diet-category=plant_non_fruit --apply
+```
+
+### Papaya, in scatola, sciroppo denso, scolata — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_papaya_in_scatola_sciroppo` (nuovo, verificato zero occorrenze; distinto da `food_papaya_raw` già eseguito — qui in scatola, sciroppata). FDC ID 169927 (SR Legacy, "Papaya, canned, heavy syrup, drained" — `getfoodfacts.com/food/papaya-canned-heavy-syrup-drained-169927`, FDC confermato esplicitamente). **15/17 nutrienti** (mancano folato totale e vitamina B12, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 206kcal, proteine 0,14g, grassi 0,55g, carboidrati 55,8g, fibra 1,50g, calcio 21,0mg, ferro 0,29mg, magnesio 6,00mg, zinco 0,050mg, rame 0,010mg, selenio 0,40µg, vitamina C 3,50mg, vitamina K 0,30µg, beta-carotene 3,00µg, vitamina A 0µg RAE.
+- **Analogia**: `food_papaya_raw` (eseguito, stesso frutto, forma conservata).
+- **Categoria dieta**: `plant_non_fruit` (frutta sciroppata/in scatola, non frutta fresca per la definizione §4.9).
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Caricaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169927 --food-id=food_papaya_in_scatola_sciroppo \
+  --name-it="Papaya, in scatola, sciroppo denso, scolata" \
+  --matrix-id=papaya_in_scatola --matrix-description-it="Papaya in scatola, sciroppata, scolata" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Caricaceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_papaya_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169927 --food-id=food_papaya_in_scatola_sciroppo \
+  --name-it="Papaya, in scatola, sciroppo denso, scolata" \
+  --matrix-id=papaya_in_scatola --matrix-description-it="Papaya in scatola, sciroppata, scolata" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Caricaceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_papaya_raw --diet-category=plant_non_fruit --apply
+```
+
+### Frutto della passione (passion fruit), succo, viola, crudo — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_frutto_della_passione_succo_raw` (nuovo, verificato zero occorrenze; distinto da `food_frutto_della_passione_raw` già eseguito — qui succo, non frutto intero). FDC ID 169109 (SR Legacy, "Passion-fruit juice, purple, raw" — `getfoodfacts.com/food/passion-fruit-juice-purple-raw-169109`, FDC confermato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 51,0kcal, proteine 0,39g, grassi 0,050g, carboidrati 13,6g, fibra 0,20g, calcio 4,00mg, ferro 0,24mg, magnesio 17,0mg, zinco 0,050mg, rame 0,053mg, selenio 0,10µg, vitamina C 29,8mg, folato totale 7,00µg, vitamina B12 0µg, vitamina K 0,40µg, beta-carotene 419µg, vitamina A 36,0µg RAE.
+- **Analogia**: `food_frutto_della_passione_raw` (eseguito, stesso frutto, forma succo).
+- **Categoria dieta**: `plant_non_fruit` (succo, forma trasformata — stessa convenzione già usata per succo di limone/arancia).
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Passifloraceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169109 --food-id=food_frutto_della_passione_succo_raw \
+  --name-it="Frutto della passione (passion fruit), succo, viola, crudo" \
+  --matrix-id=frutto_della_passione_succo --matrix-description-it="Frutto della passione, succo" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Passifloraceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_frutto_della_passione_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169109 --food-id=food_frutto_della_passione_succo_raw \
+  --name-it="Frutto della passione (passion fruit), succo, viola, crudo" \
+  --matrix-id=frutto_della_passione_succo --matrix-description-it="Frutto della passione, succo" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Passifloraceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_frutto_della_passione_raw --diet-category=plant_non_fruit --apply
+```
+
+### Succo d'arancia, da concentrato surgelato, non zuccherato, diluito, con calcio aggiunto — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_succo_arancia_surgelato_diluito_calcio` (nuovo, verificato zero occorrenze; distinto da `food_succo_arancia_surgelato_concentrato_diluito` (FDC 169102, non fortificato, pronto dal 273° lotto) — qui con calcio aggiunto). FDC ID 169921 (SR Legacy, "Orange juice, frozen concentrate, unsweetened, diluted with 3 volume water, with added calcium" — `tools.myfooddata.com/print/169921/wt1`, FDC confermato; **valori convertiti da porzione 1 cup/249g a 100g, non lettura diretta della tabella 100g** — limite dichiarato). **17/17 nutrienti**. Variante "stesso concentrato non diluito" (FDC 169922) scartata come variante di diluizione, non ricercata separatamente.
+- **Nutrienti** (per 100g, derivati): energia 36,9kcal, proteine 0,60g, grassi 0,06g, carboidrati 8,5g, fibra 0,20g, calcio 147mg, ferro 0,08mg, magnesio 10,0mg, zinco 0,04mg, rame 0,02mg, selenio 0,10µg, vitamina C 36,2mg, folato totale 19,0µg, vitamina B12 0µg, vitamina K 0,10µg, beta-carotene 13,0µg, vitamina A 3,0µg RAE.
+- **Analogia**: `food_oranges_raw` (eseguito, stesso frutto di origine).
+- **Categoria dieta**: `plant_non_fruit` (succo, forma trasformata — stessa convenzione già usata per succo di limone/arancia/frutto della passione).
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Rutaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169921 --food-id=food_succo_arancia_surgelato_diluito_calcio \
+  --name-it="Succo d'arancia, da concentrato surgelato, non zuccherato, diluito, con calcio aggiunto" \
+  --matrix-id=succo_arancia_surgelato_calcio --matrix-description-it="Succo d'arancia da concentrato, con calcio aggiunto" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rutaceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_oranges_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169921 --food-id=food_succo_arancia_surgelato_diluito_calcio \
+  --name-it="Succo d'arancia, da concentrato surgelato, non zuccherato, diluito, con calcio aggiunto" \
+  --matrix-id=succo_arancia_surgelato_calcio --matrix-description-it="Succo d'arancia da concentrato, con calcio aggiunto" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rutaceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_oranges_raw --diet-category=plant_non_fruit --apply
+```
+
+### Grasso vegetale (shortening) per torte, da olio di soia e cotone idrogenati — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_shortening_torte_soia_cotone_idrogenato` (nuovo, verificato zero occorrenze). FDC ID 172330 (SR Legacy, "Shortening cake mix, soybean (hydrogenated) and cottonseed (hydrogenated)" — pagina uhhospitals.org con tabella nutrienti completa per 1 cucchiaio, nessun FDC ID mostrato esplicitamente sulla pagina ma nome descrizione identico parola per parola al record SR Legacy; **valori convertiti da porzione 1 cucchiaio/~12,8g a 100g (fattore 7,8125)**, non lettura diretta della tabella 100g — limite dichiarato, stesso tipo di fonte secondaria già accettato per lo strutto). **17/17 nutrienti** (quasi tutti i micronutrienti a 0 esplicito, atteso per un grasso vegetale puro — stesso pattern già accettato per strutto/olio di cocco idrogenato industriale).
+- **Nutrienti** (per 100g): energia 884kcal, proteine 0g, grassi 100g, carboidrati 0g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 0µg, vitamina C 0mg, folato totale 0µg, vitamina B12 0µg, vitamina K 43,0µg, beta-carotene 0µg, vitamina A 0µg RAE.
+- **Analogia**: `food_olio_di_cocco_idrogenato_industriale_raw` (eseguito, stessa categoria funzionale "grasso vegetale idrogenato industriale puro").
+- **Categoria dieta**: `plant_non_fruit` (grasso vegetale).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172330 --food-id=food_shortening_torte_soia_cotone_idrogenato \
+  --name-it="Grasso vegetale (shortening) per torte, da olio di soia e cotone idrogenati" \
+  --matrix-id=shortening_soia_cotone_idrogenato --matrix-description-it="Shortening per torte, soia e cotone idrogenati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172330 --food-id=food_shortening_torte_soia_cotone_idrogenato \
+  --name-it="Grasso vegetale (shortening) per torte, da olio di soia e cotone idrogenati" \
+  --matrix-id=shortening_soia_cotone_idrogenato --matrix-description-it="Shortening per torte, soia e cotone idrogenati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Grasso vegetale (shortening) per confetteria, da olio di cocco e/o palmisto idrogenati — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_shortening_confetteria_cocco_palmisto_idrogenato` (nuovo, verificato zero occorrenze). FDC ID 173568 (SR Legacy, "Shortening confectionery, coconut (hydrogenated) and or palm kernel (hydrogenated)" — pagina uhhospitals.org, nome identico al record SR Legacy, stesso limite di fonte secondaria del punto precedente; **valori convertiti da porzione 1 cucchiaio/~12,8g a 100g (fattore 7,8125)**). **17/17 nutrienti** (stesso pattern di grasso vegetale puro).
+- **Nutrienti** (per 100g): energia 884kcal, proteine 0g, grassi 100g, carboidrati 0g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 0µg, vitamina C 0mg, folato totale 0µg, vitamina B12 0µg, vitamina K 43,0µg, beta-carotene 0µg, vitamina A 0µg RAE.
+- **Analogia**: `food_olio_di_cocco_idrogenato_industriale_raw` (eseguito, stessa categoria funzionale e stessa materia prima cocco).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173568 --food-id=food_shortening_confetteria_cocco_palmisto_idrogenato \
+  --name-it="Grasso vegetale (shortening) per confetteria, da olio di cocco e/o palmisto idrogenati" \
+  --matrix-id=shortening_cocco_palmisto_idrogenato --matrix-description-it="Shortening per confetteria, cocco e/o palmisto idrogenati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173568 --food-id=food_shortening_confetteria_cocco_palmisto_idrogenato \
+  --name-it="Grasso vegetale (shortening) per confetteria, da olio di cocco e/o palmisto idrogenati" \
+  --matrix-id=shortening_cocco_palmisto_idrogenato --matrix-description-it="Shortening per confetteria, cocco e/o palmisto idrogenati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Grasso vegetale (shortening) per frittura industriale, da olio di palma idrogenato — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_shortening_frittura_hd_palma_idrogenato` (nuovo, verificato zero occorrenze). FDC ID 172331 (SR Legacy, "Shortening frying (heavy duty), palm (hydrogenated)" — pagina uhhospitals.org, nome identico al record SR Legacy; **valori convertiti da porzione 1 cucchiaio/~12,8g a 100g (fattore 7,8125)**). **14/17 nutrienti** (mancano rame, vitamina K e beta-carotene, non riportati dalla fonte per questa voce — a differenza delle due precedenti).
+- **Nutrienti** (per 100g): energia 884kcal, proteine 0g, grassi 100g, carboidrati 0g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, selenio 0µg, vitamina C 0mg, folato totale 0µg, vitamina B12 0µg, beta-carotene 0µg, vitamina A 0µg RAE.
+- **Analogia**: `food_olio_di_cocco_idrogenato_industriale_raw` (eseguito, stessa categoria funzionale).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172331 --food-id=food_shortening_frittura_hd_palma_idrogenato \
+  --name-it="Grasso vegetale (shortening) per frittura industriale, da olio di palma idrogenato" \
+  --matrix-id=shortening_palma_idrogenato --matrix-description-it="Shortening per frittura industriale, palma idrogenata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172331 --food-id=food_shortening_frittura_hd_palma_idrogenato \
+  --name-it="Grasso vegetale (shortening) per frittura industriale, da olio di palma idrogenato" \
+  --matrix-id=shortening_palma_idrogenato --matrix-description-it="Shortening per frittura industriale, palma idrogenata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Grasso vegetale (shortening) per frittura industriale, da olio di soia idrogenato, basso linoleico — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_shortening_frittura_hd_soia_idrogenato_linoleico_basso` (nuovo, verificato zero occorrenze). FDC ID 172333 (SR Legacy, "Shortening frying (heavy duty), soybean (hydrogenated), linoleic (less than 1%)" — pagina uhhospitals.org, nome identico al record SR Legacy; **valori convertiti da porzione 1 cup/~205g a 100g (fattore 0,4878)**). **16/17 nutrienti** (manca solo rame, non riportato dalla fonte).
+- **Nutrienti** (per 100g): energia 884kcal, proteine 0g, grassi 100g, carboidrati 0g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, selenio 0µg, vitamina C 0mg, folato totale 0µg, vitamina B12 0µg, vitamina K 43,0µg, beta-carotene 0µg, vitamina A 0µg RAE.
+- **Analogia**: `food_olio_di_cocco_idrogenato_industriale_raw` (eseguito, stessa categoria funzionale).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172333 --food-id=food_shortening_frittura_hd_soia_idrogenato_linoleico_basso \
+  --name-it="Grasso vegetale (shortening) per frittura industriale, da olio di soia idrogenato, basso linoleico" \
+  --matrix-id=shortening_soia_idrogenato_linoleico_basso --matrix-description-it="Shortening per frittura industriale, soia idrogenata, basso linoleico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172333 --food-id=food_shortening_frittura_hd_soia_idrogenato_linoleico_basso \
+  --name-it="Grasso vegetale (shortening) per frittura industriale, da olio di soia idrogenato, basso linoleico" \
+  --matrix-id=shortening_soia_idrogenato_linoleico_basso --matrix-description-it="Shortening per frittura industriale, soia idrogenata, basso linoleico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Latte fluido 2% grassi, con vitamine A e D aggiunte (senza solidi di latte aggiunti) — preparato 2026-12-05 dal task (273° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_latte_2_percento_vitad_raw` (nuovo, verificato zero occorrenze; distinto dai tre "2%+solidi" già pronti/eseguiti — qui niente solidi di latte aggiunti). FDC ID 171267 (SR Legacy, "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D" — `foodstruct.com/food/milk-reducedfat-fluid-2percentmilkfat-withaddedvitaminaandvitamind`, link a `fdc.nal.usda.gov/food-details/171267/nutrients` sulla pagina, FDC confermato). **15/17 nutrienti** (mancano acido folico e beta-carotene, non riportati dalla fonte; vitamina A data come 55µg retinolo).
