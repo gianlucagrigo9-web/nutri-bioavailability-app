@@ -16,6 +16,98 @@
 
 ## Pronti
 
+### Condimento per insalata al formaggio gorgonzola (roquefort), senza grassi — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_condimento_gorgonzola_senza_grassi` (nuovo, verificato zero occorrenze). FDC ID 167699 (SR Legacy, "Salad dressing, blue or roquefort cheese dressing, fat-free" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 115kcal, proteine 1,52g, grassi 1,01g, carboidrati 25,6g, fibra 1,80g, calcio 51,0mg, ferro 0,12mg, magnesio 15,0mg, zinco 0,21mg, rame 0,015mg, selenio 1,60µg, vitamina C 0,50mg, folato totale 2,00µg, acido folico 0µg (esplicito), vitamina B12 0,26µg, vitamina K 0,10µg, beta-carotene 2,00µg.
+- **Analogia**: `food_egg_hard_boiled` (già nel Golden Set originale; stessa convenzione già usata per altri condimenti tipo maionese/coleslaw in questa pipeline). Variante "light" (meno grassi ridotti) FDC 167692 accodata come ⚠, variante di tenore grassi.
+- **Categoria dieta**: `egg_dairy` (base a formaggio).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167699 --food-id=food_condimento_gorgonzola_senza_grassi \
+  --name-it="Condimento per insalata al formaggio gorgonzola (roquefort), senza grassi" \
+  --matrix-id=condimento_gorgonzola_senza_grassi --matrix-description-it="Condimento gorgonzola, senza grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167699 --food-id=food_condimento_gorgonzola_senza_grassi \
+  --name-it="Condimento per insalata al formaggio gorgonzola (roquefort), senza grassi" \
+  --matrix-id=condimento_gorgonzola_senza_grassi --matrix-description-it="Condimento gorgonzola, senza grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy --apply
+```
+
+### Cuore di agnello, Nuova Zelanda, importato, crudo — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_cuore_di_agnello_nuova_zelanda_raw` (nuovo, verificato zero occorrenze; distinto da `food_cuore_di_agnello_raw` già eseguito, FDC 172527, dataset USDA diverso "variety meats and by-products" — qui invece dataset "New Zealand, imported", record diverso). FDC ID 174444 (SR Legacy, "Lamb, New Zealand, imported, heart, raw" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **14/17 nutrienti** (mancano folato totale, acido folico, vitamina K). Controparte cotta (FDC 174443) valutata ma scartata ⚠: nessuna pagina con FDC trovata, solo aggregatori senza conferma.
+- **Nutrienti** (per 100g): energia 105kcal, proteine 18,1g, grassi 3,68g, carboidrati 0g (esplicito), fibra 0g (esplicito), calcio 5,00mg, ferro 3,29mg, magnesio 20,0mg, zinco 1,65mg, rame 0,41mg, selenio 10,9µg, vitamina C 0mg (esplicito), vitamina B12 8,40µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_cuore_di_agnello_raw` (stesso organo, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=raw`, flag `is-heme-iron` attivo (cuore, muscolo).
+
+```
+npm run add-food -- --fdc-id=174444 --food-id=food_cuore_di_agnello_nuova_zelanda_raw \
+  --name-it="Cuore di agnello, Nuova Zelanda, importato, crudo" \
+  --matrix-id=cuore_di_agnello_nuova_zelanda_raw --matrix-description-it="Cuore di agnello, Nuova Zelanda, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cuore_di_agnello_raw \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=174444 --food-id=food_cuore_di_agnello_nuova_zelanda_raw \
+  --name-it="Cuore di agnello, Nuova Zelanda, importato, crudo" \
+  --matrix-id=cuore_di_agnello_nuova_zelanda_raw --matrix-description-it="Cuore di agnello, Nuova Zelanda, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cuore_di_agnello_raw \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Agnello, Nuova Zelanda, stinco posteriore, magro e grasso, crudo — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_nuova_zelanda_stinco_posteriore_raw` (nuovo, verificato zero occorrenze; nessun taglio "stinco/hind-shank" di agnello presente finora, solo il composito generico `food_agnello_raw`/`cotto`). FDC ID 172633 (SR Legacy, "Lamb, New Zealand, imported, hind-shank, separable lean and fat, raw" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **14/17 nutrienti** (mancano folato totale, acido folico, vitamina K).
+- **Nutrienti** (per 100g): energia 186kcal, proteine 18,4g, grassi 12,1g, carboidrati 0,73g, fibra 0g (esplicito), calcio 5,00mg, ferro 1,34mg, magnesio 20,0mg, zinco 3,09mg, rame 0,097mg, selenio 4,30µg, vitamina C 0mg (esplicito), vitamina B12 1,31µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_agnello_raw` (stessa specie, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=raw`, flag `is-heme-iron` attivo (muscolo).
+
+```
+npm run add-food -- --fdc-id=172633 --food-id=food_agnello_nuova_zelanda_stinco_posteriore_raw \
+  --name-it="Agnello, Nuova Zelanda, stinco posteriore, magro e grasso, crudo" \
+  --matrix-id=agnello_nuova_zelanda_stinco_posteriore_raw --matrix-description-it="Agnello NZ, stinco posteriore, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=172633 --food-id=food_agnello_nuova_zelanda_stinco_posteriore_raw \
+  --name-it="Agnello, Nuova Zelanda, stinco posteriore, magro e grasso, crudo" \
+  --matrix-id=agnello_nuova_zelanda_stinco_posteriore_raw --matrix-description-it="Agnello NZ, stinco posteriore, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Agnello, Nuova Zelanda, stinco posteriore, magro e grasso, cotto (brasato) — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_nuova_zelanda_stinco_posteriore_cotto` (nuovo, verificato zero occorrenze; controparte cotta della voce precedente). FDC ID 172632 (SR Legacy, "Lamb, New Zealand, imported, hind-shank, separable lean and fat, cooked, braised" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **14/17 nutrienti** (mancano folato totale, acido folico, vitamina K).
+- **Nutrienti** (per 100g): energia 247kcal, proteine 29,6g, grassi 14,2g, carboidrati 0,040g, fibra 0g (esplicito), calcio 8,00mg, ferro 1,99mg, magnesio 21,0mg, zinco 4,95mg, rame 0,14mg, selenio 8,40µg, vitamina C 0mg (esplicito), vitamina B12 1,50µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_agnello_cotto` (stessa specie, già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=cooked` (brasato), flag `is-heme-iron` attivo (muscolo).
+
+```
+npm run add-food -- --fdc-id=172632 --food-id=food_agnello_nuova_zelanda_stinco_posteriore_cotto \
+  --name-it="Agnello, Nuova Zelanda, stinco posteriore, magro e grasso, cotto (brasato)" \
+  --matrix-id=agnello_nuova_zelanda_stinco_posteriore_cotto --matrix-description-it="Agnello NZ, stinco posteriore, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_agnello_cotto \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=172632 --food-id=food_agnello_nuova_zelanda_stinco_posteriore_cotto \
+  --name-it="Agnello, Nuova Zelanda, stinco posteriore, magro e grasso, cotto (brasato)" \
+  --matrix-id=agnello_nuova_zelanda_stinco_posteriore_cotto --matrix-description-it="Agnello NZ, stinco posteriore, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_agnello_cotto \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
 ### Arachidi, varietà valencia, tostate in olio, salate — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_arachidi_valencia_tostate_olio_salate` (nuovo, verificato zero occorrenze). FDC ID 172433 (SR Legacy, "Peanuts, valencia, oil-roasted, with salt" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene). Rappresentante del gruppo varietà/sale (spagnola/valencia/virginia, con/senza sale, FDC 173807/173808/174264/173809): unica variante con pagina getfoodfacts.com dedicata trovata in questo lotto, le altre quattro restano in coda come ⚠ non ricercate singolarmente.
