@@ -16,6 +16,305 @@
 
 ## Pronti
 
+### Siero di latte acido, essiccato (in polvere) — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_siero_di_latte_acido_essiccato_raw` (nuovo, verificato zero occorrenze; distinto da `food_siero_di_latte_acido_raw` già eseguito, che è la forma fluida/liquida — qui essiccato/in polvere, composizione molto più concentrata). FDC ID 171281 (SR Legacy, "Whey, acid, dried" — `tools.myfooddata.com/nutrition-facts/171281/100g/1`, FDC solo in URL, dominio già ampiamente accettato in questa pipeline). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 339kcal, proteine 11,7g, grassi 0,54g, carboidrati 73,5g, fibra 0g, calcio 2054mg, ferro 1,2mg, magnesio 199mg, zinco 6,3mg, rame 0,05mg, selenio 27,3µg, vitamina C 0,9mg, vitamina B12 2,5µg, beta-carotene 1µg, vitamina A 17µg RAE, folato 33µg, vitamina K 0µg.
+- **Analogia**: `food_siero_di_latte_acido_raw` (eseguito, stesso tipo di siero, forma fluida vs essiccata).
+- **Categoria dieta**: `egg_dairy`.
+- **Attributi**: `baseline-cooking-state=raw` (convenzione già usata per `food_latte_scremato_polvere_raw`: prodotto in polvere, nessuna cottura).
+
+```
+npm run add-food -- --fdc-id=171281 --food-id=food_siero_di_latte_acido_essiccato_raw \
+  --name-it="Siero di latte acido, essiccato (in polvere)" \
+  --matrix-id=siero_latte_acido_essiccato --matrix-description-it="Siero di latte acido, essiccato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_siero_di_latte_acido_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171281 --food-id=food_siero_di_latte_acido_essiccato_raw \
+  --name-it="Siero di latte acido, essiccato (in polvere)" \
+  --matrix-id=siero_latte_acido_essiccato --matrix-description-it="Siero di latte acido, essiccato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_siero_di_latte_acido_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Succo di frutto della passione, giallo, crudo — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_frutto_della_passione_succo_giallo_raw` (nuovo, verificato zero occorrenze; distinto da `food_frutto_della_passione_raw` già eseguito — frutto intero, non succo — e dal succo di varietà viola FDC 169109, pronto nel 274° lotto ma non ancora eseguito, quindi non usabile come analogia). FDC ID 169110 (SR Legacy, "Passion-fruit juice, yellow, raw" — `getfoodfacts.com/food/passion-fruit-juice-yellow-raw-169110`, FDC esplicito in pagina). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 60kcal, proteine 0,67g, grassi 0,18g, carboidrati 14,4g, fibra 0,2g, calcio 4mg, ferro 0,36mg, magnesio 17mg, zinco 0,06mg, rame 0,05mg, selenio 0,1µg, vitamina C 18,2mg, vitamina B12 0µg, beta-carotene 525µg, vitamina A 47µg RAE, folato 8µg, vitamina K 0,4µg.
+- **Analogia**: `food_frutto_della_passione_raw` (eseguito, stesso frutto, forma intera vs succo).
+- **Categoria dieta**: `plant_non_fruit` (succo, non frutta fresca intera — coerente con la classificazione già usata per il succo di varietà viola nel 274° lotto).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169110 --food-id=food_frutto_della_passione_succo_giallo_raw \
+  --name-it="Succo di frutto della passione, giallo, crudo" \
+  --matrix-id=frutto_passione_succo_giallo --matrix-description-it="Succo di frutto della passione, giallo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_frutto_della_passione_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169110 --food-id=food_frutto_della_passione_succo_giallo_raw \
+  --name-it="Succo di frutto della passione, giallo, crudo" \
+  --matrix-id=frutto_passione_succo_giallo --matrix-description-it="Succo di frutto della passione, giallo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_frutto_della_passione_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Agnello, Nuova Zelanda, carré (rack) parzialmente frenched, magro e grasso, crudo — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_carre_partly_frenched_magra_grassa_raw` (nuovo, verificato zero occorrenze; distinto da `food_agnello_nz_carre_partly_frenched_magra_grassa_cotto` FDC 173813, pronto nel 274° lotto ma non ancora eseguito — qui crudo, stesso trim/frenching). FDC ID 173812 (SR Legacy, "Lamb, New Zealand, imported, rack - partly frenched, separable lean and fat, raw" — `getfoodfacts.com/food/lamb-new-zealand-imported-rack-partly-frenched-separable-lean-and-fat-raw-173812`, FDC esplicito in pagina). **15/17 nutrienti** (mancano folato totale e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 240kcal, proteine 18,1g, grassi 18,5g, carboidrati 0,13g, fibra 0g, calcio 10mg, ferro 1,3mg, magnesio 20mg, zinco 2,34mg, rame 0,098mg, selenio 3,3µg, vitamina C 0mg, vitamina B12 1,12µg, beta-carotene 0µg, vitamina A 11µg RAE.
+- **Analogia**: `food_agnello_carre_raw` (eseguito, carré generico, stesso taglio concettuale crudo).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`. Matrix condivisa con `food_agnello_nz_carre_partly_frenched_magra_grassa_cotto` (stesso trim/frenching, stato di cottura diverso).
+
+```
+npm run add-food -- --fdc-id=173812 --food-id=food_agnello_nz_carre_partly_frenched_magra_grassa_raw \
+  --name-it="Agnello, Nuova Zelanda, carré (rack) parzialmente frenched, magro e grasso, crudo" \
+  --matrix-id=agnello_nz_carre_partly_frenched --matrix-description-it="Agnello NZ, carré partly frenched, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_carre_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173812 --food-id=food_agnello_nz_carre_partly_frenched_magra_grassa_raw \
+  --name-it="Agnello, Nuova Zelanda, carré (rack) parzialmente frenched, magro e grasso, crudo" \
+  --matrix-id=agnello_nz_carre_partly_frenched --matrix-description-it="Agnello NZ, carré partly frenched, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_carre_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo, pelle (cosce e sovracosce), cruda — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_pelle_cosce_sovracosce_cruda` (nuovo, verificato zero occorrenze; distinto da `food_pollo_pelle_cruda` già eseguito — quella è pelle media dell'intero pollo (broiler/fryer), questa è pelle specifica di coscia+sovracoscia, composizione lipidica diversa). FDC ID 172855 (SR Legacy, "Chicken, skin (drumsticks and thighs), raw" — `getfoodfacts.com/food/chicken-skin-drumsticks-and-thighs-raw-172855`, FDC esplicito in pagina). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 440kcal, proteine 9,58g, grassi 44,2g, carboidrati 0,79g, fibra 0g, calcio 6mg, ferro 0,37mg, magnesio 8mg, zinco 0,65mg, rame 0,038mg, selenio 10,1µg, vitamina C 0mg, vitamina B12 0,65µg, beta-carotene 0µg, vitamina A 59µg RAE, folato 2µg, vitamina K 0,4µg.
+- **Analogia**: `food_pollo_pelle_cruda` (eseguito, stessa tipologia pelle di pollo, parte anatomica diversa).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=raw` (nessun `is-heme-iron`, coerente con la convenzione già usata per `food_pollo_pelle_cruda`). Prima volta che la pelle specifica di coscia/sovracoscia (non media dell'intero pollo) entra in pipeline — matrix condivisa con le due voci cotte sotto.
+
+```
+npm run add-food -- --fdc-id=172855 --food-id=food_pollo_pelle_cosce_sovracosce_cruda \
+  --name-it="Pollo, pelle (cosce e sovracosce), cruda" \
+  --matrix-id=pollo_pelle_cosce_sovracosce --matrix-description-it="Pelle di pollo, cosce e sovracosce" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pollo_pelle_cruda \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172855 --food-id=food_pollo_pelle_cosce_sovracosce_cruda \
+  --name-it="Pollo, pelle (cosce e sovracosce), cruda" \
+  --matrix-id=pollo_pelle_cosce_sovracosce --matrix-description-it="Pelle di pollo, cosce e sovracosce" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pollo_pelle_cruda \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo, pelle (cosce e sovracosce), cotta (stufata/brasata) — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_pelle_cosce_sovracosce_cotta_stufata` (nuovo, verificato zero occorrenze; stesso cluster della voce cruda sopra, stato di cottura diverso). FDC ID 172854 (SR Legacy, "Chicken, skin (drumsticks and thighs), cooked, braised" — `getfoodfacts.com/food/chicken-skin-drumsticks-and-thighs-cooked-braised-172854`, FDC esplicito in pagina). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 443kcal, proteine 14,6g, grassi 42,8g, carboidrati 0g, fibra 0g, calcio 9mg, ferro 1mg, magnesio 14mg, zinco 0,74mg, rame 0,04mg, selenio 16µg, vitamina C 0mg, vitamina B12 0,45µg, beta-carotene 0µg, vitamina A 48µg RAE, folato 3µg, vitamina K 0,4µg.
+- **Analogia**: `food_pollo_pelle_stufato` (eseguito, stesso metodo di cottura — nota: quella voce è carne+pelle, questa solo pelle, composizione diversa ma stato di cottura corrispondente).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=cooked`. Matrix condivisa `pollo_pelle_cosce_sovracosce` (vedi voce cruda sopra).
+
+```
+npm run add-food -- --fdc-id=172854 --food-id=food_pollo_pelle_cosce_sovracosce_cotta_stufata \
+  --name-it="Pollo, pelle (cosce e sovracosce), cotta (stufata/brasata)" \
+  --matrix-id=pollo_pelle_cosce_sovracosce --matrix-description-it="Pelle di pollo, cosce e sovracosce" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_pelle_stufato \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172854 --food-id=food_pollo_pelle_cosce_sovracosce_cotta_stufata \
+  --name-it="Pollo, pelle (cosce e sovracosce), cotta (stufata/brasata)" \
+  --matrix-id=pollo_pelle_cosce_sovracosce --matrix-description-it="Pelle di pollo, cosce e sovracosce" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_pelle_stufato \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo, pelle (cosce e sovracosce), cotta (arrosto) — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_pelle_cosce_sovracosce_cotta_arrosto` (nuovo, verificato zero occorrenze; stesso cluster delle due voci sopra, metodo di cottura diverso). FDC ID 174496 (SR Legacy, "Chicken, skin (drumsticks and thighs), cooked, roasted" — `getfoodfacts.com/food/chicken-skin-drumsticks-and-thighs-cooked-roasted-174496`, FDC esplicito in pagina). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 462kcal, proteine 16,6g, grassi 44g, carboidrati 0g, fibra 0g, calcio 10mg, ferro 0,9mg, magnesio 16mg, zinco 0,86mg, rame 0,045mg, selenio 17,4µg, vitamina C 0mg, vitamina B12 0,5µg, beta-carotene 0µg, vitamina A 54µg RAE, folato 3µg, vitamina K 0,5µg.
+- **Analogia**: `food_pollo_pelle_arrosto` (eseguito, stessa tipologia pelle di pollo E stesso metodo di cottura, solo parte anatomica diversa — analogia più diretta del gruppo).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=cooked`. Matrix condivisa `pollo_pelle_cosce_sovracosce`.
+
+```
+npm run add-food -- --fdc-id=174496 --food-id=food_pollo_pelle_cosce_sovracosce_cotta_arrosto \
+  --name-it="Pollo, pelle (cosce e sovracosce), cotta (arrosto)" \
+  --matrix-id=pollo_pelle_cosce_sovracosce --matrix-description-it="Pelle di pollo, cosce e sovracosce" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_pelle_arrosto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174496 --food-id=food_pollo_pelle_cosce_sovracosce_cotta_arrosto \
+  --name-it="Pollo, pelle (cosce e sovracosce), cotta (arrosto)" \
+  --matrix-id=pollo_pelle_cosce_sovracosce --matrix-description-it="Pelle di pollo, cosce e sovracosce" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_pelle_arrosto \
+  --diet-category=meat_fish --apply
+```
+
+### Fagioli dall'occhio (cowpea), baccelli giovani con semi, cotti (bolliti, senza sale) — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cowpeas_baccelli_giovani_con_semi_bolliti_senza_sale` (nuovo, verificato zero occorrenze; distinto da `food_cowpeas_semi_immaturi_raw` (solo semi, pronto nel 274° lotto, non ancora eseguito) e da `food_cowpeas_comuni_bolliti` (semi maturi secchi, eseguito) — qui baccello intero con semi immaturi, cotto). FDC ID 169221 (SR Legacy, "Cowpeas, young pods with seeds, cooked, boiled, drained, without salt" — `getfoodfacts.com/food/cowpeas-young-pods-with-seeds-cooked-boiled-drained-without-salt-169221`, FDC esplicito in pagina). **14/17 nutrienti** (fibra non dichiarata in modo affidabile dalla fonte, mancano beta-carotene e vitamina K).
+- **Nutrienti** (per 100g): energia 34kcal, proteine 2,6g, grassi 0,3g, carboidrati 7g, calcio 55mg, ferro 0,7mg, magnesio 41mg, zinco 0,24mg, rame 0,071mg, selenio 0,7µg, vitamina C 17mg, vitamina B12 0µg, vitamina A 70µg RAE, folato 26µg.
+- **Analogia**: `food_cowpeas_comuni_bolliti` (eseguito, stessa specie *Vigna unguiculata*, forma/maturità diversa).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Fabaceae`, `baseline-cooking-state=boiled`. Prima volta in pipeline che si tratta il baccello intero (non solo il seme) di cowpea.
+
+```
+npm run add-food -- --fdc-id=169221 --food-id=food_cowpeas_baccelli_giovani_con_semi_bolliti_senza_sale \
+  --name-it="Fagioli dall'occhio (cowpea), baccelli giovani con semi, cotti (bolliti, senza sale)" \
+  --matrix-id=cowpeas_baccelli_giovani_con_semi --matrix-description-it="Fagioli dall'occhio, baccelli giovani con semi" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --baseline-cooking-state=boiled \
+  --analogy-food-id=food_cowpeas_comuni_bolliti --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169221 --food-id=food_cowpeas_baccelli_giovani_con_semi_bolliti_senza_sale \
+  --name-it="Fagioli dall'occhio (cowpea), baccelli giovani con semi, cotti (bolliti, senza sale)" \
+  --matrix-id=cowpeas_baccelli_giovani_con_semi --matrix-description-it="Fagioli dall'occhio, baccelli giovani con semi" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --baseline-cooking-state=boiled \
+  --analogy-food-id=food_cowpeas_comuni_bolliti --diet-category=plant_non_fruit --apply
+```
+
+### Crescione da giardino, crudo — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_crescione_giardino_raw` (nuovo, verificato zero occorrenze; distinto da `food_crescione_raw` già eseguito, che è crescione d'acqua/watercress *Nasturtium officinale* — questo è crescione da giardino *Lepidium sativum*, specie diversa stessa famiglia). FDC ID 168407 (SR Legacy, "Cress, garden, raw" — `tools.myfooddata.com/nutrition-comparison/168407/wt1`, FDC solo in URL, dominio già ampiamente accettato; valori raddoppiati da una porzione di 50g, conversione lineare semplice). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 32kcal, proteine 2,6g, grassi 0,7g, carboidrati 5,6g, fibra 1,1g, calcio 81mg, ferro 1,3mg, magnesio 38mg, zinco 0,24mg, rame 0,18mg, selenio 0,9µg, vitamina C 69mg, vitamina B12 0µg, beta-carotene 4150µg, vitamina A 346µg RAE, folato 80µg, vitamina K 542µg.
+- **Analogia**: `food_crescione_raw` (eseguito, genere affine *Cress*, specie diversa).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `matrix-category-calcium=low_oxalate` (per analogia con il crescione d'acqua, stessa famiglia Brassicaceae, già classificato low_oxalate), `carotenoid-matrix-state=raw_intact`, `botanical-family=Brassicaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168407 --food-id=food_crescione_giardino_raw \
+  --name-it="Crescione da giardino, crudo" \
+  --matrix-id=crescione_giardino --matrix-description-it="Crescione da giardino" \
+  --matrix-category-calcium=low_oxalate --carotenoid-matrix-state=raw_intact --botanical-family=Brassicaceae \
+  --baseline-cooking-state=raw --analogy-food-id=food_crescione_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168407 --food-id=food_crescione_giardino_raw \
+  --name-it="Crescione da giardino, crudo" \
+  --matrix-id=crescione_giardino --matrix-description-it="Crescione da giardino" \
+  --matrix-category-calcium=low_oxalate --carotenoid-matrix-state=raw_intact --botanical-family=Brassicaceae \
+  --baseline-cooking-state=raw --analogy-food-id=food_crescione_raw --diet-category=plant_non_fruit --apply
+```
+
+### Crescione da giardino, cotto (bollito, senza sale) — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_crescione_giardino_cotto_bollito_senza_sale` (nuovo, verificato zero occorrenze; distinto dalla voce cruda sopra e dalla variante con sale FDC 169350, scartata come variante di sale, non ricercata separatamente). FDC ID 168408 (SR Legacy, "Cress, garden, cooked, boiled, drained, without salt" — `getfoodfacts.com/food/cress-garden-cooked-boiled-drained-without-salt-168408`, FDC esplicito in pagina). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 23kcal, proteine 1,9g, grassi 0,6g, carboidrati 3,8g, fibra 0,7g, calcio 61mg, ferro 0,8mg, magnesio 26mg, zinco 0,15mg, rame 0,11mg, selenio 0,9µg, vitamina C 23mg, vitamina B12 0µg, beta-carotene 2790µg, vitamina A 232µg RAE, folato 37µg, vitamina K 383µg.
+- **Analogia**: `food_tarassaco_cotto` (eseguito, altra verdura a foglia cotta/bollita, stesso stato di cottura).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Brassicaceae`, `baseline-cooking-state=boiled`. Matrix distinta dalla voce cruda (convenzione già usata per tarassaco crudo/cotto).
+
+```
+npm run add-food -- --fdc-id=168408 --food-id=food_crescione_giardino_cotto_bollito_senza_sale \
+  --name-it="Crescione da giardino, cotto (bollito, senza sale)" \
+  --matrix-id=crescione_giardino_cotto --matrix-description-it="Crescione da giardino, cotto" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --baseline-cooking-state=boiled \
+  --analogy-food-id=food_tarassaco_cotto --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168408 --food-id=food_crescione_giardino_cotto_bollito_senza_sale \
+  --name-it="Crescione da giardino, cotto (bollito, senza sale)" \
+  --matrix-id=crescione_giardino_cotto --matrix-description-it="Crescione da giardino, cotto" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --baseline-cooking-state=boiled \
+  --analogy-food-id=food_tarassaco_cotto --diet-category=plant_non_fruit --apply
+```
+
+### Manzo, bistecca chuck eye, disossata, magra e grassa, tutti i gradi, cruda — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_eye_bistecca_magra_grassa_all_grades_raw` (nuovo, verificato zero occorrenze; taglio BISTECCA distinto dal cluster "roast" chuck eye già ampiamente coperto — vedi varianti scartate sotto). FDC ID 171231 (SR Legacy, "Beef, chuck eye steak, boneless, separable lean and fat, trimmed to 0" fat, all grades, raw" — `getfoodfacts.com/food/beef-chuck-eye-steak-boneless-separable-lean-and-fat-trimmed-to-0-fat-all-grades-171231`, FDC esplicito in pagina). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 223kcal, proteine 18,9g, grassi 16,4g, carboidrati 0g, fibra 0g, calcio 14mg, ferro 2,1mg, magnesio 19mg, zinco 7,26mg, rame 0,064mg, selenio 19,8µg, vitamina C 0mg, vitamina B12 2,7µg, beta-carotene 0µg, vitamina A 4µg RAE, folato 3µg, vitamina K 1,5µg.
+- **Analogia**: `food_manzo_chuck_eye_roll_nz_crudo` (eseguito, stessa regione anatomica "chuck eye", taglio diverso).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`. "All grades, lean and fat" — tipo di rappresentante preferito dalla convenzione anti-moltiplicazione varianti.
+
+```
+npm run add-food -- --fdc-id=171231 --food-id=food_manzo_chuck_eye_bistecca_magra_grassa_all_grades_raw \
+  --name-it="Manzo, bistecca chuck eye, disossata, magra e grassa, tutti i gradi, cruda" \
+  --matrix-id=manzo_chuck_eye_bistecca --matrix-description-it="Manzo, bistecca chuck eye, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_manzo_chuck_eye_roll_nz_crudo \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171231 --food-id=food_manzo_chuck_eye_bistecca_magra_grassa_all_grades_raw \
+  --name-it="Manzo, bistecca chuck eye, disossata, magra e grassa, tutti i gradi, cruda" \
+  --matrix-id=manzo_chuck_eye_bistecca --matrix-description-it="Manzo, bistecca chuck eye, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_manzo_chuck_eye_roll_nz_crudo \
+  --diet-category=meat_fish --apply
+```
+
+### Nettare di pesca, in scatola, con acido ascorbico aggiunto — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pesca_nettare_in_scatola_acido_ascorbico` (nuovo, verificato zero occorrenze; primo nettare di pesca in pipeline, distinto da `food_pesche_in_scatola` già eseguito — quelle sono pesche a pezzi, questo è nettare/succo denso). FDC ID 168185 (SR Legacy, "Peach nectar, canned, with added ascorbic acid" — `getfoodfacts.com/food/peach-nectar-canned-with-added-ascorbic-acid-168185`, FDC esplicito in pagina). **15/17 nutrienti** (mancano selenio e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 50kcal, proteine 0,21g, grassi 0,51g, carboidrati 11,9g, fibra 0,1g, calcio 6mg, ferro 0,07mg, magnesio 5mg, zinco 0,02mg, rame 0,018mg, vitamina C 30,2mg, vitamina B12 0µg, beta-carotene 308µg, vitamina A 28µg RAE, folato 1µg.
+- **Analogia**: `food_pesche_in_scatola` (eseguito, stesso frutto, forma diversa — pezzi vs nettare).
+- **Categoria dieta**: `plant_non_fruit` (nettare/succo, non frutta fresca intera).
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Rosaceae`, `baseline-cooking-state=cooked` (convenzione già usata per `food_pesche_in_scatola`, prodotto inscatolato trattato termicamente). Matrix condivisa con la voce "sucralosio" sotto, stesso prodotto base.
+
+```
+npm run add-food -- --fdc-id=168185 --food-id=food_pesca_nettare_in_scatola_acido_ascorbico \
+  --name-it="Nettare di pesca, in scatola, con acido ascorbico aggiunto" \
+  --matrix-id=pesca_nettare_in_scatola --matrix-description-it="Nettare di pesca, in scatola" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --baseline-cooking-state=cooked \
+  --analogy-food-id=food_pesche_in_scatola --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168185 --food-id=food_pesca_nettare_in_scatola_acido_ascorbico \
+  --name-it="Nettare di pesca, in scatola, con acido ascorbico aggiunto" \
+  --matrix-id=pesca_nettare_in_scatola --matrix-description-it="Nettare di pesca, in scatola" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --baseline-cooking-state=cooked \
+  --analogy-food-id=food_pesche_in_scatola --diet-category=plant_non_fruit --apply
+```
+
+### Nettare di pesca, in scatola, con sucralosio, senza acido ascorbico aggiunto — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pesca_nettare_in_scatola_sucralosio` (nuovo, verificato zero occorrenze; formulazione "dietetica" distinta dalla voce con acido ascorbico sopra — vitamina C assente qui, coerente con l'assenza di fortificazione). FDC ID 169117 (SR Legacy, "Peach nectar, canned, with sucralose, without added ascorbic acid" — `getfoodfacts.com/food/peach-nectar-canned-with-sucralose-without-added-ascorbic-acid-169117`, FDC esplicito in pagina). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 49kcal, proteine 0,1g, grassi 0,57g, carboidrati 11,6g, fibra 0,1g, calcio 6mg, ferro 0,07mg, magnesio 4mg, zinco 0,01mg, rame 0,018mg, selenio 0,2µg, vitamina C 0mg, vitamina B12 0µg, beta-carotene 193µg, vitamina A 16µg RAE, folato 1µg, vitamina K 1,2µg.
+- **Analogia**: `food_pesche_in_scatola` (eseguito, stesso frutto, forma diversa).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Rosaceae`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169117 --food-id=food_pesca_nettare_in_scatola_sucralosio \
+  --name-it="Nettare di pesca, in scatola, con sucralosio, senza acido ascorbico aggiunto" \
+  --matrix-id=pesca_nettare_in_scatola --matrix-description-it="Nettare di pesca, in scatola" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --baseline-cooking-state=cooked \
+  --analogy-food-id=food_pesche_in_scatola --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169117 --food-id=food_pesca_nettare_in_scatola_sucralosio \
+  --name-it="Nettare di pesca, in scatola, con sucralosio, senza acido ascorbico aggiunto" \
+  --matrix-id=pesca_nettare_in_scatola --matrix-description-it="Nettare di pesca, in scatola" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --baseline-cooking-state=cooked \
+  --analogy-food-id=food_pesche_in_scatola --diet-category=plant_non_fruit --apply
+```
+
+### Pesche, in scatola, sciroppo extra pesante, con liquido — preparato 2026-12-05 dal task (275° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pesche_in_scatola_sciroppo_extra_pesante` (nuovo, verificato zero occorrenze; distinto da `food_pesche_in_scatola` già eseguito FDC 168181 — quella è sciroppo pesante SCOLATA, questa è sciroppo EXTRA pesante con solidi e liquido, densità zuccherina diversa). FDC ID 169113 (SR Legacy, "Peaches, canned, extra heavy syrup pack, solids and liquids" — `getfoodfacts.com/food/peaches-canned-extra-heavy-syrup-pack-solids-and-liquids-169113`, FDC esplicito in pagina). **14/17 nutrienti** (mancano selenio, beta-carotene, vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 96kcal, proteine 0,47g, grassi 0,03g, carboidrati 26,1g, fibra 1g, calcio 3mg, ferro 0,29mg, magnesio 5mg, zinco 0,09mg, rame 0,05mg, vitamina C 1,2mg, vitamina B12 0µg, vitamina A 7µg RAE, folato 3µg.
+- **Analogia**: `food_pesche_in_scatola` (eseguito, stesso frutto/prodotto, densità sciroppo e base solidi/liquido diverse).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Rosaceae`, `baseline-cooking-state=cooked`. Matrix distinta da `pesche_in_scatola` (densità zuccherina e base solidi+liquido sostanzialmente diverse, non una semplice variante di sale/grado).
+
+```
+npm run add-food -- --fdc-id=169113 --food-id=food_pesche_in_scatola_sciroppo_extra_pesante \
+  --name-it="Pesche, in scatola, sciroppo extra pesante, con liquido" \
+  --matrix-id=pesche_in_scatola_sciroppo_extra --matrix-description-it="Pesche, in scatola, sciroppo extra pesante" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --baseline-cooking-state=cooked \
+  --analogy-food-id=food_pesche_in_scatola --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169113 --food-id=food_pesche_in_scatola_sciroppo_extra_pesante \
+  --name-it="Pesche, in scatola, sciroppo extra pesante, con liquido" \
+  --matrix-id=pesche_in_scatola_sciroppo_extra --matrix-description-it="Pesche, in scatola, sciroppo extra pesante" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --baseline-cooking-state=cooked \
+  --analogy-food-id=food_pesche_in_scatola --diet-category=plant_non_fruit --apply
+```
+
 ### Agnello, Nuova Zelanda, carré (rack) completamente frenched, magro e grasso, crudo — preparato 2026-12-05 dal task (274° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_agnello_nz_carre_fully_frenched_magra_grassa_raw` (nuovo, verificato zero occorrenze; distinto da `food_agnello_carre_raw` generico, eseguito, e da `food_agnello_nz_carre_partly_frenched_magra_grassa_cotto` sotto — qui "fully frenched", crudo). FDC ID 172641 (SR Legacy, "Lamb, New Zealand, imported, rack - fully frenched, separable lean and fat, raw" — `tools.myfooddata.com/print/172641/100g/1`, FDC confermato). **15/17 nutrienti** (mancano folato totale e vitamina K, non riportati dalla fonte).
