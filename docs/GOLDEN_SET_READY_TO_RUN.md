@@ -16,6 +16,30 @@
 
 ## Pronti
 
+### Manzo, carcassa intera, magro e grasso, crudo — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_carcassa_raw` (nuovo, verificato zero occorrenze). FDC ID 169430 (SR Legacy, "Beef, carcass, separable lean and fat, choice, raw" — pagina `getfoodfacts.com/food/beef-carcass-separable-lean-and-fat-choice-raw-169430` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano beta-carotene e vitamina K).
+- **Nutrienti** (per 100g): energia 291kcal, proteine 17,3g, grassi 24,1g, carboidrati 0g, fibra 0g, calcio 8,00mg, ferro 1,83mg, magnesio 17,0mg, zinco 3,57mg, rame 0,069mg, selenio 18,1µg, vitamina C 0mg, folato totale 7,00µg, acido folico 0µg, vitamina B12 2,67µg.
+- **Analogia**: `food_manzo_lombata_raw` (taglio bovino crudo gia' eseguito, stessa specie).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Attributi**: `baseline-cooking-state=raw`, `is-heme-iron`.
+- **Varianti scartate** (stesso gruppo, grado di qualita' diverso, non duplicate): FDC 169431 (carcassa, select, raw).
+
+```
+npm run add-food -- --fdc-id=169430 --food-id=food_manzo_carcassa_raw \
+  --name-it="Manzo, carcassa intera, magro e grasso, crudo" \
+  --matrix-id=manzo_carcassa --matrix-description-it="Manzo (carcassa intera), magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_lombata_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169430 --food-id=food_manzo_carcassa_raw \
+  --name-it="Manzo, carcassa intera, magro e grasso, crudo" \
+  --matrix-id=manzo_carcassa --matrix-description-it="Manzo (carcassa intera), magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_lombata_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, brisket intero, magro e grasso, crudo — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_brisket_intero_raw` (nuovo, verificato zero occorrenze). FDC ID 168664 (SR Legacy, "Beef, brisket, whole, separable lean and fat, trimmed to 1/8\" fat, all grades, raw" — pagina `getfoodfacts.com/food/beef-brisket-whole-separable-lean-and-fat-trimmed-to-18-fat-all-grades-raw-168664` dedicata, FDC ID citato esplicitamente). **16/17 nutrienti** (manca vitamina K).
