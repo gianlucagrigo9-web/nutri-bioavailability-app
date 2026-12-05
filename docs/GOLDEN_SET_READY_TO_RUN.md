@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Bevanda di soia al cioccolato (marca SILK) — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_latte_soia_cioccolato_silk` (nuovo, verificato zero occorrenze). FDC ID 173770 (SR Legacy, "SILK Chocolate, soymilk" — pagina `getfoodfacts.com/food/silk-chocolate-soymilk-173770` dedicata, FDC ID citato esplicitamente). **13/17 nutrienti** (mancano rame, acido folico, beta-carotene, vitamina K).
+- **Nutrienti** (per 100g): energia 58,0kcal, proteine 2,06g, grassi 1,44g, carboidrati 9,47g, fibra 0,80g, calcio 123mg, ferro 0,59mg, magnesio 16,0mg, zinco 0,25mg, selenio 1,70µg, vitamina C 0mg, folato totale 10,0µg, vitamina B12 1,23µg.
+- **Analogia**: `food_latte_di_soia_zuccherato` (gia' eseguito, stessa categoria bevanda di soia zuccherata/aromatizzata).
+- **Categoria dieta**: `plant_non_fruit` (bevanda vegetale a base di soia, vegana).
+- **Attributi**: `baseline-cooking-state=raw`. Nota: calcio e vitamina B12 sono valori da fortificazione tipica dei prodotti commerciali USA, dichiarati come riportati dalla fonte, non stimati (Regola 1).
+
+```
+npm run add-food -- --fdc-id=173770 --food-id=food_latte_soia_cioccolato_silk \
+  --name-it="Bevanda di soia al cioccolato (marca SILK)" \
+  --matrix-id=latte_soia_cioccolato_silk --matrix-description-it="Bevanda di soia al cioccolato, marca SILK" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_zuccherato \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173770 --food-id=food_latte_soia_cioccolato_silk \
+  --name-it="Bevanda di soia al cioccolato (marca SILK)" \
+  --matrix-id=latte_soia_cioccolato_silk --matrix-description-it="Bevanda di soia al cioccolato, marca SILK" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_zuccherato \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Agnello neozelandese, braciola di lombata, magra e grassa, cruda — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_agnello_nz_lombata_chop_crudo` (nuovo, verificato zero occorrenze). FDC ID 172517 (SR Legacy, "Lamb, New Zealand, imported, loin chop, separable lean and fat, raw" — pagina `getfoodfacts.com/food/lamb-new-zealand-imported-loin-chop-separable-lean-and-fat-raw-172517` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano folato totale e vitamina K).
