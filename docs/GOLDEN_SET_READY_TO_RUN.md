@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Latte scremato fluido, con solidi di latte scremato aggiunti e vitamine A e D aggiunte — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_latte_scremato_solidi_non_grassi_vitad_raw` (nuovo, verificato zero occorrenze; distinto da `food_latte_scremato_raw` FDC 171269 che non ha i solidi aggiunti). FDC ID 171270 (SR Legacy, "Milk, nonfat, fluid, with added nonfat milk solids, vitamin A and vitamin D (fat free or skim)" — `tools.myfooddata.com/print/171270/100g`, FDC confermato dall'URL e dal link sorgente `fdc.nal.usda.gov/food-details/171270/nutrients`). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 37kcal, proteine 3,6g, grassi 0,25g, carboidrati 5g, fibra 0g, calcio 129mg, ferro 0,05mg, magnesio 15mg, zinco 0,41mg, rame 0,01mg, selenio 2,2µg, vitamina C 1mg, folato totale 5µg, acido folico 0µg, vitamina B12 0,39µg, beta-carotene 0µg, vitamina K 0µg.
+- **Analogia**: `food_latte_scremato_raw` (già eseguito, stessa base di latte scremato, qui con solidi di latte aggiunti).
+- **Categoria dieta**: `egg_dairy` (latte).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171270 --food-id=food_latte_scremato_solidi_non_grassi_vitad_raw \
+  --name-it="Latte scremato fluido, con solidi di latte scremato aggiunti e vitamine A e D aggiunte" \
+  --matrix-id=latte_scremato_solidi_vitad --matrix-description-it="Latte scremato, con solidi di latte aggiunti, vitamine A e D aggiunte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171270 --food-id=food_latte_scremato_solidi_non_grassi_vitad_raw \
+  --name-it="Latte scremato fluido, con solidi di latte scremato aggiunti e vitamine A e D aggiunte" \
+  --matrix-id=latte_scremato_solidi_vitad --matrix-description-it="Latte scremato, con solidi di latte aggiunti, vitamine A e D aggiunte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Latte scremato fluido, senza vitamine A e D aggiunte — preparato 2026-12-05 dal task (271° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_latte_scremato_senza_vitamine_raw` (nuovo, verificato zero occorrenze; distinto da `food_latte_scremato_raw` FDC 171269, "with added vitamin A and vitamin D", già eseguito sul DB reale — qui la versione base SENZA fortificazione). FDC ID 173432 (SR Legacy, "Milk, nonfat, fluid, without added vitamin A and vitamin D (fat free or skim)" — pagina `getfoodfacts.com/food/milk-nonfat-fluid-without-added-vitamin-a-and-vitamin-d-fat-free-or-skim-173432` dedicata, FDC ID e dataType citati esplicitamente). **17/17 nutrienti completo**.
