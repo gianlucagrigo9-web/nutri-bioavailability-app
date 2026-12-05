@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Latte fluido 2% grassi, con solidi di latte aggiunti e vitamine A e D aggiunte — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_latte_2_percento_solidi_vitad_raw` (nuovo, verificato zero occorrenze; distinto dalla versione proteine-fortificata sopra — qui solidi di latte invece di proteine isolate). FDC ID 170870 (SR Legacy, "Milk, reduced fat, fluid, 2% milkfat, with added nonfat milk solids and vitamin A and vitamin D" — `tools.myfooddata.com/print/170870/100g`, FDC confermato da URL e link sorgente USDA). **15/17 nutrienti** (mancano beta-carotene e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 51kcal, proteine 3,5g, grassi 1,9g, carboidrati 5g, fibra 0g, calcio 128mg, ferro 0,05mg, magnesio 14mg, zinco 0,4mg, rame 0,01mg, selenio 2,3µg, vitamina C 1mg, folato totale 5µg, acido folico 0µg, vitamina B12 0,38µg.
+- **Analogia**: `food_latte_scremato_raw` (verificato in `lotti_alimenti/lotto_06_applica.txt`, stessa base di latte, qui 2% grassi con solidi e vitamine aggiunte).
+- **Categoria dieta**: `egg_dairy` (latte).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170870 --food-id=food_latte_2_percento_solidi_vitad_raw \
+  --name-it="Latte fluido 2% grassi, con solidi di latte aggiunti e vitamine A e D aggiunte" \
+  --matrix-id=latte_2_percento_solidi_vitad --matrix-description-it="Latte 2% grassi, con solidi di latte, vitamine A e D" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170870 --food-id=food_latte_2_percento_solidi_vitad_raw \
+  --name-it="Latte fluido 2% grassi, con solidi di latte aggiunti e vitamine A e D aggiunte" \
+  --matrix-id=latte_2_percento_solidi_vitad --matrix-description-it="Latte 2% grassi, con solidi di latte, vitamine A e D" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Pollo da arrosto (roasting hen), carne scura, solo carne, cotta (arrosto) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_pollo_tipo_roasting_carne_scura_cotta` (nuovo, verificato zero occorrenze; distinto da `food_pollo_tipo_roasting_carne_scura_raw` già eseguito e da `food_pollo_carne_scura_cotta` generico — qui la varietà "roasting hen" specifica, cotta). FDC ID 173639 (SR Legacy, "Chicken, roasting, dark meat, meat only, cooked, roasted" — `tools.myfooddata.com/nutrition-facts/173639/wt1`, FDC confermato da URL e link sorgente USDA; valori per 140g convertiti a 100g, fattore 100/140). **15/17 nutrienti** (mancano beta-carotene e vitamina K, non riportati dalla fonte).
