@@ -16,6 +16,54 @@
 
 ## Pronti
 
+### Manzo, costine stile country (chuck eye), disossate, magre e grasse, tutte le qualita', crude — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_costine_country_style_crudo` (nuovo, verificato zero occorrenze; rappresentante del cluster grado/cottura "chuck eye Country-Style ribs" — varianti scartate sotto). FDC ID 170831 (SR Legacy, "Beef, chuck eye Country-Style ribs, boneless, separable lean and fat, trimmed to 0\" fat, all grades, raw" — fonte `tools.myfooddata.com/nutrition-facts/170831/wt1`, FDC confermato da URL/titolo/link sorgente). **17/17 nutrienti** (valori per 85g convertiti a 100g, fattore 100/85, nessun dato stimato oltre la conversione aritmetica diretta).
+- **Nutrienti** (per 100g): energia 205kcal, proteine 18,9g, grassi 14,4g, carboidrati 0g, fibra 0g, calcio 14,0mg, ferro 2,1mg, magnesio 16,0mg, zinco 6,7mg, rame 0,08mg, selenio 19,1µg, vitamina C 0mg, folato totale 3,1µg, acido folico 0µg, vitamina B12 2,9µg, beta-carotene 0µg, vitamina K 1,5µg.
+- **Analogia**: `food_bistecca_di_manzo_raw` (gia' eseguita, stessa specie, crudo).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Attributi**: `baseline-cooking-state=raw`, `is-heme-iron`.
+- **Varianti scartate** (stesso cluster, grado di qualita' diverso, non duplicate): FDC 170833 (select, raw), presumibilmente anche una variante choice raw non ancora identificata con pagina dedicata.
+
+```
+npm run add-food -- --fdc-id=170831 --food-id=food_manzo_costine_country_style_crudo \
+  --name-it="Manzo, costine stile country (chuck eye), disossate, magre e grasse, crude" \
+  --matrix-id=manzo_costine_country_style --matrix-description-it="Manzo, costine stile country (chuck eye), crude" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170831 --food-id=food_manzo_costine_country_style_crudo \
+  --name-it="Manzo, costine stile country (chuck eye), disossate, magre e grasse, crude" \
+  --matrix-id=manzo_costine_country_style --matrix-description-it="Manzo, costine stile country (chuck eye), crude" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, costine stile country (chuck eye), disossate, magre e grasse, tutte le qualita', cotte brasate — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_costine_country_style_cotto` (nuovo, verificato zero occorrenze; gemella cotta della voce cruda sopra). FDC ID 171227 (SR Legacy, "Beef, chuck eye Country-Style ribs, boneless, separable lean and fat, trimmed to 0\" fat, all grades, cooked, braised" — fonte `tools.myfooddata.com/print/171227/wt1`, FDC confermato da URL/titolo/link sorgente). **17/17 nutrienti** (valori per 85g convertiti a 100g, fattore 100/85).
+- **Nutrienti** (per 100g): energia 296kcal, proteine 27,6g, grassi 20,6g, carboidrati 0g, fibra 0g, calcio 16,0mg, ferro 2,5mg, magnesio 17,1mg, zinco 8,9mg, rame 0,09mg, selenio 30,7µg, vitamina C 0mg, folato totale 7,1µg, acido folico 0µg, vitamina B12 3,1µg, beta-carotene 0µg, vitamina K 1,6µg.
+- **Analogia**: `food_bistecca_di_manzo_cotta` (gia' eseguita, stessa specie, cotto).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Attributi**: `baseline-cooking-state=cooked`, `is-heme-iron`.
+- **Varianti scartate** (stesso cluster, grado di qualita' diverso, non duplicate): FDC 170829 (choice, cooked, braised), FDC 170830 (select, cooked, braised).
+
+```
+npm run add-food -- --fdc-id=171227 --food-id=food_manzo_costine_country_style_cotto \
+  --name-it="Manzo, costine stile country (chuck eye), disossate, magre e grasse, cotte brasate" \
+  --matrix-id=manzo_costine_country_style --matrix-description-it="Manzo, costine stile country (chuck eye), cotte" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171227 --food-id=food_manzo_costine_country_style_cotto \
+  --name-it="Manzo, costine stile country (chuck eye), disossate, magre e grasse, cotte brasate" \
+  --matrix-id=manzo_costine_country_style --matrix-description-it="Manzo, costine stile country (chuck eye), cotte" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Pollo, carne scura, fuso (drumstick) con pelle, con soluzione aggiunta, crudo — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_fuso_scuro_soluzione_raw` (nuovo, verificato zero occorrenze). FDC ID 172860 (SR Legacy, "Chicken, dark meat, drumstick, meat and skin, with added solution, raw" — pagina `getfoodfacts.com/food/chicken-dark-meat-drumstick-meat-and-skin-with-added-solution-raw-172860` dedicata, FDC ID citato esplicitamente). **16/17 nutrienti** (manca il totale di vitamina K; solo menachinone-4 11,0µg e fillochinone 0µg).
