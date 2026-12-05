@@ -16,6 +16,98 @@
 
 ## Pronti
 
+### Sottaceti misti stile chowchow (cavolfiore, cipolla, senape), dolci — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_sottaceti_chowchow` (nuovo, verificato zero occorrenze). FDC ID 169397 (SR Legacy, "Pickles, chowchow, with cauliflower onion mustard, sweet" — pagina `getfoodfacts.com/food/pickles-chowchow-with-cauliflower-onion-mustard-sweet-169397` dedicata, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 121kcal, proteine 1,50g, grassi 0,90g, carboidrati 26,6g, fibra 1,50g, calcio 23,0mg, ferro 1,40mg, magnesio 21,0mg, zinco 0,23mg, rame 0,092mg, selenio 2,00µg, vitamina C 6,00mg, folato totale 5,00µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito), vitamina K 61,6µg, beta-carotene 38,0µg.
+- **Analogia**: `food_broccoli_raw` (già eseguito sul DB reale) — stessa famiglia botanica *Brassicaceae*, ingrediente dominante dichiarato nel nome (cavolfiore); composito sottaceto, nessuna famiglia botanica singola "pura" ma cavolfiore è il primo ingrediente citato.
+- **Categoria dieta**: `plant_non_fruit` (conserva vegetale sottaceto).
+- **Attributi**: `baseline-cooking-state=raw` (conserva cruda in salamoia, non cotta), `botanical-family=Brassicaceae`.
+
+```
+npm run add-food -- --fdc-id=169397 --food-id=food_sottaceti_chowchow \
+  --name-it="Sottaceti misti stile chowchow (cavolfiore, cipolla, senape), dolci" \
+  --matrix-id=sottaceti_chowchow --matrix-description-it="Sottaceti chowchow dolci" \
+  --baseline-cooking-state=raw --analogy-food-id=food_broccoli_raw \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169397 --food-id=food_sottaceti_chowchow \
+  --name-it="Sottaceti misti stile chowchow (cavolfiore, cipolla, senape), dolci" \
+  --matrix-id=sottaceti_chowchow --matrix-description-it="Sottaceti chowchow dolci" \
+  --baseline-cooking-state=raw --analogy-food-id=food_broccoli_raw \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
+### Longan, essiccato — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_longan_secco` (nuovo, verificato zero occorrenze; distinto da `food_litchi_raw` già eseguito, specie diversa stessa famiglia). FDC ID 169907 (SR Legacy, "Longans, dried" — pagina `getfoodfacts.com/food/longans-dried-169907` dedicata, FDC ID e dataType citati esplicitamente). **11/17 nutrienti** (mancano fibra — dichiarata "not declared" in etichetta —, selenio, folato totale, acido folico, vitamina K, beta-carotene).
+- **Nutrienti** (per 100g): energia 286kcal, proteine 4,90g, grassi 0,40g, carboidrati 74,0g, calcio 45,0mg, ferro 5,40mg, magnesio 46,0mg, zinco 0,22mg, rame 0,81mg, vitamina C 28,0mg, vitamina B12 0µg (esplicito).
+- **Analogia**: `food_litchi_raw` (già eseguito sul DB reale) — stessa famiglia botanica *Sapindaceae*, stesso genere di frutto tropicale a buccia/polpa; diet-category diversa dall'analogo perché qui essiccato, non fresco (coerente con precedente `food_fichi_secchi_stufati`/`food_prugne_secche_raw`: frutta essiccata → `plant_non_fruit`, non `fresh_fruit`).
+- **Categoria dieta**: `plant_non_fruit` (frutta essiccata, non fresca per PRD §4.9).
+- **Attributi**: `baseline-cooking-state=dried`, `botanical-family=Sapindaceae`.
+
+```
+npm run add-food -- --fdc-id=169907 --food-id=food_longan_secco \
+  --name-it="Longan, essiccato" \
+  --matrix-id=longan_secco --matrix-description-it="Longan essiccato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_litchi_raw \
+  --botanical-family=Sapindaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169907 --food-id=food_longan_secco \
+  --name-it="Longan, essiccato" \
+  --matrix-id=longan_secco --matrix-description-it="Longan essiccato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_litchi_raw \
+  --botanical-family=Sapindaceae --diet-category=plant_non_fruit --apply
+```
+
+### Pimento (peperone dolce), in scatola — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pimento_in_scatola` (nuovo, verificato zero occorrenze; distinto da `food_peperoni_rossi_cotti` già eseguito, cultivar/preparazione diversa — pimento è una varietà specifica di *Capsicum annuum* in scatola, non peperone rosso arrostito). FDC ID 168559 (SR Legacy, "Pimento, canned" — pagina `getfoodfacts.com/food/pimento-canned-168559` dedicata, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 23,0kcal, proteine 1,10g, grassi 0,30g, carboidrati 5,10g, fibra 1,90g, calcio 6,00mg, ferro 1,68mg, magnesio 6,00mg, zinco 0,19mg, rame 0,049mg, selenio 0,20µg, vitamina C 84,9mg, folato totale 6,00µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito), vitamina K 8,30µg, beta-carotene 1474µg.
+- **Analogia**: `food_peperoni_rossi_cotti` (già eseguito sul DB reale) — stessa famiglia botanica *Solanaceae*, stesso genere *Capsicum*.
+- **Categoria dieta**: `plant_non_fruit` (ortaggio-frutto per convenzione PRD §4.9).
+- **Attributi**: `baseline-cooking-state=raw` (in scatola, non cotto termicamente oltre la conserva), `botanical-family=Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=168559 --food-id=food_pimento_in_scatola \
+  --name-it="Pimento (peperone dolce), in scatola" \
+  --matrix-id=pimento_in_scatola --matrix-description-it="Pimento in scatola" \
+  --baseline-cooking-state=raw --analogy-food-id=food_peperoni_rossi_cotti \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168559 --food-id=food_pimento_in_scatola \
+  --name-it="Pimento (peperone dolce), in scatola" \
+  --matrix-id=pimento_in_scatola --matrix-description-it="Pimento in scatola" \
+  --baseline-cooking-state=raw --analogy-food-id=food_peperoni_rossi_cotti \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Puff di patate surgelati, cotti in forno — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_patate_puffs_surgelate_cotte` (nuovo, verificato zero occorrenze; distinto da `food_potato_raw` già eseguito — qui prodotto trasformato surgelato, non patata semplice). FDC ID 170048 (SR Legacy, "Potato puffs, frozen, oven-heated" — pagina `getfoodfacts.com/food/potato-puffs-frozen-oven-heated-170048` dedicata, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 192kcal, proteine 2,13g, grassi 9,05g, carboidrati 27,3g, fibra 2,00g, calcio 14,0mg, ferro 0,58mg, magnesio 17,0mg, zinco 0,30mg, rame 0,079mg, selenio 0,40µg, vitamina C 4,00mg, folato totale 23,0µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito), vitamina K 3,70µg (fillochinone; la pagina riporta separatamente 29,1µg di diidrofillochinone, non sommato), beta-carotene 3,00µg.
+- **Analogia**: `food_potato_raw` (già eseguito sul DB reale) — stesso ortaggio base, qui trasformato (surgelato, fritto/impastato e poi cotto in forno).
+- **Categoria dieta**: `plant_non_fruit` (tubero trasformato).
+- **Attributi**: `baseline-cooking-state=roasted` (oven-heated), `botanical-family=Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=170048 --food-id=food_patate_puffs_surgelate_cotte \
+  --name-it="Puff di patate surgelati, cotti in forno" \
+  --matrix-id=patate_puffs_surgelate_cotte --matrix-description-it="Puff di patate surgelati cotti" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_potato_raw \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170048 --food-id=food_patate_puffs_surgelate_cotte \
+  --name-it="Puff di patate surgelati, cotti in forno" \
+  --matrix-id=patate_puffs_surgelate_cotte --matrix-description-it="Puff di patate surgelati cotti" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_potato_raw \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Manzo, punta di petto (brisket), taglio piatto, magro, crudo — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_punta_di_petto_piatta_magro_raw` (nuovo, verificato zero occorrenze; distinto da `food_manzo_petto_piatta_scelta_raw` (scelta, magro+grasso, rifilatura 1/8, già pronto dal 263° lotto) e da `food_manzo_punta_di_petto_piatta_cotta` (tutte le qualità, rifilatura 0, magro+grasso, già pronto) — qui "separable lean ONLY", non lean+fat). FDC ID 174048 (SR Legacy, "Beef, brisket, flat half, separable lean only, trimmed to 1/8\" fat, all grades, raw" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
