@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Mais dolce giallo, sgranato, surgelato, cotto al microonde — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_mais_dolce_surgelato_sgranato_microonde_cotto` (nuovo, verificato zero occorrenze; distinto da `food_mais_dolce_surgelato_sgranato_raw` FDC 168398, stessa forma surgelata ma non cotta, "pronto" in coda). FDC ID 169217 (SR Legacy, "Corn, yellow, whole kernel, frozen, microwaved" — pagina `getfoodfacts.com/food/corn-yellow-whole-kernel-frozen-microwaved-169217` dedicata, FDC ID citato esplicitamente). **14/17 nutrienti** (mancano selenio, vitamina C e acido folico separato, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 113kcal, proteine 3,62g, grassi 1,42g, carboidrati 25,9g, fibra 2,60g, calcio 5,00mg, ferro 0,39mg, magnesio 25,0mg, zinco 0,53mg, rame 0,054mg, folato totale 38,0µg, vitamina B12 0µg, beta-carotene 59,0µg, vitamina K 0,40µg.
+- **Analogia**: `food_mais_dolce_cotto` (verificato in `lotti_alimenti/lotto_15_applica.txt`, stesso prodotto base cotto).
+- **Categoria dieta**: `plant_non_fruit` (mais).
+- **Attributi**: `baseline-cooking-state=cooked`, `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=169217 --food-id=food_mais_dolce_surgelato_sgranato_microonde_cotto \
+  --name-it="Mais dolce giallo, sgranato, surgelato, cotto al microonde" \
+  --matrix-id=mais_dolce_surgelato_sgranato_cotto --matrix-description-it="Mais dolce surgelato, sgranato, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169217 --food-id=food_mais_dolce_surgelato_sgranato_microonde_cotto \
+  --name-it="Mais dolce giallo, sgranato, surgelato, cotto al microonde" \
+  --matrix-id=mais_dolce_surgelato_sgranato_cotto --matrix-description-it="Mais dolce surgelato, sgranato, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Pollo, carne scura, coscia (thigh), carne e pelle, con soluzione aggiunta, cotta (brasata) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_pollo_coscia_scura_soluzione_cotto_brasato` (nuovo, verificato zero occorrenze; distinto da `food_pollo_coscia_scura_soluzione_cotto_arrosto` FDC 174505, già "pronto" in coda, stesso taglio/soluzione ma cottura arrosto non brasata). FDC ID 172862 (SR Legacy, "Chicken, dark meat, thigh, meat and skin, with added solution, cooked, braised" — `tools.myfooddata.com/nutrition-facts/172862/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **17/17 nutrienti completo**.
