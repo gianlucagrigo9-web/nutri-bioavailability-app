@@ -16,6 +16,451 @@
 
 ## Pronti
 
+### Tortilla, semplice (Navajo) — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_tortilla_navajo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168041 (SR Legacy, `getfoodfacts.com/food/tortilla-includes-plain-and-from-mutton-sandwich-navajo-168041`, FDC esplicito sulla pagina). **14/17 nutrienti** (mancano vitamina B12, beta-carotene, altri carotenoidi — coerente con un prodotto da forno a base di farina, senza carne: energia/proteine/grassi bassi in grasso indicano l'impasto semplice, non la variante con montone).
+- **Nutrienti** (per 100g): energia 237 kcal; proteine 7,28 g; grassi 0,95 g; carboidrati 49,9 g; fibra 2,40 g; calcio 70,0 mg; ferro 3,81 mg; magnesio 19,0 mg; zinco 0,32 mg; rame 0,10 mg; selenio 16,6 µg; vitamina C 0 mg; folato totale 98,0 µg (acido folico 87,0 µg); vitamina K 0,40 µg.
+- **Analogia**: `food_farina_frumento_00_raw` (prodotto a base di farina di frumento, stessa famiglia di cereale).
+- **Categoria dieta**: `plant_non_fruit` (impasto di farina, nessuna carne nel record — il nome cita il montone solo come variante storica del codice USDA, non come ingrediente di questo record).
+- **Matrice**: nuova `tortilla_navajo`.
+- **Attributi**: tutti omessi (prodotto da forno, nessuna analogia botanica/categoria calcio convincente).
+
+```
+npm run add-food -- --fdc-id=168041 --food-id=food_tortilla_navajo \
+  --name-it="Tortilla, semplice (Navajo)" \
+  --matrix-id=tortilla_navajo --matrix-description-it="Tortilla di farina, cotta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168041 --food-id=food_tortilla_navajo \
+  --name-it="Tortilla, semplice (Navajo)" \
+  --matrix-id=tortilla_navajo --matrix-description-it="Tortilla di farina, cotta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit --apply
+```
+
+### Manzo, punta di fianco (tri-tip), magro e grasso, tutte le qualità, crudo — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_tritip_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168734 (SR Legacy, ndb_number 13954 confermato via incrocio con `docs/USDA_CHECKLIST.csv` — pagine web non mostravano l'FDC ID ma lo stesso NDB ID). **14/17 nutrienti** (mancano acido folico, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 165 kcal; proteine 20,6 g; grassi 8,6 g (saturi 3,1 g); carboidrati 0 g; fibra 0 g; calcio 25-30 mg; ferro 1,5 mg; magnesio 20,0 mg; zinco 3,6 mg; rame 0,1 mg; selenio 23 µg; vitamina C 0 mg; folato totale 10 µg DFE; vitamina B12 1,1 µg; vitamina K 1 µg.
+- **Rappresentante di gruppo**: SR Legacy ha 4 varianti quasi identiche dello stesso taglio (gradi choice/select, crudo/cotto) — questa (all grades, raw) è la rappresentante; le altre in coda come ⚠ variante.
+- **Analogia**: `food_bistecca_di_manzo_raw` (bistecca di manzo cruda già nel DB, stessa specie, carne rossa).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `manzo_tritip_raw`.
+- **Attributi**: `--is-heme-iron` (muscolo di manzo), resto omesso.
+
+```
+npm run add-food -- --fdc-id=168734 --food-id=food_manzo_tritip_raw \
+  --name-it="Manzo, punta di fianco (tri-tip), magro e grasso, tutte le qualità, crudo" \
+  --matrix-id=manzo_tritip_raw --matrix-description-it="Manzo tri-tip, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=168734 --food-id=food_manzo_tritip_raw \
+  --name-it="Manzo, punta di fianco (tri-tip), magro e grasso, tutte le qualità, crudo" \
+  --matrix-id=manzo_tritip_raw --matrix-description-it="Manzo tri-tip, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Cardo, cotto, bollito, sgocciolato, con sale — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_cardo_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169338 (SR Legacy, `getfoodfacts.com/food/cardoon-cooked-boiled-drained-with-salt-169338`, FDC esplicito). **14/17 nutrienti** (mancano beta-carotene, altri carotenoidi, vitamina K — non riportati nel record).
+- **Nutrienti** (per 100g): energia 20,0 kcal; proteine 0,76 g; grassi 0,11 g; carboidrati 4,74 g; fibra 1,70 g; calcio 72,0 mg; ferro 0,73 mg; magnesio 43,0 mg; zinco 0,18 mg; rame 0,029 mg; selenio 1,00 µg; vitamina C 1,70 mg; folato totale 22,0 µg (acido folico 0 µg); vitamina B12 0 µg.
+- **Analogia**: `food_sedano_cotto` (verdura a gambo fibroso, cotta/bollita con sale, già nel DB — famiglia botanica diversa da Asteraceae del cardo, nessun attributo categorico preso in prestito).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `cardo_cotto`.
+- **Attributi**: tutti omessi (nessuna analogia botanica esatta disponibile nel DB).
+
+```
+npm run add-food -- --fdc-id=169338 --food-id=food_cardo_cotto \
+  --name-it="Cardo, cotto, bollito, sgocciolato, con sale" \
+  --matrix-id=cardo_cotto --matrix-description-it="Cardo, bollito" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_sedano_cotto --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169338 --food-id=food_cardo_cotto \
+  --name-it="Cardo, cotto, bollito, sgocciolato, con sale" \
+  --matrix-id=cardo_cotto --matrix-description-it="Cardo, bollito" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_sedano_cotto --diet-category=plant_non_fruit --apply
+```
+
+### Grasso di prosciutto, disossato, non scaldato (crudo) — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_grasso_prosciutto_crudo` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_grasso_prosciutto_cotto`, FDC 169155, già nel DB: stesso taglio ma stato "unheated" invece di "heated"). FDC ID 169156 (SR Legacy, ndb_number 10895 confermato via incrocio col checklist). **14/17 nutrienti** (mancano acido folico come voce separata — folato totale 0 —, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 515 kcal; proteine 7,5-8 g; grassi 53,0 g; carboidrati ~1,9-2 g; fibra 0 g; calcio 0 mg; ferro 0,5 mg; magnesio 10,0 mg; zinco 1,1 mg; rame 0,1 mg; selenio 16,0 µg; vitamina C 0 mg; folato totale 0 µg; vitamina B12 0,3 µg; vitamina K 0 µg.
+- **Analogia**: `food_grasso_prosciutto_cotto` (stesso taglio, controparte "scaldata", già nel DB — preparata in questo stesso lotto/giornata).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `grasso_prosciutto_crudo`.
+- **Attributi**: `is_heme_iron` omesso (tessuto adiposo, non muscolo — coerente con la voce analoga), resto omesso.
+
+```
+npm run add-food -- --fdc-id=169156 --food-id=food_grasso_prosciutto_crudo \
+  --name-it="Grasso di prosciutto di maiale, disossato, non scaldato" \
+  --matrix-id=grasso_prosciutto_crudo --matrix-description-it="Grasso di prosciutto, non scaldato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_grasso_prosciutto_cotto --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169156 --food-id=food_grasso_prosciutto_crudo \
+  --name-it="Grasso di prosciutto di maiale, disossato, non scaldato" \
+  --matrix-id=grasso_prosciutto_crudo --matrix-description-it="Grasso di prosciutto, non scaldato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_grasso_prosciutto_cotto --diet-category=meat_fish --apply
+```
+
+### Pollo, carne e pelle, fritto in pastella — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_pelle_fritto_pastellato` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171448 (SR Legacy, confermato via URL `tools.myfooddata.com/nutrition-facts/171448/`). **17/17 nutrienti** (tutti riportati, alcuni a zero).
+- **Nutrienti** (per 100g): energia 289 kcal; proteine 22,6 g; grassi 17,3 g; carboidrati 9,4 g; fibra 0,31 g; calcio 20,9 mg; ferro 1,41 mg; magnesio 20,9 mg; zinco 1,65 mg; rame 0,07 mg; selenio 25,5 µg; vitamina C 0 mg; folato totale 18,0 µg (acido folico 10,0 µg); vitamina B12 0,28 µg; beta-carotene 0 µg; altri carotenoidi 0 µg; vitamina K 2,35 µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (pollame cotto già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_pelle_fritto_pastellato`.
+- **Attributi**: `--is-heme-iron` (carne di pollame), resto omesso.
+
+```
+npm run add-food -- --fdc-id=171448 --food-id=food_pollo_pelle_fritto_pastellato \
+  --name-it="Pollo, carne e pelle, fritto in pastella" \
+  --matrix-id=pollo_pelle_fritto_pastellato --matrix-description-it="Pollo con pelle, fritto in pastella" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=171448 --food-id=food_pollo_pelle_fritto_pastellato \
+  --name-it="Pollo, carne e pelle, fritto in pastella" \
+  --matrix-id=pollo_pelle_fritto_pastellato --matrix-description-it="Pollo con pelle, fritto in pastella" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Agnello, Nuova Zelanda, stinco anteriore, magro e grasso, cotto, brasato — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_stinco_brasato` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172514 (SR Legacy, ndb_number 17069, confermato via URL `tools.myfooddata.com/nutrition-comparison/172514/`). **15/17 nutrienti** (mancano folato totale e vitamina K).
+- **Nutrienti** (per 100g): energia 256 kcal; proteine 30,4 g; grassi 15,0 g; carboidrati 0,03 g; fibra 0 g; calcio 11 mg; ferro 2,1 mg; magnesio 20,9 mg; zinco 6,5 mg; rame 0,13 mg; selenio 9,1 µg; vitamina C 0 mg; acido folico 0 µg; vitamina B12 1,3 µg; beta-carotene 0 µg; altri carotenoidi 0 µg.
+- **Analogia**: `food_agnello_cotto` (agnello cotto già nel DB, stessa specie).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `agnello_stinco_brasato`.
+- **Attributi**: `--is-heme-iron` (muscolo di agnello), resto omesso.
+
+```
+npm run add-food -- --fdc-id=172514 --food-id=food_agnello_stinco_brasato \
+  --name-it="Agnello, Nuova Zelanda, stinco anteriore, magro e grasso, cotto, brasato" \
+  --matrix-id=agnello_stinco_brasato --matrix-description-it="Agnello, stinco, brasato" \
+  --baseline-cooking-state=braised --analogy-food-id=food_agnello_cotto --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=172514 --food-id=food_agnello_stinco_brasato \
+  --name-it="Agnello, Nuova Zelanda, stinco anteriore, magro e grasso, cotto, brasato" \
+  --matrix-id=agnello_stinco_brasato --matrix-description-it="Agnello, stinco, brasato" \
+  --baseline-cooking-state=braised --analogy-food-id=food_agnello_cotto --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Agnello, Nuova Zelanda, stinco anteriore, magro e grasso, crudo — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_stinco_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172513 (SR Legacy, ndb_number 17068, confermato via URL `tools.myfooddata.com/nutrition-facts/172513/`). **15/17 nutrienti** (mancano folato totale e vitamina K).
+- **Nutrienti** (per 100g): energia 183 kcal; proteine 20,1 g; grassi 11,4 g; carboidrati 0,1 g; fibra 0 g; calcio 7,0 mg; ferro 1,3 mg; magnesio 19,0 mg; zinco 3,9 mg; rame 0,08 mg; selenio 6,4 µg; vitamina C 0 mg; acido folico 0 µg; vitamina B12 2,0 µg; beta-carotene 0 µg; altri carotenoidi 0 µg.
+- **Analogia**: `food_agnello_raw` (agnello crudo già nel DB, stessa specie).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `agnello_stinco_raw`.
+- **Attributi**: `--is-heme-iron` (muscolo di agnello), resto omesso.
+
+```
+npm run add-food -- --fdc-id=172513 --food-id=food_agnello_stinco_raw \
+  --name-it="Agnello, Nuova Zelanda, stinco anteriore, magro e grasso, crudo" \
+  --matrix-id=agnello_stinco_raw --matrix-description-it="Agnello, stinco, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=172513 --food-id=food_agnello_stinco_raw \
+  --name-it="Agnello, Nuova Zelanda, stinco anteriore, magro e grasso, crudo" \
+  --matrix-id=agnello_stinco_raw --matrix-description-it="Agnello, stinco, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Farina di frumento bianca, autolievitante, arricchita — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_farina_autolievitante_raw` (nuovo, verificato con `grep`, zero occorrenze — distinta da `food_farina_frumento_00_raw`: contiene lievito/sale aggiunti, calcio e sodio molto più alti). FDC ID 168895 (SR Legacy, `getfoodfacts.com/food/wheat-flour-white-all-purpose-self-rising-enriched-168895`, FDC esplicito). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 354 kcal; proteine 9,89 g; grassi 0,97 g; carboidrati 74,2 g; fibra 2,70 g; calcio 338 mg; ferro 4,67 mg; magnesio 19,0 mg; zinco 0,62 mg; rame 0,11 mg; selenio 34,4 µg; vitamina C 0 mg; folato totale 196 µg (acido folico 158 µg); vitamina B12 0 µg; beta-carotene 0 µg; altri carotenoidi (luteina+zeaxantina 18,0 µg, resto 0); vitamina K 0,30 µg. Nota: calcio e sodio (1.193 mg) molto più alti della farina normale per via di lievito/sale aggiunti — non un errore, caratteristica del prodotto.
+- **Analogia**: `food_farina_frumento_00_raw` (farina di frumento già nel DB).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `farina_autolievitante`.
+- **Attributi**: tutti omessi.
+
+```
+npm run add-food -- --fdc-id=168895 --food-id=food_farina_autolievitante_raw \
+  --name-it="Farina di frumento bianca, autolievitante, arricchita" \
+  --matrix-id=farina_autolievitante --matrix-description-it="Farina di frumento autolievitante" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168895 --food-id=food_farina_autolievitante_raw \
+  --name-it="Farina di frumento bianca, autolievitante, arricchita" \
+  --matrix-id=farina_autolievitante --matrix-description-it="Farina di frumento autolievitante" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit --apply
+```
+
+### Prosciutto, stinco con osso, magro e grasso, scaldato, arrosto — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_stinco_arrosto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168357 (SR Legacy, `getfoodfacts.com/food/pork-cured-ham-shank-bone-in-separable-lean-and-fat-heated-roasted-168357`, FDC esplicito). **17/17 nutrienti** (vitamina K riportata solo come isoforma menachinone-4 1,40 µg; fillochinone 0 µg).
+- **Nutrienti** (per 100g): energia 191 kcal; proteine 24,4 g; grassi 9,35 g; carboidrati 0,64 g; fibra 0 g; calcio 7,00 mg; ferro 1,42 mg; magnesio 22,0 mg; zinco 2,59 mg; rame 0,16 mg; selenio 23,4 µg; vitamina C 0 mg; folato totale 1,00 µg (acido folico 0 µg); vitamina B12 0,58 µg; beta-carotene 0 µg; altri carotenoidi 0 µg; vitamina K 1,40 µg (menachinone-4).
+- **Rappresentante di gruppo**: variante "separable lean only" dello stesso taglio/stato in coda come ⚠.
+- **Analogia**: `food_lonza_di_maiale_cotta` (carne suina cotta già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `prosciutto_stinco_arrosto`.
+- **Attributi**: `--is-heme-iron` (muscolo di maiale), resto omesso.
+
+```
+npm run add-food -- --fdc-id=168357 --food-id=food_prosciutto_stinco_arrosto \
+  --name-it="Prosciutto, stinco con osso, magro e grasso, scaldato, arrosto" \
+  --matrix-id=prosciutto_stinco_arrosto --matrix-description-it="Prosciutto, stinco, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=168357 --food-id=food_prosciutto_stinco_arrosto \
+  --name-it="Prosciutto, stinco con osso, magro e grasso, scaldato, arrosto" \
+  --matrix-id=prosciutto_stinco_arrosto --matrix-description-it="Prosciutto, stinco, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Carota, disidratata — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_carota_disidratata` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 170500 (SR Legacy, ndb_number 11683 confermato via incrocio col checklist). **12/17 nutrienti** (mancano acido folico, beta-carotene, altri carotenoidi — assenti nel record stesso, non un errore di ricerca: il processo di disidratazione del SR Legacy per questa voce non riporta i carotenoidi).
+- **Nutrienti** (per 100g, valori convertiti linearmente da una porzione dichiarata): energia 341 kcal; proteine 8,1 g; grassi 1,49 g; carboidrati 79,6 g; fibra ~23 g; calcio ~216 mg; ferro ~3,9 mg; magnesio ~115 mg; zinco ~1,6 mg; rame ~0,4 mg; selenio ~8,1 µg; vitamina C ~14,9 mg; folato totale ~54 µg DFE; vitamina B12 0 µg; vitamina K ~108 µg.
+- **Analogia**: `food_succo_di_carota_raw` (prodotto di carota già nel DB, stessa famiglia botanica Daucus carota).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `carota_disidratata`.
+- **Attributi**: tutti omessi (mancano i carotenoidi nel record, quindi nessun `carotenoid-matrix-state` da impostare).
+
+```
+npm run add-food -- --fdc-id=170500 --food-id=food_carota_disidratata \
+  --name-it="Carota, disidratata" \
+  --matrix-id=carota_disidratata --matrix-description-it="Carota disidratata" \
+  --baseline-cooking-state=dehydrated --analogy-food-id=food_succo_di_carota_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170500 --food-id=food_carota_disidratata \
+  --name-it="Carota, disidratata" \
+  --matrix-id=carota_disidratata --matrix-description-it="Carota disidratata" \
+  --baseline-cooking-state=dehydrated --analogy-food-id=food_succo_di_carota_raw --diet-category=plant_non_fruit --apply
+```
+
+### Balena beluga, carne, cruda (alimento tradizionale nativo dell'Alaska) — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_balena_beluga_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169797 (SR Legacy, ndb_number 35011, confermato su due fonti indipendenti — `tools.myfooddata.com` e `recipal.com` — con valori di ferro identici, 25,9 mg/100g, coerente con carne di mammifero marino ricca di mioglobina). **14/17 nutrienti** (mancano acido folico, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 111 kcal; proteine 26,5 g; grassi 0,5 g; carboidrati 0 g; fibra 0 g; calcio 7-10 mg; ferro 25,9 mg; magnesio 20-22 mg; zinco 2,8 mg; rame 0,1 mg; selenio 36,5-37 µg; vitamina C 0 mg; folato totale 4-5 µg DFE; vitamina B12 2,6 µg; vitamina K 0 µg.
+- **Analogia**: `food_bistecca_di_manzo_raw` (unica analogia di carne rossa cruda già nel DB — nessun mammifero marino presente, nessun attributo categorico specifico preso in prestito oltre a `is-heme-iron`).
+- **Categoria dieta**: `meat_fish` (carne di mammifero, non vegetariana).
+- **Matrice**: nuova `balena_beluga_raw`.
+- **Attributi**: `--is-heme-iron` (muscolo, ferro molto alto), resto omesso.
+
+```
+npm run add-food -- --fdc-id=169797 --food-id=food_balena_beluga_raw \
+  --name-it="Balena beluga, carne, cruda (alimento tradizionale nativo dell'Alaska)" \
+  --matrix-id=balena_beluga_raw --matrix-description-it="Carne di balena beluga, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=169797 --food-id=food_balena_beluga_raw \
+  --name-it="Balena beluga, carne, cruda (alimento tradizionale nativo dell'Alaska)" \
+  --matrix-id=balena_beluga_raw --matrix-description-it="Carne di balena beluga, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Panna acida, senza grassi (marca KRAFT BREAKSTONE'S FREE) — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_panna_acida_senza_grassi` (nuovo, verificato con `grep`, zero occorrenze — distinto da `food_panna_acida_raw` già nel DB, versione normale). FDC ID 172211 (SR Legacy, `getfoodfacts.com/food/kraft-breakstones-free-fat-free-sour-cream-172211`, FDC esplicito). **8/17 nutrienti** (mancano magnesio, zinco, rame, selenio, folato totale, acido folico, vitamina B12, beta-carotene, altri carotenoidi, vitamina K — assenti nel record stesso, prodotto a marchio con pannello nutrienti ridotto rispetto alle voci generiche SR Legacy).
+- **Nutrienti** (per 100g): energia 91,0 kcal; proteine 4,70 g; grassi 1,30 g; carboidrati 15,1 g; fibra 0 g; calcio 141 mg; ferro 0,050 mg; vitamina C 1,20 mg.
+- **Rappresentante di gruppo**: variante "Reduced Fat" dello stesso marchio in coda come ⚠.
+- **Analogia**: `food_panna_acida_raw` (panna acida normale già nel DB).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `panna_acida_senza_grassi`.
+- **Attributi**: tutti omessi.
+
+```
+npm run add-food -- --fdc-id=172211 --food-id=food_panna_acida_senza_grassi \
+  --name-it="Panna acida, senza grassi" \
+  --matrix-id=panna_acida_senza_grassi --matrix-description-it="Panna acida senza grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_panna_acida_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172211 --food-id=food_panna_acida_senza_grassi \
+  --name-it="Panna acida, senza grassi" \
+  --matrix-id=panna_acida_senza_grassi --matrix-description-it="Panna acida senza grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_panna_acida_raw --diet-category=egg_dairy --apply
+```
+
+### Prosciutto, stinco con osso, magro e grasso, non scaldato — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_stinco_crudo` (nuovo, verificato con `grep`, zero occorrenze — controparte non scaldata di `food_prosciutto_stinco_arrosto`, stesso lotto). FDC ID 168358 (SR Legacy, `getfoodfacts.com/food/pork-cured-ham-shank-bone-in-separable-lean-and-fat-unheated-168358`, FDC esplicito). **17/17 nutrienti** (vitamina K: 1,20 µg, tutta da menachinone-4; fillochinone 0 µg).
+- **Nutrienti** (per 100g): energia 177 kcal; proteine 21,6 g; grassi 9,85 g; carboidrati 0,41 g; fibra 0 g; calcio 6,00 mg; ferro 0,92 mg; magnesio 20,0 mg; zinco 2,18 mg; rame 0,35 mg; selenio 20,5 µg; vitamina C 0 mg; folato totale 0 µg (acido folico 0 µg); vitamina B12 0,54 µg; beta-carotene 0 µg; altri carotenoidi 0 µg; vitamina K 1,20 µg.
+- **Rappresentante di gruppo**: variante "separable lean only" dello stesso taglio/stato in coda come ⚠.
+- **Analogia**: `food_lonza_di_maiale_cotta` (carne suina già nel DB — unica disponibile, pur con stato di cottura diverso).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `prosciutto_stinco_crudo`.
+- **Attributi**: `--is-heme-iron` (muscolo di maiale), resto omesso.
+
+```
+npm run add-food -- --fdc-id=168358 --food-id=food_prosciutto_stinco_crudo \
+  --name-it="Prosciutto, stinco con osso, magro e grasso, non scaldato" \
+  --matrix-id=prosciutto_stinco_crudo --matrix-description-it="Prosciutto, stinco, non scaldato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=168358 --food-id=food_prosciutto_stinco_crudo \
+  --name-it="Prosciutto, stinco con osso, magro e grasso, non scaldato" \
+  --matrix-id=prosciutto_stinco_crudo --matrix-description-it="Prosciutto, stinco, non scaldato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Pollo, carne e pelle, cotto, stufato — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_pelle_stufato` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171051 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-meat-and-skin-cooked-stewed-171051`, FDC esplicito). **17/17 nutrienti** (carotenoidi e vitamina K riportati per isoforma, tutti a zero tranne fillochinone 2,10 µg).
+- **Nutrienti** (per 100g): energia 219 kcal; proteine 24,7 g; grassi 12,6 g; carboidrati 0 g; fibra 0 g; calcio 13,0 mg; ferro 1,16 mg; magnesio 19,0 mg; zinco 1,76 mg; rame 0,057 mg; selenio 18,0 µg; vitamina C 0 mg; folato totale 5,00 µg (acido folico 0 µg); vitamina B12 0,20 µg; beta-carotene 0 µg; altri carotenoidi 0 µg; vitamina K 2,10 µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (pollame cotto già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_pelle_stufato`.
+- **Attributi**: `--is-heme-iron` (carne di pollame), resto omesso.
+
+```
+npm run add-food -- --fdc-id=171051 --food-id=food_pollo_pelle_stufato \
+  --name-it="Pollo, carne e pelle, cotto, stufato" \
+  --matrix-id=pollo_pelle_stufato --matrix-description-it="Pollo con pelle, stufato" \
+  --baseline-cooking-state=stewed --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=171051 --food-id=food_pollo_pelle_stufato \
+  --name-it="Pollo, carne e pelle, cotto, stufato" \
+  --matrix-id=pollo_pelle_stufato --matrix-description-it="Pollo con pelle, stufato" \
+  --baseline-cooking-state=stewed --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Carote, in scatola, senza sale aggiunto, sgocciolate — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_carote_in_scatola_senza_sale` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168518 (SR Legacy, `getfoodfacts.com/food/carrots-canned-no-salt-added-drained-solids-168518`, FDC esplicito). **17/17 nutrienti** — ottimo profilo carotenoidi: beta-carotene 5.331 µg, alfa-carotene 2.743 µg.
+- **Nutrienti** (per 100g): energia 25,0 kcal; proteine 0,64 g; grassi 0,19 g; carboidrati 5,54 g; fibra 1,50 g; calcio 25,0 mg; ferro 0,64 mg; magnesio 8,00 mg; zinco 0,26 mg; rame 0,10 mg; selenio 0,40 µg; vitamina C 2,70 mg; folato totale 9,00 µg (acido folico 0 µg); vitamina B12 0 µg; beta-carotene 5.331 µg; altri carotenoidi (alfa-carotene 2.743 µg); vitamina K 9,80 µg.
+- **Rappresentante di gruppo**: varianti "solids and liquids" e "regular pack" (con sale) dello stesso alimento in coda come ⚠.
+- **Analogia**: `food_succo_di_carota_raw` (prodotto di carota già nel DB, stessa famiglia botanica).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `carote_in_scatola_senza_sale`.
+- **Attributi**: `--carotenoid-matrix-state=cooked_or_disrupted` (inscatolamento con calore, matrice vegetale disgregata), resto omesso.
+
+```
+npm run add-food -- --fdc-id=168518 --food-id=food_carote_in_scatola_senza_sale \
+  --name-it="Carote, in scatola, senza sale aggiunto, sgocciolate" \
+  --matrix-id=carote_in_scatola_senza_sale --matrix-description-it="Carote in scatola, sgocciolate" \
+  --baseline-cooking-state=canned --analogy-food-id=food_succo_di_carota_raw --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted
+```
+```
+npm run add-food -- --fdc-id=168518 --food-id=food_carote_in_scatola_senza_sale \
+  --name-it="Carote, in scatola, senza sale aggiunto, sgocciolate" \
+  --matrix-id=carote_in_scatola_senza_sale --matrix-description-it="Carote in scatola, sgocciolate" \
+  --baseline-cooking-state=canned --analogy-food-id=food_succo_di_carota_raw --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted --apply
+```
+
+### Farina di frumento bianca, per dolci, arricchita — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_farina_per_dolci_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169723 (SR Legacy, `getfoodfacts.com/food/wheat-flour-white-cake-enriched-169723`, FDC esplicito). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 362 kcal; proteine 8,20 g; grassi 0,86 g; carboidrati 78,0 g; fibra 1,70 g; calcio 14,0 mg; ferro 7,32 mg; magnesio 16,0 mg; zinco 0,62 mg; rame 0,14 mg; selenio 4,90 µg; vitamina C 0 mg; folato totale 186 µg (acido folico 138 µg); vitamina B12 0 µg; beta-carotene 0 µg; altri carotenoidi (luteina+zeaxantina 3,00 µg, resto 0); vitamina K 0,30 µg.
+- **Analogia**: `food_farina_frumento_00_raw` (farina di frumento già nel DB).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `farina_per_dolci`.
+- **Attributi**: tutti omessi.
+
+```
+npm run add-food -- --fdc-id=169723 --food-id=food_farina_per_dolci_raw \
+  --name-it="Farina di frumento bianca, per dolci, arricchita" \
+  --matrix-id=farina_per_dolci --matrix-description-it="Farina di frumento per dolci" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169723 --food-id=food_farina_per_dolci_raw \
+  --name-it="Farina di frumento bianca, per dolci, arricchita" \
+  --matrix-id=farina_per_dolci --matrix-description-it="Farina di frumento per dolci" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit --apply
+```
+
+### Macedonia tropicale (ananas, papaia, banana, guava), in scatola, sciroppo denso — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_macedonia_tropicale_sciroppo_denso` (nuovo, verificato con `grep`, zero occorrenze — miscela di frutti diversa dalla macedonia pesca/pera/albicocca/ananas/ciliegia già nel DB). FDC ID 167764 (SR Legacy, `getfoodfacts.com/food/fruit-salad-pineapple-and-papaya-and-banana-and-guava-tropical-canned-heavy-syru-167764`, FDC esplicito). **14/17 nutrienti** (mancano beta-carotene, altri carotenoidi, vitamina K).
+- **Nutrienti** (per 100g): energia 86,0 kcal; proteine 0,41 g; grassi 0,10 g; carboidrati 22,4 g; fibra 1,30 g; calcio 13,0 mg; ferro 0,52 mg; magnesio 13,0 mg; zinco 0,11 mg; rame 0,080 mg; selenio 0,50 µg; vitamina C 17,5 mg; folato totale 9,00 µg (acido folico 0 µg); vitamina B12 0 µg.
+- **Analogia**: `food_insalata_frutta_sciroppo_denso` (macedonia in scatola già nel DB, stessa categoria — frutta trasformata in sciroppo, miscela diversa, nessuna famiglia botanica unica assegnabile).
+- **Categoria dieta**: `plant_non_fruit` (frutta trasformata/in scatola, non frutta fresca — stessa convenzione usata per la macedonia già nel DB).
+- **Matrice**: nuova `macedonia_tropicale_sciroppo_denso`.
+- **Attributi**: tutti omessi.
+
+```
+npm run add-food -- --fdc-id=167764 --food-id=food_macedonia_tropicale_sciroppo_denso \
+  --name-it="Macedonia tropicale (ananas, papaia, banana, guava), in scatola, sciroppo denso" \
+  --matrix-id=macedonia_tropicale_sciroppo_denso --matrix-description-it="Macedonia tropicale in scatola, sciroppo denso" \
+  --baseline-cooking-state=canned --analogy-food-id=food_insalata_frutta_sciroppo_denso --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167764 --food-id=food_macedonia_tropicale_sciroppo_denso \
+  --name-it="Macedonia tropicale (ananas, papaia, banana, guava), in scatola, sciroppo denso" \
+  --matrix-id=macedonia_tropicale_sciroppo_denso --matrix-description-it="Macedonia tropicale in scatola, sciroppo denso" \
+  --baseline-cooking-state=canned --analogy-food-id=food_insalata_frutta_sciroppo_denso --diet-category=plant_non_fruit --apply
+```
+
+### Olio di avena — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_olio_di_avena_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173576 (SR Legacy, `getfoodfacts.com/food/oil-oat-173576`, FDC esplicito). **17/17 nutrienti** (quasi tutti a zero, come atteso per un olio puro: energia e grassi gli unici valori sostanziali oltre alla vitamina K).
+- **Nutrienti** (per 100g): energia 884 kcal; proteine 0 g; grassi 100 g; carboidrati 0 g; fibra 0 g; calcio/ferro/magnesio/zinco/rame/selenio/vitamina C/folato/acido folico/vitamina B12/beta-carotene/altri carotenoidi tutti 0; vitamina K 24,7 µg (fillochinone).
+- **Analogia**: `food_olio_di_girasole_raw` (olio vegetale già nel DB — profilo lipidico diverso, nessun attributo categorico preso in prestito).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `olio_di_avena`.
+- **Attributi**: tutti omessi.
+
+```
+npm run add-food -- --fdc-id=173576 --food-id=food_olio_di_avena_raw \
+  --name-it="Olio di avena" \
+  --matrix-id=olio_di_avena --matrix-description-it="Olio di avena" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_girasole_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173576 --food-id=food_olio_di_avena_raw \
+  --name-it="Olio di avena" \
+  --matrix-id=olio_di_avena --matrix-description-it="Olio di avena" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_girasole_raw --diet-category=plant_non_fruit --apply
+```
+
+### Pollo, solo carne, senza pelle, fritto — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_senza_pelle_fritto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171053 (SR Legacy, confermato via URL `tools.myfooddata.com/nutrition-facts/171053/`). **17/17 nutrienti** (tutti riportati, alcuni a zero).
+- **Nutrienti** (per 100g): energia 219 kcal; proteine 30,6 g; grassi 9,1 g; carboidrati 1,7 g; fibra 0,1 g; calcio 17,0 mg; ferro 1,4 mg; magnesio 27,0 mg; zinco 2,2 mg; rame 0,08 mg; selenio 24,5 µg; vitamina C 0 mg; folato totale 7,0 µg (acido folico 0 µg); vitamina B12 0,34 µg; beta-carotene 0 µg; altri carotenoidi 0 µg; vitamina K 2,8 µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (pollame cotto già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_senza_pelle_fritto`.
+- **Attributi**: `--is-heme-iron` (carne di pollame), resto omesso.
+
+```
+npm run add-food -- --fdc-id=171053 --food-id=food_pollo_senza_pelle_fritto \
+  --name-it="Pollo, solo carne, senza pelle, fritto" \
+  --matrix-id=pollo_senza_pelle_fritto --matrix-description-it="Pollo senza pelle, fritto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=171053 --food-id=food_pollo_senza_pelle_fritto \
+  --name-it="Pollo, solo carne, senza pelle, fritto" \
+  --matrix-id=pollo_senza_pelle_fritto --matrix-description-it="Pollo senza pelle, fritto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Agnello, Nuova Zelanda, composito di tagli al dettaglio rifilati, solo grasso separabile, cotto — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_grasso_agnello_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172512 (SR Legacy, confermato via URL `tools.myfooddata.com/nutrition-facts/172512/`). **14/17 nutrienti** (mancano beta-carotene, altri carotenoidi, vitamina K).
+- **Nutrienti** (per 100g): energia 586 kcal; proteine 9,8 g; grassi 60,4 g; carboidrati 0 g; fibra 0 g; calcio 27 mg; ferro 1,4 mg; magnesio 11,1 mg; zinco 1,2 mg; rame 0,06 mg; selenio 1,8 µg; vitamina C 0 mg; folato totale 3,1 µg (acido folico 0 µg); vitamina B12 2,5 µg.
+- **Analogia**: `food_strutto` (grasso animale fuso/cotto già nel DB — stesso ragionamento già usato per il grasso di prosciutto).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `grasso_agnello_cotto`.
+- **Attributi**: `is_heme_iron` omesso (tessuto adiposo, non muscolo), resto omesso.
+
+```
+npm run add-food -- --fdc-id=172512 --food-id=food_grasso_agnello_cotto \
+  --name-it="Agnello, Nuova Zelanda, composito di tagli al dettaglio rifilati, solo grasso separabile, cotto" \
+  --matrix-id=grasso_agnello_cotto --matrix-description-it="Grasso di agnello, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_strutto --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172512 --food-id=food_grasso_agnello_cotto \
+  --name-it="Agnello, Nuova Zelanda, composito di tagli al dettaglio rifilati, solo grasso separabile, cotto" \
+  --matrix-id=grasso_agnello_cotto --matrix-description-it="Grasso di agnello, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_strutto --diet-category=meat_fish --apply
+```
+
 ### Grasso di prosciutto, disossato, scaldato — preparato 2026-12-05 dal task (257° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_grasso_prosciutto_cotto` (nuovo, verificato con `grep`, zero occorrenze — solo il grasso separabile del prosciutto, non la fetta magra+grasso già coperta altrove). FDC ID 169155 (SR Legacy, `getfoodfacts.com/food/pork-cured-ham-separable-fat-boneless-heated-169155`, FDC esplicito, release USDA 2026-04-30). **16/17 nutrienti** (manca solo vitamina K).
