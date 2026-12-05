@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Condimento tipo maionese (imitazione), olio di soia, senza colesterolo — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_maionese_imitazione_soia_senza_colesterolo` (nuovo, verificato zero occorrenze). FDC ID 171408 (SR Legacy, "Salad dressing, mayonnaise, imitation, soybean without cholesterol" — pagina `getfoodfacts.com/food/salad-dressing-mayonnaise-imitation-soybean-without-cholesterol-171408` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 482kcal, proteine 0,10g, grassi 47,7g, carboidrati 15,8g, fibra 0g, calcio 0mg, ferro 0,010mg, magnesio 0mg, zinco 0,11mg, rame 0,0010mg, selenio 1,60µg, vitamina C 0mg, folato totale 0µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 0µg, vitamina K 42,2µg.
+- **Analogia**: `food_vinaigrette_olio_aceto` (gia' eseguito, condimento a base di olio vegetale).
+- **Categoria dieta**: `plant_non_fruit` (proteine/calcio/B12 praticamente nulli, nessun ingrediente animale — base interamente di olio di soia, confermato "senza colesterolo").
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171408 --food-id=food_maionese_imitazione_soia_senza_colesterolo \
+  --name-it="Condimento tipo maionese (imitazione), olio di soia, senza colesterolo" \
+  --matrix-id=maionese_imitazione_soia_senza_colesterolo --matrix-description-it="Maionese imitazione, olio di soia, senza colesterolo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vinaigrette_olio_aceto \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171408 --food-id=food_maionese_imitazione_soia_senza_colesterolo \
+  --name-it="Condimento tipo maionese (imitazione), olio di soia, senza colesterolo" \
+  --matrix-id=maionese_imitazione_soia_senza_colesterolo --matrix-description-it="Maionese imitazione, olio di soia, senza colesterolo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vinaigrette_olio_aceto \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Latte fluido, 1% grassi, con solidi di latte scremato aggiunti, con vitamina A e D aggiunte — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_latte_1_solidi_non_grassi_vitad_raw` (nuovo, verificato zero occorrenze). FDC ID 170873 (SR Legacy, "Milk, lowfat, fluid, 1% milkfat, with added nonfat milk solids, vitamin A and vitamin D" — pagina `getfoodfacts.com/food/milk-lowfat-fluid-1-milkfat-with-added-nonfat-milk-solids-vitamin-a-and-vitamin--170873` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano beta-carotene e vitamina K).
