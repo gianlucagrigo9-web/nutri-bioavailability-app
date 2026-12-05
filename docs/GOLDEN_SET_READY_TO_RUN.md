@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Agnello, Nuova Zelanda, importato, spalla arrotolata disossata (netted shoulder), magra e grassa, cotta (arrosto lento) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_spalla_arrotolata_magra_grassa_cotta` (nuovo, verificato zero occorrenze). FDC ID 172638 (SR Legacy, "Lamb, New Zealand, imported, netted shoulder, rolled, boneless, separable lean and fat, cooked, slow roasted" — pagina `getfoodfacts.com/food/lamb-new-zealand-imported-netted-shoulder-rolled-boneless-separable-lean-and-fat-172638` dedicata, FDC ID citato esplicitamente). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 287kcal, proteine 21,4g, grassi 22,3g, carboidrati 0,050g, fibra 0g, calcio 7,00mg, ferro 1,33mg, magnesio 21,0mg, zinco 4,28mg, rame 0,10mg, selenio 4,20µg, vitamina C 0mg, vitamina B12 1,94µg, beta-carotene 0µg.
+- **Analogia**: `food_agnello_spalla_cotta` (verificato in `lotti_alimenti/lotto_25_applica.txt`, stesso taglio spalla di agnello, cotto).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172638 --food-id=food_agnello_nz_spalla_arrotolata_magra_grassa_cotta \
+  --name-it="Agnello, Nuova Zelanda, importato, spalla arrotolata disossata, magra e grassa, cotta (arrosto lento)" \
+  --matrix-id=agnello_nz_spalla_arrotolata_magra_grassa --matrix-description-it="Agnello NZ, spalla arrotolata, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_spalla_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172638 --food-id=food_agnello_nz_spalla_arrotolata_magra_grassa_cotta \
+  --name-it="Agnello, Nuova Zelanda, importato, spalla arrotolata disossata, magra e grassa, cotta (arrosto lento)" \
+  --matrix-id=agnello_nz_spalla_arrotolata_magra_grassa --matrix-description-it="Agnello NZ, spalla arrotolata, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_spalla_cotta \
+  --diet-category=meat_fish --apply
+```
+
 ### Agnello, Nuova Zelanda, importato, collo (neck chops), magro e grasso, crudo — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_agnello_nz_collo_chops_magro_grasso_raw` (nuovo, verificato zero occorrenze; rappresentante del cluster "neck chops" — variante trim lean-only/cottura diversa scartata in coda). FDC ID 172637 (SR Legacy, "Lamb, New Zealand, imported, neck chops, separable lean and fat, raw" — `tools.myfooddata.com/print/172637/100g`, FDC confermato da URL e link sorgente USDA). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K, non riportati dalla fonte).
