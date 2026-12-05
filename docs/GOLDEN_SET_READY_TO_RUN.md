@@ -16,6 +16,116 @@
 
 ## Pronti
 
+### Fagioli mung, secchi, cotti (bolliti, senza sale) — preparato 2026-12-05 dal task (259° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_mung_bolliti_senza_sale` (nuovo — distinto da `food_fagioli_mung_bolliti`, FDC 175255 "con sale", già preparato nel 176° lotto: questo è il controparte senza sale, FDC diverso). FDC ID 174257 (SR Legacy, ndb_number 16081 coerente con `docs/USDA_CHECKLIST.csv`; triagemethod.com, fonte dati etichettata esclusivamente "SR (USDA Standard Reference Legacy)" per ogni nutriente, nessun FDC ID esplicito in pagina ma fonte unica non mista). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 105 kcal; proteine 7,0 g; grassi 0,38 g; carboidrati 19,1 g; fibra 7,6 g; calcio 27,0 mg; ferro 1,4 mg; magnesio 48,0 mg; zinco 0,84 mg; rame 0,16 mg; selenio 2,5 µg; vitamina C 1,0 mg; folato totale 159 µg; acido folico 0 µg; vitamina B12 0 µg; vitamina K1 2,7 µg; beta-carotene 14,0 µg (altri carotenoidi 0 µg).
+- **Analogia**: `food_fagioli_azuki_bolliti` (legume secco cotto dello stesso genere *Vigna*, già eseguito).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Matrice**: nuova `fagioli_mung_bolliti_senza_sale`.
+- **Attributi**: botanical_family=Fabaceae; resto omesso (nessuna analogia più stretta per calcio/carotenoidi/zinco-bioaccessibilità).
+
+```
+npm run add-food -- --fdc-id=174257 --food-id=food_fagioli_mung_bolliti_senza_sale \
+  --name-it="Fagioli mung, secchi, cotti (bolliti, senza sale)" \
+  --matrix-id=fagioli_mung_bolliti_senza_sale --matrix-description-it="Fagioli mung, secchi, cotti senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_azuki_bolliti --diet-category=plant_non_fruit --botanical-family=Fabaceae
+```
+```
+npm run add-food -- --fdc-id=174257 --food-id=food_fagioli_mung_bolliti_senza_sale \
+  --name-it="Fagioli mung, secchi, cotti (bolliti, senza sale)" \
+  --matrix-id=fagioli_mung_bolliti_senza_sale --matrix-description-it="Fagioli mung, secchi, cotti senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_azuki_bolliti --diet-category=plant_non_fruit --botanical-family=Fabaceae --apply
+```
+
+### Farina di frumento tenero, integrale, cruda — preparato 2026-12-05 dal task (259° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_farina_frumento_tenero_integrale_raw` (nuovo, verificato con `grep`, zero occorrenze — distinta da `food_farina_di_frumento_integrale_raw` già eseguita, generica/non specificata per varietà di grano). FDC ID 168944 (SR Legacy, ndb_number 20649 coerente con checklist; nutritionvalue.org, fonte dichiarata "USDA National Nutrient Database for Standard Reference", nessun FDC/dataType esplicito ma fonte singola coerente). **~16/17 nutrienti** (manca solo vitamina B12, coerente con un prodotto vegetale).
+- **Nutrienti** (per 100g): energia 332 kcal; proteine 9,61 g; grassi 1,95 g; carboidrati 74,48 g; fibra 13,1 g; calcio 33 mg; ferro 3,71 mg; magnesio 117 mg; zinco 2,96 mg; rame 0,475 mg; selenio 12,7 µg; vitamina C 0 mg; folato totale 28,0 µg; acido folico 0 µg; vitamina K 1,9 µg; beta-carotene 5,0 µg (alfa-carotene e licopene 0 µg, luteina+zeaxantina 220 µg).
+- **Analogia**: `food_farina_di_frumento_integrale_raw` (farina di frumento integrale già eseguita, stessa specie *Triticum*, varietà diversa).
+- **Categoria dieta**: `plant_non_fruit` (cereale).
+- **Matrice**: nuova `farina_frumento_tenero_integrale`.
+- **Attributi**: botanical_family=Poaceae; resto omesso.
+
+```
+npm run add-food -- --fdc-id=168944 --food-id=food_farina_frumento_tenero_integrale_raw \
+  --name-it="Farina di frumento tenero, integrale, cruda" \
+  --matrix-id=farina_frumento_tenero_integrale --matrix-description-it="Farina di frumento tenero integrale, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_frumento_integrale_raw --diet-category=plant_non_fruit --botanical-family=Poaceae
+```
+```
+npm run add-food -- --fdc-id=168944 --food-id=food_farina_frumento_tenero_integrale_raw \
+  --name-it="Farina di frumento tenero, integrale, cruda" \
+  --matrix-id=farina_frumento_tenero_integrale --matrix-description-it="Farina di frumento tenero integrale, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_frumento_integrale_raw --diet-category=plant_non_fruit --botanical-family=Poaceae --apply
+```
+
+### Olio di semi di papavero — preparato 2026-12-05 dal task (259° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_olio_di_semi_di_papavero_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171423 (SR Legacy, ndb_number 4514 coerente con checklist; triagemethod.com, fonte unica "SR (USDA Standard Reference Legacy)"). **15/17 nutrienti** (manca rame e vitamina K, non riportati in pagina; tutti gli altri valori sono zero espliciti, coerenti con un grasso puro raffinato — non dato mancante).
+- **Nutrienti** (per 100g): energia 884 kcal; proteine 0 g; grassi 100 g; carboidrati 0 g; fibra 0 g; calcio 0 mg; ferro 0 mg; magnesio 0 mg; zinco 0 mg; selenio 0 µg; vitamina C 0 mg; folato totale 0 µg; acido folico 0 µg; vitamina B12 0 µg; beta-carotene e altri carotenoidi 0 µg.
+- **Analogia**: `food_olio_di_semi_di_lino_raw` (olio di semi vegetale già eseguito, stessa categoria "olio di semi puro").
+- **Categoria dieta**: `plant_non_fruit` (olio vegetale).
+- **Matrice**: nuova `olio_semi_papavero`.
+- **Attributi**: tutti omessi (grasso puro, nessun attributo di matrice pertinente).
+
+```
+npm run add-food -- --fdc-id=171423 --food-id=food_olio_di_semi_di_papavero_raw \
+  --name-it="Olio di semi di papavero" \
+  --matrix-id=olio_semi_papavero --matrix-description-it="Olio di semi di papavero, raffinato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_semi_di_lino_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171423 --food-id=food_olio_di_semi_di_papavero_raw \
+  --name-it="Olio di semi di papavero" \
+  --matrix-id=olio_semi_papavero --matrix-description-it="Olio di semi di papavero, raffinato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_semi_di_lino_raw --diet-category=plant_non_fruit --apply
+```
+
+### Succo d'uva, non zuccherato, senza acido ascorbico aggiunto — preparato 2026-12-05 dal task (259° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_succo_di_uva_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173042 (SR Legacy, ndb_number 9135 coerente con checklist; triagemethod.com, fonte unica "SR (USDA Standard Reference Legacy)"). **17/17 nutrienti**. **Rappresentante di gruppo**: variante fortificata con acido ascorbico e calcio aggiunti (FDC 168207) accodata come ⚠, non rappresenta il succo d'uva base.
+- **Nutrienti** (per 100g): energia 60,0 kcal; proteine 0,37 g; grassi 0,13 g; carboidrati 14,8 g; fibra 0,20 g; calcio 11,0 mg; ferro 0,25 mg; magnesio 10,0 mg; zinco 0,07 mg; rame 0,02 mg; selenio 0 µg; vitamina C 0,10 mg; folato totale 0 µg; acido folico 0 µg; vitamina B12 0 µg; vitamina K1 0,40 µg; beta-carotene 5,0 µg (alfa-carotene, beta-criptoxantina, licopene 0 µg; luteina+zeaxantina 57,0 µg).
+- **Analogia**: `food_succo_di_mela_raw` (succo di frutta già eseguito, stessa categoria di prodotto).
+- **Categoria dieta**: `plant_non_fruit` (succo, non frutta fresca per la definizione ristretta PRD §4.9).
+- **Matrice**: nuova `succo_di_uva`.
+- **Attributi**: botanical_family=Vitaceae; resto omesso.
+
+```
+npm run add-food -- --fdc-id=173042 --food-id=food_succo_di_uva_raw \
+  --name-it="Succo d'uva, non zuccherato, senza acido ascorbico aggiunto" \
+  --matrix-id=succo_di_uva --matrix-description-it="Succo d'uva, in bottiglia/scatola, non zuccherato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --botanical-family=Vitaceae
+```
+```
+npm run add-food -- --fdc-id=173042 --food-id=food_succo_di_uva_raw \
+  --name-it="Succo d'uva, non zuccherato, senza acido ascorbico aggiunto" \
+  --matrix-id=succo_di_uva --matrix-description-it="Succo d'uva, in bottiglia/scatola, non zuccherato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --botanical-family=Vitaceae --apply
+```
+
+### Grano KAMUT khorasan, cotto — preparato 2026-12-05 dal task (259° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_kamut_khorasan_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169744 (SR Legacy, ndb_number 20139 coerente con checklist; triagemethod.com, fonte unica "SR (USDA Standard Reference Legacy)"). **13/17 nutrienti** (mancano vitamina C, vitamina K, beta-carotene e altri carotenoidi — pagina dichiara "54 nutrienti su 150 tracciati", coerente con dato non disponibile, non assunto zero).
+- **Nutrienti** (per 100g): energia 132 kcal; proteine 5,7 g; grassi 0,83 g; carboidrati 27,6 g; fibra 4,3 g; calcio 9,0 mg; ferro 1,8 mg; magnesio 48,0 mg; zinco 1,8 mg; rame 0,21 mg; selenio 31,9 µg; folato totale 11,0 µg; acido folico 0 µg; vitamina B12 0 µg.
+- **Analogia**: `food_farina_frumento_00_raw` (stesso genere *Triticum*, già eseguita).
+- **Categoria dieta**: `plant_non_fruit` (cereale).
+- **Matrice**: nuova `kamut_khorasan_cotto`.
+- **Attributi**: botanical_family=Poaceae; resto omesso.
+
+```
+npm run add-food -- --fdc-id=169744 --food-id=food_kamut_khorasan_cotto \
+  --name-it="Grano KAMUT khorasan, cotto" \
+  --matrix-id=kamut_khorasan_cotto --matrix-description-it="Grano KAMUT (khorasan), bollito" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit --botanical-family=Poaceae
+```
+```
+npm run add-food -- --fdc-id=169744 --food-id=food_kamut_khorasan_cotto \
+  --name-it="Grano KAMUT khorasan, cotto" \
+  --matrix-id=kamut_khorasan_cotto --matrix-description-it="Grano KAMUT (khorasan), bollito" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit --botanical-family=Poaceae --apply
+```
+
 ### Manzo, punta di fianco (tri-tip), solo magro, tutte le qualità, crudo — preparato 2026-12-05 dal task (259° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_tritip_magro_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174770 (SR Legacy, ndb_number 23646 confermato via incrocio con `docs/USDA_CHECKLIST.csv` — recipal.com non mostrava l'FDC ID ma lo stesso NDB ID in etichetta "NBD ID: 23646"). **15/17 nutrienti** (mancano acido folico separato, beta-carotene/altri carotenoidi — coerente con un taglio di carne magro, niente folati aggiunti né pigmenti vegetali).
