@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Latte fluido 2% grassi, con solidi di latte aggiunti, senza vitamine aggiunte — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_latte_2_percento_solidi_senza_vitamine_raw` (nuovo, verificato zero occorrenze; distinto dalla versione con vitamine A e D aggiunte sopra). FDC ID 172193 (SR Legacy, "Milk, reduced fat, fluid, 2% milkfat, with added nonfat milk solids, without added vitamin A" — pagina `getfoodfacts.com/food/milk-reduced-fat-fluid-2-milkfat-with-added-nonfat-milk-solids-without-added-vit-172193` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano beta-carotene e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 56,0kcal, proteine 3,95g, grassi 1,98g, carboidrati 5,49g, fibra 0g, calcio 143mg, ferro 0,060mg, magnesio 15,0mg, zinco 0,41mg, rame 0,011mg, selenio 2,60µg, vitamina C 1,10mg, folato totale 5,00µg, acido folico 0µg, vitamina B12 0,39µg.
+- **Analogia**: `food_latte_scremato_raw` (verificato in `lotti_alimenti/lotto_06_applica.txt`, stessa base di latte, qui 2% grassi con solidi, senza vitamine aggiunte).
+- **Categoria dieta**: `egg_dairy` (latte).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172193 --food-id=food_latte_2_percento_solidi_senza_vitamine_raw \
+  --name-it="Latte fluido 2% grassi, con solidi di latte aggiunti, senza vitamine aggiunte" \
+  --matrix-id=latte_2_percento_solidi_senza_vitamine --matrix-description-it="Latte 2% grassi, con solidi di latte, senza vitamine aggiunte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172193 --food-id=food_latte_2_percento_solidi_senza_vitamine_raw \
+  --name-it="Latte fluido 2% grassi, con solidi di latte aggiunti, senza vitamine aggiunte" \
+  --matrix-id=latte_2_percento_solidi_senza_vitamine --matrix-description-it="Latte 2% grassi, con solidi di latte, senza vitamine aggiunte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Latte fluido 2% grassi, con solidi di latte aggiunti e vitamine A e D aggiunte — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_latte_2_percento_solidi_vitad_raw` (nuovo, verificato zero occorrenze; distinto dalla versione proteine-fortificata sopra — qui solidi di latte invece di proteine isolate). FDC ID 170870 (SR Legacy, "Milk, reduced fat, fluid, 2% milkfat, with added nonfat milk solids and vitamin A and vitamin D" — `tools.myfooddata.com/print/170870/100g`, FDC confermato da URL e link sorgente USDA). **15/17 nutrienti** (mancano beta-carotene e vitamina K, non riportati dalla fonte).
