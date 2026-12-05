@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Latte fluido, a basso contenuto di sodio — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_latte_basso_sodio_raw` (nuovo, verificato zero occorrenze). FDC ID 170875 (SR Legacy, "Milk, low sodium, fluid" — pagina `getfoodfacts.com/food/milk-low-sodium-fluid-170875` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 61,0kcal, proteine 3,10g, grassi 3,46g, carboidrati 4,46g, fibra 0g, calcio 101mg, ferro 0,050mg, magnesio 5,00mg, zinco 0,38mg, rame 0,010mg, selenio 2,00µg, vitamina C 0,90mg, folato totale 5,00µg, acido folico 0µg, vitamina B12 0,36µg, beta-carotene 7,00µg, vitamina K 0,30µg.
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (gia' eseguito, stessa categoria latte fluido vaccino).
+- **Categoria dieta**: `egg_dairy` (latte).
+- **Attributi**: `baseline-cooking-state=raw`, `matrix-category-calcium=medium_oxalate` (stessa convenzione gia' usata per altri latti fluidi).
+
+```
+npm run add-food -- --fdc-id=170875 --food-id=food_latte_basso_sodio_raw \
+  --name-it="Latte fluido, a basso contenuto di sodio" \
+  --matrix-id=latte_basso_sodio --matrix-description-it="Latte fluido a basso contenuto di sodio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170875 --food-id=food_latte_basso_sodio_raw \
+  --name-it="Latte fluido, a basso contenuto di sodio" \
+  --matrix-id=latte_basso_sodio --matrix-description-it="Latte fluido a basso contenuto di sodio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
 ### Manzo, carcassa intera, magro e grasso, crudo — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_carcassa_raw` (nuovo, verificato zero occorrenze). FDC ID 169430 (SR Legacy, "Beef, carcass, separable lean and fat, choice, raw" — pagina `getfoodfacts.com/food/beef-carcass-separable-lean-and-fat-choice-raw-169430` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano beta-carotene e vitamina K).
