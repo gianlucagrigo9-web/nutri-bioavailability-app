@@ -285,49 +285,104 @@ describe("calculateBioavailableZinc — Livello C (calibrazione Doniec 2022: 6.5
 });
 
 // =============================================================================
-// COMPUTATIONAL NUTRITION ENGINE — Calcio (Heaney & Weaver — modello a 3 categorie)
+// COMPUTATIONAL NUTRITION ENGINE — Calcio (Weaver et al. 2024, J Nutr 154:921-927)
+//   frazione = 0.889 - 0.0964*ln(Ca mg) - 1.000*ossalato(g) - 0.060*fitato(g)
+// I valori attesi sono ricalcolati a mano dall'equazione pubblicata.
 // =============================================================================
+const weaverFraction = (ca: number, oxG = 0, phG = 0) => 0.889 - 0.0964 * Math.log(ca) - 1.0 * oxG - 0.06 * phG;
+
 describe("calculateBioavailableCalcium — Livello A (difensivo)", () => {
   it("pasto vuoto -> 0", () => {
     expect(nutritionEngine.calculateBioavailableCalcium({ foods: [] }).value).toBe(0);
   });
-  it("calcio=0 -> 0, non negativo", () => {
-    const meal = mealWith({ calcium_mg: 0, matrix_category_calcium: "high_oxalate" });
+  it("calcio=0 -> 0, non negativo, anche con ossalati alti", () => {
+    const meal = mealWith({ calcium_mg: 0, oxalates_mg: 2000 });
     expect(nutritionEngine.calculateBioavailableCalcium(meal).value).toBe(0);
   });
-});
-
-describe("calculateBioavailableCalcium — Livello B (proprietà, modello a categorie)", () => {
-  it("categoria low_oxalate assorbe sempre più della categoria high_oxalate, a parità di calcio totale", () => {
-    const low = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, matrix_category_calcium: "low_oxalate" }));
-    const high = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, matrix_category_calcium: "high_oxalate" }));
-    expect(low.value).toBeGreaterThan(high.value);
+  it("ossalati altissimi (tipo spinaci) -> assorbito 0, mai negativo", () => {
+    const r = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 99, oxalates_mg: 1959 }));
+    expect(r.value).toBe(0);
+    expect(r.confidenceLow).toBe(0);
   });
-  it("una matrice low_oxalate può superare il 30% di assorbimento frazionale (il codice v1 non poteva, per costruzione)", () => {
-    const kaleLike = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, matrix_category_calcium: "low_oxalate" }));
-    expect(kaleLike.value / 100).toBeGreaterThan(0.30);
+  it("calcio minuscolo -> assorbito mai superiore al calcio ingerito (frazione limitata a 1)", () => {
+    const r = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 0.01 }));
+    if (r.value > 0.01) throw new Error("assorbito > ingerito: " + r.value);
   });
 });
 
-describe("calculateBioavailableCalcium — Livello C (calibrazione Heaney & Weaver)", () => {
-  it("high_oxalate (tipo spinaci) -> frazione assorbita = 5.0% esatto (costante sourced Heaney/Weaver/Recker 1988)", () => {
-    const meal = mealWith({ calcium_mg: 100, matrix_category_calcium: "high_oxalate" });
-    expect(nutritionEngine.calculateBioavailableCalcium(meal).value / 100).toBeCloseTo(0.05, 2);
+describe("calculateBioavailableCalcium — Livello B (proprietà del modello)", () => {
+  it("a parità di calcio, più ossalato = meno assorbito", () => {
+    const none = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 150, oxalates_mg: 0 }));
+    const some = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 150, oxalates_mg: 100 }));
+    expect(some.value).toBeLessThan(none.value);
   });
-  it("low_oxalate (tipo kale) -> frazione assorbita = 40.9% esatto (sourced Heaney & Weaver 1990), entro ±5pp del 41% atteso", () => {
-    const meal = mealWith({ calcium_mg: 100, matrix_category_calcium: "low_oxalate" });
-    const fraction = nutritionEngine.calculateBioavailableCalcium(meal).value / 100;
-    expect(fraction).toBeCloseTo(0.41, 1); // tolleranza ±5pp come da criteri
+  it("l'ossalato inibisce molto più del fitato, a parità di grammi", () => {
+    const ox = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 150, oxalates_mg: 100 }));
+    const ph = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 150, phytates_mg: 100 }));
+    expect(ph.value).toBeGreaterThan(ox.value);
   });
-  it("categoria default/medium_oxalate (tipo latte) -> 32% (Heaney & Weaver 1990, coorte latte)", () => {
-    const meal = mealWith({ calcium_mg: 100, matrix_category_calcium: "medium_oxalate" });
-    expect(nutritionEngine.calculateBioavailableCalcium(meal).value / 100).toBeCloseTo(0.32, 2);
+  it("più calcio nel pasto = frazione assorbita minore ma calcio assorbito totale maggiore", () => {
+    const small = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100 }));
+    const big = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 500 }));
+    expect(big.value / 500).toBeLessThan(small.value / 100);
+    expect(big.value).toBeGreaterThan(small.value);
   });
-  it("solo la categoria low_oxalate espone una fascia di confidenza reale (SD nota); le altre restano null, non inventate", () => {
-    const low = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, matrix_category_calcium: "low_oxalate" }));
-    const high = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, matrix_category_calcium: "high_oxalate" }));
-    if (low.confidenceLow === null || low.confidenceHigh === null) throw new Error("low_oxalate dovrebbe avere una fascia di confidenza reale (SD Heaney&Weaver 1990)");
-    if (high.confidenceLow !== null || high.confidenceHigh !== null) throw new Error("high_oxalate NON ha una SD pubblicata nota: deve restare null, non essere inventata");
+  it("la categoria matrix_category_calcium non cambia più il risultato (il modello usa ossalati/fitati reali)", () => {
+    const a = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, matrix_category_calcium: "high_oxalate" }));
+    const b = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, matrix_category_calcium: "low_oxalate" }));
+    expect(a.value).toBe(b.value);
+  });
+});
+
+describe("calculateBioavailableCalcium — Livello C (calibrazione sull'equazione pubblicata)", () => {
+  it("300 mg senza inibitori -> frazione dall'Equazione 2 (≈ 33.9%)", () => {
+    const r = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 300 }));
+    expect(r.value / 300).toBeCloseTo(weaverFraction(300), 3);
+    expect(r.value / 300).toBeCloseTo(0.339, 2);
+  });
+  it("100 mg con 0.1 g di ossalato -> esattamente 10 punti percentuali in meno (1.000 per grammo)", () => {
+    const none = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100 }));
+    const withOx = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, oxalates_mg: 100 }));
+    expect((none.value - withOx.value) / 100).toBeCloseTo(0.10, 3);
+    expect(withOx.value / 100).toBeCloseTo(weaverFraction(100, 0.1), 3);
+  });
+  it("100 mg con 0.1 g di fitato -> 0.6 punti percentuali in meno (0.060 per grammo)", () => {
+    const none = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100 }));
+    const withPh = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, phytates_mg: 100 }));
+    expect((none.value - withPh.value) / 100).toBeCloseTo(0.006, 3);
+  });
+  it("ossalati e calcio di alimenti diversi si sommano sul pasto (carico del pasto, non del singolo alimento)", () => {
+    const meal: Meal = { foods: [makeFood({ id: "a", calcium_mg: 60 }), makeFood({ id: "b", calcium_mg: 40, oxalates_mg: 80 })] };
+    const r = nutritionEngine.calculateBioavailableCalcium(meal);
+    expect(r.value / 100).toBeCloseTo(weaverFraction(100, 0.08), 3);
+  });
+  it("DailyDiet: ogni pasto è calcolato separatamente (il carico entra con un logaritmo)", () => {
+    const m1: Meal = { foods: [makeFood({ calcium_mg: 100 })] };
+    const m2: Meal = { foods: [makeFood({ calcium_mg: 100 })] };
+    const daily: DailyDiet = { meals: [m1, m2] };
+    const dailyValue = nutritionEngine.calculateBioavailableCalcium(daily).value;
+    const oneMeal = nutritionEngine.calculateBioavailableCalcium(m1).value;
+    expect(dailyValue).toBeCloseTo(2 * oneMeal, 1);
+    const merged = nutritionEngine.calculateBioavailableCalcium({ foods: [makeFood({ calcium_mg: 200 })] }).value;
+    expect(dailyValue).toBeGreaterThan(merged);
+  });
+  it("la fascia di confidenza (incertezza dei soli coefficienti) contiene il valore centrale e si restringe senza inibitori", () => {
+    const withInh = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, oxalates_mg: 100, phytates_mg: 300 }));
+    const noInh = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100 }));
+    if (withInh.confidenceLow === null || withInh.confidenceHigh === null) throw new Error("la fascia dovrebbe esserci");
+    if (!(withInh.confidenceLow < withInh.value && withInh.value < withInh.confidenceHigh)) throw new Error("fascia che non contiene il valore");
+    expect(noInh.confidenceLow).toBe(noInh.value);
+    expect(noInh.confidenceHigh).toBe(noInh.value);
+  });
+  it("badge: 'draft' se un alimento con calcio non ha ossalati/fitati disponibili, 'verified' se li ha noti", () => {
+    const gap = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, missingNutrients: ["oxalates_mg", "phytates_mg"] }));
+    const known = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100, missingNutrients: [] }));
+    expect(gap.verificationStatus).toBe("draft");
+    expect(known.verificationStatus).toBe("verified");
+  });
+  it("la fonte del modello è Weaver 2024", () => {
+    const r = nutritionEngine.calculateBioavailableCalcium(mealWith({ calcium_mg: 100 }));
+    expect(r.sourceIds.includes("WEAVER_2024_JNUTR")).toBe(true);
   });
 });
 

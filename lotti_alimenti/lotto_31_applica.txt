@@ -1,0 +1,94 @@
+# LOTTO 31 (serie 3, lotto 15 di 17) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_31_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 31 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_olio_di_palmisto_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171422 --food-id=food_olio_di_palmisto_raw --name-it="Olio di palmisto (palm kernel oil)" --matrix-id=olio_di_palmisto --matrix-description-it="Olio di palmisto" --baseline-cooking-state=raw --analogy-food-id=food_olio_di_palma_raw --botanical-family=Arecaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_olio_di_palmisto_raw"
+"### food_piselli_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170016 --food-id=food_piselli_surgelati --name-it="Piselli, surgelati" --matrix-id=piselli_surgelati --matrix-description-it="Piselli surgelati" --baseline-cooking-state=frozen --analogy-food-id=food_peas_green_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_piselli_surgelati"
+"### food_graviola_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167761 --food-id=food_graviola_raw --name-it="Graviola (soursop), cruda" --matrix-id=graviola --matrix-description-it="Graviola" --baseline-cooking-state=raw --analogy-food-id=food_papaya_raw --carotenoid-matrix-state=raw_intact --botanical-family=Annonaceae --diet-category=fresh_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_graviola_raw"
+"### food_riso_selvatico_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169726 --food-id=food_riso_selvatico_raw --name-it="Riso selvatico (wild rice), crudo" --matrix-id=riso_selvatico --matrix-description-it="Riso selvatico" --baseline-cooking-state=raw --analogy-food-id=food_riso_integrale_raw --carotenoid-matrix-state=raw_intact --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_riso_selvatico_raw"
+"### food_fagiolini_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169962 --food-id=food_fagiolini_surgelati --name-it="Fagiolini, surgelati" --matrix-id=fagiolini_surgelati --matrix-description-it="Fagiolini surgelati" --baseline-cooking-state=frozen --analogy-food-id=food_fagiolini_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagiolini_surgelati"
+"### food_spinaci_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169287 --food-id=food_spinaci_surgelati --name-it="Spinaci, surgelati" --matrix-id=spinaci_surgelati --matrix-description-it="Spinaci surgelati" --baseline-cooking-state=frozen --analogy-food-id=food_spinach_raw --matrix-category-calcium=high_oxalate --botanical-family=Amaranthaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_spinaci_surgelati"
+"### food_broccoli_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169968 --food-id=food_broccoli_surgelati --name-it="Broccoli, surgelati" --matrix-id=broccoli_surgelati --matrix-description-it="Broccoli surgelati" --baseline-cooking-state=frozen --analogy-food-id=food_broccoli_raw --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_broccoli_surgelati"
+"### food_cavolfiore_surgelato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170398 --food-id=food_cavolfiore_surgelato --name-it="Cavolfiore, surgelato" --matrix-id=cavolfiore_surgelato --matrix-description-it="Cavolfiore surgelato" --baseline-cooking-state=frozen --analogy-food-id=food_cavolfiore_cotto --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cavolfiore_surgelato"
+"### food_castagne_dacqua_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170067 --food-id=food_castagne_dacqua_in_scatola --name-it="Castagne d'acqua, in scatola" --matrix-id=castagne_dacqua_in_scatola --matrix-description-it="Castagne d'acqua, in scatola" --baseline-cooking-state=canned --analogy-food-id=food_taro_raw --botanical-family=Cyperaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_castagne_dacqua_in_scatola"
+"### food_fave_fresche_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170377 --food-id=food_fave_fresche_raw --name-it="Fave, fresche sgranate, crude" --matrix-id=fave_fresche --matrix-description-it="Fave, fresche sgranate" --baseline-cooking-state=raw --analogy-food-id=food_peas_green_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fave_fresche_raw"
+"### food_nashi_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168177 --food-id=food_nashi_raw --name-it="Nashi (pera asiatica), cruda" --matrix-id=pera_nashi --matrix-description-it="Pera nashi (asiatica)" --baseline-cooking-state=raw --analogy-food-id=food_pear_raw --botanical-family=Rosaceae --diet-category=fresh_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_nashi_raw"
+"### food_mamey_sapote_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167760 --food-id=food_mamey_sapote_raw --name-it="Mamey sapote, crudo" --matrix-id=mamey_sapote --matrix-description-it="Mamey sapote" --baseline-cooking-state=raw --analogy-food-id=food_mango_raw --carotenoid-matrix-state=raw_intact --botanical-family=Sapotaceae --diet-category=fresh_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mamey_sapote_raw"
+"### food_longan_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169089 --food-id=food_longan_raw --name-it="Longan, crudo" --matrix-id=longan --matrix-description-it="Longan" --baseline-cooking-state=raw --analogy-food-id=food_litchi_raw --botanical-family=Sapindaceae --diet-category=fresh_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_longan_raw"
+"### food_asparagi_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169208 --food-id=food_asparagi_surgelati --name-it="Asparagi, surgelati" --matrix-id=asparagi_surgelati --matrix-description-it="Asparagi, surgelati" --baseline-cooking-state=frozen --analogy-food-id=food_asparagi_raw --botanical-family=Asparagaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_asparagi_surgelati"
+"### food_fagioli_lima_baby_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169955 --food-id=food_fagioli_lima_baby_surgelati --name-it="Fagioli di Lima (baby), surgelati" --matrix-id=fagioli_lima_surgelati --matrix-description-it="Fagioli di Lima (baby), surgelati" --baseline-cooking-state=frozen --analogy-food-id=food_fagioli_lima_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_lima_baby_surgelati"
+"### food_gombo_surgelato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169262 --food-id=food_gombo_surgelato --name-it="Gombo (okra), surgelato" --matrix-id=gombo_surgelato --matrix-description-it="Gombo (okra), surgelato" --baseline-cooking-state=frozen --analogy-food-id=food_gombo_raw --botanical-family=Malvaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gombo_surgelato"
+"### food_carciofi_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168387 --food-id=food_carciofi_surgelati --name-it="Carciofi, surgelati" --matrix-id=carciofi_surgelati --matrix-description-it="Carciofi, surgelati" --baseline-cooking-state=frozen --analogy-food-id=food_carciofi_raw --botanical-family=Asteraceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_carciofi_surgelati"
+"### food_kale_surgelato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169239 --food-id=food_kale_surgelato --name-it="Cavolo riccio (kale), surgelato" --matrix-id=kale_surgelato --matrix-description-it="Cavolo riccio (kale), surgelato" --baseline-cooking-state=frozen --analogy-food-id=food_kale_raw --matrix-category-calcium=low_oxalate --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_kale_surgelato"
+"### food_cipolle_surgelate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170410 --food-id=food_cipolle_surgelate --name-it="Cipolle, surgelate" --matrix-id=cipolle_surgelate --matrix-description-it="Cipolle, surgelate" --baseline-cooking-state=frozen --analogy-food-id=food_onion_raw --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cipolle_surgelate"
+"### food_peperoni_rossi_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168547 --food-id=food_peperoni_rossi_surgelati --name-it="Peperoni rossi, surgelati" --matrix-id=peperoni_rossi_surgelati --matrix-description-it="Peperoni rossi, surgelati" --baseline-cooking-state=frozen --analogy-food-id=food_pepper_red_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_peperoni_rossi_surgelati"
+"### food_zucchine_surgelate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168469 --food-id=food_zucchine_surgelate --name-it="Zucchine, surgelate" --matrix-id=zucchine_surgelate --matrix-description-it="Zucchine, surgelate" --baseline-cooking-state=frozen --analogy-food-id=food_zucchine_raw --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zucchine_surgelate"
+"### food_rape_surgelate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170059 --food-id=food_rape_surgelate --name-it="Rape, surgelate" --matrix-id=rape_surgelate --matrix-description-it="Rape, surgelate" --baseline-cooking-state=frozen --analogy-food-id=food_rapa_raw --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_rape_surgelate"
+"### food_zucca_butternut_surgelata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168473 --food-id=food_zucca_butternut_surgelata --name-it="Zucca butternut, surgelata" --matrix-id=zucca_butternut_surgelata --matrix-description-it="Zucca butternut, surgelata" --baseline-cooking-state=frozen --analogy-food-id=food_zucca_butternut_raw --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zucca_butternut_surgelata"
+"### food_zucca_gialla_crookneck_surgelata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168467 --food-id=food_zucca_gialla_crookneck_surgelata --name-it="Zucca gialla crookneck, surgelata" --matrix-id=zucca_gialla_crookneck_surgelata --matrix-description-it="Zucca gialla crookneck, surgelata" --baseline-cooking-state=frozen --analogy-food-id=food_zucca_butternut_raw --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zucca_gialla_crookneck_surgelata"
+"### food_cavolo_collard_surgelato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170408 --food-id=food_cavolo_collard_surgelato --name-it="Cavolo collard, surgelato" --matrix-id=cavolo_collard_surgelato --matrix-description-it="Cavolo collard, surgelato" --baseline-cooking-state=frozen --analogy-food-id=food_kale_raw --matrix-category-calcium=low_oxalate --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cavolo_collard_surgelato"
+"### food_fragole_surgelate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168173 --food-id=food_fragole_surgelate --name-it="Fragole, surgelate (non zuccherate)" --matrix-id=fragole_surgelate --matrix-description-it="Fragole, surgelate" --baseline-cooking-state=frozen --analogy-food-id=food_strawberry_raw --botanical-family=Rosaceae --diet-category=fresh_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fragole_surgelate"
+"### food_mirtilli_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173950 --food-id=food_mirtilli_surgelati --name-it="Mirtilli, surgelati (non zuccherati)" --matrix-id=mirtilli_surgelati --matrix-description-it="Mirtilli, surgelati" --baseline-cooking-state=frozen --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae --diet-category=fresh_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mirtilli_surgelati"
+"### food_lamponi_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168209 --food-id=food_lamponi_surgelati --name-it="Lamponi, surgelati (rossi, non zuccherati)" --matrix-id=lamponi_surgelati --matrix-description-it="Lamponi, surgelati" --baseline-cooking-state=frozen --analogy-food-id=food_lamponi_raw --botanical-family=Rosaceae --diet-category=fresh_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_lamponi_surgelati"
+Write-Host ""
+Write-Host "Finito il lotto 31. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

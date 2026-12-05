@@ -1,0 +1,31 @@
+# LOTTO 45 (serie 4, lotto 12 di 12) - APPLICA: SCRIVE DAVVERO sul database (7 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_45_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 45 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_maiale_lonza_sirloin_disossata_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168311 --food-id=food_maiale_lonza_sirloin_disossata_cotta --name-it="Maiale, lonza (parte posteriore/sirloin), disossata, cotta (arrosto)" --matrix-id=maiale_lonza_sirloin_disossata_cotta --matrix-description-it="Maiale, lonza (parte posteriore/sirloin), disossata, cotta (arrosto)" --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_lonza_sirloin_disossata_cotta"
+"### food_maiale_spalla_picnic_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168257 --food-id=food_maiale_spalla_picnic_cotta --name-it="Maiale, spalla (arm picnic), cotta (arrosto)" --matrix-id=maiale_spalla_picnic_cotta --matrix-description-it="Maiale, spalla (arm picnic), cotta (arrosto)" --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_spalla_picnic_cotta"
+"### food_fegato_di_manzo_cotto_padella" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168627 --food-id=food_fegato_di_manzo_cotto_padella --name-it="Manzo, fegato, cotto in padella" --matrix-id=fegato_di_manzo_cotto_padella --matrix-description-it="Manzo, fegato, cotto in padella" --baseline-cooking-state=pan_fried --analogy-food-id=food_beef_liver_cooked --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fegato_di_manzo_cotto_padella"
+"### food_queso_seco_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=746765 --food-id=food_queso_seco_raw --name-it="Formaggio bianco secco (queso seco), crudo" --matrix-id=queso_seco --matrix-description-it="Formaggio bianco secco (queso seco)" --baseline-cooking-state=raw --analogy-food-id=food_parmigiano_reggiano --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_queso_seco_raw"
+"### food_salsiccia_polacca_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174577 --food-id=food_salsiccia_polacca_cotta --name-it="Salsiccia polacca (kielbasa), maiale, cotta/affumicata" --matrix-id=salsiccia_polacca --matrix-description-it="Salsiccia polacca (kielbasa), maiale" --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsiccia_polacca_cotta"
+"### food_coriandolo_fresco_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169997 --food-id=food_coriandolo_fresco_raw --name-it="Coriandolo, foglie fresche, crudo" --matrix-id=coriandolo_fresco --matrix-description-it="Coriandolo, foglie fresche" --baseline-cooking-state=raw --analogy-food-id=food_prezzemolo_raw --carotenoid-matrix-state=raw_intact --botanical-family=Apiaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_coriandolo_fresco_raw"
+"### food_balena_beluga_secca" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169795 --food-id=food_balena_beluga_secca --name-it="Balena beluga, carne, secca" --matrix-id=balena_beluga_secca --matrix-description-it="Balena beluga, carne secca" --baseline-cooking-state=dried --analogy-food-id=food_capra_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_balena_beluga_secca"
+Write-Host ""
+Write-Host "Finito il lotto 45. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

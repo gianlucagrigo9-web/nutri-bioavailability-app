@@ -189,9 +189,18 @@ async function main() {
 
   // --- 2. Fetch FDC reale ---
   const url = `https://api.nal.usda.gov/fdc/v1/food/${fdcId}?api_key=${encodeURIComponent(USDA_FDC_API_KEY)}`;
-  const res = await fetch(url);
-  if (!res.ok) fail(`HTTP ${res.status} da FDC per FDC ID ${fdcId}`);
-  const fdcFood = (await res.json()) as FdcFoodDetail;
+  // Limite di attesa (aggiunto 2026-12-05): senza, una risposta che non arriva mai bloccava
+  // per sempre l'intero lotto (successo due volte con lo stesso alimento). Ora dopo 60 secondi
+  // lo script si ferma con un errore chiaro e il lotto passa all'alimento successivo.
+  let res: Response;
+  let fdcFood: FdcFoodDetail;
+  try {
+    res = await fetch(url, { signal: AbortSignal.timeout(60_000) });
+    if (!res.ok) fail(`HTTP ${res.status} da FDC per FDC ID ${fdcId}`);
+    fdcFood = (await res.json()) as FdcFoodDetail;
+  } catch (e) {
+    fail(`Nessuna risposta valida da FDC per FDC ID ${fdcId} entro 60 secondi (${(e as Error).message}) -- non scrivo nulla, riprova piu' tardi.`);
+  }
   if (!Array.isArray(fdcFood.foodNutrients)) fail(`Risposta FDC per ${fdcId} senza array foodNutrients valido -- schema inatteso.`);
 
   console.log(`FDC description: "${fdcFood.description ?? "N/D"}"`);

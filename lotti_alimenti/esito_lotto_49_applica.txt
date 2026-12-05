@@ -1,0 +1,635 @@
+﻿LOTTO 49 APPLICA - 11/24/2026 20:33:43
+### food_latte_lowfat_1pct_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=746772 --food-id=food_latte_lowfat_1pct_raw --name-it=Latte vaccino, parzialmente scremato 1% grassi, con vitamina A e D aggiunte --matrix-id=latte_lowfat_1pct --matrix-description-it=Latte vaccino, 1% grassi, vitaminizzato --baseline-cooking-state=raw --analogy-food-id=food_milk_whole --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_latte_lowfat_1pct_raw  fdc_id=746772  matrix_id=latte_lowfat_1pct  analogia dichiarata=food_milk_whole
+
+FDC description: "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D"
+Nutrienti estratti (14/17): protein_g, fat_g, carbohydrates_g, energy_kcal, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, folate_mcg, vitamin_b12_mcg, other_provitamin_a_carotenoids_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): fiber_g, vitamin_c_mg, vitamin_k_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: latte_lowfat_1pct ("Latte vaccino, 1% grassi, vitaminizzato")
++ foods_raw: food_latte_lowfat_1pct_raw ("Latte vaccino, parzialmente scremato 1% grassi, con vitamina A e D aggiunte", matrix=latte_lowfat_1pct, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=746772, fdc_name="Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D", verification_status=draft) -- attributi categorici per analogia dichiarata con food_milk_whole
++ nutrient_values: 14 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "latte_lowfat_1pct" creata.
+Ô£ô foods_raw "food_latte_lowfat_1pct_raw" creato (draft).
+Ô£ô nutrient_values: 14 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_latte_lowfat_1pct_raw" presente con 14 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_semi_di_ginkgo_secchi_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170175 --food-id=food_semi_di_ginkgo_secchi_raw --name-it=Semi di ginkgo, secchi --matrix-id=semi_di_ginkgo_secchi --matrix-description-it=Semi di ginkgo, secchi --baseline-cooking-state=raw --analogy-food-id=food_semi_di_ginkgo_raw --botanical-family=Ginkgoaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_semi_di_ginkgo_secchi_raw  fdc_id=170175  matrix_id=semi_di_ginkgo_secchi  analogia dichiarata=food_semi_di_ginkgo_raw
+
+FDC description: "Nuts, ginkgo nuts, dried"
+Nutrienti estratti (12/17): protein_g, fat_g, carbohydrates_g, energy_kcal, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): fiber_g, selenium_mcg, beta_carotene_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: semi_di_ginkgo_secchi ("Semi di ginkgo, secchi")
++ foods_raw: food_semi_di_ginkgo_secchi_raw ("Semi di ginkgo, secchi", matrix=semi_di_ginkgo_secchi, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Ginkgoaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170175, fdc_name="Nuts, ginkgo nuts, dried", verification_status=draft) -- attributi categorici per analogia dichiarata con food_semi_di_ginkgo_raw
++ nutrient_values: 12 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "semi_di_ginkgo_secchi" creata.
+Ô£ô foods_raw "food_semi_di_ginkgo_secchi_raw" creato (draft).
+Ô£ô nutrient_values: 12 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_semi_di_ginkgo_secchi_raw" presente con 12 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_castagne_cinesi_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170164 --food-id=food_castagne_cinesi_raw --name-it=Castagne cinesi, crude --matrix-id=castagne_cinesi_raw --matrix-description-it=Castagne cinesi, crude --baseline-cooking-state=raw --analogy-food-id=food_castagne_raw --botanical-family=Fagaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_castagne_cinesi_raw  fdc_id=170164  matrix_id=castagne_cinesi_raw  analogia dichiarata=food_castagne_raw
+
+FDC description: "Nuts, chestnuts, chinese, raw"
+Nutrienti estratti (12/17): protein_g, fat_g, carbohydrates_g, energy_kcal, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): fiber_g, selenium_mcg, beta_carotene_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: castagne_cinesi_raw ("Castagne cinesi, crude")
++ foods_raw: food_castagne_cinesi_raw ("Castagne cinesi, crude", matrix=castagne_cinesi_raw, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Fagaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170164, fdc_name="Nuts, chestnuts, chinese, raw", verification_status=draft) -- attributi categorici per analogia dichiarata con food_castagne_raw
++ nutrient_values: 12 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "castagne_cinesi_raw" creata.
+Ô£ô foods_raw "food_castagne_cinesi_raw" creato (draft).
+Ô£ô nutrient_values: 12 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_castagne_cinesi_raw" presente con 12 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_cicoria_radice_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169993 --food-id=food_cicoria_radice_raw --name-it=Cicoria, radice, cruda --matrix-id=cicoria_radice --matrix-description-it=Cicoria, radice --baseline-cooking-state=raw --analogy-food-id=food_cicoria_selvatica_raw --botanical-family=Asteraceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cicoria_radice_raw  fdc_id=169993  matrix_id=cicoria_radice  analogia dichiarata=food_cicoria_selvatica_raw
+
+FDC description: "Chicory roots, raw"
+Nutrienti estratti (14/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): beta_carotene_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: cicoria_radice ("Cicoria, radice")
++ foods_raw: food_cicoria_radice_raw ("Cicoria, radice, cruda", matrix=cicoria_radice, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Asteraceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=169993, fdc_name="Chicory roots, raw", verification_status=draft) -- attributi categorici per analogia dichiarata con food_cicoria_selvatica_raw
++ nutrient_values: 14 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "cicoria_radice" creata.
+Ô£ô foods_raw "food_cicoria_radice_raw" creato (draft).
+Ô£ô nutrient_values: 14 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_cicoria_radice_raw" presente con 14 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_celtuce_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169990 --food-id=food_celtuce_raw --name-it=Celtuce (lattuga a stelo asparago), cruda --matrix-id=celtuce --matrix-description-it=Celtuce, lattuga a stelo --baseline-cooking-state=raw --analogy-food-id=food_lattuga_foglia_verde_raw --botanical-family=Asteraceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_celtuce_raw  fdc_id=169990  matrix_id=celtuce  analogia dichiarata=food_lattuga_foglia_verde_raw
+
+FDC description: "Celtuce, raw"
+Nutrienti estratti (14/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): beta_carotene_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: celtuce ("Celtuce, lattuga a stelo")
++ foods_raw: food_celtuce_raw ("Celtuce (lattuga a stelo asparago), cruda", matrix=celtuce, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Asteraceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=169990, fdc_name="Celtuce, raw", verification_status=draft) -- attributi categorici per analogia dichiarata con food_lattuga_foglia_verde_raw
++ nutrient_values: 14 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "celtuce" creata.
+Ô£ô foods_raw "food_celtuce_raw" creato (draft).
+Ô£ô nutrient_values: 14 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_celtuce_raw" presente con 14 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_cipolla_gallese_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170007 --food-id=food_cipolla_gallese_raw --name-it=Cipolla gallese (negi), cruda --matrix-id=cipolla_gallese --matrix-description-it=Cipolla gallese, negi --baseline-cooking-state=raw --analogy-food-id=food_cipollotto_raw --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cipolla_gallese_raw  fdc_id=170007  matrix_id=cipolla_gallese  analogia dichiarata=food_cipollotto_raw
+
+FDC description: "Onions, welsh, raw"
+Nutrienti estratti (15/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): beta_carotene_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: cipolla_gallese ("Cipolla gallese, negi")
++ foods_raw: food_cipolla_gallese_raw ("Cipolla gallese (negi), cruda", matrix=cipolla_gallese, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Amaryllidaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170007, fdc_name="Onions, welsh, raw", verification_status=draft) -- attributi categorici per analogia dichiarata con food_cipollotto_raw
++ nutrient_values: 15 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "cipolla_gallese" creata.
+Ô£ô foods_raw "food_cipolla_gallese_raw" creato (draft).
+Ô£ô nutrient_values: 15 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_cipolla_gallese_raw" presente con 15 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_cuori_di_palma_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167714 --food-id=food_cuori_di_palma_raw --name-it=Cuori di palma, crudi --matrix-id=cuori_di_palma_raw --matrix-description-it=Cuori di palma, crudi --baseline-cooking-state=raw --analogy-food-id=food_cuori_di_palma_in_scatola --carotenoid-matrix-state=raw_intact --botanical-family=Arecaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cuori_di_palma_raw  fdc_id=167714  matrix_id=cuori_di_palma_raw  analogia dichiarata=food_cuori_di_palma_in_scatola
+
+FDC description: "Hearts of palm, raw"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: cuori_di_palma_raw ("Cuori di palma, crudi")
++ foods_raw: food_cuori_di_palma_raw ("Cuori di palma, crudi", matrix=cuori_di_palma_raw, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=raw_intact, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Arecaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=167714, fdc_name="Hearts of palm, raw", verification_status=draft) -- attributi categorici per analogia dichiarata con food_cuori_di_palma_in_scatola
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "cuori_di_palma_raw" creata.
+Ô£ô foods_raw "food_cuori_di_palma_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_cuori_di_palma_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_peperone_ungherese_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168578 --food-id=food_peperone_ungherese_raw --name-it=Peperoncino ungherese (wax pepper), crudo --matrix-id=peperone_ungherese --matrix-description-it=Peperoncino ungherese, wax pepper --baseline-cooking-state=raw --analogy-food-id=food_pepper_red_raw --carotenoid-matrix-state=raw_intact --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_peperone_ungherese_raw  fdc_id=168578  matrix_id=peperone_ungherese  analogia dichiarata=food_pepper_red_raw
+
+FDC description: "Peppers, hungarian, raw"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: peperone_ungherese ("Peperoncino ungherese, wax pepper")
++ foods_raw: food_peperone_ungherese_raw ("Peperoncino ungherese (wax pepper), crudo", matrix=peperone_ungherese, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=raw_intact, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Solanaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=168578, fdc_name="Peppers, hungarian, raw", verification_status=draft) -- attributi categorici per analogia dichiarata con food_pepper_red_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "peperone_ungherese" creata.
+Ô£ô foods_raw "food_peperone_ungherese_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_peperone_ungherese_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_pomodori_schiacciati_in_scatola
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=2685581 --food-id=food_pomodori_schiacciati_in_scatola --name-it=Pomodori a pezzi (schiacciati), in scatola --matrix-id=pomodori_schiacciati_in_scatola --matrix-description-it=Pomodori a pezzi, in scatola --baseline-cooking-state=cooked --analogy-food-id=food_passata_di_pomodoro_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pomodori_schiacciati_in_scatola  fdc_id=2685581  matrix_id=pomodori_schiacciati_in_scatola  analogia dichiarata=food_passata_di_pomodoro_raw
+
+FDC description: "Tomatoes, crushed, canned"
+Nutrienti estratti (10/17): protein_g, fat_g, carbohydrates_g, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, vitamin_c_mg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): energy_kcal, selenium_mcg, beta_carotene_mcg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: pomodori_schiacciati_in_scatola ("Pomodori a pezzi, in scatola")
++ foods_raw: food_pomodori_schiacciati_in_scatola ("Pomodori a pezzi (schiacciati), in scatola", matrix=pomodori_schiacciati_in_scatola, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=cooked_or_disrupted, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Solanaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=2685581, fdc_name="Tomatoes, crushed, canned", verification_status=draft) -- attributi categorici per analogia dichiarata con food_passata_di_pomodoro_raw
++ nutrient_values: 10 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "pomodori_schiacciati_in_scatola" creata.
+Ô£ô foods_raw "food_pomodori_schiacciati_in_scatola" creato (draft).
+Ô£ô nutrient_values: 10 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_pomodori_schiacciati_in_scatola" presente con 10 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_latte_parzialmente_scremato_vitaminizzato_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=746778 --food-id=food_latte_parzialmente_scremato_vitaminizzato_raw --name-it=Latte vaccino, parzialmente scremato 2% grassi, con vitamina A e D aggiunte --matrix-id=latte_parzialmente_scremato_vitaminizzato --matrix-description-it=Latte vaccino, 2% grassi, vitaminizzato --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_latte_parzialmente_scremato_vitaminizzato_raw  fdc_id=746778  matrix_id=latte_parzialmente_scremato_vitaminizzato  analogia dichiarata=food_latte_parzialmente_scremato_raw
+
+FDC description: "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+Nutrienti estratti (14/17): protein_g, fat_g, carbohydrates_g, energy_kcal, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, folate_mcg, vitamin_b12_mcg, other_provitamin_a_carotenoids_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): fiber_g, vitamin_c_mg, vitamin_k_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: latte_parzialmente_scremato_vitaminizzato ("Latte vaccino, 2% grassi, vitaminizzato")
++ foods_raw: food_latte_parzialmente_scremato_vitaminizzato_raw ("Latte vaccino, parzialmente scremato 2% grassi, con vitamina A e D aggiunte", matrix=latte_parzialmente_scremato_vitaminizzato, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=746778, fdc_name="Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D", verification_status=draft) -- attributi categorici per analogia dichiarata con food_latte_parzialmente_scremato_raw
++ nutrient_values: 14 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "latte_parzialmente_scremato_vitaminizzato" creata.
+Ô£ô foods_raw "food_latte_parzialmente_scremato_vitaminizzato_raw" creato (draft).
+Ô£ô nutrient_values: 14 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_latte_parzialmente_scremato_vitaminizzato_raw" presente con 14 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_latte_di_cocco_in_scatola_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170173 --food-id=food_latte_di_cocco_in_scatola_raw --name-it=Latte di cocco, in scatola --matrix-id=latte_di_cocco_in_scatola --matrix-description-it=Latte di cocco, in scatola --baseline-cooking-state=raw --analogy-food-id=food_latte_di_cocco_raw --botanical-family=Arecaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_latte_di_cocco_in_scatola_raw  fdc_id=170173  matrix_id=latte_di_cocco_in_scatola  analogia dichiarata=food_latte_di_cocco_raw
+
+FDC description: "Nuts, coconut milk, canned (liquid expressed from grated meat and water)"
+Nutrienti estratti (12/17): protein_g, fat_g, carbohydrates_g, energy_kcal, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): fiber_g, selenium_mcg, beta_carotene_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: latte_di_cocco_in_scatola ("Latte di cocco, in scatola")
++ foods_raw: food_latte_di_cocco_in_scatola_raw ("Latte di cocco, in scatola", matrix=latte_di_cocco_in_scatola, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Arecaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170173, fdc_name="Nuts, coconut milk, canned (liquid expressed from grated meat and water)", verification_status=draft) -- attributi categorici per analogia dichiarata con food_latte_di_cocco_raw
++ nutrient_values: 12 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "latte_di_cocco_in_scatola" creata.
+Ô£ô foods_raw "food_latte_di_cocco_in_scatola_raw" creato (draft).
+Ô£ô nutrient_values: 12 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_latte_di_cocco_in_scatola_raw" presente con 12 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_halibut_groenlandia_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171965 --food-id=food_halibut_groenlandia_raw --name-it=Ippoglosso della Groenlandia, crudo --matrix-id=halibut_groenlandia --matrix-description-it=Ippoglosso della Groenlandia --baseline-cooking-state=raw --analogy-food-id=food_halibut_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_halibut_groenlandia_raw  fdc_id=171965  matrix_id=halibut_groenlandia  analogia dichiarata=food_halibut_raw
+
+FDC description: "Fish, halibut, Greenland, raw"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: halibut_groenlandia ("Ippoglosso della Groenlandia")
++ foods_raw: food_halibut_groenlandia_raw ("Ippoglosso della Groenlandia, crudo", matrix=halibut_groenlandia, cooking_state=raw, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=171965, fdc_name="Fish, halibut, Greenland, raw", verification_status=draft) -- attributi categorici per analogia dichiarata con food_halibut_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "halibut_groenlandia" creata.
+Ô£ô foods_raw "food_halibut_groenlandia_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_halibut_groenlandia_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_hominy_bianco_in_scatola
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169701 --food-id=food_hominy_bianco_in_scatola --name-it=Hominy (mais trattato con calce), in scatola, bianco --matrix-id=hominy_bianco --matrix-description-it=Hominy, mais trattato con calce, bianco --baseline-cooking-state=cooked --analogy-food-id=food_masa_harina_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hominy_bianco_in_scatola  fdc_id=169701  matrix_id=hominy_bianco  analogia dichiarata=food_masa_harina_raw
+
+FDC description: "Hominy, canned, white"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: hominy_bianco ("Hominy, mais trattato con calce, bianco")
++ foods_raw: food_hominy_bianco_in_scatola ("Hominy (mais trattato con calce), in scatola, bianco", matrix=hominy_bianco, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Poaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=169701, fdc_name="Hominy, canned, white", verification_status=draft) -- attributi categorici per analogia dichiarata con food_masa_harina_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "hominy_bianco" creata.
+Ô£ô foods_raw "food_hominy_bianco_in_scatola" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_hominy_bianco_in_scatola" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_noci_pecan_tostate
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170183 --food-id=food_noci_pecan_tostate --name-it=Noci pecan, tostate a secco, senza sale --matrix-id=noci_pecan_tostate --matrix-description-it=Noci pecan tostate --baseline-cooking-state=roasted --analogy-food-id=food_noci_pecan_raw --carotenoid-matrix-state=raw_intact --botanical-family=Juglandaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_noci_pecan_tostate  fdc_id=170183  matrix_id=noci_pecan_tostate  analogia dichiarata=food_noci_pecan_raw
+
+FDC description: "Nuts, pecans, dry roasted, without salt added"
+Nutrienti estratti (15/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: noci_pecan_tostate ("Noci pecan tostate")
++ foods_raw: food_noci_pecan_tostate ("Noci pecan, tostate a secco, senza sale", matrix=noci_pecan_tostate, cooking_state=roasted, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=raw_intact, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Juglandaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170183, fdc_name="Nuts, pecans, dry roasted, without salt added", verification_status=draft) -- attributi categorici per analogia dichiarata con food_noci_pecan_raw
++ nutrient_values: 15 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "noci_pecan_tostate" creata.
+Ô£ô foods_raw "food_noci_pecan_tostate" creato (draft).
+Ô£ô nutrient_values: 15 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_noci_pecan_tostate" presente con 15 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_mandorle_tostate_olio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170159 --food-id=food_mandorle_tostate_olio --name-it=Mandorle, tostate in olio, senza sale --matrix-id=mandorle_tostate_olio --matrix-description-it=Mandorle tostate in olio --baseline-cooking-state=roasted --analogy-food-id=food_mandorle_tostate --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mandorle_tostate_olio  fdc_id=170159  matrix_id=mandorle_tostate_olio  analogia dichiarata=food_mandorle_tostate
+
+FDC description: "Nuts, almonds, oil roasted, without salt added"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: mandorle_tostate_olio ("Mandorle tostate in olio")
++ foods_raw: food_mandorle_tostate_olio ("Mandorle, tostate in olio, senza sale", matrix=mandorle_tostate_olio, cooking_state=roasted, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=cooked_or_disrupted, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Rosaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170159, fdc_name="Nuts, almonds, oil roasted, without salt added", verification_status=draft) -- attributi categorici per analogia dichiarata con food_mandorle_tostate
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "mandorle_tostate_olio" creata.
+Ô£ô foods_raw "food_mandorle_tostate_olio" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_mandorle_tostate_olio" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_tahina_cruda
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169410 --food-id=food_tahina_cruda --name-it=Tahina, da semi di sesamo crudi non tostati, macinati a pietra --matrix-id=tahina_cruda --matrix-description-it=Tahina da semi crudi --baseline-cooking-state=raw --analogy-food-id=food_tahina --botanical-family=Pedaliaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_tahina_cruda  fdc_id=169410  matrix_id=tahina_cruda  analogia dichiarata=food_tahina
+
+FDC description: "Seeds, sesame butter, tahini, from raw and stone ground kernels"
+Nutrienti estratti (13/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): selenium_mcg, beta_carotene_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: tahina_cruda ("Tahina da semi crudi")
++ foods_raw: food_tahina_cruda ("Tahina, da semi di sesamo crudi non tostati, macinati a pietra", matrix=tahina_cruda, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Pedaliaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=169410, fdc_name="Seeds, sesame butter, tahini, from raw and stone ground kernels", verification_status=draft) -- attributi categorici per analogia dichiarata con food_tahina
++ nutrient_values: 13 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "tahina_cruda" creata.
+Ô£ô foods_raw "food_tahina_cruda" creato (draft).
+Ô£ô nutrient_values: 13 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_tahina_cruda" presente con 13 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_salmone_atlantico_allevato_cotto
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175168 --food-id=food_salmone_atlantico_allevato_cotto --name-it=Salmone atlantico, allevato, cotto (calore secco) --matrix-id=salmone_atlantico_allevato_cotto --matrix-description-it=Salmone atlantico, allevato, cotto --baseline-cooking-state=cooked --analogy-food-id=food_salmone_atlantico_selvaggio_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_salmone_atlantico_allevato_cotto  fdc_id=175168  matrix_id=salmone_atlantico_allevato_cotto  analogia dichiarata=food_salmone_atlantico_selvaggio_cotto
+
+FDC description: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: salmone_atlantico_allevato_cotto ("Salmone atlantico, allevato, cotto")
++ foods_raw: food_salmone_atlantico_allevato_cotto ("Salmone atlantico, allevato, cotto (calore secco)", matrix=salmone_atlantico_allevato_cotto, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=175168, fdc_name="Fish, salmon, Atlantic, farmed, cooked, dry heat", verification_status=draft) -- attributi categorici per analogia dichiarata con food_salmone_atlantico_selvaggio_cotto
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "salmone_atlantico_allevato_cotto" creata.
+Ô£ô foods_raw "food_salmone_atlantico_allevato_cotto" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_salmone_atlantico_allevato_cotto" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_medusa_secca_salata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168129 --food-id=food_medusa_secca_salata --name-it=Medusa (jellyfish), secca e salata --matrix-id=medusa_secca_salata --matrix-description-it=Medusa secca e salata --baseline-cooking-state=dried_salted --analogy-food-id=food_baccala_salato_secco --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_medusa_secca_salata  fdc_id=168129  matrix_id=medusa_secca_salata  analogia dichiarata=food_baccala_salato_secco
+
+FDC description: "Jellyfish, dried, salted"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: medusa_secca_salata ("Medusa secca e salata")
++ foods_raw: food_medusa_secca_salata ("Medusa (jellyfish), secca e salata", matrix=medusa_secca_salata, cooking_state=dried_salted, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=168129, fdc_name="Jellyfish, dried, salted", verification_status=draft) -- attributi categorici per analogia dichiarata con food_baccala_salato_secco
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "medusa_secca_salata" creata.
+Ô£ô foods_raw "food_medusa_secca_salata" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_medusa_secca_salata" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_salmonberries_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168048 --food-id=food_salmonberries_raw --name-it=Salmonberries, crude (Alaska Native) --matrix-id=salmonberries --matrix-description-it=Salmonberries --baseline-cooking-state=raw --analogy-food-id=food_more_selvatiche_alaska_raw --carotenoid-matrix-state=raw_intact --botanical-family=Rosaceae --diet-category=fresh_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_salmonberries_raw  fdc_id=168048  matrix_id=salmonberries  analogia dichiarata=food_more_selvatiche_alaska_raw
+
+FDC description: "Salmonberries, raw (Alaska Native)"
+Nutrienti estratti (15/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): selenium_mcg, vitamin_b12_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: salmonberries ("Salmonberries")
++ foods_raw: food_salmonberries_raw ("Salmonberries, crude (Alaska Native)", matrix=salmonberries, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=raw_intact, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Rosaceae, diet=fresh_fruit (vegetarian=true, vegan=true, fruitarian=true), fdc_id=168048, fdc_name="Salmonberries, raw (Alaska Native)", verification_status=draft) -- attributi categorici per analogia dichiarata con food_more_selvatiche_alaska_raw
++ nutrient_values: 15 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "salmonberries" creata.
+Ô£ô foods_raw "food_salmonberries_raw" creato (draft).
+Ô£ô nutrient_values: 15 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_salmonberries_raw" presente con 15 righe nutrient_values, tutto draft come atteso, classificato dieta=fresh_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_renna_quarto_posteriore_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168050 --food-id=food_renna_quarto_posteriore_raw --name-it=Renna (carib├╣), quarto posteriore, crudo (Alaska Native) --matrix-id=renna_quarto_posteriore_raw --matrix-description-it=Renna, quarto posteriore --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_renna_quarto_posteriore_raw  fdc_id=168050  matrix_id=renna_quarto_posteriore_raw  analogia dichiarata=food_beef_ground_raw
+
+FDC description: "Caribou, hind quarter meat, raw (Alaska Native)"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: renna_quarto_posteriore_raw ("Renna, quarto posteriore")
++ foods_raw: food_renna_quarto_posteriore_raw ("Renna (carib├╣), quarto posteriore, crudo (Alaska Native)", matrix=renna_quarto_posteriore_raw, cooking_state=raw, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=168050, fdc_name="Caribou, hind quarter meat, raw (Alaska Native)", verification_status=draft) -- attributi categorici per analogia dichiarata con food_beef_ground_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "renna_quarto_posteriore_raw" creata.
+Ô£ô foods_raw "food_renna_quarto_posteriore_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_renna_quarto_posteriore_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_platano_non_maturo_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=2710818 --food-id=food_platano_non_maturo_raw --name-it=Platano, non maturo, crudo --matrix-id=platano_non_maturo --matrix-description-it=Platano, non maturo --baseline-cooking-state=raw --analogy-food-id=food_banana_raw --botanical-family=Musaceae --diet-category=fresh_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_platano_non_maturo_raw  fdc_id=2710818  matrix_id=platano_non_maturo  analogia dichiarata=food_banana_raw
+
+FDC description: "Plantains, underripe, raw"
+Nutrienti estratti (10/17): protein_g, fat_g, carbohydrates_g, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, vitamin_c_mg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): energy_kcal, selenium_mcg, beta_carotene_mcg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: platano_non_maturo ("Platano, non maturo")
++ foods_raw: food_platano_non_maturo_raw ("Platano, non maturo, crudo", matrix=platano_non_maturo, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Musaceae, diet=fresh_fruit (vegetarian=true, vegan=true, fruitarian=true), fdc_id=2710818, fdc_name="Plantains, underripe, raw", verification_status=draft) -- attributi categorici per analogia dichiarata con food_banana_raw
++ nutrient_values: 10 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "platano_non_maturo" creata.
+Ô£ô foods_raw "food_platano_non_maturo_raw" creato (draft).
+Ô£ô nutrient_values: 10 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_platano_non_maturo_raw" presente con 10 righe nutrient_values, tutto draft come atteso, classificato dieta=fresh_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_succo_di_pomodoro_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=2003596 --food-id=food_succo_di_pomodoro_raw --name-it=Succo di pomodoro, con ingredienti aggiunti, da concentrato --matrix-id=succo_di_pomodoro --matrix-description-it=Succo di pomodoro --baseline-cooking-state=raw --analogy-food-id=food_tomato_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_succo_di_pomodoro_raw  fdc_id=2003596  matrix_id=succo_di_pomodoro  analogia dichiarata=food_tomato_raw
+
+FDC description: "Tomato juice, with added ingredients, from concentrate, shelf stable"
+Nutrienti estratti (10/17): protein_g, fat_g, carbohydrates_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, vitamin_c_mg, folate_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): energy_kcal, fiber_g, selenium_mcg, beta_carotene_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: succo_di_pomodoro ("Succo di pomodoro")
++ foods_raw: food_succo_di_pomodoro_raw ("Succo di pomodoro, con ingredienti aggiunti, da concentrato", matrix=succo_di_pomodoro, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Solanaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=2003596, fdc_name="Tomato juice, with added ingredients, from concentrate, shelf stable", verification_status=draft) -- attributi categorici per analogia dichiarata con food_tomato_raw
++ nutrient_values: 10 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "succo_di_pomodoro" creata.
+Ô£ô foods_raw "food_succo_di_pomodoro_raw" creato (draft).
+Ô£ô nutrient_values: 10 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_succo_di_pomodoro_raw" presente con 10 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_castagne_cinesi_tostate
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170573 --food-id=food_castagne_cinesi_tostate --name-it=Castagne cinesi, tostate --matrix-id=castagne_cinesi_tostate --matrix-description-it=Castagne cinesi, tostate --baseline-cooking-state=roasted --analogy-food-id=food_castagne_cinesi_raw --botanical-family=Fagaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_castagne_cinesi_tostate  fdc_id=170573  matrix_id=castagne_cinesi_tostate  analogia dichiarata=food_castagne_cinesi_raw
+
+FDC description: "Nuts, chestnuts, chinese, roasted"
+Nutrienti estratti (12/17): protein_g, fat_g, carbohydrates_g, energy_kcal, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): fiber_g, selenium_mcg, beta_carotene_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: castagne_cinesi_tostate ("Castagne cinesi, tostate")
++ foods_raw: food_castagne_cinesi_tostate ("Castagne cinesi, tostate", matrix=castagne_cinesi_tostate, cooking_state=roasted, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Fagaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170573, fdc_name="Nuts, chestnuts, chinese, roasted", verification_status=draft) -- attributi categorici per analogia dichiarata con food_castagne_cinesi_raw
++ nutrient_values: 12 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "castagne_cinesi_tostate" creata.
+Ô£ô foods_raw "food_castagne_cinesi_tostate" creato (draft).
+Ô£ô nutrient_values: 12 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_castagne_cinesi_tostate" presente con 12 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_fagioli_great_northern_in_scatola
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=2644294 --food-id=food_fagioli_great_northern_in_scatola --name-it=Fagioli great northern, in scatola, con sale aggiunto, scolati e sciacquati --matrix-id=fagioli_great_northern_in_scatola --matrix-description-it=Fagioli great northern, in scatola --baseline-cooking-state=cooked --analogy-food-id=food_fagioli_great_northern_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_fagioli_great_northern_in_scatola  fdc_id=2644294  matrix_id=fagioli_great_northern_in_scatola  analogia dichiarata=food_fagioli_great_northern_raw
+
+FDC description: "Beans, great northern, canned, sodium added, drained and rinsed"
+Nutrienti estratti (8/17): protein_g, fat_g, carbohydrates_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): energy_kcal, fiber_g, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: fagioli_great_northern_in_scatola ("Fagioli great northern, in scatola")
++ foods_raw: food_fagioli_great_northern_in_scatola ("Fagioli great northern, in scatola, con sale aggiunto, scolati e sciacquati", matrix=fagioli_great_northern_in_scatola, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=2644294, fdc_name="Beans, great northern, canned, sodium added, drained and rinsed", verification_status=draft) -- attributi categorici per analogia dichiarata con food_fagioli_great_northern_raw
++ nutrient_values: 8 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "fagioli_great_northern_in_scatola" creata.
+Ô£ô foods_raw "food_fagioli_great_northern_in_scatola" creato (draft).
+Ô£ô nutrient_values: 8 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_fagioli_great_northern_in_scatola" presente con 8 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_succo_di_acerola_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171687 --food-id=food_succo_di_acerola_raw --name-it=Succo di acerola, crudo --matrix-id=succo_di_acerola --matrix-description-it=Succo di acerola --baseline-cooking-state=raw --analogy-food-id=food_acerola_raw --botanical-family=Malpighiaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_succo_di_acerola_raw  fdc_id=171687  matrix_id=succo_di_acerola  analogia dichiarata=food_acerola_raw
+
+FDC description: "Acerola juice, raw"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: succo_di_acerola ("Succo di acerola")
++ foods_raw: food_succo_di_acerola_raw ("Succo di acerola, crudo", matrix=succo_di_acerola, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Malpighiaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=171687, fdc_name="Acerola juice, raw", verification_status=draft) -- attributi categorici per analogia dichiarata con food_acerola_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "succo_di_acerola" creata.
+Ô£ô foods_raw "food_succo_di_acerola_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_succo_di_acerola_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_castagne_europee_tostate
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170190 --food-id=food_castagne_europee_tostate --name-it=Castagne europee, tostate --matrix-id=castagne_europee_tostate --matrix-description-it=Castagne europee, tostate --baseline-cooking-state=roasted --analogy-food-id=food_castagne_raw --botanical-family=Fagaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_castagne_europee_tostate  fdc_id=170190  matrix_id=castagne_europee_tostate  analogia dichiarata=food_castagne_raw
+
+FDC description: "Nuts, chestnuts, european, roasted"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: castagne_europee_tostate ("Castagne europee, tostate")
++ foods_raw: food_castagne_europee_tostate ("Castagne europee, tostate", matrix=castagne_europee_tostate, cooking_state=roasted, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Fagaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170190, fdc_name="Nuts, chestnuts, european, roasted", verification_status=draft) -- attributi categorici per analogia dichiarata con food_castagne_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "castagne_europee_tostate" creata.
+Ô£ô foods_raw "food_castagne_europee_tostate" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_castagne_europee_tostate" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_castagne_europee_secche_non_sbucciate
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170576 --food-id=food_castagne_europee_secche_non_sbucciate --name-it=Castagne europee, secche, non sbucciate --matrix-id=castagne_europee_secche --matrix-description-it=Castagne europee, secche --baseline-cooking-state=dried --analogy-food-id=food_castagne_raw --botanical-family=Fagaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_castagne_europee_secche_non_sbucciate  fdc_id=170576  matrix_id=castagne_europee_secche  analogia dichiarata=food_castagne_raw
+
+FDC description: "Nuts, chestnuts, european, dried, unpeeled"
+Nutrienti estratti (14/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): beta_carotene_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: castagne_europee_secche ("Castagne europee, secche")
++ foods_raw: food_castagne_europee_secche_non_sbucciate ("Castagne europee, secche, non sbucciate", matrix=castagne_europee_secche, cooking_state=dried, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Fagaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170576, fdc_name="Nuts, chestnuts, european, dried, unpeeled", verification_status=draft) -- attributi categorici per analogia dichiarata con food_castagne_raw
++ nutrient_values: 14 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "castagne_europee_secche" creata.
+Ô£ô foods_raw "food_castagne_europee_secche_non_sbucciate" creato (draft).
+Ô£ô nutrient_values: 14 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_castagne_europee_secche_non_sbucciate" presente con 14 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_castagne_giapponesi_bollite
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168589 --food-id=food_castagne_giapponesi_bollite --name-it=Castagne giapponesi, bollite e cotte a vapore --matrix-id=castagne_giapponesi_bollite --matrix-description-it=Castagne giapponesi, bollite --baseline-cooking-state=boiled --analogy-food-id=food_castagne_cinesi_bollite --botanical-family=Fagaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_castagne_giapponesi_bollite  fdc_id=168589  matrix_id=castagne_giapponesi_bollite  analogia dichiarata=food_castagne_cinesi_bollite
+
+FDC description: "Nuts, chestnuts, japanese, boiled and steamed"
+Nutrienti estratti (12/17): protein_g, fat_g, carbohydrates_g, energy_kcal, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): fiber_g, selenium_mcg, beta_carotene_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: castagne_giapponesi_bollite ("Castagne giapponesi, bollite")
++ foods_raw: food_castagne_giapponesi_bollite ("Castagne giapponesi, bollite e cotte a vapore", matrix=castagne_giapponesi_bollite, cooking_state=boiled, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Fagaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=168589, fdc_name="Nuts, chestnuts, japanese, boiled and steamed", verification_status=draft) -- attributi categorici per analogia dichiarata con food_castagne_cinesi_bollite
++ nutrient_values: 12 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "castagne_giapponesi_bollite" creata.
+Ô£ô foods_raw "food_castagne_giapponesi_bollite" creato (draft).
+Ô£ô nutrient_values: 12 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_castagne_giapponesi_bollite" presente con 12 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.

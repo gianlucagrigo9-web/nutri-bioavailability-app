@@ -1,0 +1,94 @@
+# LOTTO 28 (serie 3, lotto 12 di 17) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_28_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 28 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_tacchino_petto_con_pelle_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171529 --food-id=food_tacchino_petto_con_pelle_cotto --name-it="Tacchino, petto, con pelle, cotto (arrosto)" --matrix-id=tacchino_petto_con_pelle_cotto --matrix-description-it="Tacchino, petto, con pelle, cotto" --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_tacchino_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_petto_con_pelle_cotto"
+"### food_pollo_dorso_con_pelle_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171469 --food-id=food_pollo_dorso_con_pelle_raw --name-it="Pollo, dorso (back), con pelle, crudo" --matrix-id=pollo_dorso_con_pelle_raw --matrix-description-it="Pollo, dorso (back), con pelle, crudo" --baseline-cooking-state=raw --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_dorso_con_pelle_raw"
+"### food_pollo_dorso_con_pelle_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171071 --food-id=food_pollo_dorso_con_pelle_cotto --name-it="Pollo, dorso (back), con pelle, cotto (arrosto)" --matrix-id=pollo_dorso_con_pelle_cotto --matrix-description-it="Pollo, dorso (back), con pelle, cotto" --baseline-cooking-state=cooked --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_dorso_con_pelle_cotto"
+"### food_tacchino_dorso_con_pelle_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171092 --food-id=food_tacchino_dorso_con_pelle_cotto --name-it="Tacchino, dorso (back), con pelle, cotto (arrosto)" --matrix-id=tacchino_dorso_con_pelle_cotto --matrix-description-it="Tacchino, dorso (back), con pelle, cotto" --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_tacchino_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_dorso_con_pelle_cotto"
+"### food_pollo_collo_con_pelle_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172382 --food-id=food_pollo_collo_con_pelle_raw --name-it="Pollo, collo (neck), con pelle, crudo" --matrix-id=pollo_collo_con_pelle_raw --matrix-description-it="Pollo, collo (neck), con pelle, crudo" --baseline-cooking-state=raw --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_collo_con_pelle_raw"
+"### food_vitello_stinco_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172568 --food-id=food_vitello_stinco_raw --name-it="Vitello, stinco (ossobuco), crudo" --matrix-id=vitello_stinco_raw --matrix-description-it="Vitello, stinco (ossobuco), crudo" --baseline-cooking-state=raw --analogy-food-id=food_vitello_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_stinco_raw"
+"### food_vitello_stinco_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172569 --food-id=food_vitello_stinco_cotto --name-it="Vitello, stinco (ossobuco), cotto (brasato)" --matrix-id=vitello_stinco_cotto --matrix-description-it="Vitello, stinco (ossobuco), cotto (brasato)" --baseline-cooking-state=braised --analogy-food-id=food_vitello_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_stinco_cotto"
+"### food_vitello_petto_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174393 --food-id=food_vitello_petto_cotto --name-it="Vitello, petto, cotto (brasato)" --matrix-id=vitello_petto_cotto --matrix-description-it="Vitello, petto, cotto (brasato)" --baseline-cooking-state=braised --analogy-food-id=food_vitello_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_petto_cotto"
+"### food_maiale_pancia_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167812 --food-id=food_maiale_pancia_raw --name-it="Maiale, pancia (fresca, senza pelle), cruda" --matrix-id=maiale_pancia_raw --matrix-description-it="Maiale, pancia (fresca, senza pelle), cruda" --baseline-cooking-state=raw --analogy-food-id=food_pancetta_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_pancia_raw"
+"### food_vitello_sirloin_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175286 --food-id=food_vitello_sirloin_raw --name-it="Vitello, sirloin, crudo" --matrix-id=vitello_sirloin_raw --matrix-description-it="Vitello, sirloin, crudo" --baseline-cooking-state=raw --analogy-food-id=food_vitello_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_sirloin_raw"
+"### food_vitello_sirloin_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175288 --food-id=food_vitello_sirloin_cotto --name-it="Vitello, sirloin, cotto (arrosto)" --matrix-id=vitello_sirloin_cotto --matrix-description-it="Vitello, sirloin, cotto (arrosto)" --baseline-cooking-state=roasted --analogy-food-id=food_vitello_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_sirloin_cotto"
+"### food_vitello_costata_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175275 --food-id=food_vitello_costata_raw --name-it="Vitello, costata (rib), cruda" --matrix-id=vitello_costata_raw --matrix-description-it="Vitello, costata (rib), cruda" --baseline-cooking-state=raw --analogy-food-id=food_vitello_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_costata_raw"
+"### food_vitello_costata_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175276 --food-id=food_vitello_costata_cotto --name-it="Vitello, costata (rib), cotta (brasata)" --matrix-id=vitello_costata_cotto --matrix-description-it="Vitello, costata (rib), cotta (brasata)" --baseline-cooking-state=braised --analogy-food-id=food_vitello_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_costata_cotto"
+"### food_pollo_macinato_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171116 --food-id=food_pollo_macinato_raw --name-it="Pollo, macinato, crudo" --matrix-id=pollo_macinato_raw --matrix-description-it="Pollo, macinato, crudo" --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_macinato_raw"
+"### food_pollo_macinato_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171117 --food-id=food_pollo_macinato_cotto --name-it="Pollo, macinato, cotto (in padella)" --matrix-id=pollo_macinato_cotto --matrix-description-it="Pollo, macinato, cotto (in padella)" --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_macinato_cotto"
+"### food_maiale_macinato_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167902 --food-id=food_maiale_macinato_raw --name-it="Maiale, macinato, crudo" --matrix-id=maiale_macinato_raw --matrix-description-it="Maiale, macinato, crudo" --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_macinato_raw"
+"### food_maiale_macinato_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167903 --food-id=food_maiale_macinato_cotto --name-it="Maiale, macinato, cotto" --matrix-id=maiale_macinato_cotto --matrix-description-it="Maiale, macinato, cotto" --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_macinato_cotto"
+"### food_agnello_macinato_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174370 --food-id=food_agnello_macinato_raw --name-it="Agnello, macinato, crudo" --matrix-id=agnello_macinato_raw --matrix-description-it="Agnello, macinato, crudo" --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_macinato_raw"
+"### food_agnello_macinato_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172544 --food-id=food_agnello_macinato_cotto --name-it="Agnello, macinato, cotto (alla griglia)" --matrix-id=agnello_macinato_cotto --matrix-description-it="Agnello, macinato, cotto (alla griglia)" --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_macinato_cotto"
+"### food_vitello_macinato_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175290 --food-id=food_vitello_macinato_raw --name-it="Vitello, macinato, crudo" --matrix-id=vitello_macinato_raw --matrix-description-it="Vitello, macinato, crudo" --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_macinato_raw"
+"### food_vitello_macinato_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175291 --food-id=food_vitello_macinato_cotto --name-it="Vitello, macinato, cotto (alla griglia)" --matrix-id=vitello_macinato_cotto --matrix-description-it="Vitello, macinato, cotto (alla griglia)" --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_macinato_cotto"
+"### food_maiale_spalla_boston_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167850 --food-id=food_maiale_spalla_boston_cotta --name-it="Maiale, spalla (Boston butt/blade), cotta (brasata)" --matrix-id=maiale_spalla_boston_cotta --matrix-description-it="Maiale, spalla (Boston butt/blade), cotta (brasata)" --baseline-cooking-state=braised --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_spalla_boston_cotta"
+"### food_manzo_spezzatino_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170809 --food-id=food_manzo_spezzatino_raw --name-it="Manzo, taglio per spezzatino (chuck), crudo" --matrix-id=manzo_spezzatino_raw --matrix-description-it="Manzo, taglio per spezzatino (chuck), crudo" --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_spezzatino_raw"
+"### food_manzo_spezzatino_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171204 --food-id=food_manzo_spezzatino_cotto --name-it="Manzo, taglio per spezzatino (chuck), cotto (brasato)" --matrix-id=manzo_spezzatino_cotto --matrix-description-it="Manzo, taglio per spezzatino (chuck), cotto (brasato)" --baseline-cooking-state=braised --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_spezzatino_cotto"
+"### food_vitello_spezzatino_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175289 --food-id=food_vitello_spezzatino_cotto --name-it="Vitello, a cubetti per spezzatino (coscia e spalla), cotto (brasato)" --matrix-id=vitello_spezzatino_cotto --matrix-description-it="Vitello, a cubetti per spezzatino (coscia e spalla), cotto (brasato)" --baseline-cooking-state=braised --analogy-food-id=food_vitello_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_spezzatino_cotto"
+"### food_agnello_spezzatino_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172509 --food-id=food_agnello_spezzatino_cotto --name-it="Agnello, a cubetti per spezzatino/kebab (coscia e spalla), cotto (brasato)" --matrix-id=agnello_spezzatino_cotto --matrix-description-it="Agnello, a cubetti per spezzatino/kebab (coscia e spalla), cotto (brasato)" --baseline-cooking-state=braised --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_spezzatino_cotto"
+"### food_ventriglio_di_tacchino_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171483 --food-id=food_ventriglio_di_tacchino_cotto --name-it="Tacchino, ventriglio, cotto (bollito)" --matrix-id=ventriglio_di_tacchino_cotto --matrix-description-it="Tacchino, ventriglio, cotto (bollito)" --baseline-cooking-state=simmered --analogy-food-id=food_ventriglio_di_tacchino_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ventriglio_di_tacchino_cotto"
+"### food_cuore_di_tacchino_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171485 --food-id=food_cuore_di_tacchino_cotto --name-it="Tacchino, cuore, cotto (bollito)" --matrix-id=cuore_di_tacchino_cotto --matrix-description-it="Tacchino, cuore, cotto (bollito)" --baseline-cooking-state=simmered --analogy-food-id=food_cuore_di_tacchino_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cuore_di_tacchino_cotto"
+Write-Host ""
+Write-Host "Finito il lotto 28. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

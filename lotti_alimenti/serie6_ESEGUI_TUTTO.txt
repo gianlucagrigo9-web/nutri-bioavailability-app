@@ -1,0 +1,11 @@
+# SERIE 6 - ESEGUE TUTTI I LOTTI di fila (dal 55 al 72, 489 alimenti). Scrive davvero sul database (alimenti come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell nella cartella del progetto. NON chiudere la finestra e non mettere il PC in stand-by.
+# Se si interrompe, rincolla: gli alimenti gia presenti vengono rifiutati e gli altri completati.
+foreach ($n in 55..72) {
+  $p = "lotti_alimenti\lotto_${n}_applica.txt"
+  Write-Host ""
+  Write-Host "===== LOTTO $n ====="
+  Invoke-Expression (Get-Content $p -Raw -Encoding UTF8)
+}
+Write-Host ""
+Write-Host "===== SERIE 6 FINITA. Righe con ERRORE nei lotti 55-72:" (Select-String -Path "lotti_alimenti\esito_lotto_*_applica.txt" -Pattern "ERRORE|Errore" | Where-Object { $_.Filename -match "esito_lotto_(\d+)_" -and [int]$Matches[1] -ge 55 } | Measure-Object).Count

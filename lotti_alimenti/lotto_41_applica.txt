@@ -1,0 +1,94 @@
+# LOTTO 41 (serie 4, lotto 8 di 12) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_41_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 41 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_nance_surgelato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167789 --food-id=food_nance_surgelato --name-it="Nance, surgelato non zuccherato" --matrix-id=nance_surgelato --matrix-description-it="Nance, surgelato" --baseline-cooking-state=frozen --analogy-food-id=food_acerola_raw --botanical-family=Malpighiaceae --diet-category=fresh_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_nance_surgelato"
+"### food_fagioli_great_northern_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175190 --food-id=food_fagioli_great_northern_raw --name-it="Fagioli \"great northern\", secchi crudi" --matrix-id=fagioli_great_northern_secchi --matrix-description-it="Fagioli \"great northern\", secchi" --baseline-cooking-state=raw --analogy-food-id=food_fagioli_neri_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_great_northern_raw"
+"### food_fagioli_kidney_california_red_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173742 --food-id=food_fagioli_kidney_california_red_raw --name-it="Fagioli kidney \"california red\", secchi crudi" --matrix-id=fagioli_kidney_california_red_secchi --matrix-description-it="Fagioli kidney \"california red\", secchi" --baseline-cooking-state=raw --analogy-food-id=food_kidney_beans_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_kidney_california_red_raw"
+"### food_fagioli_gialli_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173751 --food-id=food_fagioli_gialli_raw --name-it="Fagioli gialli, secchi crudi" --matrix-id=fagioli_gialli_secchi --matrix-description-it="Fagioli gialli, secchi" --baseline-cooking-state=raw --analogy-food-id=food_kidney_beans_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_gialli_raw"
+"### food_fagioli_mungo_neri_bolliti" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172427 --food-id=food_fagioli_mungo_neri_bolliti --name-it="Fagioli mungo neri (\"urad dal\"), bolliti senza sale" --matrix-id=fagioli_mungo_neri_bolliti --matrix-description-it="Fagioli mungo neri, bolliti" --baseline-cooking-state=boiled --analogy-food-id=food_kidney_beans_boiled --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_mungo_neri_bolliti"
+"### food_igname_montano_hawaii_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168432 --food-id=food_igname_montano_hawaii_raw --name-it="Igname di montagna hawaiano, crudo" --matrix-id=igname_montano_hawaii --matrix-description-it="Igname di montagna hawaiano" --baseline-cooking-state=raw --analogy-food-id=food_patata_dolce_raw --botanical-family=Dioscoreaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_igname_montano_hawaii_raw"
+"### food_kanpyo_secco" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169241 --food-id=food_kanpyo_secco --name-it="Kanpyo (strisce di zucca secca giapponese), secco" --matrix-id=kanpyo_secco --matrix-description-it="Kanpyo, secco" --baseline-cooking-state=dried --analogy-food-id=food_zucchine_raw --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_kanpyo_secco"
+"### food_spinacio_neozelandese_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168440 --food-id=food_spinacio_neozelandese_raw --name-it="Spinacio della Nuova Zelanda, crudo" --matrix-id=spinacio_neozelandese --matrix-description-it="Spinacio della Nuova Zelanda" --baseline-cooking-state=raw --analogy-food-id=food_spinach_raw --botanical-family=Aizoaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_spinacio_neozelandese_raw"
+"### food_giuta_bollita" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169354 --food-id=food_giuta_bollita --name-it="Giuta (jute, \"molokhia\"), cotta bollita con sale" --matrix-id=giuta_bollita --matrix-description-it="Giuta, bollita" --baseline-cooking-state=boiled --analogy-food-id=food_gombo_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Malvaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_giuta_bollita"
+"### food_persico_sole_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175151 --food-id=food_persico_sole_raw --name-it="Persico sole, crudo" --matrix-id=persico_sole_raw --matrix-description-it="Persico sole, crudo" --baseline-cooking-state=raw --analogy-food-id=food_pesce_persico_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_persico_sole_raw"
+"### food_pesce_succhiatore_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175150 --food-id=food_pesce_succhiatore_raw --name-it="Pesce succhiatore bianco, crudo" --matrix-id=pesce_succhiatore_raw --matrix-description-it="Pesce succhiatore bianco, crudo" --baseline-cooking-state=raw --analogy-food-id=food_pesce_gatto_americano_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pesce_succhiatore_raw"
+"### food_rigaglie_pollo_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174465 --food-id=food_rigaglie_pollo_raw --name-it="Rigaglie di pollo, crude" --matrix-id=rigaglie_pollo_raw --matrix-description-it="Rigaglie di pollo, crude" --baseline-cooking-state=raw --analogy-food-id=food_ventriglio_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_rigaglie_pollo_raw"
+"### food_rigaglie_pollo_cotte" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174466 --food-id=food_rigaglie_pollo_cotte --name-it="Rigaglie di pollo, cotte (bollite)" --matrix-id=rigaglie_pollo_cotte --matrix-description-it="Rigaglie di pollo, cotte (bollite)" --baseline-cooking-state=simmered --analogy-food-id=food_fegato_di_pollo_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_rigaglie_pollo_cotte"
+"### food_persico_sole_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172003 --food-id=food_persico_sole_cotto --name-it="Persico sole, cotto" --matrix-id=persico_sole_cotto --matrix-description-it="Persico sole, cotto" --baseline-cooking-state=dry_heat_cooked --analogy-food-id=food_merluzzo_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_persico_sole_cotto"
+"### food_komatsuna_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168439 --food-id=food_komatsuna_cotto --name-it="Komatsuna, cotto" --matrix-id=komatsuna_cotto --matrix-description-it="Komatsuna, cotto" --baseline-cooking-state=boiled --analogy-food-id=food_cavolfiore_cotto --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_komatsuna_cotto"
+"### food_romice_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169371 --food-id=food_romice_cotto --name-it="Romice, cotta" --matrix-id=romice_cotto --matrix-description-it="Romice, cotta" --baseline-cooking-state=boiled --analogy-food-id=food_scarola_cotta --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_romice_cotto"
+"### food_crisantemo_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168522 --food-id=food_crisantemo_cotto --name-it="Crisantemo da foglia (tong ho), cotto" --matrix-id=crisantemo_cotto --matrix-description-it="Crisantemo da foglia, cotto" --baseline-cooking-state=boiled --analogy-food-id=food_scarola_cotta --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Asteraceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_crisantemo_cotto"
+"### food_farfaraccio_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169334 --food-id=food_farfaraccio_cotto --name-it="Farfaraccio (fuki), cotto" --matrix-id=farfaraccio_cotto --matrix-description-it="Farfaraccio, cotto" --baseline-cooking-state=boiled --analogy-food-id=food_scarola_cotta --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Asteraceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_farfaraccio_cotto"
+"### food_spinacio_neozelandese_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168441 --food-id=food_spinacio_neozelandese_cotto --name-it="Spinacio della Nuova Zelanda, cotto" --matrix-id=spinacio_neozelandese_cotto --matrix-description-it="Spinacio della Nuova Zelanda, cotto" --baseline-cooking-state=boiled --analogy-food-id=food_scarola_cotta --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Aizoaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_spinacio_neozelandese_cotto"
+"### food_fagioli_gialli_cotti" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175248 --food-id=food_fagioli_gialli_cotti --name-it="Fagioli gialli, secchi cotti" --matrix-id=fagioli_gialli_cotti --matrix-description-it="Fagioli gialli, secchi cotti" --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_neri_cotti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_gialli_cotti"
+"### food_surimi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171973 --food-id=food_surimi --name-it="Surimi, imitazione gamberetto" --matrix-id=surimi --matrix-description-it="Surimi, imitazione gamberetto" --baseline-cooking-state=cooked --analogy-food-id=food_merluzzo_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_surimi"
+"### food_sugarello_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175121 --food-id=food_sugarello_in_scatola --name-it="Sugarello (suro), in scatola, sgocciolato" --matrix-id=sugarello_in_scatola --matrix-description-it="Sugarello (suro), in scatola, sgocciolato" --baseline-cooking-state=canned --analogy-food-id=food_sgombro_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sugarello_in_scatola"
+"### food_tonno_striato_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172005 --food-id=food_tonno_striato_cotto --name-it="Tonno striato (skipjack), cotto (al forno)" --matrix-id=tonno_striato_cotto --matrix-description-it="Tonno striato (skipjack), cotto" --baseline-cooking-state=dry_heat_cooked --analogy-food-id=food_merluzzo_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tonno_striato_cotto"
+"### food_lingua_di_agnello_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174367 --food-id=food_lingua_di_agnello_cotta --name-it="Lingua di agnello, cotta (brasata)" --matrix-id=lingua_di_agnello_cotta --matrix-description-it="Lingua di agnello, cotta (brasata)" --baseline-cooking-state=braised --analogy-food-id=food_fegato_di_agnello_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_lingua_di_agnello_cotta"
+"### food_cervella_di_vitello_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174352 --food-id=food_cervella_di_vitello_cotta --name-it="Cervella di vitello, cotta (brasata)" --matrix-id=cervella_di_vitello_cotta --matrix-description-it="Cervella di vitello, cotta (brasata)" --baseline-cooking-state=braised --analogy-food-id=food_fegato_di_vitello_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cervella_di_vitello_cotta"
+"### food_animella_gola_manzo_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170195 --food-id=food_animella_gola_manzo_cotta --name-it="Animella di gola (timo), bovina, cotta (brasata)" --matrix-id=animella_gola_manzo_cotta --matrix-description-it="Animella di gola (timo), bovina, cotta (brasata)" --baseline-cooking-state=cooked --analogy-food-id=food_beef_liver_cooked --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_animella_gola_manzo_cotta"
+"### food_animella_gola_manzo_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173093 --food-id=food_animella_gola_manzo_raw --name-it="Animella di gola (timo), bovina, cruda" --matrix-id=animella_gola_manzo --matrix-description-it="Animella di gola (timo), bovina, cruda" --baseline-cooking-state=raw --analogy-food-id=food_beef_liver_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_animella_gola_manzo_raw"
+"### food_pesce_rockfish_pacifico_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175131 --food-id=food_pesce_rockfish_pacifico_cotto --name-it="Rockfish del Pacifico, misto, cotto (calore secco)" --matrix-id=pesce_rockfish_pacifico_cotto --matrix-description-it="Rockfish del Pacifico, misto, cotto" --baseline-cooking-state=cooked --analogy-food-id=food_branzino_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pesce_rockfish_pacifico_cotto"
+Write-Host ""
+Write-Host "Finito il lotto 41. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

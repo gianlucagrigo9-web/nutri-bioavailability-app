@@ -1,0 +1,16 @@
+# LOTTO 46 - RIPROVA (serie 4): 2 alimenti che non erano entrati perche l'analogia indicata non esiste nel database.
+# Analogie corrette: food_galette_di_riso -> food_riso_integrale_cotto ; food_patata_buccia_raw -> food_potato_raw.
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_46_riprova.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 46 RIPROVA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_galette_di_riso" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170250 --food-id=food_galette_di_riso --name-it="Galette di riso integrale, non salate" --matrix-id=galette_di_riso --matrix-description-it="Galette di riso integrale, non salate" --baseline-cooking-state=cooked --analogy-food-id=food_riso_integrale_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_galette_di_riso"
+"### food_patata_buccia_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170032 --food-id=food_patata_buccia_raw --name-it="Patata, buccia, cruda" --matrix-id=patata_buccia --matrix-description-it="Patata, buccia" --baseline-cooking-state=raw --analogy-food-id=food_potato_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patata_buccia_raw"
+Write-Host ""
+Write-Host "Finito il lotto 46. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

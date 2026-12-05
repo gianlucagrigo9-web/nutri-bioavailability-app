@@ -1,0 +1,24 @@
+﻿LOTTO 54 APPLICA - 11/30/2026 22:34:25
+### food_bisonte_ribeye_cotto
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172599 --food-id=food_bisonte_ribeye_cotto --name-it=Bisonte, controfiletto (ribeye), bistecca da 1 pollice, cotto alla griglia --matrix-id=bisonte_ribeye_cotto --matrix-description-it=Bisonte, controfiletto, cotto --baseline-cooking-state=broiled --analogy-food-id=food_bisonte_girello_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bisonte_ribeye_cotto  fdc_id=172599  matrix_id=bisonte_ribeye_cotto  analogia dichiarata=food_bisonte_girello_cotto
+
+FDC description: "Game meat, bison, ribeye, separable lean only, 1" steak, cooked, broiled"
+Nutrienti estratti (16/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, other_provitamin_a_carotenoids_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): vitamin_k_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: bisonte_ribeye_cotto ("Bisonte, controfiletto, cotto")
++ foods_raw: food_bisonte_ribeye_cotto ("Bisonte, controfiletto (ribeye), bistecca da 1 pollice, cotto alla griglia", matrix=bisonte_ribeye_cotto, cooking_state=broiled, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=172599, fdc_name="Game meat, bison, ribeye, separable lean only, 1" steak, cooked, broiled", verification_status=draft) -- attributi categorici per analogia dichiarata con food_bisonte_girello_cotto
++ nutrient_values: 16 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "bisonte_ribeye_cotto" creata.
+Ô£ô foods_raw "food_bisonte_ribeye_cotto" creato (draft).
+Ô£ô nutrient_values: 16 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_bisonte_ribeye_cotto" presente con 16 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.

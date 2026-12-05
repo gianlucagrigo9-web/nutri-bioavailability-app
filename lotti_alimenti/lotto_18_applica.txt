@@ -1,0 +1,94 @@
+# LOTTO 18 (serie 3, lotto 2 di 17) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_18_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 18 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_cipollotto_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170005 --food-id=food_cipollotto_raw --name-it="Cipollotto fresco (cipolla novella, bulbo e foglie)" --matrix-id=cipollotto --matrix-description-it="Cipollotto fresco" --baseline-cooking-state=raw --analogy-food-id=food_onion_raw --carotenoid-matrix-state=raw_intact --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cipollotto_raw"
+"### food_platessa_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174196 --food-id=food_platessa_raw --name-it="Platessa (pesce piatto), cruda" --matrix-id=platessa --matrix-description-it="Platessa (pesce piatto)" --baseline-cooking-state=raw --analogy-food-id=food_merluzzo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_platessa_raw"
+"### food_rombo_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173710 --food-id=food_rombo_raw --name-it="Rombo (turbot europeo), crudo" --matrix-id=rombo --matrix-description-it="Rombo (turbot europeo)" --baseline-cooking-state=raw --analogy-food-id=food_merluzzo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_rombo_raw"
+"### food_cervo_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173855 --food-id=food_cervo_raw --name-it="Cervo, carne cruda" --matrix-id=cervo --matrix-description-it="Cervo, carne" --baseline-cooking-state=raw --analogy-food-id=food_capra_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cervo_raw"
+"### food_filetto_di_maiale_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168249 --food-id=food_filetto_di_maiale_raw --name-it="Filetto di maiale, crudo" --matrix-id=filetto_di_maiale --matrix-description-it="Filetto di maiale" --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_filetto_di_maiale_raw"
+"### food_crusca_di_mais_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170289 --food-id=food_crusca_di_mais_raw --name-it="Crusca di mais, cruda" --matrix-id=crusca_di_mais --matrix-description-it="Crusca di mais" --baseline-cooking-state=raw --analogy-food-id=food_crusca_di_avena_raw --carotenoid-matrix-state=raw_intact --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_crusca_di_mais_raw"
+"### food_teff_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169747 --food-id=food_teff_raw --name-it="Teff, crudo (non cotto)" --matrix-id=teff --matrix-description-it="Teff" --baseline-cooking-state=raw --analogy-food-id=food_miglio_raw --carotenoid-matrix-state=raw_intact --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_teff_raw"
+"### food_farina_di_manioca_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=2512377 --food-id=food_farina_di_manioca_raw --name-it="Farina di manioca, cruda" --matrix-id=farina_di_manioca --matrix-description-it="Farina di manioca" --baseline-cooking-state=raw --analogy-food-id=food_potato_raw --botanical-family=Euphorbiaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_farina_di_manioca_raw"
+"### food_latte_evaporato_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172194 --food-id=food_latte_evaporato_raw --name-it="Latte evaporato, con vitamina A aggiunta" --matrix-id=latte_evaporato --matrix-description-it="Latte evaporato" --baseline-cooking-state=raw --analogy-food-id=food_milk_whole --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_latte_evaporato_raw"
+"### food_wurstel_di_manzo_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173862 --food-id=food_wurstel_di_manzo_raw --name-it="Wurstel di manzo, non riscaldato" --matrix-id=wurstel_di_manzo --matrix-description-it="Wurstel di manzo" --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_wurstel_di_manzo_raw"
+"### food_burro_di_anacardi_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170163 --food-id=food_burro_di_anacardi_raw --name-it="Burro di anacardi, non salato" --matrix-id=burro_di_anacardi --matrix-description-it="Burro di anacardi" --baseline-cooking-state=raw --analogy-food-id=food_anacardi_raw --botanical-family=Anacardiaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_burro_di_anacardi_raw"
+"### food_coregone_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173711 --food-id=food_coregone_raw --name-it="Coregone, crudo" --matrix-id=coregone --matrix-description-it="Coregone" --baseline-cooking-state=raw --analogy-food-id=food_merluzzo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_coregone_raw"
+"### food_fagiano_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174473 --food-id=food_fagiano_raw --name-it="Fagiano, carne cruda (senza pelle)" --matrix-id=fagiano --matrix-description-it="Fagiano" --baseline-cooking-state=raw --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagiano_raw"
+"### food_renna_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173853 --food-id=food_renna_raw --name-it="Renna (caribù), carne cruda" --matrix-id=renna --matrix-description-it="Renna" --baseline-cooking-state=raw --analogy-food-id=food_capra_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_renna_raw"
+"### food_rane_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168148 --food-id=food_rane_raw --name-it="Rane, cosce di rana crude" --matrix-id=rane --matrix-description-it="Rane" --baseline-cooking-state=raw --analogy-food-id=food_merluzzo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_rane_raw"
+"### food_lumache_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167744 --food-id=food_lumache_raw --name-it="Lumache, crude" --matrix-id=lumache --matrix-description-it="Lumache" --baseline-cooking-state=raw --analogy-food-id=food_vongole_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_lumache_raw"
+"### food_struzzo_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174481 --food-id=food_struzzo_raw --name-it="Struzzo, carne macinata cruda" --matrix-id=struzzo --matrix-description-it="Struzzo" --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_struzzo_raw"
+"### food_bisonte_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173851 --food-id=food_bisonte_raw --name-it="Bisonte, carne cruda (separable lean only)" --matrix-id=bisonte --matrix-description-it="Bisonte" --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bisonte_raw"
+"### food_concentrato_di_pomodoro" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170459 --food-id=food_concentrato_di_pomodoro --name-it="Concentrato di pomodoro, doppio concentrato" --matrix-id=concentrato_di_pomodoro --matrix-description-it="Concentrato di pomodoro" --baseline-cooking-state=cooked --analogy-food-id=food_pomodori_secchi_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_concentrato_di_pomodoro"
+"### food_pomodori_pelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170138 --food-id=food_pomodori_pelati --name-it="Pomodori pelati, in scatola (senza sale aggiunto)" --matrix-id=pomodori_pelati --matrix-description-it="Pomodori pelati, in scatola" --baseline-cooking-state=cooked --analogy-food-id=food_pomodori_secchi_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pomodori_pelati"
+"### food_burro_di_semi_di_girasole_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170155 --food-id=food_burro_di_semi_di_girasole_raw --name-it="Burro di semi di girasole, non salato" --matrix-id=burro_di_semi_di_girasole --matrix-description-it="Burro di semi di girasole" --baseline-cooking-state=raw --analogy-food-id=food_semi_di_girasole_tostati --botanical-family=Asteraceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_burro_di_semi_di_girasole_raw"
+"### food_finferli_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168422 --food-id=food_finferli_raw --name-it="Finferli (galletti), crudi" --matrix-id=funghi_finferli --matrix-description-it="Funghi finferli (galletti)" --baseline-cooking-state=raw --analogy-food-id=food_funghi_shiitake_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_finferli_raw"
+"### food_funghi_cremini_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168434 --food-id=food_funghi_cremini_raw --name-it="Funghi cremini (champignon bruni), crudi" --matrix-id=funghi_cremini --matrix-description-it="Funghi cremini (champignon bruni)" --baseline-cooking-state=raw --analogy-food-id=food_mushroom_white_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_funghi_cremini_raw"
+"### food_mais_dolce_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168397 --food-id=food_mais_dolce_in_scatola --name-it="Mais dolce, in scatola, scolato (sciacquato)" --matrix-id=mais_dolce_in_scatola --matrix-description-it="Mais dolce, in scatola" --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mais_dolce_in_scatola"
+"### food_ananas_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167767 --food-id=food_ananas_in_scatola --name-it="Ananas, in scatola, nel suo succo, scolato" --matrix-id=ananas_in_scatola --matrix-description-it="Ananas, in scatola, nel suo succo" --baseline-cooking-state=cooked --analogy-food-id=food_ananas_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Bromeliaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ananas_in_scatola"
+"### food_piselli_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170104 --food-id=food_piselli_in_scatola --name-it="Piselli, in scatola, scolati (senza sale aggiunto)" --matrix-id=piselli_in_scatola --matrix-description-it="Piselli, in scatola" --baseline-cooking-state=cooked --analogy-food-id=food_piselli_bolliti --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_piselli_in_scatola"
+"### food_pasta_di_grano_saraceno_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168906 --food-id=food_pasta_di_grano_saraceno_raw --name-it="Pasta di grano saraceno (soba), secca, cruda" --matrix-id=pasta_di_grano_saraceno --matrix-description-it="Pasta di grano saraceno" --baseline-cooking-state=raw --analogy-food-id=food_grano_saraceno_tostato_raw --botanical-family=Polygonaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pasta_di_grano_saraceno_raw"
+"### food_pasta_di_riso_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169742 --food-id=food_pasta_di_riso_raw --name-it="Pasta di riso, secca, cruda" --matrix-id=pasta_di_riso --matrix-description-it="Pasta di riso" --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pasta_di_riso_raw"
+Write-Host ""
+Write-Host "Finito il lotto 18. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

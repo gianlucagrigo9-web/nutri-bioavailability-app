@@ -1,0 +1,29 @@
+SERIE 4 - 315 alimenti preparati dall'agente diurno (lotti da 34 a 45)
+
+Sono gli alimenti della sezione "Pronti" che NON erano ancora stati eseguiti. Il file dei Pronti ne conta 779,
+ma 462 erano gia' stati caricati nelle serie precedenti (stesso numero FDC o stesso nome interno): li ho esclusi.
+Altre 2 voci sono state escluse perche' hanno lo stesso numero FDC di un'altra voce: food_radice_di_loto_cotta
+(FDC 168430) e food_coregone_cotto (FDC 174246). Restano 315 alimenti, in 12 lotti
+(11 da 28 + uno da 7). Come nelle serie 2 e 3 si applica direttamente, senza "prova": lo script si ferma da solo
+PRIMA di scrivere se qualcosa non va, e gli alimenti entrano come "bozza" (l'app mostra solo i "verificati").
+
+PRIMA DI INIZIARE
+Apri PowerShell nella cartella del progetto (C:\Users\inggr\Desktop\nutri-bioavailability-app) e scrivi:  git pull
+
+OPZIONE A - TUTTO IN UNA VOLTA (consigliata)
+1. Apri serie4_ESEGUI_TUTTO.txt (cartella lotti_alimenti) con il Blocco note, Ctrl+A, Ctrl+C.
+2. Incolla in PowerShell. Fa i lotti 34-45 uno dopo l'altro, circa 5 minuti l'uno: in tutto circa 1 ora.
+   NON chiudere la finestra e non mettere il PC in stand-by. Alla fine scrive il numero totale di righe con ERRORE.
+
+OPZIONE B - UN LOTTO ALLA VOLTA
+Per ogni lotto, nell'ordine (34, 35, ... 45): apri lotto_34_applica.txt, Ctrl+A, Ctrl+C, incolla in PowerShell,
+aspetta "Finito". L'ORDINE CONTA: alcuni alimenti usano come analogia un alimento inserito poco prima.
+
+DOPO
+Scrivimi "fatto" (anche a meta'): leggo gli esiti nei file esito_lotto_NN_applica.txt, non serve nessuno screenshot.
+Poi: query di controllo in Supabase e i due passi di promozione (promozione_1_prova.txt e promozione_2_applica.txt).
+
+NOTE
+- Se una riga mostra "ERRORE": quell'alimento non e' stato scritto, se ne parla dopo.
+- Se interrompi, rincolla lo stesso lotto: gli alimenti gia' presenti vengono rifiutati, gli altri completati.
+- Nei lotti 39 e 44 ci sono nomi con accenti (patè, caribù): se nell'esito compaiono caratteri strani, dimmelo.

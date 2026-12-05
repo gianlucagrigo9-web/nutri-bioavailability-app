@@ -123,7 +123,9 @@ function sleep(ms: number) {
 
 async function fetchFdcFood(fdcId: number, retried = false): Promise<FdcFoodDetail> {
   const url = `https://api.nal.usda.gov/fdc/v1/food/${fdcId}?api_key=${encodeURIComponent(USDA_FDC_API_KEY)}`;
-  const res = await fetch(url);
+  // Limite di attesa (2026-12-05): una risposta che non arriva mai non deve bloccare tutto il batch;
+  // l'errore viene intercettato dal chiamante e l'alimento risulta FOOD_UNREACHABLE.
+  const res = await fetch(url, { signal: AbortSignal.timeout(60_000) });
   if (res.status === 429) {
     if (retried) throw new Error(`HTTP 429 (rate limit) persistente per FDC ID ${fdcId} anche dopo un retry`);
     await sleep(10_000);

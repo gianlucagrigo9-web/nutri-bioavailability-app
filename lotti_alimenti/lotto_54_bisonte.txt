@@ -1,0 +1,13 @@
+# LOTTO 54 - solo il bisonte (controfiletto). Se si blocca piu di 2 minuti: Ctrl+C e dimmelo.
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_54_bisonte.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 54 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_bisonte_ribeye_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172599 --food-id=food_bisonte_ribeye_cotto --name-it="Bisonte, controfiletto (ribeye), bistecca da 1 pollice, cotto alla griglia" --matrix-id=bisonte_ribeye_cotto --matrix-description-it="Bisonte, controfiletto, cotto" --baseline-cooking-state=broiled --analogy-food-id=food_bisonte_girello_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bisonte_ribeye_cotto"
+Write-Host ""
+Write-Host "Finito il lotto 54. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

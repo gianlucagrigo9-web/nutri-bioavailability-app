@@ -1,0 +1,94 @@
+# LOTTO 65 (serie 6, lotto 11 di 18) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_65_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 65 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_manzo_stinco_posteriore_nz_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173104 --food-id=food_manzo_stinco_posteriore_nz_cotto --name-it="Manzo, Nuova Zelanda, stinco posteriore, magro e grasso, cotto (brasato)" --matrix-id=manzo_stinco_posteriore_nz_cotto --matrix-description-it="Manzo, Nuova Zelanda, stinco posteriore, cotto" --baseline-cooking-state=braised --analogy-food-id=food_bistecca_di_manzo_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_stinco_posteriore_nz_cotto"
+"### food_ostriche_selvatiche_cotte" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175171 --food-id=food_ostriche_selvatiche_cotte --name-it="Ostriche, selvatiche, cotte a calore secco" --matrix-id=ostriche_selvatiche_cotte --matrix-description-it="Ostriche selvatiche, cotte a calore secco" --baseline-cooking-state=dry_heat_cooked --analogy-food-id=food_ostriche_cotte --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ostriche_selvatiche_cotte"
+"### food_prosciutto_stinco_succhi_naturali_non_riscaldato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168343 --food-id=food_prosciutto_stinco_succhi_naturali_non_riscaldato --name-it="Prosciutto cotto con succhi naturali, stinco, non riscaldato" --matrix-id=prosciutto_stinco_succhi_naturali_non_riscaldato --matrix-description-it="Prosciutto con succhi naturali, stinco, non riscaldato" --baseline-cooking-state=unheated --analogy-food-id=food_lonza_di_maiale_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_prosciutto_stinco_succhi_naturali_non_riscaldato"
+"### food_prosciutto_stinco_succhi_naturali_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169171 --food-id=food_prosciutto_stinco_succhi_naturali_cotto --name-it="Prosciutto cotto con succhi naturali, stinco, arrosto" --matrix-id=prosciutto_stinco_succhi_naturali_cotto --matrix-description-it="Prosciutto con succhi naturali, stinco, cotto" --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_prosciutto_stinco_succhi_naturali_cotto"
+"### food_crema_sostitutiva_liquida_oli_vegetali_soia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171261 --food-id=food_crema_sostitutiva_liquida_oli_vegetali_soia --name-it="Sostituto della panna, liquido, con olio vegetale idrogenato e proteina di soia" --matrix-id=crema_sostitutiva_liquida_oli_vegetali_soia --matrix-description-it="Sostituto della panna liquido, olio vegetale idrogenato e proteina di soia" --baseline-cooking-state=raw --analogy-food-id=food_olio_di_girasole_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_crema_sostitutiva_liquida_oli_vegetali_soia"
+"### food_manzo_nz_interno_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174726 --food-id=food_manzo_nz_interno_raw --name-it="Manzo, Nuova Zelanda, importato, taglio interno (inside), crudo" --matrix-id=manzo_nz_interno_raw --matrix-description-it="Manzo Nuova Zelanda, taglio interno, crudo" --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_nz_interno_raw"
+"### food_salmone_sockeye_in_scatola_contenuto_totale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175174 --food-id=food_salmone_sockeye_in_scatola_contenuto_totale --name-it="Salmone sockeye, in scatola, contenuto totale (con liquido e lische)" --matrix-id=salmone_sockeye_in_scatola_totale --matrix-description-it="Salmone sockeye in scatola, contenuto totale della latta" --baseline-cooking-state=canned --analogy-food-id=food_tonno_in_scatola_acqua --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salmone_sockeye_in_scatola_contenuto_totale"
+"### food_riso_integrale_grano_medio_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168875 --food-id=food_riso_integrale_grano_medio_cotto --name-it="Riso integrale, grano medio, cotto (bollito)" --matrix-id=riso_integrale_grano_medio_cotto --matrix-description-it="Riso integrale a grano medio, cotto" --baseline-cooking-state=boiled --analogy-food-id=food_riso_integrale_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_riso_integrale_grano_medio_cotto"
+"### food_panna_half_and_half_fatfree_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172212 --food-id=food_panna_half_and_half_fatfree_raw --name-it="Panna da caffè half and half (metà panna, metà latte), senza grassi" --matrix-id=panna_half_and_half_fatfree_raw --matrix-description-it="Half and half, senza grassi" --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panna_half_and_half_fatfree_raw"
+"### food_manzo_knuckle_nz_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173085 --food-id=food_manzo_knuckle_nz_cotto --name-it="Manzo, Nuova Zelanda, importato, knuckle (noce), cotto, saltato in padella rapidamente" --matrix-id=manzo_knuckle_nz_cotto --matrix-description-it="Manzo, Nuova Zelanda, knuckle, cotto" --baseline-cooking-state=fried --analogy-food-id=food_bistecca_di_manzo_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_knuckle_nz_cotto"
+"### food_pollo_fuso_pelle_arrosto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173612 --food-id=food_pollo_fuso_pelle_arrosto --name-it="Pollo, fuso (drumstick), con pelle, cotto, arrosto" --matrix-id=pollo_fuso_pelle_arrosto --matrix-description-it="Pollo, fuso, con pelle, arrosto" --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_fuso_pelle_arrosto"
+"### food_fagioli_pinto_bolliti_senza_sale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175200 --food-id=food_fagioli_pinto_bolliti_senza_sale --name-it="Fagioli pinto, semi maturi, bolliti, senza sale" --matrix-id=fagioli_pinto_bolliti_senza_sale --matrix-description-it="Fagioli pinto, bolliti, senza sale" --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_cannellini_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_pinto_bolliti_senza_sale"
+"### food_riso_integrale_parboiled_unclebens_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173263 --food-id=food_riso_integrale_parboiled_unclebens_cotto --name-it="Riso integrale parboiled, cotto (UNCLE BEN'S)" --matrix-id=riso_integrale_parboiled_unclebens_cotto --matrix-description-it="Riso integrale parboiled, cotto" --baseline-cooking-state=boiled --analogy-food-id=food_riso_integrale_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_riso_integrale_parboiled_unclebens_cotto"
+"### food_salmone_sockeye_affumicato_pelle_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169813 --food-id=food_salmone_sockeye_affumicato_pelle_raw --name-it="Salmone rosso (sockeye), filetti con pelle, affumicato (Alaska Native)" --matrix-id=salmone_sockeye_affumicato_pelle_raw --matrix-description-it="Salmone sockeye, filetti con pelle, affumicato" --baseline-cooking-state=smoked --analogy-food-id=food_salmon_cooked --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salmone_sockeye_affumicato_pelle_raw"
+"### food_panna_acida_light_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171256 --food-id=food_panna_acida_light_raw --name-it="Panna acida, a basso contenuto di grassi, fermentata" --matrix-id=panna_acida_light_raw --matrix-description-it="Panna acida, a basso contenuto di grassi" --baseline-cooking-state=raw --analogy-food-id=food_panna_acida_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panna_acida_light_raw"
+"### food_panna_montata_spray_pressurizzata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170860 --food-id=food_panna_montata_spray_pressurizzata --name-it="Panna montata in bomboletta spray, pressurizzata" --matrix-id=panna_montata_spray_pressurizzata --matrix-description-it="Panna montata in bomboletta, pressurizzata" --baseline-cooking-state=raw --analogy-food-id=food_panna_densa_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panna_montata_spray_pressurizzata"
+"### food_pollo_fuso_pelle_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172373 --food-id=food_pollo_fuso_pelle_raw --name-it="Pollo, fuso (drumstick), con pelle, crudo" --matrix-id=pollo_fuso_pelle_raw --matrix-description-it="Pollo, fuso, con pelle, crudo" --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_fuso_pelle_raw"
+"### food_fagioli_bianchi_piccoli_bolliti_senza_sale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173750 --food-id=food_fagioli_bianchi_piccoli_bolliti_senza_sale --name-it="Fagioli bianchi piccoli (navy), semi maturi, bolliti, senza sale" --matrix-id=fagioli_bianchi_piccoli_bolliti_senza_sale --matrix-description-it="Fagioli bianchi piccoli, bolliti, senza sale" --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_cannellini_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_bianchi_piccoli_bolliti_senza_sale"
+"### food_fichi_secchi_stufati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174666 --food-id=food_fichi_secchi_stufati --name-it="Fichi secchi, stufati" --matrix-id=fichi_secchi_stufati --matrix-description-it="Fichi secchi, cotti in acqua (stufati)" --baseline-cooking-state=cooked --analogy-food-id=food_fichi_secchi_raw --botanical-family=Moraceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fichi_secchi_stufati"
+"### food_burro_di_cacao_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171421 --food-id=food_burro_di_cacao_raw --name-it="Burro di cacao" --matrix-id=burro_di_cacao_raw --matrix-description-it="Burro di cacao, grasso vegetale puro dal seme di cacao" --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_raw --botanical-family=Malvaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_burro_di_cacao_raw"
+"### food_olio_di_babassu_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171428 --food-id=food_olio_di_babassu_raw --name-it="Olio di babassu" --matrix-id=olio_di_babassu_raw --matrix-description-it="Olio di babassu" --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_raw --botanical-family=Arecaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_olio_di_babassu_raw"
+"### food_olio_di_nocciolo_di_albicocca_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171032 --food-id=food_olio_di_nocciolo_di_albicocca_raw --name-it="Olio di nocciolo di albicocca" --matrix-id=olio_di_nocciolo_di_albicocca_raw --matrix-description-it="Olio di nocciolo di albicocca" --baseline-cooking-state=raw --analogy-food-id=food_olio_di_girasole_raw --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_olio_di_nocciolo_di_albicocca_raw"
+"### food_barbabietola_harvard_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170479 --food-id=food_barbabietola_harvard_scatola --name-it="Barbabietola rossa, harvard, in scatola (agrodolce)" --matrix-id=barbabietola_harvard_scatola --matrix-description-it="Barbabietola rossa in scatola, preparazione harvard agrodolce" --baseline-cooking-state=cooked --analogy-food-id=food_barbabietola_rossa_raw --botanical-family=Amaranthaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_barbabietola_harvard_scatola"
+"### food_fagioli_bianchi_piccoli_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173749 --food-id=food_fagioli_bianchi_piccoli_raw --name-it="Fagioli bianchi piccoli (navy), semi maturi, crudi" --matrix-id=fagioli_bianchi_piccoli_raw --matrix-description-it="Fagioli bianchi piccoli, secchi, crudi" --baseline-cooking-state=raw --analogy-food-id=food_fagioli_cannellini_secchi_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_bianchi_piccoli_raw"
+"### food_riso_parboiled_non_arricchito_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169759 --food-id=food_riso_parboiled_non_arricchito_cotto --name-it="Riso bianco, parboiled, non arricchito, cotto" --matrix-id=riso_parboiled_non_arricchito_cotto --matrix-description-it="Riso bianco a chicco lungo, parboiled, non arricchito, cotto" --baseline-cooking-state=cooked --analogy-food-id=food_riso_bianco_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_riso_parboiled_non_arricchito_cotto"
+"### food_riso_integrale_parboiled_unclebens_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168876 --food-id=food_riso_integrale_parboiled_unclebens_raw --name-it="Riso integrale parboiled, crudo (UNCLE BEN'S)" --matrix-id=riso_integrale_parboiled_unclebens_raw --matrix-description-it="Riso integrale parboiled, secco, crudo" --baseline-cooking-state=raw --analogy-food-id=food_riso_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_riso_integrale_parboiled_unclebens_raw"
+"### food_agnello_grasso_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172656 --food-id=food_agnello_grasso_cotto --name-it="Agnello, grasso intermuscolare (seam fat), cotto" --matrix-id=agnello_grasso_cotto --matrix-description-it="Agnello, grasso intermuscolare, cotto" --baseline-cooking-state=cooked --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_grasso_cotto"
+"### food_frattaglie_di_pollo_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171057 --food-id=food_frattaglie_di_pollo_raw --name-it="Frattaglie di pollo (fegato, cuore, ventriglio), crude" --matrix-id=frattaglie_di_pollo_raw --matrix-description-it="Frattaglie di pollo, crude" --baseline-cooking-state=raw --analogy-food-id=food_fegato_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_frattaglie_di_pollo_raw"
+Write-Host ""
+Write-Host "Finito il lotto 65. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

@@ -1,0 +1,94 @@
+# LOTTO 34 (serie 4, lotto 1 di 12) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_34_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 34 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_mela_secca_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171691 --food-id=food_mela_secca_raw --name-it="Mela, secca (disidratata, solforata)" --matrix-id=mela_secca --matrix-description-it="Mela, secca (disidratata, solforata)" --baseline-cooking-state=raw --analogy-food-id=food_apple_with_skin_raw --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mela_secca_raw"
+"### food_banana_chips_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168849 --food-id=food_banana_chips_raw --name-it="Banana, chips (snack essiccato/fritto)" --matrix-id=banana_chips --matrix-description-it="Banana, chips (snack essiccato/fritto)" --baseline-cooking-state=raw --analogy-food-id=food_dates_raw --botanical-family=Musaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_banana_chips_raw"
+"### food_pollo_fritto_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170718 --food-id=food_pollo_fritto_fast_food --name-it="Pollo, impanato e fritto, pezzi senza osso, semplice (fast food)" --matrix-id=pollo_fritto_fast_food --matrix-description-it="Pollo, impanato e fritto, pezzi senza osso, semplice (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_fritto_fast_food"
+"### food_patatine_fritte_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170698 --food-id=food_patatine_fritte_fast_food --name-it="Patatine fritte in olio vegetale (fast food)" --matrix-id=patatine_fritte_fast_food --matrix-description-it="Patatine fritte in olio vegetale (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_fritte_fast_food"
+"### food_sandwich_roast_beef_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170695 --food-id=food_sandwich_roast_beef_fast_food --name-it="Sandwich di roast beef, semplice (fast food)" --matrix-id=sandwich_roast_beef_fast_food --matrix-description-it="Sandwich di roast beef, semplice (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sandwich_roast_beef_fast_food"
+"### food_taco_manzo_formaggio_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170689 --food-id=food_taco_manzo_formaggio_fast_food --name-it="Taco, guscio rigido, con manzo, formaggio e lattuga (fast food)" --matrix-id=taco_manzo_formaggio_fast_food --matrix-description-it="Taco, guscio rigido, con manzo, formaggio e lattuga (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_taco_manzo_formaggio_fast_food"
+"### food_sandwich_pesce_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170296 --food-id=food_sandwich_pesce_fast_food --name-it="Sandwich di pesce con salsa tartara (fast food)" --matrix-id=sandwich_pesce_fast_food --matrix-description-it="Sandwich di pesce con salsa tartara (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_merluzzo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sandwich_pesce_fast_food"
+"### food_sandwich_sub_affettati_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170696 --food-id=food_sandwich_sub_affettati_fast_food --name-it="Panino sub con affettati misti, lattuga e pomodoro, pane bianco (fast food)" --matrix-id=sandwich_sub_affettati_fast_food --matrix-description-it="Panino sub con affettati misti, lattuga e pomodoro, pane bianco (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sandwich_sub_affettati_fast_food"
+"### food_burrito_fagioli_formaggio_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172039 --food-id=food_burrito_fagioli_formaggio_fast_food --name-it="Burrito con fagioli e formaggio (fast food)" --matrix-id=burrito_fagioli_formaggio_fast_food --matrix-description-it="Burrito con fagioli e formaggio (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw --is-fortified-folate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_burrito_fagioli_formaggio_fast_food"
+"### food_biscuit_pollo_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173268 --food-id=food_biscuit_pollo_fast_food --name-it="Biscuit con filetto di pollo croccante (fast food)" --matrix-id=biscuit_pollo_fast_food --matrix-description-it="Biscuit con filetto di pollo croccante (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_biscuit_pollo_fast_food"
+"### food_nachos_manzo_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170292 --food-id=food_nachos_manzo_fast_food --name-it="Nachos con formaggio, fagioli, carne macinata e pomodoro (fast food)" --matrix-id=nachos_manzo_fast_food --matrix-description-it="Nachos con formaggio, fagioli, carne macinata e pomodoro (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_nachos_manzo_fast_food"
+"### food_croissant_prosciutto_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173270 --food-id=food_croissant_prosciutto_fast_food --name-it="Croissant con uovo, formaggio e prosciutto cotto (fast food)" --matrix-id=croissant_prosciutto_fast_food --matrix-description-it="Croissant con uovo, formaggio e prosciutto cotto (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_croissant_prosciutto_fast_food"
+"### food_hamburger_condimenti_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173317 --food-id=food_hamburger_condimenti_fast_food --name-it="Hamburger, patty unico grande, con condimenti, verdure e maionese (fast food)" --matrix-id=hamburger_condimenti_fast_food --matrix-description-it="Hamburger, patty unico grande, con condimenti, verdure e maionese (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_hamburger_condimenti_fast_food"
+"### food_panino_pollo_sottaceti_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170295 --food-id=food_panino_pollo_sottaceti_fast_food --name-it="Panino di pollo, filetto semplice con sottaceti (fast food)" --matrix-id=panino_pollo_sottaceti_fast_food --matrix-description-it="Panino di pollo, filetto semplice con sottaceti (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_pollo_sottaceti_fast_food"
+"### food_panino_pollo_crispy_lattuga_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170318 --food-id=food_panino_pollo_crispy_lattuga_fast_food --name-it="Panino di pollo, filetto croccante con lattuga e maionese (fast food)" --matrix-id=panino_pollo_crispy_lattuga_fast_food --matrix-description-it="Panino di pollo, filetto croccante con lattuga e maionese (fast food)" --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_pollo_crispy_lattuga_fast_food"
+"### food_formaggio_americano_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171289 --food-id=food_formaggio_americano_raw --name-it="Formaggio americano, processato, pastorizzato" --matrix-id=formaggio_americano --matrix-description-it="Formaggio americano, processato, pastorizzato" --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formaggio_americano_raw"
+"### food_prosciutto_di_tacchino" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168092 --food-id=food_prosciutto_di_tacchino --name-it="Prosciutto di tacchino, affettato, extra lean (deli)" --matrix-id=prosciutto_di_tacchino --matrix-description-it="Prosciutto di tacchino, affettato, extra lean" --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_prosciutto_di_tacchino"
+"### food_formaggio_svizzero_processato_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170855 --food-id=food_formaggio_svizzero_processato_raw --name-it="Formaggio svizzero, processato, pastorizzato" --matrix-id=formaggio_svizzero_processato --matrix-description-it="Formaggio svizzero, processato, pastorizzato" --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formaggio_svizzero_processato_raw"
+"### food_formaggio_cottage_magro_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=328841 --food-id=food_formaggio_cottage_magro_raw --name-it="Formaggio cottage, magro (2% di grassi)" --matrix-id=formaggio_cottage_magro --matrix-description-it="Formaggio cottage, magro, 2% di grassi" --baseline-cooking-state=raw --analogy-food-id=food_ricotta --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formaggio_cottage_magro_raw"
+"### food_ricotta_parzialmente_scremata_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171248 --food-id=food_ricotta_parzialmente_scremata_raw --name-it="Ricotta, parzialmente scremata" --matrix-id=ricotta_parzialmente_scremata --matrix-description-it="Ricotta, parzialmente scremata" --baseline-cooking-state=raw --analogy-food-id=food_ricotta --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ricotta_parzialmente_scremata_raw"
+"### food_formaggio_spalmabile_americano_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171254 --food-id=food_formaggio_spalmabile_americano_raw --name-it="Formaggio spalmabile americano, processato, pastorizzato" --matrix-id=formaggio_spalmabile_americano --matrix-description-it="Formaggio spalmabile americano, processato, pastorizzato" --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formaggio_spalmabile_americano_raw"
+"### food_zuppa_di_cipolla_crema" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171552 --food-id=food_zuppa_di_cipolla_crema --name-it="Zuppa di cipolle, crema, in scatola condensata" --matrix-id=zuppa_di_cipolla_crema --matrix-description-it="Zuppa di cipolle, crema, in scatola condensata" --baseline-cooking-state=cooked --analogy-food-id=food_onion_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_di_cipolla_crema"
+"### food_zuppa_di_piselli" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171554 --food-id=food_zuppa_di_piselli --name-it="Zuppa di piselli verdi, in scatola condensata" --matrix-id=zuppa_di_piselli --matrix-description-it="Zuppa di piselli verdi, in scatola condensata" --baseline-cooking-state=cooked --analogy-food-id=food_peas_green_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_di_piselli"
+"### food_funghi_shiitake_secchi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168436 --food-id=food_funghi_shiitake_secchi --name-it="Funghi shiitake, secchi" --matrix-id=funghi_shiitake_secchi --matrix-description-it="Funghi shiitake, secchi" --baseline-cooking-state=dried --analogy-food-id=food_funghi_shiitake_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_funghi_shiitake_secchi"
+"### food_zuppa_di_fagioli_neri" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171141 --food-id=food_zuppa_di_fagioli_neri --name-it="Zuppa di fagioli neri, in scatola condensata" --matrix-id=zuppa_di_fagioli_neri --matrix-description-it="Zuppa di fagioli neri, in scatola condensata" --baseline-cooking-state=cooked --analogy-food-id=food_fagioli_neri_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_di_fagioli_neri"
+"### food_zuppa_di_patate_crema" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171158 --food-id=food_zuppa_di_patate_crema --name-it="Zuppa di patate, crema, in scatola condensata" --matrix-id=zuppa_di_patate_crema --matrix-description-it="Zuppa di patate, crema, in scatola condensata" --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_di_patate_crema"
+"### food_zuppa_di_pollo_crema" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171146 --food-id=food_zuppa_di_pollo_crema --name-it="Zuppa di pollo, crema, in scatola condensata" --matrix-id=zuppa_di_pollo_crema --matrix-description-it="Zuppa di pollo, crema, in scatola condensata" --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_di_pollo_crema"
+"### food_salsa_marinara" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171192 --food-id=food_salsa_marinara --name-it="Salsa per pasta tipo marinara, pronta all'uso" --matrix-id=salsa_marinara --matrix-description-it="Salsa per pasta tipo marinara, pronta all'uso" --baseline-cooking-state=cooked --analogy-food-id=food_tomato_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_marinara"
+Write-Host ""
+Write-Host "Finito il lotto 34. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

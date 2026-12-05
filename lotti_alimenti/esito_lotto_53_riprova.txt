@@ -1,0 +1,23 @@
+﻿LOTTO 53 RIPROVA - 11/30/2026 22:33:45
+### food_fiocchi_di_latte_magri_senza_sodio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168114 --food-id=food_fiocchi_di_latte_magri_senza_sodio --name-it=Fiocchi di latte magri 1%, senza sodio aggiunto --matrix-id=fiocchi_di_latte_magri_senza_sodio --matrix-description-it=Fiocchi di latte magri 1%, senza sodio aggiunto --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cottage_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_fiocchi_di_latte_magri_senza_sodio  fdc_id=168114  matrix_id=fiocchi_di_latte_magri_senza_sodio  analogia dichiarata=food_formaggio_cottage_raw
+
+FDC description: "Cheese, cottage, lowfat, 1% milkfat, no sodium added"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: fiocchi_di_latte_magri_senza_sodio ("Fiocchi di latte magri 1%, senza sodio aggiunto")
++ foods_raw: food_fiocchi_di_latte_magri_senza_sodio ("Fiocchi di latte magri 1%, senza sodio aggiunto", matrix=fiocchi_di_latte_magri_senza_sodio, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=168114, fdc_name="Cheese, cottage, lowfat, 1% milkfat, no sodium added", verification_status=draft) -- attributi categorici per analogia dichiarata con food_formaggio_cottage_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "fiocchi_di_latte_magri_senza_sodio" creata.
+Ô£ô foods_raw "food_fiocchi_di_latte_magri_senza_sodio" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_fiocchi_di_latte_magri_senza_sodio" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.

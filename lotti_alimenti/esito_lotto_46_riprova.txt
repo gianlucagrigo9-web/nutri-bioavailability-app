@@ -1,0 +1,46 @@
+﻿LOTTO 46 RIPROVA - 11/17/2026 20:39:37
+### food_galette_di_riso
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170250 --food-id=food_galette_di_riso --name-it=Galette di riso integrale, non salate --matrix-id=galette_di_riso --matrix-description-it=Galette di riso integrale, non salate --baseline-cooking-state=cooked --analogy-food-id=food_riso_integrale_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_galette_di_riso  fdc_id=170250  matrix_id=galette_di_riso  analogia dichiarata=food_riso_integrale_cotto
+
+FDC description: "Snacks, rice cakes, brown rice, plain, unsalted"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: galette_di_riso ("Galette di riso integrale, non salate")
++ foods_raw: food_galette_di_riso ("Galette di riso integrale, non salate", matrix=galette_di_riso, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Poaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170250, fdc_name="Snacks, rice cakes, brown rice, plain, unsalted", verification_status=draft) -- attributi categorici per analogia dichiarata con food_riso_integrale_cotto
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "galette_di_riso" creata.
+Ô£ô foods_raw "food_galette_di_riso" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_galette_di_riso" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_patata_buccia_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170032 --food-id=food_patata_buccia_raw --name-it=Patata, buccia, cruda --matrix-id=patata_buccia --matrix-description-it=Patata, buccia --baseline-cooking-state=raw --analogy-food-id=food_potato_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_patata_buccia_raw  fdc_id=170032  matrix_id=patata_buccia  analogia dichiarata=food_potato_raw
+
+FDC description: "Potatoes, raw, skin"
+Nutrienti estratti (14/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): beta_carotene_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: patata_buccia ("Patata, buccia")
++ foods_raw: food_patata_buccia_raw ("Patata, buccia, cruda", matrix=patata_buccia, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Solanaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170032, fdc_name="Potatoes, raw, skin", verification_status=draft) -- attributi categorici per analogia dichiarata con food_potato_raw
++ nutrient_values: 14 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "patata_buccia" creata.
+Ô£ô foods_raw "food_patata_buccia_raw" creato (draft).
+Ô£ô nutrient_values: 14 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_patata_buccia_raw" presente con 14 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.

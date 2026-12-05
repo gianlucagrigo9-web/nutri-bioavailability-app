@@ -284,15 +284,15 @@ function MetricRow({
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="border-b border-indigo-900/40 last:border-b-0 py-2">
+    <div className="border-b border-stone-100 last:border-b-0 py-2">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
         className="w-full flex justify-between items-center text-left"
       >
         <div>
-          <span className="text-sm text-indigo-100 block">{label}</span>
-          <span className="text-[9px] text-indigo-400 font-mono">
+          <span className="text-sm text-stone-700 block">{label}</span>
+          <span className="text-[10px] text-stone-400 font-mono">
             {result.verificationStatus === 'draft' ? 'draft' : 'verified'}
             {result.bioavailabilityAdjusted === false ? ' · composizione grezza' : ''}
             {gap?.unavailable ? ' · dato non disponibile' : gap && gap.foodsWithGap.length > 0 ? ' · dato parziale' : ''}
@@ -300,22 +300,22 @@ function MetricRow({
             {open ? '▲' : '▼'}
           </span>
         </div>
-        <span className="text-xl font-black text-white shrink-0 ml-3">
+        <span className="text-lg font-semibold text-stone-900 tabular-nums shrink-0 ml-3">
           {gap?.unavailable ? (
             <span title="Dato non disponibile in letteratura (o non ancora inserito): non significa che il nutriente valga zero.">n.d.</span>
           ) : (
             <>
               {Number.isFinite(result.value) ? result.value.toFixed(2) : result.value}
-              <span className="text-xs text-indigo-300 ml-1">{unit}</span>
+              <span className="text-xs font-normal text-stone-400 ml-1">{unit}</span>
             </>
           )}
         </span>
       </button>
 
       {open && (
-        <div className="mt-2 bg-indigo-900/40 rounded-xl p-3 text-xs text-indigo-100 space-y-1">
+        <div className="mt-2 bg-stone-50 rounded-xl p-3 text-xs text-stone-600 space-y-1">
           {gap && gap.foodsWithGap.length > 0 && (
-            <div className="text-amber-300">
+            <div className="text-amber-700">
               {gap.unavailable
                 ? 'Dato non disponibile in letteratura (o non ancora inserito) per: '
                 : 'Attenzione, dato mancante per: '}
@@ -326,22 +326,22 @@ function MetricRow({
             </div>
           )}
           <div>
-            <span className="text-indigo-400">Livello di evidenza:</span> {result.evidenceLevel}/5
+            <span className="text-stone-500">Livello di evidenza:</span> {result.evidenceLevel}/5
           </div>
           <div>
-            <span className="text-indigo-400">Intervallo di confidenza:</span>{' '}
+            <span className="text-stone-500">Intervallo di confidenza:</span>{' '}
             {result.confidenceLow !== null && result.confidenceHigh !== null
               ? `${result.confidenceLow.toFixed(2)} – ${result.confidenceHigh.toFixed(2)} ${unit}`
               : 'non disponibile (la fonte non pubblica un range)'}
           </div>
           <div>
-            <span className="text-indigo-400">Modello di assorbimento:</span>{' '}
+            <span className="text-stone-500">Modello di assorbimento:</span>{' '}
             {result.bioavailabilityAdjusted === false
               ? 'nessuno — valore di composizione grezza (vedi docs/PRD.md §4.0/§4.5)'
               : 'applicato'}
           </div>
           <div>
-            <span className="text-indigo-400">Fonti:</span>
+            <span className="text-stone-500">Fonti:</span>
             <ul className="list-disc list-inside">
               {result.sourceIds.map((sid) => {
                 const src = sourcesMap[sid];
@@ -353,7 +353,7 @@ function MetricRow({
                 return (
                   <li key={sid}>
                     {isEstimate && (
-                      <span className="inline-block bg-amber-500/20 text-amber-400 text-[9px] font-bold px-1.5 py-0.5 rounded mr-1 align-middle">
+                      <span className="inline-block bg-amber-100 text-amber-800 text-[9px] font-bold px-1.5 py-0.5 rounded mr-1 align-middle">
                         STIMA
                       </span>
                     )}
@@ -368,7 +368,7 @@ function MetricRow({
                     ) : (
                       <>
                         {sid}{' '}
-                        <span className="text-indigo-400">
+                        <span className="text-stone-500">
                           (citazione completa in docs/PRD.md / nei commenti del motore, non ancora in tabella sources)
                         </span>
                       </>
@@ -379,6 +379,39 @@ function MetricRow({
             </ul>
           </div>
         </div>
+      )}
+    </div>
+  );
+}
+
+// Riquadro di un risultato (ferro, zinco, MACs...): etichetta, valore e, se
+// presente, lo stato Verified/Draft del modello di assorbimento.
+function ResultTile({
+  label,
+  sub,
+  status,
+  valueClass = 'text-stone-900',
+  children,
+}: {
+  label: string;
+  sub?: string;
+  status?: string;
+  valueClass?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <div className="bg-stone-50 border border-stone-100 rounded-xl p-3 min-w-0">
+      <span className="text-xs font-medium text-stone-600 block leading-tight">{label}</span>
+      {sub && <span className="text-[10px] text-stone-400 block leading-tight">{sub}</span>}
+      <strong className={`text-xl font-semibold tabular-nums block mt-1.5 leading-tight ${valueClass}`}>{children}</strong>
+      {status !== undefined && (
+        <span
+          className={`inline-block mt-1.5 text-[10px] font-medium rounded-full px-1.5 py-0.5 ${
+            status === 'draft' ? 'bg-amber-50 text-amber-700' : 'bg-emerald-50 text-emerald-700'
+          }`}
+        >
+          {status === 'draft' ? 'Draft' : 'Verified'}
+        </span>
       )}
     </div>
   );
@@ -536,11 +569,11 @@ export default function Home() {
   }, []);
 
   if (loading) {
-    return <div className="p-10 text-slate-600 font-sans">Sincronizzazione con Supabase in corso...</div>;
+    return <div className="p-10 text-stone-500 font-sans">Sincronizzazione con Supabase in corso...</div>;
   }
 
   if (error) {
-    return <div className="p-10 text-rose-600 font-sans">{error}</div>;
+    return <div className="p-10 text-red-700 font-sans">{error}</div>;
   }
 
   // visibleFoodIds (alimenti ammessi per il tipo di dieta) e' calcolato piu'
@@ -744,6 +777,14 @@ export default function Home() {
   const ironGap = gapOf('iron_mg');
   const zincGap = gapOf('zinc_mg');
   const calciumGap = gapOf('calcium_mg');
+  // Il modello del calcio (Weaver 2024) dipende anche da ossalati e fitati:
+  // se un alimento che porta calcio non ha questi dati, il motore li conta
+  // come 0 e l'assorbimento puo' risultare sovrastimato. Lo diciamo accanto
+  // al risultato (lista degli alimenti coinvolti).
+  const calciumInhibitorGap = describeNutrientGap(
+    currentMealFoods.filter((f) => f.calcium_mg > 0),
+    ['oxalates_mg', 'phytates_mg']
+  );
   const vitCGap = gapOf('vitamin_c_mg');
   const phytatesGap = gapOf('phytates_mg');
   const macsGap = gapOf('macs_mg');
@@ -766,382 +807,56 @@ export default function Home() {
   const ND_TITLE = 'Dato non disponibile in letteratura (o non ancora inserito): non significa che il nutriente valga zero.';
 
   return (
-    <div className="min-h-screen bg-slate-50 p-6 md:p-10 font-sans">
-      <div className="max-w-7xl mx-auto">
-        <header className="mb-10 flex items-start justify-between gap-6">
-          <div>
-            <h1 className="text-4xl font-extrabold text-slate-800 mb-2">Simulatore Bio-Nutrizionale</h1>
-            <p className="text-slate-500">
-              Meal Builder sul Golden Set verificato: interazioni sinergiche e inibitorie, ogni numero con fonte —
-              apri &quot;perché questo numero?&quot; su qualunque valore.
-            </p>
+    <div className="min-h-screen bg-stone-50 text-stone-800 font-sans antialiased">
+      <header className="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-stone-200">
+        <div className="max-w-[1440px] mx-auto px-4 md:px-8 h-14 flex items-center justify-between gap-4">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <span className="h-2.5 w-2.5 rounded-full bg-emerald-600 shrink-0" aria-hidden="true" />
+            <h1 className="text-base font-semibold text-stone-900 truncate">Simulatore Bio-Nutrizionale</h1>
           </div>
           <a
             href="/admin/data-entry"
-            className="shrink-0 text-xs font-semibold text-indigo-600 hover:text-indigo-800 underline"
+            className="shrink-0 text-xs font-medium text-stone-500 hover:text-emerald-700 transition-colors"
           >
             Pannello data-entry →
           </a>
-        </header>
+        </div>
+      </header>
+
+      <main className="max-w-[1440px] mx-auto px-4 md:px-8 py-6 md:py-8">
+        <p className="text-sm text-stone-500 max-w-3xl mb-6">
+          Costruisci un piatto dalla dispensa e guarda quanto ferro, zinco e calcio assorbi davvero, tenendo conto di
+          cottura e interazioni. Ogni numero ha una fonte: apri &quot;perché questo numero?&quot; su qualunque valore.
+        </p>
 
         {foods.length === 0 && (
-          <p className="text-slate-500 mb-6">
+          <p className="text-sm text-stone-600 bg-white border border-stone-200 rounded-xl p-4 mb-6">
             Nessun alimento con verification_status=&apos;verified&apos; trovato. Hai eseguito golden_set_foods.sql e
             golden_set_promote_verified.sql su questo progetto Supabase?
           </p>
         )}
 
-        {/* HUD RISULTATI MOTORE (Fisso in alto) */}
-        <div className="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 mb-10 sticky top-4 z-10">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-            <div className="md:col-span-2 flex flex-col justify-between">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-slate-400 mb-4 border-b border-slate-100 pb-2">
-                Assorbimento Reale (Pasto Totale)
-              </h4>
-              {hasScannedItems && (
-                <p className="text-[10px] text-amber-600 font-medium -mt-3 mb-3 leading-snug">
-                  ⚠️ Il pasto contiene un prodotto scansionato (vedi legenda sotto): il badge Verified/Draft
-                  qui sopra riguarda solo il modello di assorbimento, non la qualità del dato del prodotto —
-                  i punteggi possono quindi essere meno accurati di quanto indicato.
-                </p>
-              )}
-              <div className="grid grid-cols-3 gap-4">
-                <div className="bg-indigo-950 p-4 rounded-xl">
-                  <span className="text-xs text-indigo-200 block mb-1">Ferro (Eq.2 H&H)</span>
-                  <strong className="text-2xl text-white block">
-                    {ironGap.unavailable ? (
-                      <span title={ND_TITLE}>{ND}</span>
-                    ) : (
-                      <>
-                        {ironScore.value} <span className="text-sm font-normal text-indigo-400">/ {totalRawIron} mg</span>
-                      </>
-                    )}
-                  </strong>
-                  <span className="text-[9px] text-indigo-400 uppercase tracking-widest">
-                    {ironScore.verificationStatus === 'draft' ? 'Draft' : 'Verified'}
-                  </span>
-                </div>
-                <div className="bg-indigo-950 p-4 rounded-xl">
-                  <span className="text-xs text-indigo-200 block mb-1">Zinco (Miller &apos;07)</span>
-                  <strong className="text-2xl text-white block">
-                    {zincGap.unavailable ? (
-                      <span title={ND_TITLE}>{ND}</span>
-                    ) : (
-                      <>
-                        {zincScore.value} <span className="text-sm font-normal text-indigo-400">/ {totalRawZinc} mg</span>
-                      </>
-                    )}
-                  </strong>
-                  <span className="text-[9px] text-indigo-400 uppercase tracking-widest">
-                    {zincScore.verificationStatus === 'draft' ? 'Draft' : 'Verified'}
-                  </span>
-                </div>
-                <div className="bg-indigo-950 p-4 rounded-xl">
-                  <span className="text-xs text-indigo-200 block mb-1">Calcio (H&W)</span>
-                  <strong className="text-2xl text-white block">
-                    {calciumGap.unavailable ? (
-                      <span title={ND_TITLE}>{ND}</span>
-                    ) : (
-                      <>
-                        {calciumScore.value} <span className="text-sm font-normal text-indigo-400">mg</span>
-                      </>
-                    )}
-                  </strong>
-                  <span className="text-[9px] text-indigo-400 uppercase tracking-widest">
-                    {calciumScore.verificationStatus === 'draft' ? 'Draft' : 'Verified'}
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex flex-col justify-between">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-slate-400 mb-4 border-b border-slate-100 pb-2">
-                Asse Microbiota
-              </h4>
-              <div className="grid grid-cols-2 gap-4 h-full">
-                <div className="bg-slate-900 p-4 rounded-xl flex flex-col justify-center">
-                  <span className="text-xs text-slate-400 block mb-1">MACs</span>
-                  <strong className="text-2xl text-emerald-400 block">
-                    {macsGap.unavailable ? (
-                      <span title={ND_TITLE}>{ND}</span>
-                    ) : (
-                      <>
-                        {microbiotaScores.macsScore.value}
-                        <span className="text-sm font-normal text-emerald-600">/100</span>
-                      </>
-                    )}
-                  </strong>
-                </div>
-                <div className="bg-slate-900 p-4 rounded-xl flex flex-col justify-center">
-                  <span className="text-xs text-slate-400 block mb-1">Polifenoli</span>
-                  <strong className="text-2xl text-purple-400 block">
-                    {polyphenolsGap.unavailable ? (
-                      <span title={ND_TITLE}>{ND}</span>
-                    ) : (
-                      <>
-                        {microbiotaScores.polyphenolsScore.value}
-                        <span className="text-sm font-normal text-purple-600">/100</span>
-                      </>
-                    )}
-                  </strong>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex flex-col justify-between">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-slate-400 mb-4 border-b border-slate-100 pb-2">
-                Ambiente Chimico
-              </h4>
-              <div className="bg-slate-50 p-4 rounded-xl border border-slate-100 h-full flex flex-col justify-center">
-                <div className="flex justify-between text-sm mb-2">
-                  <span className="text-slate-500">Vit. C (Promotore)</span>
-                  <strong className="text-slate-700" title={vitCGap.unavailable ? ND_TITLE : undefined}>{vitCGap.unavailable ? ND : `${totalVitC} mg`}</strong>
-                </div>
-                <div className="flex justify-between text-sm">
-                  <span className="text-slate-500">Fitati (Inibitore)</span>
-                  <strong className="text-slate-700" title={phytatesGap.unavailable ? ND_TITLE : undefined}>{phytatesGap.unavailable ? ND : `${totalPhytates} mg`}</strong>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Macronutrienti (Pasto Totale) -- richiesta esplicita dell'utente
-              (2026-10-10: "non abbiamo da nessuna parte i macro"). Composizione
-              grezza USDA FDC, nessun modello di digeribilità -- vedi
-              MetricRow nel dettaglio completo sotto per fonte/evidenza per
-              ciascun valore. */}
-          <div className="mt-6 pt-4 border-t border-slate-100">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-slate-400 mb-4">
-              Macronutrienti (Pasto Totale) · composizione grezza
-            </h4>
-            <div className="grid grid-cols-2 sm:grid-cols-5 gap-4">
-              <div className="bg-slate-50 p-3 rounded-xl border border-slate-100 text-center">
-                <span className="text-[10px] text-slate-500 block mb-1">Energia</span>
-                <strong className="text-lg text-slate-700" title={energyGap.unavailable ? ND_TITLE : undefined}>{energyGap.unavailable ? ND : energyScore.value}</strong>
-                <span className="text-[10px] text-slate-400 block">kcal</span>
-              </div>
-              <div className="bg-slate-50 p-3 rounded-xl border border-slate-100 text-center">
-                <span className="text-[10px] text-slate-500 block mb-1">Proteine</span>
-                <strong className="text-lg text-slate-700" title={proteinGap.unavailable ? ND_TITLE : undefined}>{proteinGap.unavailable ? ND : proteinScore.value}</strong>
-                <span className="text-[10px] text-slate-400 block">g</span>
-              </div>
-              <div className="bg-slate-50 p-3 rounded-xl border border-slate-100 text-center">
-                <span className="text-[10px] text-slate-500 block mb-1">Carboidrati</span>
-                <strong className="text-lg text-slate-700" title={carbsGap.unavailable ? ND_TITLE : undefined}>{carbsGap.unavailable ? ND : carbsScore.value}</strong>
-                <span className="text-[10px] text-slate-400 block">g</span>
-              </div>
-              <div className="bg-slate-50 p-3 rounded-xl border border-slate-100 text-center">
-                <span className="text-[10px] text-slate-500 block mb-1">Grassi</span>
-                <strong className="text-lg text-slate-700" title={fatGap.unavailable ? ND_TITLE : undefined}>{fatGap.unavailable ? ND : fatScore.value}</strong>
-                <span className="text-[10px] text-slate-400 block">g</span>
-              </div>
-              <div className="bg-slate-50 p-3 rounded-xl border border-slate-100 text-center">
-                <span className="text-[10px] text-slate-500 block mb-1">Fibra</span>
-                <strong className="text-lg text-slate-700" title={fiberGap.unavailable ? ND_TITLE : undefined}>{fiberGap.unavailable ? ND : fiberScore.value}</strong>
-                <span className="text-[10px] text-slate-400 block">g</span>
-              </div>
-            </div>
-          </div>
-
-          {/* Dettaglio completo: B12/folati/vitamina A/Mg/Cu/Se/I/vitK -- stessa
-              copertura della vecchia pagina a card, ora sul pasto totale.
-              Collassato di default per non affollare l'HUD, ma sempre a un
-              click: "zero dati inventati" vale anche come "zero dati nascosti". */}
-          <div className="mt-6 pt-4 border-t border-slate-100">
-            <button
-              type="button"
-              onClick={() => setShowFullBreakdown((o) => !o)}
-              className="text-xs font-semibold text-indigo-600 hover:text-indigo-800"
-            >
-              {showFullBreakdown ? '▲ Nascondi' : '▼ Mostra'} dettaglio completo (B12, folati, vitamina A, Mg, Cu, Se,
-              I, vit. K) — con fonti
-            </button>
-            {showFullBreakdown && (
-              <div className="mt-4 bg-indigo-950 p-5 rounded-2xl border border-indigo-900/50 grid grid-cols-1 md:grid-cols-3 gap-x-8">
-                <div>
-                  <MetricRow label="Vitamina B12 assorbita" unit="µg" result={b12Score} sourcesMap={sourcesMap} gap={b12Gap} />
-                  <MetricRow label="Folati (DFE)" unit="µg" result={folateScore} sourcesMap={sourcesMap} gap={folateGap} />
-                  <MetricRow label="Vitamina A (RE)" unit="µg" result={vitaminAScore} sourcesMap={sourcesMap} gap={vitaminAGap} />
-                </div>
-                <div>
-                  <MetricRow label="Magnesio" unit="mg" result={magnesiumScore} sourcesMap={sourcesMap} gap={magnesiumGap} />
-                  <MetricRow label="Rame" unit="mg" result={copperScore} sourcesMap={sourcesMap} gap={copperGap} />
-                  <MetricRow label="Selenio" unit="µg" result={seleniumScore} sourcesMap={sourcesMap} gap={seleniumGap} />
-                  <MetricRow label="Iodio" unit="µg" result={iodineScore} sourcesMap={sourcesMap} gap={iodineGap} />
-                  <MetricRow label="Vitamina K" unit="µg" result={vitaminKScore} sourcesMap={sourcesMap} gap={vitaminKGap} />
-                </div>
-                <div>
-                  <MetricRow label="Energia" unit="kcal" result={energyScore} sourcesMap={sourcesMap} gap={energyGap} />
-                  <MetricRow label="Proteine" unit="g" result={proteinScore} sourcesMap={sourcesMap} gap={proteinGap} />
-                  <MetricRow label="Carboidrati" unit="g" result={carbsScore} sourcesMap={sourcesMap} gap={carbsGap} />
-                  <MetricRow label="Grassi" unit="g" result={fatScore} sourcesMap={sourcesMap} gap={fatGap} />
-                  <MetricRow label="Fibra" unit="g" result={fiberScore} sourcesMap={sourcesMap} gap={fiberGap} />
-                </div>
-              </div>
-            )}
-          </div>
-        </div>
-
-        {/* DATI NON DISPONIBILI NEL PASTO (2026-10-23, decisione dell'utente):
-            un nutriente senza dato in letteratura non e' uno zero. Elenca,
-            per ogni nutriente con lacune, quali alimenti del piatto non
-            hanno il dato. Mostrato solo se c'e' almeno una lacuna. */}
-        {missingSummary.length > 0 && (
-          <details className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mb-10 -mt-6 text-sm text-amber-900">
-            <summary className="cursor-pointer font-semibold">
-              Dati non disponibili in questo piatto ({missingSummary.length} nutrienti) — non significano &quot;zero&quot;
-            </summary>
-            <p className="text-xs mt-2 mb-2">
-              Per i nutrienti qui sotto la letteratura consultata non riporta un valore per almeno uno degli alimenti
-              scelti. L&apos;app non lo conta come zero misurato: dove i valori sopra mostrano &quot;n.d.&quot; nessun
-              alimento ha il dato; dove il dato manca solo per alcuni alimenti il totale potrebbe essere sottostimato.
-            </p>
-            <ul className="text-xs space-y-1 list-disc list-inside">
-              {missingSummary.map((m) => (
-                <li key={m.field}>
-                  <strong>{m.label}</strong>
-                  {m.allFoodsMissing ? ' (nessun alimento del piatto)' : ''}: {m.foodNames.join(', ')}
-                </li>
-              ))}
-            </ul>
-          </details>
-        )}
-
-        {/* GENERA UN PIANO ALIMENTARE (2026-10-11, docs/PRD.md §4.9) --
-            generateDiet + buildDietNutrientTargets, sui soli alimenti
-            compatibili col tipo di dieta selezionato sotto. Euristica
-            golosa dichiarata (non un ottimo LP/MILP garantito), opera
-            SOLO su composizione grezza -- vedi i warning del motore,
-            mostrati sempre, mai silenziati (Regola 6). */}
-        <div className="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 mb-10">
-          <h3 className="text-lg font-bold text-slate-800 mb-1">Genera un piano alimentare</h3>
-          <p className="text-xs text-slate-400 mb-4">
-            Euristica &quot;weakest-link first&quot; sui {visibleFoodIds.size} alimenti compatibili con il tipo di
-            dieta selezionato qui sotto — non è un ottimo globale garantito (nessun solver LP/MILP, vedi
-            commento di testa a lib/engine/dietGenerator.ts). Età e sesso servono solo ai target di
-            micronutrienti LARN/EFSA, non calcolano il fabbisogno energetico — quello lo imposti tu.
-          </p>
-          <div className="flex flex-wrap items-end gap-4 mb-4">
-            <label className="text-xs text-slate-500">
-              Età
-              <input
-                type="number"
-                min={0}
-                value={dietGenAge}
-                onChange={(e) => setDietGenAge(Number(e.target.value))}
-                className="block w-20 mt-1 px-2 py-1.5 rounded-lg border border-slate-200 text-sm"
-              />
-            </label>
-            <label className="text-xs text-slate-500">
-              Sesso
-              <select
-                value={dietGenSex}
-                onChange={(e) => setDietGenSex(e.target.value as Sex)}
-                className="block w-28 mt-1 px-2 py-1.5 rounded-lg border border-slate-200 text-sm"
-              >
-                <option value="female">Donna</option>
-                <option value="male">Uomo</option>
-              </select>
-            </label>
-            <label className="text-xs text-slate-500">
-              Target energetico
-              <input
-                type="number"
-                min={0}
-                value={dietGenTargetKcal}
-                onChange={(e) => setDietGenTargetKcal(Number(e.target.value))}
-                className="block w-28 mt-1 px-2 py-1.5 rounded-lg border border-slate-200 text-sm"
-              />
-              <span className="block text-[10px] text-slate-400 mt-0.5">kcal/giorno, input diretto</span>
-            </label>
-            <button
-              type="button"
-              onClick={runDietGenerator}
-              className="bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-4 py-2 rounded-xl"
-            >
-              Genera
-            </button>
-          </div>
-
-          {dietGenResult && (
-            <div className="border-t border-slate-100 pt-4">
-              {dietGenResult.warnings.length > 0 && (
-                <div className="bg-amber-50 text-amber-700 text-xs rounded-xl p-3 mb-4 space-y-1">
-                  {dietGenResult.warnings.map((w, i) => (
-                    <div key={i}>⚠ {w}</div>
-                  ))}
-                </div>
-              )}
-              {dietGenOmitted.length > 0 && (
-                <div className="bg-slate-50 text-slate-500 text-xs rounded-xl p-3 mb-4">
-                  <span className="font-semibold text-slate-600">Nutrienti non ancora inclusi in questo piano</span>{' '}
-                  (richiederebbero i valori bioavailability-adjusted dei motori esistenti, non ancora integrati
-                  in generateDiet — gap dichiarato, docs/PRD.md §4.9):{' '}
-                  {dietGenOmitted.map((o) => TARGET_NUTRIENT_KEY_LABELS[o.nutrientKey] ?? o.nutrientKey).join(', ')}.
-                </div>
-              )}
-
-              {dietGenResult.foods.length === 0 ? (
-                <p className="text-slate-400 text-sm">Nessun piano generato — vedi i warning sopra.</p>
-              ) : (
-                <>
-                  <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
-                    <span className="text-sm font-semibold text-slate-700">
-                      MAR: {(dietGenResult.mar * 100).toFixed(0)}% (media dei NAR sui nutrienti target inclusi)
-                    </span>
-                    <button
-                      type="button"
-                      onClick={loadGeneratedDietIntoMeal}
-                      className="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-3 py-1.5 rounded-xl"
-                    >
-                      Sostituisci il piatto con questo piano
-                    </button>
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-4">
-                    {dietGenResult.foods.map(({ food, grams }) => (
-                      <div key={food.id} className="flex justify-between bg-slate-50 rounded-lg px-3 py-2 text-sm">
-                        <span className="text-slate-600">{food.name}</span>
-                        <span className="font-semibold text-slate-700">{grams}g</span>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                    {(Object.entries(dietGenResult.narByNutrient) as [string, number][]).map(([code, nar]) => (
-                      <div key={code} className="bg-slate-50 rounded-lg p-2 text-center">
-                        <span className="text-[10px] text-slate-500 block">
-                          {DIET_TARGET_NUTRIENT_LABELS[code] ?? code}
-                        </span>
-                        <span className="text-sm font-bold text-slate-700">{(nar * 100).toFixed(0)}%</span>
-                      </div>
-                    ))}
-                  </div>
-                </>
-              )}
-            </div>
-          )}
-        </div>
-
-        {/* WORKSPACE DIVISO: DISPENSA vs PIATTO */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          {/* COLONNA SINISTRA: Dispensa */}
-          <div className="lg:col-span-1">
-            <div className="flex items-center justify-between mb-4">
-              <h3 className="text-lg font-bold text-slate-800">Dispensa Alimenti</h3>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          {/* COLONNA 1: Dispensa */}
+          <section className="lg:col-span-3 lg:sticky lg:top-20 bg-white rounded-2xl border border-stone-200 shadow-sm p-4">
+            <div className="flex items-center justify-between mb-3">
+              <h2 className="text-sm font-semibold text-stone-900">Dispensa</h2>
               <button
                 onClick={() => {
                   setScanErrorMsg(null);
                   setScannerOpen(true);
                 }}
-                className="bg-amber-50 hover:bg-amber-100 text-amber-700 text-xs font-semibold px-3 py-2 rounded-xl flex items-center gap-1.5 transition-colors"
+                className="text-xs font-medium text-stone-600 hover:text-emerald-700 border border-stone-200 hover:border-emerald-300 rounded-lg px-2.5 py-1.5 transition-colors"
                 title="Scansiona un codice a barre (Open Food Facts)"
               >
                 📷 Scansiona
               </button>
             </div>
+
             {/* Selettore tipo di dieta (docs/PRD.md §4.9) -- filtra solo cosa
                 si può aggiungere da qui in avanti, vedi commento su
                 dietType sopra. */}
-            <div className="flex flex-wrap gap-2 mb-3">
+            <div className="flex flex-wrap gap-1.5 mb-3">
               {([
                 ['omnivore', 'Onnivora'],
                 ['vegetarian', 'Vegetariana'],
@@ -1155,10 +870,10 @@ export default function Home() {
                     setDietType(value);
                     setPantryVisibleCount(PANTRY_PAGE_SIZE);
                   }}
-                  className={`text-xs font-semibold px-3 py-1.5 rounded-full transition-colors ${
+                  className={`text-xs font-medium px-3 py-1.5 rounded-full border transition-colors ${
                     dietType === value
-                      ? 'bg-indigo-600 text-white'
-                      : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                      ? 'bg-emerald-700 border-emerald-700 text-white'
+                      : 'bg-white border-stone-200 text-stone-600 hover:border-stone-300'
                   }`}
                 >
                   {label}
@@ -1166,36 +881,35 @@ export default function Home() {
               ))}
             </div>
             {dietType !== 'omnivore' && visibleFoodIds.size === 0 && (
-              <div className="bg-slate-50 text-slate-500 text-xs rounded-xl p-3 mb-3">
+              <div className="bg-stone-50 text-stone-500 text-xs rounded-xl p-3 mb-3">
                 Nessun alimento del Golden Set è ancora classificato come compatibile con questo tipo di dieta (o la classificazione non è ancora stata sincronizzata da questa sessione).
               </div>
             )}
             {scanStatus === 'loading' && (
-              <div className="bg-amber-50 text-amber-700 text-xs rounded-xl p-3 mb-3">
+              <div className="bg-amber-50 text-amber-800 text-xs rounded-xl p-3 mb-3">
                 Ricerca del prodotto su Open Food Facts…
               </div>
             )}
             {scanErrorMsg && (
-              <div className="bg-red-50 text-red-600 text-xs rounded-xl p-3 mb-3 flex justify-between items-start gap-2">
+              <div className="bg-red-50 text-red-700 text-xs rounded-xl p-3 mb-3 flex justify-between items-start gap-2">
                 <span>{scanErrorMsg}</span>
                 <button onClick={() => setScanErrorMsg(null)} className="shrink-0 font-bold">✕</button>
               </div>
             )}
+
             {/* Ricerca per nome (senza accenti, parole in qualunque ordine) e
                 filtro per gruppo alimentare -- lib/pantrySearch.ts. */}
-            <div className="relative mb-3">
-              <input
-                type="search"
-                value={pantryQuery}
-                onChange={(e) => {
-                  setPantryQuery(e.target.value);
-                  setPantryVisibleCount(PANTRY_PAGE_SIZE);
-                }}
-                placeholder="Cerca un alimento (es. salmone, mela cruda)…"
-                aria-label="Cerca un alimento nella dispensa"
-                className="w-full text-sm bg-white border border-slate-200 rounded-xl px-3 py-2 focus:outline-none focus:border-indigo-400"
-              />
-            </div>
+            <input
+              type="search"
+              value={pantryQuery}
+              onChange={(e) => {
+                setPantryQuery(e.target.value);
+                setPantryVisibleCount(PANTRY_PAGE_SIZE);
+              }}
+              placeholder="Cerca un alimento (es. salmone)"
+              aria-label="Cerca un alimento nella dispensa"
+              className="w-full text-sm bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 mb-3 placeholder:text-stone-400 focus:outline-none focus:bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
+            />
             <div className="flex flex-wrap gap-1.5 mb-3">
               {(['all', 'meat_fish', 'egg_dairy', 'fresh_fruit', 'plant_non_fruit', 'unclassified'] as PantryGroup[])
                 .filter((g) => g !== 'unclassified' || pantryGroupCounts.unclassified > 0)
@@ -1207,28 +921,28 @@ export default function Home() {
                       setPantryGroup(g);
                       setPantryVisibleCount(PANTRY_PAGE_SIZE);
                     }}
-                    className={`text-[11px] font-semibold px-2.5 py-1 rounded-full transition-colors ${
+                    className={`text-[11px] font-medium px-2.5 py-1 rounded-full transition-colors ${
                       pantryGroup === g
-                        ? 'bg-slate-800 text-white'
-                        : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                        ? 'bg-stone-800 text-white'
+                        : 'bg-stone-100 text-stone-600 hover:bg-stone-200'
                     }`}
                   >
                     {PANTRY_GROUP_LABELS_IT[g]} <span className="opacity-60">{pantryGroupCounts[g]}</span>
                   </button>
                 ))}
             </div>
-            <div className="text-[11px] text-slate-500 mb-2">
+            <div className="text-[11px] text-stone-400 mb-2">
               {pantryResults.length === pantryGroupCounts.all
                 ? `${pantryResults.length} alimenti`
                 : `${pantryResults.length} alimenti trovati su ${pantryGroupCounts.all}`}
               {pantryResults.length > pantryVisibleCount && ` · ne mostro ${pantryVisibleCount}`}
             </div>
             {pantryResults.length === 0 && foods.length > 0 && (
-              <div className="bg-slate-50 text-slate-500 text-xs rounded-xl p-3 mb-3">
+              <div className="bg-stone-50 text-stone-500 text-xs rounded-xl p-3 mb-3">
                 Nessun alimento corrisponde a questa ricerca. Prova con meno parole o scegli &quot;Tutti&quot;.
               </div>
             )}
-            <div className="grid grid-cols-1 gap-3 max-h-[600px] overflow-y-auto pr-2">
+            <div className="space-y-1.5 max-h-[60vh] lg:max-h-[calc(100vh-24rem)] overflow-y-auto -mr-1 pr-1">
               {pantryResults.slice(0, pantryVisibleCount).map((food) => {
                 const hasDraft = (food.nutrient_values ?? []).some((n) => n.verification_status === 'draft');
                 const pantryMissing = computeMissingNutrients((food.nutrient_values ?? []).map((n) => n.nutrient_code));
@@ -1250,23 +964,23 @@ export default function Home() {
                 return (
                   <div
                     key={food.food_id}
-                    className="bg-white p-4 rounded-xl border border-slate-200 flex justify-between items-center hover:border-indigo-300 transition-colors"
+                    className="group flex justify-between items-center gap-2 rounded-xl border border-transparent hover:border-stone-200 hover:bg-stone-50 px-3 py-2 transition-colors"
                   >
-                    <div>
-                      <h4 className="font-semibold text-slate-700 text-sm">{food.name_it}</h4>
-                      <span className="text-[10px] text-slate-400 uppercase">
+                    <div className="min-w-0">
+                      <h3 className="font-medium text-stone-800 text-sm leading-snug">{food.name_it}</h3>
+                      <span className="text-[11px] text-stone-400 leading-snug block">
                         {food.botanical_family || 'Animale'}
-                        {hasDraft && <span className="text-amber-500"> · contiene dati draft</span>}
+                        {hasDraft && <span className="text-amber-600"> · contiene dati draft</span>}
                         {pantryMissing.length > 0 && (
                           <span
-                            className="text-slate-500"
+                            className="text-stone-500"
                             title={`Dati non disponibili in letteratura (o non ancora inseriti), non sono zero: ${pantryMissing.map((f) => NUTRIENT_LABELS_IT[f]).join(', ')}`}
                           >
                             {' '}· {pantryMissing.length} dati non disponibili
                           </span>
                         )}
                         {hasEstimatedRetention && (
-                          <span className="text-amber-500" title="Il fattore di ritenzione da crudo a cotto per questo alimento e' stimato (derivato dal rapporto USDA crudo/cotto), non misurato da uno studio dedicato.">
+                          <span className="text-amber-600" title="Il fattore di ritenzione da crudo a cotto per questo alimento e' stimato (derivato dal rapporto USDA crudo/cotto), non misurato da uno studio dedicato.">
                             {' '}· cottura stimata
                           </span>
                         )}
@@ -1274,7 +988,8 @@ export default function Home() {
                     </div>
                     <button
                       onClick={() => addToMeal(food.food_id)}
-                      className="bg-slate-100 hover:bg-indigo-100 text-indigo-600 h-8 w-8 rounded-full flex items-center justify-center font-bold transition-colors shrink-0 ml-3"
+                      aria-label={`Aggiungi ${food.name_it} al piatto`}
+                      className="bg-emerald-50 text-emerald-700 group-hover:bg-emerald-600 group-hover:text-white hover:bg-emerald-700 h-8 w-8 rounded-full flex items-center justify-center text-lg leading-none transition-colors shrink-0"
                     >
                       +
                     </button>
@@ -1285,77 +1000,150 @@ export default function Home() {
                 <button
                   type="button"
                   onClick={() => setPantryVisibleCount((c) => c + PANTRY_PAGE_SIZE)}
-                  className="bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-semibold rounded-xl py-3 transition-colors"
+                  className="w-full border border-stone-200 hover:bg-stone-50 text-stone-600 text-xs font-medium rounded-xl py-2.5 transition-colors"
                 >
                   Mostra altri {Math.min(PANTRY_PAGE_SIZE, pantryResults.length - pantryVisibleCount)} (restano {pantryResults.length - pantryVisibleCount})
                 </button>
               )}
             </div>
-          </div>
+          </section>
 
-          {/* COLONNA DESTRA: Piatto Attuale */}
-          <div className="lg:col-span-2">
-            <h3 className="text-lg font-bold text-slate-800 mb-4">Composizione Piatto</h3>
-            {mealItems.length === 0 ? (
-              <div className="bg-white p-10 rounded-2xl border border-dashed border-slate-300 text-center text-slate-400">
-                Aggiungi alimenti dalla dispensa per calcolare le interazioni.
-              </div>
-            ) : (
-              <div className="space-y-4">
-                {mealItems.some((i) => i.scannedFood) && (
-                  <div className="bg-slate-50 border border-slate-200 rounded-xl p-3 text-[11px] text-slate-500 flex flex-wrap gap-x-4 gap-y-1">
-                    <span className="font-semibold text-slate-600">Legenda prodotti scansionati:</span>
-                    <span><span className="inline-block w-2 h-2 rounded-full bg-emerald-500 mr-1" />misurato (etichetta prodotto)</span>
-                    <span><span className="inline-block w-2 h-2 rounded-full bg-amber-400 mr-1" />stimato dalla categoria</span>
-                    <span><span className="inline-block w-2 h-2 rounded-full bg-slate-300 mr-1" />non disponibile</span>
-                  </div>
+          {/* COLONNA 2: Piatto + generatore di piano */}
+          <section className="lg:col-span-5 space-y-6">
+            <div>
+              <div className="flex items-center justify-between mb-3">
+                <h2 className="text-sm font-semibold text-stone-900">
+                  Il tuo piatto
+                  {mealItems.length > 0 && (
+                    <span className="ml-2 text-xs font-medium text-stone-500 bg-stone-100 rounded-full px-2 py-0.5">
+                      {mealItems.length}
+                    </span>
+                  )}
+                </h2>
+                {mealItems.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setMealItems([])}
+                    className="text-xs font-medium text-stone-500 hover:text-red-600 transition-colors"
+                  >
+                    Svuota piatto
+                  </button>
                 )}
-                {mealItems.map((item) => {
-                  if (item.scannedFood) {
-                    const sf = item.scannedFood;
+              </div>
+              {mealItems.length === 0 ? (
+                <div className="bg-white p-10 rounded-2xl border border-dashed border-stone-300 text-center">
+                  <div className="text-3xl mb-2" aria-hidden="true">🥣</div>
+                  <p className="text-sm font-medium text-stone-700">Il piatto è vuoto</p>
+                  <p className="text-xs text-stone-400 mt-1">
+                    Aggiungi alimenti dalla dispensa per calcolare assorbimento e interazioni.
+                  </p>
+                </div>
+              ) : (
+                <div className="space-y-3">
+                  {mealItems.some((i) => i.scannedFood) && (
+                    <div className="bg-white border border-stone-200 rounded-xl p-3 text-[11px] text-stone-500 flex flex-wrap gap-x-4 gap-y-1">
+                      <span className="font-semibold text-stone-600">Legenda prodotti scansionati:</span>
+                      <span><span className="inline-block w-2 h-2 rounded-full bg-emerald-500 mr-1" />misurato (etichetta prodotto)</span>
+                      <span><span className="inline-block w-2 h-2 rounded-full bg-amber-400 mr-1" />stimato dalla categoria</span>
+                      <span><span className="inline-block w-2 h-2 rounded-full bg-stone-300 mr-1" />non disponibile</span>
+                    </div>
+                  )}
+                  {mealItems.map((item) => {
+                    if (item.scannedFood) {
+                      const sf = item.scannedFood;
+                      return (
+                        <div
+                          key={item.instanceId}
+                          className="bg-white p-4 rounded-2xl border border-amber-200 shadow-sm flex flex-col sm:flex-row justify-between items-start gap-4"
+                        >
+                          <div className="min-w-0">
+                            <h3 className="font-semibold text-stone-900">{sf.productName}</h3>
+                            {sf.brand && <span className="text-xs text-stone-400 block">{sf.brand}</span>}
+                            <div className="flex flex-wrap items-center gap-2 mt-1">
+                              <span className="text-[10px] text-amber-700 uppercase tracking-wide font-semibold">
+                                Prodotto confezionato — dati approssimativi
+                              </span>
+                              <a
+                                href={sf.productUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-[10px] text-stone-400 underline hover:text-stone-600"
+                              >
+                                © Open Food Facts contributors
+                              </a>
+                            </div>
+                            <div className="flex items-center gap-1 mt-2">
+                              <span
+                                className="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500"
+                                title={`Misurati: ${sf.measuredFields.join(', ')}`}
+                              />
+                              <span
+                                className="inline-block w-2.5 h-2.5 rounded-full bg-amber-400"
+                                title={`Stimati: ${sf.approximatedFields.join(', ')}`}
+                              />
+                              <span
+                                className="inline-block w-2.5 h-2.5 rounded-full bg-stone-300"
+                                title={`Non disponibili: ${sf.unavailableFields.join(', ')}`}
+                              />
+                            </div>
+                            <p className="text-[10px] text-stone-400 mt-1 leading-snug">
+                              i valori di ferro/zinco/calcio entrano nel calcolo del pasto, ma il profilo fitati/ossalati/ferro-eme di questo prodotto è stimato o assente (vedi legenda) — il punteggio del pasto può essere meno accurato
+                            </p>
+                          </div>
+
+                          <div className="flex items-end gap-3 w-full sm:w-auto shrink-0">
+                            <div className="flex flex-col flex-grow sm:flex-grow-0">
+                              <label className="text-[10px] font-semibold uppercase tracking-wide text-stone-500 mb-1">
+                                Quantità (g)
+                              </label>
+                              <input
+                                type="number"
+                                min="0"
+                                step="1"
+                                value={item.grams}
+                                onChange={(e) => updateGrams(item.instanceId, e.target.value)}
+                                className="bg-stone-50 border border-stone-200 text-stone-800 text-sm rounded-lg px-3 py-2 w-24 tabular-nums focus:outline-none focus:bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
+                              />
+                            </div>
+                            <button
+                              onClick={() => removeFromMeal(item.instanceId)}
+                              className="text-stone-400 hover:text-red-600 hover:bg-red-50 h-9 w-9 rounded-lg flex items-center justify-center transition-colors"
+                              title="Rimuovi dal piatto"
+                              aria-label="Rimuovi dal piatto"
+                            >
+                              ✕
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    }
+
+                    const dbFood = foods.find((f) => f.food_id === item.foodId);
+                    if (!dbFood) return null;
+                    const hasRawBaseline = dbFood.baseline_cooking_state === 'raw';
+                    const methods = availableCookingMethods(dbFood.matrix_id);
+
                     return (
                       <div
                         key={item.instanceId}
-                        className="bg-white p-5 rounded-2xl border border-amber-200 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4"
+                        className="bg-white p-4 rounded-2xl border border-stone-200 shadow-sm flex flex-col sm:flex-row justify-between items-start gap-4"
                       >
-                        <div>
-                          <h4 className="font-bold text-slate-800 text-lg">{sf.productName}</h4>
-                          {sf.brand && <span className="text-xs text-slate-400 block">{sf.brand}</span>}
-                          <div className="flex items-center gap-2 mt-1">
-                            <span className="text-[9px] text-amber-600 uppercase tracking-widest font-semibold">
-                              Prodotto confezionato — dati approssimativi
-                            </span>
-                            <a
-                              href={sf.productUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-[9px] text-slate-400 underline hover:text-slate-600"
+                        <div className="min-w-0">
+                          <h3 className="font-semibold text-stone-900 leading-snug">{dbFood.name_it}</h3>
+                          <span className="text-[10px] text-stone-400 font-mono">{dbFood.matrix_id}</span>
+                          {mealMissing(dbFood).length > 0 && (
+                            <span
+                              className="text-[11px] text-stone-500 block mt-1"
+                              title={`Non disponibili (non sono zero): ${mealMissing(dbFood).map((f) => NUTRIENT_LABELS_IT[f]).join(', ')}`}
                             >
-                              © Open Food Facts contributors
-                            </a>
-                          </div>
-                          <div className="flex gap-1 mt-2">
-                            <span
-                              className="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500"
-                              title={`Misurati: ${sf.measuredFields.join(', ')}`}
-                            />
-                            <span
-                              className="inline-block w-2.5 h-2.5 rounded-full bg-amber-400"
-                              title={`Stimati: ${sf.approximatedFields.join(', ')}`}
-                            />
-                            <span
-                              className="inline-block w-2.5 h-2.5 rounded-full bg-slate-300"
-                              title={`Non disponibili: ${sf.unavailableFields.join(', ')}`}
-                            />
-                            <span className="text-[9px] text-slate-400 ml-1">
-                              i valori di ferro/zinco/calcio entrano nel calcolo del pasto, ma il profilo fitati/ossalati/ferro-eme di questo prodotto è stimato o assente (vedi legenda) — il punteggio del pasto può essere meno accurato
+                              {mealMissing(dbFood).length} dati non disponibili in letteratura (non contati come zero)
                             </span>
-                          </div>
+                          )}
                         </div>
 
-                        <div className="flex items-center gap-4 w-full sm:w-auto">
+                        <div className="flex items-end gap-3 w-full sm:w-auto shrink-0">
                           <div className="flex flex-col flex-grow sm:flex-grow-0">
-                            <label className="text-[10px] font-bold uppercase tracking-wider text-emerald-600 mb-1">
+                            <label className="text-[10px] font-semibold uppercase tracking-wide text-stone-500 mb-1">
                               Quantità (g)
                             </label>
                             <input
@@ -1364,123 +1152,396 @@ export default function Home() {
                               step="1"
                               value={item.grams}
                               onChange={(e) => updateGrams(item.instanceId, e.target.value)}
-                              className="bg-emerald-50 border-none text-emerald-700 text-sm rounded-xl px-3 py-2 w-24 focus:outline-none focus:ring-2 focus:ring-emerald-500 font-semibold"
+                              className="bg-stone-50 border border-stone-200 text-stone-800 text-sm rounded-lg px-3 py-2 w-24 tabular-nums focus:outline-none focus:bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
                             />
+                            {/* I valori nutrienti sono per 100g (convenzione USDA, vedi
+                                lib/engine/types.ts): questo campo scala linearmente ogni
+                                calcolo a valle. 0 o negativo -> trattato come porzione
+                                assente (0g), mai un valore inventato -- vedi scaleFoodItemToGrams. */}
+                            {(!Number.isFinite(item.grams) || item.grams <= 0) && (
+                              <span className="text-[10px] text-amber-700 mt-1 max-w-[7rem] leading-snug">
+                                quantità non valida: trattata come 0g (porzione assente)
+                              </span>
+                            )}
                           </div>
+
+                          <div className="flex flex-col flex-grow sm:flex-grow-0">
+                            <label className="text-[10px] font-semibold uppercase tracking-wide text-stone-500 mb-1">
+                              Cottura
+                            </label>
+                            {hasRawBaseline ? (
+                              <>
+                                <select
+                                  value={item.cookingMethod}
+                                  onChange={(e) => updateCookingMethod(item.instanceId, e.target.value)}
+                                  className="bg-stone-50 border border-stone-200 text-stone-800 text-sm rounded-lg px-3 py-2 focus:outline-none focus:bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100 cursor-pointer"
+                                >
+                                  {methods.map((m) => (
+                                    <option key={m} value={m}>
+                                      {COOKING_METHOD_LABELS[m] ?? m}
+                                    </option>
+                                  ))}
+                                </select>
+                                {methods.length === 1 && (
+                                  <span className="text-[10px] text-stone-400 mt-1 max-w-[9rem] leading-snug">
+                                    nessun fattore di ritenzione sourced per questa matrice: solo crudo
+                                  </span>
+                                )}
+                              </>
+                            ) : (
+                              // Il valore salvato per questo alimento è GIA' di uno stato
+                              // cotto specifico (vedi fix_baseline_cooking_state.sql):
+                              // nessun selettore, per non permettere di applicare un
+                              // fattore di ritenzione due volte sullo stesso dato.
+                              <>
+                                <span className="bg-stone-100 text-stone-600 text-sm rounded-lg px-3 py-2">
+                                  {baselineStateLabel(dbFood.baseline_cooking_state)}
+                                </span>
+                                <span className="text-[10px] text-stone-400 mt-1 max-w-[9rem] leading-snug">
+                                  dato già di questa preparazione: nessun altro metodo disponibile
+                                </span>
+                              </>
+                            )}
+                          </div>
+
                           <button
                             onClick={() => removeFromMeal(item.instanceId)}
-                            className="bg-red-50 hover:bg-red-100 text-red-500 h-10 w-10 rounded-xl flex items-center justify-center font-bold transition-colors mt-4 sm:mt-0"
+                            className="text-stone-400 hover:text-red-600 hover:bg-red-50 h-9 w-9 rounded-lg flex items-center justify-center transition-colors"
                             title="Rimuovi dal piatto"
+                            aria-label="Rimuovi dal piatto"
                           >
                             ✕
                           </button>
                         </div>
                       </div>
                     );
-                  }
+                  })}
+                </div>
+              )}
+            </div>
 
-                  const dbFood = foods.find((f) => f.food_id === item.foodId);
-                  if (!dbFood) return null;
-                  const hasRawBaseline = dbFood.baseline_cooking_state === 'raw';
-                  const methods = availableCookingMethods(dbFood.matrix_id);
-
-                  return (
-                    <div
-                      key={item.instanceId}
-                      className="bg-white p-5 rounded-2xl border border-slate-200 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4"
+            {/* GENERA UN PIANO ALIMENTARE (2026-10-11, docs/PRD.md §4.9) --
+                generateDiet + buildDietNutrientTargets, sui soli alimenti
+                compatibili col tipo di dieta selezionato nella Dispensa.
+                Euristica golosa dichiarata (non un ottimo LP/MILP garantito),
+                opera SOLO su composizione grezza -- vedi i warning del motore,
+                mostrati sempre, mai silenziati (Regola 6). Sezione richiudibile
+                (aperta in automatico quando c'e' un piano generato). */}
+            <details
+              className="group bg-white rounded-2xl border border-stone-200 shadow-sm"
+              open={dietGenResult !== null}
+            >
+              <summary className="cursor-pointer list-none flex items-center justify-between gap-3 p-4">
+                <div>
+                  <h2 className="text-sm font-semibold text-stone-900">Genera un piano alimentare</h2>
+                  <p className="text-xs text-stone-400 mt-0.5">
+                    Proposta automatica sui {visibleFoodIds.size} alimenti compatibili con la dieta scelta
+                  </p>
+                </div>
+                <span className="text-stone-400 text-xs transition-transform group-open:rotate-180" aria-hidden="true">▼</span>
+              </summary>
+              <div className="px-4 pb-4">
+                <p className="text-xs text-stone-400 mb-4">
+                  Euristica &quot;weakest-link first&quot;: non è un ottimo globale garantito (nessun solver LP/MILP,
+                  vedi commento di testa a lib/engine/dietGenerator.ts). Età e sesso servono solo ai target di
+                  micronutrienti LARN/EFSA, non calcolano il fabbisogno energetico — quello lo imposti tu.
+                </p>
+                <div className="flex flex-wrap items-end gap-3 mb-4">
+                  <label className="text-xs font-medium text-stone-500">
+                    Età
+                    <input
+                      type="number"
+                      min={0}
+                      value={dietGenAge}
+                      onChange={(e) => setDietGenAge(Number(e.target.value))}
+                      className="block w-20 mt-1 px-2.5 py-2 rounded-lg border border-stone-200 bg-stone-50 text-sm text-stone-800 focus:outline-none focus:bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
+                    />
+                  </label>
+                  <label className="text-xs font-medium text-stone-500">
+                    Sesso
+                    <select
+                      value={dietGenSex}
+                      onChange={(e) => setDietGenSex(e.target.value as Sex)}
+                      className="block w-28 mt-1 px-2.5 py-2 rounded-lg border border-stone-200 bg-stone-50 text-sm text-stone-800 focus:outline-none focus:bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
                     >
-                      <div>
-                        <h4 className="font-bold text-slate-800 text-lg">{dbFood.name_it}</h4>
-                        <span className="text-[10px] text-slate-400 uppercase tracking-widest">{dbFood.matrix_id}</span>
-                        {mealMissing(dbFood).length > 0 && (
-                          <span
-                            className="text-[10px] text-slate-500 block mt-1"
-                            title={`Non disponibili (non sono zero): ${mealMissing(dbFood).map((f) => NUTRIENT_LABELS_IT[f]).join(', ')}`}
-                          >
-                            {mealMissing(dbFood).length} dati non disponibili in letteratura (non contati come zero)
+                      <option value="female">Donna</option>
+                      <option value="male">Uomo</option>
+                    </select>
+                  </label>
+                  <label className="text-xs font-medium text-stone-500">
+                    Target energetico
+                    <input
+                      type="number"
+                      min={0}
+                      value={dietGenTargetKcal}
+                      onChange={(e) => setDietGenTargetKcal(Number(e.target.value))}
+                      className="block w-28 mt-1 px-2.5 py-2 rounded-lg border border-stone-200 bg-stone-50 text-sm text-stone-800 focus:outline-none focus:bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
+                    />
+                    <span className="block text-[10px] text-stone-400 mt-0.5">kcal/giorno, input diretto</span>
+                  </label>
+                  <button
+                    type="button"
+                    onClick={runDietGenerator}
+                    className="bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors"
+                  >
+                    Genera
+                  </button>
+                </div>
+
+                {dietGenResult && (
+                  <div className="border-t border-stone-100 pt-4">
+                    {dietGenResult.warnings.length > 0 && (
+                      <div className="bg-amber-50 text-amber-800 text-xs rounded-xl p-3 mb-4 space-y-1">
+                        {dietGenResult.warnings.map((w, i) => (
+                          <div key={i}>⚠ {w}</div>
+                        ))}
+                      </div>
+                    )}
+                    {dietGenOmitted.length > 0 && (
+                      <div className="bg-stone-50 text-stone-500 text-xs rounded-xl p-3 mb-4">
+                        <span className="font-semibold text-stone-600">Nutrienti non ancora inclusi in questo piano</span>{' '}
+                        (richiederebbero i valori bioavailability-adjusted dei motori esistenti, non ancora integrati
+                        in generateDiet — gap dichiarato, docs/PRD.md §4.9):{' '}
+                        {dietGenOmitted.map((o) => TARGET_NUTRIENT_KEY_LABELS[o.nutrientKey] ?? o.nutrientKey).join(', ')}.
+                      </div>
+                    )}
+
+                    {dietGenResult.foods.length === 0 ? (
+                      <p className="text-stone-400 text-sm">Nessun piano generato — vedi i warning sopra.</p>
+                    ) : (
+                      <>
+                        <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
+                          <span className="text-sm font-semibold text-stone-800">
+                            MAR: {(dietGenResult.mar * 100).toFixed(0)}%{' '}
+                            <span className="font-normal text-stone-400 text-xs">(media dei NAR sui nutrienti target inclusi)</span>
                           </span>
-                        )}
-                      </div>
-
-                      <div className="flex items-center gap-4 w-full sm:w-auto">
-                        <div className="flex flex-col flex-grow sm:flex-grow-0">
-                          <label className="text-[10px] font-bold uppercase tracking-wider text-emerald-600 mb-1">
-                            Quantità (g)
-                          </label>
-                          <input
-                            type="number"
-                            min="0"
-                            step="1"
-                            value={item.grams}
-                            onChange={(e) => updateGrams(item.instanceId, e.target.value)}
-                            className="bg-emerald-50 border-none text-emerald-700 text-sm rounded-xl px-3 py-2 w-24 focus:outline-none focus:ring-2 focus:ring-emerald-500 font-semibold"
-                          />
-                          {/* I valori nutrienti sono per 100g (convenzione USDA, vedi
-                              lib/engine/types.ts): questo campo scala linearmente ogni
-                              calcolo a valle. 0 o negativo -> trattato come porzione
-                              assente (0g), mai un valore inventato -- vedi scaleFoodItemToGrams. */}
-                          {(!Number.isFinite(item.grams) || item.grams <= 0) && (
-                            <span className="text-[9px] text-amber-600 mt-1">
-                              quantità non valida: trattata come 0g (porzione assente)
-                            </span>
-                          )}
+                          <button
+                            type="button"
+                            onClick={loadGeneratedDietIntoMeal}
+                            className="bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-medium px-3 py-2 rounded-lg transition-colors"
+                          >
+                            Sostituisci il piatto con questo piano
+                          </button>
                         </div>
-
-                        <div className="flex flex-col flex-grow sm:flex-grow-0">
-                          <label className="text-[10px] font-bold uppercase tracking-wider text-indigo-500 mb-1">
-                            Cottura
-                          </label>
-                          {hasRawBaseline ? (
-                            <>
-                              <select
-                                value={item.cookingMethod}
-                                onChange={(e) => updateCookingMethod(item.instanceId, e.target.value)}
-                                className="bg-indigo-50 border-none text-indigo-700 text-sm rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500 font-semibold cursor-pointer"
-                              >
-                                {methods.map((m) => (
-                                  <option key={m} value={m}>
-                                    {COOKING_METHOD_LABELS[m] ?? m}
-                                  </option>
-                                ))}
-                              </select>
-                              {methods.length === 1 && (
-                                <span className="text-[9px] text-slate-400 mt-1">
-                                  nessun fattore di ritenzione sourced per questa matrice: solo crudo
-                                </span>
-                              )}
-                            </>
-                          ) : (
-                            // Il valore salvato per questo alimento è GIA' di uno stato
-                            // cotto specifico (vedi fix_baseline_cooking_state.sql):
-                            // nessun selettore, per non permettere di applicare un
-                            // fattore di ritenzione due volte sullo stesso dato.
-                            <>
-                              <span className="bg-slate-100 text-slate-600 text-sm rounded-xl px-3 py-2 font-semibold">
-                                {baselineStateLabel(dbFood.baseline_cooking_state)}
-                              </span>
-                              <span className="text-[9px] text-slate-400 mt-1">
-                                dato già di questa preparazione: nessun altro metodo disponibile
-                              </span>
-                            </>
-                          )}
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-4">
+                          {dietGenResult.foods.map(({ food, grams }) => (
+                            <div key={food.id} className="flex justify-between gap-2 bg-stone-50 rounded-lg px-3 py-2 text-sm">
+                              <span className="text-stone-600">{food.name}</span>
+                              <span className="font-medium text-stone-800 tabular-nums">{grams}g</span>
+                            </div>
+                          ))}
                         </div>
-
-                        <button
-                          onClick={() => removeFromMeal(item.instanceId)}
-                          className="bg-red-50 hover:bg-red-100 text-red-500 h-10 w-10 rounded-xl flex items-center justify-center font-bold transition-colors mt-4 sm:mt-0"
-                          title="Rimuovi dal piatto"
-                        >
-                          ✕
-                        </button>
-                      </div>
-                    </div>
-                  );
-                })}
+                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                          {(Object.entries(dietGenResult.narByNutrient) as [string, number][]).map(([code, nar]) => (
+                            <div key={code} className="bg-stone-50 rounded-lg p-2 text-center">
+                              <span className="text-[10px] text-stone-500 block">
+                                {DIET_TARGET_NUTRIENT_LABELS[code] ?? code}
+                              </span>
+                              <span className="text-sm font-semibold text-stone-800 tabular-nums">{(nar * 100).toFixed(0)}%</span>
+                            </div>
+                          ))}
+                        </div>
+                      </>
+                    )}
+                  </div>
+                )}
               </div>
+            </details>
+          </section>
+
+          {/* COLONNA 3: Risultati del pasto (sempre visibili accanto al piatto) */}
+          <aside className="lg:col-span-4 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto space-y-4">
+            <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-4 space-y-5">
+              <div className="flex items-baseline justify-between">
+                <h2 className="text-sm font-semibold text-stone-900">Risultati del pasto</h2>
+                {mealItems.length === 0 && (
+                  <span className="text-[11px] text-stone-400">aggiungi alimenti al piatto</span>
+                )}
+              </div>
+
+              <div>
+                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2">
+                  Assorbimento reale
+                </h3>
+                {hasScannedItems && (
+                  <p className="text-[11px] text-amber-700 bg-amber-50 rounded-lg p-2 mb-2 leading-snug">
+                    ⚠️ Il pasto contiene un prodotto scansionato (vedi legenda accanto al piatto): il badge
+                    Verified/Draft riguarda solo il modello di assorbimento, non la qualità del dato del prodotto —
+                    i punteggi possono quindi essere meno accurati di quanto indicato.
+                  </p>
+                )}
+                <div className="grid grid-cols-3 gap-2">
+                  <ResultTile label="Ferro" sub="Eq.2 H&H" status={ironScore.verificationStatus}>
+                    {ironGap.unavailable ? (
+                      <span title={ND_TITLE}>{ND}</span>
+                    ) : (
+                      <>
+                        {ironScore.value}
+                        <span className="block text-[11px] font-normal text-stone-400">/ {totalRawIron} mg</span>
+                      </>
+                    )}
+                  </ResultTile>
+                  <ResultTile label="Zinco" sub="Miller '07" status={zincScore.verificationStatus}>
+                    {zincGap.unavailable ? (
+                      <span title={ND_TITLE}>{ND}</span>
+                    ) : (
+                      <>
+                        {zincScore.value}
+                        <span className="block text-[11px] font-normal text-stone-400">/ {totalRawZinc} mg</span>
+                      </>
+                    )}
+                  </ResultTile>
+                  <ResultTile label="Calcio" sub="Weaver '24" status={calciumScore.verificationStatus}>
+                    {calciumGap.unavailable ? (
+                      <span title={ND_TITLE}>{ND}</span>
+                    ) : (
+                      <>
+                        {calciumScore.value}
+                        <span className="block text-[11px] font-normal text-stone-400">mg</span>
+                      </>
+                    )}
+                  </ResultTile>
+                </div>
+                {!calciumGap.unavailable && calciumInhibitorGap.foodsWithGap.length > 0 && (
+                  <p className="text-[11px] text-amber-700 bg-amber-50 rounded-lg p-2 mt-2 leading-snug">
+                    Calcio: ossalati o fitati non disponibili per {calciumInhibitorGap.foodsWithGap.join(', ')}. Il
+                    modello li conta come 0, quindi il calcio assorbito può essere sovrastimato.
+                  </p>
+                )}
+              </div>
+
+              <div>
+                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2">
+                  Asse microbiota
+                </h3>
+                <div className="grid grid-cols-2 gap-2">
+                  <ResultTile label="MACs" valueClass="text-emerald-700">
+                    {macsGap.unavailable ? (
+                      <span title={ND_TITLE}>{ND}</span>
+                    ) : (
+                      <>
+                        {microbiotaScores.macsScore.value}
+                        <span className="text-[11px] font-normal text-stone-400"> /100</span>
+                      </>
+                    )}
+                  </ResultTile>
+                  <ResultTile label="Polifenoli" valueClass="text-violet-700">
+                    {polyphenolsGap.unavailable ? (
+                      <span title={ND_TITLE}>{ND}</span>
+                    ) : (
+                      <>
+                        {microbiotaScores.polyphenolsScore.value}
+                        <span className="text-[11px] font-normal text-stone-400"> /100</span>
+                      </>
+                    )}
+                  </ResultTile>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2">
+                  Ambiente chimico
+                </h3>
+                <div className="rounded-xl border border-stone-100 bg-stone-50 px-3 py-2 space-y-1.5">
+                  <div className="flex justify-between text-sm">
+                    <span className="text-stone-500">Vit. C (promotore)</span>
+                    <strong className="font-semibold text-stone-800 tabular-nums" title={vitCGap.unavailable ? ND_TITLE : undefined}>{vitCGap.unavailable ? ND : `${totalVitC} mg`}</strong>
+                  </div>
+                  <div className="flex justify-between text-sm">
+                    <span className="text-stone-500">Fitati (inibitore)</span>
+                    <strong className="font-semibold text-stone-800 tabular-nums" title={phytatesGap.unavailable ? ND_TITLE : undefined}>{phytatesGap.unavailable ? ND : `${totalPhytates} mg`}</strong>
+                  </div>
+                </div>
+              </div>
+
+              {/* Macronutrienti (Pasto Totale) -- richiesta esplicita dell'utente
+                  (2026-10-10: "non abbiamo da nessuna parte i macro"). Composizione
+                  grezza USDA FDC, nessun modello di digeribilità -- vedi
+                  MetricRow nel dettaglio completo sotto per fonte/evidenza per
+                  ciascun valore. */}
+              <div>
+                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2">
+                  Macronutrienti · composizione grezza
+                </h3>
+                <div className="grid grid-cols-5 gap-1.5">
+                  {([
+                    ['Energia', 'kcal', energyGap, energyScore],
+                    ['Proteine', 'g', proteinGap, proteinScore],
+                    ['Carbo', 'g', carbsGap, carbsScore],
+                    ['Grassi', 'g', fatGap, fatScore],
+                    ['Fibra', 'g', fiberGap, fiberScore],
+                  ] as [string, string, NutrientGap, SourcedValue][]).map(([label, unit, gap, score]) => (
+                    <div key={label} className="bg-stone-50 border border-stone-100 rounded-lg py-2 px-1 text-center">
+                      <span className="text-[10px] text-stone-500 block">{label}</span>
+                      <strong className="text-sm font-semibold text-stone-800 tabular-nums" title={gap.unavailable ? ND_TITLE : undefined}>
+                        {gap.unavailable ? ND : score.value}
+                      </strong>
+                      <span className="text-[10px] text-stone-400 block">{unit}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Dettaglio completo: B12/folati/vitamina A/Mg/Cu/Se/I/vitK -- stessa
+                  copertura della vecchia pagina a card, ora sul pasto totale.
+                  Collassato di default per non affollare, ma sempre a un
+                  click: "zero dati inventati" vale anche come "zero dati nascosti". */}
+              <div className="border-t border-stone-100 pt-3">
+                <button
+                  type="button"
+                  onClick={() => setShowFullBreakdown((o) => !o)}
+                  className="text-xs font-medium text-emerald-700 hover:text-emerald-800 text-left"
+                >
+                  {showFullBreakdown ? '▲ Nascondi' : '▼ Mostra'} dettaglio completo (B12, folati, vitamina A, Mg, Cu,
+                  Se, I, vit. K) — con fonti
+                </button>
+                {showFullBreakdown && (
+                  <div className="mt-3">
+                    <MetricRow label="Vitamina B12 assorbita" unit="µg" result={b12Score} sourcesMap={sourcesMap} gap={b12Gap} />
+                    <MetricRow label="Folati (DFE)" unit="µg" result={folateScore} sourcesMap={sourcesMap} gap={folateGap} />
+                    <MetricRow label="Vitamina A (RE)" unit="µg" result={vitaminAScore} sourcesMap={sourcesMap} gap={vitaminAGap} />
+                    <MetricRow label="Magnesio" unit="mg" result={magnesiumScore} sourcesMap={sourcesMap} gap={magnesiumGap} />
+                    <MetricRow label="Rame" unit="mg" result={copperScore} sourcesMap={sourcesMap} gap={copperGap} />
+                    <MetricRow label="Selenio" unit="µg" result={seleniumScore} sourcesMap={sourcesMap} gap={seleniumGap} />
+                    <MetricRow label="Iodio" unit="µg" result={iodineScore} sourcesMap={sourcesMap} gap={iodineGap} />
+                    <MetricRow label="Vitamina K" unit="µg" result={vitaminKScore} sourcesMap={sourcesMap} gap={vitaminKGap} />
+                    <MetricRow label="Energia" unit="kcal" result={energyScore} sourcesMap={sourcesMap} gap={energyGap} />
+                    <MetricRow label="Proteine" unit="g" result={proteinScore} sourcesMap={sourcesMap} gap={proteinGap} />
+                    <MetricRow label="Carboidrati" unit="g" result={carbsScore} sourcesMap={sourcesMap} gap={carbsGap} />
+                    <MetricRow label="Grassi" unit="g" result={fatScore} sourcesMap={sourcesMap} gap={fatGap} />
+                    <MetricRow label="Fibra" unit="g" result={fiberScore} sourcesMap={sourcesMap} gap={fiberGap} />
+                  </div>
+                )}
+              </div>
+            </div>
+
+            {/* DATI NON DISPONIBILI NEL PASTO (2026-10-23, decisione dell'utente):
+                un nutriente senza dato in letteratura non e' uno zero. Elenca,
+                per ogni nutriente con lacune, quali alimenti del piatto non
+                hanno il dato. Mostrato solo se c'e' almeno una lacuna. */}
+            {missingSummary.length > 0 && (
+              <details className="bg-amber-50 border border-amber-200 rounded-2xl p-4 text-sm text-amber-900">
+                <summary className="cursor-pointer font-medium">
+                  Dati non disponibili in questo piatto ({missingSummary.length} nutrienti) — non significano &quot;zero&quot;
+                </summary>
+                <p className="text-xs mt-2 mb-2">
+                  Per i nutrienti qui sotto la letteratura consultata non riporta un valore per almeno uno degli alimenti
+                  scelti. L&apos;app non lo conta come zero misurato: dove i valori sopra mostrano &quot;n.d.&quot; nessun
+                  alimento ha il dato; dove il dato manca solo per alcuni alimenti il totale potrebbe essere sottostimato.
+                </p>
+                <ul className="text-xs space-y-1 list-disc list-inside">
+                  {missingSummary.map((m) => (
+                    <li key={m.field}>
+                      <strong>{m.label}</strong>
+                      {m.allFoodsMissing ? ' (nessun alimento del piatto)' : ''}: {m.foodNames.join(', ')}
+                    </li>
+                  ))}
+                </ul>
+              </details>
             )}
-          </div>
+          </aside>
         </div>
-      </div>
+      </main>
 
       {scannerOpen && (
         <BarcodeScanner
@@ -1494,11 +1555,11 @@ export default function Home() {
       )}
 
       {pendingScan && (
-        <div className="fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl p-6 max-w-md w-full">
-            <h3 className="font-bold text-slate-800 text-lg">{pendingScan.productName}</h3>
-            {pendingScan.brand && <span className="text-sm text-slate-400 block mb-2">{pendingScan.brand}</span>}
-            <p className="text-xs text-amber-700 bg-amber-50 rounded-xl p-3 my-3">
+        <div className="fixed inset-0 bg-stone-900/60 z-50 flex items-center justify-center p-4">
+          <div className="bg-white rounded-2xl p-6 max-w-md w-full shadow-xl">
+            <h3 className="font-semibold text-stone-900 text-lg">{pendingScan.productName}</h3>
+            {pendingScan.brand && <span className="text-sm text-stone-400 block mb-2">{pendingScan.brand}</span>}
+            <p className="text-xs text-amber-800 bg-amber-50 rounded-xl p-3 my-3">
               Prodotto confezionato da Open Food Facts: i macronutrienti sono quelli dichiarati in etichetta
               (non verificati da Claude come il Golden Set). Ferro/zinco/calcio/ecc. ENTRANO nel calcolo di
               biodisponibilità del pasto, ma {pendingScan.approximatedFields.length} campi di questo prodotto
@@ -1511,20 +1572,20 @@ export default function Home() {
               href={pendingScan.productUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[10px] text-slate-400 underline hover:text-slate-600"
+              className="text-[10px] text-stone-400 underline hover:text-stone-600"
             >
               © Open Food Facts contributors — vedi scheda prodotto
             </a>
             <div className="flex justify-end gap-3 mt-5">
               <button
                 onClick={cancelPendingScan}
-                className="px-4 py-2 rounded-xl text-slate-500 hover:bg-slate-100 font-semibold text-sm"
+                className="px-4 py-2 rounded-lg text-stone-500 hover:bg-stone-100 font-medium text-sm transition-colors"
               >
                 Annulla
               </button>
               <button
                 onClick={confirmAddScannedFood}
-                className="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm"
+                className="px-4 py-2 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-medium text-sm transition-colors"
               >
                 Aggiungi al piatto
               </button>

@@ -1,0 +1,49 @@
+# LOTTO 72 (serie 6, lotto 18 di 18) - APPLICA: SCRIVE DAVVERO sul database (13 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_72_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 72 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_sformato_di_spinaci" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170494 --food-id=food_sformato_di_spinaci --name-it="Sformato di spinaci (souffle)" --matrix-id=sformato_di_spinaci --matrix-description-it="Sformato di spinaci (souffle)" --baseline-cooking-state=baked --analogy-food-id=food_uova_danatra_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sformato_di_spinaci"
+"### food_zucca_pie_mix_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169273 --food-id=food_zucca_pie_mix_in_scatola --name-it="Zucca, preparato per torta (pie mix), in scatola" --matrix-id=zucca_pie_mix_in_scatola --matrix-description-it="Zucca preparato per torta, in scatola" --baseline-cooking-state=raw --analogy-food-id=food_pumpkin_raw --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zucca_pie_mix_in_scatola"
+"### food_patate_hash_brown_surgelate_padella" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167605 --food-id=food_patate_hash_brown_surgelate_padella --name-it="Patate hash brown surgelate, cotte in padella con olio di canola" --matrix-id=patate_hash_brown_surgelate_padella --matrix-description-it="Patate hash brown surgelate cotte in padella" --baseline-cooking-state=fried --analogy-food-id=food_potato_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patate_hash_brown_surgelate_padella"
+"### food_taro_tahitiano_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169310 --food-id=food_taro_tahitiano_raw --name-it="Taro tahitiano, crudo" --matrix-id=taro_tahitiano_raw --matrix-description-it="Taro tahitiano, crudo" --baseline-cooking-state=raw --analogy-food-id=food_potato_raw --botanical-family=Araceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_taro_tahitiano_raw"
+"### food_taro_germogli_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168489 --food-id=food_taro_germogli_raw --name-it="Germogli di taro, crudi" --matrix-id=taro_germogli_raw --matrix-description-it="Germogli di taro, crudi" --baseline-cooking-state=raw --analogy-food-id=food_potato_raw --botanical-family=Araceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_taro_germogli_raw"
+"### food_succotash_mais_fagioli_lima_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169300 --food-id=food_succotash_mais_fagioli_lima_raw --name-it="Succotash (mais e fagioli di Lima), crudo" --matrix-id=succotash_mais_fagioli_lima_raw --matrix-description-it="Succotash, mais e fagioli di Lima, crudo" --baseline-cooking-state=raw --analogy-food-id=food_fagioli_lima_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succotash_mais_fagioli_lima_raw"
+"### food_purea_lamponi_senza_semi_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167808 --food-id=food_purea_lamponi_senza_semi_raw --name-it="Purea di lamponi, senza semi" --matrix-id=purea_lamponi --matrix-description-it="Purea di lamponi, senza semi" --baseline-cooking-state=raw --analogy-food-id=food_lamponi_raw --diet-category=plant_non_fruit --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_purea_lamponi_senza_semi_raw"
+"### food_succo_di_mandarino_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169925 --food-id=food_succo_di_mandarino_raw --name-it="Succo di mandarino, crudo (spremuto)" --matrix-id=succo_di_mandarino --matrix-description-it="Succo di mandarino, crudo" --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw --diet-category=plant_non_fruit --botanical-family=Rutaceae --carotenoid-matrix-state=cooked_or_disrupted --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_di_mandarino_raw"
+"### food_spalmabile_di_pollo_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173858 --food-id=food_spalmabile_di_pollo_cotto --name-it="Spalmabile di pollo (chicken spread)" --matrix-id=spalmabile_di_pollo --matrix-description-it="Spalmabile di pollo, in scatola" --baseline-cooking-state=cooked --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_spalmabile_di_pollo_cotto"
+"### food_sugo_au_jus_manzo_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171168 --food-id=food_sugo_au_jus_manzo_in_scatola --name-it="Sugo al naturale di manzo (au jus), in scatola" --matrix-id=sugo_au_jus_manzo --matrix-description-it="Sugo au jus di manzo, in scatola" --baseline-cooking-state=canned --analogy-food-id=food_bistecca_di_manzo_cotta --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sugo_au_jus_manzo_in_scatola"
+"### food_maccheroni_al_formaggio_in_scatola_microonde" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173337 --food-id=food_maccheroni_al_formaggio_in_scatola_microonde --name-it="Maccheroni al formaggio, in scatola (per microonde)" --matrix-id=maccheroni_al_formaggio_in_scatola --matrix-description-it="Maccheroni al formaggio, in scatola" --baseline-cooking-state=canned --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maccheroni_al_formaggio_in_scatola_microonde"
+"### food_bratwurst_di_vitello_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174595 --food-id=food_bratwurst_di_vitello_cotto --name-it="Bratwurst di vitello, cotto" --matrix-id=bratwurst_di_vitello --matrix-description-it="Bratwurst di vitello" --baseline-cooking-state=cooked --analogy-food-id=food_vitello_cotto --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bratwurst_di_vitello_cotto"
+"### food_lasagna_vegetariana_surgelata_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172106 --food-id=food_lasagna_vegetariana_surgelata_cotta --name-it="Lasagna vegetariana, surgelata, cotta" --matrix-id=lasagna_vegetariana_surgelata --matrix-description-it="Lasagna vegetariana, surgelata, cotta" --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_lasagna_vegetariana_surgelata_cotta"
+Write-Host ""
+Write-Host "Finito il lotto 72. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

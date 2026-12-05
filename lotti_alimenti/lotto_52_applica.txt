@@ -1,0 +1,40 @@
+# LOTTO 52 (serie 5, lotto 6 di 6) - APPLICA: SCRIVE DAVVERO sul database (10 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_52_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 52 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_farina_di_mais_blu_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168921 --food-id=food_farina_di_mais_blu_raw --name-it="Farina di mais blu, integrale (harina de maiz morado)" --matrix-id=farina_di_mais_blu --matrix-description-it="Farina di mais blu integrale (harina de maiz morado)" --baseline-cooking-state=raw --analogy-food-id=food_farina_di_mais_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_farina_di_mais_blu_raw"
+"### food_fagioli_rossi_germogliati_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169213 --food-id=food_fagioli_rossi_germogliati_raw --name-it="Fagioli rossi (kidney), germogliati, crudi" --matrix-id=fagioli_rossi_germogliati --matrix-description-it="Fagioli rossi (kidney), germogliati" --baseline-cooking-state=raw --analogy-food-id=food_kidney_beans_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_rossi_germogliati_raw"
+"### food_pollo_schiena_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171073 --food-id=food_pollo_schiena_raw --name-it="Pollo, schiena, solo carne, cruda" --matrix-id=pollo_schiena --matrix-description-it="Pollo, schiena, solo carne" --baseline-cooking-state=raw --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_schiena_raw"
+"### food_formaggio_spalmabile_base_crema_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169081 --food-id=food_formaggio_spalmabile_base_crema_raw --name-it="Formaggio spalmabile, base crema di formaggio" --matrix-id=formaggio_spalmabile_base_crema --matrix-description-it="Formaggio spalmabile, base crema di formaggio" --baseline-cooking-state=raw --analogy-food-id=food_formaggio_spalmabile_americano_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formaggio_spalmabile_base_crema_raw"
+"### food_polpette_di_granchio_cotte" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171967 --food-id=food_polpette_di_granchio_cotte --name-it="Granchio, polpette (crab cakes), ricetta casalinga, cotte" --matrix-id=polpette_di_granchio --matrix-description-it="Granchio, polpette, ricetta casalinga" --baseline-cooking-state=cooked --analogy-food-id=food_granchio_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_polpette_di_granchio_cotte"
+"### food_succo_di_mela_da_concentrato_surgelato_vitc" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167775 --food-id=food_succo_di_mela_da_concentrato_surgelato_vitc --name-it="Succo di mela, da concentrato surgelato, diluito, con acido ascorbico aggiunto" --matrix-id=succo_di_mela_da_concentrato_vitc --matrix-description-it="Succo di mela da concentrato surgelato, diluito, con acido ascorbico aggiunto" --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_da_concentrato_surgelato --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_di_mela_da_concentrato_surgelato_vitc"
+"### food_margarina_industriale_dolciaria" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172369 --food-id=food_margarina_industriale_dolciaria --name-it="Margarina, industriale, a base di olio di soia (parzialmente idrogenato), per pasticceria/dolciaria" --matrix-id=margarina_industriale_dolciaria --matrix-description-it="Margarina, industriale, a base di olio di soia, per pasticceria/dolciaria" --baseline-cooking-state=raw --analogy-food-id=food_margarina_classica_salata --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_margarina_industriale_dolciaria"
+"### food_succo_di_mela_concentrato_surgelato_non_diluito_vitc" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168188 --food-id=food_succo_di_mela_concentrato_surgelato_non_diluito_vitc --name-it="Succo di mela, concentrato surgelato, non diluito, con acido ascorbico aggiunto" --matrix-id=succo_di_mela_concentrato_non_diluito --matrix-description-it="Succo di mela, concentrato surgelato, non diluito, con acido ascorbico aggiunto" --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_da_concentrato_surgelato_vitc --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_di_mela_concentrato_surgelato_non_diluito_vitc"
+"### food_noci_miste_pistacchio_tostate_salate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170586 --food-id=food_noci_miste_pistacchio_tostate_salate --name-it="Noci miste, tostate a secco, con arachidi e sale, blend pistacchio" --matrix-id=noci_miste_pistacchio_tostate_salate --matrix-description-it="Noci miste, tostate a secco, con arachidi e sale, blend pistacchio" --baseline-cooking-state=roasted --analogy-food-id=food_nocciole_tostate --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_noci_miste_pistacchio_tostate_salate"
+"### food_formaggio_svizzero_nonfat_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170897 --food-id=food_formaggio_svizzero_nonfat_raw --name-it="Formaggio svizzero, nonfat o senza grassi" --matrix-id=formaggio_svizzero_nonfat --matrix-description-it="Formaggio svizzero, nonfat o senza grassi" --baseline-cooking-state=raw --analogy-food-id=food_formaggio_svizzero_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formaggio_svizzero_nonfat_raw"
+Write-Host ""
+Write-Host "Finito il lotto 52. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

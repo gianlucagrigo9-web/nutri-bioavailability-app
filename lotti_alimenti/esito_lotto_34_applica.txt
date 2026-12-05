@@ -1,0 +1,619 @@
+﻿LOTTO 34 APPLICA - 11/17/2026 20:17:10
+### food_mela_secca_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171691 --food-id=food_mela_secca_raw --name-it=Mela, secca (disidratata, solforata) --matrix-id=mela_secca --matrix-description-it=Mela, secca (disidratata, solforata) --baseline-cooking-state=raw --analogy-food-id=food_apple_with_skin_raw --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mela_secca_raw  fdc_id=171691  matrix_id=mela_secca  analogia dichiarata=food_apple_with_skin_raw
+
+FDC description: "Apples, dried, sulfured, uncooked"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: mela_secca ("Mela, secca (disidratata, solforata)")
++ foods_raw: food_mela_secca_raw ("Mela, secca (disidratata, solforata)", matrix=mela_secca, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Rosaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=171691, fdc_name="Apples, dried, sulfured, uncooked", verification_status=draft) -- attributi categorici per analogia dichiarata con food_apple_with_skin_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "mela_secca" creata.
+Ô£ô foods_raw "food_mela_secca_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_mela_secca_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_banana_chips_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168849 --food-id=food_banana_chips_raw --name-it=Banana, chips (snack essiccato/fritto) --matrix-id=banana_chips --matrix-description-it=Banana, chips (snack essiccato/fritto) --baseline-cooking-state=raw --analogy-food-id=food_dates_raw --botanical-family=Musaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_banana_chips_raw  fdc_id=168849  matrix_id=banana_chips  analogia dichiarata=food_dates_raw
+
+FDC description: "Snacks, banana chips"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: banana_chips ("Banana, chips (snack essiccato/fritto)")
++ foods_raw: food_banana_chips_raw ("Banana, chips (snack essiccato/fritto)", matrix=banana_chips, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=cooked_or_disrupted, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Musaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=168849, fdc_name="Snacks, banana chips", verification_status=draft) -- attributi categorici per analogia dichiarata con food_dates_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "banana_chips" creata.
+Ô£ô foods_raw "food_banana_chips_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_banana_chips_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_pollo_fritto_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170718 --food-id=food_pollo_fritto_fast_food --name-it=Pollo, impanato e fritto, pezzi senza osso, semplice (fast food) --matrix-id=pollo_fritto_fast_food --matrix-description-it=Pollo, impanato e fritto, pezzi senza osso, semplice (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_fritto_fast_food  fdc_id=170718  matrix_id=pollo_fritto_fast_food  analogia dichiarata=food_petto_di_pollo_raw
+
+FDC description: "Fast foods, chicken, breaded and fried, boneless pieces, plain"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: pollo_fritto_fast_food ("Pollo, impanato e fritto, pezzi senza osso, semplice (fast food)")
++ foods_raw: food_pollo_fritto_fast_food ("Pollo, impanato e fritto, pezzi senza osso, semplice (fast food)", matrix=pollo_fritto_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=170718, fdc_name="Fast foods, chicken, breaded and fried, boneless pieces, plain", verification_status=draft) -- attributi categorici per analogia dichiarata con food_petto_di_pollo_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "pollo_fritto_fast_food" creata.
+Ô£ô foods_raw "food_pollo_fritto_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_pollo_fritto_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_patatine_fritte_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170698 --food-id=food_patatine_fritte_fast_food --name-it=Patatine fritte in olio vegetale (fast food) --matrix-id=patatine_fritte_fast_food --matrix-description-it=Patatine fritte in olio vegetale (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_patatine_fritte_fast_food  fdc_id=170698  matrix_id=patatine_fritte_fast_food  analogia dichiarata=food_potato_raw
+
+FDC description: "Fast foods, potato, french fried in vegetable oil"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: patatine_fritte_fast_food ("Patatine fritte in olio vegetale (fast food)")
++ foods_raw: food_patatine_fritte_fast_food ("Patatine fritte in olio vegetale (fast food)", matrix=patatine_fritte_fast_food, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=170698, fdc_name="Fast foods, potato, french fried in vegetable oil", verification_status=draft) -- attributi categorici per analogia dichiarata con food_potato_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "patatine_fritte_fast_food" creata.
+Ô£ô foods_raw "food_patatine_fritte_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_patatine_fritte_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_sandwich_roast_beef_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170695 --food-id=food_sandwich_roast_beef_fast_food --name-it=Sandwich di roast beef, semplice (fast food) --matrix-id=sandwich_roast_beef_fast_food --matrix-description-it=Sandwich di roast beef, semplice (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_sandwich_roast_beef_fast_food  fdc_id=170695  matrix_id=sandwich_roast_beef_fast_food  analogia dichiarata=food_bistecca_di_manzo_raw
+
+FDC description: "Fast foods, roast beef sandwich, plain"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: sandwich_roast_beef_fast_food ("Sandwich di roast beef, semplice (fast food)")
++ foods_raw: food_sandwich_roast_beef_fast_food ("Sandwich di roast beef, semplice (fast food)", matrix=sandwich_roast_beef_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=170695, fdc_name="Fast foods, roast beef sandwich, plain", verification_status=draft) -- attributi categorici per analogia dichiarata con food_bistecca_di_manzo_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "sandwich_roast_beef_fast_food" creata.
+Ô£ô foods_raw "food_sandwich_roast_beef_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_sandwich_roast_beef_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_taco_manzo_formaggio_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170689 --food-id=food_taco_manzo_formaggio_fast_food --name-it=Taco, guscio rigido, con manzo, formaggio e lattuga (fast food) --matrix-id=taco_manzo_formaggio_fast_food --matrix-description-it=Taco, guscio rigido, con manzo, formaggio e lattuga (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_taco_manzo_formaggio_fast_food  fdc_id=170689  matrix_id=taco_manzo_formaggio_fast_food  analogia dichiarata=food_bistecca_di_manzo_raw
+
+FDC description: "Fast foods, taco with beef, cheese and lettuce, hard shell"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: taco_manzo_formaggio_fast_food ("Taco, guscio rigido, con manzo, formaggio e lattuga (fast food)")
++ foods_raw: food_taco_manzo_formaggio_fast_food ("Taco, guscio rigido, con manzo, formaggio e lattuga (fast food)", matrix=taco_manzo_formaggio_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=170689, fdc_name="Fast foods, taco with beef, cheese and lettuce, hard shell", verification_status=draft) -- attributi categorici per analogia dichiarata con food_bistecca_di_manzo_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "taco_manzo_formaggio_fast_food" creata.
+Ô£ô foods_raw "food_taco_manzo_formaggio_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_taco_manzo_formaggio_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_sandwich_pesce_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170296 --food-id=food_sandwich_pesce_fast_food --name-it=Sandwich di pesce con salsa tartara (fast food) --matrix-id=sandwich_pesce_fast_food --matrix-description-it=Sandwich di pesce con salsa tartara (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_merluzzo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_sandwich_pesce_fast_food  fdc_id=170296  matrix_id=sandwich_pesce_fast_food  analogia dichiarata=food_merluzzo_raw
+
+FDC description: "Fast foods, fish sandwich, with tartar sauce"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: sandwich_pesce_fast_food ("Sandwich di pesce con salsa tartara (fast food)")
++ foods_raw: food_sandwich_pesce_fast_food ("Sandwich di pesce con salsa tartara (fast food)", matrix=sandwich_pesce_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=170296, fdc_name="Fast foods, fish sandwich, with tartar sauce", verification_status=draft) -- attributi categorici per analogia dichiarata con food_merluzzo_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "sandwich_pesce_fast_food" creata.
+Ô£ô foods_raw "food_sandwich_pesce_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_sandwich_pesce_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_sandwich_sub_affettati_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170696 --food-id=food_sandwich_sub_affettati_fast_food --name-it=Panino sub con affettati misti, lattuga e pomodoro, pane bianco (fast food) --matrix-id=sandwich_sub_affettati_fast_food --matrix-description-it=Panino sub con affettati misti, lattuga e pomodoro, pane bianco (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_sandwich_sub_affettati_fast_food  fdc_id=170696  matrix_id=sandwich_sub_affettati_fast_food  analogia dichiarata=food_prosciutto_cotto
+
+FDC description: "Fast foods, submarine sandwich, cold cut on white bread with lettuce and tomato"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: sandwich_sub_affettati_fast_food ("Panino sub con affettati misti, lattuga e pomodoro, pane bianco (fast food)")
++ foods_raw: food_sandwich_sub_affettati_fast_food ("Panino sub con affettati misti, lattuga e pomodoro, pane bianco (fast food)", matrix=sandwich_sub_affettati_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=170696, fdc_name="Fast foods, submarine sandwich, cold cut on white bread with lettuce and tomato", verification_status=draft) -- attributi categorici per analogia dichiarata con food_prosciutto_cotto
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "sandwich_sub_affettati_fast_food" creata.
+Ô£ô foods_raw "food_sandwich_sub_affettati_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_sandwich_sub_affettati_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_burrito_fagioli_formaggio_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172039 --food-id=food_burrito_fagioli_formaggio_fast_food --name-it=Burrito con fagioli e formaggio (fast food) --matrix-id=burrito_fagioli_formaggio_fast_food --matrix-description-it=Burrito con fagioli e formaggio (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_burrito_fagioli_formaggio_fast_food  fdc_id=172039  matrix_id=burrito_fagioli_formaggio_fast_food  analogia dichiarata=food_formaggio_cheddar_raw
+
+FDC description: "Fast foods, burrito, with beans and cheese"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: burrito_fagioli_formaggio_fast_food ("Burrito con fagioli e formaggio (fast food)")
++ foods_raw: food_burrito_fagioli_formaggio_fast_food ("Burrito con fagioli e formaggio (fast food)", matrix=burrito_fagioli_formaggio_fast_food, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=172039, fdc_name="Fast foods, burrito, with beans and cheese", verification_status=draft) -- attributi categorici per analogia dichiarata con food_formaggio_cheddar_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "burrito_fagioli_formaggio_fast_food" creata.
+Ô£ô foods_raw "food_burrito_fagioli_formaggio_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_burrito_fagioli_formaggio_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_biscuit_pollo_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173268 --food-id=food_biscuit_pollo_fast_food --name-it=Biscuit con filetto di pollo croccante (fast food) --matrix-id=biscuit_pollo_fast_food --matrix-description-it=Biscuit con filetto di pollo croccante (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_biscuit_pollo_fast_food  fdc_id=173268  matrix_id=biscuit_pollo_fast_food  analogia dichiarata=food_petto_di_pollo_raw
+
+FDC description: "Fast foods, biscuit, with crispy chicken fillet"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: biscuit_pollo_fast_food ("Biscuit con filetto di pollo croccante (fast food)")
++ foods_raw: food_biscuit_pollo_fast_food ("Biscuit con filetto di pollo croccante (fast food)", matrix=biscuit_pollo_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=173268, fdc_name="Fast foods, biscuit, with crispy chicken fillet", verification_status=draft) -- attributi categorici per analogia dichiarata con food_petto_di_pollo_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "biscuit_pollo_fast_food" creata.
+Ô£ô foods_raw "food_biscuit_pollo_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_biscuit_pollo_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_nachos_manzo_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170292 --food-id=food_nachos_manzo_fast_food --name-it=Nachos con formaggio, fagioli, carne macinata e pomodoro (fast food) --matrix-id=nachos_manzo_fast_food --matrix-description-it=Nachos con formaggio, fagioli, carne macinata e pomodoro (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_nachos_manzo_fast_food  fdc_id=170292  matrix_id=nachos_manzo_fast_food  analogia dichiarata=food_bistecca_di_manzo_raw
+
+FDC description: "Fast foods, nachos, with cheese, beans, ground beef, and tomatoes"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: nachos_manzo_fast_food ("Nachos con formaggio, fagioli, carne macinata e pomodoro (fast food)")
++ foods_raw: food_nachos_manzo_fast_food ("Nachos con formaggio, fagioli, carne macinata e pomodoro (fast food)", matrix=nachos_manzo_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=170292, fdc_name="Fast foods, nachos, with cheese, beans, ground beef, and tomatoes", verification_status=draft) -- attributi categorici per analogia dichiarata con food_bistecca_di_manzo_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "nachos_manzo_fast_food" creata.
+Ô£ô foods_raw "food_nachos_manzo_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_nachos_manzo_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_croissant_prosciutto_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173270 --food-id=food_croissant_prosciutto_fast_food --name-it=Croissant con uovo, formaggio e prosciutto cotto (fast food) --matrix-id=croissant_prosciutto_fast_food --matrix-description-it=Croissant con uovo, formaggio e prosciutto cotto (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_croissant_prosciutto_fast_food  fdc_id=173270  matrix_id=croissant_prosciutto_fast_food  analogia dichiarata=food_prosciutto_cotto
+
+FDC description: "Fast foods, croissant, with egg, cheese, and ham"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: croissant_prosciutto_fast_food ("Croissant con uovo, formaggio e prosciutto cotto (fast food)")
++ foods_raw: food_croissant_prosciutto_fast_food ("Croissant con uovo, formaggio e prosciutto cotto (fast food)", matrix=croissant_prosciutto_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=173270, fdc_name="Fast foods, croissant, with egg, cheese, and ham", verification_status=draft) -- attributi categorici per analogia dichiarata con food_prosciutto_cotto
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "croissant_prosciutto_fast_food" creata.
+Ô£ô foods_raw "food_croissant_prosciutto_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_croissant_prosciutto_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_hamburger_condimenti_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173317 --food-id=food_hamburger_condimenti_fast_food --name-it=Hamburger, patty unico grande, con condimenti, verdure e maionese (fast food) --matrix-id=hamburger_condimenti_fast_food --matrix-description-it=Hamburger, patty unico grande, con condimenti, verdure e maionese (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hamburger_condimenti_fast_food  fdc_id=173317  matrix_id=hamburger_condimenti_fast_food  analogia dichiarata=food_bistecca_di_manzo_raw
+
+FDC description: "Fast foods, hamburger; single, large patty; with condiments, vegetables and mayonnaise"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: hamburger_condimenti_fast_food ("Hamburger, patty unico grande, con condimenti, verdure e maionese (fast food)")
++ foods_raw: food_hamburger_condimenti_fast_food ("Hamburger, patty unico grande, con condimenti, verdure e maionese (fast food)", matrix=hamburger_condimenti_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=173317, fdc_name="Fast foods, hamburger; single, large patty; with condiments, vegetables and mayonnaise", verification_status=draft) -- attributi categorici per analogia dichiarata con food_bistecca_di_manzo_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "hamburger_condimenti_fast_food" creata.
+Ô£ô foods_raw "food_hamburger_condimenti_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_hamburger_condimenti_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_panino_pollo_sottaceti_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170295 --food-id=food_panino_pollo_sottaceti_fast_food --name-it=Panino di pollo, filetto semplice con sottaceti (fast food) --matrix-id=panino_pollo_sottaceti_fast_food --matrix-description-it=Panino di pollo, filetto semplice con sottaceti (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_pollo_sottaceti_fast_food  fdc_id=170295  matrix_id=panino_pollo_sottaceti_fast_food  analogia dichiarata=food_petto_di_pollo_raw
+
+FDC description: "Fast foods, chicken fillet sandwich, plain with pickles"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: panino_pollo_sottaceti_fast_food ("Panino di pollo, filetto semplice con sottaceti (fast food)")
++ foods_raw: food_panino_pollo_sottaceti_fast_food ("Panino di pollo, filetto semplice con sottaceti (fast food)", matrix=panino_pollo_sottaceti_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=170295, fdc_name="Fast foods, chicken fillet sandwich, plain with pickles", verification_status=draft) -- attributi categorici per analogia dichiarata con food_petto_di_pollo_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "panino_pollo_sottaceti_fast_food" creata.
+Ô£ô foods_raw "food_panino_pollo_sottaceti_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_panino_pollo_sottaceti_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_panino_pollo_crispy_lattuga_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170318 --food-id=food_panino_pollo_crispy_lattuga_fast_food --name-it=Panino di pollo, filetto croccante con lattuga e maionese (fast food) --matrix-id=panino_pollo_crispy_lattuga_fast_food --matrix-description-it=Panino di pollo, filetto croccante con lattuga e maionese (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_pollo_crispy_lattuga_fast_food  fdc_id=170318  matrix_id=panino_pollo_crispy_lattuga_fast_food  analogia dichiarata=food_petto_di_pollo_raw
+
+FDC description: "Fast Foods, crispy chicken filet sandwich, with lettuce and mayonnaise"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: panino_pollo_crispy_lattuga_fast_food ("Panino di pollo, filetto croccante con lattuga e maionese (fast food)")
++ foods_raw: food_panino_pollo_crispy_lattuga_fast_food ("Panino di pollo, filetto croccante con lattuga e maionese (fast food)", matrix=panino_pollo_crispy_lattuga_fast_food, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=true, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=170318, fdc_name="Fast Foods, crispy chicken filet sandwich, with lettuce and mayonnaise", verification_status=draft) -- attributi categorici per analogia dichiarata con food_petto_di_pollo_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "panino_pollo_crispy_lattuga_fast_food" creata.
+Ô£ô foods_raw "food_panino_pollo_crispy_lattuga_fast_food" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_panino_pollo_crispy_lattuga_fast_food" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_formaggio_americano_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171289 --food-id=food_formaggio_americano_raw --name-it=Formaggio americano, processato, pastorizzato --matrix-id=formaggio_americano --matrix-description-it=Formaggio americano, processato, pastorizzato --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formaggio_americano_raw  fdc_id=171289  matrix_id=formaggio_americano  analogia dichiarata=food_formaggio_cheddar_raw
+
+FDC description: "Cheese product, pasteurized process, American, vitamin D fortified"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: formaggio_americano ("Formaggio americano, processato, pastorizzato")
++ foods_raw: food_formaggio_americano_raw ("Formaggio americano, processato, pastorizzato", matrix=formaggio_americano, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=171289, fdc_name="Cheese product, pasteurized process, American, vitamin D fortified", verification_status=draft) -- attributi categorici per analogia dichiarata con food_formaggio_cheddar_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "formaggio_americano" creata.
+Ô£ô foods_raw "food_formaggio_americano_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_formaggio_americano_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_prosciutto_di_tacchino
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168092 --food-id=food_prosciutto_di_tacchino --name-it=Prosciutto di tacchino, affettato, extra lean (deli) --matrix-id=prosciutto_di_tacchino --matrix-description-it=Prosciutto di tacchino, affettato, extra lean --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_prosciutto_di_tacchino  fdc_id=168092  matrix_id=prosciutto_di_tacchino  analogia dichiarata=food_prosciutto_cotto
+
+FDC description: "Ham, turkey, sliced, extra lean, prepackaged or deli"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: prosciutto_di_tacchino ("Prosciutto di tacchino, affettato, extra lean")
++ foods_raw: food_prosciutto_di_tacchino ("Prosciutto di tacchino, affettato, extra lean (deli)", matrix=prosciutto_di_tacchino, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=168092, fdc_name="Ham, turkey, sliced, extra lean, prepackaged or deli", verification_status=draft) -- attributi categorici per analogia dichiarata con food_prosciutto_cotto
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "prosciutto_di_tacchino" creata.
+Ô£ô foods_raw "food_prosciutto_di_tacchino" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_prosciutto_di_tacchino" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_formaggio_svizzero_processato_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170855 --food-id=food_formaggio_svizzero_processato_raw --name-it=Formaggio svizzero, processato, pastorizzato --matrix-id=formaggio_svizzero_processato --matrix-description-it=Formaggio svizzero, processato, pastorizzato --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formaggio_svizzero_processato_raw  fdc_id=170855  matrix_id=formaggio_svizzero_processato  analogia dichiarata=food_formaggio_cheddar_raw
+
+FDC description: "Cheese, pasteurized process, swiss"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: formaggio_svizzero_processato ("Formaggio svizzero, processato, pastorizzato")
++ foods_raw: food_formaggio_svizzero_processato_raw ("Formaggio svizzero, processato, pastorizzato", matrix=formaggio_svizzero_processato, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=170855, fdc_name="Cheese, pasteurized process, swiss", verification_status=draft) -- attributi categorici per analogia dichiarata con food_formaggio_cheddar_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "formaggio_svizzero_processato" creata.
+Ô£ô foods_raw "food_formaggio_svizzero_processato_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_formaggio_svizzero_processato_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_formaggio_cottage_magro_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=328841 --food-id=food_formaggio_cottage_magro_raw --name-it=Formaggio cottage, magro (2% di grassi) --matrix-id=formaggio_cottage_magro --matrix-description-it=Formaggio cottage, magro, 2% di grassi --baseline-cooking-state=raw --analogy-food-id=food_ricotta --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formaggio_cottage_magro_raw  fdc_id=328841  matrix_id=formaggio_cottage_magro  analogia dichiarata=food_ricotta
+
+FDC description: "Cheese, cottage, lowfat, 2% milkfat"
+Nutrienti estratti (12/17): protein_g, fat_g, carbohydrates_g, energy_kcal, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, folate_mcg, vitamin_b12_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): fiber_g, beta_carotene_mcg, vitamin_c_mg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: formaggio_cottage_magro ("Formaggio cottage, magro, 2% di grassi")
++ foods_raw: food_formaggio_cottage_magro_raw ("Formaggio cottage, magro (2% di grassi)", matrix=formaggio_cottage_magro, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=328841, fdc_name="Cheese, cottage, lowfat, 2% milkfat", verification_status=draft) -- attributi categorici per analogia dichiarata con food_ricotta
++ nutrient_values: 12 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "formaggio_cottage_magro" creata.
+Ô£ô foods_raw "food_formaggio_cottage_magro_raw" creato (draft).
+Ô£ô nutrient_values: 12 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_formaggio_cottage_magro_raw" presente con 12 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_ricotta_parzialmente_scremata_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171248 --food-id=food_ricotta_parzialmente_scremata_raw --name-it=Ricotta, parzialmente scremata --matrix-id=ricotta_parzialmente_scremata --matrix-description-it=Ricotta, parzialmente scremata --baseline-cooking-state=raw --analogy-food-id=food_ricotta --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_ricotta_parzialmente_scremata_raw  fdc_id=171248  matrix_id=ricotta_parzialmente_scremata  analogia dichiarata=food_ricotta
+
+FDC description: "Cheese, ricotta, part skim milk"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: ricotta_parzialmente_scremata ("Ricotta, parzialmente scremata")
++ foods_raw: food_ricotta_parzialmente_scremata_raw ("Ricotta, parzialmente scremata", matrix=ricotta_parzialmente_scremata, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=171248, fdc_name="Cheese, ricotta, part skim milk", verification_status=draft) -- attributi categorici per analogia dichiarata con food_ricotta
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "ricotta_parzialmente_scremata" creata.
+Ô£ô foods_raw "food_ricotta_parzialmente_scremata_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_ricotta_parzialmente_scremata_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_formaggio_spalmabile_americano_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171254 --food-id=food_formaggio_spalmabile_americano_raw --name-it=Formaggio spalmabile americano, processato, pastorizzato --matrix-id=formaggio_spalmabile_americano --matrix-description-it=Formaggio spalmabile americano, processato, pastorizzato --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formaggio_spalmabile_americano_raw  fdc_id=171254  matrix_id=formaggio_spalmabile_americano  analogia dichiarata=food_formaggio_cheddar_raw
+
+FDC description: "Cheese spread, pasteurized process, American"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: formaggio_spalmabile_americano ("Formaggio spalmabile americano, processato, pastorizzato")
++ foods_raw: food_formaggio_spalmabile_americano_raw ("Formaggio spalmabile americano, processato, pastorizzato", matrix=formaggio_spalmabile_americano, cooking_state=raw, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=171254, fdc_name="Cheese spread, pasteurized process, American", verification_status=draft) -- attributi categorici per analogia dichiarata con food_formaggio_cheddar_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "formaggio_spalmabile_americano" creata.
+Ô£ô foods_raw "food_formaggio_spalmabile_americano_raw" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_formaggio_spalmabile_americano_raw" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_zuppa_di_cipolla_crema
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171552 --food-id=food_zuppa_di_cipolla_crema --name-it=Zuppa di cipolle, crema, in scatola condensata --matrix-id=zuppa_di_cipolla_crema --matrix-description-it=Zuppa di cipolle, crema, in scatola condensata --baseline-cooking-state=cooked --analogy-food-id=food_onion_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_di_cipolla_crema  fdc_id=171552  matrix_id=zuppa_di_cipolla_crema  analogia dichiarata=food_onion_raw
+
+FDC description: "Soup, cream of onion, canned, condensed"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: zuppa_di_cipolla_crema ("Zuppa di cipolle, crema, in scatola condensata")
++ foods_raw: food_zuppa_di_cipolla_crema ("Zuppa di cipolle, crema, in scatola condensata", matrix=zuppa_di_cipolla_crema, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=171552, fdc_name="Soup, cream of onion, canned, condensed", verification_status=draft) -- attributi categorici per analogia dichiarata con food_onion_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "zuppa_di_cipolla_crema" creata.
+Ô£ô foods_raw "food_zuppa_di_cipolla_crema" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_zuppa_di_cipolla_crema" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_zuppa_di_piselli
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171554 --food-id=food_zuppa_di_piselli --name-it=Zuppa di piselli verdi, in scatola condensata --matrix-id=zuppa_di_piselli --matrix-description-it=Zuppa di piselli verdi, in scatola condensata --baseline-cooking-state=cooked --analogy-food-id=food_peas_green_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_di_piselli  fdc_id=171554  matrix_id=zuppa_di_piselli  analogia dichiarata=food_peas_green_raw
+
+FDC description: "Soup, pea, green, canned, condensed"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: zuppa_di_piselli ("Zuppa di piselli verdi, in scatola condensata")
++ foods_raw: food_zuppa_di_piselli ("Zuppa di piselli verdi, in scatola condensata", matrix=zuppa_di_piselli, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=171554, fdc_name="Soup, pea, green, canned, condensed", verification_status=draft) -- attributi categorici per analogia dichiarata con food_peas_green_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "zuppa_di_piselli" creata.
+Ô£ô foods_raw "food_zuppa_di_piselli" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_zuppa_di_piselli" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_funghi_shiitake_secchi
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168436 --food-id=food_funghi_shiitake_secchi --name-it=Funghi shiitake, secchi --matrix-id=funghi_shiitake_secchi --matrix-description-it=Funghi shiitake, secchi --baseline-cooking-state=dried --analogy-food-id=food_funghi_shiitake_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_funghi_shiitake_secchi  fdc_id=168436  matrix_id=funghi_shiitake_secchi  analogia dichiarata=food_funghi_shiitake_raw
+
+FDC description: "Mushrooms, shiitake, dried"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: funghi_shiitake_secchi ("Funghi shiitake, secchi")
++ foods_raw: food_funghi_shiitake_secchi ("Funghi shiitake, secchi", matrix=funghi_shiitake_secchi, cooking_state=dried, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=168436, fdc_name="Mushrooms, shiitake, dried", verification_status=draft) -- attributi categorici per analogia dichiarata con food_funghi_shiitake_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "funghi_shiitake_secchi" creata.
+Ô£ô foods_raw "food_funghi_shiitake_secchi" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_funghi_shiitake_secchi" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_zuppa_di_fagioli_neri
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171141 --food-id=food_zuppa_di_fagioli_neri --name-it=Zuppa di fagioli neri, in scatola condensata --matrix-id=zuppa_di_fagioli_neri --matrix-description-it=Zuppa di fagioli neri, in scatola condensata --baseline-cooking-state=cooked --analogy-food-id=food_fagioli_neri_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_di_fagioli_neri  fdc_id=171141  matrix_id=zuppa_di_fagioli_neri  analogia dichiarata=food_fagioli_neri_raw
+
+FDC description: "Soup, black bean, canned, condensed"
+Nutrienti estratti (16/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+Nutrienti NON trovati in FDC per questo alimento (non inseriti, non assunti zero): selenium_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: zuppa_di_fagioli_neri ("Zuppa di fagioli neri, in scatola condensata")
++ foods_raw: food_zuppa_di_fagioli_neri ("Zuppa di fagioli neri, in scatola condensata", matrix=zuppa_di_fagioli_neri, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=171141, fdc_name="Soup, black bean, canned, condensed", verification_status=draft) -- attributi categorici per analogia dichiarata con food_fagioli_neri_raw
++ nutrient_values: 16 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "zuppa_di_fagioli_neri" creata.
+Ô£ô foods_raw "food_zuppa_di_fagioli_neri" creato (draft).
+Ô£ô nutrient_values: 16 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_zuppa_di_fagioli_neri" presente con 16 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_zuppa_di_patate_crema
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171158 --food-id=food_zuppa_di_patate_crema --name-it=Zuppa di patate, crema, in scatola condensata --matrix-id=zuppa_di_patate_crema --matrix-description-it=Zuppa di patate, crema, in scatola condensata --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_di_patate_crema  fdc_id=171158  matrix_id=zuppa_di_patate_crema  analogia dichiarata=food_potato_raw
+
+FDC description: "Soup, cream of potato, canned, condensed"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: zuppa_di_patate_crema ("Zuppa di patate, crema, in scatola condensata")
++ foods_raw: food_zuppa_di_patate_crema ("Zuppa di patate, crema, in scatola condensata", matrix=zuppa_di_patate_crema, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=egg_dairy (vegetarian=true, vegan=false, fruitarian=false), fdc_id=171158, fdc_name="Soup, cream of potato, canned, condensed", verification_status=draft) -- attributi categorici per analogia dichiarata con food_potato_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "zuppa_di_patate_crema" creata.
+Ô£ô foods_raw "food_zuppa_di_patate_crema" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_zuppa_di_patate_crema" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=egg_dairy.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_zuppa_di_pollo_crema
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171146 --food-id=food_zuppa_di_pollo_crema --name-it=Zuppa di pollo, crema, in scatola condensata --matrix-id=zuppa_di_pollo_crema --matrix-description-it=Zuppa di pollo, crema, in scatola condensata --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_di_pollo_crema  fdc_id=171146  matrix_id=zuppa_di_pollo_crema  analogia dichiarata=food_petto_di_pollo_raw
+
+FDC description: "Soup, cream of chicken, canned, condensed"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: zuppa_di_pollo_crema ("Zuppa di pollo, crema, in scatola condensata")
++ foods_raw: food_zuppa_di_pollo_crema ("Zuppa di pollo, crema, in scatola condensata", matrix=zuppa_di_pollo_crema, cooking_state=cooked, is_heme_iron=true, matrix_category_calcium=NULL, carotenoid_matrix_state=NULL, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=NULL, diet=meat_fish (vegetarian=false, vegan=false, fruitarian=false), fdc_id=171146, fdc_name="Soup, cream of chicken, canned, condensed", verification_status=draft) -- attributi categorici per analogia dichiarata con food_petto_di_pollo_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "zuppa_di_pollo_crema" creata.
+Ô£ô foods_raw "food_zuppa_di_pollo_crema" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_zuppa_di_pollo_crema" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=meat_fish.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.
+### food_salsa_marinara
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171192 --food-id=food_salsa_marinara --name-it=Salsa per pasta tipo marinara, pronta all'uso --matrix-id=salsa_marinara --matrix-description-it=Salsa per pasta tipo marinara, pronta all'uso --baseline-cooking-state=cooked --analogy-food-id=food_tomato_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_salsa_marinara  fdc_id=171192  matrix_id=salsa_marinara  analogia dichiarata=food_tomato_raw
+
+FDC description: "Sauce, pasta, spaghetti/marinara, ready-to-serve"
+Nutrienti estratti (17/17): protein_g, fat_g, carbohydrates_g, energy_kcal, fiber_g, calcium_mg, iron_mg, magnesium_mg, zinc_mg, copper_mg, selenium_mcg, beta_carotene_mcg, vitamin_c_mg, folate_mcg, vitamin_b12_mcg, vitamin_k_mcg, other_provitamin_a_carotenoids_mcg
+
+=== Riepilogo scrittura prevista ===
++ food_matrices_master: salsa_marinara ("Salsa per pasta tipo marinara, pronta all'uso")
++ foods_raw: food_salsa_marinara ("Salsa per pasta tipo marinara, pronta all'uso", matrix=salsa_marinara, cooking_state=cooked, is_heme_iron=false, matrix_category_calcium=NULL, carotenoid_matrix_state=cooked_or_disrupted, zinc_bioaccessibility_bucket=none, is_fortified_folate=false, botanical_family=Solanaceae, diet=plant_non_fruit (vegetarian=true, vegan=true, fruitarian=false), fdc_id=171192, fdc_name="Sauce, pasta, spaghetti/marinara, ready-to-serve", verification_status=draft) -- attributi categorici per analogia dichiarata con food_tomato_raw
++ nutrient_values: 17 righe (source_id=USDA_FDC, verification_status=draft)
+Ô£ô food_matrices_master "salsa_marinara" creata.
+Ô£ô foods_raw "food_salsa_marinara" creato (draft).
+Ô£ô nutrient_values: 17 righe inserite (draft).
+
+Ô£ô Verifica difensiva passata: "food_salsa_marinara" presente con 17 righe nutrient_values, tutto draft come atteso, classificato dieta=plant_non_fruit.
+Ricorda: resta 'draft' finch├® scripts/verify_golden_set_batch.ts (o una revisione umana) non lo promuove esplicitamente.

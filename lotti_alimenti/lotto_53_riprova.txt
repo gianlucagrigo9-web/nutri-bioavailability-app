@@ -1,0 +1,9 @@
+# LOTTO 53 (riprova) - APPLICA: 1 alimento (fiocchi di latte magri, senza sodio) con analogia corretta. Scrive sul database come "bozza".
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_53_riprova.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 53 RIPROVA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_fiocchi_di_latte_magri_senza_sodio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168114 --food-id=food_fiocchi_di_latte_magri_senza_sodio --name-it="Fiocchi di latte magri 1%, senza sodio aggiunto" --matrix-id=fiocchi_di_latte_magri_senza_sodio --matrix-description-it="Fiocchi di latte magri 1%, senza sodio aggiunto" --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cottage_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "Finito il lotto 53. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

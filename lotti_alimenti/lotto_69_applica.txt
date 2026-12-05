@@ -1,0 +1,94 @@
+# LOTTO 69 (serie 6, lotto 15 di 18) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_69_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 69 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_fagioli_lima_baby_bolliti" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173803 --food-id=food_fagioli_lima_baby_bolliti --name-it="Fagioli di Lima, piccoli (baby), bolliti, con sale" --matrix-id=fagioli_lima_baby_bolliti --matrix-description-it="Fagioli di Lima piccoli, bolliti" --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_lima_baby_bolliti"
+"### food_fagioli_lima_baby_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174255 --food-id=food_fagioli_lima_baby_raw --name-it="Fagioli di Lima, piccoli (baby), secchi, crudi" --matrix-id=fagioli_lima_baby_raw --matrix-description-it="Fagioli di Lima piccoli, crudi" --baseline-cooking-state=raw --analogy-food-id=food_fagioli_lima_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_lima_baby_raw"
+"### food_prosciutto_girello_naturale_non_riscaldato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168367 --food-id=food_prosciutto_girello_naturale_non_riscaldato --name-it="Prosciutto di maiale, girello, con osso, magro e grasso, non riscaldato" --matrix-id=prosciutto_girello_naturale --matrix-description-it="Prosciutto girello, non riscaldato" --baseline-cooking-state=unheated --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_prosciutto_girello_naturale_non_riscaldato"
+"### food_pollo_carne_chiara_senza_pelle_stufata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171467 --food-id=food_pollo_carne_chiara_senza_pelle_stufata --name-it="Pollo, carne chiara, senza pelle, stufata" --matrix-id=pollo_carne_chiara_senza_pelle_stufata --matrix-description-it="Pollo, carne chiara senza pelle, stufata" --baseline-cooking-state=stewed --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_carne_chiara_senza_pelle_stufata"
+"### food_pollo_misto_pelle_frattaglie_impanato_fritto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171048 --food-id=food_pollo_misto_pelle_frattaglie_impanato_fritto --name-it="Pollo, misto di tagli con pelle, frattaglie e collo, impanato e fritto" --matrix-id=pollo_misto_pelle_frattaglie_fritto --matrix-description-it="Pollo misto con pelle e frattaglie, impanato fritto" --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_misto_pelle_frattaglie_impanato_fritto"
+"### food_tortilla_mais_blu" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169829 --food-id=food_tortilla_mais_blu --name-it="Tortilla di mais blu, tradizione Hopi" --matrix-id=tortilla_mais_blu --matrix-description-it="Tortilla di mais blu" --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tortilla_mais_blu"
+"### food_insalata_frutta_sciroppo_denso" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174672 --food-id=food_insalata_frutta_sciroppo_denso --name-it="Insalata di frutta mista (pesca, pera, albicocca, ananas, ciliegia), in scatola, sciroppo denso" --matrix-id=insalata_frutta_sciroppo_denso --matrix-description-it="Insalata di frutta mista in scatola, sciroppo denso" --baseline-cooking-state=canned --analogy-food-id=food_succo_di_mela_raw --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_insalata_frutta_sciroppo_denso"
+"### food_grasso_prosciutto_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169155 --food-id=food_grasso_prosciutto_cotto --name-it="Grasso di prosciutto di maiale, disossato, scaldato" --matrix-id=grasso_prosciutto_cotto --matrix-description-it="Grasso di prosciutto, scaldato" --baseline-cooking-state=heated --analogy-food-id=food_strutto --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_grasso_prosciutto_cotto"
+"### food_grasso_agnello_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172512 --food-id=food_grasso_agnello_cotto --name-it="Agnello, Nuova Zelanda, composito di tagli al dettaglio rifilati, solo grasso separabile, cotto" --matrix-id=grasso_agnello_cotto --matrix-description-it="Grasso di agnello, cotto" --baseline-cooking-state=cooked --analogy-food-id=food_strutto --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_grasso_agnello_cotto"
+"### food_pollo_senza_pelle_fritto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171053 --food-id=food_pollo_senza_pelle_fritto --name-it="Pollo, solo carne, senza pelle, fritto" --matrix-id=pollo_senza_pelle_fritto --matrix-description-it="Pollo senza pelle, fritto" --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_senza_pelle_fritto"
+"### food_olio_di_avena_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173576 --food-id=food_olio_di_avena_raw --name-it="Olio di avena" --matrix-id=olio_di_avena --matrix-description-it="Olio di avena" --baseline-cooking-state=raw --analogy-food-id=food_olio_di_girasole_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_olio_di_avena_raw"
+"### food_macedonia_tropicale_sciroppo_denso" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167764 --food-id=food_macedonia_tropicale_sciroppo_denso --name-it="Macedonia tropicale (ananas, papaia, banana, guava), in scatola, sciroppo denso" --matrix-id=macedonia_tropicale_sciroppo_denso --matrix-description-it="Macedonia tropicale in scatola, sciroppo denso" --baseline-cooking-state=canned --analogy-food-id=food_insalata_frutta_sciroppo_denso --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_macedonia_tropicale_sciroppo_denso"
+"### food_farina_per_dolci_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169723 --food-id=food_farina_per_dolci_raw --name-it="Farina di frumento bianca, per dolci, arricchita" --matrix-id=farina_per_dolci --matrix-description-it="Farina di frumento per dolci" --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_farina_per_dolci_raw"
+"### food_carote_in_scatola_senza_sale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168518 --food-id=food_carote_in_scatola_senza_sale --name-it="Carote, in scatola, senza sale aggiunto, sgocciolate" --matrix-id=carote_in_scatola_senza_sale --matrix-description-it="Carote in scatola, sgocciolate" --baseline-cooking-state=canned --analogy-food-id=food_succo_di_carota_raw --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_carote_in_scatola_senza_sale"
+"### food_pollo_pelle_stufato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171051 --food-id=food_pollo_pelle_stufato --name-it="Pollo, carne e pelle, cotto, stufato" --matrix-id=pollo_pelle_stufato --matrix-description-it="Pollo con pelle, stufato" --baseline-cooking-state=stewed --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_pelle_stufato"
+"### food_prosciutto_stinco_crudo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168358 --food-id=food_prosciutto_stinco_crudo --name-it="Prosciutto, stinco con osso, magro e grasso, non scaldato" --matrix-id=prosciutto_stinco_crudo --matrix-description-it="Prosciutto, stinco, non scaldato" --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_prosciutto_stinco_crudo"
+"### food_panna_acida_senza_grassi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172211 --food-id=food_panna_acida_senza_grassi --name-it="Panna acida, senza grassi" --matrix-id=panna_acida_senza_grassi --matrix-description-it="Panna acida senza grassi" --baseline-cooking-state=raw --analogy-food-id=food_panna_acida_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panna_acida_senza_grassi"
+"### food_balena_beluga_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169797 --food-id=food_balena_beluga_raw --name-it="Balena beluga, carne, cruda (alimento tradizionale nativo dell'Alaska)" --matrix-id=balena_beluga_raw --matrix-description-it="Carne di balena beluga, cruda" --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_balena_beluga_raw"
+"### food_carota_disidratata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170500 --food-id=food_carota_disidratata --name-it="Carota, disidratata" --matrix-id=carota_disidratata --matrix-description-it="Carota disidratata" --baseline-cooking-state=dehydrated --analogy-food-id=food_succo_di_carota_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_carota_disidratata"
+"### food_prosciutto_stinco_arrosto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168357 --food-id=food_prosciutto_stinco_arrosto --name-it="Prosciutto, stinco con osso, magro e grasso, scaldato, arrosto" --matrix-id=prosciutto_stinco_arrosto --matrix-description-it="Prosciutto, stinco, arrosto" --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_prosciutto_stinco_arrosto"
+"### food_farina_autolievitante_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168895 --food-id=food_farina_autolievitante_raw --name-it="Farina di frumento bianca, autolievitante, arricchita" --matrix-id=farina_autolievitante --matrix-description-it="Farina di frumento autolievitante" --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_farina_autolievitante_raw"
+"### food_agnello_stinco_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172513 --food-id=food_agnello_stinco_raw --name-it="Agnello, Nuova Zelanda, stinco anteriore, magro e grasso, crudo" --matrix-id=agnello_stinco_raw --matrix-description-it="Agnello, stinco, crudo" --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_stinco_raw"
+"### food_agnello_stinco_brasato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172514 --food-id=food_agnello_stinco_brasato --name-it="Agnello, Nuova Zelanda, stinco anteriore, magro e grasso, cotto, brasato" --matrix-id=agnello_stinco_brasato --matrix-description-it="Agnello, stinco, brasato" --baseline-cooking-state=braised --analogy-food-id=food_agnello_cotto --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_stinco_brasato"
+"### food_pollo_pelle_fritto_pastellato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171448 --food-id=food_pollo_pelle_fritto_pastellato --name-it="Pollo, carne e pelle, fritto in pastella" --matrix-id=pollo_pelle_fritto_pastellato --matrix-description-it="Pollo con pelle, fritto in pastella" --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_pelle_fritto_pastellato"
+"### food_grasso_prosciutto_crudo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169156 --food-id=food_grasso_prosciutto_crudo --name-it="Grasso di prosciutto di maiale, disossato, non scaldato" --matrix-id=grasso_prosciutto_crudo --matrix-description-it="Grasso di prosciutto, non scaldato" --baseline-cooking-state=raw --analogy-food-id=food_grasso_prosciutto_cotto --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_grasso_prosciutto_crudo"
+"### food_cardo_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169338 --food-id=food_cardo_cotto --name-it="Cardo, cotto, bollito, sgocciolato, con sale" --matrix-id=cardo_cotto --matrix-description-it="Cardo, bollito" --baseline-cooking-state=boiled --analogy-food-id=food_sedano_cotto --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cardo_cotto"
+"### food_manzo_tritip_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168734 --food-id=food_manzo_tritip_raw --name-it="Manzo, punta di fianco (tri-tip), magro e grasso, tutte le qualità, crudo" --matrix-id=manzo_tritip_raw --matrix-description-it="Manzo tri-tip, crudo" --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_tritip_raw"
+"### food_tortilla_navajo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168041 --food-id=food_tortilla_navajo --name-it="Tortilla, semplice (Navajo)" --matrix-id=tortilla_navajo --matrix-description-it="Tortilla di farina, cotta" --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_00_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tortilla_navajo"
+Write-Host ""
+Write-Host "Finito il lotto 69. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

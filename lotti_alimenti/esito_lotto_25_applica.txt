@@ -1,0 +1,281 @@
+﻿LOTTO 25 APPLICA - 11/12/2026 22:14:27
+### food_vitello_lonza_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173826 --food-id=food_vitello_lonza_raw --name-it=Vitello, lonza, cruda --matrix-id=vitello_lonza_raw --matrix-description-it=Vitello, lonza, cruda --baseline-cooking-state=raw --analogy-food-id=food_vitello_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_vitello_lonza_raw  fdc_id=173826  matrix_id=vitello_lonza_raw  analogia dichiarata=food_vitello_raw
+
+ERRORE: food_id "food_vitello_lonza_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_vitello_lonza_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175274 --food-id=food_vitello_lonza_cotta --name-it=Vitello, lonza, cotta (arrosto) --matrix-id=vitello_lonza_cotta --matrix-description-it=Vitello, lonza, cotta (arrosto) --baseline-cooking-state=roasted --analogy-food-id=food_vitello_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_vitello_lonza_cotta  fdc_id=175274  matrix_id=vitello_lonza_cotta  analogia dichiarata=food_vitello_cotto
+
+ERRORE: food_id "food_vitello_lonza_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_vitello_spalla_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175282 --food-id=food_vitello_spalla_raw --name-it=Vitello, spalla (taglio arm), cruda --matrix-id=vitello_spalla_raw --matrix-description-it=Vitello, spalla (taglio arm), cruda --baseline-cooking-state=raw --analogy-food-id=food_vitello_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_vitello_spalla_raw  fdc_id=175282  matrix_id=vitello_spalla_raw  analogia dichiarata=food_vitello_raw
+
+ERRORE: food_id "food_vitello_spalla_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_vitello_spalla_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175284 --food-id=food_vitello_spalla_cotta --name-it=Vitello, spalla (taglio arm), cotta (arrosto) --matrix-id=vitello_spalla_cotta --matrix-description-it=Vitello, spalla (taglio arm), cotta (arrosto) --baseline-cooking-state=roasted --analogy-food-id=food_vitello_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_vitello_spalla_cotta  fdc_id=175284  matrix_id=vitello_spalla_cotta  analogia dichiarata=food_vitello_cotto
+
+ERRORE: food_id "food_vitello_spalla_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_reale_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174018 --food-id=food_manzo_reale_raw --name-it=Manzo, taglio reale (chuck, clod roast), crudo --matrix-id=manzo_reale_raw --matrix-description-it=Manzo, taglio reale (chuck, clod roast), crudo --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_reale_raw  fdc_id=174018  matrix_id=manzo_reale_raw  analogia dichiarata=food_beef_ground_raw
+
+ERRORE: food_id "food_manzo_reale_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_reale_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171780 --food-id=food_manzo_reale_cotta --name-it=Manzo, taglio reale (chuck, clod roast), cotto (arrosto) --matrix-id=manzo_reale_cotta --matrix-description-it=Manzo, taglio reale (chuck, clod roast), cotto (arrosto) --baseline-cooking-state=roasted --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_reale_cotta  fdc_id=171780  matrix_id=manzo_reale_cotta  analogia dichiarata=food_beef_ground_cooked
+
+ERRORE: food_id "food_manzo_reale_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_punta_di_petto_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168607 --food-id=food_manzo_punta_di_petto_raw --name-it=Manzo, punta di petto (brisket), cruda --matrix-id=manzo_punta_di_petto_raw --matrix-description-it=Manzo, punta di petto (brisket), cruda --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_punta_di_petto_raw  fdc_id=168607  matrix_id=manzo_punta_di_petto_raw  analogia dichiarata=food_beef_ground_raw
+
+ERRORE: food_id "food_manzo_punta_di_petto_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_punta_di_petto_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170612 --food-id=food_manzo_punta_di_petto_cotta --name-it=Manzo, punta di petto (brisket), cotta (brasata) --matrix-id=manzo_punta_di_petto_cotta --matrix-description-it=Manzo, punta di petto (brisket), cotta (brasata) --baseline-cooking-state=braised --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_punta_di_petto_cotta  fdc_id=170612  matrix_id=manzo_punta_di_petto_cotta  analogia dichiarata=food_beef_ground_cooked
+
+ERRORE: food_id "food_manzo_punta_di_petto_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_stinco_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169441 --food-id=food_manzo_stinco_raw --name-it=Manzo, stinco (shank), crudo --matrix-id=manzo_stinco_raw --matrix-description-it=Manzo, stinco (shank), crudo --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_stinco_raw  fdc_id=169441  matrix_id=manzo_stinco_raw  analogia dichiarata=food_beef_ground_raw
+
+ERRORE: food_id "food_manzo_stinco_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_stinco_cotto
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169442 --food-id=food_manzo_stinco_cotto --name-it=Manzo, stinco (shank), cotto (brasato/stufato) --matrix-id=manzo_stinco_cotto --matrix-description-it=Manzo, stinco (shank), cotto (brasato/stufato) --baseline-cooking-state=simmered --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_stinco_cotto  fdc_id=169442  matrix_id=manzo_stinco_cotto  analogia dichiarata=food_beef_ground_cooked
+
+ERRORE: food_id "food_manzo_stinco_cotto" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_pancia_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168609 --food-id=food_manzo_pancia_raw --name-it=Manzo, pancia (flank steak), cruda --matrix-id=manzo_pancia_raw --matrix-description-it=Manzo, pancia (flank steak), cruda --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_pancia_raw  fdc_id=168609  matrix_id=manzo_pancia_raw  analogia dichiarata=food_beef_ground_raw
+
+ERRORE: food_id "food_manzo_pancia_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_pancia_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168611 --food-id=food_manzo_pancia_cotta --name-it=Manzo, pancia (flank steak), cotta (alla griglia) --matrix-id=manzo_pancia_cotta --matrix-description-it=Manzo, pancia (flank steak), cotta (alla griglia) --baseline-cooking-state=grilled --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_pancia_cotta  fdc_id=168611  matrix_id=manzo_pancia_cotta  analogia dichiarata=food_beef_ground_cooked
+
+ERRORE: food_id "food_manzo_pancia_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_costine_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168614 --food-id=food_manzo_costine_raw --name-it=Manzo, costine (short ribs), crude --matrix-id=manzo_costine_raw --matrix-description-it=Manzo, costine (short ribs), crude --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_costine_raw  fdc_id=168614  matrix_id=manzo_costine_raw  analogia dichiarata=food_beef_ground_raw
+
+ERRORE: food_id "food_manzo_costine_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_costine_cotte
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168615 --food-id=food_manzo_costine_cotte --name-it=Manzo, costine (short ribs), cotte (brasate) --matrix-id=manzo_costine_cotte --matrix-description-it=Manzo, costine (short ribs), cotte (brasate) --baseline-cooking-state=braised --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_costine_cotte  fdc_id=168615  matrix_id=manzo_costine_cotte  analogia dichiarata=food_beef_ground_cooked
+
+ERRORE: food_id "food_manzo_costine_cotte" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_noce_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173125 --food-id=food_manzo_noce_raw --name-it=Manzo, noce (tip round roast), cruda --matrix-id=manzo_noce_raw --matrix-description-it=Manzo, noce (tip round roast), cruda --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_noce_raw  fdc_id=173125  matrix_id=manzo_noce_raw  analogia dichiarata=food_beef_ground_raw
+
+ERRORE: food_id "food_manzo_noce_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_noce_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170233 --food-id=food_manzo_noce_cotta --name-it=Manzo, noce (tip round roast), cotta (arrosto) --matrix-id=manzo_noce_cotta --matrix-description-it=Manzo, noce (tip round roast), cotta (arrosto) --baseline-cooking-state=roasted --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_noce_cotta  fdc_id=170233  matrix_id=manzo_noce_cotta  analogia dichiarata=food_beef_ground_cooked
+
+ERRORE: food_id "food_manzo_noce_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_agnello_carre_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172493 --food-id=food_agnello_carre_raw --name-it=Agnello, carr├®/costolette, crudo --matrix-id=agnello_carre_raw --matrix-description-it=Agnello, carr├®/costolette, crudo --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_agnello_carre_raw  fdc_id=172493  matrix_id=agnello_carre_raw  analogia dichiarata=food_agnello_raw
+
+ERRORE: food_id "food_agnello_carre_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_agnello_carre_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172495 --food-id=food_agnello_carre_cotta --name-it=Agnello, carr├®/costolette, cotto (arrosto) --matrix-id=agnello_carre_cotta --matrix-description-it=Agnello, carr├®/costolette, cotto (arrosto) --baseline-cooking-state=roasted --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_agnello_carre_cotta  fdc_id=172495  matrix_id=agnello_carre_cotta  analogia dichiarata=food_agnello_cotto
+
+ERRORE: food_id "food_agnello_carre_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_maiale_stinco_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168228 --food-id=food_maiale_stinco_raw --name-it=Maiale, stinco, crudo --matrix-id=maiale_stinco_raw --matrix-description-it=Maiale, stinco, crudo --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_maiale_stinco_raw  fdc_id=168228  matrix_id=maiale_stinco_raw  analogia dichiarata=food_lonza_di_maiale_raw
+
+ERRORE: food_id "food_maiale_stinco_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_maiale_stinco_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168229 --food-id=food_maiale_stinco_cotta --name-it=Maiale, stinco, cotto (arrosto) --matrix-id=maiale_stinco_cotta --matrix-description-it=Maiale, stinco, cotto (arrosto) --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_maiale_stinco_cotta  fdc_id=168229  matrix_id=maiale_stinco_cotta  analogia dichiarata=food_lonza_di_maiale_cotta
+
+ERRORE: food_id "food_maiale_stinco_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_agnello_spalla_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174326 --food-id=food_agnello_spalla_raw --name-it=Agnello, spalla, cruda --matrix-id=agnello_spalla_raw --matrix-description-it=Agnello, spalla, cruda --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_agnello_spalla_raw  fdc_id=174326  matrix_id=agnello_spalla_raw  analogia dichiarata=food_agnello_raw
+
+ERRORE: food_id "food_agnello_spalla_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_agnello_spalla_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174327 --food-id=food_agnello_spalla_cotta --name-it=Agnello, spalla, cotta (brasata) --matrix-id=agnello_spalla_cotta --matrix-description-it=Agnello, spalla, cotta (brasata) --baseline-cooking-state=braised --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_agnello_spalla_cotta  fdc_id=174327  matrix_id=agnello_spalla_cotta  analogia dichiarata=food_agnello_cotto
+
+ERRORE: food_id "food_agnello_spalla_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_costata_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171234 --food-id=food_manzo_costata_raw --name-it=Manzo, costata (rib eye, con osso), cruda --matrix-id=manzo_costata_raw --matrix-description-it=Manzo, costata (rib eye, con osso), cruda --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_costata_raw  fdc_id=171234  matrix_id=manzo_costata_raw  analogia dichiarata=food_beef_ground_raw
+
+ERRORE: food_id "food_manzo_costata_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_costata_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170836 --food-id=food_manzo_costata_cotta --name-it=Manzo, costata (rib eye, con osso), cotta (arrosto) --matrix-id=manzo_costata_cotta --matrix-description-it=Manzo, costata (rib eye, con osso), cotta (arrosto) --baseline-cooking-state=roasted --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_costata_cotta  fdc_id=170836  matrix_id=manzo_costata_cotta  analogia dichiarata=food_beef_ground_cooked
+
+ERRORE: food_id "food_manzo_costata_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_fesa_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169523 --food-id=food_manzo_fesa_raw --name-it=Manzo, fesa (eye of round), cruda --matrix-id=manzo_fesa_raw --matrix-description-it=Manzo, fesa (eye of round), cruda --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_fesa_raw  fdc_id=169523  matrix_id=manzo_fesa_raw  analogia dichiarata=food_beef_ground_raw
+
+ERRORE: food_id "food_manzo_fesa_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_manzo_fesa_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169524 --food-id=food_manzo_fesa_cotta --name-it=Manzo, fesa (eye of round), cotta (arrosto) --matrix-id=manzo_fesa_cotta --matrix-description-it=Manzo, fesa (eye of round), cotta (arrosto) --baseline-cooking-state=roasted --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_fesa_cotta  fdc_id=169524  matrix_id=manzo_fesa_cotta  analogia dichiarata=food_beef_ground_cooked
+
+ERRORE: food_id "food_manzo_fesa_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_maiale_coscia_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168224 --food-id=food_maiale_coscia_raw --name-it=Maiale, coscia fresca, cruda --matrix-id=maiale_coscia_raw --matrix-description-it=Maiale, coscia fresca, cruda --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_maiale_coscia_raw  fdc_id=168224  matrix_id=maiale_coscia_raw  analogia dichiarata=food_lonza_di_maiale_raw
+
+ERRORE: food_id "food_maiale_coscia_raw" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.
+### food_maiale_coscia_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168225 --food-id=food_maiale_coscia_cotta --name-it=Maiale, coscia fresca, cotta (arrosto) --matrix-id=maiale_coscia_cotta --matrix-description-it=Maiale, coscia fresca, cotta (arrosto) --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_maiale_coscia_cotta  fdc_id=168225  matrix_id=maiale_coscia_cotta  analogia dichiarata=food_lonza_di_maiale_cotta
+
+ERRORE: food_id "food_maiale_coscia_cotta" esiste gi├á in foods_raw -- questo script crea solo alimenti NUOVI, non aggiorna esistenti. Se vuoi correggere un alimento esistente, serve un fix_*.sql dedicato, non questo script.

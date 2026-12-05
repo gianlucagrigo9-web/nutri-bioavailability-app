@@ -16,11 +16,10 @@
 //    al 95% pubblicato (0.034-0.23 mmol/d), tenendo KR/KP al valore
 //    centrale. E' una propagazione semplificata (un solo parametro), non
 //    la propagazione completa dei tre parametri — lo dichiariamo.
-// 3. CALCIO: la fascia di confidenza per la categoria low_oxalate usa la
-//    deviazione standard realmente riportata nello studio (±10.1 punti
-//    percentuali su 40.9%), non un ±10% arbitrario uguale per tutte le
-//    categorie. Per le altre due categorie non abbiamo una SD pubblicata
-//    affidabile: resta null piuttosto che inventata.
+// 3. CALCIO (aggiornato 2026-12-05): dal modello a 3 categorie di Heaney &
+//    Weaver (valori fissi 5% / 32% / 40.9%) all'algoritmo continuo di
+//    Weaver et al. 2024 (J Nutr 154:921-927), che usa carico di calcio,
+//    ossalato e fitato. Vedi il commento di calculateBioavailableCalcium.
 //
 // Limitazioni dichiarate (non implementate, per onestà invece che finzione):
 // - Il modello di Hallberg prevede 8 fattori (vit C, carne, fitati,
@@ -146,49 +145,101 @@ export class ComputationalNutritionEngine {
     };
   }
 
-  // --- CALCIO (Heaney, Weaver, Recker 1988 [spinaci]; Heaney & Weaver 1990 [kale]) ---
-  public calculateBioavailableCalcium(meal: Meal): SourcedValue {
+  // --- CALCIO (Weaver, Wastney, Fletcher, Lividini 2024, J Nutr 154(3):921-927, DOI 10.1016/j.tjnut.2023.12.005) ---
+  //
+  // Sostituisce (2026-12-05, decisione dell'utente) il vecchio modello a 3
+  // categorie di Heaney & Weaver (5% / 32% / 40.9% fissi per categoria). Il
+  // modello di Weaver 2024 e' continuo: stima la frazione di calcio assorbita
+  // da 496 osservazioni con traccianti isotopici, normalizzate al latte come
+  // riferimento (per annullare le differenze fisiologiche dei soggetti), in
+  // funzione del carico di calcio e dei carichi di ossalato e fitato.
+  //
+  //   frazione = 0.889 - 0.0964 * ln(Ca) - 1.000 * ossalato - 0.060 * fitato
+  //
+  // con Ca in mg e ossalato/fitato in GRAMMI (Equazione 2 del paper). Il
+  // calcio assorbito e' frazione x carico di calcio. Gli errori riportati
+  // dal paper sui due coefficienti inibitori sono +/- 0.115 (ossalato) e
+  // +/- 0.019 (fitato): li usiamo per la fascia di confidenza. Quella fascia
+  // contiene SOLO l'incertezza dei due coefficienti, non l'errore residuo del
+  // modello ne' l'incertezza sui dati d'ingresso: va letta come minima.
+  //
+  // IL CARICO E' PER PASTO: il modello descrive un singolo pasto/assunzione
+  // (il carico di calcio entra con un logaritmo, quindi due pasti da 100 mg
+  // NON equivalgono a uno da 200 mg). Con un DailyDiet la funzione calcola
+  // quindi ogni pasto separatamente e somma il calcio assorbito.
+  //
+  // Scelte nostre, non del paper (dichiarate):
+  // - la frazione e' limitata all'intervallo [0, 1]: a carichi di ossalato
+  //   alti (es. spinaci) la formula lineare darebbe valori negativi, che
+  //   fisicamente non esistono; a carichi di calcio minuscoli il termine
+  //   logaritmico darebbe oltre il 100%. Non e' un'estrapolazione validata.
+  // - nessuna distinzione tra tipi di inibitori oltre ossalato e fitato
+  //   (come nel paper): altri fattori (vitamina D, fibra, lattosio, sali di
+  //   calcio fortificanti) non sono modellati.
+  // - ossalati/fitati MANCANTI nei dati valgono 0 nel calcolo (i motori
+  //   vogliono un numero): in quel caso il calcio assorbito puo' essere
+  //   SOVRASTIMATO. Il badge resta "draft" finche' un alimento con calcio ha
+  //   ossalati o fitati non disponibili; la UI elenca quali (vedi
+  //   missingNutrients.ts).
+  // - il vecchio campo matrix_category_calcium non entra piu' nel calcolo
+  //   (resta nei dati: serve alla gestione dati e a eventuali confronti).
+  public calculateBioavailableCalcium(context: Meal | DailyDiet): SourcedValue {
+    const MODEL_SOURCE_IDS = ["WEAVER_2024_JNUTR"];
+    const INTERCEPT = 0.889;
+    const LN_CA_SLOPE = 0.0964;
+    const OXALATE_COEF = 1.000;
+    const OXALATE_COEF_ERR = 0.115;
+    const PHYTATE_COEF = 0.060;
+    const PHYTATE_COEF_ERR = 0.019;
+
+    const fraction = (caMg: number, oxalateG: number, phytateG: number, oxCoef: number, phCoef: number): number =>
+      Math.min(1, Math.max(0, INTERCEPT - LN_CA_SLOPE * Math.log(caMg) - oxCoef * oxalateG - phCoef * phytateG));
+
+    const meals: Meal[] = isDailyDiet(context) ? context.meals : [context];
+    const allFoods = flattenFoods(context);
+
     let totalCalciumMg = 0;
-    let absorbedCalciumMg = 0;
-    // Propagazione della SD reale solo dove nota (kale, vedi sopra);
-    // altrove la incertezza resta dichiarata assente, non inventata.
-    let lowMg = 0;
-    let highMg = 0;
-    let anyLowOxalate = false;
+    let absorbedMg = 0;
+    let absorbedLowMg = 0;
+    let absorbedHighMg = 0;
 
-    meal.foods.forEach(f => {
-      totalCalciumMg += f.calcium_mg;
-      if (f.calcium_mg === 0) return;
-
-      let fraction = 0.32; // baseline tipo latte (Heaney & Weaver 1990)
-      let fracLow = 0.32, fracHigh = 0.32; // nessuna SD nota per questa categoria
-      if (f.matrix_category_calcium === "high_oxalate") {
-        fraction = 0.05; // spinaci (Heaney, Weaver, Recker 1988)
-        fracLow = 0.05; fracHigh = 0.05; // nessuna SD riportata nel paper
-      } else if (f.matrix_category_calcium === "low_oxalate") {
-        fraction = 0.409; // kale (Heaney & Weaver 1990): 40.9% +/- 10.1pp (SD)
-        fracLow = 0.308; fracHigh = 0.510;
-        anyLowOxalate = true;
+    for (const meal of meals) {
+      let caMg = 0;
+      let oxalateG = 0;
+      let phytateG = 0;
+      for (const f of meal.foods) {
+        caMg += f.calcium_mg;
+        oxalateG += f.oxalates_mg / 1000;
+        phytateG += f.phytates_mg / 1000;
       }
-      absorbedCalciumMg += f.calcium_mg * fraction;
-      lowMg += f.calcium_mg * fracLow;
-      highMg += f.calcium_mg * fracHigh;
-    });
-
-    if (totalCalciumMg === 0) {
-      return { ...createZeroValue(["HEANEY_WEAVER_RECKER_1988_AJCN", "HEANEY_WEAVER_1990_AJCN"]), bioavailabilityAdjusted: true };
+      if (!(caMg > 0)) continue;
+      totalCalciumMg += caMg;
+      absorbedMg += caMg * fraction(caMg, oxalateG, phytateG, OXALATE_COEF, PHYTATE_COEF);
+      // Piu' inibizione = meno assorbimento: la fascia bassa usa i coefficienti
+      // alti, quella alta i coefficienti bassi.
+      absorbedLowMg += caMg * fraction(caMg, oxalateG, phytateG, OXALATE_COEF + OXALATE_COEF_ERR, PHYTATE_COEF + PHYTATE_COEF_ERR);
+      absorbedHighMg += caMg * fraction(caMg, oxalateG, phytateG, OXALATE_COEF - OXALATE_COEF_ERR, PHYTATE_COEF - PHYTATE_COEF_ERR);
     }
 
+    if (totalCalciumMg === 0) {
+      return { ...createZeroValue(MODEL_SOURCE_IDS), bioavailabilityAdjusted: true };
+    }
+
+    // "verified" solo se ogni alimento con calcio ha ossalati e fitati noti
+    // (anche se pari a zero in letteratura). missingNutrients assente (es.
+    // prodotti scansionati, test) = nessuna lacuna dichiarata.
+    const inhibitorDataGap = allFoods.some(
+      f => f.calcium_mg > 0 && ((f.missingNutrients ?? []).includes("oxalates_mg") || (f.missingNutrients ?? []).includes("phytates_mg"))
+    );
+
     return {
-      value: +absorbedCalciumMg.toFixed(2),
-      // Il range e' reale (SD dello studio) solo quando e' presente almeno
-      // un alimento low_oxalate; altrimenti low=high=value (nessuna SD nota).
-      confidenceLow: anyLowOxalate ? +lowMg.toFixed(2) : null,
-      confidenceHigh: anyLowOxalate ? +highMg.toFixed(2) : null,
-      evidenceLevel: 2,
-      sourceIds: mergeSourceIds(["HEANEY_WEAVER_RECKER_1988_AJCN", "HEANEY_WEAVER_1990_AJCN"], meal.foods, ["calcium_mg"]),
-      verificationStatus: anyLowOxalate ? "verified" : "draft",
-      bioavailabilityAdjusted: true // vedi docs/PRD.md §4.0: modello a 3 categorie Heaney&Weaver realmente applicato
+      value: +absorbedMg.toFixed(2),
+      confidenceLow: +absorbedLowMg.toFixed(2),
+      confidenceHigh: +absorbedHighMg.toFixed(2),
+      evidenceLevel: 2, // regressione su 496 osservazioni da studi isotopici (come le meta-regressioni di zinco e ferro)
+      sourceIds: mergeSourceIds(MODEL_SOURCE_IDS, allFoods, ["calcium_mg", "oxalates_mg", "phytates_mg"]),
+      verificationStatus: inhibitorDataGap ? "draft" : "verified",
+      bioavailabilityAdjusted: true // vedi docs/PRD.md §4.0: equazione di Weaver 2024 realmente applicata
     };
   }
 

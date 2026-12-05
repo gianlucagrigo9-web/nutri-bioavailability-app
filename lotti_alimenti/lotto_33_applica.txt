@@ -1,0 +1,58 @@
+# LOTTO 33 (serie 3, lotto 17 di 17) - APPLICA: SCRIVE DAVVERO sul database (16 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_33_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 33 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_besciamella" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174526 --food-id=food_besciamella --name-it="Besciamella (salsa bianca densa)" --matrix-id=besciamella --matrix-description-it="Besciamella (salsa bianca densa)" --baseline-cooking-state=cooked --analogy-food-id=food_latte_scremato_raw --is-fortified-folate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_besciamella"
+"### food_salsa_russa" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171005 --food-id=food_salsa_russa --name-it="Salsa russa (Russian dressing), condimento per insalata" --matrix-id=salsa_russa --matrix-description-it="Salsa russa (Russian dressing), condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_russa"
+"### food_salsa_russa_light" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171007 --food-id=food_salsa_russa_light --name-it="Salsa russa (Russian dressing), light, condimento per insalata" --matrix-id=salsa_russa_light --matrix-description-it="Salsa russa (Russian dressing), light, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_russa_light"
+"### food_condimento_tipo_maionese" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171403 --food-id=food_condimento_tipo_maionese --name-it="Condimento tipo maionese (mayonnaise-type dressing), con sale" --matrix-id=condimento_tipo_maionese --matrix-description-it="Condimento tipo maionese (mayonnaise-type dressing), con sale" --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_condimento_tipo_maionese"
+"### food_condimento_tipo_maionese_light" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168112 --food-id=food_condimento_tipo_maionese_light --name-it="Condimento tipo maionese (mayonnaise-type dressing), light" --matrix-id=condimento_tipo_maionese_light --matrix-description-it="Condimento tipo maionese (mayonnaise-type dressing), light" --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_condimento_tipo_maionese_light"
+"### food_salsa_green_goddess" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169057 --food-id=food_salsa_green_goddess --name-it="Salsa Green Goddess, condimento per insalata" --matrix-id=salsa_green_goddess --matrix-description-it="Salsa Green Goddess, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_acciughe_raw --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_green_goddess"
+"### food_salsa_anatra" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171823 --food-id=food_salsa_anatra --name-it="Salsa all'anatra (duck sauce), pronta all'uso" --matrix-id=salsa_anatra --matrix-description-it="Salsa all'anatra (duck sauce), pronta all'uso" --baseline-cooking-state=cooked --analogy-food-id=food_melassa --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_anatra"
+"### food_salsa_formaggio_blu_light" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169876 --food-id=food_salsa_formaggio_blu_light --name-it="Salsa al formaggio blu (Roquefort), light, condimento per insalata" --matrix-id=salsa_formaggio_blu_light --matrix-description-it="Salsa al formaggio blu (Roquefort), light, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_formaggio_blu_light"
+"### food_salsa_italiana_light" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168096 --food-id=food_salsa_italiana_light --name-it="Salsa Italiana (Italian dressing), light, condimento per insalata" --matrix-id=salsa_italiana_light --matrix-description-it="Salsa Italiana (Italian dressing), light, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_origano_secco_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_italiana_light"
+"### food_salsa_thousand_island_light" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171008 --food-id=food_salsa_thousand_island_light --name-it="Salsa Thousand Island (Mille Isole), a basso contenuto di grassi, condimento per insalata" --matrix-id=salsa_thousand_island_light --matrix-description-it="Salsa Thousand Island (Mille Isole), a basso contenuto di grassi, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_thousand_island_light"
+"### food_salsa_francese_light" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167693 --food-id=food_salsa_francese_light --name-it="Salsa francese (French dressing), light, condimento per insalata" --matrix-id=salsa_francese_light --matrix-description-it="Salsa francese (French dressing), light, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_tomato_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_francese_light"
+"### food_salsa_caesar_light" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169877 --food-id=food_salsa_caesar_light --name-it="Salsa Caesar, light, condimento per insalata" --matrix-id=salsa_caesar_light --matrix-description-it="Salsa Caesar, light, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_acciughe_raw --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_caesar_light"
+"### food_salsa_francese_senza_sale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171020 --food-id=food_salsa_francese_senza_sale --name-it="Salsa francese (French dressing), senza sale, condimento per insalata" --matrix-id=salsa_francese_senza_sale --matrix-description-it="Salsa francese (French dressing), senza sale, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_tomato_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_francese_senza_sale"
+"### food_salsa_italiana_senza_sale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171022 --food-id=food_salsa_italiana_senza_sale --name-it="Salsa Italiana (Italian dressing), senza sale, condimento per insalata" --matrix-id=salsa_italiana_senza_sale --matrix-description-it="Salsa Italiana (Italian dressing), senza sale, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_origano_secco_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_italiana_senza_sale"
+"### food_salsa_francese_grasso_ridotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171404 --food-id=food_salsa_francese_grasso_ridotto --name-it="Salsa francese (French dressing), a basso contenuto di grassi, condimento per insalata" --matrix-id=salsa_francese_grasso_ridotto --matrix-description-it="Salsa francese (French dressing), a basso contenuto di grassi, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_tomato_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_francese_grasso_ridotto"
+"### food_salsa_italiana_grasso_ridotto_senza_sale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171023 --food-id=food_salsa_italiana_grasso_ridotto_senza_sale --name-it="Salsa Italiana (Italian dressing), a basso contenuto di grassi e senza sale, condimento per insalata" --matrix-id=salsa_italiana_grasso_ridotto_senza_sale --matrix-description-it="Salsa Italiana (Italian dressing), a basso contenuto di grassi e senza sale, condimento per insalata" --baseline-cooking-state=raw --analogy-food-id=food_origano_secco_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_italiana_grasso_ridotto_senza_sale"
+Write-Host ""
+Write-Host "Finito il lotto 33. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"
