@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Pollo da arrosto (roasting hen), carne scura, solo carne, cotta (arrosto) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_tipo_roasting_carne_scura_cotta` (nuovo, verificato zero occorrenze; distinto da `food_pollo_tipo_roasting_carne_scura_raw` già eseguito e da `food_pollo_carne_scura_cotta` generico — qui la varietà "roasting hen" specifica, cotta). FDC ID 173639 (SR Legacy, "Chicken, roasting, dark meat, meat only, cooked, roasted" — `tools.myfooddata.com/nutrition-facts/173639/wt1`, FDC confermato da URL e link sorgente USDA; valori per 140g convertiti a 100g, fattore 100/140). **15/17 nutrienti** (mancano beta-carotene e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 178kcal, proteine 23,3g, grassi 8,8g, carboidrati 0g, fibra 0g, calcio 11,0mg, ferro 1,4mg, magnesio 20mg, zinco 2,1mg, rame 0,07mg, selenio 19,6µg, vitamina C 0mg, folato totale 7,0µg, acido folico 0µg, vitamina B12 0,27µg.
+- **Analogia**: `food_pollo_carne_scura_cotta` (verificato in `lotti_alimenti/lotto_27_applica.txt`, stessa carne scura di pollo, cotta, varietà generica).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173639 --food-id=food_pollo_tipo_roasting_carne_scura_cotta \
+  --name-it="Pollo da arrosto (roasting hen), carne scura, solo carne, cotta (arrosto)" \
+  --matrix-id=pollo_tipo_roasting_carne_scura --matrix-description-it="Pollo da arrosto, carne scura, solo carne" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_scura_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173639 --food-id=food_pollo_tipo_roasting_carne_scura_cotta \
+  --name-it="Pollo da arrosto (roasting hen), carne scura, solo carne, cotta (arrosto)" \
+  --matrix-id=pollo_tipo_roasting_carne_scura --matrix-description-it="Pollo da arrosto, carne scura, solo carne" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_scura_cotta \
+  --diet-category=meat_fish --apply
+```
+
 ### Agnello, Nuova Zelanda, importato, spalla arrotolata disossata (netted shoulder), magra e grassa, cotta (arrosto lento) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_agnello_nz_spalla_arrotolata_magra_grassa_cotta` (nuovo, verificato zero occorrenze). FDC ID 172638 (SR Legacy, "Lamb, New Zealand, imported, netted shoulder, rolled, boneless, separable lean and fat, cooked, slow roasted" — pagina `getfoodfacts.com/food/lamb-new-zealand-imported-netted-shoulder-rolled-boneless-separable-lean-and-fat-172638` dedicata, FDC ID citato esplicitamente). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K, non riportati dalla fonte).
