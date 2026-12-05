@@ -16,6 +16,446 @@
 
 ## Pronti
 
+### Spaghetti, protein-fortified, cooked, enriched (n x 6.25) — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_spaghetti_proteine_fortificate_cotta` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168934 (SR Legacy, `getfoodfacts.com/food/spaghetti-protein-fortified-cooked-enriched-n-x-625-168934`, FDC esplicito). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 164 kcal; proteine 8,86 g; grassi 0,21 g; carboidrati 30,9 g; fibra 2,00 g; calcio 10,0 mg; ferro 0,72 mg; magnesio 30,0 mg; zinco 0,50 mg; rame 0,084 mg; selenio 25,2 µg; vitamina C 0 mg (esplicito); folato totale 82,0 µg (di cui acido folico 71,0 µg dichiarato separatamente — prodotto esplicitamente arricchito/fortificato, non spacciato per pasta comune); vitamina B12 0 µg (esplicito).
+- **Analogia**: `food_pasta_enriched_cooked` (pasta arricchita già nel DB, stesso tipo di prodotto e stesso fenomeno di arricchimento folico).
+- **Categoria dieta**: `plant_non_fruit` (pasta di grano, nessun ingrediente animale).
+- **Matrice**: nuova `spaghetti_proteine_fortificate_cotto`.
+- **Attributi**: `is_fortified_folate` attivo (acido folico 71µg/100g dichiarato separatamente dal folato alimentare), `botanical_family=Poaceae`, `baseline_cooking_state=cooked`, resto omesso.
+
+```
+npm run add-food -- --fdc-id=168934 --food-id=food_spaghetti_proteine_fortificate_cotta \
+  --name-it="Spaghetti proteici, arricchiti, cotti" \
+  --matrix-id=spaghetti_proteine_fortificate_cotto --matrix-description-it="Spaghetti proteici arricchiti, cotti" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_pasta_enriched_cooked --is-fortified-folate --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168934 --food-id=food_spaghetti_proteine_fortificate_cotta \
+  --name-it="Spaghetti proteici, arricchiti, cotti" \
+  --matrix-id=spaghetti_proteine_fortificate_cotto --matrix-description-it="Spaghetti proteici arricchiti, cotti" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_pasta_enriched_cooked --is-fortified-folate --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Egg, whole, raw, frozen, salted, pasteurized — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_uovo_intero_surgelato_salato_pastorizzato_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 170893 (SR Legacy, `getfoodfacts.com/food/egg-whole-raw-frozen-salted-pasteurized-170893`, FDC esplicito). **17/17 completo**.
+- **Nutrienti** (per 100g): energia 138 kcal; proteine 11,0 g; grassi 10,1 g; carboidrati 0,83 g; fibra 0 g; calcio 55,0 mg; ferro 1,71 mg; magnesio 9,00 mg; zinco 1,30 mg; rame 0,064 mg; selenio 30,4 µg; vitamina C 0 mg (esplicito); folato 69,0 µg; vitamina B12 1,21 µg; vitamina K 0,30 µg; beta-carotene 0 µg (esplicito); altri carotenoidi 9,00 µg (alfa-carotene 0 + beta-criptoxantina 9,00). Sodio 3663 mg/100g (prodotto salato per uso industriale, es. maionese — non per consumo diretto in quantità).
+- **Analogia**: `food_tuorlo_uovo_raw` (nel DB esistono solo albume e tuorlo separati, nessun "uovo intero" — tuorlo scelto perché porta la maggior parte dei micronutrienti dell'uovo; nota di trasparenza).
+- **Categoria dieta**: `egg_dairy`.
+- **Matrice**: nuova `uovo_intero_surgelato_salato_crudo`.
+- **Attributi**: `baseline_cooking_state=raw`, resto omesso (prodotto animale).
+
+```
+npm run add-food -- --fdc-id=170893 --food-id=food_uovo_intero_surgelato_salato_pastorizzato_raw \
+  --name-it="Uovo intero, surgelato, salato, pastorizzato, crudo" \
+  --matrix-id=uovo_intero_surgelato_salato_crudo --matrix-description-it="Uovo intero surgelato salato pastorizzato" --baseline-cooking-state=raw \
+  --analogy-food-id=food_tuorlo_uovo_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170893 --food-id=food_uovo_intero_surgelato_salato_pastorizzato_raw \
+  --name-it="Uovo intero, surgelato, salato, pastorizzato, crudo" \
+  --matrix-id=uovo_intero_surgelato_salato_crudo --matrix-description-it="Uovo intero surgelato salato pastorizzato" --baseline-cooking-state=raw \
+  --analogy-food-id=food_tuorlo_uovo_raw --diet-category=egg_dairy --apply
+```
+
+### Lamb, Australian, imported, fresh, shoulder, whole (arm and blade), separable lean only, trimmed to 1/8 inch fat, raw — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_spalla_magra_cruda` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_agnello_au_spalla_arm_magro_raw`, FDC 174419, che è il taglio "arm" da solo — questo è il composito "arm and blade" intero). FDC ID 172592 (SR Legacy, `getfoodfacts.com/food/lamb-australian-imported-fresh-shoulder-whole-arm-and-blade-separable-lean-only--172592`, FDC e nome esatto). **12/17 nutrienti** (mancano vitamina C, folato, vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 155 kcal; proteine 19,4 g; grassi 8,01 g; carboidrati 0 g; fibra 0 g; calcio 18,0 mg; ferro 1,42 mg; magnesio 21,0 mg; zinco 4,87 mg; rame 0,13 mg; selenio 3,90 µg; vitamina B12 3,01 µg.
+- **Analogia**: `food_agnello_raw` (agnello generico crudo, già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `agnello_spalla_arm_blade_magro_raw`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=172592 --food-id=food_agnello_spalla_magra_cruda \
+  --name-it="Agnello australiano, spalla intera (arm e blade), magro, crudo" \
+  --matrix-id=agnello_spalla_arm_blade_magro_raw --matrix-description-it="Agnello australiano, spalla arm e blade, magro, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_agnello_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172592 --food-id=food_agnello_spalla_magra_cruda \
+  --name-it="Agnello australiano, spalla intera (arm e blade), magro, crudo" \
+  --matrix-id=agnello_spalla_arm_blade_magro_raw --matrix-description-it="Agnello australiano, spalla arm e blade, magro, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_agnello_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Lamb, Australian, imported, fresh, shoulder, whole (arm and blade), separable lean only, trimmed to 1/8 inch fat, cooked — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_spalla_magra_cotta` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172593 (SR Legacy dedotto — pagina `recipal.com` non mostra il numero FDC esplicitamente, ma nome esatto e profilo nutrizionale coerente con il crudo 172592 appena confermato su fonte primaria getfoodfacts). **13/17 nutrienti** (mancano folato, vitamina K, beta-carotene, altri carotenoidi). Nota di trasparenza: valori convertiti da una porzione di 222g, non tabella diretta per 100g.
+- **Nutrienti** (per 100g): energia 233 kcal; proteine 26,18 g; grassi 13,44 g; carboidrati 0 g; fibra 0 g; calcio ~27 mg; ferro ~1,9 mg; magnesio ~22,5 mg; zinco ~6,7 mg; rame ~0,14 mg; selenio ~5,0 µg; vitamina C 0 mg; vitamina B12 ~3,6 µg.
+- **Analogia**: `food_agnello_cotto` (agnello generico cotto, già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `agnello_spalla_arm_blade_magro_cotto`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172593 --food-id=food_agnello_spalla_magra_cotta \
+  --name-it="Agnello australiano, spalla intera (arm e blade), magro, cotto" \
+  --matrix-id=agnello_spalla_arm_blade_magro_cotto --matrix-description-it="Agnello australiano, spalla arm e blade, magro, cotto" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172593 --food-id=food_agnello_spalla_magra_cotta \
+  --name-it="Agnello australiano, spalla intera (arm e blade), magro, cotto" \
+  --matrix-id=agnello_spalla_arm_blade_magro_cotto --matrix-description-it="Agnello australiano, spalla arm e blade, magro, cotto" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_agnello_cotto --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beef, New Zealand, imported, subcutaneous fat, raw — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_grasso_sottocutaneo_manzo_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173091 (SR Legacy dedotto — pagina `triagemethod.com`, label "SR (USDA Standard Reference Legacy)" esplicito, nome esatto). **15/17 nutrienti** (mancano folato, vitamina K).
+- **Nutrienti** (per 100g): energia 685 kcal; proteine 8,5 g; grassi 72,4 g; carboidrati 0 g; fibra 0 g; calcio 20,0 mg; ferro 0,38 mg; magnesio 5,0 mg; zinco 0,36 mg; rame 0,01 mg; selenio 1,8 µg; vitamina C 0 mg (esplicito); vitamina B12 0,16 µg; beta-carotene 0 µg (esplicito); altri carotenoidi 0 µg (esplicito).
+- **Analogia**: `food_grasso_bovino_raw` (grasso bovino già nel DB, stessa categoria funzionale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `grasso_sottocutaneo_manzo_raw`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=173091 --food-id=food_grasso_sottocutaneo_manzo_raw \
+  --name-it="Manzo neozelandese, grasso sottocutaneo, crudo" \
+  --matrix-id=grasso_sottocutaneo_manzo_raw --matrix-description-it="Manzo neozelandese, grasso sottocutaneo, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_grasso_bovino_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173091 --food-id=food_grasso_sottocutaneo_manzo_raw \
+  --name-it="Manzo neozelandese, grasso sottocutaneo, crudo" \
+  --matrix-id=grasso_sottocutaneo_manzo_raw --matrix-description-it="Manzo neozelandese, grasso sottocutaneo, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_grasso_bovino_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beef, New Zealand, imported, subcutaneous fat, cooked — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_grasso_sottocutaneo_manzo_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173090 (SR Legacy dedotto — pagina `triagemethod.com`, label "SR (USDA Standard Reference Legacy)" esplicito, nome esatto, coerente col crudo 173091 appena confermato). **14/17 nutrienti** (mancano folato, vitamina B12, vitamina K).
+- **Nutrienti** (per 100g): energia 731 kcal; proteine 6,5 g; grassi 78,3 g; carboidrati 0 g; fibra 0 g; calcio 17,0 mg; ferro 0,47 mg; magnesio 7,0 mg; zinco 0,43 mg; rame 0,01 mg; selenio 2,2 µg; vitamina C 0 mg (esplicito); beta-carotene 0 µg (esplicito); altri carotenoidi 0 µg (esplicito).
+- **Analogia**: `food_grasso_bovino_raw` (nessuna controparte cotta nel DB, stessa categoria funzionale, nota di trasparenza).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `grasso_sottocutaneo_manzo_cotto`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=cooked` (metodo non specificato dal record FDC).
+
+```
+npm run add-food -- --fdc-id=173090 --food-id=food_grasso_sottocutaneo_manzo_cotto \
+  --name-it="Manzo neozelandese, grasso sottocutaneo, cotto" \
+  --matrix-id=grasso_sottocutaneo_manzo_cotto --matrix-description-it="Manzo neozelandese, grasso sottocutaneo, cotto" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_grasso_bovino_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173090 --food-id=food_grasso_sottocutaneo_manzo_cotto \
+  --name-it="Manzo neozelandese, grasso sottocutaneo, cotto" \
+  --matrix-id=grasso_sottocutaneo_manzo_cotto --matrix-description-it="Manzo neozelandese, grasso sottocutaneo, cotto" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_grasso_bovino_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pork, cured, ham, extra lean (approximately 4% fat), canned, unheated — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_in_scatola_magro_crudo` (nuovo, verificato con `grep`, zero occorrenze; controparte cruda/non riscaldata di `food_prosciutto_in_scatola_magro_cotto`, FDC 168280, preparato nel 254° lotto oggi stesso). FDC ID 168279 (SR Legacy dedotto — pagina `triagemethod.com`, label SR esplicito, nome esatto). **17/17 completo**.
+- **Nutrienti** (per 100g): energia 120 kcal; proteine 18,5 g; grassi 4,6 g; carboidrati 0 g; fibra 0 g; calcio 6,0 mg; ferro 0,94 mg; magnesio 17,0 mg; zinco 1,9 mg; rame 0,08 mg; selenio 14,5 µg; vitamina C 0 mg (esplicito); folato 6,0 µg; vitamina B12 0,82 µg; vitamina K 0 µg (esplicito, K1+K2); beta-carotene 0 µg (esplicito); altri carotenoidi 0 µg (esplicito).
+- **Analogia**: `food_lonza_di_maiale_raw` (suino crudo, già nel DB — stesso tipo di analogia usata nel 254° lotto per la versione cotta).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `prosciutto_in_scatola_magro_non_riscaldato`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=raw` (unheated).
+
+```
+npm run add-food -- --fdc-id=168279 --food-id=food_prosciutto_in_scatola_magro_crudo \
+  --name-it="Prosciutto di maiale in scatola, magro (circa 4% di grasso), non riscaldato" \
+  --matrix-id=prosciutto_in_scatola_magro_non_riscaldato --matrix-description-it="Prosciutto di maiale in scatola, magro, non riscaldato" --baseline-cooking-state=raw \
+  --analogy-food-id=food_lonza_di_maiale_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168279 --food-id=food_prosciutto_in_scatola_magro_crudo \
+  --name-it="Prosciutto di maiale in scatola, magro (circa 4% di grasso), non riscaldato" \
+  --matrix-id=prosciutto_in_scatola_magro_non_riscaldato --matrix-description-it="Prosciutto di maiale in scatola, magro, non riscaldato" --baseline-cooking-state=raw \
+  --analogy-food-id=food_lonza_di_maiale_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Chicken, broilers or fryers, light meat, meat and skin, cooked, fried, batter — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_carne_chiara_pelle_pastellata_fritta` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171459 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-light-meat-meat-and-skin-cooked-fried-batter-171459`, FDC esplicito). **13/17 nutrienti** (manca fibra — dato non confermato dalla tabella dettagliata; mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 277 kcal; proteine 23,6 g; grassi 15,4 g; carboidrati 9,50 g; calcio 20,0 mg; ferro 1,26 mg; magnesio 22,0 mg; zinco 1,06 mg; rame 0,061 mg; selenio 27,2 µg; vitamina C 0 mg (esplicito); folato totale 16,0 µg; vitamina B12 0,28 µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (pollo cotto, già nel DB, stessa specie).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_carne_chiara_pelle_pastellata`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=fried`.
+
+```
+npm run add-food -- --fdc-id=171459 --food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --name-it="Pollo, carne chiara con pelle, pastellata, fritta" \
+  --matrix-id=pollo_carne_chiara_pelle_pastellata --matrix-description-it="Pollo, carne chiara con pelle, pastellata e fritta" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171459 --food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --name-it="Pollo, carne chiara con pelle, pastellata, fritta" \
+  --matrix-id=pollo_carne_chiara_pelle_pastellata --matrix-description-it="Pollo, carne chiara con pelle, pastellata e fritta" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Chicken, broilers or fryers, light meat, meat only, cooked, fried — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_carne_chiara_senza_pelle_fritta` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171465 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-light-meat-meat-only-cooked-fried-171465`, FDC esplicito). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 192 kcal; proteine 32,8 g; grassi 5,54 g; carboidrati 0,42 g; fibra 0 g; calcio 16,0 mg; ferro 1,14 mg; magnesio 29,0 mg; zinco 1,27 mg; rame 0,054 mg; selenio 26,2 µg; vitamina C 0 mg (esplicito); folato 4,00 µg; vitamina B12 0,36 µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (pollo cotto, già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_carne_chiara_senza_pelle_fritta`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=fried`.
+
+```
+npm run add-food -- --fdc-id=171465 --food-id=food_pollo_carne_chiara_senza_pelle_fritta \
+  --name-it="Pollo, carne chiara senza pelle, fritta" \
+  --matrix-id=pollo_carne_chiara_senza_pelle_fritta --matrix-description-it="Pollo, carne chiara senza pelle, fritta" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171465 --food-id=food_pollo_carne_chiara_senza_pelle_fritta \
+  --name-it="Pollo, carne chiara senza pelle, fritta" \
+  --matrix-id=pollo_carne_chiara_senza_pelle_fritta --matrix-description-it="Pollo, carne chiara senza pelle, fritta" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beef, New Zealand, imported, tenderloin, separable lean only, raw — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_filetto_magro_crudo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174736 (SR Legacy dedotto — pagina `triagemethod.com`, label SR esplicito, nome esatto). **15/17 nutrienti** (mancano folato, vitamina K).
+- **Nutrienti** (per 100g): energia 140 kcal; proteine 21,2 g; grassi 6,1 g; carboidrati 0 g; fibra 0 g; calcio 4,0 mg; ferro 2,2 mg; magnesio 24,0 mg; zinco 2,3 mg; rame 0,10 mg; selenio 4,3 µg; vitamina C 0 mg (esplicito); vitamina B12 1,8 µg; beta-carotene 0 µg (esplicito); altri carotenoidi 0 µg (esplicito).
+- **Analogia**: `food_bistecca_di_manzo_raw` (manzo crudo, già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `manzo_filetto_magro_raw`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=174736 --food-id=food_manzo_filetto_magro_crudo \
+  --name-it="Manzo neozelandese, filetto, magro, crudo" \
+  --matrix-id=manzo_filetto_magro_raw --matrix-description-it="Manzo neozelandese, filetto, magro, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174736 --food-id=food_manzo_filetto_magro_crudo \
+  --name-it="Manzo neozelandese, filetto, magro, crudo" \
+  --matrix-id=manzo_filetto_magro_raw --matrix-description-it="Manzo neozelandese, filetto, magro, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_bistecca_di_manzo_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Beef, New Zealand, imported, tenderloin, separable lean only, cooked, fast fried — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_filetto_magro_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 173094 (SR Legacy, `getfoodfacts.com/food/beef-new-zealand-imported-tenderloin-separable-lean-only-cooked-fast-fried-173094`, FDC esplicito). **15/17 nutrienti** (mancano folato, vitamina K).
+- **Nutrienti** (per 100g): energia 200 kcal; proteine 29,4 g; grassi 9,01 g; carboidrati 0,27 g; fibra 0 g; calcio 4,00 mg; ferro 3,01 mg; magnesio 31,0 mg; zinco 3,34 mg; rame 0,18 mg; selenio 5,70 µg; vitamina C 0 mg (esplicito); vitamina B12 1,97 µg; beta-carotene 0 µg (esplicito); altri carotenoidi 0 µg (esplicito).
+- **Analogia**: `food_bistecca_di_manzo_cotta` (manzo cotto, già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `manzo_filetto_magro_cotto`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=fried` (fast fried).
+
+```
+npm run add-food -- --fdc-id=173094 --food-id=food_manzo_filetto_magro_cotto \
+  --name-it="Manzo neozelandese, filetto, magro, cotto (fritto rapido)" \
+  --matrix-id=manzo_filetto_magro_cotto --matrix-description-it="Manzo neozelandese, filetto, magro, cotto" --baseline-cooking-state=fried \
+  --analogy-food-id=food_bistecca_di_manzo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173094 --food-id=food_manzo_filetto_magro_cotto \
+  --name-it="Manzo neozelandese, filetto, magro, cotto (fritto rapido)" \
+  --matrix-id=manzo_filetto_magro_cotto --matrix-description-it="Manzo neozelandese, filetto, magro, cotto" --baseline-cooking-state=fried \
+  --analogy-food-id=food_bistecca_di_manzo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Lamb, Australian, imported, fresh, tenderloin, boneless, separable lean and fat, trimmed to 1/8 inch fat, raw — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_filetto_crudo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174897 (SR Legacy dedotto — pagina `recipal.com`, NBD ID 17460 non FDC, nome esatto). **13/17 nutrienti** (mancano folato, vitamina K, beta-carotene, altri carotenoidi). Nota di trasparenza: valori convertiti da porzione 114g (4 oz). Varianti di trim della stessa famiglia di tagli presenti nei candidati del turno ma non ricercate separatamente (stesso cluster "agnello filetto"): **⚠ FDC 172660 e FDC 174888 — varianti di trim/taglio di FDC 174897** (vedi coda).
+- **Nutrienti** (per 100g): energia 143 kcal; proteine 23,23 g; grassi 5,52 g; carboidrati 0 g; fibra 0 g; calcio 0 mg (esplicito); ferro ~2,3 mg; magnesio ~26 mg; zinco ~2,3 mg; rame ~0,09 mg; selenio ~7,9 µg; vitamina C 0 mg; vitamina B12 ~2,1 µg.
+- **Analogia**: `food_agnello_raw` (agnello generico crudo, già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `agnello_filetto_magro_grasso_raw`.
+- **Attributi**: `is_heme_iron`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=174897 --food-id=food_agnello_filetto_crudo \
+  --name-it="Agnello australiano, filetto, magro e grasso, crudo" \
+  --matrix-id=agnello_filetto_magro_grasso_raw --matrix-description-it="Agnello australiano, filetto, magro e grasso, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_agnello_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174897 --food-id=food_agnello_filetto_crudo \
+  --name-it="Agnello australiano, filetto, magro e grasso, crudo" \
+  --matrix-id=agnello_filetto_magro_grasso_raw --matrix-description-it="Agnello australiano, filetto, magro e grasso, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_agnello_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Frijoles rojos volteados (Refried beans, red, canned) — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_frijoles_rojos_volteados` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 172466 (SR Legacy dedotto — pagina `triagemethod.com`, label SR esplicito, nome esatto). **12/17 nutrienti** (mancano vitamina C, vitamina B12, vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 144 kcal; proteine 5,0 g; grassi 6,9 g; carboidrati 15,5 g; fibra 4,7 g; calcio 33,0 mg; ferro 1,9 mg; magnesio 36,0 mg; zinco 0,70 mg; rame 0,22 mg; selenio 3,5 µg; folato 5,0 µg.
+- **Analogia**: `food_fagioli_borlotti_bolliti` (fagiolo rosso cotto più vicino già nel DB).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `frijoles_rojos_volteados`.
+- **Attributi**: `botanical_family=Fabaceae`, `baseline_cooking_state=cooked` (prodotto in scatola, rifritto/schiacciato).
+
+```
+npm run add-food -- --fdc-id=172466 --food-id=food_frijoles_rojos_volteados \
+  --name-it="Frijoles rojos volteados (fagioli rossi rifritti, in scatola)" \
+  --matrix-id=frijoles_rojos_volteados --matrix-description-it="Fagioli rossi rifritti in scatola" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_fagioli_borlotti_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172466 --food-id=food_frijoles_rojos_volteados \
+  --name-it="Frijoles rojos volteados (fagioli rossi rifritti, in scatola)" \
+  --matrix-id=frijoles_rojos_volteados --matrix-description-it="Fagioli rossi rifritti in scatola" --baseline-cooking-state=cooked \
+  --analogy-food-id=food_fagioli_borlotti_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Frankfurter, meatless — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_wurstel_vegetale` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169887 (SR Legacy dedotto — pagina `recipal.com`, NBD ID 43130 non FDC, nome esatto). **15/17 nutrienti** (mancano beta-carotene, altri carotenoidi). Nota di trasparenza: valori convertiti da porzione 140g (1 cup sliced).
+- **Nutrienti** (per 100g): energia 233 kcal; proteine 19,61 g; grassi 13,73 g; carboidrati 7,7 g; fibra 3,6 g; calcio 35,7 mg; ferro 1,4 mg; magnesio 17,9 mg; zinco 1,2 mg; rame 0,7 mg; selenio 7,1 µg; vitamina C 0 mg; folato 78,6 µg; vitamina B12 2,4 µg; vitamina K 0 µg.
+- **Analogia**: `food_tofu_raw` (proteina vegetale più vicina già nel DB; prodotto composito "meatless" senza carne reale).
+- **Categoria dieta**: `plant_non_fruit` (esplicitamente "meatless", nessun ingrediente animale dichiarato dal nome FDC).
+- **Matrice**: nuova `wurstel_vegetale`.
+- **Attributi**: `baseline_cooking_state=raw` (prodotto pronto al consumo, nessun ulteriore trattamento termico specificato dal record).
+
+```
+npm run add-food -- --fdc-id=169887 --food-id=food_wurstel_vegetale \
+  --name-it="Wurstel vegetale (frankfurter senza carne)" \
+  --matrix-id=wurstel_vegetale --matrix-description-it="Wurstel vegetale, senza carne" --baseline-cooking-state=raw \
+  --analogy-food-id=food_tofu_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169887 --food-id=food_wurstel_vegetale \
+  --name-it="Wurstel vegetale (frankfurter senza carne)" \
+  --matrix-id=wurstel_vegetale --matrix-description-it="Wurstel vegetale, senza carne" --baseline-cooking-state=raw \
+  --analogy-food-id=food_tofu_raw --diet-category=plant_non_fruit --apply
+```
+
+### Vital wheat gluten — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_glutine_di_frumento_vitale` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168147 (SR Legacy, `getfoodfacts.com/food/vital-wheat-gluten-168147`, FDC esplicito). **17/17 completo**.
+- **Nutrienti** (per 100g): energia 370 kcal; proteine 75,2 g; grassi 1,85 g; carboidrati 13,8 g; fibra 0,60 g; calcio 142 mg; ferro 5,20 mg; magnesio 25,0 mg; zinco 0,85 mg; rame 0,18 mg; selenio 39,7 µg; vitamina C 0 mg (esplicito); folato 0 µg (esplicito); vitamina B12 0 µg (esplicito); vitamina K 0 µg (esplicito); beta-carotene 0 µg (esplicito); altri carotenoidi 0 µg (esplicito).
+- **Analogia**: `food_farina_di_frumento_integrale_raw` (stesso cereale *Triticum*, prodotto proteico derivato, già nel DB).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `glutine_di_frumento_vitale`.
+- **Attributi**: `botanical_family=Poaceae`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=168147 --food-id=food_glutine_di_frumento_vitale \
+  --name-it="Glutine di frumento vitale" \
+  --matrix-id=glutine_di_frumento_vitale --matrix-description-it="Glutine di frumento vitale" --baseline-cooking-state=raw \
+  --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168147 --food-id=food_glutine_di_frumento_vitale \
+  --name-it="Glutine di frumento vitale" \
+  --matrix-id=glutine_di_frumento_vitale --matrix-description-it="Glutine di frumento vitale" --baseline-cooking-state=raw \
+  --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Spaghetti, spinach, dry — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_spaghetti_agli_spinaci_secchi` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168911 (SR Legacy, `getfoodfacts.com/food/spaghetti-spinach-dry-168911`, FDC esplicito). **17/17 completo**.
+- **Nutrienti** (per 100g): energia 372 kcal; proteine 13,3 g; grassi 1,57 g; carboidrati 74,8 g; fibra 10,6 g; calcio 58,0 mg; ferro 2,13 mg; magnesio 174 mg; zinco 2,76 mg; rame 0,50 mg; selenio 63,5 µg; vitamina C 0 mg (esplicito); folato totale 48,0 µg; vitamina B12 0 µg (esplicito); vitamina K 152 µg; beta-carotene 277 µg; altri carotenoidi 0 µg (esplicito, alfa-carotene e beta-criptoxantina entrambi 0).
+- **Analogia**: `food_pasta_integrale_raw` (pasta di grano già nel DB, componente dominante — prodotto composito grano+spinaci, nessuna analogia più vicina per il mix).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `spaghetti_spinaci_secco`.
+- **Attributi**: `botanical_family` omesso (NULL — composito grano+spinaci, due famiglie botaniche), `carotenoid_matrix_state=raw_intact` (prodotto secco, non cotto), `baseline_cooking_state=raw` (secco).
+
+```
+npm run add-food -- --fdc-id=168911 --food-id=food_spaghetti_agli_spinaci_secchi \
+  --name-it="Spaghetti agli spinaci, secchi" \
+  --matrix-id=spaghetti_spinaci_secco --matrix-description-it="Spaghetti agli spinaci, secchi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_pasta_integrale_raw --carotenoid-matrix-state=raw_intact --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168911 --food-id=food_spaghetti_agli_spinaci_secchi \
+  --name-it="Spaghetti agli spinaci, secchi" \
+  --matrix-id=spaghetti_spinaci_secco --matrix-description-it="Spaghetti agli spinaci, secchi" --baseline-cooking-state=raw \
+  --analogy-food-id=food_pasta_integrale_raw --carotenoid-matrix-state=raw_intact --diet-category=plant_non_fruit --apply
+```
+
+### Cabbage, chinese (pak-choi), raw — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_cavolo_cinese_pak_choi_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 170390 (SR Legacy dedotto — pagina `recipal.com`, NBD ID 11116 non FDC, nome esatto). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi — solo vitamina A totale disponibile, non scomposta). Nota di trasparenza: valori convertiti da porzione 70g (1 cup shredded).
+- **Nutrienti** (per 100g): energia 13,0 kcal; proteine 1,5 g; grassi 0,2 g; carboidrati 2,18 g; fibra ~1,4 g; calcio ~100 mg; ferro ~0,86 mg; magnesio ~21,4 mg; zinco ~0,14 mg; rame ~0,014 mg; selenio ~0 µg; vitamina C ~45,7 mg; folato ~64,3 µg; vitamina B12 ~0 µg.
+- **Analogia**: `food_cavolo_cappuccio_raw` (stessa famiglia Brassicaceae, già nel DB).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `cavolo_cinese_pak_choi_raw`.
+- **Attributi**: `botanical_family=Brassicaceae`, `carotenoid_matrix_state=raw_intact`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=170390 --food-id=food_cavolo_cinese_pak_choi_raw \
+  --name-it="Cavolo cinese (pak-choi), crudo" \
+  --matrix-id=cavolo_cinese_pak_choi_raw --matrix-description-it="Cavolo cinese pak-choi, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_cavolo_cappuccio_raw --botanical-family=Brassicaceae --carotenoid-matrix-state=raw_intact --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170390 --food-id=food_cavolo_cinese_pak_choi_raw \
+  --name-it="Cavolo cinese (pak-choi), crudo" \
+  --matrix-id=cavolo_cinese_pak_choi_raw --matrix-description-it="Cavolo cinese pak-choi, crudo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_cavolo_cappuccio_raw --botanical-family=Brassicaceae --carotenoid-matrix-state=raw_intact --diet-category=plant_non_fruit --apply
+```
+
+### Cabbage, chinese (pak-choi), cooked, boiled, drained, without salt — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_cavolo_cinese_pak_choi_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 170391 (SR Legacy dedotto — pagina `recipal.com`, NBD ID 11117 non FDC, nome esatto). **15/17 nutrienti** (mancano beta-carotene, altri carotenoidi). Nota di trasparenza: valori convertiti da porzione 170g.
+- **Nutrienti** (per 100g): energia 12,0 kcal; proteine 1,56 g; grassi 0,16 g; carboidrati 1,78 g; fibra ~1,2 g; calcio ~94 mg; ferro ~1,06 mg; magnesio ~11,8 mg; zinco ~0,18 mg; rame ~0,018 mg; selenio ~0,59 µg; vitamina C ~26 mg; folato ~41 µg; vitamina B12 0 µg; vitamina K ~34 µg.
+- **Analogia**: `food_verza_cotta` (cavolo verza cotto, già eseguito sul DB reale — stessa famiglia Brassicaceae, stato cotto).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `cavolo_cinese_pak_choi_cotto`.
+- **Attributi**: `botanical_family=Brassicaceae`, `carotenoid_matrix_state=cooked_or_disrupted`, `baseline_cooking_state=boiled`.
+
+```
+npm run add-food -- --fdc-id=170391 --food-id=food_cavolo_cinese_pak_choi_cotto \
+  --name-it="Cavolo cinese (pak-choi), bollito, scolato, senza sale" \
+  --matrix-id=cavolo_cinese_pak_choi_cotto --matrix-description-it="Cavolo cinese pak-choi, bollito" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_verza_cotta --botanical-family=Brassicaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170391 --food-id=food_cavolo_cinese_pak_choi_cotto \
+  --name-it="Cavolo cinese (pak-choi), bollito, scolato, senza sale" \
+  --matrix-id=cavolo_cinese_pak_choi_cotto --matrix-description-it="Cavolo cinese pak-choi, bollito" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_verza_cotta --botanical-family=Brassicaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Cabbage, chinese (pe-tsai), cooked, boiled, drained, without salt — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_cavolo_cinese_pe_tsai_cotto` (nuovo, verificato con `grep`, zero occorrenze; specie diversa — pe-tsai/napa — da pak-choi, voce distinta). FDC ID 169980 (SR Legacy dedotto — pagina `recipal.com`, NBD ID 11120 non FDC, nome esatto). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi). Nota di trasparenza: valori convertiti da porzione 119g (1 cup shredded).
+- **Nutrienti** (per 100g): energia 14,0 kcal; proteine 1,5 g; grassi 0,17 g; carboidrati 2,41 g; fibra ~1,7 g; calcio ~33,6 mg; ferro ~0,34 mg; magnesio ~8,4 mg; zinco ~0,17 mg; rame ~0,025 mg; selenio ~0 µg; vitamina C ~16,0 mg; folato ~54,6 µg; vitamina B12 0 µg.
+- **Analogia**: `food_verza_cotta` (cavolo verza cotto, già eseguito sul DB reale — stessa famiglia Brassicaceae, stato cotto).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `cavolo_cinese_pe_tsai_cotto`.
+- **Attributi**: `botanical_family=Brassicaceae`, `carotenoid_matrix_state=cooked_or_disrupted`, `baseline_cooking_state=boiled`.
+
+```
+npm run add-food -- --fdc-id=169980 --food-id=food_cavolo_cinese_pe_tsai_cotto \
+  --name-it="Cavolo cinese (pe-tsai/napa), bollito, scolato, senza sale" \
+  --matrix-id=cavolo_cinese_pe_tsai_cotto --matrix-description-it="Cavolo cinese pe-tsai, bollito" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_verza_cotta --botanical-family=Brassicaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169980 --food-id=food_cavolo_cinese_pe_tsai_cotto \
+  --name-it="Cavolo cinese (pe-tsai/napa), bollito, scolato, senza sale" \
+  --matrix-id=cavolo_cinese_pe_tsai_cotto --matrix-description-it="Cavolo cinese pe-tsai, bollito" --baseline-cooking-state=boiled \
+  --analogy-food-id=food_verza_cotta --botanical-family=Brassicaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Eggs, scrambled, frozen mixture — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_uova_strapazzate_surgelate_miscela` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169904 (SR Legacy dedotto — pagina `recipal.com`, NBD ID 43285 non FDC, nome esatto). **15/17 nutrienti** (mancano beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 131 kcal; proteine 13,1 g; grassi 5,6 g; carboidrati 7,5 g (valore alto, coerente con miscela uovo+latte/amido, non uovo puro); fibra 0 g; calcio 20 mg; ferro 0,2 mg; magnesio 10 mg; zinco 0,1 mg; rame 0,03 mg; selenio 23 µg; vitamina C 0 mg; folato 15 µg; vitamina B12 0,2 µg; vitamina K 2 µg.
+- **Analogia**: `food_tuorlo_uovo_raw` (prodotto composito uovo+probabile latte/amido, ingrediente dominante uovo, nessuna analogia più vicina nel DB).
+- **Categoria dieta**: `egg_dairy` (composito uovo/latte, nessun ingrediente di carne).
+- **Matrice**: nuova `uova_strapazzate_surgelate_miscela`.
+- **Attributi**: `baseline_cooking_state=raw` (miscela surgelata pronta da cuocere, non ancora strapazzata/cotta).
+
+```
+npm run add-food -- --fdc-id=169904 --food-id=food_uova_strapazzate_surgelate_miscela \
+  --name-it="Uova strapazzate, miscela surgelata" \
+  --matrix-id=uova_strapazzate_surgelate_miscela --matrix-description-it="Uova strapazzate, miscela surgelata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_tuorlo_uovo_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169904 --food-id=food_uova_strapazzate_surgelate_miscela \
+  --name-it="Uova strapazzate, miscela surgelata" \
+  --matrix-id=uova_strapazzate_surgelate_miscela --matrix-description-it="Uova strapazzate, miscela surgelata" --baseline-cooking-state=raw \
+  --analogy-food-id=food_tuorlo_uovo_raw --diet-category=egg_dairy --apply
+```
+
 ### Pork, cured, ham, extra lean (approximately 4% fat), canned, roasted — preparato 2026-12-05 dal task (254° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_prosciutto_in_scatola_magro_cotto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168280 (SR Legacy, confermato direttamente su `getfoodfacts.com/food/pork-cured-ham-extra-lean-approximately-4-fat-canned-roasted-168280`, nome esatto). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi).
