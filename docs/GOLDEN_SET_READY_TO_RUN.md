@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Bevanda di soia al naturale (marca SILK Plain) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_latte_soia_silk_naturale` (nuovo, verificato zero occorrenze; rappresentante del cluster di gusti/fortificazioni SILK — varianti scartate in coda). FDC ID 175218 (SR Legacy, "SILK Plain, soymilk" — pagina `getfoodfacts.com/food/silk-plain-soymilk-175218` dedicata, FDC ID citato esplicitamente). **12/17 nutrienti** (mancano rame, acido folico separato, beta-carotene e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 41,0kcal, proteine 2,88g, grassi 1,65g, carboidrati 3,29g, fibra 0,40g, calcio 123mg, ferro 0,44mg, magnesio 16,0mg, zinco 0,25mg, selenio 2,30µg, vitamina C 0mg, folato totale 10,0µg, vitamina B12 1,23µg.
+- **Analogia**: `food_latte_di_soia_raw` (verificato in `lotti_alimenti/lotto_*_applica.txt`, stessa base generica di latte di soia).
+- **Categoria dieta**: `plant_non_fruit` (bevanda vegetale, legumi).
+- **Attributi**: `baseline-cooking-state=raw`, `botanical-family=Fabaceae`.
+
+```
+npm run add-food -- --fdc-id=175218 --food-id=food_latte_soia_silk_naturale \
+  --name-it="Bevanda di soia al naturale (marca SILK)" \
+  --matrix-id=latte_soia_silk_naturale --matrix-description-it="Bevanda di soia al naturale, marca SILK" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175218 --food-id=food_latte_soia_silk_naturale \
+  --name-it="Bevanda di soia al naturale (marca SILK)" \
+  --matrix-id=latte_soia_silk_naturale --matrix-description-it="Bevanda di soia al naturale, marca SILK" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Agnello, Nuova Zelanda, importato, lombata (loin) disossata, solo magro, cruda — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_agnello_nz_lombata_disossata_magra_raw` (nuovo, verificato zero occorrenze; gemella cruda della voce cotta `food_agnello_nz_lombata_disossata_magra_cotta` FDC 174451 sopra). FDC ID 174452 (SR Legacy, "Lamb, New Zealand, imported, loin, boneless, separable lean only, raw" — `tools.myfooddata.com/nutrition-facts/174452/wt1`, FDC confermato da URL e link sorgente USDA; valori per 113g convertiti a 100g, fattore 100/113). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K, non riportati dalla fonte).
