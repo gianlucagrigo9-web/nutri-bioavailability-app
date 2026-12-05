@@ -16,6 +16,98 @@
 
 ## Pronti
 
+### Maiale, composito tagli al dettaglio (lonza e spalla), magro, cotto — preparato 2026-12-05 dal task (267° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_maiale_composito_lonza_spalla_cotto` (nuovo, verificato zero occorrenze). FDC ID 167908 (SR Legacy, "Pork, fresh, composite of trimmed retail cuts (loin and shoulder blade), separable lean only, cooked" — pagina `getfoodfacts.com/food/pork-fresh-composite-of-trimmed-retail-cuts-loin-and-shoulder-blade-separable-le-167908` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene, non riportati sulla scheda).
+- **Nutrienti** (per 100g): energia 211kcal, proteine 29,5g, grassi 9,44g, carboidrati 0g, fibra 0g, calcio 22,0mg, ferro 1,07mg, magnesio 26,0mg, zinco 2,87mg, rame 0,053mg, selenio 45,4µg, vitamina C 0,40mg, folato totale 6,00µg, acido folico 0µg, vitamina B12 0,75µg.
+- **Analogia**: `food_lonza_di_maiale_cotta` (già eseguito, stessa specie/categoria carne suina magra cotta).
+- **Categoria dieta**: `meat_fish` (carne suina).
+- **Attributi**: `baseline-cooking-state=cooked`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=167908 --food-id=food_maiale_composito_lonza_spalla_cotto \
+  --name-it="Maiale, composito di tagli al dettaglio (lonza e spalla), magro, cotto" \
+  --matrix-id=maiale_composito_lonza_spalla_cotto --matrix-description-it="Maiale (lonza e spalla), magro, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167908 --food-id=food_maiale_composito_lonza_spalla_cotto \
+  --name-it="Maiale, composito di tagli al dettaglio (lonza e spalla), magro, cotto" \
+  --matrix-id=maiale_composito_lonza_spalla_cotto --matrix-description-it="Maiale (lonza e spalla), magro, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Salsa coleslaw (condimento per insalata di cavolo) — preparato 2026-12-05 dal task (267° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_salsa_coleslaw` (nuovo, verificato zero occorrenze). FDC ID 169056 (SR Legacy, "Salad dressing, coleslaw" — pagina `getfoodfacts.com/food/salad-dressing-coleslaw-169056` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 404kcal, proteine 0,85g, grassi 34,5g, carboidrati 22,4g, fibra 0g, calcio 9,00mg, ferro 0,33mg, magnesio 3,00mg, zinco 0,16mg, rame 0,018mg, selenio 4,80µg, vitamina C 0,60mg, folato totale 4,00µg, acido folico 0µg, vitamina B12 0,090µg, vitamina K 66,1µg, beta-carotene 4,00µg.
+- **Analogia**: `food_egg_raw` (già eseguito) — "salad dressing, coleslaw" nella nomenclatura USDA SR Legacy è sempre un'emulsione a base di maionese (uovo+olio)+aceto/zucchero, a differenza del caesar (dove può comparire acciuga) qui non c'è ambiguità pesce/carne.
+- **Categoria dieta**: `egg_dairy` (uovo della maionese, nessuna carne/pesce).
+- **Attributi**: `baseline-cooking-state=raw` (condimento preparato, non cotto).
+
+```
+npm run add-food -- --fdc-id=169056 --food-id=food_salsa_coleslaw \
+  --name-it="Salsa per insalata di cavolo (coleslaw), pronta" \
+  --matrix-id=salsa_coleslaw --matrix-description-it="Salsa coleslaw (condimento a base di maionese)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169056 --food-id=food_salsa_coleslaw \
+  --name-it="Salsa per insalata di cavolo (coleslaw), pronta" \
+  --matrix-id=salsa_coleslaw --matrix-description-it="Salsa coleslaw (condimento a base di maionese)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Stinco di agnello (posteriore), neozelandese, magro, cotto (brasato) — preparato 2026-12-05 dal task (267° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_stinco_neozelandese_cotto` (nuovo, verificato zero occorrenze). FDC ID 174453 (SR Legacy, "Lamb, New Zealand, imported, hind-shank, separable lean only, cooked, braised" — pagina `getfoodfacts.com/food/lamb-new-zealand-imported-hind-shank-separable-lean-only-cooked-braised-174453` dedicata, FDC ID citato esplicitamente). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K, non riportati sulla scheda).
+- **Nutrienti** (per 100g): energia 196kcal, proteine 32,5g, grassi 7,37g, carboidrati 0g, fibra 0g, calcio 8,00mg, ferro 2,12mg, magnesio 23,0mg, zinco 5,41mg, rame 0,16mg, selenio 9,20µg, vitamina C 0mg, vitamina B12 1,60µg, beta-carotene 0µg.
+- **Analogia**: `food_agnello_cotto` (già eseguito, stessa specie, cotto).
+- **Categoria dieta**: `meat_fish` (carne ovina).
+- **Attributi**: `baseline-cooking-state=braised`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=174453 --food-id=food_agnello_stinco_neozelandese_cotto \
+  --name-it="Stinco di agnello (posteriore), neozelandese, magro, cotto (brasato)" \
+  --matrix-id=agnello_stinco_neozelandese_cotto --matrix-description-it="Stinco di agnello neozelandese, cotto (brasato)" \
+  --baseline-cooking-state=braised --analogy-food-id=food_agnello_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174453 --food-id=food_agnello_stinco_neozelandese_cotto \
+  --name-it="Stinco di agnello (posteriore), neozelandese, magro, cotto (brasato)" \
+  --matrix-id=agnello_stinco_neozelandese_cotto --matrix-description-it="Stinco di agnello neozelandese, cotto (brasato)" \
+  --baseline-cooking-state=braised --analogy-food-id=food_agnello_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Coscia di pollo, con pelle, impanata e fritta — preparato 2026-12-05 dal task (267° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_coscia_di_pollo_con_pelle_fritta_infarinata` (nuovo, verificato zero occorrenze). FDC ID 173624 (SR Legacy, "Chicken, broilers or fryers, thigh, meat and skin, cooked, fried, flour" — pagina `getfoodfacts.com/food/chicken-broilers-or-fryers-thigh-meat-and-skin-cooked-fried-flour-173624` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene, non riportati sulla scheda).
+- **Nutrienti** (per 100g): energia 262kcal, proteine 26,8g, grassi 15,0g, carboidrati 3,18g, fibra 0,10g, calcio 14,0mg, ferro 1,49mg, magnesio 25,0mg, zinco 2,52mg, rame 0,089mg, selenio 19,9µg, vitamina C 0mg, folato totale 12,0µg, acido folico 4,00µg, vitamina B12 0,30µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (già eseguito, stesso taglio/specie, cotto).
+- **Categoria dieta**: `meat_fish` (carne di pollo).
+- **Attributi**: `baseline-cooking-state=fried`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=173624 --food-id=food_coscia_di_pollo_con_pelle_fritta_infarinata \
+  --name-it="Coscia di pollo, con pelle, impanata e fritta" \
+  --matrix-id=coscia_di_pollo_pelle_fritta --matrix-description-it="Coscia di pollo con pelle, fritta (impanata nella farina)" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173624 --food-id=food_coscia_di_pollo_con_pelle_fritta_infarinata \
+  --name-it="Coscia di pollo, con pelle, impanata e fritta" \
+  --matrix-id=coscia_di_pollo_pelle_fritta --matrix-description-it="Coscia di pollo con pelle, fritta (impanata nella farina)" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Lasagna vegetariana, surgelata, cotta — preparato 2026-12-05 dal task (266° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_lasagna_vegetariana_surgelata_cotta` (nuovo, verificato zero occorrenze). FDC ID 172106 (SR Legacy, "Lasagna, Vegetable, frozen, baked" — pagina `getfoodfacts.com/food/lasagna-vegetable-frozen-baked-172106` dedicata, FDC ID e dataType citati esplicitamente). **17/17 nutrienti completo**.
