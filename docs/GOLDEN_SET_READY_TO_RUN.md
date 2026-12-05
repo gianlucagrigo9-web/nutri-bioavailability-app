@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Agnello neozelandese, braciola di lombata, magra e grassa, cruda — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_nz_lombata_chop_crudo` (nuovo, verificato zero occorrenze). FDC ID 172517 (SR Legacy, "Lamb, New Zealand, imported, loin chop, separable lean and fat, raw" — pagina `getfoodfacts.com/food/lamb-new-zealand-imported-loin-chop-separable-lean-and-fat-raw-172517` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano folato totale e vitamina K).
+- **Nutrienti** (per 100g): energia 298kcal, proteine 15,4g, grassi 26,2g, carboidrati 0,22g, fibra 0g, calcio 14,0mg, ferro 1,24mg, magnesio 18,0mg, zinco 2,08mg, rame 0,088mg, selenio 4,40µg, vitamina C 0mg, acido folico 0µg, vitamina B12 1,47µg, beta-carotene 0µg.
+- **Analogia**: `food_agnello_domestico_raw` (gia' eseguito, stessa specie, crudo).
+- **Categoria dieta**: `meat_fish` (carne ovina).
+- **Attributi**: `baseline-cooking-state=raw`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=172517 --food-id=food_agnello_nz_lombata_chop_crudo \
+  --name-it="Agnello neozelandese, braciola di lombata, magra e grassa, cruda" \
+  --matrix-id=agnello_nz_lombata_chop_crudo --matrix-description-it="Agnello neozelandese, lombata chop, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_domestico_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172517 --food-id=food_agnello_nz_lombata_chop_crudo \
+  --name-it="Agnello neozelandese, braciola di lombata, magra e grassa, cruda" \
+  --matrix-id=agnello_nz_lombata_chop_crudo --matrix-description-it="Agnello neozelandese, lombata chop, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_domestico_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Succo di limone da concentrato, in scatola o in bottiglia (generico, senza marca) — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_succo_limone_concentrato_generico` (nuovo, verificato zero occorrenze). FDC ID 167748 (SR Legacy, "Lemon juice from concentrate, canned or bottled" — fonte `tools.myfooddata.com/print/167748/100g`, URL e link FDC diretto entrambi su 167748). **17/17 nutrienti**.
