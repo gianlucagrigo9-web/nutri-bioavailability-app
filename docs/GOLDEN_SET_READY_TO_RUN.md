@@ -16,6 +16,428 @@
 
 ## Pronti
 
+### Manzo, brisket intero, magro e grasso, crudo — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_brisket_intero_raw` (nuovo, verificato zero occorrenze). FDC ID 168664 (SR Legacy, "Beef, brisket, whole, separable lean and fat, trimmed to 1/8\" fat, all grades, raw" — pagina `getfoodfacts.com/food/beef-brisket-whole-separable-lean-and-fat-trimmed-to-18-fat-all-grades-raw-168664` dedicata, FDC ID citato esplicitamente). **16/17 nutrienti** (manca vitamina K).
+- **Nutrienti** (per 100g): energia 253kcal, proteine 18,4g, grassi 19,1g, carboidrati 0,56g, fibra 0g, calcio 6,00mg, ferro 1,70mg, magnesio 19,0mg, zinco 3,71mg, rame 0,071mg, selenio 16,0µg, vitamina C 0mg, folato totale 6,00µg, acido folico 0µg, vitamina B12 2,25µg, beta-carotene 0µg.
+- **Analogia**: `food_manzo_punta_di_petto_raw` (stesso taglio, brisket/punta di petto bovino, gia' eseguito).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Attributi**: `baseline-cooking-state=raw`, `is-heme-iron`.
+- **Varianti scartate** (stessa famiglia di taglio, non duplicate): FDC 169489 (point half, lean+fat, raw), FDC 170212 (point half, lean only, trim 0", cooked braised), FDC 170611 (whole, lean+fat, trim 0", cooked braised), FDC 168665 (whole, lean+fat, trim 1/8", cooked braised).
+
+```
+npm run add-food -- --fdc-id=168664 --food-id=food_manzo_brisket_intero_raw \
+  --name-it="Manzo, brisket intero, magro e grasso, crudo" \
+  --matrix-id=manzo_brisket_intero --matrix-description-it="Manzo (brisket intero), magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_punta_di_petto_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168664 --food-id=food_manzo_brisket_intero_raw \
+  --name-it="Manzo, brisket intero, magro e grasso, crudo" \
+  --matrix-id=manzo_brisket_intero --matrix-description-it="Manzo (brisket intero), magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_punta_di_petto_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Latte evaporato, 2% grassi, con vitamina A e D aggiunte — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_latte_evaporato_2_vitad_raw` (nuovo, verificato zero occorrenze). FDC ID 171302 (SR Legacy, "Milk, evaporated, 2% fat, with added vitamin A and vitamin D" — confermato via link diretto alla scheda FDC su foodstruct.com). **15/17 nutrienti** (mancano acido folico e beta-carotene).
+- **Nutrienti** (per 100g): energia 107kcal, proteine 6,7g, grassi 2,0g, carboidrati 15,7g, fibra 0g, calcio 267mg, ferro 0,19mg, magnesio 24mg, zinco 0,77mg, rame 0,02mg, selenio 2,3µg, vitamina C 16mg, folato totale 8µg, vitamina B12 0,16µg, vitamina K 0,2µg.
+- **Analogia**: `food_latte_evaporato_raw` (gia' eseguito, stesso prodotto base senza fortificazione vit. A/D dichiarata).
+- **Categoria dieta**: `egg_dairy` (latte).
+- **Attributi**: `baseline-cooking-state=raw`, `matrix-category-calcium=medium_oxalate` (stessa convenzione gia' usata per il latte evaporato esistente).
+
+```
+npm run add-food -- --fdc-id=171302 --food-id=food_latte_evaporato_2_vitad_raw \
+  --name-it="Latte evaporato, 2% grassi, con vitamina A e D aggiunte" \
+  --matrix-id=latte_evaporato_2_vitad --matrix-description-it="Latte evaporato 2% grassi, vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_evaporato_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171302 --food-id=food_latte_evaporato_2_vitad_raw \
+  --name-it="Latte evaporato, 2% grassi, con vitamina A e D aggiunte" \
+  --matrix-id=latte_evaporato_2_vitad --matrix-description-it="Latte evaporato 2% grassi, vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_evaporato_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
+### Condimento stile francese, ricetta casalinga — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_condimento_francese_casalingo` (nuovo, verificato zero occorrenze). FDC ID 171416 (SR Legacy, "Salad dressing, french, home recipe" — confermato via link diretto alla scheda FDC su foodstruct.com). **15/17 nutrienti** (mancano folato totale e beta-carotene; acido folico, B12 e vitamina K riportati a 0 esplicito).
+- **Nutrienti** (per 100g): energia 631kcal, proteine 0,1g, grassi 70,2g, carboidrati 3,4g, fibra 0g, calcio 6mg, ferro 0,2mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 1,6µg, vitamina C 0,6mg, folato totale 0µg, acido folico 0µg, vitamina B12 0µg, vitamina K 0µg.
+- **Analogia**: `food_vinaigrette_olio_aceto` (gia' eseguito, condimento a base di olio).
+- **Categoria dieta**: `plant_non_fruit` — ricetta standard USDA per "french dressing, home recipe" e' olio vegetale, aceto, zucchero, sale, paprica/senape in polvere, nessun ingrediente animale nella ricetta di riferimento; nessuna lista ingredienti esplicita sulla pagina consultata, ma la composizione e' quella nota e standardizzata.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171416 --food-id=food_condimento_francese_casalingo \
+  --name-it="Condimento per insalata, stile francese, ricetta casalinga" \
+  --matrix-id=condimento_francese_casalingo --matrix-description-it="Condimento francese, ricetta casalinga" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vinaigrette_olio_aceto \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171416 --food-id=food_condimento_francese_casalingo \
+  --name-it="Condimento per insalata, stile francese, ricetta casalinga" \
+  --matrix-id=condimento_francese_casalingo --matrix-description-it="Condimento francese, ricetta casalinga" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vinaigrette_olio_aceto \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Succo di mela e uva, con acido ascorbico aggiunto — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_succo_mela_uva_vitc` (nuovo, verificato zero occorrenze). FDC ID 168197 (SR Legacy, "Juice, apple and grape blend, with added ascorbic acid" — pagina `getfoodfacts.com/food/juice-apple-and-grape-blend-with-added-ascorbic-acid-168197` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti** (folato, acido folico e B12 riportati a 0 esplicito, non assenti).
+- **Nutrienti** (per 100g): energia 50,0kcal, proteine 0,16g, grassi 0,12g, carboidrati 12,5g, fibra 0,20g, calcio 11,0mg, ferro 0,11mg, magnesio 7,00mg, zinco 0,050mg, rame 0,010mg, selenio 0,10µg, vitamina C 28,2mg, folato totale 0µg, acido folico 0µg, vitamina B12 0µg, vitamina K 0,20µg, beta-carotene 2,00µg.
+- **Analogia**: `food_succo_di_mela_raw` (gia' eseguito, stessa categoria succo di frutta).
+- **Categoria dieta**: `plant_non_fruit` (succo di frutta, stessa convenzione dei succhi gia' presenti).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168197 --food-id=food_succo_mela_uva_vitc \
+  --name-it="Succo di mela e uva, con acido ascorbico aggiunto" \
+  --matrix-id=succo_mela_uva_vitc --matrix-description-it="Succo di mela e uva, vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168197 --food-id=food_succo_mela_uva_vitc \
+  --name-it="Succo di mela e uva, con acido ascorbico aggiunto" \
+  --matrix-id=succo_mela_uva_vitc --matrix-description-it="Succo di mela e uva, vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Agnello neozelandese, bistecca di coscia con osso, magro e grasso, crudo — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_nz_coscia_bistecca_raw` (nuovo, verificato zero occorrenze). FDC ID 174342 (SR Legacy, "Lamb, New Zealand, imported, leg chop/steak, bone-in, separable lean and fat, raw" — pagina `getfoodfacts.com/food/lamb-new-zealand-imported-leg-chopsteak-bone-in-separable-lean-and-fat-raw-174342` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano folato totale e vitamina K).
+- **Nutrienti** (per 100g): energia 206kcal, proteine 18,6g, grassi 14,5g, carboidrati 0,13g, fibra 0g, calcio 10,0mg, ferro 1,49mg, magnesio 21,0mg, zinco 2,80mg, rame 0,10mg, selenio 3,00µg, vitamina C 0mg, acido folico 0µg, vitamina B12 1,46µg, beta-carotene 0µg.
+- **Analogia**: `food_agnello_raw` (gia' eseguito, stessa specie, crudo).
+- **Categoria dieta**: `meat_fish` (carne ovina).
+- **Attributi**: `baseline-cooking-state=raw`, `is-heme-iron`.
+- **Varianti scartate** (stesso taglio, non duplicate): FDC 172515 (lean only, raw), FDC 174459 (lean only, cooked fast fried).
+
+```
+npm run add-food -- --fdc-id=174342 --food-id=food_agnello_nz_coscia_bistecca_raw \
+  --name-it="Agnello neozelandese, bistecca di coscia con osso, magro e grasso, crudo" \
+  --matrix-id=agnello_nz_coscia_bistecca --matrix-description-it="Agnello neozelandese, coscia (bistecca), crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174342 --food-id=food_agnello_nz_coscia_bistecca_raw \
+  --name-it="Agnello neozelandese, bistecca di coscia con osso, magro e grasso, crudo" \
+  --matrix-id=agnello_nz_coscia_bistecca --matrix-description-it="Agnello neozelandese, coscia (bistecca), crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Fagioli fritti (refried beans), vegetariani, in scatola — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_fritti_vegetariani_in_scatola` (nuovo, verificato zero occorrenze). FDC ID 174296 (SR Legacy, "Refried beans, canned, vegetarian" — FDC ID confermato via link diretto su foodstruct.com). **15/17 nutrienti** (manca acido folico, beta-carotene non riportato).
+- **Nutrienti** (per 100g): energia 83kcal, proteine 5,3g, grassi 0,87g, carboidrati 14g, fibra 4,7g, calcio 35mg, ferro 1,7mg, magnesio 38mg, zinco 0,74mg, rame 0,17mg, selenio 5,6µg, vitamina C 0mg, folato totale 0µg, vitamina B12 0µg, vitamina K 0µg.
+- **Analogia**: `food_fagioli_pinto_in_scatola` (gia' eseguito, i fagioli fritti vegetariani sono tipicamente a base di fagioli pinto o borlotti).
+- **Categoria dieta**: `plant_non_fruit` (legume, versione vegetariana esplicita senza strutto).
+- **Attributi**: `baseline-cooking-state=canned` (stessa convenzione gia' usata per i fagioli in scatola).
+
+```
+npm run add-food -- --fdc-id=174296 --food-id=food_fagioli_fritti_vegetariani_in_scatola \
+  --name-it="Fagioli fritti (refried beans), vegetariani, in scatola" \
+  --matrix-id=fagioli_fritti_vegetariani --matrix-description-it="Fagioli fritti vegetariani, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_fagioli_pinto_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174296 --food-id=food_fagioli_fritti_vegetariani_in_scatola \
+  --name-it="Fagioli fritti (refried beans), vegetariani, in scatola" \
+  --matrix-id=fagioli_fritti_vegetariani --matrix-description-it="Fagioli fritti vegetariani, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_fagioli_pinto_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Maiale, coscia (ham) intera, magro e grasso, cotta arrosto — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_maiale_coscia_intera_cotta` (nuovo, verificato zero occorrenze). FDC ID 168223 (SR Legacy, "Pork, fresh, leg (ham), whole, separable lean and fat, cooked, roasted" — pagina `getfoodfacts.com/food/pork-fresh-leg-ham-whole-separable-lean-and-fat-cooked-roasted-168223` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 273kcal, proteine 26,8g, grassi 17,6g, carboidrati 0g, fibra 0g, calcio 14,0mg, ferro 1,01mg, magnesio 22,0mg, zinco 2,96mg, rame 0,10mg, selenio 45,3µg, vitamina C 0,30mg, folato totale 10,0µg, acido folico 0µg, vitamina B12 0,68µg, vitamina K 0µg, beta-carotene 0µg.
+- **Analogia**: `food_maiale_coscia_cotta` (gia' eseguito, stesso taglio).
+- **Categoria dieta**: `meat_fish` (carne suina).
+- **Attributi**: `baseline-cooking-state=cooked`, `is-heme-iron`.
+- **Varianti scartate** (stesso taglio/famiglia, non duplicate): FDC 167817 (rump half, lean only, cooked roasted), FDC 167816 (rump half, lean only, raw), FDC 168227 (shank half, lean+fat, cooked roasted), FDC 168226 (shank half, lean+fat, raw).
+
+```
+npm run add-food -- --fdc-id=168223 --food-id=food_maiale_coscia_intera_cotta \
+  --name-it="Maiale, coscia (ham) intera, magro e grasso, cotta arrosto" \
+  --matrix-id=maiale_coscia_intera_cotta --matrix-description-it="Maiale, coscia intera, cotta arrosto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_coscia_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168223 --food-id=food_maiale_coscia_intera_cotta \
+  --name-it="Maiale, coscia (ham) intera, magro e grasso, cotta arrosto" \
+  --matrix-id=maiale_coscia_intera_cotta --matrix-description-it="Maiale, coscia intera, cotta arrosto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_coscia_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Mais dolce bianco, crudo — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_mais_dolce_bianco_raw` (nuovo, verificato zero occorrenze). FDC ID 168538 (SR Legacy, "Corn, sweet, white, raw" — pagina `getfoodfacts.com/food/corn-sweet-white-raw-168538` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 86,0kcal, proteine 3,22g, grassi 1,18g, carboidrati 19,0g, fibra 2,70g, calcio 2,00mg, ferro 0,52mg, magnesio 37,0mg, zinco 0,45mg, rame 0,054mg, selenio 0,60µg, vitamina C 6,80mg, folato totale 46,0µg, acido folico 0µg, vitamina B12 0µg, vitamina K 0,30µg, beta-carotene 1,00µg.
+- **Analogia**: `food_mais_dolce_raw` (gia' eseguito, stessa specie, varieta' a chicco bianco invece che giallo).
+- **Categoria dieta**: `plant_non_fruit` (cereale/ortaggio-frutto, stessa convenzione del mais dolce giallo).
+- **Attributi**: `baseline-cooking-state=raw`, `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=168538 --food-id=food_mais_dolce_bianco_raw \
+  --name-it="Mais dolce bianco, crudo" \
+  --matrix-id=mais_dolce_bianco --matrix-description-it="Mais dolce bianco, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_mais_dolce_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168538 --food-id=food_mais_dolce_bianco_raw \
+  --name-it="Mais dolce bianco, crudo" \
+  --matrix-id=mais_dolce_bianco --matrix-description-it="Mais dolce bianco, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_mais_dolce_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Latte filled (con miscela di oli vegetali idrogenati), fluido — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_latte_filled_oli_idrogenati_raw` (nuovo, verificato zero occorrenze). FDC ID 170861 (SR Legacy, "Milk, filled, fluid, with blend of hydrogenated vegetable oils" — pagina `getfoodfacts.com/food/milk-filled-fluid-with-blend-of-hydrogenated-vegetable-oils-170861` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (vitamina K e beta-carotene non riportati).
+- **Nutrienti** (per 100g): energia 63,0kcal, proteine 3,33g, grassi 3,46g, carboidrati 4,74g, fibra 0g, calcio 128mg, ferro 0,050mg, magnesio 13,0mg, zinco 0,36mg, rame 0,010mg, selenio 2,00µg, vitamina C 0,90mg, folato totale 5,00µg, acido folico 0µg, vitamina B12 0,34µg.
+- **Analogia**: `food_milk_whole` (gia' eseguito, stessa categoria latte fluido; il grasso del latte e' sostituito da olio vegetale ma il prodotto resta latticino per proteine/zuccheri del latte).
+- **Categoria dieta**: `egg_dairy` (latte filled, contiene proteine/solidi del latte, non vegano).
+- **Attributi**: `baseline-cooking-state=raw`, `matrix-category-calcium=medium_oxalate`.
+- **Variante scartata**: FDC 170862 "Milk, filled, fluid, with lauric acid oil" — stesso prodotto, diversa miscela di oli.
+
+```
+npm run add-food -- --fdc-id=170861 --food-id=food_latte_filled_oli_idrogenati_raw \
+  --name-it="Latte filled (con miscela di oli vegetali idrogenati), fluido" \
+  --matrix-id=latte_filled_oli_idrogenati --matrix-description-it="Latte filled, oli vegetali idrogenati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_milk_whole \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170861 --food-id=food_latte_filled_oli_idrogenati_raw \
+  --name-it="Latte filled (con miscela di oli vegetali idrogenati), fluido" \
+  --matrix-id=latte_filled_oli_idrogenati --matrix-description-it="Latte filled, oli vegetali idrogenati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_milk_whole \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
+### Condimento miele e senape, versione regolare — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_condimento_miele_senape_regular` (nuovo, verificato zero occorrenze). FDC ID 171043 (SR Legacy, "Salad dressing, honey mustard, regular" — FDC ID confermato via link diretto su foodstruct.com). **15/17 nutrienti** (manca acido folico, beta-carotene non riportato).
+- **Nutrienti** (per 100g): energia 464kcal, proteine 0,87g, grassi 40,8g, carboidrati 23,3g, fibra 0,4g, calcio 12mg, ferro 0,29mg, magnesio 5mg, zinco 0,14mg, rame 0,02mg, selenio 5µg, vitamina C 0,2mg, folato totale 5µg, vitamina B12 0,05µg, vitamina K 70µg.
+- **Analogia**: `food_maionese` (gia' eseguito; colesterolo 29mg/100g riportato indica base a maionese/uovo, coerente con le ricette tipiche di questo condimento).
+- **Categoria dieta**: `egg_dairy` (colesterolo misurato presente, segnale di uovo come in altri condimenti a base di maionese; non frutto di una supposizione ma del dato nutrizionale riportato).
+- **Attributi**: `baseline-cooking-state=raw`.
+- **Variante scartata**: FDC 171034 "Salad dressing, honey mustard dressing, reduced calorie" — stesso prodotto, versione a calorie ridotte.
+
+```
+npm run add-food -- --fdc-id=171043 --food-id=food_condimento_miele_senape_regular \
+  --name-it="Condimento per insalata, miele e senape, versione regolare" \
+  --matrix-id=condimento_miele_senape_regular --matrix-description-it="Condimento miele e senape, regolare" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maionese \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171043 --food-id=food_condimento_miele_senape_regular \
+  --name-it="Condimento per insalata, miele e senape, versione regolare" \
+  --matrix-id=condimento_miele_senape_regular --matrix-description-it="Condimento miele e senape, regolare" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maionese \
+  --diet-category=egg_dairy --apply
+```
+
+### Succo di mela, uva e pera, con acido ascorbico e calcio aggiunti — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_succo_mela_uva_pera_vitc_calcio` (nuovo, verificato zero occorrenze). FDC ID 168198 (SR Legacy, "Juice, apple, grape and pear blend, with added ascorbic acid and calcium" — pagina `getfoodfacts.com/food/juice-apple-grape-and-pear-blend-with-added-ascorbic-acid-and-calcium-168198` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 52,0kcal, proteine 0,17g, grassi 0,12g, carboidrati 13,0g, fibra 0,20g, calcio 72,0mg, ferro 0,14mg, magnesio 6,00mg, zinco 0,060mg, rame 0,013mg, selenio 0,10µg, vitamina C 50,7mg, folato totale 0µg, acido folico 0µg, vitamina B12 0µg, vitamina K 0µg, beta-carotene 0µg.
+- **Analogia**: `food_succo_di_mela_raw` (gia' eseguito, stessa categoria succo di frutta).
+- **Categoria dieta**: `plant_non_fruit` (succo di frutta).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168198 --food-id=food_succo_mela_uva_pera_vitc_calcio \
+  --name-it="Succo di mela, uva e pera, con acido ascorbico e calcio aggiunti" \
+  --matrix-id=succo_mela_uva_pera_vitc_calcio --matrix-description-it="Succo di mela, uva e pera, vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168198 --food-id=food_succo_mela_uva_pera_vitc_calcio \
+  --name-it="Succo di mela, uva e pera, con acido ascorbico e calcio aggiunti" \
+  --matrix-id=succo_mela_uva_pera_vitc_calcio --matrix-description-it="Succo di mela, uva e pera, vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Condimento stile italiano, a grassi ridotti — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_condimento_italiano_grassi_ridotti` (nuovo, verificato zero occorrenze). FDC ID 171405 (SR Legacy, "Salad dressing, italian dressing, commercial, reduced fat" — pagina `getfoodfacts.com/food/salad-dressing-italian-dressing-commercial-reduced-fat-171405` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 102kcal, proteine 0,39g, grassi 6,68g, carboidrati 9,99g, fibra 0g, calcio 15,0mg, ferro 0,25mg, magnesio 4,00mg, zinco 0,060mg, rame 0,019mg, selenio 1,60µg, vitamina C 0mg, folato totale 3,00µg, acido folico 0µg, vitamina B12 0µg, vitamina K 12,5µg, beta-carotene 7,00µg.
+- **Analogia**: `food_vinaigrette_olio_aceto` (gia' eseguito; colesterolo 0mg/100g confermato, coerente con condimento a base di olio senza uovo/latticini).
+- **Categoria dieta**: `plant_non_fruit` (colesterolo 0mg esplicito, nessun ingrediente animale indicato).
+- **Attributi**: `baseline-cooking-state=raw`.
+- **Variante scartata**: FDC 173590 "Salad dressing, italian dressing, fat-free" — stesso prodotto, versione senza grassi.
+
+```
+npm run add-food -- --fdc-id=171405 --food-id=food_condimento_italiano_grassi_ridotti \
+  --name-it="Condimento per insalata, stile italiano, a grassi ridotti" \
+  --matrix-id=condimento_italiano_grassi_ridotti --matrix-description-it="Condimento italiano, grassi ridotti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vinaigrette_olio_aceto \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171405 --food-id=food_condimento_italiano_grassi_ridotti \
+  --name-it="Condimento per insalata, stile italiano, a grassi ridotti" \
+  --matrix-id=condimento_italiano_grassi_ridotti --matrix-description-it="Condimento italiano, grassi ridotti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vinaigrette_olio_aceto \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Succo di limone da concentrato, in bottiglia (marca CONCORD) — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_succo_limone_concentrato_bottiglia` (nuovo, verificato zero occorrenze). FDC ID 167801 (SR Legacy, "Lemon juice from concentrate, bottled, CONCORD" — pagina `getfoodfacts.com/food/lemon-juice-from-concentrate-bottled-concord-167801` dedicata, FDC ID citato esplicitamente). **11/17 nutrienti** (mancano fibra, selenio, acido folico, B12, vitamina K, beta-carotene).
+- **Nutrienti** (per 100g): energia 24,0kcal, proteine 0,40g, grassi 0,070g, carboidrati 5,37g, calcio 8,00mg, ferro 0,060mg, magnesio 6,00mg, zinco 0,090mg, rame 0,020mg, vitamina C 0mg, folato totale 4,00µg.
+- **Analogia**: `food_succo_di_limone_raw` (gia' eseguito, stessa categoria succo di limone).
+- **Categoria dieta**: `plant_non_fruit` (succo di frutta).
+- **Attributi**: `baseline-cooking-state=raw`.
+- **Variante scartata**: FDC 167802 "Lemon juice from concentrate, bottled, REAL LEMON" — stesso prodotto, marca diversa.
+
+```
+npm run add-food -- --fdc-id=167801 --food-id=food_succo_limone_concentrato_bottiglia \
+  --name-it="Succo di limone da concentrato, in bottiglia" \
+  --matrix-id=succo_limone_concentrato_bottiglia --matrix-description-it="Succo di limone da concentrato, in bottiglia" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167801 --food-id=food_succo_limone_concentrato_bottiglia \
+  --name-it="Succo di limone da concentrato, in bottiglia" \
+  --matrix-id=succo_limone_concentrato_bottiglia --matrix-description-it="Succo di limone da concentrato, in bottiglia" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Fegato di agnello neozelandese, cotto (ammollato e fritto) — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fegato_agnello_nz_cotto_fritto` (nuovo, verificato zero occorrenze). FDC ID 172614 (SR Legacy, "Lamb, New Zealand, imported, liver, cooked, soaked and fried" — pagina `getfoodfacts.com/food/lamb-new-zealand-imported-liver-cooked-soaked-and-fried-172614` dedicata, FDC ID citato esplicitamente). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K).
+- **Nutrienti** (per 100g): energia 168kcal, proteine 25,8g, grassi 6,56g, carboidrati 1,48g, fibra 0g, calcio 5,00mg, ferro 5,40mg, magnesio 21,0mg, zinco 5,10mg, rame 13,4mg, selenio 19,0µg, vitamina C 0mg, vitamina B12 57,5µg, beta-carotene 0µg.
+- **Analogia**: `food_fegato_di_manzo_cotto_padella` (fegato bovino cotto gia' eseguito; nessun fegato ovino ancora presente, stessa categoria di organo/specie di mammifero da reddito).
+- **Categoria dieta**: `meat_fish` (frattaglia).
+- **Attributi**: `baseline-cooking-state=cooked`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=172614 --food-id=food_fegato_agnello_nz_cotto_fritto \
+  --name-it="Fegato di agnello neozelandese, cotto (ammollato e fritto)" \
+  --matrix-id=fegato_agnello_nz_cotto_fritto --matrix-description-it="Fegato di agnello, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fegato_di_manzo_cotto_padella \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172614 --food-id=food_fegato_agnello_nz_cotto_fritto \
+  --name-it="Fegato di agnello neozelandese, cotto (ammollato e fritto)" \
+  --matrix-id=fegato_agnello_nz_cotto_fritto --matrix-description-it="Fegato di agnello, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fegato_di_manzo_cotto_padella \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Latte fluido, 1% grassi, senza vitamina A e D aggiunte — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_latte_1_percento_senza_vitad_raw` (nuovo, verificato zero occorrenze). FDC ID 173441 (SR Legacy, "Milk, fluid, 1% fat, without added vitamin A and vitamin D" — pagina `getfoodfacts.com/food/milk-fluid-1-fat-without-added-vitamin-a-and-vitamin-d-173441` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 42,0kcal, proteine 3,37g, grassi 0,97g, carboidrati 4,99g, fibra 0g, calcio 125mg, ferro 0,030mg, magnesio 11,0mg, zinco 0,42mg, rame 0,010mg, selenio 3,30µg, vitamina C 0mg, folato totale 5,00µg, acido folico 0µg, vitamina B12 0,47µg, vitamina K 0,10µg, beta-carotene 2,00µg.
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (gia' eseguito, contenuto di grassi piu' vicino).
+- **Categoria dieta**: `egg_dairy` (latte).
+- **Attributi**: `baseline-cooking-state=raw`, `matrix-category-calcium=medium_oxalate`.
+
+```
+npm run add-food -- --fdc-id=173441 --food-id=food_latte_1_percento_senza_vitad_raw \
+  --name-it="Latte fluido, 1% grassi, senza vitamina A e D aggiunte" \
+  --matrix-id=latte_1_percento_senza_vitad --matrix-description-it="Latte fluido 1% grassi, non vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173441 --food-id=food_latte_1_percento_senza_vitad_raw \
+  --name-it="Latte fluido, 1% grassi, senza vitamina A e D aggiunte" \
+  --matrix-id=latte_1_percento_senza_vitad --matrix-description-it="Latte fluido 1% grassi, non vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
+### Agnello neozelandese, braciola di lombata, magra e grassa, cotta (fritta veloce) — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_agnello_nz_lombata_cotta_fritta` (nuovo, verificato zero occorrenze). FDC ID 174461 (SR Legacy, "Lamb, New Zealand, imported, loin chop, separable lean and fat, cooked, fast fried" — pagina `getfoodfacts.com/food/lamb-new-zealand-imported-loin-chop-separable-lean-and-fat-cooked-fast-fried-174461` dedicata, FDC ID citato esplicitamente). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K).
+- **Nutrienti** (per 100g): energia 332kcal, proteine 21,5g, grassi 27,1g, carboidrati 0,41g, fibra 0g, calcio 31,0mg, ferro 1,62mg, magnesio 22,0mg, zinco 2,86mg, rame 0,12mg, selenio 5,80µg, vitamina C 0mg, vitamina B12 1,52µg, beta-carotene 0µg.
+- **Analogia**: `food_agnello_cotto` (gia' eseguito, stessa specie, cotto).
+- **Categoria dieta**: `meat_fish` (carne ovina).
+- **Attributi**: `baseline-cooking-state=cooked`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=174461 --food-id=food_agnello_nz_lombata_cotta_fritta \
+  --name-it="Agnello neozelandese, braciola di lombata, magra e grassa, cotta (fritta veloce)" \
+  --matrix-id=agnello_nz_lombata_cotta_fritta --matrix-description-it="Agnello neozelandese, lombata, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_agnello_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174461 --food-id=food_agnello_nz_lombata_cotta_fritta \
+  --name-it="Agnello neozelandese, braciola di lombata, magra e grassa, cotta (fritta veloce)" \
+  --matrix-id=agnello_nz_lombata_cotta_fritta --matrix-description-it="Agnello neozelandese, lombata, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_agnello_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pollo, carne scura, fuso (drumstick) con pelle, con soluzione aggiunta, cotto brasato — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_fuso_scuro_soluzione_cotto_brasato` (nuovo, verificato zero occorrenze). FDC ID 174504 (SR Legacy, "Chicken, dark meat, drumstick, meat and skin, with added solution, cooked, braised" — pagina `getfoodfacts.com/food/chicken-dark-meat-drumstick-meat-and-skin-with-added-solution-cooked-braised-174504` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 183kcal, proteine 21,6g, grassi 10,7g, carboidrati 0,13g, fibra 0g, calcio 14,0mg, ferro 0,76mg, magnesio 20,0mg, zinco 2,11mg, rame 0,046mg, selenio 27,9µg, vitamina C 0mg, folato totale 4,00µg, acido folico 0µg, vitamina B12 0,30µg, vitamina K 3,30µg, beta-carotene 0µg.
+- **Analogia**: `food_pollo_fuso_pelle_cotto_brasato` (gia' eseguito, stesso taglio senza soluzione aggiunta).
+- **Categoria dieta**: `meat_fish` (pollame; "soluzione aggiunta" e' acqua/sale iniettati per umidita', prodotto comune al dettaglio USA, non altera la categoria dieta).
+- **Attributi**: `baseline-cooking-state=cooked`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=174504 --food-id=food_pollo_fuso_scuro_soluzione_cotto_brasato \
+  --name-it="Pollo, fuso con pelle, con soluzione aggiunta, cotto brasato" \
+  --matrix-id=pollo_fuso_scuro_soluzione_cotto_brasato --matrix-description-it="Pollo, fuso con soluzione aggiunta, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_pelle_cotto_brasato \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174504 --food-id=food_pollo_fuso_scuro_soluzione_cotto_brasato \
+  --name-it="Pollo, fuso con pelle, con soluzione aggiunta, cotto brasato" \
+  --matrix-id=pollo_fuso_scuro_soluzione_cotto_brasato --matrix-description-it="Pollo, fuso con soluzione aggiunta, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_pelle_cotto_brasato \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Giuggiola (jujube) cinese, essiccata — preparato 2026-12-05 dal task (268° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_giuggiola_essiccata_raw` (nuovo, verificato zero occorrenze). FDC ID 168152 (SR Legacy, "Jujube, Chinese, fresh, dried" — FDC ID confermato via link diretto su foodstruct.com). **15/17 nutrienti** (manca acido folico e beta-carotene).
+- **Nutrienti** (per 100g): energia 281kcal, proteine 4,7g, grassi 0,5g, carboidrati 72,5g, fibra 6g, calcio 63mg, ferro 5,1mg, zinco 0,39mg, rame 0,23mg, vitamina C 218mg, folato totale 0µg, vitamina B12 0µg, vitamina K 0µg.
+- **Analogia**: `food_datteri_deglet_noor_raw` (gia' eseguito, altro frutto essiccato con nocciolo).
+- **Categoria dieta**: `plant_non_fruit` (frutta secca/essiccata, esclusa dalla definizione restrittiva di `fresh_fruit`).
+- **Attributi**: `baseline-cooking-state=raw`.
+- **Nota**: il valore di magnesio non e' riportato in modo affidabile dalla fonte consultata (incoerenza tra tabella e grafico della pagina) — lasciato `null`, non stimato.
+
+```
+npm run add-food -- --fdc-id=168152 --food-id=food_giuggiola_essiccata_raw \
+  --name-it="Giuggiola (jujube) cinese, essiccata" \
+  --matrix-id=giuggiola_essiccata --matrix-description-it="Giuggiola cinese, essiccata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_datteri_deglet_noor_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168152 --food-id=food_giuggiola_essiccata_raw \
+  --name-it="Giuggiola (jujube) cinese, essiccata" \
+  --matrix-id=giuggiola_essiccata --matrix-description-it="Giuggiola cinese, essiccata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_datteri_deglet_noor_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Maiale, composito tagli al dettaglio (lonza e spalla), magro, cotto — preparato 2026-12-05 dal task (267° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_maiale_composito_lonza_spalla_cotto` (nuovo, verificato zero occorrenze). FDC ID 167908 (SR Legacy, "Pork, fresh, composite of trimmed retail cuts (loin and shoulder blade), separable lean only, cooked" — pagina `getfoodfacts.com/food/pork-fresh-composite-of-trimmed-retail-cuts-loin-and-shoulder-blade-separable-le-167908` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene, non riportati sulla scheda).
