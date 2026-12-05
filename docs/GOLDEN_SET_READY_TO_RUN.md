@@ -16,6 +16,98 @@
 
 ## Pronti
 
+### Arachidi, varietà valencia, tostate in olio, salate — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_arachidi_valencia_tostate_olio_salate` (nuovo, verificato zero occorrenze). FDC ID 172433 (SR Legacy, "Peanuts, valencia, oil-roasted, with salt" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene). Rappresentante del gruppo varietà/sale (spagnola/valencia/virginia, con/senza sale, FDC 173807/173808/174264/173809): unica variante con pagina getfoodfacts.com dedicata trovata in questo lotto, le altre quattro restano in coda come ⚠ non ricercate singolarmente.
+- **Nutrienti** (per 100g): energia 589kcal, proteine 27,0g, grassi 51,2g, carboidrati 16,3g, fibra 8,90g, calcio 54,0mg, ferro 1,65mg, magnesio 160mg, zinco 3,08mg, rame 0,84mg, selenio 7,50µg, vitamina C 0mg (esplicito), folato totale 126µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito).
+- **Analogia**: `food_arachidi_raw` (stessa specie, già eseguita sul DB reale).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=roasted`, `botanical-family=Fabaceae`.
+
+```
+npm run add-food -- --fdc-id=172433 --food-id=food_arachidi_valencia_tostate_olio_salate \
+  --name-it="Arachidi, varieta valencia, tostate in olio, salate" \
+  --matrix-id=arachidi_valencia_tostate_olio_salate --matrix-description-it="Arachidi valencia, tostate in olio, salate" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_arachidi_raw \
+  --diet-category=plant_non_fruit --botanical-family=Fabaceae
+```
+```
+npm run add-food -- --fdc-id=172433 --food-id=food_arachidi_valencia_tostate_olio_salate \
+  --name-it="Arachidi, varieta valencia, tostate in olio, salate" \
+  --matrix-id=arachidi_valencia_tostate_olio_salate --matrix-description-it="Arachidi valencia, tostate in olio, salate" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_arachidi_raw \
+  --diet-category=plant_non_fruit --botanical-family=Fabaceae --apply
+```
+
+### Pollo, ala, rosticceria (condimento originale), solo carne (senza pelle), cotta — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_ala_di_pollo_rosticceria_senza_pelle_cotta` (nuovo, verificato zero occorrenze; distinto da `food_ala_di_pollo_rosticceria_pelle_cotta`, carne+pelle, già pronto dal 263° lotto). FDC ID 171121 (SR Legacy, "Chicken, broilers or fryers, rotisserie, original seasoning, wing, meat only, cooked" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti** (vitamina K riportata come menachinone-4, stessa convenzione già usata per la voce carne+pelle).
+- **Nutrienti** (per 100g): energia 197kcal, proteine 27,7g, grassi 9,53g, carboidrati 0g (esplicito), fibra 0g (esplicito), calcio 32,0mg, ferro 0,97mg, magnesio 24,0mg, zinco 2,05mg, rame 0,066mg, selenio 51,1µg, vitamina C 0mg (esplicito), folato totale 7,00µg, acido folico 0µg (esplicito), vitamina B12 0,38µg, vitamina K 27,5µg (come menachinone-4; fillochinone e diidrofillochinone a zero), beta-carotene 0µg (esplicito).
+- **Analogia**: `food_coscia_di_pollo_cotta` (stessa convenzione già usata per la voce carne+pelle dello stesso alimento rosticceria).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=roasted` (preparazione rosticceria), flag `is-heme-iron` attivo (muscolo animale).
+
+```
+npm run add-food -- --fdc-id=171121 --food-id=food_ala_di_pollo_rosticceria_senza_pelle_cotta \
+  --name-it="Pollo, ala, rosticceria (condimento originale), solo carne (senza pelle), cotta" \
+  --matrix-id=ala_di_pollo_rosticceria_senza_pelle_cotta --matrix-description-it="Ala di pollo, rosticceria, solo carne" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=171121 --food-id=food_ala_di_pollo_rosticceria_senza_pelle_cotta \
+  --name-it="Pollo, ala, rosticceria (condimento originale), solo carne (senza pelle), cotta" \
+  --matrix-id=ala_di_pollo_rosticceria_senza_pelle_cotta --matrix-description-it="Ala di pollo, rosticceria, solo carne" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Pollo, pelle, arrosto — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_pelle_arrosto` (nuovo, verificato zero occorrenze; distinto da `food_pollo_pelle_fritto_pastellato`/`food_pollo_pelle_stufato` già esistenti, metodo di cottura diverso). FDC ID 171055 (SR Legacy, "Chicken, broilers or fryers, skin only, cooked, roasted" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 454kcal, proteine 20,4g, grassi 40,7g, carboidrati 0g (esplicito), fibra 0g (esplicito), calcio 14,0mg, ferro 1,51mg, magnesio 15,0mg, zinco 1,23mg, rame 0,064mg, selenio 20,0µg, vitamina C 0mg (esplicito), folato totale 2,00µg, acido folico 0µg (esplicito), vitamina B12 0,20µg, vitamina K 2,40µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_coscia_di_pollo_cotta` (stessa specie, già eseguita sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=roasted`; nessun flag `is-heme-iron` (pelle separabile, non muscolo).
+
+```
+npm run add-food -- --fdc-id=171055 --food-id=food_pollo_pelle_arrosto \
+  --name-it="Pollo, pelle, arrosto" \
+  --matrix-id=pollo_pelle_arrosto --matrix-description-it="Pelle di pollo, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171055 --food-id=food_pollo_pelle_arrosto \
+  --name-it="Pollo, pelle, arrosto" \
+  --matrix-id=pollo_pelle_arrosto --matrix-description-it="Pelle di pollo, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo, pelle, cruda — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_pelle_cruda` (nuovo, verificato zero occorrenze; controparte cruda della voce precedente). FDC ID 171452 (SR Legacy, "Chicken, broilers or fryers, skin only, raw" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 349kcal, proteine 13,3g, grassi 32,4g, carboidrati 0g (esplicito), fibra 0g (esplicito), calcio 11,0mg, ferro 1,08mg, magnesio 13,0mg, zinco 0,93mg, rame 0,041mg, selenio 12,3µg, vitamina C 0mg (esplicito), folato totale 3,00µg, acido folico 0µg (esplicito), vitamina B12 0,23µg, vitamina K 2,90µg, beta-carotene 6,00µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (stessa specie, già eseguita sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=raw`; nessun flag `is-heme-iron` (pelle separabile, non muscolo).
+
+```
+npm run add-food -- --fdc-id=171452 --food-id=food_pollo_pelle_cruda \
+  --name-it="Pollo, pelle, cruda" \
+  --matrix-id=pollo_pelle_cruda --matrix-description-it="Pelle di pollo, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171452 --food-id=food_pollo_pelle_cruda \
+  --name-it="Pollo, pelle, cruda" \
+  --matrix-id=pollo_pelle_cruda --matrix-description-it="Pelle di pollo, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish --apply
+```
+
 ### Mais con peperoni rossi e verdi, in scatola — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_mais_con_peperoni_in_scatola` (nuovo, verificato zero occorrenze). FDC ID 169218 (SR Legacy, "Corn with red and green peppers, canned, solids and liquids" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **~15/17 nutrienti** (vitamina K e beta-carotene non riportati in pagina; fibra ambigua tra "non dichiarata" e un riquadro riepilogativo a 0g, non assunta).
