@@ -16,6 +16,116 @@
 
 ## Pronti
 
+### Pollo (broiler/fryer), carne chiara con pelle, infarinata e fritta — preparato 2026-12-05 dal task (256° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_carne_chiara_pelle_farina_fritta` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_pollo_carne_chiara_pelle_pastellata_fritta` FDC 171459 già pronto nel lotto precedente — qui impanatura a farina, non pastella). FDC ID 171460 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-light-meat-meat-and-skin-cooked-fried-flour-171460`, FDC esplicito, release USDA 2026-04-30). **~17/17 nutrienti** (tutti i 17 presenti, inclusi beta-carotene e altri carotenoidi a 0).
+- **Nutrienti** (per 100g): energia 246 kcal; proteine 30,4 g; grassi 12,1 g; carboidrati 1,82 g; fibra 0,10 g; calcio 16,0 mg; ferro 1,21 mg; magnesio 27,0 mg; zinco 1,26 mg; rame 0,058 mg; selenio 29,1 µg; vitamina C 0 mg; folato totale 7,00 µg (di cui acido folico 3,00 µg); vitamina B12 0,33 µg; vitamina K 2,40 µg; beta-carotene 0 µg; altri carotenoidi 0 µg (alfa-carotene, beta-criptoxantina, licopene, luteina+zeaxantina).
+- **Analogia**: `food_coscia_di_pollo_cotta` (già eseguita sul DB reale, stessa specie/categoria pollo cotto, stessa analogia usata dal lotto precedente per preparazioni fritte simili).
+- **Categoria dieta**: `meat_fish` (pollame).
+- **Matrice**: nuova `pollo_carne_chiara_pelle_farina_fritta`.
+- **Attributi**: `is_heme_iron` attivo, `baseline_cooking_state=fried`, resto omesso.
+
+```
+npm run add-food -- --fdc-id=171460 --food-id=food_pollo_carne_chiara_pelle_farina_fritta \
+  --name-it="Pollo, carne chiara con pelle, infarinata e fritta" \
+  --matrix-id=pollo_carne_chiara_pelle_farina_fritta --matrix-description-it="Pollo, carne chiara con pelle, infarinata e fritta" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171460 --food-id=food_pollo_carne_chiara_pelle_farina_fritta \
+  --name-it="Pollo, carne chiara con pelle, infarinata e fritta" \
+  --matrix-id=pollo_carne_chiara_pelle_farina_fritta --matrix-description-it="Pollo, carne chiara con pelle, infarinata e fritta" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pollo (broiler/fryer), carne chiara con pelle, stufata — preparato 2026-12-05 dal task (256° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_carne_chiara_pelle_stufata` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171462 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-light-meat-meat-and-skin-cooked-stewed-171462`, FDC esplicito). **13/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 201 kcal; proteine 26,1 g; grassi 9,97 g; carboidrati 0 g; fibra 0 g; calcio 13,0 mg; ferro 0,98 mg; magnesio 20,0 mg; zinco 1,14 mg; rame 0,044 mg; selenio 21,2 µg; vitamina C 0 mg; folato totale 3,00 µg (acido folico 0 µg); vitamina B12 0,20 µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (già eseguita sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_carne_chiara_pelle_stufata`.
+- **Attributi**: `is_heme_iron` attivo, `baseline_cooking_state=stewed`, resto omesso.
+
+```
+npm run add-food -- --fdc-id=171462 --food-id=food_pollo_carne_chiara_pelle_stufata \
+  --name-it="Pollo, carne chiara con pelle, stufata (bollita)" \
+  --matrix-id=pollo_carne_chiara_pelle_stufata --matrix-description-it="Pollo, carne chiara con pelle, stufata" --baseline-cooking-state=stewed \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171462 --food-id=food_pollo_carne_chiara_pelle_stufata \
+  --name-it="Pollo, carne chiara con pelle, stufata (bollita)" \
+  --matrix-id=pollo_carne_chiara_pelle_stufata --matrix-description-it="Pollo, carne chiara con pelle, stufata" --baseline-cooking-state=stewed \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pollo (broiler/fryer) intero con pelle, frattaglie e collo, crudo — preparato 2026-12-05 dal task (256° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_intero_frattaglie_collo_raw` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_pollo_tipo_roasting_intero_con_frattaglie_raw` FDC 172394 — lì è pollo "tipo roasting", qui è "broiler/fryer", classi di pollo diverse per lo stesso composito meat+skin+giblets+neck). FDC ID 171047 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-meat-and-skin-and-giblets-and-neck-raw-171047`, FDC esplicito). **13/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 213 kcal; proteine 18,3 g; grassi 14,8 g; carboidrati 0,13 g; fibra 0 g; calcio 11,0 mg; ferro 1,31 mg; magnesio 20,0 mg; zinco 1,48 mg; rame 0,064 mg; selenio 11,8 µg; vitamina C 2,60 mg; folato totale 30,0 µg (acido folico 0 µg); vitamina B12 1,11 µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (già eseguita sul DB reale; composito meat+skin+giblets+neck non ha un analogo diretto più stretto già nel DB).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_intero_frattaglie_collo`.
+- **Attributi**: `is_heme_iron` attivo, `baseline_cooking_state=raw`, resto omesso.
+
+```
+npm run add-food -- --fdc-id=171047 --food-id=food_pollo_intero_frattaglie_collo_raw \
+  --name-it="Pollo intero con pelle, frattaglie e collo, crudo" \
+  --matrix-id=pollo_intero_frattaglie_collo --matrix-description-it="Pollo intero con pelle, frattaglie e collo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171047 --food-id=food_pollo_intero_frattaglie_collo_raw \
+  --name-it="Pollo intero con pelle, frattaglie e collo, crudo" \
+  --matrix-id=pollo_intero_frattaglie_collo --matrix-description-it="Pollo intero con pelle, frattaglie e collo" --baseline-cooking-state=raw \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pollo (broiler/fryer) intero con pelle, frattaglie e collo, infarinato e fritto — preparato 2026-12-05 dal task (256° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_intero_frattaglie_collo_farina_fritto` (nuovo, verificato con `grep`, zero occorrenze; controparte cotta della voce cruda sopra, stesso lotto). FDC ID 171049 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-meat-and-skin-and-giblets-and-neck-cooked-fried-flour-171049`, FDC esplicito). **~14/17 nutrienti** (fibra riportata in modo discorde fra blocco riassuntivo e tabella estesa della fonte — omessa per cautela anti-invenzione; mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 272 kcal; proteine 28,6 g; grassi 15,3 g; carboidrati 3,27 g; calcio 17,0 mg; ferro 1,99 mg; magnesio 25,0 mg; zinco 2,36 mg; rame 0,10 mg; selenio 16,6 µg; vitamina C 0,50 mg; folato totale 31,0 µg (acido folico 2,00 µg); vitamina B12 1,11 µg. Fibra: `null` (fonte discorde, non riportata per non inventare un valore).
+- **Analogia**: `food_coscia_di_pollo_cotta` (già eseguita sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_intero_frattaglie_collo_farina_fritto`.
+- **Attributi**: `is_heme_iron` attivo, `baseline_cooking_state=fried`, resto omesso.
+
+```
+npm run add-food -- --fdc-id=171049 --food-id=food_pollo_intero_frattaglie_collo_farina_fritto \
+  --name-it="Pollo intero con pelle, frattaglie e collo, infarinato e fritto" \
+  --matrix-id=pollo_intero_frattaglie_collo_farina_fritto --matrix-description-it="Pollo intero con pelle, frattaglie e collo, infarinato e fritto" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171049 --food-id=food_pollo_intero_frattaglie_collo_farina_fritto \
+  --name-it="Pollo intero con pelle, frattaglie e collo, infarinato e fritto" \
+  --matrix-id=pollo_intero_frattaglie_collo_farina_fritto --matrix-description-it="Pollo intero con pelle, frattaglie e collo, infarinato e fritto" --baseline-cooking-state=fried \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pollo (broiler/fryer) intero con pelle, frattaglie e collo, stufato — preparato 2026-12-05 dal task (256° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_intero_frattaglie_collo_stufato` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171446 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-meat-and-skin-and-giblets-and-neck-stewed-171446`, FDC esplicito). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 216 kcal; proteine 24,5 g; grassi 12,4 g; carboidrati 0,060 g; fibra 0 g; calcio 14,0 mg; ferro 1,53 mg; magnesio 19,0 mg; zinco 1,98 mg; rame 0,071 mg; selenio 15,9 µg; vitamina C 0,50 mg; folato totale 27,0 µg (acido folico 0 µg); vitamina B12 0,79 µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (già eseguita sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_intero_frattaglie_collo_stufato`.
+- **Attributi**: `is_heme_iron` attivo, `baseline_cooking_state=stewed`, resto omesso.
+
+```
+npm run add-food -- --fdc-id=171446 --food-id=food_pollo_intero_frattaglie_collo_stufato \
+  --name-it="Pollo intero con pelle, frattaglie e collo, stufato" \
+  --matrix-id=pollo_intero_frattaglie_collo_stufato --matrix-description-it="Pollo intero con pelle, frattaglie e collo, stufato" --baseline-cooking-state=stewed \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171446 --food-id=food_pollo_intero_frattaglie_collo_stufato \
+  --name-it="Pollo intero con pelle, frattaglie e collo, stufato" \
+  --matrix-id=pollo_intero_frattaglie_collo_stufato --matrix-description-it="Pollo intero con pelle, frattaglie e collo, stufato" --baseline-cooking-state=stewed \
+  --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Spaghetti, protein-fortified, cooked, enriched (n x 6.25) — preparato 2026-12-05 dal task (255° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_spaghetti_proteine_fortificate_cotta` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168934 (SR Legacy, `getfoodfacts.com/food/spaghetti-protein-fortified-cooked-enriched-n-x-625-168934`, FDC esplicito). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi).
