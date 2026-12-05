@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Pollo, carne scura, fuso (drumstick) solo carne, con soluzione aggiunta, cotto brasato — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_fuso_scuro_soluzione_solo_carne_cotto_brasato` (nuovo, verificato zero occorrenze). FDC ID 172857 (SR Legacy, "Chicken, dark meat, drumstick, meat only, with added solution, cooked, braised" — fonte `tools.myfooddata.com/print/172857/wt1`, FDC confermato da URL/titolo/link sorgente; valori per 95g convertiti a 100g, fattore 100/95). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 149kcal, proteine 22,9g, grassi 6,3g, carboidrati 0g, fibra 0g, calcio 14,0mg, ferro 0,78mg, magnesio 21,1mg, zinco 2,32mg, rame 0,05mg, selenio 29,8µg, vitamina C 0mg, folato totale 4,0µg, acido folico 0µg, vitamina B12 0,31µg, beta-carotene 0µg, vitamina K 3,7µg.
+- **Analogia**: `food_pollo_fuso_senza_pelle_cotto_brasato` (gia' eseguito, stesso taglio e cottura, senza soluzione aggiunta).
+- **Categoria dieta**: `meat_fish` (pollame; "soluzione aggiunta" e' acqua/sale iniettati per umidita', non altera la categoria dieta).
+- **Attributi**: `baseline-cooking-state=cooked`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=172857 --food-id=food_pollo_fuso_scuro_soluzione_solo_carne_cotto_brasato \
+  --name-it="Pollo, fuso solo carne, con soluzione aggiunta, cotto brasato" \
+  --matrix-id=pollo_fuso_scuro_soluzione_solo_carne_cotto_brasato --matrix-description-it="Pollo, fuso solo carne, con soluzione aggiunta, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_senza_pelle_cotto_brasato \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172857 --food-id=food_pollo_fuso_scuro_soluzione_solo_carne_cotto_brasato \
+  --name-it="Pollo, fuso solo carne, con soluzione aggiunta, cotto brasato" \
+  --matrix-id=pollo_fuso_scuro_soluzione_solo_carne_cotto_brasato --matrix-description-it="Pollo, fuso solo carne, con soluzione aggiunta, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_senza_pelle_cotto_brasato \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Condimento tipo maionese (imitazione), olio di soia, senza colesterolo — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_maionese_imitazione_soia_senza_colesterolo` (nuovo, verificato zero occorrenze). FDC ID 171408 (SR Legacy, "Salad dressing, mayonnaise, imitation, soybean without cholesterol" — pagina `getfoodfacts.com/food/salad-dressing-mayonnaise-imitation-soybean-without-cholesterol-171408` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
