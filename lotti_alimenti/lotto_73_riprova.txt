@@ -1,0 +1,30 @@
+# LOTTO 73 (ripresa dei 7 alimenti della serie 6 rifiutati per analogia inesistente) - APPLICA: SCRIVE DAVVERO sul database.
+# Copia TUTTO il file, incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_73_riprova.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 73 RIPROVA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_albume_uovo_secco" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172204 --food-id=food_albume_uovo_secco --name-it="Albume d'uovo, essiccato (in polvere)" --matrix-id=albume_uovo_secco --matrix-description-it="Albume d'uovo, essiccato" --baseline-cooking-state=raw --analogy-food-id=food_egg_raw --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_albume_uovo_secco"
+"### food_grano_rosso_invernale_crudo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168890 --food-id=food_grano_rosso_invernale_crudo --name-it="Grano tenero (frumento), chicco intero rosso invernale, crudo" --matrix-id=grano_rosso_invernale --matrix-description-it="Grano tenero, chicco intero rosso invernale" --baseline-cooking-state=raw --analogy-food-id=food_farina_di_frumento_integrale_raw --diet-category=plant_non_fruit --botanical-family=Poaceae --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_grano_rosso_invernale_crudo"
+"### food_grano_germogliato_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169725 --food-id=food_grano_germogliato_raw --name-it="Grano, germogliato, crudo" --matrix-id=grano_germogliato --matrix-description-it="Grano, germogliato" --baseline-cooking-state=raw --analogy-food-id=food_grano_rosso_invernale_crudo --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_grano_germogliato_raw"
+"### food_funghi_spugnola_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168423 --food-id=food_funghi_spugnola_raw --name-it="Funghi spugnola (morel), crudi" --matrix-id=funghi_spugnola --matrix-description-it="Funghi spugnola (morel)" --baseline-cooking-state=raw --analogy-food-id=food_funghi_pleurotus_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_funghi_spugnola_raw"
+"### food_funghi_maitake_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169403 --food-id=food_funghi_maitake_raw --name-it="Funghi maitake, crudi" --matrix-id=funghi_maitake --matrix-description-it="Funghi maitake" --baseline-cooking-state=raw --analogy-food-id=food_funghi_pleurotus_raw --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_funghi_maitake_raw"
+"### food_manzo_bolar_blade_nz_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173098 --food-id=food_manzo_bolar_blade_nz_raw --name-it="Manzo, Nuova Zelanda, importato, bolar blade (spalla), con osso escluso, magro e grasso, crudo" --matrix-id=manzo_bolar_blade_nz_raw --matrix-description-it="Manzo, Nuova Zelanda, bolar blade, magro e grasso, crudo" --baseline-cooking-state=raw --analogy-food-id=food_manzo_controfiletto_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_bolar_blade_nz_raw"
+"### food_manzo_brisket_navel_end_nz_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174740 --food-id=food_manzo_brisket_navel_end_nz_raw --name-it="Manzo, Nuova Zelanda, importato, brisket navel end (punta di petto), con osso escluso, magro e grasso, crudo" --matrix-id=manzo_brisket_navel_end_nz_raw --matrix-description-it="Manzo, Nuova Zelanda, brisket navel end, magro e grasso, crudo" --baseline-cooking-state=raw --analogy-food-id=food_manzo_controfiletto_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_brisket_navel_end_nz_raw"
+Write-Host ""
+Write-Host "Finito il lotto 73. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

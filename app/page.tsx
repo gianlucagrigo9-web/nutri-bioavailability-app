@@ -35,6 +35,8 @@ import { MicrobiotaEngine } from '@/lib/engine/microbiotaEngine';
 import { ComputationalNutritionEngine } from '@/lib/engine/computationalNutritionEngine';
 import { CookingTransformationEngine, RetentionFactorRecord } from '@/lib/engine/cookingTransformationEngine';
 import { FoodItem, SourcedValue, OxalateCategory, Meal, NutrientFieldName, scaleFoodItemToGrams } from '@/lib/engine/types';
+import { InfoTip } from '@/components/InfoTip';
+import type { GlossaryKey } from '@/lib/glossary';
 import { NUTRIENT_LABELS_IT, NutrientGap, computeMissingNutrients, describeNutrientGap, summarizeMissingInMeal } from '@/lib/engine/missingNutrients';
 import { fetchOffProduct, buildApproximatedFood, ApproximatedFood } from '@/lib/openFoodFacts';
 import BarcodeScanner from '@/components/BarcodeScanner';
@@ -271,9 +273,11 @@ function MetricRow({
   result,
   sourcesMap,
   gap,
+  term,
 }: {
   label: string;
   unit: string;
+  term?: GlossaryKey;
   result: SourcedValue;
   sourcesMap: Record<string, SourceRow>;
   // Lacune di dato nel pasto per questo nutriente (vedi
@@ -284,7 +288,9 @@ function MetricRow({
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="border-b border-stone-100 last:border-b-0 py-2">
+    <div className="border-b border-stone-100 last:border-b-0 py-2 flex items-start gap-2">
+      {term && <InfoTip term={term} className="mt-1" />}
+      <div className="flex-1 min-w-0">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
@@ -380,6 +386,7 @@ function MetricRow({
           </div>
         </div>
       )}
+      </div>
     </div>
   );
 }
@@ -390,10 +397,12 @@ function ResultTile({
   label,
   sub,
   status,
+  info,
   valueClass = 'text-stone-900',
   children,
 }: {
   label: string;
+  info?: GlossaryKey;
   sub?: string;
   status?: string;
   valueClass?: string;
@@ -401,7 +410,10 @@ function ResultTile({
 }) {
   return (
     <div className="bg-stone-50 border border-stone-100 rounded-xl p-3 min-w-0">
-      <span className="text-xs font-medium text-stone-600 block leading-tight">{label}</span>
+      <span className="text-xs font-medium text-stone-600 flex items-center gap-1 leading-tight">
+        {label}
+        {info && <InfoTip term={info} />}
+      </span>
       {sub && <span className="text-[10px] text-stone-400 block leading-tight">{sub}</span>}
       <strong className={`text-xl font-semibold tabular-nums block mt-1.5 leading-tight ${valueClass}`}>{children}</strong>
       {status !== undefined && (
@@ -856,7 +868,7 @@ export default function Home() {
             {/* Selettore tipo di dieta (docs/PRD.md §4.9) -- filtra solo cosa
                 si può aggiungere da qui in avanti, vedi commento su
                 dietType sopra. */}
-            <div className="flex flex-wrap gap-1.5 mb-3">
+            <div className="flex flex-wrap items-center gap-1.5 mb-3">
               {([
                 ['omnivore', 'Onnivora'],
                 ['vegetarian', 'Vegetariana'],
@@ -879,6 +891,7 @@ export default function Home() {
                   {label}
                 </button>
               ))}
+              <InfoTip term="dietType" />
             </div>
             {dietType !== 'omnivore' && visibleFoodIds.size === 0 && (
               <div className="bg-stone-50 text-stone-500 text-xs rounded-xl p-3 mb-3">
@@ -1093,8 +1106,9 @@ export default function Home() {
 
                           <div className="flex items-end gap-3 w-full sm:w-auto shrink-0">
                             <div className="flex flex-col flex-grow sm:flex-grow-0">
-                              <label className="text-[10px] font-semibold uppercase tracking-wide text-stone-500 mb-1">
+                              <label className="text-[10px] font-semibold uppercase tracking-wide text-stone-500 mb-1 flex items-center gap-1">
                                 Quantità (g)
+                                <InfoTip term="quantity" />
                               </label>
                               <input
                                 type="number"
@@ -1143,8 +1157,9 @@ export default function Home() {
 
                         <div className="flex items-end gap-3 w-full sm:w-auto shrink-0">
                           <div className="flex flex-col flex-grow sm:flex-grow-0">
-                            <label className="text-[10px] font-semibold uppercase tracking-wide text-stone-500 mb-1">
+                            <label className="text-[10px] font-semibold uppercase tracking-wide text-stone-500 mb-1 flex items-center gap-1">
                               Quantità (g)
+                              <InfoTip term="quantity" />
                             </label>
                             <input
                               type="number"
@@ -1166,8 +1181,9 @@ export default function Home() {
                           </div>
 
                           <div className="flex flex-col flex-grow sm:flex-grow-0">
-                            <label className="text-[10px] font-semibold uppercase tracking-wide text-stone-500 mb-1">
+                            <label className="text-[10px] font-semibold uppercase tracking-wide text-stone-500 mb-1 flex items-center gap-1">
                               Cottura
+                              <InfoTip term="cooking" />
                             </label>
                             {hasRawBaseline ? (
                               <>
@@ -1312,7 +1328,7 @@ export default function Home() {
                       <>
                         <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
                           <span className="text-sm font-semibold text-stone-800">
-                            MAR: {(dietGenResult.mar * 100).toFixed(0)}%{' '}
+                            MAR <InfoTip term="mar" />: {(dietGenResult.mar * 100).toFixed(0)}%{' '}
                             <span className="font-normal text-stone-400 text-xs">(media dei NAR sui nutrienti target inclusi)</span>
                           </span>
                           <button
@@ -1360,8 +1376,10 @@ export default function Home() {
               </div>
 
               <div>
-                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2">
+                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2 flex items-center gap-1.5">
                   Assorbimento reale
+                  <InfoTip term="realAbsorption" />
+                  <InfoTip term="verifiedDraft" />
                 </h3>
                 {hasScannedItems && (
                   <p className="text-[11px] text-amber-700 bg-amber-50 rounded-lg p-2 mb-2 leading-snug">
@@ -1371,7 +1389,7 @@ export default function Home() {
                   </p>
                 )}
                 <div className="grid grid-cols-3 gap-2">
-                  <ResultTile label="Ferro" sub="Eq.2 H&H" status={ironScore.verificationStatus}>
+                  <ResultTile label="Ferro" info="iron" sub="Eq.2 H&H" status={ironScore.verificationStatus}>
                     {ironGap.unavailable ? (
                       <span title={ND_TITLE}>{ND}</span>
                     ) : (
@@ -1381,7 +1399,7 @@ export default function Home() {
                       </>
                     )}
                   </ResultTile>
-                  <ResultTile label="Zinco" sub="Miller '07" status={zincScore.verificationStatus}>
+                  <ResultTile label="Zinco" info="zinc" sub="Miller '07" status={zincScore.verificationStatus}>
                     {zincGap.unavailable ? (
                       <span title={ND_TITLE}>{ND}</span>
                     ) : (
@@ -1391,7 +1409,7 @@ export default function Home() {
                       </>
                     )}
                   </ResultTile>
-                  <ResultTile label="Calcio" sub="Weaver '24" status={calciumScore.verificationStatus}>
+                  <ResultTile label="Calcio" info="calcium" sub="Weaver '24" status={calciumScore.verificationStatus}>
                     {calciumGap.unavailable ? (
                       <span title={ND_TITLE}>{ND}</span>
                     ) : (
@@ -1411,11 +1429,12 @@ export default function Home() {
               </div>
 
               <div>
-                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2">
+                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2 flex items-center gap-1.5">
                   Asse microbiota
+                  <InfoTip term="microbiotaAxis" />
                 </h3>
                 <div className="grid grid-cols-2 gap-2">
-                  <ResultTile label="MACs" valueClass="text-emerald-700">
+                  <ResultTile label="MACs" info="macs" valueClass="text-emerald-700">
                     {macsGap.unavailable ? (
                       <span title={ND_TITLE}>{ND}</span>
                     ) : (
@@ -1425,7 +1444,7 @@ export default function Home() {
                       </>
                     )}
                   </ResultTile>
-                  <ResultTile label="Polifenoli" valueClass="text-violet-700">
+                  <ResultTile label="Polifenoli" info="polyphenols" valueClass="text-violet-700">
                     {polyphenolsGap.unavailable ? (
                       <span title={ND_TITLE}>{ND}</span>
                     ) : (
@@ -1439,16 +1458,17 @@ export default function Home() {
               </div>
 
               <div>
-                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2">
+                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2 flex items-center gap-1.5">
                   Ambiente chimico
+                  <InfoTip term="chemEnv" />
                 </h3>
                 <div className="rounded-xl border border-stone-100 bg-stone-50 px-3 py-2 space-y-1.5">
                   <div className="flex justify-between text-sm">
-                    <span className="text-stone-500">Vit. C (promotore)</span>
+                    <span className="text-stone-500 flex items-center gap-1.5">Vit. C (promotore) <InfoTip term="vitaminC" /></span>
                     <strong className="font-semibold text-stone-800 tabular-nums" title={vitCGap.unavailable ? ND_TITLE : undefined}>{vitCGap.unavailable ? ND : `${totalVitC} mg`}</strong>
                   </div>
                   <div className="flex justify-between text-sm">
-                    <span className="text-stone-500">Fitati (inibitore)</span>
+                    <span className="text-stone-500 flex items-center gap-1.5">Fitati (inibitore) <InfoTip term="phytates" /></span>
                     <strong className="font-semibold text-stone-800 tabular-nums" title={phytatesGap.unavailable ? ND_TITLE : undefined}>{phytatesGap.unavailable ? ND : `${totalPhytates} mg`}</strong>
                   </div>
                 </div>
@@ -1460,19 +1480,23 @@ export default function Home() {
                   MetricRow nel dettaglio completo sotto per fonte/evidenza per
                   ciascun valore. */}
               <div>
-                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2">
+                <h3 className="text-[11px] font-semibold uppercase tracking-wide text-stone-400 mb-2 flex items-center gap-1.5">
                   Macronutrienti · composizione grezza
+                  <InfoTip term="nd" />
                 </h3>
                 <div className="grid grid-cols-5 gap-1.5">
                   {([
-                    ['Energia', 'kcal', energyGap, energyScore],
-                    ['Proteine', 'g', proteinGap, proteinScore],
-                    ['Carbo', 'g', carbsGap, carbsScore],
-                    ['Grassi', 'g', fatGap, fatScore],
-                    ['Fibra', 'g', fiberGap, fiberScore],
-                  ] as [string, string, NutrientGap, SourcedValue][]).map(([label, unit, gap, score]) => (
+                    ['Energia', 'kcal', energyGap, energyScore, 'energy'],
+                    ['Proteine', 'g', proteinGap, proteinScore, 'protein'],
+                    ['Carbo', 'g', carbsGap, carbsScore, 'carbs'],
+                    ['Grassi', 'g', fatGap, fatScore, 'fat'],
+                    ['Fibra', 'g', fiberGap, fiberScore, 'fiber'],
+                  ] as [string, string, NutrientGap, SourcedValue, GlossaryKey][]).map(([label, unit, gap, score, term]) => (
                     <div key={label} className="bg-stone-50 border border-stone-100 rounded-lg py-2 px-1 text-center">
-                      <span className="text-[10px] text-stone-500 block">{label}</span>
+                      <span className="text-[10px] text-stone-500 flex items-center justify-center gap-0.5">
+                        {label}
+                        <InfoTip term={term} />
+                      </span>
                       <strong className="text-sm font-semibold text-stone-800 tabular-nums" title={gap.unavailable ? ND_TITLE : undefined}>
                         {gap.unavailable ? ND : score.value}
                       </strong>
@@ -1497,19 +1521,19 @@ export default function Home() {
                 </button>
                 {showFullBreakdown && (
                   <div className="mt-3">
-                    <MetricRow label="Vitamina B12 assorbita" unit="µg" result={b12Score} sourcesMap={sourcesMap} gap={b12Gap} />
-                    <MetricRow label="Folati (DFE)" unit="µg" result={folateScore} sourcesMap={sourcesMap} gap={folateGap} />
-                    <MetricRow label="Vitamina A (RE)" unit="µg" result={vitaminAScore} sourcesMap={sourcesMap} gap={vitaminAGap} />
-                    <MetricRow label="Magnesio" unit="mg" result={magnesiumScore} sourcesMap={sourcesMap} gap={magnesiumGap} />
-                    <MetricRow label="Rame" unit="mg" result={copperScore} sourcesMap={sourcesMap} gap={copperGap} />
-                    <MetricRow label="Selenio" unit="µg" result={seleniumScore} sourcesMap={sourcesMap} gap={seleniumGap} />
-                    <MetricRow label="Iodio" unit="µg" result={iodineScore} sourcesMap={sourcesMap} gap={iodineGap} />
-                    <MetricRow label="Vitamina K" unit="µg" result={vitaminKScore} sourcesMap={sourcesMap} gap={vitaminKGap} />
-                    <MetricRow label="Energia" unit="kcal" result={energyScore} sourcesMap={sourcesMap} gap={energyGap} />
-                    <MetricRow label="Proteine" unit="g" result={proteinScore} sourcesMap={sourcesMap} gap={proteinGap} />
-                    <MetricRow label="Carboidrati" unit="g" result={carbsScore} sourcesMap={sourcesMap} gap={carbsGap} />
-                    <MetricRow label="Grassi" unit="g" result={fatScore} sourcesMap={sourcesMap} gap={fatGap} />
-                    <MetricRow label="Fibra" unit="g" result={fiberScore} sourcesMap={sourcesMap} gap={fiberGap} />
+                    <MetricRow term="b12" label="Vitamina B12 assorbita" unit="µg" result={b12Score} sourcesMap={sourcesMap} gap={b12Gap} />
+                    <MetricRow term="folate" label="Folati (DFE)" unit="µg" result={folateScore} sourcesMap={sourcesMap} gap={folateGap} />
+                    <MetricRow term="vitaminA" label="Vitamina A (RE)" unit="µg" result={vitaminAScore} sourcesMap={sourcesMap} gap={vitaminAGap} />
+                    <MetricRow term="magnesium" label="Magnesio" unit="mg" result={magnesiumScore} sourcesMap={sourcesMap} gap={magnesiumGap} />
+                    <MetricRow term="copper" label="Rame" unit="mg" result={copperScore} sourcesMap={sourcesMap} gap={copperGap} />
+                    <MetricRow term="selenium" label="Selenio" unit="µg" result={seleniumScore} sourcesMap={sourcesMap} gap={seleniumGap} />
+                    <MetricRow term="iodine" label="Iodio" unit="µg" result={iodineScore} sourcesMap={sourcesMap} gap={iodineGap} />
+                    <MetricRow term="vitaminK" label="Vitamina K" unit="µg" result={vitaminKScore} sourcesMap={sourcesMap} gap={vitaminKGap} />
+                    <MetricRow term="energy" label="Energia" unit="kcal" result={energyScore} sourcesMap={sourcesMap} gap={energyGap} />
+                    <MetricRow term="protein" label="Proteine" unit="g" result={proteinScore} sourcesMap={sourcesMap} gap={proteinGap} />
+                    <MetricRow term="carbs" label="Carboidrati" unit="g" result={carbsScore} sourcesMap={sourcesMap} gap={carbsGap} />
+                    <MetricRow term="fat" label="Grassi" unit="g" result={fatScore} sourcesMap={sourcesMap} gap={fatGap} />
+                    <MetricRow term="fiber" label="Fibra" unit="g" result={fiberScore} sourcesMap={sourcesMap} gap={fiberGap} />
                   </div>
                 )}
               </div>
