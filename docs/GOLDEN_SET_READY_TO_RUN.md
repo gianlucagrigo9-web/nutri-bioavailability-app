@@ -16,6 +16,282 @@
 
 ## Pronti
 
+### Prosciutto tritato, non in scatola — preparato 2026-12-05 dal task (270° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_prosciutto_tritato_non_in_scatola` (nuovo, verificato zero occorrenze). FDC ID 171627 (SR Legacy, "Ham, chopped, not canned" — pagina `tools.myfooddata.com/print/171627/wt1` con FDC esplicito in pagina, nome esatto). **17/17 nutrienti** (valori per 28g derivati ×100/28, conversione aritmetica diretta non stimata).
+- **Nutrienti** (per 100g): energia 221kcal, proteine 16,4g, grassi 16,8g, carboidrati 0g, fibra 0g, calcio 7,1mg, ferro 0,82mg, magnesio 16,1mg, zinco 1,93mg, rame 0,07mg, selenio 17,5µg, vitamina C 0mg, folato totale 1,0µg, acido folico 0µg, vitamina B12 0,93µg, beta-carotene 0µg, vitamina K 0µg.
+- **Analogia**: `food_prosciutto_cotto` (già eseguito, stesso tipo di prodotto: prosciutto trasformato cotto).
+- **Categoria dieta**: `meat_fish` (prosciutto di maiale).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=171627 --food-id=food_prosciutto_tritato_non_in_scatola \
+  --name-it="Prosciutto tritato, non in scatola" \
+  --matrix-id=prosciutto_tritato --matrix-description-it="Prosciutto tritato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171627 --food-id=food_prosciutto_tritato_non_in_scatola \
+  --name-it="Prosciutto tritato, non in scatola" \
+  --matrix-id=prosciutto_tritato --matrix-description-it="Prosciutto tritato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pane al formaggio — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_pane_al_formaggio` (nuovo, verificato zero occorrenze). FDC ID 167944 (SR Legacy, "Bread, cheese" — pagina `tools.myfooddata.com/print/167944/100g/1` con FDC esplicito e vista diretta per 100g). **17/17 nutrienti completo** (colesterolo 10mg/100g riportato in pagina, coerente con presenza di formaggio).
+- **Nutrienti** (per 100g): energia 408kcal, proteine 10,4g, grassi 20,8g, carboidrati 44,8g, fibra 2,1g, calcio 90mg, ferro 2,5mg, magnesio 17mg, zinco 0,96mg, rame 0,09mg, selenio 19,8µg, vitamina C 0mg, folato totale 107µg, acido folico 75µg, vitamina B12 0,24µg, beta-carotene 9µg, vitamina K 32,4µg.
+- **Analogia**: `food_pane_azzimo` (unica voce "pane/cracker" già nel DB, stessa matrice di cereale).
+- **Categoria dieta**: `egg_dairy` (formaggio nell'impasto — colesterolo 10mg/100g non spiegabile da un pane semplice, coerente con la metodologia già usata per `food_sformato_di_spinaci`).
+- **Attributi**: `baseline-cooking-state=baked`, `botanical-family=Poaceae` (farina di grano).
+
+```
+npm run add-food -- --fdc-id=167944 --food-id=food_pane_al_formaggio \
+  --name-it="Pane al formaggio" \
+  --matrix-id=pane_formaggio --matrix-description-it="Pane al formaggio" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167944 --food-id=food_pane_al_formaggio \
+  --name-it="Pane al formaggio" \
+  --matrix-id=pane_formaggio --matrix-description-it="Pane al formaggio" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=egg_dairy --apply
+```
+
+### Pastrami di tacchino — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_pastrami_di_tacchino` (nuovo, verificato zero occorrenze). FDC ID 172927 (SR Legacy, "Pastrami, turkey" — pagina `tools.myfooddata.com/print/172927/100g` con FDC esplicito, vista diretta per 100g). **17/17 nutrienti completo** (colesterolo 68mg/100g anche riportato).
+- **Nutrienti** (per 100g): energia 139kcal, proteine 16,3g, grassi 6,2g, carboidrati 3,3g, fibra 0,1g, calcio 11mg, ferro 4,2mg, magnesio 14mg, zinco 2,2mg, rame 0,05mg, selenio 16,1µg, vitamina C 8,1mg, folato totale 5µg, acido folico 0µg, vitamina B12 0,24µg, beta-carotene 7µg, vitamina K 0µg.
+- **Analogia**: `food_prosciutto_di_tacchino` (già eseguito, stesso tipo: carne di tacchino trasformata).
+- **Categoria dieta**: `meat_fish` (tacchino).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172927 --food-id=food_pastrami_di_tacchino \
+  --name-it="Pastrami di tacchino" \
+  --matrix-id=pastrami_tacchino --matrix-description-it="Pastrami di tacchino" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_di_tacchino \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172927 --food-id=food_pastrami_di_tacchino \
+  --name-it="Pastrami di tacchino" \
+  --matrix-id=pastrami_tacchino --matrix-description-it="Pastrami di tacchino" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_di_tacchino \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Bratwurst di pollo, cotto — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_bratwurst_di_pollo_cotto` (nuovo, verificato zero occorrenze; distinto da `food_bratwurst_di_vitello_cotto` già in coda, qui carne di pollo non vitello). FDC ID 172957 (SR Legacy, "Bratwurst, chicken, cooked" — pagina `getfoodfacts.com/food/bratwurst-chicken-cooked-172957` dedicata, FDC citato esplicitamente). **15/17 nutrienti** (mancano selenio, vitamina K).
+- **Nutrienti** (per 100g): energia 176kcal, proteine 19,4g, grassi 10,3g, carboidrati 0g, fibra 0g, calcio 11,0mg, ferro 0,87mg, magnesio 23,0mg, zinco 1,43mg, rame 0,050mg, vitamina C 2,00mg, folato totale 6,00µg, acido folico 0µg, vitamina B12 0,34µg, beta-carotene 0µg.
+- **Analogia**: `food_pollo_carne_scura_cotta` (già eseguito, carne di pollo cotta più vicina disponibile).
+- **Categoria dieta**: `meat_fish` (pollo).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172957 --food-id=food_bratwurst_di_pollo_cotto \
+  --name-it="Bratwurst di pollo, cotto" \
+  --matrix-id=bratwurst_pollo --matrix-description-it="Bratwurst di pollo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_scura_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172957 --food-id=food_bratwurst_di_pollo_cotto \
+  --name-it="Bratwurst di pollo, cotto" \
+  --matrix-id=bratwurst_pollo --matrix-description-it="Bratwurst di pollo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_scura_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Insalata di prosciutto, spalmabile — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_insalata_di_prosciutto_spalmabile` (nuovo, verificato zero occorrenze). FDC ID 173866 (SR Legacy, "Ham salad spread" — pagina `getfoodfacts.com/food/ham-salad-spread-173866` dedicata, FDC citato esplicitamente, release USDA 2026-04-30). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 216kcal, proteine 8,68g, grassi 15,5g, carboidrati 10,6g, fibra 0g, calcio 8,00mg, ferro 0,59mg, magnesio 10,0mg, zinco 1,10mg, rame 0,070mg, selenio 17,8µg, vitamina C 0mg, folato totale 1,00µg, acido folico 0µg, vitamina B12 0,76µg, beta-carotene 0µg, vitamina K 0µg.
+- **Analogia**: `food_prosciutto_cotto` (ingrediente principale: prosciutto).
+- **Categoria dieta**: `meat_fish` (base di prosciutto, anche se con maionese).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173866 --food-id=food_insalata_di_prosciutto_spalmabile \
+  --name-it="Insalata di prosciutto, spalmabile" \
+  --matrix-id=insalata_prosciutto --matrix-description-it="Insalata di prosciutto spalmabile" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173866 --food-id=food_insalata_di_prosciutto_spalmabile \
+  --name-it="Insalata di prosciutto, spalmabile" \
+  --matrix-id=insalata_prosciutto --matrix-description-it="Insalata di prosciutto spalmabile" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Prosciutto al miele, affumicato, cotto — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_prosciutto_miele_affumicato_cotto` (nuovo, verificato zero occorrenze). FDC ID 174611 (SR Legacy, "Ham, honey, smoked, cooked" — pagina `getfoodfacts.com/food/ham-honey-smoked-cooked-174611` dedicata, FDC citato esplicitamente, release USDA 2026-04-30). **16/17 nutrienti** (manca vitamina K).
+- **Nutrienti** (per 100g): energia 122kcal, proteine 17,9g, grassi 2,37g, carboidrati 7,27g, fibra 0g, calcio 6,00mg, ferro 0,39mg, magnesio 8,00mg, zinco 0,91mg, rame 0,041mg, selenio 10,4µg, vitamina C 0,60mg, folato totale 2,00µg, acido folico 0µg, vitamina B12 0,38µg, beta-carotene 0µg.
+- **Analogia**: `food_prosciutto_cotto` (stesso tipo di prodotto).
+- **Categoria dieta**: `meat_fish` (maiale).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=174611 --food-id=food_prosciutto_miele_affumicato_cotto \
+  --name-it="Prosciutto al miele, affumicato, cotto" \
+  --matrix-id=prosciutto_miele_affumicato --matrix-description-it="Prosciutto al miele affumicato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174611 --food-id=food_prosciutto_miele_affumicato_cotto \
+  --name-it="Prosciutto al miele, affumicato, cotto" \
+  --matrix-id=prosciutto_miele_affumicato --matrix-description-it="Prosciutto al miele affumicato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Polpettone di lusso, maiale (luxury loaf) — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_polpettone_di_lusso_maiale` (nuovo, verificato zero occorrenze). FDC ID 172931 (SR Legacy, "Luxury loaf, pork" — pagina `tools.myfooddata.com/nutrition-facts/172931/wt1` con FDC esplicito, valori per 1 fetta/28g scalati ×100/28, calcolo diretto non stimato). **15/17 nutrienti** (mancano beta-carotene, vitamina K).
+- **Nutrienti** (per 100g): energia 139,3kcal, proteine 18,6g, grassi 4,6g, carboidrati 5,0g, fibra 0g, calcio 36,1mg, ferro 1,04mg, magnesio 20,0mg, zinco 3,04mg, rame 0,11mg, selenio 21,4µg, vitamina C 0mg, folato totale 2,0µg, acido folico 0µg, vitamina B12 1,36µg.
+- **Analogia**: `food_prosciutto_cotto` (polpettone/loaf di maiale, stesso tipo di prodotto trasformato).
+- **Categoria dieta**: `meat_fish` (maiale).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172931 --food-id=food_polpettone_di_lusso_maiale \
+  --name-it="Polpettone di lusso, maiale (luxury loaf)" \
+  --matrix-id=polpettone_lusso_maiale --matrix-description-it="Polpettone di lusso, maiale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172931 --food-id=food_polpettone_di_lusso_maiale \
+  --name-it="Polpettone di lusso, maiale (luxury loaf)" \
+  --matrix-id=polpettone_lusso_maiale --matrix-description-it="Polpettone di lusso, maiale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Polpette surgelate, stile italiano — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_polpette_surgelate_stile_italiano` (nuovo, verificato zero occorrenze; distinto da `food_polpette_di_granchio_cotte` e `food_polpette_vegetali_senza_carne` già in coda, qui carne generica stile italiano). FDC ID 171638 (SR Legacy, "Meatballs, frozen, Italian style" — pagina `tools.myfooddata.com/print/171638/100g/1` con FDC esplicito, vista diretta per 100g). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 286kcal, proteine 14,4g, grassi 22,2g, carboidrati 8,1g, fibra 2,3g, calcio 80mg, ferro 1,8mg, magnesio 31mg, zinco 1,7mg, rame 0,12mg, selenio 15,3µg, vitamina C 0mg, folato totale 36µg, acido folico 0µg, vitamina B12 1µg, beta-carotene 0µg, vitamina K 8,2µg.
+- **Analogia**: `food_beef_ground_cooked` (carne macinata cotta, stesso tipo di matrice per un polpettone di carne mista).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=171638 --food-id=food_polpette_surgelate_stile_italiano \
+  --name-it="Polpette surgelate, stile italiano" \
+  --matrix-id=polpette_stile_italiano --matrix-description-it="Polpette surgelate, stile italiano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171638 --food-id=food_polpette_surgelate_stile_italiano \
+  --name-it="Polpette surgelate, stile italiano" \
+  --matrix-id=polpette_stile_italiano --matrix-description-it="Polpette surgelate, stile italiano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Polpettone con sottaceti e pimiento, maiale — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_polpettone_sottaceti_pimiento_maiale` (nuovo, verificato zero occorrenze). FDC ID 174576 (SR Legacy, "Pickle and pimiento loaf, pork" — pagina `tools.myfooddata.com/print/174576/100g/1` con FDC esplicito, vista diretta per 100g). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 225kcal, proteine 11,2g, grassi 16g, carboidrati 8,5g, fibra 1,5g, calcio 109mg, ferro 1,3mg, magnesio 34mg, zinco 1,7mg, rame 0,11mg, selenio 7,9µg, vitamina C 7,8mg, folato totale 37µg, acido folico 0µg, vitamina B12 0,54µg, beta-carotene 147µg, vitamina K 5,1µg.
+- **Analogia**: `food_prosciutto_cotto` (polpettone di maiale trasformato, stesso tipo di prodotto).
+- **Categoria dieta**: `meat_fish` (maiale).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=174576 --food-id=food_polpettone_sottaceti_pimiento_maiale \
+  --name-it="Polpettone con sottaceti e pimiento, maiale" \
+  --matrix-id=polpettone_sottaceti_pimiento --matrix-description-it="Polpettone con sottaceti e pimiento, maiale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174576 --food-id=food_polpettone_sottaceti_pimiento_maiale \
+  --name-it="Polpettone con sottaceti e pimiento, maiale" \
+  --matrix-id=polpettone_sottaceti_pimiento --matrix-description-it="Polpettone con sottaceti e pimiento, maiale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Prosciutto macinato — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_prosciutto_macinato` (nuovo, verificato zero occorrenze). FDC ID 173865 (SR Legacy, "Ham, minced" — pagina `tools.myfooddata.com/print/173865/100g` con FDC esplicito, vista diretta per 100g). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 263kcal, proteine 16,3g, grassi 20,7g, carboidrati 1,8g, fibra 0g, calcio 10mg, ferro 0,79mg, magnesio 16mg, zinco 1,9mg, rame 0,08mg, selenio 20µg, vitamina C 0mg, folato totale 1µg, acido folico 0µg, vitamina B12 0,95µg, beta-carotene 0µg, vitamina K 0µg.
+- **Analogia**: `food_prosciutto_cotto` (stesso tipo di prodotto, forma macinata).
+- **Categoria dieta**: `meat_fish` (maiale).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173865 --food-id=food_prosciutto_macinato \
+  --name-it="Prosciutto macinato" \
+  --matrix-id=prosciutto_macinato --matrix-description-it="Prosciutto macinato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173865 --food-id=food_prosciutto_macinato \
+  --name-it="Prosciutto macinato" \
+  --matrix-id=prosciutto_macinato --matrix-description-it="Prosciutto macinato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pâté al tartufo — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_pate_al_tartufo` (nuovo, verificato zero occorrenze). FDC ID 172967 (SR Legacy, "Pate, truffle flavor" — pagina `tools.myfooddata.com/print/172967/100g` con FDC esplicito, vista diretta per 100g). **15/17 nutrienti** (mancano fibra, vitamina K).
+- **Nutrienti** (per 100g): energia 327kcal, proteine 11,2g, grassi 28,5g, carboidrati 6,3g, calcio 70mg, ferro 3,9mg, magnesio 13mg, zinco 2,9mg, rame 0,4mg, selenio 41,6µg, vitamina C 2mg, folato totale 60µg, acido folico 0µg, vitamina B12 3,2µg, beta-carotene 0µg.
+- **Analogia**: `food_fegato_di_oca_raw` (pâté tradizionalmente a base di fegato d'oca/anatra, nessun pâté già nel DB; B12 3,2µg/100g coerente con fegato).
+- **Categoria dieta**: `meat_fish` (fegato).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172967 --food-id=food_pate_al_tartufo \
+  --name-it="Pate al tartufo" \
+  --matrix-id=pate_tartufo --matrix-description-it="Pate al tartufo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fegato_di_oca_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172967 --food-id=food_pate_al_tartufo \
+  --name-it="Pate al tartufo" \
+  --matrix-id=pate_tartufo --matrix-description-it="Pate al tartufo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fegato_di_oca_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Bologna di tacchino — preparato 2026-12-05 dal task (270° lotto, priorità B)
+
+- **food_id**: `food_bologna_di_tacchino` (nuovo, verificato zero occorrenze). FDC ID 173857 (SR Legacy, "Bologna, turkey" — fonte `gopherproxy.meulie.net/.../Bologna-turkey-07011.txt`, dump testuale USDA stile flat-file con numero NDB legacy 07011 citato esplicitamente in pagina (non un FDC ID letterale) — stesso tipo di accettazione per corrispondenza di nome/numero legacy già usata altrove in questa pipeline quando nessuna pagina con FDC esplicito è reperibile; nome e valori coerenti con il record SR Legacy atteso). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 209kcal, proteine 11,42g, grassi 16,05g, carboidrati 4,68g, fibra 0,5g, calcio 123mg, ferro 3,0mg, magnesio 16mg, zinco 1,3mg, rame 0,072mg, selenio 15,4µg, vitamina C 13,3mg, folato totale 9µg, acido folico 0µg, vitamina B12 0,23µg, beta-carotene 0µg, vitamina K 0,3µg.
+- **Analogia**: `food_prosciutto_di_tacchino` (già eseguito, stesso tipo: carne di tacchino trasformata).
+- **Categoria dieta**: `meat_fish` (tacchino).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173857 --food-id=food_bologna_di_tacchino \
+  --name-it="Bologna di tacchino" \
+  --matrix-id=bologna_tacchino --matrix-description-it="Bologna di tacchino" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_di_tacchino \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173857 --food-id=food_bologna_di_tacchino \
+  --name-it="Bologna di tacchino" \
+  --matrix-id=bologna_tacchino --matrix-description-it="Bologna di tacchino" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_di_tacchino \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Mais dolce giallo, cotto, bollito, sgocciolato, con sale — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_mais_dolce_bollito_sale_cotto` (nuovo, verificato zero occorrenze; distinto da `food_mais_dolce_cotto` gia' nel DB, variante con sale aggiunto). FDC ID 168525 (SR Legacy, "Corn, sweet, yellow, cooked, boiled, drained, with salt" — pagina `getfoodfacts.com/food/corn-sweet-yellow-cooked-boiled-drained-with-salt-168525` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
