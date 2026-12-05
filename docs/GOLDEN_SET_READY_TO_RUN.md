@@ -16,6 +16,75 @@
 
 ## Pronti
 
+### Manzo, punta di petto (brisket), taglio piatto, magro, crudo — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_punta_di_petto_piatta_magro_raw` (nuovo, verificato zero occorrenze; distinto da `food_manzo_petto_piatta_scelta_raw` (scelta, magro+grasso, rifilatura 1/8, già pronto dal 263° lotto) e da `food_manzo_punta_di_petto_piatta_cotta` (tutte le qualità, rifilatura 0, magro+grasso, già pronto) — qui "separable lean ONLY", non lean+fat). FDC ID 174048 (SR Legacy, "Beef, brisket, flat half, separable lean only, trimmed to 1/8\" fat, all grades, raw" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 127kcal, proteine 21,6g, grassi 3,84g, carboidrati 0g (esplicito), fibra 0g (esplicito), calcio 16,0mg, ferro 1,92mg, magnesio 23,0mg, zinco 5,52mg, rame 0,093mg, selenio 25,1µg, vitamina C 0mg (esplicito), folato totale 13,0µg, acido folico 0µg (esplicito), vitamina B12 1,84µg, vitamina K 1,10µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_bistecca_di_manzo_raw` (già eseguito sul DB reale). Tre varianti di grado/rifilatura dello stesso taglio "lean only" (scelta 0", select 0", scelta 1/8") accodate come ⚠, non ricercate singolarmente.
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=raw`, flag `is-heme-iron` attivo (muscolo).
+
+```
+npm run add-food -- --fdc-id=174048 --food-id=food_manzo_punta_di_petto_piatta_magro_raw \
+  --name-it="Manzo, punta di petto (brisket), taglio piatto, magro, crudo" \
+  --matrix-id=manzo_punta_di_petto_piatta_magro_raw --matrix-description-it="Manzo, brisket piatto, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=174048 --food-id=food_manzo_punta_di_petto_piatta_magro_raw \
+  --name-it="Manzo, punta di petto (brisket), taglio piatto, magro, crudo" \
+  --matrix-id=manzo_punta_di_petto_piatta_magro_raw --matrix-description-it="Manzo, brisket piatto, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Manzo, punta di petto (brisket), taglio piatto, magro, cotto (brasato) — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_punta_di_petto_piatta_magro_cotta` (nuovo, verificato zero occorrenze; controparte cotta della voce precedente). FDC ID 174047 (SR Legacy, "Beef, brisket, flat half, separable lean only, trimmed to 1/8\" fat, all grades, cooked, braised" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 196kcal, proteine 33,1g, grassi 6,00g, carboidrati 0g (esplicito), fibra 0g (esplicito), calcio 16,0mg, ferro 2,81mg, magnesio 22,0mg, zinco 7,98mg, rame 0,12mg, selenio 34,0µg, vitamina C 0mg (esplicito), folato totale 11,0µg, acido folico 0µg (esplicito), vitamina B12 2,42µg, vitamina K 1,70µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_bistecca_di_manzo_cotta` (già eseguito sul DB reale).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=cooked` (brasato), flag `is-heme-iron` attivo (muscolo).
+
+```
+npm run add-food -- --fdc-id=174047 --food-id=food_manzo_punta_di_petto_piatta_magro_cotta \
+  --name-it="Manzo, punta di petto (brisket), taglio piatto, magro, cotto (brasato)" \
+  --matrix-id=manzo_punta_di_petto_piatta_magro_cotta --matrix-description-it="Manzo, brisket piatto, magro, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=174047 --food-id=food_manzo_punta_di_petto_piatta_magro_cotta \
+  --name-it="Manzo, punta di petto (brisket), taglio piatto, magro, cotto (brasato)" \
+  --matrix-id=manzo_punta_di_petto_piatta_magro_cotta --matrix-description-it="Manzo, brisket piatto, magro, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Condimento per insalata al latticello (buttermilk), light — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_condimento_latticello_light` (nuovo, verificato zero occorrenze). FDC ID 169895 (SR Legacy, "Salad dressing, buttermilk, lite" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 202kcal, proteine 1,25g, grassi 12,4g, carboidrati 21,3g, fibra 1,10g, calcio 40,0mg, ferro 0,69mg, magnesio 6,00mg, zinco 0,62mg, rame 0,16mg, selenio 2,90µg, vitamina C 0,60mg, folato totale 4,00µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito), vitamina K 34,8µg (fillochinone; diidrofillochinone 0µg), beta-carotene 4,00µg.
+- **Analogia**: `food_egg_hard_boiled` (già nel Golden Set originale; stessa convenzione già usata per altri condimenti in questa pipeline).
+- **Categoria dieta**: `egg_dairy` (base al latticello).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169895 --food-id=food_condimento_latticello_light \
+  --name-it="Condimento per insalata al latticello (buttermilk), light" \
+  --matrix-id=condimento_latticello_light --matrix-description-it="Condimento latticello, light" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169895 --food-id=food_condimento_latticello_light \
+  --name-it="Condimento per insalata al latticello (buttermilk), light" \
+  --matrix-id=condimento_latticello_light --matrix-description-it="Condimento latticello, light" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy --apply
+```
+
 ### Condimento per insalata al formaggio gorgonzola (roquefort), senza grassi — preparato 2026-12-05 dal task (264° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_condimento_gorgonzola_senza_grassi` (nuovo, verificato zero occorrenze). FDC ID 167699 (SR Legacy, "Salad dressing, blue or roquefort cheese dressing, fat-free" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
