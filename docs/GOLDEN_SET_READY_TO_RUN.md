@@ -16,6 +16,153 @@
 
 ## Pronti
 
+### Prosciutto crudo, intero, magro e grasso, non riscaldato — preparato 2026-12-05 dal task (261° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_crudo_intero_non_riscaldato` (nuovo, verificato zero occorrenze). FDC ID 167875 (SR Legacy, "Pork, cured, ham, whole, separable lean and fat, unheated" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 246kcal, proteine 18,5g, grassi 18,5g, carboidrati 0,060g, fibra 0g, calcio 7,00mg, ferro 0,71mg, magnesio 15,0mg, zinco 1,76mg, rame 0,071mg, selenio 15,3µg, vitamina C 34,9mg (coerente con cura a base di ascorbato, tipica del prosciutto stagionato), folato totale 1,00µg, acido folico 0µg, vitamina B12 0,74µg, vitamina K 0µg, beta-carotene 0µg.
+- **Analogia**: `food_lonza_di_maiale_cotta` (già eseguita — stesso animale, taglio magro di maiale — verificata in `lotti_alimenti/esito_lotto_*_applica.txt`).
+- **Categoria dieta**: `meat_fish`. `--is-heme-iron` (carne).
+- **Stato base**: `raw` (cura senza trattamento termico, "unheated").
+
+```
+npm run add-food -- --fdc-id=167875 --food-id=food_prosciutto_crudo_intero_non_riscaldato \
+  --name-it="Prosciutto, crudo, intero, magro e grasso, non riscaldato" \
+  --matrix-id=prosciutto_crudo_intero_non_riscaldato --matrix-description-it="Prosciutto crudo, intero, non riscaldato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=167875 --food-id=food_prosciutto_crudo_intero_non_riscaldato \
+  --name-it="Prosciutto, crudo, intero, magro e grasso, non riscaldato" \
+  --matrix-id=prosciutto_crudo_intero_non_riscaldato --matrix-description-it="Prosciutto crudo, intero, non riscaldato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Prosciutto di spalla (picnic), magro e grasso, arrosto — preparato 2026-12-05 dal task (261° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_spalla_picnic_arrosto` (nuovo, verificato zero occorrenze). FDC ID 167879 (SR Legacy, "Pork, cured, shoulder, arm picnic, separable lean and fat, roasted" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 280kcal, proteine 20,4g, grassi 21,4g, carboidrati 0g, fibra 0g, calcio 10,0mg, ferro 0,95mg, magnesio 14,0mg, zinco 2,51mg, rame 0,11mg, selenio 33,6µg, vitamina C 0mg, folato totale 3,00µg, acido folico 0µg, vitamina B12 0,93µg, vitamina K 0µg, beta-carotene 0µg.
+- **Analogia**: `food_lonza_di_maiale_cotta` (già eseguita, stesso animale/categoria).
+- **Categoria dieta**: `meat_fish`. `--is-heme-iron`.
+- **Stato base**: `roasted`.
+
+```
+npm run add-food -- --fdc-id=167879 --food-id=food_prosciutto_spalla_picnic_arrosto \
+  --name-it="Prosciutto, spalla (picnic), magro e grasso, arrosto" \
+  --matrix-id=prosciutto_spalla_picnic_arrosto --matrix-description-it="Prosciutto di spalla picnic, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=167879 --food-id=food_prosciutto_spalla_picnic_arrosto \
+  --name-it="Prosciutto, spalla (picnic), magro e grasso, arrosto" \
+  --matrix-id=prosciutto_spalla_picnic_arrosto --matrix-description-it="Prosciutto di spalla picnic, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Maiale, costine (backribs), magro e grasso, arrosto — preparato 2026-12-05 dal task (261° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_maiale_costine_arrosto` (nuovo, verificato zero occorrenze, distinto da `food_maiale_costine_cotte` già esistente). FDC ID 168300 (SR Legacy, "Pork, fresh, backribs, separable lean and fat, cooked, roasted" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 292kcal, proteine 23,0g, grassi 21,5g, carboidrati 0g, fibra 0g, calcio 46,0mg, ferro 0,92mg, magnesio 17,0mg, zinco 3,07mg, rame 0,11mg, selenio 32,2µg, vitamina C 0mg, folato totale 0µg, acido folico 0µg, vitamina B12 0,74µg, vitamina K 0µg, beta-carotene 0µg.
+- **Analogia**: `food_lonza_di_maiale_cotta` (già eseguita, stesso animale/categoria).
+- **Categoria dieta**: `meat_fish`. `--is-heme-iron`.
+- **Stato base**: `roasted`.
+
+```
+npm run add-food -- --fdc-id=168300 --food-id=food_maiale_costine_arrosto \
+  --name-it="Maiale, costine (backribs), magro e grasso, arrosto" \
+  --matrix-id=maiale_costine_arrosto --matrix-description-it="Maiale, costine, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=168300 --food-id=food_maiale_costine_arrosto \
+  --name-it="Maiale, costine (backribs), magro e grasso, arrosto" \
+  --matrix-id=maiale_costine_arrosto --matrix-description-it="Maiale, costine, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Manzo, punta di petto (brisket), taglio piatto, magro e grasso, brasato — preparato 2026-12-05 dal task (261° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_punta_di_petto_piatta_cotta` (nuovo, verificato zero occorrenze; distinto da `food_manzo_punta_di_petto_raw`/`_cotta` già esistenti — questi sono il taglio "point half", qui invece il "flat half" disossato, trim 0" fat). FDC ID 170613 (SR Legacy, "Beef, brisket, flat half, separable lean and fat, trimmed to 0\" fat, all grades, cooked, braised" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente; la versione cruda dello stesso taglio, FDC 168714, valutata in questo stesso lotto ma senza fonte con FDC verificabile, ⚠ sotto). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 213kcal, proteine 32,9g, grassi 8,01g, carboidrati 0g, fibra 0g, calcio 19,0mg, ferro 2,76mg, magnesio 21,0mg, zinco 7,61mg, rame 0,11mg, selenio 30,9µg, vitamina C 0mg, folato totale 10,0µg, acido folico 0µg, vitamina B12 2,43µg, vitamina K 1,60µg, beta-carotene 0µg.
+- **Analogia**: `food_bistecca_di_manzo_cotta` (già eseguita, carne di manzo magra cotta).
+- **Categoria dieta**: `meat_fish`. `--is-heme-iron`.
+- **Stato base**: `braised`.
+
+```
+npm run add-food -- --fdc-id=170613 --food-id=food_manzo_punta_di_petto_piatta_cotta \
+  --name-it="Manzo, punta di petto (brisket), taglio piatto, magro e grasso, brasato" \
+  --matrix-id=manzo_punta_di_petto_piatta_cotta --matrix-description-it="Manzo, brisket piatto, brasato" \
+  --baseline-cooking-state=braised --analogy-food-id=food_bistecca_di_manzo_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=170613 --food-id=food_manzo_punta_di_petto_piatta_cotta \
+  --name-it="Manzo, punta di petto (brisket), taglio piatto, magro e grasso, brasato" \
+  --matrix-id=manzo_punta_di_petto_piatta_cotta --matrix-description-it="Manzo, brisket piatto, brasato" \
+  --baseline-cooking-state=braised --analogy-food-id=food_bistecca_di_manzo_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Succo di pompelmo bianco, crudo (spremuto fresco) — preparato 2026-12-05 dal task (261° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_succo_di_pompelmo_bianco_raw` (nuovo, verificato zero occorrenze; distinto da `food_succo_di_pompelmo_bianco` già eseguito, FDC 325287 Foundation, "canned or bottled, unsweetened" — qui invece succo crudo/spremuto fresco, record SR Legacy diverso). FDC ID 173039 (SR Legacy, "Grapefruit juice, white, raw" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 39,0kcal, proteine 0,50g, grassi 0,10g, carboidrati 9,20g, fibra 0,10g, calcio 9,00mg, ferro 0,20mg, magnesio 12,0mg, zinco 0,050mg, rame 0,033mg, selenio 0,10µg, vitamina C 38,0mg, folato totale 10,0µg, acido folico 0µg, vitamina B12 0µg, vitamina K 0µg, beta-carotene 4,00µg.
+- **Analogia**: `food_succo_di_pompelmo_rosa_raw` (già eseguita — stesso prodotto/stato "raw", cultivar/colore diverso).
+- **Categoria dieta**: `plant_non_fruit` (succo, non frutto fresco — coerente con le voci di succo di pompelmo già eseguite).
+- **Stato base**: `raw`.
+
+```
+npm run add-food -- --fdc-id=173039 --food-id=food_succo_di_pompelmo_bianco_raw \
+  --name-it="Succo di pompelmo bianco, crudo" \
+  --matrix-id=succo_di_pompelmo_bianco_raw --matrix-description-it="Succo di pompelmo bianco, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_pompelmo_rosa_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173039 --food-id=food_succo_di_pompelmo_bianco_raw \
+  --name-it="Succo di pompelmo bianco, crudo" \
+  --matrix-id=succo_di_pompelmo_bianco_raw --matrix-description-it="Succo di pompelmo bianco, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_pompelmo_rosa_raw --diet-category=plant_non_fruit --apply
+```
+
+### Olio di soia, parzialmente idrogenato — preparato 2026-12-05 dal task (261° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_olio_di_soia_parzialmente_idrogenato_raw` (nuovo, verificato zero occorrenze; distinto da `food_olio_di_soia_basso_linolenico_raw` solo "pronto"/non analogizzabile). FDC ID 171012 (SR Legacy, "Oil, soybean, salad or cooking, (partially hydrogenated)" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti** (quasi tutti 0, coerente con un olio puro).
+- **Nutrienti** (per 100g): energia 884kcal, proteine 0g, grassi 100g, carboidrati 0g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 0µg, vitamina C 0mg, folato totale 0µg, acido folico 0µg, vitamina B12 0µg, vitamina K 24,7µg, beta-carotene 0µg.
+- **Analogia**: `food_olio_di_girasole_raw` (già eseguita — stessa categoria "olio vegetale").
+- **Categoria dieta**: `plant_non_fruit`.
+- **Stato base**: `raw`.
+
+```
+npm run add-food -- --fdc-id=171012 --food-id=food_olio_di_soia_parzialmente_idrogenato_raw \
+  --name-it="Olio di soia, parzialmente idrogenato" \
+  --matrix-id=olio_di_soia_parzialmente_idrogenato --matrix-description-it="Olio di soia, parzialmente idrogenato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_girasole_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171012 --food-id=food_olio_di_soia_parzialmente_idrogenato_raw \
+  --name-it="Olio di soia, parzialmente idrogenato" \
+  --matrix-id=olio_di_soia_parzialmente_idrogenato --matrix-description-it="Olio di soia, parzialmente idrogenato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_girasole_raw --diet-category=plant_non_fruit --apply
+```
+
+### Cavolo collard, surgelato, cotto (bollito, scolato, senza sale) — preparato 2026-12-05 dal task (261° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_cavolo_collard_surgelato_cotto` (nuovo, verificato zero occorrenze; distinto dal collard fresco cotto `food_cavolo_collard_cotto`, FDC 170407, solo "pronto" da un lotto precedente — non ancora eseguito, non usabile come analogia). FDC ID 169996 (SR Legacy, "Collards, frozen, chopped, cooked, boiled, drained, without salt" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 36,0kcal, proteine 2,97g, grassi 0,41g, carboidrati 7,10g, fibra 2,80g, calcio 210mg, ferro 1,12mg, magnesio 30,0mg, zinco 0,27mg, rame 0,055mg, selenio 1,50µg, vitamina C 26,4mg, folato totale 76,0µg, acido folico 0µg, vitamina B12 0µg, vitamina K 623µg, beta-carotene 6818µg.
+- **Analogia**: `food_verza_cotta` (già eseguita — verdura a foglia brassicacea cotta, categoria più vicina confermata nel DB).
+- **Categoria dieta**: `plant_non_fruit`. `--carotenoid-matrix-state=cooked_or_disrupted`.
+- **Stato base**: `boiled`.
+
+```
+npm run add-food -- --fdc-id=169996 --food-id=food_cavolo_collard_surgelato_cotto \
+  --name-it="Cavolo collard, surgelato, cotto (bollito, scolato, senza sale)" \
+  --matrix-id=cavolo_collard_surgelato_cotto --matrix-description-it="Cavolo collard surgelato, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_verza_cotta --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted
+```
+```
+npm run add-food -- --fdc-id=169996 --food-id=food_cavolo_collard_surgelato_cotto \
+  --name-it="Cavolo collard, surgelato, cotto (bollito, scolato, senza sale)" \
+  --matrix-id=cavolo_collard_surgelato_cotto --matrix-description-it="Cavolo collard surgelato, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_verza_cotta --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted --apply
+```
+
 ### Pollo, carne, senza pelle, cruda — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_carne_senza_pelle_cruda` (nuovo, verificato zero occorrenze). FDC ID 171052 (SR Legacy, "Chicken, broilers or fryers, meat only, raw" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
