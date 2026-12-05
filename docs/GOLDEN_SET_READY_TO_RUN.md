@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Agnello, Nuova Zelanda, importato, lombata (loin) disossata, solo magro, cruda — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_lombata_disossata_magra_raw` (nuovo, verificato zero occorrenze; gemella cruda della voce cotta `food_agnello_nz_lombata_disossata_magra_cotta` FDC 174451 sopra). FDC ID 174452 (SR Legacy, "Lamb, New Zealand, imported, loin, boneless, separable lean only, raw" — `tools.myfooddata.com/nutrition-facts/174452/wt1`, FDC confermato da URL e link sorgente USDA; valori per 113g convertiti a 100g, fattore 100/113). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 120kcal, proteine 21,5g, grassi 3,8g, carboidrati 0g, fibra 0g, calcio 4,0mg, ferro 1,6mg, magnesio 26,0mg, zinco 2,1mg, rame 0,12mg, selenio 2,9µg, vitamina C 0mg, vitamina B12 1,15µg, beta-carotene 0µg.
+- **Analogia**: `food_agnello_lombo_raw` (verificato in `lotti_alimenti/lotto_26_applica.txt`, stesso taglio lombata/lombo di agnello, crudo).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174452 --food-id=food_agnello_nz_lombata_disossata_magra_raw \
+  --name-it="Agnello, Nuova Zelanda, importato, lombata disossata, solo magro, cruda" \
+  --matrix-id=agnello_nz_lombata_disossata_magra --matrix-description-it="Agnello NZ, lombata disossata, solo magro" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_lombo_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174452 --food-id=food_agnello_nz_lombata_disossata_magra_raw \
+  --name-it="Agnello, Nuova Zelanda, importato, lombata disossata, solo magro, cruda" \
+  --matrix-id=agnello_nz_lombata_disossata_magra --matrix-description-it="Agnello NZ, lombata disossata, solo magro" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_lombo_raw \
+  --diet-category=meat_fish --apply
+```
+
 ### Succo d'arancia, refrigerato (da concentrato), con calcio e vitamina D aggiunti — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_succo_arancia_refrigerato_calcio_vitd` (nuovo, verificato zero occorrenze; distinto da `food_succo_arancia_refrigerato_concentrato` (solo calcio) già "pronto" in coda — qui anche vitamina D). FDC ID 169101 (SR Legacy, "Orange juice, chilled, includes from concentrate, with added calcium and vitamin D" — pagina `getfoodfacts.com/food/orange-juice-chilled-includes-from-concentrate-with-added-calcium-and-vitamin-d-169101` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
