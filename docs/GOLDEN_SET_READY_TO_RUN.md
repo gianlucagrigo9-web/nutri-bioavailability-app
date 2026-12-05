@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Latte fluido 2% grassi, fortificato con proteine, con vitamine A e D aggiunte — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_latte_2_percento_proteine_fortificato_vitad_raw` (nuovo, verificato zero occorrenze; distinto dalla versione 1% già pronta in coda — qui 2% grassi, con proteine aggiunte). FDC ID 170871 (SR Legacy, "Milk, reduced fat, fluid, 2% milkfat, protein fortified, with added vitamin A and vitamin D" — pagina `getfoodfacts.com/food/milk-reduced-fat-fluid-2-milkfat-protein-fortified-with-added-vitamin-a-and-vita-170871` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 56,0kcal, proteine 3,95g, grassi 1,98g, carboidrati 5,49g, fibra 0g, calcio 143mg, ferro 0,060mg, magnesio 16,0mg, zinco 0,45mg, rame 0,0080mg, selenio 2,60µg, vitamina C 1,10mg, folato totale 6,00µg, acido folico 0µg, vitamina B12 0,43µg, beta-carotene 3,00µg, vitamina K 0,10µg.
+- **Analogia**: `food_latte_scremato_raw` (verificato in `lotti_alimenti/lotto_06_applica.txt`, stessa base di latte, qui 2% grassi con proteine e vitamine aggiunte).
+- **Categoria dieta**: `egg_dairy` (latte).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170871 --food-id=food_latte_2_percento_proteine_fortificato_vitad_raw \
+  --name-it="Latte fluido 2% grassi, fortificato con proteine, con vitamine A e D aggiunte" \
+  --matrix-id=latte_2_percento_proteine_vitad --matrix-description-it="Latte 2% grassi, fortificato con proteine, vitamine A e D" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170871 --food-id=food_latte_2_percento_proteine_fortificato_vitad_raw \
+  --name-it="Latte fluido 2% grassi, fortificato con proteine, con vitamine A e D aggiunte" \
+  --matrix-id=latte_2_percento_proteine_vitad --matrix-description-it="Latte 2% grassi, fortificato con proteine, vitamine A e D" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Mais dolce giallo, sgranato, surgelato, cotto al microonde — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_mais_dolce_surgelato_sgranato_microonde_cotto` (nuovo, verificato zero occorrenze; distinto da `food_mais_dolce_surgelato_sgranato_raw` FDC 168398, stessa forma surgelata ma non cotta, "pronto" in coda). FDC ID 169217 (SR Legacy, "Corn, yellow, whole kernel, frozen, microwaved" — pagina `getfoodfacts.com/food/corn-yellow-whole-kernel-frozen-microwaved-169217` dedicata, FDC ID citato esplicitamente). **14/17 nutrienti** (mancano selenio, vitamina C e acido folico separato, non riportati dalla fonte).
