@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Maiale, lonza, blade (roasts), bone-in, magro e grasso, cotta (arrosto) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_blade_roast_bonein_magra_grassa_cotta` (nuovo, verificato zero occorrenze; rappresentante del cluster "blade roasts bone-in" — varianti trim/osso scartate in coda). FDC ID 167825 (SR Legacy, "Pork, fresh, loin, blade (roasts), bone-in, separable lean and fat, cooked, roasted" — `tools.myfooddata.com/print/167825/100g/1`, FDC confermato da URL e link sorgente USDA). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 254kcal, proteine 24,3g, grassi 16,7g, carboidrati 0g, fibra 0g, calcio 31mg, ferro 0,81mg, magnesio 19mg, zinco 3,2mg, rame 0,09mg, selenio 38,7µg, vitamina C 0mg, folato totale 0µg, acido folico 0µg, vitamina B12 0,79µg, beta-carotene 0µg, vitamina K 0µg.
+- **Analogia**: `food_maiale_lonza_blade_cotta` (verificato in `lotti_alimenti/lotto_*_applica.txt`, stessa famiglia di taglio blade, cotto).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167825 --food-id=food_maiale_lonza_blade_roast_bonein_magra_grassa_cotta \
+  --name-it="Maiale, lonza, blade (roast), con osso, magro e grasso, cotta (arrosto)" \
+  --matrix-id=maiale_lonza_blade_roast_bonein_magra_grassa --matrix-description-it="Maiale, lonza blade roast con osso, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_blade_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167825 --food-id=food_maiale_lonza_blade_roast_bonein_magra_grassa_cotta \
+  --name-it="Maiale, lonza, blade (roast), con osso, magro e grasso, cotta (arrosto)" \
+  --matrix-id=maiale_lonza_blade_roast_bonein_magra_grassa --matrix-description-it="Maiale, lonza blade roast con osso, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_blade_cotta \
+  --diet-category=meat_fish --apply
+```
+
 ### Manzo, chuck eye roast, disossato, America's Beef Roast, magro e grasso, tutti i gradi, crudo — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_chuck_eye_roast_lean_fat_raw` (nuovo, verificato zero occorrenze; rappresentante del cluster di grado "chuck eye roast, America's Beef Roast" — variante "choice" scartata in coda). FDC ID 168660 (SR Legacy, "Beef, chuck eye roast, boneless, America's Beef Roast, separable lean and fat, trimmed to 0\" fat, all grades, raw" — `tools.myfooddata.com/print/168660/100g`, FDC confermato da URL e link sorgente USDA). **17/17 nutrienti completo**.
