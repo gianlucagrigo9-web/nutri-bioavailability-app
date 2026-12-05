@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Latte fluido, 1% grassi, con solidi di latte scremato aggiunti, con vitamina A e D aggiunte — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_latte_1_solidi_non_grassi_vitad_raw` (nuovo, verificato zero occorrenze). FDC ID 170873 (SR Legacy, "Milk, lowfat, fluid, 1% milkfat, with added nonfat milk solids, vitamin A and vitamin D" — pagina `getfoodfacts.com/food/milk-lowfat-fluid-1-milkfat-with-added-nonfat-milk-solids-vitamin-a-and-vitamin--170873` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano beta-carotene e vitamina K).
+- **Nutrienti** (per 100g): energia 43,0kcal, proteine 3,48g, grassi 0,97g, carboidrati 4,97g, fibra 0g, calcio 128mg, ferro 0,050mg, magnesio 14,0mg, zinco 0,40mg, rame 0,010mg, selenio 2,30µg, vitamina C 1,00mg, folato totale 5,00µg, acido folico 0µg, vitamina B12 0,38µg.
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (gia' eseguito, stessa categoria latte fluido 1%, qui con solidi di latte scremato e vitamine aggiunte).
+- **Categoria dieta**: `egg_dairy` (latte).
+- **Attributi**: `baseline-cooking-state=raw`, `matrix-category-calcium=medium_oxalate` (stessa convenzione gia' usata per altri latti fluidi).
+
+```
+npm run add-food -- --fdc-id=170873 --food-id=food_latte_1_solidi_non_grassi_vitad_raw \
+  --name-it="Latte fluido, 1% grassi, con solidi di latte scremato aggiunti, vitaminizzato" \
+  --matrix-id=latte_1_solidi_non_grassi_vitad --matrix-description-it="Latte fluido 1% grassi, solidi scremati aggiunti, vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170873 --food-id=food_latte_1_solidi_non_grassi_vitad_raw \
+  --name-it="Latte fluido, 1% grassi, con solidi di latte scremato aggiunti, vitaminizzato" \
+  --matrix-id=latte_1_solidi_non_grassi_vitad --matrix-description-it="Latte fluido 1% grassi, solidi scremati aggiunti, vitaminizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
 ### Manzo, costine stile country (chuck eye), disossate, magre e grasse, tutte le qualita', crude — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_manzo_costine_country_style_crudo` (nuovo, verificato zero occorrenze; rappresentante del cluster grado/cottura "chuck eye Country-Style ribs" — varianti scartate sotto). FDC ID 170831 (SR Legacy, "Beef, chuck eye Country-Style ribs, boneless, separable lean and fat, trimmed to 0\" fat, all grades, raw" — fonte `tools.myfooddata.com/nutrition-facts/170831/wt1`, FDC confermato da URL/titolo/link sorgente). **17/17 nutrienti** (valori per 85g convertiti a 100g, fattore 100/85, nessun dato stimato oltre la conversione aritmetica diretta).
