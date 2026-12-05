@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Mais dolce giallo in scatola, a chicco intero, solidi sgocciolati (non sciacquato) — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_mais_dolce_in_scatola_sgranato_non_sciacquato` (nuovo, verificato zero occorrenze; distinto da `food_mais_dolce_in_scatola` gia' nel DB che e' la variante "sciacquata con acqua di rubinetto", FDC 168397). FDC ID 169214 (SR Legacy, "Corn, sweet, yellow, canned, whole kernel, drained solids" — fonte `tools.myfooddata.com/print/169214/100g`, FDC confermato da URL e link sorgente USDA diretto). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 67kcal, proteine 2,3g, grassi 1,2g, carboidrati 14,3g, fibra 2g, calcio 3mg, ferro 0,27mg, magnesio 13mg, zinco 0,32mg, rame 0,03mg, selenio 0,6µg, vitamina C 1,8mg, folato totale 39µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 14µg, vitamina K 0µg.
+- **Analogia**: `food_mais_dolce_in_scatola` (gia' eseguito, stesso prodotto base, variante sciacquata).
+- **Categoria dieta**: `plant_non_fruit` (mais in scatola).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169214 --food-id=food_mais_dolce_in_scatola_sgranato_non_sciacquato \
+  --name-it="Mais dolce giallo in scatola, a chicco intero, solidi sgocciolati" \
+  --matrix-id=mais_dolce_in_scatola_non_sciacquato --matrix-description-it="Mais dolce in scatola, chicco intero, non sciacquato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_mais_dolce_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169214 --food-id=food_mais_dolce_in_scatola_sgranato_non_sciacquato \
+  --name-it="Mais dolce giallo in scatola, a chicco intero, solidi sgocciolati" \
+  --matrix-id=mais_dolce_in_scatola_non_sciacquato --matrix-description-it="Mais dolce in scatola, chicco intero, non sciacquato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_mais_dolce_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Pollo, carne scura, fuso (drumstick) solo carne, con soluzione aggiunta, cotto brasato — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_fuso_scuro_soluzione_solo_carne_cotto_brasato` (nuovo, verificato zero occorrenze). FDC ID 172857 (SR Legacy, "Chicken, dark meat, drumstick, meat only, with added solution, cooked, braised" — fonte `tools.myfooddata.com/print/172857/wt1`, FDC confermato da URL/titolo/link sorgente; valori per 95g convertiti a 100g, fattore 100/95). **17/17 nutrienti completo**.
