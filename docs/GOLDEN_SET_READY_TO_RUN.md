@@ -16,6 +16,51 @@
 
 ## Pronti
 
+### Manzo, punta di fianco (tri-tip), solo magro, tutte le qualità, crudo — preparato 2026-12-05 dal task (259° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_tritip_magro_raw` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 174770 (SR Legacy, ndb_number 23646 confermato via incrocio con `docs/USDA_CHECKLIST.csv` — recipal.com non mostrava l'FDC ID ma lo stesso NDB ID in etichetta "NBD ID: 23646"). **15/17 nutrienti** (mancano acido folico separato, beta-carotene/altri carotenoidi — coerente con un taglio di carne magro, niente folati aggiunti né pigmenti vegetali).
+- **Nutrienti** (per 100g): energia 142,0 kcal; proteine 21,26 g; grassi 5,63 g; carboidrati 0 g; fibra 0 g; calcio 23 mg; ferro 1,5 mg; magnesio 21 mg; zinco 3,8 mg; rame 0,08 mg; selenio 26 µg; vitamina C 0 mg; folato totale 13,4 µg DFE; vitamina B12 1,03 µg; vitamina K 1,15 µg.
+- **Rappresentante di gruppo**: SR Legacy ha varianti quasi identiche dello stesso taglio (gradi choice/select, crudo/cotto) — questa (all grades, raw, solo magro) è la rappresentante; le altre in coda come ⚠ variante.
+- **Analogia**: `food_bistecca_di_manzo_raw` (taglio di manzo magro già eseguito, stessa categoria di carne rossa).
+- **Categoria dieta**: `meat_fish` (carne bovina).
+- **Matrice**: nuova `manzo_tritip_magro` (distinta dalla matrice del tri-tip magro+grasso FDC 168734 preparato nel 258° lotto, qui il taglio è rifilato di tutto il grasso visibile — profilo nutrizionale diverso).
+- **Attributi**: `is_heme_iron=true` (carne rossa); calcio/carotenoidi/zinco-bioaccessibilità omessi (non pertinenti a un taglio di carne).
+
+```
+npm run add-food -- --fdc-id=174770 --food-id=food_manzo_tritip_magro_raw \
+  --name-it="Manzo, punta di fianco (tri-tip), solo magro, tutte le qualità, crudo" \
+  --matrix-id=manzo_tritip_magro --matrix-description-it="Manzo, tri-tip rifilato del grasso visibile, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=174770 --food-id=food_manzo_tritip_magro_raw \
+  --name-it="Manzo, punta di fianco (tri-tip), solo magro, tutte le qualità, crudo" \
+  --matrix-id=manzo_tritip_magro --matrix-description-it="Manzo, tri-tip rifilato del grasso visibile, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Pollo, carne e pelle, arrosto — preparato 2026-12-05 dal task (259° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_carne_pelle_arrosto` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 171450 (SR Legacy, ndb_number 5009 confermato via incrocio con `docs/USDA_CHECKLIST.csv` — tools.myfooddata.com/nutrition-facts/171450, FDC coerente con l'URL ma non dichiarato esplicitamente in pagina). **17/17 nutrienti**, ma **nota di trasparenza**: la pagina riporta i valori per porzione da 140g (1 tazza), qui riscalati a 100g per divisione aritmetica diretta (×100/140) — non sono i numeri pubblicati nativamente per 100g, stessa convenzione già usata altrove in questa pipeline per fonti a porzione.
+- **Nutrienti** (per 100g, derivati da porzione 140g): energia ~239 kcal; proteine ~27,3 g; grassi ~13,6 g; carboidrati 0 g; fibra 0 g; calcio ~15 mg; ferro ~1,3 mg; magnesio ~23 mg; zinco ~1,9 mg; rame ~0,06 mg; selenio ~23,9 µg; vitamina C 0 mg; folato totale ~5 µg; acido folico 0 µg; vitamina B12 ~0,30 µg; vitamina K ~2,4 µg; beta-carotene e altri carotenoidi 0 µg (coerente con carne, nessun pigmento vegetale).
+- **Analogia**: `food_coscia_di_pollo_cotta` (pollo cotto, carne e pelle, già eseguito).
+- **Categoria dieta**: `meat_fish` (pollame).
+- **Matrice**: nuova `pollo_carne_pelle_arrosto`.
+- **Attributi**: `is_heme_iron=true` (carne); calcio/carotenoidi/zinco-bioaccessibilità omessi (non pertinenti).
+
+```
+npm run add-food -- --fdc-id=171450 --food-id=food_pollo_carne_pelle_arrosto \
+  --name-it="Pollo, carne e pelle, arrosto" \
+  --matrix-id=pollo_carne_pelle_arrosto --matrix-description-it="Pollo, carne e pelle, arrostito" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=171450 --food-id=food_pollo_carne_pelle_arrosto \
+  --name-it="Pollo, carne e pelle, arrosto" \
+  --matrix-id=pollo_carne_pelle_arrosto --matrix-description-it="Pollo, carne e pelle, arrostito" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
 ### Tortilla, semplice (Navajo) — preparato 2026-12-05 dal task (258° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_tortilla_navajo` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 168041 (SR Legacy, `getfoodfacts.com/food/tortilla-includes-plain-and-from-mutton-sandwich-navajo-168041`, FDC esplicito sulla pagina). **14/17 nutrienti** (mancano vitamina B12, beta-carotene, altri carotenoidi — coerente con un prodotto da forno a base di farina, senza carne: energia/proteine/grassi bassi in grasso indicano l'impasto semplice, non la variante con montone).
