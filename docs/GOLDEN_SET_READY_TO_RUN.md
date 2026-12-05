@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Maiale, lonza, blade (chops), bone-in, solo magro, cotta (in padella) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_blade_chop_bonein_magra_cotta_padella` (nuovo, verificato zero occorrenze; distinto da `food_maiale_lonza_blade_chop_bonein_magra_cotta_griglia` sopra, stesso taglio ma cottura in padella non alla griglia). FDC ID 167868 (SR Legacy, "Pork, fresh, loin, blade (chops), bone-in, separable lean only, cooked, pan-fried" — `tools.myfooddata.com/nutrition-facts/167868/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 222kcal, proteine 26,4g, grassi 12,1g, carboidrati 0g, fibra 0g, calcio 46,0mg, ferro 0,88mg, magnesio 20,9mg, zinco 3,1mg, rame 0,11mg, selenio 38,7µg, vitamina C 0mg, folato totale 0µg, acido folico 0µg, vitamina B12 0,72µg, beta-carotene 0µg, vitamina K 0µg.
+- **Analogia**: `food_maiale_lonza_blade_raw` (verificato in `lotti_alimenti/lotto_26_applica.txt`, stesso taglio/trim, qui crudo).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167868 --food-id=food_maiale_lonza_blade_chop_bonein_magra_cotta_padella \
+  --name-it="Maiale, lonza, blade (chops), con osso, solo magro, cotta (in padella)" \
+  --matrix-id=maiale_lonza_blade_bonein_magra --matrix-description-it="Maiale, lonza blade con osso, solo magro" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_blade_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167868 --food-id=food_maiale_lonza_blade_chop_bonein_magra_cotta_padella \
+  --name-it="Maiale, lonza, blade (chops), con osso, solo magro, cotta (in padella)" \
+  --matrix-id=maiale_lonza_blade_bonein_magra --matrix-description-it="Maiale, lonza blade con osso, solo magro" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_blade_raw \
+  --diet-category=meat_fish --apply
+```
+
 ### Bevanda di soia al naturale (marca SILK Plain) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_latte_soia_silk_naturale` (nuovo, verificato zero occorrenze; rappresentante del cluster di gusti/fortificazioni SILK — varianti scartate in coda). FDC ID 175218 (SR Legacy, "SILK Plain, soymilk" — pagina `getfoodfacts.com/food/silk-plain-soymilk-175218` dedicata, FDC ID citato esplicitamente). **12/17 nutrienti** (mancano rame, acido folico separato, beta-carotene e vitamina K, non riportati dalla fonte).
