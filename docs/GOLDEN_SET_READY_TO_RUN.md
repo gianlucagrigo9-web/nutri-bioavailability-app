@@ -16,6 +16,213 @@
 
 ## Pronti
 
+### Latte fluido 2% grassi, con vitamine A e D aggiunte (senza solidi di latte aggiunti) — preparato 2026-12-05 dal task (273° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_latte_2_percento_vitad_raw` (nuovo, verificato zero occorrenze; distinto dai tre "2%+solidi" già pronti/eseguiti — qui niente solidi di latte aggiunti). FDC ID 171267 (SR Legacy, "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D" — `foodstruct.com/food/milk-reducedfat-fluid-2percentmilkfat-withaddedvitaminaandvitamind`, link a `fdc.nal.usda.gov/food-details/171267/nutrients` sulla pagina, FDC confermato). **15/17 nutrienti** (mancano acido folico e beta-carotene, non riportati dalla fonte; vitamina A data come 55µg retinolo).
+- **Nutrienti** (per 100g): energia 50kcal, proteine 3,3g, grassi 2,0g, carboidrati 4,8g, fibra 0g, calcio 120mg, ferro 0,02mg, magnesio 11mg, zinco 0,48mg, rame 0,01mg, selenio 2,5µg, vitamina C 0,2mg, folato totale 5µg, vitamina B12 0,53µg, vitamina K 0,2µg.
+- **Analogia**: `food_latte_scremato_raw` (eseguito, stessa base di latte).
+- **Categoria dieta**: `egg_dairy`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171267 --food-id=food_latte_2_percento_vitad_raw \
+  --name-it="Latte fluido 2% grassi, con vitamine A e D aggiunte" \
+  --matrix-id=latte_2_percento_vitad --matrix-description-it="Latte 2% grassi, con vitamine A e D, senza solidi aggiunti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171267 --food-id=food_latte_2_percento_vitad_raw \
+  --name-it="Latte fluido 2% grassi, con vitamine A e D aggiunte" \
+  --matrix-id=latte_2_percento_vitad --matrix-description-it="Latte 2% grassi, con vitamine A e D, senza solidi aggiunti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Latte intero 3,25% grassi, con vitamina D aggiunta — preparato 2026-12-05 dal task (273° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_latte_intero_325_vitd_raw` (nuovo, verificato zero occorrenze; PRIMO latte intero 3,25% in pipeline — finora solo 1%/2% scremati). FDC ID 171265 (SR Legacy, "Milk, whole, 3.25% milkfat, with added vitamin D" — `foodstruct.com/food/milk-whole-3.25percentmilkfat-withaddedvitamind`, link a `fdc.nal.usda.gov/food-details/171265/nutrients` sulla pagina, FDC confermato). **15/17 nutrienti** (mancano acido folico e beta-carotene, non riportati dalla fonte; vitamina A data come 46µg retinolo).
+- **Nutrienti** (per 100g): energia 61kcal, proteine 3,2g, grassi 3,3g, carboidrati 4,8g, fibra 0g, calcio 113mg, ferro 0,03mg, magnesio 10mg, zinco 0,37mg, rame 0,03mg, selenio 3,7µg, vitamina C 0mg, folato totale 5µg, vitamina B12 0,45µg, vitamina K 0,3µg.
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (eseguito, latte vaccino fluido più vicino in assenza di un latte intero già in DB).
+- **Categoria dieta**: `egg_dairy`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171265 --food-id=food_latte_intero_325_vitd_raw \
+  --name-it="Latte intero 3,25% grassi, con vitamina D aggiunta" \
+  --matrix-id=latte_intero_325_vitd --matrix-description-it="Latte intero 3,25% grassi, con vitamina D" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171265 --food-id=food_latte_intero_325_vitd_raw \
+  --name-it="Latte intero 3,25% grassi, con vitamina D aggiunta" \
+  --matrix-id=latte_intero_325_vitd --matrix-description-it="Latte intero 3,25% grassi, con vitamina D" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Latte intero 3,25% grassi, senza vitamine A/D aggiunte — preparato 2026-12-05 dal task (273° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_latte_intero_325_senza_vitamine_raw` (nuovo, verificato zero occorrenze; distinto dalla versione +vitD sopra). FDC ID 172217 (SR Legacy, "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D" — `getfoodfacts.com/food/milk-whole-325-milkfat-without-added-vitamin-a-and-vitamin-d-172217` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti** (vitamina K riportata come somma di tre forme, 1,30µg).
+- **Nutrienti** (per 100g): energia 61,0kcal, proteine 3,15g, grassi 3,27g, carboidrati 4,78g, fibra 0g, calcio 113mg, ferro 0,030mg, magnesio 10,0mg, zinco 0,37mg, rame 0,025mg, selenio 3,70µg, vitamina C 0mg, folato totale 5,00µg, acido folico 0µg, vitamina B12 0,45µg, beta-carotene 7,00µg, vitamina K 1,30µg.
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (eseguito, stesso motivo della voce +vitD sopra).
+- **Categoria dieta**: `egg_dairy`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172217 --food-id=food_latte_intero_325_senza_vitamine_raw \
+  --name-it="Latte intero 3,25% grassi, senza vitamine A e D aggiunte" \
+  --matrix-id=latte_intero_325_senza_vitamine --matrix-description-it="Latte intero 3,25% grassi, senza vitamine aggiunte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172217 --food-id=food_latte_intero_325_senza_vitamine_raw \
+  --name-it="Latte intero 3,25% grassi, senza vitamine A e D aggiunte" \
+  --matrix-id=latte_intero_325_senza_vitamine --matrix-description-it="Latte intero 3,25% grassi, senza vitamine aggiunte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Succo d'arancia da concentrato surgelato, diluito con 3 volumi d'acqua — preparato 2026-12-05 dal task (273° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_succo_arancia_surgelato_concentrato_diluito` (nuovo, verificato zero occorrenze; rappresentante cluster "frozen concentrate" — varianti fortificate/diluizione scartate in coda). FDC ID 169102 (SR Legacy, "Orange juice, frozen concentrate, unsweetened, diluted with 3 volume water" — pagina `getfoodfacts.com/food/orange-juice-frozen-concentrate-unsweetened-diluted-with-3-volume-water-169102` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 37,0kcal, proteine 0,60g, grassi 0,060g, carboidrati 8,80g, fibra 0,20g, calcio 12,0mg, ferro 0,080mg, magnesio 10,0mg, zinco 0,040mg, rame 0,021mg, selenio 0,10µg, vitamina C 36,2mg, folato totale 19,0µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 13,0µg, vitamina K 0,10µg.
+- **Analogia**: `food_succo_di_arancia_raw` (eseguito).
+- **Categoria dieta**: `plant_non_fruit` (succo di frutta, stessa convenzione dei succhi d'arancia già eseguiti).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169102 --food-id=food_succo_arancia_surgelato_concentrato_diluito \
+  --name-it="Succo d'arancia da concentrato surgelato, diluito con 3 volumi d'acqua" \
+  --matrix-id=succo_arancia_concentrato_diluito --matrix-description-it="Succo d'arancia da concentrato surgelato, diluito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169102 --food-id=food_succo_arancia_surgelato_concentrato_diluito \
+  --name-it="Succo d'arancia da concentrato surgelato, diluito con 3 volumi d'acqua" \
+  --matrix-id=succo_arancia_concentrato_diluito --matrix-description-it="Succo d'arancia da concentrato surgelato, diluito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Succo d'arancia da concentrato surgelato, non diluito — preparato 2026-12-05 dal task (273° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_succo_arancia_surgelato_concentrato_non_diluito` (nuovo, verificato zero occorrenze; forma concentrata, densità nutrienti molto maggiore del diluito sopra — non un doppione per diluizione, prodotto distinto). FDC ID 169923 (SR Legacy, "Orange juice, frozen concentrate, unsweetened, undiluted" — pagina `getfoodfacts.com/food/orange-juice-frozen-concentrate-unsweetened-undiluted-169923` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 148kcal, proteine 2,40g, grassi 0,25g, carboidrati 35,2g, fibra 1,00g, calcio 38,0mg, ferro 0,33mg, magnesio 35,0mg, zinco 0,16mg, rame 0,059mg, selenio 0,40µg, vitamina C 145mg, folato totale 77,0µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 53,0µg, vitamina K 0,40µg.
+- **Analogia**: `food_succo_di_arancia_raw` (eseguito).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169923 --food-id=food_succo_arancia_surgelato_concentrato_non_diluito \
+  --name-it="Succo d'arancia da concentrato surgelato, non diluito" \
+  --matrix-id=succo_arancia_concentrato_non_diluito --matrix-description-it="Succo d'arancia da concentrato surgelato, non diluito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169923 --food-id=food_succo_arancia_surgelato_concentrato_non_diluito \
+  --name-it="Succo d'arancia da concentrato surgelato, non diluito" \
+  --matrix-id=succo_arancia_concentrato_non_diluito --matrix-description-it="Succo d'arancia da concentrato surgelato, non diluito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Succo arancia-pompelmo, in scatola o in bottiglia, non zuccherato — preparato 2026-12-05 dal task (273° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_succo_arancia_pompelmo_in_scatola` (nuovo, verificato zero occorrenze; PRIMO succo misto arancia-pompelmo in pipeline). FDC ID 169104 (SR Legacy, "Orange-grapefruit juice, canned or bottled, unsweetened" — pagina `getfoodfacts.com/food/orange-grapefruit-juice-canned-or-bottled-unsweetened-169104` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 43,0kcal, proteine 0,60g, grassi 0,10g, carboidrati 10,3g, fibra 0,10g, calcio 8,00mg, ferro 0,46mg, magnesio 10,0mg, zinco 0,070mg, rame 0,076mg, selenio 0,10µg, vitamina C 29,1mg, folato totale 14,0µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 20,0µg, vitamina K 0,10µg.
+- **Analogia**: `food_succo_di_arancia_raw` (eseguito; componente prevalente della miscela).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169104 --food-id=food_succo_arancia_pompelmo_in_scatola \
+  --name-it="Succo arancia-pompelmo, in scatola o bottiglia, non zuccherato" \
+  --matrix-id=succo_arancia_pompelmo --matrix-description-it="Succo misto arancia-pompelmo, non zuccherato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169104 --food-id=food_succo_arancia_pompelmo_in_scatola \
+  --name-it="Succo arancia-pompelmo, in scatola o bottiglia, non zuccherato" \
+  --matrix-id=succo_arancia_pompelmo --matrix-description-it="Succo misto arancia-pompelmo, non zuccherato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli dall'occhio (cowpeas) surgelati, cotti bolliti e scolati, senza sale — preparato 2026-12-05 dal task (273° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fagioli_occhio_nero_surgelati_bolliti_senza_sale` (nuovo, verificato zero occorrenze; distinto dai cowpeas FRESCHI cotti già eseguiti — qui la forma surgelata, rappresentante del cluster "con/senza sale" scartato in coda). FDC ID 168404 (SR Legacy, "Cowpeas (blackeyes), immature seeds, frozen, cooked, boiled, drained, without salt" — pagina `getfoodfacts.com/food/cowpeas-blackeyes-immature-seeds-frozen-cooked-boiled-drained-without-salt-168404` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 132kcal, proteine 8,49g, grassi 0,66g, carboidrati 23,8g, fibra 6,40g, calcio 23,0mg, ferro 2,12mg, magnesio 50,0mg, zinco 1,42mg, rame 0,18mg, selenio 3,40µg, vitamina C 2,60mg, folato totale 141µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 45,0µg, vitamina K 36,8µg.
+- **Analogia**: `food_cowpeas_comuni_bolliti` (eseguito).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Attributi**: `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=168404 --food-id=food_fagioli_occhio_nero_surgelati_bolliti_senza_sale \
+  --name-it="Fagioli dall'occhio (cowpeas) surgelati, cotti bolliti e scolati, senza sale" \
+  --matrix-id=fagioli_occhio_nero_surgelati_senza_sale --matrix-description-it="Fagioli dall'occhio surgelati, cotti senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_cowpeas_comuni_bolliti \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168404 --food-id=food_fagioli_occhio_nero_surgelati_bolliti_senza_sale \
+  --name-it="Fagioli dall'occhio (cowpeas) surgelati, cotti bolliti e scolati, senza sale" \
+  --matrix-id=fagioli_occhio_nero_surgelati_senza_sale --matrix-description-it="Fagioli dall'occhio surgelati, cotti senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_cowpeas_comuni_bolliti \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli dall'occhio (cowpeas), cime/foglie, cotte bollite e scolate, con sale — preparato 2026-12-05 dal task (273° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cowpeas_foglie_bollite_sale` (nuovo, verificato zero occorrenze; PARTE DIVERSA della pianta — foglie/cime, non i semi/baccelli già coperti — simile a una verdura a foglia più che a un legume). FDC ID 168529 (SR Legacy, "Cowpeas, leafy tips, cooked, boiled, drained, with salt" — pagina `getfoodfacts.com/food/cowpeas-leafy-tips-cooked-boiled-drained-with-salt-168529` dedicata, FDC ID citato esplicitamente). **14/17 nutrienti** (fibra non dichiarata chiaramente dalla fonte — vedi nota pagina —, mancano beta-carotene e vitamina K).
+- **Nutrienti** (per 100g): energia 22,0kcal, proteine 4,67g, grassi 0,10g, carboidrati 2,80g, calcio 69,0mg, ferro 1,09mg, magnesio 62,0mg, zinco 0,24mg, rame 0,15mg, selenio 0,90µg, vitamina C 18,4mg, folato totale 60,0µg, acido folico 0µg, vitamina B12 0µg.
+- **Analogia**: `food_lattuga_burro_raw` (eseguito; verdura a foglia più vicina già in DB, in assenza di un'altra foglia di legume).
+- **Categoria dieta**: `plant_non_fruit` (verdura a foglia).
+- **Attributi**: `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=168529 --food-id=food_cowpeas_foglie_bollite_sale \
+  --name-it="Fagioli dall'occhio, cime/foglie, cotte bollite e scolate, con sale" \
+  --matrix-id=cowpeas_foglie_bollite --matrix-description-it="Cime/foglie di fagiolo dall'occhio, cotte, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_lattuga_burro_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168529 --food-id=food_cowpeas_foglie_bollite_sale \
+  --name-it="Fagioli dall'occhio, cime/foglie, cotte bollite e scolate, con sale" \
+  --matrix-id=cowpeas_foglie_bollite --matrix-description-it="Cime/foglie di fagiolo dall'occhio, cotte, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_lattuga_burro_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Parmigiano, topping grattugiato, senza grassi — preparato 2026-12-05 dal task (273° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_parmigiano_topping_senza_grassi` (nuovo, verificato zero occorrenze; distinto dal parmigiano grattugiato secco a grassi ridotti già eseguito — qui prodotto commerciale fat-free). FDC ID 172206 (SR Legacy, "Parmesan cheese topping, fat free" — pagina `getfoodfacts.com/food/parmesan-cheese-topping-fat-free-172206` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 370kcal, proteine 40,0g, grassi 5,00g, carboidrati 40,0g, fibra 0g, calcio 800mg, ferro 5,00mg, magnesio 40,0mg, zinco 3,00mg, rame 0,020mg, selenio 43,3µg, vitamina C 0mg, folato totale 25,0µg, acido folico 0µg, vitamina B12 1,10µg, beta-carotene 13,0µg, vitamina K 0,40µg.
+- **Analogia**: `food_parmigiano_grattugiato_secco_ridotto_grassi` (eseguito, prodotto commerciale più simile già in DB).
+- **Categoria dieta**: `egg_dairy` (formaggio).
+- **Attributi**: `baseline-cooking-state=dried`.
+
+```
+npm run add-food -- --fdc-id=172206 --food-id=food_parmigiano_topping_senza_grassi \
+  --name-it="Parmigiano, topping grattugiato, senza grassi" \
+  --matrix-id=parmigiano_topping_senza_grassi --matrix-description-it="Parmigiano grattugiato, prodotto commerciale senza grassi" \
+  --baseline-cooking-state=dried --analogy-food-id=food_parmigiano_grattugiato_secco_ridotto_grassi \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172206 --food-id=food_parmigiano_topping_senza_grassi \
+  --name-it="Parmigiano, topping grattugiato, senza grassi" \
+  --matrix-id=parmigiano_topping_senza_grassi --matrix-description-it="Parmigiano grattugiato, prodotto commerciale senza grassi" \
+  --baseline-cooking-state=dried --analogy-food-id=food_parmigiano_grattugiato_secco_ridotto_grassi \
+  --diet-category=egg_dairy --apply
+```
+
 ### Latte fluido 2% grassi, con solidi di latte aggiunti, senza vitamine aggiunte — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_latte_2_percento_solidi_senza_vitamine_raw` (nuovo, verificato zero occorrenze; distinto dalla versione con vitamine A e D aggiunte sopra). FDC ID 172193 (SR Legacy, "Milk, reduced fat, fluid, 2% milkfat, with added nonfat milk solids, without added vitamin A" — pagina `getfoodfacts.com/food/milk-reduced-fat-fluid-2-milkfat-with-added-nonfat-milk-solids-without-added-vit-172193` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano beta-carotene e vitamina K, non riportati dalla fonte).
