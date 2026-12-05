@@ -16,6 +16,75 @@
 
 ## Pronti
 
+### Patate hash brown surgelate, cotte in padella con olio di canola — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_patate_hash_brown_surgelate_padella` (nuovo, verificato zero occorrenze; distinto da `food_potato_raw` già eseguito e da `food_patate_puffs_surgelate_cotte` pronto sopra — qui grattugiata/cotta in padella, non puff al forno). FDC ID 167605 (SR Legacy, "Potatoes, hash brown, refrigerated, prepared, pan-fried in canola oil" — pagina `getfoodfacts.com/food/potatoes-hash-brown-refrigerated-prepared-pan-fried-in-canola-oil-167605` dedicata, FDC ID e dataType citati esplicitamente). **13/17 nutrienti** (mancano selenio, folato totale, acido folico, beta-carotene).
+- **Nutrienti** (per 100g): energia 242kcal, proteine 3,24g, grassi 10,3g, carboidrati 34,0g, fibra 3,60g, calcio 10,0mg, ferro 0,74mg, magnesio 32,0mg, zinco 0,63mg, rame 0,11mg, vitamina C 2,70mg, vitamina B12 0µg (esplicito), vitamina K 19,6µg.
+- **Analogia**: `food_potato_raw` (già eseguito sul DB reale) — stesso ortaggio base, qui trasformato (grattugiato, surgelato, fritto in padella).
+- **Categoria dieta**: `plant_non_fruit` (tubero trasformato, cotto in olio vegetale di canola).
+- **Attributi**: `baseline-cooking-state=fried`, `botanical-family=Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=167605 --food-id=food_patate_hash_brown_surgelate_padella \
+  --name-it="Patate hash brown surgelate, cotte in padella con olio di canola" \
+  --matrix-id=patate_hash_brown_surgelate_padella --matrix-description-it="Patate hash brown surgelate cotte in padella" \
+  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167605 --food-id=food_patate_hash_brown_surgelate_padella \
+  --name-it="Patate hash brown surgelate, cotte in padella con olio di canola" \
+  --matrix-id=patate_hash_brown_surgelate_padella --matrix-description-it="Patate hash brown surgelate cotte in padella" \
+  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Zucca, preparato per torta (pie mix), in scatola — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_zucca_pie_mix_in_scatola` (nuovo, verificato zero occorrenze; distinto da `food_pumpkin_raw` (FDC 168448, già eseguito) — qui zucca in purea con zucchero/spezie, preparato industriale per torta, non zucca semplice). FDC ID 169273 (SR Legacy, "Pumpkin pie mix, canned" — pagina `getfoodfacts.com/food/pumpkin-pie-mix-canned-169273` dedicata, FDC ID e dataType citati esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene — la pagina riporta solo vitamina A RAE 415µg, non convertibile senza assunzioni).
+- **Nutrienti** (per 100g): energia 104kcal, proteine 1,09g, grassi 0,13g, carboidrati 26,4g, fibra 8,30g, calcio 37,0mg, ferro 1,06mg, magnesio 16,0mg, zinco 0,27mg, rame 0,068mg, selenio 1,10µg, vitamina C 3,50mg, folato totale 35,0µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito).
+- **Analogia**: `food_pumpkin_raw` (già eseguito sul DB reale) — stesso ortaggio base, qui purea zuccherata e speziata in scatola.
+- **Categoria dieta**: `plant_non_fruit` (purea di zucca con zucchero e spezie, nessun ingrediente animale nel nome/categoria).
+- **Attributi**: `baseline-cooking-state=raw` (conserva già cotta in scatola ma non ulteriormente trasformata, coerente con la convenzione usata per altre puree in scatola), `botanical-family=Cucurbitaceae`.
+
+```
+npm run add-food -- --fdc-id=169273 --food-id=food_zucca_pie_mix_in_scatola \
+  --name-it="Zucca, preparato per torta (pie mix), in scatola" \
+  --matrix-id=zucca_pie_mix_in_scatola --matrix-description-it="Zucca preparato per torta, in scatola" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pumpkin_raw \
+  --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169273 --food-id=food_zucca_pie_mix_in_scatola \
+  --name-it="Zucca, preparato per torta (pie mix), in scatola" \
+  --matrix-id=zucca_pie_mix_in_scatola --matrix-description-it="Zucca preparato per torta, in scatola" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pumpkin_raw \
+  --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply
+```
+
+### Sformato di spinaci (soufflé) — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_sformato_di_spinaci` (nuovo, verificato zero occorrenze). FDC ID 170494 (SR Legacy, "Spinach souffle" — pagina `getfoodfacts.com/food/spinach-souffle-170494` dedicata, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 172kcal, proteine 7,89g, grassi 12,9g, carboidrati 5,90g, fibra 0,70g, calcio 165mg, ferro 1,19mg, magnesio 30,0mg, zinco 0,85mg, rame 0,059mg, selenio 11,1µg, vitamina C 7,30mg, folato totale 73,0µg, acido folico 6,00µg, vitamina B12 0,40µg, vitamina K 127µg (fillochinone), beta-carotene 1493µg.
+- **Categoria dieta**: `egg_dairy` — non guesswork: la pagina riporta esplicitamente colesterolo 118mg/100g e lattosio 1,51g/100g, valori nutrizionali che da soli confermano presenza di uova e latte/formaggio (un soufflé richiede per definizione uova montate), non deducibili da nome o categoria soltanto.
+- **Analogia**: `food_uova_danatra_raw` (già eseguito sul DB reale) — unico alimento a base d'uovo presente nel DB, usato come riferimento categorico per attributi (nessuna famiglia botanica applicabile, piatto composito uovo+latticini+verdura).
+- **Attributi**: `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=170494 --food-id=food_sformato_di_spinaci \
+  --name-it="Sformato di spinaci (souffle)" \
+  --matrix-id=sformato_di_spinaci --matrix-description-it="Sformato di spinaci (souffle)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_uova_danatra_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170494 --food-id=food_sformato_di_spinaci \
+  --name-it="Sformato di spinaci (souffle)" \
+  --matrix-id=sformato_di_spinaci --matrix-description-it="Sformato di spinaci (souffle)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_uova_danatra_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Sottaceti misti stile chowchow (cavolfiore, cipolla, senape), dolci — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_sottaceti_chowchow` (nuovo, verificato zero occorrenze). FDC ID 169397 (SR Legacy, "Pickles, chowchow, with cauliflower onion mustard, sweet" — pagina `getfoodfacts.com/food/pickles-chowchow-with-cauliflower-onion-mustard-sweet-169397` dedicata, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
