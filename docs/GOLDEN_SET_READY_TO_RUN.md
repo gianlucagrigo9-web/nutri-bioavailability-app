@@ -16,6 +16,168 @@
 
 ## Pronti
 
+### Lasagna vegetariana, surgelata, cotta — preparato 2026-12-05 dal task (266° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_lasagna_vegetariana_surgelata_cotta` (nuovo, verificato zero occorrenze). FDC ID 172106 (SR Legacy, "Lasagna, Vegetable, frozen, baked" — pagina `getfoodfacts.com/food/lasagna-vegetable-frozen-baked-172106` dedicata, FDC ID e dataType citati esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 139kcal, proteine 6,87g, grassi 6,04g, carboidrati 14,2g, fibra 1,90g, calcio 150mg, ferro 0,55mg, magnesio 21,0mg, zinco 0,87mg, rame 0,073mg, selenio 14,1µg, vitamina C 1,10mg, folato totale 14,0µg, acido folico 1,00µg, vitamina B12 0,59µg, vitamina K 17,8µg, beta-carotene 256µg.
+- **Analogia**: `food_formaggio_cheddar_raw` (già eseguito) — categoria dieta dedotta da colesterolo 14,0mg/100g e calcio 150mg/100g riportati in scheda (nessuna fonte animale possibile per questi valori in un piatto "vegetable"), non indovinata, stessa logica del precedente "sformato di spinaci" (265° lotto).
+- **Categoria dieta**: `egg_dairy` (formaggio/uovo nella pasta, nessuna carne nel nome o nei nutrienti).
+- **Attributi**: `baseline-cooking-state=cooked` (surgelato poi cotto in forno).
+
+```
+npm run add-food -- --fdc-id=172106 --food-id=food_lasagna_vegetariana_surgelata_cotta \
+  --name-it="Lasagna vegetariana, surgelata, cotta" \
+  --matrix-id=lasagna_vegetariana_surgelata --matrix-description-it="Lasagna vegetariana, surgelata, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172106 --food-id=food_lasagna_vegetariana_surgelata_cotta \
+  --name-it="Lasagna vegetariana, surgelata, cotta" \
+  --matrix-id=lasagna_vegetariana_surgelata --matrix-description-it="Lasagna vegetariana, surgelata, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Bratwurst di vitello, cotto — preparato 2026-12-05 dal task (266° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_bratwurst_di_vitello_cotto` (nuovo, verificato zero occorrenze). FDC ID 174595 (SR Legacy — pagina `tools.myfooddata.com/print/174595` che linka esplicitamente `fdc.nal.usda.gov/food-details/174595/nutrients`, stesso ID confermato). **16/17 nutrienti** (manca vitamina K).
+- **Nutrienti** (per 100g): energia 341kcal, proteine 14,0g, grassi 31,7g, carboidrati 0g, fibra 0g, calcio 11,0mg, ferro 0,74mg, magnesio 16,0mg, zinco 2,10mg, rame 0,080mg, selenio 19,2µg, vitamina C 0mg, folato totale 9,00µg, acido folico 0µg, vitamina B12 0,98µg, beta-carotene 0µg.
+- **Analogia**: `food_vitello_cotto` (stessa specie, stesso stato di cottura, già eseguito).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is_heme_iron` (presente), `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=174595 --food-id=food_bratwurst_di_vitello_cotto \
+  --name-it="Bratwurst di vitello, cotto" \
+  --matrix-id=bratwurst_di_vitello --matrix-description-it="Bratwurst di vitello" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_vitello_cotto \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=174595 --food-id=food_bratwurst_di_vitello_cotto \
+  --name-it="Bratwurst di vitello, cotto" \
+  --matrix-id=bratwurst_di_vitello --matrix-description-it="Bratwurst di vitello" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_vitello_cotto \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Maccheroni al formaggio, in scatola (per microonde) — preparato 2026-12-05 dal task (266° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_maccheroni_al_formaggio_in_scatola_microonde` (nuovo, verificato zero occorrenze). FDC ID 173337 (SR Legacy, "Macaroni and Cheese, canned, microwavable" — pagina `getfoodfacts.com/food/macaroni-and-cheese-canned-microwavable-173337` dedicata, FDC ID e dataType citati esplicitamente). **13/17 nutrienti** (mancano folato totale, acido folico, vitamina K, beta-carotene).
+- **Nutrienti** (per 100g): energia 134kcal, proteine 5,98g, grassi 5,99g, carboidrati 14,0g, fibra 0,40g, calcio 57,0mg, ferro 0,91mg, magnesio 13,0mg, zinco 0,55mg, rame 0,26mg, selenio 11,5µg, vitamina C 0mg, vitamina B12 0,090µg.
+- **Analogia**: `food_formaggio_cheddar_raw` (formaggio come ingrediente caratterizzante, già eseguito).
+- **Categoria dieta**: `egg_dairy` (pasta+formaggio, nessuna carne nel nome).
+- **Attributi**: `baseline-cooking-state=canned`.
+- **Nota variante**: distinta da "Macaroni and Cheese, canned entree" FDC 173325 (stessa famiglia di prodotto, forma "entree" vs "microwavable" — non ricercata singolarmente, vedi ⚠ in coda).
+
+```
+npm run add-food -- --fdc-id=173337 --food-id=food_maccheroni_al_formaggio_in_scatola_microonde \
+  --name-it="Maccheroni al formaggio, in scatola (per microonde)" \
+  --matrix-id=maccheroni_al_formaggio_in_scatola --matrix-description-it="Maccheroni al formaggio, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173337 --food-id=food_maccheroni_al_formaggio_in_scatola_microonde \
+  --name-it="Maccheroni al formaggio, in scatola (per microonde)" \
+  --matrix-id=maccheroni_al_formaggio_in_scatola --matrix-description-it="Maccheroni al formaggio, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Sugo al naturale di manzo (au jus), in scatola — preparato 2026-12-05 dal task (266° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_sugo_au_jus_manzo_in_scatola` (nuovo, verificato zero occorrenze). FDC ID 171168 (SR Legacy, "Gravy, au jus, canned" — pagina `getfoodfacts.com/food/gravy-au-jus-canned-171168` dedicata, FDC ID e dataType citati esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene).
+- **Nutrienti** (per 100g): energia 16,0kcal, proteine 1,20g, grassi 0,20g, carboidrati 2,50g, fibra 0g, calcio 4,00mg, ferro 0,60mg, magnesio 2,00mg, zinco 1,00mg, rame 0,10mg, selenio 0,40µg, vitamina C 1,00mg, folato totale 2,00µg, acido folico 0µg, vitamina B12 0,10µg.
+- **Analogia**: `food_bistecca_di_manzo_cotta` (sugo ricavato dai succhi di cottura della carne bovina, già eseguito).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is_heme_iron` (presente, derivato da manzo), `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=171168 --food-id=food_sugo_au_jus_manzo_in_scatola \
+  --name-it="Sugo al naturale di manzo (au jus), in scatola" \
+  --matrix-id=sugo_au_jus_manzo --matrix-description-it="Sugo au jus di manzo, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=171168 --food-id=food_sugo_au_jus_manzo_in_scatola \
+  --name-it="Sugo al naturale di manzo (au jus), in scatola" \
+  --matrix-id=sugo_au_jus_manzo --matrix-description-it="Sugo au jus di manzo, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Spalmabile di pollo (chicken spread) — preparato 2026-12-05 dal task (266° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_spalmabile_di_pollo_cotto` (nuovo, verificato zero occorrenze). FDC ID 173858 (SR Legacy, "Chicken spread" — pagina `getfoodfacts.com/food/chicken-spread-173858` dedicata, FDC ID e dataType citati esplicitamente). **16/17 nutrienti** (manca vitamina K).
+- **Nutrienti** (per 100g): energia 158kcal, proteine 18,0g, grassi 17,6g, carboidrati 4,05g, fibra 0,30g, calcio 16,0mg, ferro 0,87mg, magnesio 12,0mg, zinco 1,15mg, rame 0,040mg, selenio 10,8µg, vitamina C 0mg, folato totale 3,00µg, acido folico 0µg, vitamina B12 0,13µg, beta-carotene 0µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (pollo cotto, già eseguito) — nessuna ambiguità di categoria dieta come nei casi "meatless"/"vegetarian" marcati ⚠ in lotti precedenti: qui il nome del prodotto conferma l'ingrediente animale primario (pollo), non un sostituto.
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is_heme_iron` (presente), `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173858 --food-id=food_spalmabile_di_pollo_cotto \
+  --name-it="Spalmabile di pollo (chicken spread)" \
+  --matrix-id=spalmabile_di_pollo --matrix-description-it="Spalmabile di pollo, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=173858 --food-id=food_spalmabile_di_pollo_cotto \
+  --name-it="Spalmabile di pollo (chicken spread)" \
+  --matrix-id=spalmabile_di_pollo --matrix-description-it="Spalmabile di pollo, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Succo di mandarino, crudo (spremuto) — preparato 2026-12-05 dal task (266° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_succo_di_mandarino_raw` (nuovo, verificato zero occorrenze). FDC ID 169925 (SR Legacy, "Tangerine juice, raw" — pagina `getfoodfacts.com/food/tangerine-juice-raw-169925` dedicata, FDC ID e dataType citati esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 43,0kcal, proteine 0,50g, grassi 0,20g, carboidrati 10,1g, fibra 0,20g, calcio 18,0mg, ferro 0,20mg, magnesio 8,00mg, zinco 0,030mg, rame 0,025mg, selenio 0,10µg, vitamina C 31,0mg, folato totale 5,00µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito), vitamina K 0µg (esplicito), beta-carotene 38,0µg.
+- **Analogia**: `food_succo_di_arancia_raw` (stesso genere *Citrus*, stessa forma di lavorazione — succo spremuto —, già eseguito sul DB reale).
+- **Categoria dieta**: `plant_non_fruit` (succo, non frutta fresca nella definizione restrittiva PRD §4.9 — stessa logica già applicata a `food_succo_di_arancia_raw`/`food_succo_di_limone_raw`/`food_succo_di_pompelmo_rosa_raw`, tutti già eseguiti).
+- **Attributi**: `botanical_family=Rutaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (spremitura disgrega la matrice), `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169925 --food-id=food_succo_di_mandarino_raw \
+  --name-it="Succo di mandarino, crudo (spremuto)" \
+  --matrix-id=succo_di_mandarino --matrix-description-it="Succo di mandarino, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --botanical-family=Rutaceae --carotenoid-matrix-state=cooked_or_disrupted
+```
+```
+npm run add-food -- --fdc-id=169925 --food-id=food_succo_di_mandarino_raw \
+  --name-it="Succo di mandarino, crudo (spremuto)" \
+  --matrix-id=succo_di_mandarino --matrix-description-it="Succo di mandarino, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --botanical-family=Rutaceae --carotenoid-matrix-state=cooked_or_disrupted --apply
+```
+
+### Purea di lamponi, senza semi — preparato 2026-12-05 dal task (266° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_purea_lamponi_senza_semi_raw` (nuovo, verificato zero occorrenze; distinto dalla versione "con semi" FDC 167809, vedi ⚠ in coda). FDC ID 167808 (SR Legacy, "Raspberries, puree, seedless" — pagina `getfoodfacts.com/food/raspberries-puree-seedless-167808` dedicata, FDC ID e dataType citati esplicitamente). **13/17 nutrienti** (mancano selenio, acido folico, vitamina B12, vitamina K).
+- **Nutrienti** (per 100g): energia 41,0kcal, proteine 1,02g, grassi 0,87g, carboidrati 7,99g, fibra 0,90g, calcio 14,0mg, ferro 1,08mg, magnesio 15,0mg, zinco 0,18mg, rame 0,068mg, vitamina C 6,40mg, folato totale 29,0µg, beta-carotene 8,00µg.
+- **Analogia**: `food_lamponi_raw` (stesso genere *Rubus*, forma purea invece di fresco, già eseguito).
+- **Categoria dieta**: `plant_non_fruit` (purea, non frutta fresca nella definizione restrittiva PRD §4.9 — stessa logica di `food_more_in_scatola_sciroppo`, già eseguito, e dei succhi di frutta).
+- **Attributi**: `botanical_family=Rosaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (matrice disgregata dalla pureatura), `baseline-cooking-state=raw` (nessuna cottura, solo lavorazione meccanica).
+
+```
+npm run add-food -- --fdc-id=167808 --food-id=food_purea_lamponi_senza_semi_raw \
+  --name-it="Purea di lamponi, senza semi" \
+  --matrix-id=purea_lamponi --matrix-description-it="Purea di lamponi, senza semi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lamponi_raw \
+  --diet-category=plant_non_fruit --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted
+```
+```
+npm run add-food -- --fdc-id=167808 --food-id=food_purea_lamponi_senza_semi_raw \
+  --name-it="Purea di lamponi, senza semi" \
+  --matrix-id=purea_lamponi --matrix-description-it="Purea di lamponi, senza semi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lamponi_raw \
+  --diet-category=plant_non_fruit --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted --apply
+```
+
 ### Succotash (mais e fagioli di Lima), crudo — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_succotash_mais_fagioli_lima_raw` (nuovo, verificato zero occorrenze). FDC ID 169300 (SR Legacy, "Succotash, (corn and limas), raw" — pagina `getfoodfacts.com/food/succotash-corn-and-limas-raw-169300` dedicata, FDC ID e dataType citati esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene).
