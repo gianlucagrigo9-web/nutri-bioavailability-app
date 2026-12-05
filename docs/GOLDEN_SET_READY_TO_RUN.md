@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Pollo, carne scura, coscia (thigh), carne e pelle, con soluzione aggiunta, cotta (brasata) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_coscia_scura_soluzione_cotto_brasato` (nuovo, verificato zero occorrenze; distinto da `food_pollo_coscia_scura_soluzione_cotto_arrosto` FDC 174505, già "pronto" in coda, stesso taglio/soluzione ma cottura arrosto non brasata). FDC ID 172862 (SR Legacy, "Chicken, dark meat, thigh, meat and skin, with added solution, cooked, braised" — `tools.myfooddata.com/nutrition-facts/172862/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 215,3kcal, proteine 20,7g, grassi 14,6g, carboidrati 0,21g, fibra 0g, calcio 12,0mg, ferro 0,98mg, magnesio 20,9mg, zinco 1,65mg, rame 0,05mg, selenio 24,7µg, vitamina C 0mg, folato totale 4,0µg, acido folico 0µg, vitamina B12 0,32µg, beta-carotene 0µg, vitamina K 0,31µg.
+- **Analogia**: `food_pollo_coscia_scura_soluzione_cotto_arrosto` (stesso taglio/soluzione, qui cottura diversa — brasata invece di arrosto).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172862 --food-id=food_pollo_coscia_scura_soluzione_cotto_brasato \
+  --name-it="Pollo, carne scura, coscia, carne e pelle, con soluzione aggiunta, cotta (brasata)" \
+  --matrix-id=pollo_coscia_scura_soluzione --matrix-description-it="Pollo, coscia scura, carne e pelle, con soluzione aggiunta" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_coscia_scura_soluzione_cotto_arrosto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172862 --food-id=food_pollo_coscia_scura_soluzione_cotto_brasato \
+  --name-it="Pollo, carne scura, coscia, carne e pelle, con soluzione aggiunta, cotta (brasata)" \
+  --matrix-id=pollo_coscia_scura_soluzione --matrix-description-it="Pollo, coscia scura, carne e pelle, con soluzione aggiunta" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_coscia_scura_soluzione_cotto_arrosto \
+  --diet-category=meat_fish --apply
+```
+
 ### Maiale, lonza, blade (chops), bone-in, solo magro, cotta (alla griglia) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_maiale_lonza_blade_chop_bonein_magra_cotta_griglia` (nuovo, verificato zero occorrenze; distinto da `food_maiale_lonza_blade_raw` FDC 169194, stesso taglio ma crudo). FDC ID 168236 (SR Legacy, "Pork, fresh, loin, blade (chops), bone-in, separable lean only, cooked, broiled" — `tools.myfooddata.com/nutrition-facts/168236/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **17/17 nutrienti completo**.
