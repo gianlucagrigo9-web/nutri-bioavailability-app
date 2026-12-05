@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Fagioli dall'occhio, freschi/immaturi, cotti (bolliti, scolati), senza sale — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fagioli_occhio_nero_freschi_cotti_senza_sale` (nuovo, verificato zero occorrenze; distinto da `food_fagioli_occhio_nero_freschi_cotti_sale` FDC 168526, stesso prodotto ma con sale aggiunto, già "pronto" in coda). FDC ID 168402 (SR Legacy, "Cowpeas (blackeyes), immature seeds, cooked, boiled, drained, without salt" — pagina `getfoodfacts.com/food/cowpeas-blackeyes-immature-seeds-cooked-boiled-drained-without-salt-168402` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 97,0kcal, proteine 3,17g, grassi 0,38g, carboidrati 20,3g, fibra 5,00g, calcio 128mg, ferro 1,12mg, magnesio 52,0mg, zinco 1,03mg, rame 0,13mg, selenio 2,50µg, vitamina C 2,20mg, folato totale 127µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 475µg, vitamina K 26,6µg.
+- **Analogia**: `food_cowpeas_comuni_bolliti` (verificato in `lotti_alimenti/lotto_*_applica.txt`, stessa specie, maturità diversa — semi maturi secchi invece di semi immaturi freschi).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Attributi**: `baseline-cooking-state=cooked`, `botanical-family=Fabaceae`.
+
+```
+npm run add-food -- --fdc-id=168402 --food-id=food_fagioli_occhio_nero_freschi_cotti_senza_sale \
+  --name-it="Fagioli dall'occhio, freschi (semi immaturi), cotti (bolliti, scolati), senza sale" \
+  --matrix-id=fagioli_occhio_nero_freschi_cotti --matrix-description-it="Fagioli dall'occhio freschi, cotti" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cowpeas_comuni_bolliti \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168402 --food-id=food_fagioli_occhio_nero_freschi_cotti_senza_sale \
+  --name-it="Fagioli dall'occhio, freschi (semi immaturi), cotti (bolliti, scolati), senza sale" \
+  --matrix-id=fagioli_occhio_nero_freschi_cotti --matrix-description-it="Fagioli dall'occhio freschi, cotti" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cowpeas_comuni_bolliti \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Pollo, carne scura, coscia (thigh), solo carne, con soluzione aggiunta, cruda — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_pollo_coscia_scura_soluzione_crudo_solo_carne` (nuovo, verificato zero occorrenze; distinto da `food_pollo_coscia_scura_soluzione_cotto_brasato`/`_arrosto` sopra che includono la pelle). FDC ID 172859 (SR Legacy, "Chicken, dark meat, thigh, meat only, with added solution, raw" — `tools.myfooddata.com/nutrition-facts/172859/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **17/17 nutrienti completo**.
