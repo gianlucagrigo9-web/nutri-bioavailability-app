@@ -16,6 +16,30 @@
 
 ## Pronti
 
+### Succo di limone da concentrato, in scatola o in bottiglia (generico, senza marca) — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_succo_limone_concentrato_generico` (nuovo, verificato zero occorrenze). FDC ID 167748 (SR Legacy, "Lemon juice from concentrate, canned or bottled" — fonte `tools.myfooddata.com/print/167748/100g`, URL e link FDC diretto entrambi su 167748). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 17,0kcal, proteine 0,45g, grassi 0,07g, carboidrati 5,6g, fibra 0,7g, calcio 10,0mg, ferro 0,06mg, magnesio 7,0mg, zinco 0,19mg, rame 0,02mg, selenio 0,1µg, vitamina C 14,3mg, folato totale 9,0µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 0µg, vitamina K 0,1µg.
+- **Analogia**: `food_succo_di_limone_raw` (gia' eseguito, stessa categoria succo di limone).
+- **Categoria dieta**: `plant_non_fruit` (succo di frutta).
+- **Attributi**: `baseline-cooking-state=raw`.
+- **Variante correlata (non duplicata, prodotto diverso)**: FDC 167801/167802 "Lemon juice from concentrate, bottled, CONCORD/REAL LEMON" — versioni di marca gia' preparate in lotto precedente; questa voce e' la versione generica senza marca.
+
+```
+npm run add-food -- --fdc-id=167748 --food-id=food_succo_limone_concentrato_generico \
+  --name-it="Succo di limone da concentrato, in scatola o in bottiglia" \
+  --matrix-id=succo_limone_concentrato_generico --matrix-description-it="Succo di limone da concentrato, generico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167748 --food-id=food_succo_limone_concentrato_generico \
+  --name-it="Succo di limone da concentrato, in scatola o in bottiglia" \
+  --matrix-id=succo_limone_concentrato_generico --matrix-description-it="Succo di limone da concentrato, generico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Latte fluido, a basso contenuto di sodio — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_latte_basso_sodio_raw` (nuovo, verificato zero occorrenze). FDC ID 170875 (SR Legacy, "Milk, low sodium, fluid" — pagina `getfoodfacts.com/food/milk-low-sodium-fluid-170875` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti**.
