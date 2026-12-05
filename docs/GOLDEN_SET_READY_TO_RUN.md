@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Succo di lime, in scatola o in bottiglia, non zuccherato — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_succo_lime_in_scatola_non_zuccherato` (nuovo, verificato zero occorrenze). FDC ID 168157 (SR Legacy, "Lime juice, canned or bottled, unsweetened" — fonte `tools.myfooddata.com/print/168157/100g`, FDC confermato da URL e link sorgente USDA diretto). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 21kcal, proteine 0,25g, grassi 0,23g, carboidrati 6,7g, fibra 0,4g, calcio 12mg, ferro 0,23mg, magnesio 7mg, zinco 0,06mg, rame 0,03mg, selenio 0,1µg, vitamina C 6,4mg, folato totale 8µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 10µg, vitamina K 0,5µg.
+- **Analogia**: `food_succo_di_lime_raw` (gia' eseguito, stessa categoria succo di lime, qui conservato in scatola/bottiglia).
+- **Categoria dieta**: `plant_non_fruit` (succo di frutta).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168157 --food-id=food_succo_lime_in_scatola_non_zuccherato \
+  --name-it="Succo di lime, in scatola o in bottiglia, non zuccherato" \
+  --matrix-id=succo_lime_in_scatola_non_zuccherato --matrix-description-it="Succo di lime, in scatola o in bottiglia, non zuccherato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_lime_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168157 --food-id=food_succo_lime_in_scatola_non_zuccherato \
+  --name-it="Succo di lime, in scatola o in bottiglia, non zuccherato" \
+  --matrix-id=succo_lime_in_scatola_non_zuccherato --matrix-description-it="Succo di lime, in scatola o in bottiglia, non zuccherato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_lime_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Mais dolce giallo in scatola, a chicco intero, solidi sgocciolati (non sciacquato) — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_mais_dolce_in_scatola_sgranato_non_sciacquato` (nuovo, verificato zero occorrenze; distinto da `food_mais_dolce_in_scatola` gia' nel DB che e' la variante "sciacquata con acqua di rubinetto", FDC 168397). FDC ID 169214 (SR Legacy, "Corn, sweet, yellow, canned, whole kernel, drained solids" — fonte `tools.myfooddata.com/print/169214/100g`, FDC confermato da URL e link sorgente USDA diretto). **17/17 nutrienti completo**.
