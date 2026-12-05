@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Pollo, carne scura, fuso (drumstick) con pelle, con soluzione aggiunta, crudo — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_fuso_scuro_soluzione_raw` (nuovo, verificato zero occorrenze). FDC ID 172860 (SR Legacy, "Chicken, dark meat, drumstick, meat and skin, with added solution, raw" — pagina `getfoodfacts.com/food/chicken-dark-meat-drumstick-meat-and-skin-with-added-solution-raw-172860` dedicata, FDC ID citato esplicitamente). **16/17 nutrienti** (manca il totale di vitamina K; solo menachinone-4 11,0µg e fillochinone 0µg).
+- **Nutrienti** (per 100g): energia 146kcal, proteine 18,0g, grassi 8,24g, carboidrati 0g, fibra 0g, calcio 8,00mg, ferro 0,69mg, magnesio 15,0mg, zinco 1,80mg, rame 0,057mg, selenio 20,8µg, vitamina C 0mg, folato totale 3,00µg, acido folico 0µg, vitamina B12 0,45µg, beta-carotene 0µg.
+- **Analogia**: `food_pollo_fuso_pelle_raw` (gia' eseguito, stesso taglio crudo senza soluzione aggiunta).
+- **Categoria dieta**: `meat_fish` (pollame; "soluzione aggiunta" e' acqua/sale iniettati per umidita', non altera la categoria dieta — stessa convenzione gia' usata per le varianti cotte).
+- **Attributi**: `baseline-cooking-state=raw`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=172860 --food-id=food_pollo_fuso_scuro_soluzione_raw \
+  --name-it="Pollo, fuso con pelle, con soluzione aggiunta, crudo" \
+  --matrix-id=pollo_fuso_scuro_soluzione_raw --matrix-description-it="Pollo, fuso con soluzione aggiunta, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pollo_fuso_pelle_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172860 --food-id=food_pollo_fuso_scuro_soluzione_raw \
+  --name-it="Pollo, fuso con pelle, con soluzione aggiunta, crudo" \
+  --matrix-id=pollo_fuso_scuro_soluzione_raw --matrix-description-it="Pollo, fuso con soluzione aggiunta, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pollo_fuso_pelle_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Latte fluido, 1% grassi, proteine fortificate, con vitamina A e D aggiunte — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_latte_1_proteine_fortificato_vitad_raw` (nuovo, verificato zero occorrenze). FDC ID 171268 (SR Legacy, "Milk, lowfat, fluid, 1% milkfat, protein fortified, with added vitamin A and vitamin D" — pagina `getfoodfacts.com/food/milk-lowfat-fluid-1-milkfat-protein-fortified-with-added-vitamin-a-and-vitamin-d-171268` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano beta-carotene e vitamina K).
