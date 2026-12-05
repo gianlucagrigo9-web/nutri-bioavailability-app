@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Manzo, chuck eye roast, disossato, America's Beef Roast, magro e grasso, tutti i gradi, crudo — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_eye_roast_lean_fat_raw` (nuovo, verificato zero occorrenze; rappresentante del cluster di grado "chuck eye roast, America's Beef Roast" — variante "choice" scartata in coda). FDC ID 168660 (SR Legacy, "Beef, chuck eye roast, boneless, America's Beef Roast, separable lean and fat, trimmed to 0\" fat, all grades, raw" — `tools.myfooddata.com/print/168660/100g`, FDC confermato da URL e link sorgente USDA). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 180kcal, proteine 19,2g, grassi 11,5g, carboidrati 0g, fibra 0g, calcio 17mg, ferro 2,1mg, magnesio 19mg, zinco 7,5mg, rame 0,06mg, selenio 20,6µg, vitamina C 0mg, folato totale 3µg, acido folico 0µg, vitamina B12 2,7µg, beta-carotene 0µg, vitamina K 1,5µg.
+- **Analogia**: `food_manzo_chuck_eye_roll_nz_magro_raw` (verificato in `lotti_alimenti/lotto_*_applica.txt`, stessa famiglia di taglio chuck eye, crudo).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168660 --food-id=food_manzo_chuck_eye_roast_lean_fat_raw \
+  --name-it="Manzo, chuck eye roast, disossato, America's Beef Roast, magro e grasso, tutti i gradi, crudo" \
+  --matrix-id=manzo_chuck_eye_roast_lean_fat --matrix-description-it="Manzo, chuck eye roast, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_manzo_chuck_eye_roll_nz_magro_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168660 --food-id=food_manzo_chuck_eye_roast_lean_fat_raw \
+  --name-it="Manzo, chuck eye roast, disossato, America's Beef Roast, magro e grasso, tutti i gradi, crudo" \
+  --matrix-id=manzo_chuck_eye_roast_lean_fat --matrix-description-it="Manzo, chuck eye roast, magro e grasso" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_manzo_chuck_eye_roll_nz_magro_raw \
+  --diet-category=meat_fish --apply
+```
+
 ### Fagioli dall'occhio, freschi/immaturi, cotti (bolliti, scolati), senza sale — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_fagioli_occhio_nero_freschi_cotti_senza_sale` (nuovo, verificato zero occorrenze; distinto da `food_fagioli_occhio_nero_freschi_cotti_sale` FDC 168526, stesso prodotto ma con sale aggiunto, già "pronto" in coda). FDC ID 168402 (SR Legacy, "Cowpeas (blackeyes), immature seeds, cooked, boiled, drained, without salt" — pagina `getfoodfacts.com/food/cowpeas-blackeyes-immature-seeds-cooked-boiled-drained-without-salt-168402` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
