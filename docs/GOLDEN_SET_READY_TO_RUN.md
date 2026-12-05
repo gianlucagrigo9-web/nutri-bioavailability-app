@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Pollo, carne scura, fuso (drumstick) con pelle, con soluzione aggiunta, cotto arrosto — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_fuso_scuro_soluzione_cotto_arrosto` (nuovo, verificato zero occorrenze). FDC ID 172861 (SR Legacy, "Chicken, dark meat, drumstick, meat and skin, with added solution, cooked, roasted" — pagina `getfoodfacts.com/food/chicken-dark-meat-drumstick-meat-and-skin-with-added-solution-cooked-roasted-172861` dedicata, FDC ID citato esplicitamente). **16/17 nutrienti** (manca il totale di vitamina K; il record elenca solo menachinone-4 13,5µg e fillochinone 0µg, senza totale combinato).
+- **Nutrienti** (per 100g): energia 180kcal, proteine 24,7g, grassi 9,00g, carboidrati 0,050g, fibra 0g, calcio 13,0mg, ferro 1,11mg, magnesio 20,0mg, zinco 2,50mg, rame 0,079mg, selenio 29,5µg, vitamina C 0mg, folato totale 4,00µg, acido folico 0µg, vitamina B12 0,43µg, beta-carotene 0µg.
+- **Analogia**: `food_pollo_fuso_pelle_arrosto` (gia' eseguito, stesso taglio e stessa cottura, senza soluzione aggiunta).
+- **Categoria dieta**: `meat_fish` (pollame; "soluzione aggiunta" e' acqua/sale iniettati per umidita', prodotto comune al dettaglio USA, non altera la categoria dieta — stessa convenzione gia' usata per la variante brasata).
+- **Attributi**: `baseline-cooking-state=cooked`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=172861 --food-id=food_pollo_fuso_scuro_soluzione_cotto_arrosto \
+  --name-it="Pollo, fuso con pelle, con soluzione aggiunta, cotto arrosto" \
+  --matrix-id=pollo_fuso_scuro_soluzione_cotto_arrosto --matrix-description-it="Pollo, fuso con soluzione aggiunta, cotto arrosto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_pelle_arrosto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172861 --food-id=food_pollo_fuso_scuro_soluzione_cotto_arrosto \
+  --name-it="Pollo, fuso con pelle, con soluzione aggiunta, cotto arrosto" \
+  --matrix-id=pollo_fuso_scuro_soluzione_cotto_arrosto --matrix-description-it="Pollo, fuso con soluzione aggiunta, cotto arrosto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_pelle_arrosto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Maiale, coscia (ham) intera, magra e grassa, cruda — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_maiale_coscia_intera_magra_grassa_raw` (nuovo, verificato zero occorrenze; distinto da `food_maiale_coscia_raw` gia' nel DB che e' il trim "lean only" della stessa coscia, FDC 168224). FDC ID 168222 (SR Legacy, "Pork, fresh, leg (ham), whole, separable lean and fat, raw" — pagina `getfoodfacts.com/food/pork-fresh-leg-ham-whole-separable-lean-and-fat-raw-168222` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano beta-carotene e vitamina K).
