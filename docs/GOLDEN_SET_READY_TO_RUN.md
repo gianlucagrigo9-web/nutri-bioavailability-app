@@ -16,6 +16,421 @@
 
 ## Pronti
 
+### Manzo, bistecca chuck eye disossata, solo magro, tutti i gradi, cruda — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_eye_bistecca_disossata_magra_all_grades_raw` (nuovo, verificato zero occorrenze; distinto dalla bistecca magra+grassa già pronta nel 275°/276° lotto). FDC ID 170804 (SR Legacy, "Beef, chuck eye steak, boneless, separable lean only, trimmed to 0" fat, all grades, raw" — NBD ID 23080 = ndb_number esatto della riga USDA_CHECKLIST.csv, confermato su `recipal.com/ingredients/6831-...`; **valori convertiti da porzione 1 bistecca/384g**, cross-verificati con `tools.myfooddata.com/nutrition-comparison/170804/wt1/1` (stessa fonte USDA, valori concordanti). **16/17 nutrienti** (manca beta-carotene).
+- **Nutrienti** (per 100g): energia 153kcal, proteine 21,3g, grassi 7,55g, carboidrati 0g, fibra 0g, calcio 15,6mg, ferro 2,29mg, magnesio 22,1mg, zinco 8,39mg, rame 0,078mg, selenio 22,9µg, vitamina C 0mg, vitamina B12 3,07µg, vitamina A 2,6µg RAE, folato 2,6µg, vitamina K 1,56µg.
+- **Analogia**: `food_manzo_chuck_eye_roll_nz_crudo` (eseguito, stessa regione anatomica chuck eye, stessa analogia già usata per la bistecca magra+grassa).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170804 --food-id=food_manzo_chuck_eye_bistecca_disossata_magra_all_grades_raw \
+  --name-it="Manzo, bistecca chuck eye disossata, solo magro, tutti i gradi, cruda" \
+  --matrix-id=manzo_chuck_eye_bistecca_magra_allgrades --matrix-description-it="Manzo, bistecca chuck eye, solo magro, tutti i gradi" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_manzo_chuck_eye_roll_nz_crudo \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170804 --food-id=food_manzo_chuck_eye_bistecca_disossata_magra_all_grades_raw \
+  --name-it="Manzo, bistecca chuck eye disossata, solo magro, tutti i gradi, cruda" \
+  --matrix-id=manzo_chuck_eye_bistecca_magra_allgrades --matrix-description-it="Manzo, bistecca chuck eye, solo magro, tutti i gradi" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_manzo_chuck_eye_roll_nz_crudo \
+  --diet-category=meat_fish --apply
+```
+
+### Manzo, bistecca chuck eye disossata, solo magro, tutti i gradi, cotta alla griglia — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_eye_bistecca_disossata_magra_all_grades_cotta_griglia` (nuovo, verificato zero occorrenze; controparte cotta della voce cruda sopra). FDC ID 170801 (SR Legacy, "Beef, chuck eye steak, boneless, separable lean only, trimmed to 0" fat, all grades, cooked, grilled" — NBD ID 23077 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/11489-...`. **valori convertiti da porzione 3oz/85g**. **16/17 nutrienti** (manca beta-carotene).
+- **Nutrienti** (per 100g): energia 209kcal, proteine 28,2g, grassi 10,6g, carboidrati 0g, fibra 0g, calcio 11,8mg, ferro 2,82mg, magnesio 23,5mg, zinco 10,6mg, rame 0,118mg, selenio 30,6µg, vitamina C 0mg, vitamina B12 3,41µg, vitamina A 0µg RAE, folato 5,88µg, vitamina K 1,18µg.
+- **Analogia**: `food_manzo_chuck_eye_roll_nz_crudo` (eseguito, stessa regione anatomica; matrice condivisa con la voce cruda sopra).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170801 --food-id=food_manzo_chuck_eye_bistecca_disossata_magra_all_grades_cotta_griglia \
+  --name-it="Manzo, bistecca chuck eye disossata, solo magro, tutti i gradi, cotta alla griglia" \
+  --matrix-id=manzo_chuck_eye_bistecca_magra_allgrades --matrix-description-it="Manzo, bistecca chuck eye, solo magro, tutti i gradi" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_manzo_chuck_eye_roll_nz_crudo \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170801 --food-id=food_manzo_chuck_eye_bistecca_disossata_magra_all_grades_cotta_griglia \
+  --name-it="Manzo, bistecca chuck eye disossata, solo magro, tutti i gradi, cotta alla griglia" \
+  --matrix-id=manzo_chuck_eye_bistecca_magra_allgrades --matrix-description-it="Manzo, bistecca chuck eye, solo magro, tutti i gradi" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_manzo_chuck_eye_roll_nz_crudo \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello, Nuova Zelanda, spalla intera taglio quadrato, magra e grassa, cruda — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_spalla_quadrata_intera_magra_grassa_raw` (nuovo, verificato zero occorrenze; distinto dalla spalla a tagli "chops" già pronta nel 276° lotto — qui è la spalla intera "square-cut shoulder" non tagliata a pezzi). FDC ID 175262 (SR Legacy, "Lamb, New Zealand, imported, square-cut shoulder, separable lean and fat, raw" — FDC esplicito confermato su `getfoodfacts.com/food/lamb-new-zealand-imported-square-cut-shoulder-separable-lean-and-fat-raw-175262`). **15/17 nutrienti** (mancano folato, vitamina K).
+- **Nutrienti** (per 100g): energia 272kcal, proteine 16,2g, grassi 22,9g, carboidrati 0,24g, fibra 0g, calcio 10,0mg, ferro 1,01mg, magnesio 17,0mg, zinco 2,91mg, rame 0,076mg, selenio 4,50µg, vitamina C 0mg, vitamina B12 1,86µg, beta-carotene 0µg, vitamina A 14,0µg RAE.
+- **Analogia**: `food_agnello_spalla_raw` (eseguito, stesso taglio anatomico spalla).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=175262 --food-id=food_agnello_nz_spalla_quadrata_intera_magra_grassa_raw \
+  --name-it="Agnello, Nuova Zelanda, spalla intera taglio quadrato, magra e grassa, cruda" \
+  --matrix-id=agnello_nz_spalla_quadrata_intera --matrix-description-it="Agnello NZ, spalla intera taglio quadrato, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_spalla_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=175262 --food-id=food_agnello_nz_spalla_quadrata_intera_magra_grassa_raw \
+  --name-it="Agnello, Nuova Zelanda, spalla intera taglio quadrato, magra e grassa, cruda" \
+  --matrix-id=agnello_nz_spalla_quadrata_intera --matrix-description-it="Agnello NZ, spalla intera taglio quadrato, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_spalla_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello, Nuova Zelanda, spalla intera taglio quadrato, magra e grassa, cotta arrosto lento — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_spalla_quadrata_intera_magra_grassa_cotta_arrosto_lento` (nuovo, verificato zero occorrenze; controparte cotta della voce cruda sopra). FDC ID 174876 (SR Legacy, "Lamb, New Zealand, imported, square-cut shoulder, separable lean and fat, cooked, slow roasted" — NBD ID 17417 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/177776-...`, **valori convertiti da porzione 3oz/85g**, energia/proteine/grassi/carboidrati concordanti col per-100g riportato in pagina). **14/17 nutrienti** (mancano beta-carotene, folato, vitamina K).
+- **Nutrienti** (per 100g): energia 294kcal, proteine 20,9g, grassi 23,4g, carboidrati 0,03g, fibra 0g, calcio 11,8mg, ferro 1,41mg, magnesio 17,6mg, zinco 3,88mg, rame 0,118mg, selenio 5,88µg, vitamina C 0mg, vitamina B12 2,24µg, vitamina A 11,8µg RAE.
+- **Analogia**: `food_agnello_spalla_cotta` (eseguito, stesso taglio anatomico; matrice condivisa con la voce cruda sopra).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=174876 --food-id=food_agnello_nz_spalla_quadrata_intera_magra_grassa_cotta_arrosto_lento \
+  --name-it="Agnello, Nuova Zelanda, spalla intera taglio quadrato, magra e grassa, cotta arrosto lento" \
+  --matrix-id=agnello_nz_spalla_quadrata_intera --matrix-description-it="Agnello NZ, spalla intera taglio quadrato, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_spalla_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174876 --food-id=food_agnello_nz_spalla_quadrata_intera_magra_grassa_cotta_arrosto_lento \
+  --name-it="Agnello, Nuova Zelanda, spalla intera taglio quadrato, magra e grassa, cotta arrosto lento" \
+  --matrix-id=agnello_nz_spalla_quadrata_intera --matrix-description-it="Agnello NZ, spalla intera taglio quadrato, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_spalla_cotta \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello, Nuova Zelanda, grasso sottocutaneo, crudo — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_grasso_sottocutaneo_raw` (nuovo, verificato zero occorrenze; distinto dal grasso esterno australiano e dal grasso composito già presenti, record USDA diverso). FDC ID 174435 (SR Legacy, "Lamb, New Zealand, imported, subcutaneous fat, raw" — FDC esplicito confermato su `getfoodfacts.com/food/lamb-new-zealand-imported-subcutaneous-fat-raw-174435`). **15/17 nutrienti** (mancano folato, vitamina K).
+- **Nutrienti** (per 100g): energia 703kcal, proteine 3,87g, grassi 76,2g, carboidrati 0,55g, fibra 0g, calcio 3,00mg, ferro 0,47mg, magnesio 5,00mg, zinco 0,46mg, rame 0,019mg, selenio 1,30µg, vitamina C 0mg, vitamina B12 0,41µg, beta-carotene 0µg, vitamina A 44,0µg RAE.
+- **Analogia**: `food_agnello_grasso_esterno_raw` (eseguito, stessa categoria funzionale grasso di agnello separabile).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174435 --food-id=food_agnello_nz_grasso_sottocutaneo_raw \
+  --name-it="Agnello, Nuova Zelanda, grasso sottocutaneo, crudo" \
+  --matrix-id=agnello_nz_grasso_sottocutaneo --matrix-description-it="Agnello NZ, grasso sottocutaneo" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_grasso_esterno_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174435 --food-id=food_agnello_nz_grasso_sottocutaneo_raw \
+  --name-it="Agnello, Nuova Zelanda, grasso sottocutaneo, crudo" \
+  --matrix-id=agnello_nz_grasso_sottocutaneo --matrix-description-it="Agnello NZ, grasso sottocutaneo" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_grasso_esterno_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello, Nuova Zelanda, grasso sottocutaneo, cotto — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_grasso_sottocutaneo_cotto` (nuovo, verificato zero occorrenze; controparte cotta della voce cruda sopra). FDC ID 172613 (SR Legacy, "Lamb, New Zealand, imported, subcutaneous fat, cooked" — NBD ID 17362 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/177721-...`, valori già per porzione 100g). **14/17 nutrienti** (mancano beta-carotene, folato, vitamina K).
+- **Nutrienti** (per 100g): energia 674kcal, proteine 5,24g, grassi 72,28g, carboidrati 0,62g, fibra 0g, calcio 10mg, ferro 0,7mg, magnesio 10mg, zinco 1mg, rame 0,03mg, selenio 2µg, vitamina C 0mg, vitamina B12 0,7µg, vitamina A 60µg RAE.
+- **Analogia**: `food_grasso_agnello_cotto` (eseguito, stessa categoria funzionale grasso di agnello separabile cotto; matrice condivisa con la voce cruda sopra).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172613 --food-id=food_agnello_nz_grasso_sottocutaneo_cotto \
+  --name-it="Agnello, Nuova Zelanda, grasso sottocutaneo, cotto" \
+  --matrix-id=agnello_nz_grasso_sottocutaneo --matrix-description-it="Agnello NZ, grasso sottocutaneo" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_grasso_agnello_cotto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172613 --food-id=food_agnello_nz_grasso_sottocutaneo_cotto \
+  --name-it="Agnello, Nuova Zelanda, grasso sottocutaneo, cotto" \
+  --matrix-id=agnello_nz_grasso_sottocutaneo --matrix-description-it="Agnello NZ, grasso sottocutaneo" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_grasso_agnello_cotto \
+  --diet-category=meat_fish --apply
+```
+
+### Salsa di soia da proteina vegetale idrolizzata — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_salsa_di_soia_idrolizzata` (nuovo, verificato zero occorrenze; distinta dalla salsa di soia normale/basso sodio/tamari già pronte, composizione diversa — proteina vegetale idrolizzata, non fermentazione soia+frumento). FDC ID 174279 (SR Legacy, "Soy sauce made from hydrolyzed vegetable protein" — NDB ID 16125 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/4729-...` e incrociato con `recipetips.com/usda/food-nutrition/t--16125/`, **valori convertiti da porzione 1 cucchiaio/18g**, limite dichiarato: molti valori risultano 0 per arrotondamento sulla piccola porzione, coerente con un condimento usato in piccole quantità). **16/17 nutrienti** (manca beta-carotene).
+- **Nutrienti** (per 100g): energia 61,1kcal, proteine 5,56g, grassi 0g, carboidrati 5,56g, fibra 0g, calcio 0mg, ferro 0,56mg, magnesio 27,8mg, zinco 0mg, rame 0mg, selenio 0µg, vitamina C 0mg, vitamina B12 0µg, vitamina A 0µg RAE, folato 0µg, vitamina K 0µg, sodio 6822mg (condimento concentrato, coerente con gli altri della pipeline).
+- **Analogia**: `food_soia_secca_cotta` (già usata per salsa di soia/tamari/teriyaki in questa pipeline).
+- **Categoria dieta**: `plant_non_fruit` (soia, nessun ingrediente animale).
+- **Attributi**: `baseline-cooking-state=raw` (condimento non cotto, stessa convenzione già usata per salsa di soia/teriyaki).
+
+```
+npm run add-food -- --fdc-id=174279 --food-id=food_salsa_di_soia_idrolizzata \
+  --name-it="Salsa di soia da proteina vegetale idrolizzata" \
+  --matrix-id=salsa_di_soia_idrolizzata --matrix-description-it="Salsa di soia da proteina vegetale idrolizzata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_soia_secca_cotta \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174279 --food-id=food_salsa_di_soia_idrolizzata \
+  --name-it="Salsa di soia da proteina vegetale idrolizzata" \
+  --matrix-id=salsa_di_soia_idrolizzata --matrix-description-it="Salsa di soia da proteina vegetale idrolizzata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_soia_secca_cotta \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Maiale, lonza centro lombo con osso, magra e grassa, cotta arrosto — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_centro_osso_magra_grassa_cotta_arrosto` (nuovo, verificato zero occorrenze). FDC ID 167828 (SR Legacy, "Pork, fresh, loin, center loin (roasts), bone-in, separable lean and fat, cooked, roasted" — NDB ID 10039 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/2572-...`, **valori convertiti da porzione 1 arrosto/900g**, energia/proteine/grassi concordanti col per-100g di pagina). **16/17 nutrienti** (manca beta-carotene).
+- **Nutrienti** (per 100g): energia 231kcal, proteine 27,0g, grassi 12,78g, carboidrati 0g, fibra 0g, calcio 33,3mg, ferro 0,89mg, magnesio 20,0mg, zinco 3,53mg, rame 0,1mg, selenio 42,6µg, vitamina C 0mg, vitamina B12 0,867µg, vitamina A 4,44µg RAE, folato 0µg, vitamina K 0µg.
+- **Analogia**: `food_maiale_lonza_sirloin_cotta` (eseguito, stesso taglio generale lonza di maiale cotta).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167828 --food-id=food_maiale_lonza_centro_osso_magra_grassa_cotta_arrosto \
+  --name-it="Maiale, lonza centro lombo con osso, magra e grassa, cotta arrosto" \
+  --matrix-id=maiale_lonza_centro_osso_magra_grassa --matrix-description-it="Maiale, lonza centro lombo con osso, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_sirloin_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167828 --food-id=food_maiale_lonza_centro_osso_magra_grassa_cotta_arrosto \
+  --name-it="Maiale, lonza centro lombo con osso, magra e grassa, cotta arrosto" \
+  --matrix-id=maiale_lonza_centro_osso_magra_grassa --matrix-description-it="Maiale, lonza centro lombo con osso, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_sirloin_cotta \
+  --diet-category=meat_fish --apply
+```
+
+### Maiale, lonza costola centrale con osso, magra e grassa, cruda — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_costola_centro_osso_magra_grassa_raw` (nuovo, verificato zero occorrenze; taglio "center rib" distinto dal "center loin" sopra). FDC ID 168242 (SR Legacy, "Pork, fresh, loin, center rib (chops or roasts), bone-in, separable lean and fat, raw" — NDB ID 10044 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/2577-...`, **valori convertiti da porzione 1 chop/133g**). **16/17 nutrienti** (manca beta-carotene).
+- **Nutrienti** (per 100g): energia 186kcal, proteine 20,28g, grassi 11,04g, carboidrati 0g, fibra 0g, calcio 22,6mg, ferro 0,60mg, magnesio 22,6mg, zinco 1,88mg, rame 0,075mg, selenio 35,3µg, vitamina C 0mg, vitamina B12 0,526µg, vitamina A 0µg RAE, folato 0µg, vitamina K 0µg.
+- **Analogia**: `food_maiale_lonza_sirloin_raw` (eseguito, stesso taglio generale lonza di maiale cruda).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168242 --food-id=food_maiale_lonza_costola_centro_osso_magra_grassa_raw \
+  --name-it="Maiale, lonza costola centrale con osso, magra e grassa, cruda" \
+  --matrix-id=maiale_lonza_costola_centro_osso_magra_grassa --matrix-description-it="Maiale, lonza costola centrale con osso, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_maiale_lonza_sirloin_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168242 --food-id=food_maiale_lonza_costola_centro_osso_magra_grassa_raw \
+  --name-it="Maiale, lonza costola centrale con osso, magra e grassa, cruda" \
+  --matrix-id=maiale_lonza_costola_centro_osso_magra_grassa --matrix-description-it="Maiale, lonza costola centrale con osso, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_maiale_lonza_sirloin_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Maiale, lonza costola centrale con osso, magra e grassa, cotta brasata — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_costola_centro_osso_magra_grassa_cotta_brasata` (nuovo, verificato zero occorrenze; controparte cotta della voce cruda sopra). FDC ID 167830 (SR Legacy, "Pork, fresh, loin, center rib (chops), bone-in, separable lean and fat, cooked, braised" — NDB ID 10045 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/2578-...`, **valori convertiti da porzione 1 chop/187g**). **16/17 nutrienti** (manca beta-carotene).
+- **Nutrienti** (per 100g): energia 261kcal, proteine 26,66g, grassi 16,28g, carboidrati 0g, fibra 0g, calcio 53,5mg, ferro 0,80mg, magnesio 18,7mg, zinco 3,10mg, rame 0,107mg, selenio 41,7µg, vitamina C 0mg, vitamina B12 0,642µg, vitamina A 5,35µg RAE, folato 0µg, vitamina K 0µg.
+- **Analogia**: `food_maiale_lonza_sirloin_cotta` (eseguito; matrice condivisa con la voce cruda sopra).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167830 --food-id=food_maiale_lonza_costola_centro_osso_magra_grassa_cotta_brasata \
+  --name-it="Maiale, lonza costola centrale con osso, magra e grassa, cotta brasata" \
+  --matrix-id=maiale_lonza_costola_centro_osso_magra_grassa --matrix-description-it="Maiale, lonza costola centrale con osso, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_sirloin_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167830 --food-id=food_maiale_lonza_costola_centro_osso_magra_grassa_cotta_brasata \
+  --name-it="Maiale, lonza costola centrale con osso, magra e grassa, cotta brasata" \
+  --matrix-id=maiale_lonza_costola_centro_osso_magra_grassa --matrix-description-it="Maiale, lonza costola centrale con osso, magra e grassa" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_sirloin_cotta \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo, frattaglie (stewing), cotte stufate — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_frattaglie_miste_cotte` (nuovo, verificato zero occorrenze; controparte cotta delle frattaglie crude già pronte nel 276° lotto, `food_pollo_frattaglie_miste_crude` FDC 173641, non ancora eseguita quindi non usata come analogia). FDC ID 173642 (SR Legacy, "Chicken, stewing, giblets, cooked, simmered" — NDB ID 5128 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/947-...` e incrociato con `bodbot.com/Nutrition/Foods/5128`, **valori convertiti da porzione 1 cup/145g**). **15/17 nutrienti** (mancano beta-carotene, vitamina K).
+- **Nutrienti** (per 100g): energia 194kcal, proteine 25,73g, grassi 9,0g, carboidrati 0,11g, fibra 0g, calcio 13,8mg, ferro 6,41mg, magnesio 20,7mg, zinco 4,28mg, rame 0,276mg, selenio 90,3µg, vitamina C 5,52mg, vitamina B12 9,45µg, vitamina A 2862µg RAE (frattaglie, include fegato — valore reale alto, non errore), folato 365,5µg.
+- **Analogia**: `food_pollo_intero_frattaglie_collo_raw` (eseguito).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173642 --food-id=food_pollo_frattaglie_miste_cotte \
+  --name-it="Pollo, frattaglie (stewing), cotte stufate" \
+  --matrix-id=pollo_frattaglie_miste --matrix-description-it="Pollo, frattaglie miste (stewing)" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_intero_frattaglie_collo_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173642 --food-id=food_pollo_frattaglie_miste_cotte \
+  --name-it="Pollo, frattaglie (stewing), cotte stufate" \
+  --matrix-id=pollo_frattaglie_miste --matrix-description-it="Pollo, frattaglie miste (stewing)" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_intero_frattaglie_collo_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo (stewing), carne e pelle, frattaglie e collo, crudo — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_stewing_intero_pelle_frattaglie_collo_raw` (nuovo, verificato zero occorrenze; composizione diversa dalle sole frattaglie sopra — include carne, pelle e collo dell'intero pollo da stufato). FDC ID 173640 (SR Legacy, "Chicken, stewing, meat and skin, and giblets and neck, raw" — NDB ID 5121 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/940-...` e incrociato con `bodbot.com/Nutrition/Foods/5121`, **valori convertiti da porzione 1 pollo/905g**). **15/17 nutrienti** (mancano beta-carotene, vitamina K).
+- **Nutrienti** (per 100g): energia 251kcal, proteine 17,48g, grassi 19,52g, carboidrati 0,19g, fibra 0g, calcio 9,94mg, ferro 1,51mg, magnesio 19,9mg, zinco 1,37mg, rame 0,0884mg, selenio 12,5µg, vitamina C 3,09mg, vitamina B12 1,26µg, vitamina A 331,5µg RAE, folato 37,0µg.
+- **Analogia**: `food_pollo_intero_frattaglie_collo_raw` (eseguito, stessa composizione carne+frattaglie+collo).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173640 --food-id=food_pollo_stewing_intero_pelle_frattaglie_collo_raw \
+  --name-it="Pollo (stewing), carne e pelle, frattaglie e collo, crudo" \
+  --matrix-id=pollo_stewing_intero_frattaglie_collo --matrix-description-it="Pollo (stewing), carne e pelle, frattaglie e collo" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_pollo_intero_frattaglie_collo_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173640 --food-id=food_pollo_stewing_intero_pelle_frattaglie_collo_raw \
+  --name-it="Pollo (stewing), carne e pelle, frattaglie e collo, crudo" \
+  --matrix-id=pollo_stewing_intero_frattaglie_collo --matrix-description-it="Pollo (stewing), carne e pelle, frattaglie e collo" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_pollo_intero_frattaglie_collo_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo (stewing), carne e pelle, frattaglie e collo, cotto stufato — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_stewing_intero_pelle_frattaglie_collo_cotto_stufato` (nuovo, verificato zero occorrenze; controparte cotta della voce cruda sopra). FDC ID 172399 (SR Legacy, "Chicken, stewing, meat and skin, and giblets and neck, cooked, stewed" — NDB ID 5122 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/941-...`, **valori convertiti da porzione 1 cup/160g**). **16/17 nutrienti** (manca beta-carotene).
+- **Nutrienti** (per 100g): energia 214kcal, proteine 24,88g, grassi 11,91g, carboidrati 0g, fibra 0g, calcio 12,5mg, ferro 1,625mg, magnesio 18,75mg, zinco 1,94mg, rame 0,0625mg, selenio 21,25µg, vitamina C 1,25mg, vitamina B12 0,938µg, vitamina A 181,25µg RAE, folato 25,0µg, vitamina K 1,875µg.
+- **Analogia**: `food_pollo_intero_frattaglie_collo_raw` (eseguito; matrice condivisa con la voce cruda sopra).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172399 --food-id=food_pollo_stewing_intero_pelle_frattaglie_collo_cotto_stufato \
+  --name-it="Pollo (stewing), carne e pelle, frattaglie e collo, cotto stufato" \
+  --matrix-id=pollo_stewing_intero_frattaglie_collo --matrix-description-it="Pollo (stewing), carne e pelle, frattaglie e collo" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_intero_frattaglie_collo_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172399 --food-id=food_pollo_stewing_intero_pelle_frattaglie_collo_cotto_stufato \
+  --name-it="Pollo (stewing), carne e pelle, frattaglie e collo, cotto stufato" \
+  --matrix-id=pollo_stewing_intero_frattaglie_collo --matrix-description-it="Pollo (stewing), carne e pelle, frattaglie e collo" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_intero_frattaglie_collo_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo, ala surgelata, glassata al gusto barbecue — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_ala_surgelata_glassata_barbecue` (nuovo, verificato zero occorrenze; prodotto surgelato pronto, distinto dall'ala fresca già presente). FDC ID 171111 (SR Legacy, "Chicken, wing, frozen, glazed, barbecue flavored" — NDB ID 5312 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/1118-...` e incrociato con `bodbot.com/Nutrition/Foods/5312`, **valori convertiti da porzione 1 pezzo/29g**; rappresentante del cluster — le due varianti per metodo di riscaldamento (forno FDC 171115, microonde FDC 171508) sono varianti di cottura non moltiplicate, vedi coda). **15/17 nutrienti** (mancano beta-carotene, vitamina K).
+- **Nutrienti** (per 100g): energia 211kcal, proteine 19,67g, grassi 12,67g, carboidrati 3,34g, fibra 0g, calcio 34,5mg, ferro 2,41mg, magnesio 17,2mg, zinco 1,03mg, rame 0,0345mg, selenio 34,5µg, vitamina C 0mg, vitamina B12 0,345µg, vitamina A 0µg RAE, folato 17,2µg.
+- **Analogia**: `food_ala_di_pollo_con_pelle_raw` (eseguito, stesso taglio ala con pelle).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw` (prodotto surgelato come acquistato, non ancora riscaldato).
+
+```
+npm run add-food -- --fdc-id=171111 --food-id=food_pollo_ala_surgelata_glassata_barbecue \
+  --name-it="Pollo, ala surgelata, glassata al gusto barbecue" \
+  --matrix-id=pollo_ala_surgelata_barbecue --matrix-description-it="Pollo, ala surgelata glassata barbecue" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_ala_di_pollo_con_pelle_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171111 --food-id=food_pollo_ala_surgelata_glassata_barbecue \
+  --name-it="Pollo, ala surgelata, glassata al gusto barbecue" \
+  --matrix-id=pollo_ala_surgelata_barbecue --matrix-description-it="Pollo, ala surgelata glassata barbecue" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_ala_di_pollo_con_pelle_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Soia (semi maturi), tostata, senza sale aggiunto — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_soia_secca_tostata_senza_sale` (nuovo, verificato zero occorrenze; preparazione tostata distinta dalla soia bollita già pronta — nota: la variante bollita CON sale FDC 174299 valutata in questo stesso turno è stata scartata come variante di sale di `food_soia_secca_cotta` (FDC 174271, bollita senza sale, già pronta), vedi coda). FDC ID 174300 (SR Legacy, "Soybeans, mature seeds, roasted, no salt added" — NDB ID 16410 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/4850-...`, **valori convertiti da porzione 1 cup/172g**). **15/17 nutrienti** (mancano beta-carotene, vitamina K).
+- **Nutrienti** (per 100g): energia 469kcal, proteine 38,55g, grassi 25,4g, carboidrati 30,22g, fibra 17,4g, calcio 139,5mg, ferro 3,90mg, magnesio 145,3mg, zinco 3,14mg, rame 0,814mg, selenio 19,2µg, vitamina C 2,33mg, vitamina B12 0µg, vitamina A 0µg RAE, folato 212,2µg.
+- **Analogia**: `food_soia_secca_cotta` (eseguita/pronta, stesso legume *Glycine max*).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=174300 --food-id=food_soia_secca_tostata_senza_sale \
+  --name-it="Soia (semi maturi), tostata, senza sale aggiunto" \
+  --matrix-id=soia_secca_tostata --matrix-description-it="Soia (semi maturi), tostata" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_soia_secca_cotta \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174300 --food-id=food_soia_secca_tostata_senza_sale \
+  --name-it="Soia (semi maturi), tostata, senza sale aggiunto" \
+  --matrix-id=soia_secca_tostata --matrix-description-it="Soia (semi maturi), tostata" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_soia_secca_cotta \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Margarina spalmabile olio vegetale-burro, a ridotto contenuto calorico — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_margarina_spalmabile_burro_olio_vegetale_ridotta_calorie` (nuovo, verificato zero occorrenze). FDC ID 167691 (SR Legacy, "Vegetable oil-butter spread, reduced calorie" — NDB ID 42151 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/7313-...` e incrociato con `bodbot.com/Nutrition/Foods/42151`, **valori convertiti da porzione 1 cucchiaio/13g**; minerali/B12/folato riportati 0 per arrotondamento di porzione, coerente con un grasso spalmabile raffinato — stesso pattern già accettato per margarine/shortening in questa pipeline). **16/17 nutrienti** (manca beta-carotene).
+- **Nutrienti** (per 100g): energia 465kcal, proteine 0g, grassi 53,0g, carboidrati 0g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 0µg, vitamina C 0mg, vitamina B12 0µg, vitamina A 846µg RAE (prodotto margarina-simile, fortificato per legge come la margarina), folato 0µg, vitamina K 61,5µg.
+- **Analogia**: `food_margarina_burro_olio_soia` (eseguita, stessa categoria funzionale margarina-simile vegetale).
+- **Categoria dieta**: `plant_non_fruit` (prodotto "margarine-like" a base di olio vegetale, nessun ingrediente lattiero-caseario dichiarato nel nome USDA).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167691 --food-id=food_margarina_spalmabile_burro_olio_vegetale_ridotta_calorie \
+  --name-it="Margarina spalmabile olio vegetale-burro, a ridotto contenuto calorico" \
+  --matrix-id=margarina_spalmabile_ridotta_calorie --matrix-description-it="Margarina spalmabile olio vegetale-burro, ridotta calorie" \
+  --baseline-cooking-state=raw --analogy-food-id=food_margarina_burro_olio_soia \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167691 --food-id=food_margarina_spalmabile_burro_olio_vegetale_ridotta_calorie \
+  --name-it="Margarina spalmabile olio vegetale-burro, a ridotto contenuto calorico" \
+  --matrix-id=margarina_spalmabile_ridotta_calorie --matrix-description-it="Margarina spalmabile olio vegetale-burro, ridotta calorie" \
+  --baseline-cooking-state=raw --analogy-food-id=food_margarina_burro_olio_soia \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Grasso vegetale (shortening) domestico composito — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_shortening_domestico_composito` (nuovo, verificato zero occorrenze; distinto dagli shortening industriali già pronti nel 274°/276° lotto — uso domestico, non industriale/da frittura; **riapre un ⚠ del 2026-11-02** rimasto bloccato per mancanza di FDC, ora risolto con l'FDC esatto della checklist). FDC ID 173584 (SR Legacy, "Shortening, vegetable, household, composite" — NDB ID 4615 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/747-...`, **valori convertiti da porzione 1 cucchiaio/13g** più per-100g di pagina per energia/grassi/carboidrati/proteine). **16/17 nutrienti** (manca beta-carotene).
+- **Nutrienti** (per 100g): energia 884kcal, proteine 0g, grassi 99,97g, carboidrati 0g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 0µg, vitamina C 0mg, vitamina B12 0µg, vitamina A 0µg RAE, folato 0µg, vitamina K 53,8µg.
+- **Analogia**: `food_olio_di_cocco_idrogenato_industriale_raw` (eseguito, stessa categoria funzionale grasso vegetale idrogenato puro, già usata per gli shortening di questa pipeline).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173584 --food-id=food_shortening_domestico_composito \
+  --name-it="Grasso vegetale (shortening) domestico composito" \
+  --matrix-id=shortening_domestico_composito --matrix-description-it="Shortening domestico composito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173584 --food-id=food_shortening_domestico_composito \
+  --name-it="Grasso vegetale (shortening) domestico composito" \
+  --matrix-id=shortening_domestico_composito --matrix-description-it="Shortening domestico composito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Grasso vegetale (shortening) speciale per torte e glasse, da olio di soia idrogenato — preparato 2026-12-05 dal task (277° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_shortening_pasticceria_torte_glasse_soia` (nuovo, verificato zero occorrenze; prodotto da pasticceria distinto dagli shortening da frittura/domestici già pronti, record USDA diverso). FDC ID 173574 (SR Legacy, "Shortening, special purpose for cakes and frostings, soybean (hydrogenated)" — FDC esplicito confermato su `getfoodfacts.com/food/shortening-special-purpose-for-cakes-and-frostings-soybean-hydrogenated-173574`). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 884kcal, proteine 0g, grassi 100g, carboidrati 0g, fibra 0g, calcio 0mg, ferro 0mg, magnesio 0mg, zinco 0mg, rame 0mg, selenio 0µg, vitamina C 0mg, vitamina B12 0µg, beta-carotene 0µg, vitamina A 0µg RAE, folato 0µg, vitamina K 43,0µg.
+- **Analogia**: `food_olio_di_cocco_idrogenato_industriale_raw` (eseguito, stessa categoria funzionale grasso vegetale idrogenato puro).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173574 --food-id=food_shortening_pasticceria_torte_glasse_soia \
+  --name-it="Grasso vegetale (shortening) speciale per torte e glasse, da olio di soia idrogenato" \
+  --matrix-id=shortening_pasticceria_soia --matrix-description-it="Shortening speciale per torte e glasse, olio di soia idrogenato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173574 --food-id=food_shortening_pasticceria_torte_glasse_soia \
+  --name-it="Grasso vegetale (shortening) speciale per torte e glasse, da olio di soia idrogenato" \
+  --matrix-id=shortening_pasticceria_soia --matrix-description-it="Shortening speciale per torte e glasse, olio di soia idrogenato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_olio_di_cocco_idrogenato_industriale_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+
 ### Manzo, arrosto chuck eye, disossato, America's Beef Roast, solo magro, grado select, crudo — preparato 2026-12-05 dal task (276° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_chuck_eye_roast_magro_select_raw` (nuovo, verificato zero occorrenze). FDC ID 168742 (SR Legacy, "Beef, chuck eye roast, boneless, America's Beef Roast, separable lean only, trimmed to 0" fat, select, raw" — `recipal.com/ingredients/11174-...`, nessun FDC esplicito in pagina ma NBD ID 13974 = ndb_number esatto della riga USDA_CHECKLIST.csv per questo FDC, stesso tipo di conferma incrociata già accettata in questa pipeline; **valori derivati da porzione 3oz/85g**, non lettura diretta 100g — limite dichiarato). **16/17 nutrienti** (manca beta-carotene).
