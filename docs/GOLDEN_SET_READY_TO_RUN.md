@@ -16,6 +16,238 @@
 
 ## Pronti
 
+### Pollo, carne, senza pelle, cruda — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_carne_senza_pelle_cruda` (nuovo, verificato zero occorrenze). FDC ID 171052 (SR Legacy, "Chicken, broilers or fryers, meat only, raw" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 119kcal, proteine 21,4g, grassi 3,08g, carboidrati 0g, fibra 0g, calcio 12,0mg, ferro 0,89mg, magnesio 25,0mg, zinco 1,54mg, rame 0,053mg, selenio 15,7µg, vitamina C 2,30mg, folato totale 7,00µg, acido folico 0µg, vitamina B12 0,37µg, vitamina K (fillochinone) 1,80µg, beta-carotene 0µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (già eseguita, stesso animale/categoria).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_carne_senza_pelle_cruda`.
+
+```
+npm run add-food -- --fdc-id=171052 --food-id=food_pollo_carne_senza_pelle_cruda \
+  --name-it="Pollo, carne, senza pelle, cruda" \
+  --matrix-id=pollo_carne_senza_pelle_cruda --matrix-description-it="Pollo, carne senza pelle, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=171052 --food-id=food_pollo_carne_senza_pelle_cruda \
+  --name-it="Pollo, carne, senza pelle, cruda" \
+  --matrix-id=pollo_carne_senza_pelle_cruda --matrix-description-it="Pollo, carne senza pelle, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Cavolfiore, surgelato, cotto (bollito, senza sale) — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_cavolfiore_surgelato_cotto` (nuovo, zero occorrenze — distinto da `food_cavolfiore_surgelato` FDC 170398, che è il surgelato NON cotto/unprepared, già pronto). FDC ID 170399 (SR Legacy, "Cauliflower, frozen, cooked, boiled, drained, without salt" — getfoodfacts.com dedicata e pulita, FDC esplicito). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 19,0kcal, proteine 1,61g, grassi 0,22g, carboidrati 3,75g, fibra 2,70g, calcio 17,0mg, ferro 0,41mg, magnesio 9,00mg, zinco 0,13mg, rame 0,024mg, selenio 0,60µg, vitamina C 31,3mg, folato totale 41,0µg, acido folico 0µg, vitamina B12 0µg, vitamina K 11,9µg, beta-carotene 6,00µg.
+- **Analogia**: `food_cavolfiore_cotto` (già eseguito, stessa specie *Brassica oleracea*, stesso stato cotto).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `cavolfiore_surgelato_cotto`. `botanical_family=Brassicaceae`, `carotenoid_matrix_state=cooked_or_disrupted` (cotto, non solo surgelato).
+- **Variante accodata**: FDC 168521 "...with salt" — stesso alimento, solo salato, non ricercato separatamente.
+
+```
+npm run add-food -- --fdc-id=170399 --food-id=food_cavolfiore_surgelato_cotto \
+  --name-it="Cavolfiore, surgelato, cotto (bollito, senza sale)" \
+  --matrix-id=cavolfiore_surgelato_cotto --matrix-description-it="Cavolfiore surgelato, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_cavolfiore_cotto --botanical-family=Brassicaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170399 --food-id=food_cavolfiore_surgelato_cotto \
+  --name-it="Cavolfiore, surgelato, cotto (bollito, senza sale)" \
+  --matrix-id=cavolfiore_surgelato_cotto --matrix-description-it="Cavolfiore surgelato, cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_cavolfiore_cotto --botanical-family=Brassicaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Prosciutto di maiale intero, magro, arrosto — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_intero_magro_arrosto` (nuovo, zero occorrenze). FDC ID 168284 (SR Legacy, "Pork, cured, ham, whole, separable lean only, roasted" — getfoodfacts.com dedicata e pulita, FDC esplicito). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 157kcal, proteine 25,1g, grassi 5,50g, carboidrati 0g, fibra 0g, calcio 7,00mg, ferro 0,94mg, magnesio 22,0mg, zinco 2,57mg, rame 0,087mg, selenio 25,4µg, vitamina C 0mg, folato totale 4,00µg, acido folico 0µg, vitamina B12 0,70µg, vitamina K 0µg, beta-carotene 0µg (sodio 1.327mg, coerente con prodotto curato/salato).
+- **Analogia**: `food_lonza_di_maiale_cotta` (già eseguita, carne di maiale cotta).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `prosciutto_intero_magro_arrosto`.
+
+```
+npm run add-food -- --fdc-id=168284 --food-id=food_prosciutto_intero_magro_arrosto \
+  --name-it="Prosciutto di maiale intero, magro, arrosto" \
+  --matrix-id=prosciutto_intero_magro_arrosto --matrix-description-it="Prosciutto di maiale intero, magro, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=168284 --food-id=food_prosciutto_intero_magro_arrosto \
+  --name-it="Prosciutto di maiale intero, magro, arrosto" \
+  --matrix-id=prosciutto_intero_magro_arrosto --matrix-description-it="Prosciutto di maiale intero, magro, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Prosciutto di maiale a fette con osso, magro, non riscaldato — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_fetta_con_osso_magro_crudo` (nuovo, zero occorrenze). FDC ID 168360 (SR Legacy, "Pork, cured, ham, slice, bone-in, separable lean only, unheated" — getfoodfacts.com dedicata e pulita, FDC esplicito). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 130kcal, proteine 24,4g, grassi 3,59g, carboidrati 0g, fibra 0g, calcio 13,0mg, ferro 1,23mg, magnesio 23,0mg, zinco 2,43mg, rame 0,15mg, selenio 22,3µg, vitamina C 0mg, folato totale 1,00µg, acido folico 0µg, vitamina B12 0,60µg, vitamina K (fillochinone) 0,30µg, beta-carotene 0µg (sodio 760mg).
+- **Analogia**: `food_lonza_di_maiale_cotta` (già eseguita, carne di maiale).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `prosciutto_fetta_con_osso_magro_crudo`.
+
+```
+npm run add-food -- --fdc-id=168360 --food-id=food_prosciutto_fetta_con_osso_magro_crudo \
+  --name-it="Prosciutto di maiale a fette con osso, magro, non riscaldato" \
+  --matrix-id=prosciutto_fetta_con_osso_magro_crudo --matrix-description-it="Prosciutto di maiale a fette con osso, magro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=168360 --food-id=food_prosciutto_fetta_con_osso_magro_crudo \
+  --name-it="Prosciutto di maiale a fette con osso, magro, non riscaldato" \
+  --matrix-id=prosciutto_fetta_con_osso_magro_crudo --matrix-description-it="Prosciutto di maiale a fette con osso, magro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_cotta --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Farina di frumento tenero per pane, non arricchita — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_farina_frumento_per_pane_non_arricchita` (nuovo, zero occorrenze — distinta da `food_farina_pane_raw` FDC 790146 Foundation, arricchita, già pronta). FDC ID 168913 (SR Legacy, "Wheat flours, bread, unenriched" — getfoodfacts.com dedicata e pulita, FDC esplicito). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 361kcal, proteine 12,0g, grassi 1,66g, carboidrati 72,5g, fibra 2,40g, calcio 15,0mg, ferro 0,90mg, magnesio 25,0mg, zinco 0,85mg, rame 0,18mg, selenio 39,7µg, vitamina C 0mg, folato totale 33,0µg, acido folico 0µg esplicito (coerente con "unenriched"), vitamina B12 0µg, vitamina K 0,30µg, beta-carotene 1,00µg.
+- **Analogia**: `food_farina_frumento_00_raw` (già eseguita).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `farina_frumento_per_pane_non_arricchita`. `botanical_family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=168913 --food-id=food_farina_frumento_per_pane_non_arricchita \
+  --name-it="Farina di frumento tenero per pane, non arricchita" \
+  --matrix-id=farina_frumento_per_pane_non_arricchita --matrix-description-it="Farina di frumento per pane, non arricchita" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_raw --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168913 --food-id=food_farina_frumento_per_pane_non_arricchita \
+  --name-it="Farina di frumento tenero per pane, non arricchita" \
+  --matrix-id=farina_frumento_per_pane_non_arricchita --matrix-description-it="Farina di frumento per pane, non arricchita" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Pollo, collo, pelle, impanato e fritto — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_collo_pelle_impanato_fritto` (nuovo, zero occorrenze). FDC ID 173620 (SR Legacy, "Chicken, broilers or fryers, neck, meat and skin, cooked, fried, batter" — getfoodfacts.com dedicata e pulita, FDC esplicito). **14/17 nutrienti** (mancano fibra dichiarata, vitamina K, beta-carotene).
+- **Nutrienti** (per 100g): energia 330kcal, proteine 19,8g, grassi 23,5g, carboidrati 8,70g, calcio 31,0mg, ferro 2,15mg, magnesio 16,0mg, zinco 2,50mg, rame 0,11mg, selenio 21,3µg, vitamina C 0mg, folato totale 15,0µg, acido folico 8,00µg (panatura con farina arricchita), vitamina B12 0,24µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (già eseguita).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_collo_pelle_impanato_fritto`. `is_fortified_folate` esplicito (acido folico 8µg dalla panatura arricchita).
+
+```
+npm run add-food -- --fdc-id=173620 --food-id=food_pollo_collo_pelle_impanato_fritto \
+  --name-it="Pollo, collo, pelle, impanato e fritto" \
+  --matrix-id=pollo_collo_pelle_impanato_fritto --matrix-description-it="Pollo, collo con pelle, impanato e fritto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --is-fortified-folate
+```
+```
+npm run add-food -- --fdc-id=173620 --food-id=food_pollo_collo_pelle_impanato_fritto \
+  --name-it="Pollo, collo, pelle, impanato e fritto" \
+  --matrix-id=pollo_collo_pelle_impanato_fritto --matrix-description-it="Pollo, collo con pelle, impanato e fritto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --diet-category=meat_fish --is-heme-iron --is-fortified-folate --apply
+```
+
+### Grano tenero, varietà hard white, crudo — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_frumento_hard_white_crudo` (nuovo, zero occorrenze). FDC ID 169719 (SR Legacy, "Wheat, hard white" — getfoodfacts.com dedicata e pulita, FDC esplicito). **16/17 nutrienti** (manca selenio, non dichiarato in pagina).
+- **Nutrienti** (per 100g): energia 342kcal, proteine 11,3g, grassi 1,71g, carboidrati 75,9g, fibra 12,2g, calcio 32,0mg, ferro 4,56mg, magnesio 93,0mg, zinco 3,33mg, rame 0,36mg, vitamina C 0mg, folato totale 38,0µg, acido folico 0µg, vitamina B12 0µg, vitamina K 1,90µg, beta-carotene 5,00µg.
+- **Analogia**: `food_farina_di_frumento_integrale_raw` (già eseguita, grano intero, stesso genere *Triticum*).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `frumento_hard_white_crudo`. `botanical_family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=169719 --food-id=food_frumento_hard_white_crudo \
+  --name-it="Grano tenero, varietà hard white, crudo" \
+  --matrix-id=frumento_hard_white_crudo --matrix-description-it="Grano hard white, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169719 --food-id=food_frumento_hard_white_crudo \
+  --name-it="Grano tenero, varietà hard white, crudo" \
+  --matrix-id=frumento_hard_white_crudo --matrix-description-it="Grano hard white, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Uva spina, in scatola, sciroppo leggero — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_uva_spina_sciroppo_leggero` (nuovo, zero occorrenze — distinta da `food_uva_spina_raw`, già eseguita). FDC ID 173031 (SR Legacy, "Gooseberries, canned, light syrup pack, solids and liquids" — getfoodfacts.com dedicata e pulita, FDC esplicito, release USDA 30-04-2026). **15/17 nutrienti** (mancano vitamina K e beta-carotene, non dichiarati in pagina).
+- **Nutrienti** (per 100g): energia 73,0kcal, proteine 0,65g, grassi 0,20g, carboidrati 18,8g, fibra 2,40g, calcio 16,0mg, ferro 0,33mg, magnesio 6,00mg, zinco 0,11mg, rame 0,22mg, selenio 0,40µg, vitamina C 10,0mg, folato totale 3,00µg, acido folico 0µg, vitamina B12 0µg.
+- **Analogia**: `food_uva_spina_raw` (stesso frutto, già eseguita).
+- **Categoria dieta**: `plant_non_fruit` (frutta in scatola con sciroppo, non `fresh_fruit` per PRD §4.9).
+- **Matrice**: nuova `uva_spina_sciroppo_leggero`. `botanical_family=Grossulariaceae`.
+
+```
+npm run add-food -- --fdc-id=173031 --food-id=food_uva_spina_sciroppo_leggero \
+  --name-it="Uva spina, in scatola, sciroppo leggero" \
+  --matrix-id=uva_spina_sciroppo_leggero --matrix-description-it="Uva spina in scatola, sciroppo leggero" \
+  --baseline-cooking-state=raw --analogy-food-id=food_uva_spina_raw --botanical-family=Grossulariaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173031 --food-id=food_uva_spina_sciroppo_leggero \
+  --name-it="Uva spina, in scatola, sciroppo leggero" \
+  --matrix-id=uva_spina_sciroppo_leggero --matrix-description-it="Uva spina in scatola, sciroppo leggero" \
+  --baseline-cooking-state=raw --analogy-food-id=food_uva_spina_raw --botanical-family=Grossulariaceae --diet-category=plant_non_fruit --apply
+```
+
+### Okara (polpa di soia) — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_okara` (nuovo, zero occorrenze). FDC ID 172452 (SR Legacy, "Okara" — getfoodfacts.com dedicata e pulita, FDC esplicito). **14/17 nutrienti** (fibra dichiarata in modo incoerente sulla pagina, trattata come non riportata; mancano vitamina K e beta-carotene).
+- **Nutrienti** (per 100g): energia 76,0kcal, proteine 3,52g, grassi 1,73g, carboidrati 12,2g, calcio 80,0mg, ferro 1,30mg, magnesio 26,0mg, zinco 0,56mg, rame 0,20mg, selenio 10,6µg, vitamina C 0mg, folato totale 26,0µg, acido folico 0µg, vitamina B12 0µg.
+- **Analogia**: `food_tofu_raw` (già eseguita, stesso derivato della soia, *Glycine max*).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `okara`. `botanical_family=Fabaceae`.
+
+```
+npm run add-food -- --fdc-id=172452 --food-id=food_okara \
+  --name-it="Okara (polpa di soia)" \
+  --matrix-id=okara --matrix-description-it="Okara, polpa di soia" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tofu_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172452 --food-id=food_okara \
+  --name-it="Okara (polpa di soia)" \
+  --matrix-id=okara --matrix-description-it="Okara, polpa di soia" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tofu_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Farina di frumento bianca per tortilla, arricchita — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_farina_tortilla_bianca_arricchita` (nuovo, zero occorrenze). FDC ID 169724 (SR Legacy, "Wheat flour, white, tortilla mix, enriched" — **FDC confermato da URL myfooddata.com/nutrition-facts/169724**, non dichiarato esplicitamente in pagina). **~14/17 nutrienti** (mancano fibra, selenio, beta-carotene/altri carotenoidi, non riportati in pagina).
+- **Nutrienti** (per 100g, ricalcolati da porzione 111g): energia 405kcal, proteine 9,6g, grassi 10,6g, carboidrati 67,1g, calcio 205mg, ferro 7,0mg, magnesio 21,0mg, zinco 0,64mg, rame 0,10mg, vitamina C 0mg, folato totale 136µg, acido folico 112µg (coerente con "enriched"), vitamina B12 0µg, vitamina K 1,1µg.
+- **Analogia**: `food_farina_frumento_00_raw` (già eseguita).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `farina_tortilla_bianca_arricchita`. `botanical_family=Poaceae`, `is_fortified_folate` esplicito.
+
+```
+npm run add-food -- --fdc-id=169724 --food-id=food_farina_tortilla_bianca_arricchita \
+  --name-it="Farina di frumento bianca per tortilla, arricchita" \
+  --matrix-id=farina_tortilla_bianca_arricchita --matrix-description-it="Farina per tortilla, bianca, arricchita" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --is-fortified-folate
+```
+```
+npm run add-food -- --fdc-id=169724 --food-id=food_farina_tortilla_bianca_arricchita \
+  --name-it="Farina di frumento bianca per tortilla, arricchita" \
+  --matrix-id=farina_tortilla_bianca_arricchita --matrix-description-it="Farina per tortilla, bianca, arricchita" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --is-fortified-folate --apply
+```
+
+### Grano KAMUT khorasan, crudo — preparato 2026-12-05 dal task (260° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_kamut_khorasan_crudo` (nuovo, zero occorrenze — controparte cruda del KAMUT cotto FDC 169744, già pronto dal 259° lotto ma non ancora eseguito sul DB reale, quindi non utilizzabile come analogia). FDC ID 169743 (SR Legacy, "Wheat, KAMUT khorasan, uncooked" — **FDC confermato da URL myfooddata.com/nutrition-facts/169743**, non dichiarato esplicitamente in pagina). **14/17 nutrienti** (mancano folato totale, acido folico, vitamina B12 — non riportati in pagina).
+- **Nutrienti** (per 100g, ricalcolati da porzione 186g): energia 337kcal, proteine 14,5g, grassi 2,2g, carboidrati 70,6g, fibra 11,1g, calcio 22,0mg, ferro 3,8mg, magnesio 130mg, zinco 3,7mg, rame 0,51mg, selenio 81,5µg, vitamina C 0mg, vitamina K 1,8µg, beta-carotene 5,0µg.
+- **Analogia**: `food_farina_di_frumento_integrale_raw` (già eseguita, grano intero).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Matrice**: nuova `kamut_khorasan_crudo`. `botanical_family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=169743 --food-id=food_kamut_khorasan_crudo \
+  --name-it="Grano KAMUT khorasan, crudo" \
+  --matrix-id=kamut_khorasan_crudo --matrix-description-it="Grano KAMUT khorasan, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169743 --food-id=food_kamut_khorasan_crudo \
+  --name-it="Grano KAMUT khorasan, crudo" \
+  --matrix-id=kamut_khorasan_crudo --matrix-description-it="Grano KAMUT khorasan, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Fagioli mung, secchi, cotti (bolliti, senza sale) — preparato 2026-12-05 dal task (259° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_fagioli_mung_bolliti_senza_sale` (nuovo — distinto da `food_fagioli_mung_bolliti`, FDC 175255 "con sale", già preparato nel 176° lotto: questo è il controparte senza sale, FDC diverso). FDC ID 174257 (SR Legacy, ndb_number 16081 coerente con `docs/USDA_CHECKLIST.csv`; triagemethod.com, fonte dati etichettata esclusivamente "SR (USDA Standard Reference Legacy)" per ogni nutriente, nessun FDC ID esplicito in pagina ma fonte unica non mista). **17/17 nutrienti**.
