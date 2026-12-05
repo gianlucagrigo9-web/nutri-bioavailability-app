@@ -16,6 +16,75 @@
 
 ## Pronti
 
+### Succotash (mais e fagioli di Lima), crudo — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_succotash_mais_fagioli_lima_raw` (nuovo, verificato zero occorrenze). FDC ID 169300 (SR Legacy, "Succotash, (corn and limas), raw" — pagina `getfoodfacts.com/food/succotash-corn-and-limas-raw-169300` dedicata, FDC ID e dataType citati esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene).
+- **Nutrienti** (per 100g): energia 99,0kcal, proteine 5,03g, grassi 1,02g, carboidrati 19,6g, fibra 3,80g, calcio 18,0mg, ferro 1,83mg, magnesio 48,0mg, zinco 0,61mg, rame 0,19mg, selenio 0,60µg, vitamina C 15,1mg, folato totale 40,0µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito).
+- **Analogia**: `food_fagioli_lima_raw` (già eseguito sul DB reale) — miscela di due specie (mais *Poaceae* + fagioli di Lima *Fabaceae*), nessuna famiglia botanica singola applicabile; scelto il legume come riferimento prevalente per proteine/fibra.
+- **Categoria dieta**: `plant_non_fruit` (miscela di ortaggi/legumi crudi, nessun ingrediente animale).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169300 --food-id=food_succotash_mais_fagioli_lima_raw \
+  --name-it="Succotash (mais e fagioli di Lima), crudo" \
+  --matrix-id=succotash_mais_fagioli_lima_raw --matrix-description-it="Succotash, mais e fagioli di Lima, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fagioli_lima_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169300 --food-id=food_succotash_mais_fagioli_lima_raw \
+  --name-it="Succotash (mais e fagioli di Lima), crudo" \
+  --matrix-id=succotash_mais_fagioli_lima_raw --matrix-description-it="Succotash, mais e fagioli di Lima, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fagioli_lima_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Germogli di taro, crudi — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_taro_germogli_raw` (nuovo, verificato zero occorrenze; distinto dalla voce "Taro, tahitian, raw" sotto — parte della pianta diversa, germogli non corm/tubero). FDC ID 168489 (SR Legacy, "Taro shoots, raw" — pagina `getfoodfacts.com/food/taro-shoots-raw-168489` dedicata, FDC ID e dataType citati esplicitamente). **14/17 nutrienti** (mancano fibra — pagina contraddittoria, etichetta "not declared" —, vitamina K, beta-carotene).
+- **Nutrienti** (per 100g): energia 11,0kcal, proteine 0,92g, grassi 0,090g, carboidrati 2,32g, calcio 12,0mg, ferro 0,60mg, magnesio 8,00mg, zinco 0,51mg, rame 0,088mg, selenio 0,90µg, vitamina C 21,0mg, folato totale 3,00µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito).
+- **Analogia**: `food_potato_raw` (già eseguito sul DB reale) — nessun altro tubero/ortaggio della famiglia *Araceae* presente nel DB; analogia generica per categoria "tubero/germoglio amidaceo".
+- **Categoria dieta**: `plant_non_fruit` (ortaggio, germoglio di tubero).
+- **Attributi**: `baseline-cooking-state=raw`, `botanical-family=Araceae`.
+
+```
+npm run add-food -- --fdc-id=168489 --food-id=food_taro_germogli_raw \
+  --name-it="Germogli di taro, crudi" \
+  --matrix-id=taro_germogli_raw --matrix-description-it="Germogli di taro, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_potato_raw \
+  --botanical-family=Araceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168489 --food-id=food_taro_germogli_raw \
+  --name-it="Germogli di taro, crudi" \
+  --matrix-id=taro_germogli_raw --matrix-description-it="Germogli di taro, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_potato_raw \
+  --botanical-family=Araceae --diet-category=plant_non_fruit --apply
+```
+
+### Taro tahitiano, crudo — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_taro_tahitiano_raw` (nuovo, verificato zero occorrenze; distinto da `food_taro_germogli_raw` sopra — qui il corm/tubero, non i germogli). FDC ID 169310 (SR Legacy, "Taro, tahitian, raw" — pagina `getfoodfacts.com/food/taro-tahitian-raw-169310` dedicata, FDC ID e dataType citati esplicitamente). **14/17 nutrienti** (mancano fibra — pagina contraddittoria —, vitamina K, beta-carotene).
+- **Nutrienti** (per 100g): energia 44,0kcal, proteine 2,79g, grassi 0,97g, carboidrati 6,91g, calcio 129mg, ferro 1,30mg, magnesio 47,0mg, zinco 0,090mg, rame 0,071mg, selenio 0,70µg, vitamina C 96,0mg, folato totale 9,00µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito).
+- **Analogia**: `food_potato_raw` (già eseguito sul DB reale) — stessa logica della voce precedente, tubero amidaceo, nessun'altra *Araceae* nel DB.
+- **Categoria dieta**: `plant_non_fruit` (tubero).
+- **Attributi**: `baseline-cooking-state=raw`, `botanical-family=Araceae`.
+
+```
+npm run add-food -- --fdc-id=169310 --food-id=food_taro_tahitiano_raw \
+  --name-it="Taro tahitiano, crudo" \
+  --matrix-id=taro_tahitiano_raw --matrix-description-it="Taro tahitiano, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_potato_raw \
+  --botanical-family=Araceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169310 --food-id=food_taro_tahitiano_raw \
+  --name-it="Taro tahitiano, crudo" \
+  --matrix-id=taro_tahitiano_raw --matrix-description-it="Taro tahitiano, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_potato_raw \
+  --botanical-family=Araceae --diet-category=plant_non_fruit --apply
+```
+
 ### Patate hash brown surgelate, cotte in padella con olio di canola — preparato 2026-12-05 dal task (265° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_patate_hash_brown_surgelate_padella` (nuovo, verificato zero occorrenze; distinto da `food_potato_raw` già eseguito e da `food_patate_puffs_surgelate_cotte` pronto sopra — qui grattugiata/cotta in padella, non puff al forno). FDC ID 167605 (SR Legacy, "Potatoes, hash brown, refrigerated, prepared, pan-fried in canola oil" — pagina `getfoodfacts.com/food/potatoes-hash-brown-refrigerated-prepared-pan-fried-in-canola-oil-167605` dedicata, FDC ID e dataType citati esplicitamente). **13/17 nutrienti** (mancano selenio, folato totale, acido folico, beta-carotene).
