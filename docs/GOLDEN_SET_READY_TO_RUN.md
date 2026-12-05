@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Pollo, carne scura, fuso (drumstick) solo carne, con soluzione aggiunta, cotto arrosto — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_fuso_scuro_soluzione_solo_carne_cotto_arrosto` (nuovo, verificato zero occorrenze). FDC ID 172856 (SR Legacy, "Chicken, dark meat, drumstick, meat only, with added solution, cooked, roasted" — pagina `getfoodfacts.com/food/chicken-dark-meat-drumstick-meat-only-with-added-solution-cooked-roasted-172856` dedicata, FDC ID citato esplicitamente). **16/17 nutrienti** (manca il totale di vitamina K; solo menachinone-4 12,7µg e fillochinone 0µg).
+- **Nutrienti** (per 100g): energia 146kcal, proteine 25,3g, grassi 5,00g, carboidrati 0g, fibra 0g, calcio 12,0mg, ferro 1,10mg, magnesio 20,0mg, zinco 2,64mg, rame 0,080mg, selenio 30,8µg, vitamina C 0mg, folato totale 4,00µg, acido folico 0µg, vitamina B12 0,41µg, beta-carotene 0µg.
+- **Analogia**: `food_pollo_fuso_cotto` (gia' eseguito, stesso taglio solo carne, senza soluzione aggiunta).
+- **Categoria dieta**: `meat_fish` (pollame; "soluzione aggiunta" e' acqua/sale iniettati per umidita', non altera la categoria dieta).
+- **Attributi**: `baseline-cooking-state=cooked`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=172856 --food-id=food_pollo_fuso_scuro_soluzione_solo_carne_cotto_arrosto \
+  --name-it="Pollo, fuso solo carne, con soluzione aggiunta, cotto arrosto" \
+  --matrix-id=pollo_fuso_scuro_soluzione_solo_carne_cotto_arrosto --matrix-description-it="Pollo, fuso solo carne, con soluzione aggiunta, cotto arrosto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172856 --food-id=food_pollo_fuso_scuro_soluzione_solo_carne_cotto_arrosto \
+  --name-it="Pollo, fuso solo carne, con soluzione aggiunta, cotto arrosto" \
+  --matrix-id=pollo_fuso_scuro_soluzione_solo_carne_cotto_arrosto --matrix-description-it="Pollo, fuso solo carne, con soluzione aggiunta, cotto arrosto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Agnello neozelandese, sella di lombata, magra e grassa, cruda — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_agnello_nz_sella_lombata_crudo` (nuovo, verificato zero occorrenze). FDC ID 174463 (SR Legacy, "Lamb, New Zealand, imported, loin saddle, separable lean and fat, raw" — fonte `tools.myfooddata.com/print/174463/100g`, FDC confermato da URL e link sorgente USDA diretto). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K).
