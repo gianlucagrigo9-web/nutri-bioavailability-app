@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Maiale, lonza, blade (chops), bone-in, solo magro, cotta (alla griglia) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_blade_chop_bonein_magra_cotta_griglia` (nuovo, verificato zero occorrenze; distinto da `food_maiale_lonza_blade_raw` FDC 169194, stesso taglio ma crudo). FDC ID 168236 (SR Legacy, "Pork, fresh, loin, blade (chops), bone-in, separable lean only, cooked, broiled" — `tools.myfooddata.com/nutrition-facts/168236/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 193kcal, proteine 24,9g, grassi 9,5g, carboidrati 0g, fibra 0g, calcio 55,1mg, ferro 0,91mg, magnesio 20,9mg, zinco 3,3mg, rame 0,11mg, selenio 38,5µg, vitamina C 0mg, folato totale 0µg, acido folico 0µg, vitamina B12 0,66µg, beta-carotene 0µg, vitamina K 0µg.
+- **Analogia**: `food_maiale_lonza_blade_raw` (già eseguito, stesso taglio/trim, qui crudo).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=168236 --food-id=food_maiale_lonza_blade_chop_bonein_magra_cotta_griglia \
+  --name-it="Maiale, lonza, blade (chops), con osso, solo magro, cotta (alla griglia)" \
+  --matrix-id=maiale_lonza_blade_bonein_magra --matrix-description-it="Maiale, lonza blade con osso, solo magro" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_blade_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168236 --food-id=food_maiale_lonza_blade_chop_bonein_magra_cotta_griglia \
+  --name-it="Maiale, lonza, blade (chops), con osso, solo magro, cotta (alla griglia)" \
+  --matrix-id=maiale_lonza_blade_bonein_magra --matrix-description-it="Maiale, lonza blade con osso, solo magro" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_maiale_lonza_blade_raw \
+  --diet-category=meat_fish --apply
+```
+
 ### Agnello, Nuova Zelanda, importato, lombata (loin) disossata, solo magro, cotta (arrosto rapido) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_agnello_nz_lombata_disossata_magra_cotta` (nuovo, verificato zero occorrenze; distinto da `food_agnello_nz_sella_lombata_cotta` FDC 174462, che è il taglio "loin saddle" non il loin disossato semplice). FDC ID 174451 (SR Legacy, "Lamb, New Zealand, imported, loin, boneless, separable lean only, cooked, fast roasted" — `tools.myfooddata.com/print/174451/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K, non riportati dalla fonte).
