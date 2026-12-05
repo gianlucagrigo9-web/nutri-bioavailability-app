@@ -16,6 +16,259 @@
 
 ## Pronti
 
+### Mais con peperoni rossi e verdi, in scatola — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_mais_con_peperoni_in_scatola` (nuovo, verificato zero occorrenze). FDC ID 169218 (SR Legacy, "Corn with red and green peppers, canned, solids and liquids" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **~15/17 nutrienti** (vitamina K e beta-carotene non riportati in pagina; fibra ambigua tra "non dichiarata" e un riquadro riepilogativo a 0g, non assunta).
+- **Nutrienti** (per 100g): energia 75,0kcal, proteine 2,33g, grassi 0,55g, carboidrati 18,2g, calcio 5,00mg, ferro 0,79mg, magnesio 25,0mg, zinco 0,37mg, rame 0,060mg, selenio 0,60µg, vitamina C 8,80mg, folato totale 34,0µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito).
+- **Analogia**: `food_mais_dolce_cotto` (stessa famiglia botanica Poaceae, stessa convenzione mais in scatola già eseguita per i ceci: `food_ceci_in_scatola`).
+- **Categoria dieta**: `plant_non_fruit` (verdura mista mais+peperoni, nessun ingrediente animale).
+- **Attributi**: `baseline-cooking-state=canned`, `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Poaceae` (componente prevalente mais; i peperoni sono un ingrediente minore, non rappresentato da un botanical_family separato in questo schema).
+
+```
+npm run add-food -- --fdc-id=169218 --food-id=food_mais_con_peperoni_in_scatola \
+  --name-it="Mais con peperoni rossi e verdi, in scatola" \
+  --matrix-id=mais_con_peperoni_in_scatola --matrix-description-it="Mais con peperoni, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_mais_dolce_cotto \
+  --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae
+```
+```
+npm run add-food -- --fdc-id=169218 --food-id=food_mais_con_peperoni_in_scatola \
+  --name-it="Mais con peperoni rossi e verdi, in scatola" \
+  --matrix-id=mais_con_peperoni_in_scatola --matrix-description-it="Mais con peperoni, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_mais_dolce_cotto \
+  --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --apply
+```
+
+### Mais dolce bianco, in scatola, stile cremoso, senza sale aggiunto — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_mais_bianco_cremoso_in_scatola_senza_sale` (nuovo, verificato zero occorrenze; distinto dal mais bollito `food_mais_dolce_cotto` già eseguito e dal mais con peperoni di questo stesso lotto). FDC ID 169363 (SR Legacy, "Corn, sweet, white, canned, cream style, no salt added" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 72,0kcal, proteine 1,74g, grassi 0,42g, carboidrati 18,1g, fibra 1,20g, calcio 3,00mg, ferro 0,38mg, magnesio 17,0mg, zinco 0,53mg, rame 0,052mg, selenio 0,60µg, vitamina C 4,60mg, folato totale 45,0µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito), vitamina K 0,30µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_mais_dolce_cotto` (stesso ortaggio, stessa famiglia botanica Poaceae, già eseguito).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=canned`, `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=169363 --food-id=food_mais_bianco_cremoso_in_scatola_senza_sale \
+  --name-it="Mais dolce bianco, in scatola, stile cremoso, senza sale aggiunto" \
+  --matrix-id=mais_bianco_cremoso_in_scatola --matrix-description-it="Mais bianco cremoso, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_mais_dolce_cotto \
+  --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae
+```
+```
+npm run add-food -- --fdc-id=169363 --food-id=food_mais_bianco_cremoso_in_scatola_senza_sale \
+  --name-it="Mais dolce bianco, in scatola, stile cremoso, senza sale aggiunto" \
+  --matrix-id=mais_bianco_cremoso_in_scatola --matrix-description-it="Mais bianco cremoso, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_mais_dolce_cotto \
+  --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --apply
+```
+
+### Latte al cioccolato, scremato (senza grassi), con vitamina A e D aggiunte — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_latte_cioccolato_scremato_fortificato` (nuovo, verificato zero occorrenze; distinto dal milkshake al cioccolato già eseguito, prodotto diverso). FDC ID 171303 (SR Legacy, "Milk, chocolate, fat free, with added vitamin A and vitamin D" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 67,0kcal, proteine 3,39g, grassi 0g (esplicito), carboidrati 13,5g, fibra 0g (esplicito), calcio 127mg, ferro 0,27mg, magnesio 13,0mg, zinco 0,41mg, rame 0,075mg, selenio 1,90µg, vitamina C 1,00mg, folato totale 2,00µg, acido folico 0µg (esplicito, nessuna firma di arricchimento folico), vitamina B12 0,32µg, vitamina K 0,20µg, beta-carotene 11,0µg (reale, non nullo — cacao).
+- **Analogia**: `food_latte_scremato_raw` (stessa base di latte scremato fortificato, stessa convenzione già usata per il milkshake al cioccolato).
+- **Categoria dieta**: `egg_dairy`.
+- **Attributi**: `baseline-cooking-state=raw` (latte fluido, convenzione standard già usata per tutti i latti di questa pipeline).
+
+```
+npm run add-food -- --fdc-id=171303 --food-id=food_latte_cioccolato_scremato_fortificato \
+  --name-it="Latte al cioccolato, scremato (senza grassi), con vitamina A e D aggiunte" \
+  --matrix-id=latte_cioccolato_scremato_fortificato --matrix-description-it="Latte al cioccolato, scremato, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171303 --food-id=food_latte_cioccolato_scremato_fortificato \
+  --name-it="Latte al cioccolato, scremato (senza grassi), con vitamina A e D aggiunte" \
+  --matrix-id=latte_cioccolato_scremato_fortificato --matrix-description-it="Latte al cioccolato, scremato, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Condimento per insalata di cavolo (coleslaw), a grassi ridotti — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_condimento_coleslaw_grassi_ridotti` (nuovo, verificato zero occorrenze). FDC ID 168109 (SR Legacy, "Salad Dressing, coleslaw, reduced fat" — pagina confermata dall'URL myfooddata (nutrition-facts/168109), FDC ID coerente con lo schema URL del sito, dataType SR Legacy). **17/17 nutrienti**.
+- **Nutrienti** (per 100g, valori arrotondati dalla porzione da 17g dichiarata in pagina): energia 329kcal, proteine 0g (esplicito), grassi 20,0g, carboidrati 40,0g, fibra 0,41g, calcio 35,9mg, ferro 0,24mg, magnesio 5,0mg, zinco 0,18mg, rame 0mg (esplicito), selenio 1,59µg, vitamina C 0mg (esplicito), folato totale 0µg (esplicito), acido folico 0µg (esplicito), vitamina B12 0,12µg, vitamina K 39,4µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_egg_hard_boiled` (emulsione a base d'uovo tipo maionese, stessa convenzione già usata per `food_condimento_tipo_maionese`).
+- **Categoria dieta**: `egg_dairy` (condimento a base d'uovo/maionese, nessun ingrediente animale non-uovo dichiarato).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168109 --food-id=food_condimento_coleslaw_grassi_ridotti \
+  --name-it="Condimento per insalata di cavolo (coleslaw), a grassi ridotti" \
+  --matrix-id=condimento_coleslaw_grassi_ridotti --matrix-description-it="Condimento coleslaw, grassi ridotti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168109 --food-id=food_condimento_coleslaw_grassi_ridotti \
+  --name-it="Condimento per insalata di cavolo (coleslaw), a grassi ridotti" \
+  --matrix-id=condimento_coleslaw_grassi_ridotti --matrix-description-it="Condimento coleslaw, grassi ridotti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy --apply
+```
+
+### Condimento tipo maionese, senza grassi — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_condimento_tipo_maionese_senza_grassi` (nuovo, verificato zero occorrenze; distinto da `food_condimento_tipo_maionese` con sale, ancora solo "pronto", e dalla maionese vera `food_maionese`, non eseguibile come analogia). FDC ID 167700 (SR Legacy, "Salad Dressing, mayonnaise-like, fat-free" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 84,0kcal, proteine 0,20g, grassi 2,70g, carboidrati 15,5g, fibra 1,90g, calcio 6,00mg, ferro 0,12mg, magnesio 2,00mg, zinco 0,050mg, rame 0,020mg, selenio 0,30µg, vitamina C 0mg (esplicito), folato totale 0µg (esplicito), acido folico 0µg (esplicito), vitamina B12 0µg (esplicito), vitamina K 24,7µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_egg_hard_boiled` (stessa convenzione dei condimenti tipo maionese già in coda).
+- **Categoria dieta**: `egg_dairy`.
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167700 --food-id=food_condimento_tipo_maionese_senza_grassi \
+  --name-it="Condimento tipo maionese, senza grassi" \
+  --matrix-id=condimento_tipo_maionese_senza_grassi --matrix-description-it="Condimento tipo maionese, senza grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167700 --food-id=food_condimento_tipo_maionese_senza_grassi \
+  --name-it="Condimento tipo maionese, senza grassi" \
+  --matrix-id=condimento_tipo_maionese_senza_grassi --matrix-description-it="Condimento tipo maionese, senza grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy --apply
+```
+
+### Grasso di maiale separabile, con soluzione aggiunta, cotto — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_grasso_di_maiale_con_soluzione_cotto` (nuovo, verificato zero occorrenze; distinto dallo strutto e dal grasso di maiale senza soluzione). FDC ID 168218 (SR Legacy, "Pork, fresh, composite of separable fat, with added solution, cooked" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 585kcal, proteine 10,1g, grassi 60,4g, carboidrati 0,32g, fibra 0g (esplicito), calcio 36,0mg, ferro 0,82mg, magnesio 12,0mg, zinco 1,13mg, rame 0,045mg, selenio 15,1µg, vitamina C 0mg (esplicito), folato totale 0µg (esplicito), acido folico 0µg (esplicito), vitamina B12 1,40µg, vitamina K 0µg (esplicito, fillochinone e diidrofillochinone entrambi a zero), beta-carotene 0µg (esplicito).
+- **Analogia**: `food_lonza_di_maiale_cotta` (stessa convenzione già usata per altri tagli di maiale cotti in questa pipeline).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=cooked`; nessun flag `is-heme-iron` (grasso separabile, non muscolo — stessa convenzione già usata per `food_grasso_bovino_raw`/`food_grasso_di_pollo_raw`).
+
+```
+npm run add-food -- --fdc-id=168218 --food-id=food_grasso_di_maiale_con_soluzione_cotto \
+  --name-it="Grasso di maiale separabile, con soluzione aggiunta, cotto" \
+  --matrix-id=grasso_di_maiale_con_soluzione_cotto --matrix-description-it="Grasso di maiale con soluzione, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_lonza_di_maiale_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168218 --food-id=food_grasso_di_maiale_con_soluzione_cotto \
+  --name-it="Grasso di maiale separabile, con soluzione aggiunta, cotto" \
+  --matrix-id=grasso_di_maiale_con_soluzione_cotto --matrix-description-it="Grasso di maiale con soluzione, cotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_lonza_di_maiale_cotta \
+  --diet-category=meat_fish --apply
+```
+
+### Pollo, ala, rosticceria (condimento originale), carne e pelle, cotta — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_ala_di_pollo_rosticceria_pelle_cotta` (nuovo, verificato zero occorrenze; distinto dalla versione solo carne senza pelle, variante accodata sotto come ⚠). FDC ID 171523 (SR Legacy, "Chicken, broilers or fryers, rotisserie, original seasoning, wing, meat and skin, cooked" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 266kcal, proteine 24,3g, grassi 18,8g, carboidrati 0,040g, fibra 0g (esplicito), calcio 29,0mg, ferro 0,97mg, magnesio 24,0mg, zinco 1,71mg, rame 0,059mg, selenio 40,2µg, vitamina C 0mg (esplicito), folato totale 8,00µg, acido folico 0µg (esplicito), vitamina B12 0,45µg, vitamina K 25,3µg (come menachinone-4; fillochinone e diidrofillochinone a zero), beta-carotene 0µg (esplicito).
+- **Analogia**: `food_coscia_di_pollo_cotta` (stessa convenzione già usata per altri tagli di pollo cotti con pelle in questa pipeline).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=roasted` (preparazione rosticceria), flag `is-heme-iron` attivo (muscolo animale).
+
+```
+npm run add-food -- --fdc-id=171523 --food-id=food_ala_di_pollo_rosticceria_pelle_cotta \
+  --name-it="Pollo, ala, rosticceria (condimento originale), carne e pelle, cotta" \
+  --matrix-id=ala_di_pollo_rosticceria_pelle_cotta --matrix-description-it="Ala di pollo, rosticceria, carne e pelle" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=171523 --food-id=food_ala_di_pollo_rosticceria_pelle_cotta \
+  --name-it="Pollo, ala, rosticceria (condimento originale), carne e pelle, cotta" \
+  --matrix-id=ala_di_pollo_rosticceria_pelle_cotta --matrix-description-it="Ala di pollo, rosticceria, carne e pelle" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Pollo, grasso separabile, crudo — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_grasso_separabile_crudo` (nuovo, verificato zero occorrenze; distinto da `food_grasso_di_pollo_raw`, FDC 173564, che è il grasso di pollo GIA FUSO/reso — qui invece il grasso separabile crudo prima della resa, record FDC diverso). FDC ID 171468 (SR Legacy, "Chicken, broilers or fryers, separable fat, raw" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 629kcal, proteine 3,73g, grassi 68,0g, carboidrati 0g (esplicito), fibra 0g (esplicito), calcio 7,00mg, ferro 0,70mg, magnesio 6,00mg, zinco 0,45mg, rame 0,029mg, selenio 9,70µg, vitamina C 0mg (esplicito), folato totale 1,00µg, acido folico 0µg (esplicito), vitamina B12 0,070µg, vitamina K 2,40µg (fillochinone), beta-carotene 0µg (esplicito).
+- **Analogia**: `food_grasso_di_pollo_raw` (stessa categoria funzionale, grasso di pollo, già eseguito).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=raw`; nessun flag `is-heme-iron` (grasso separabile, non muscolo — stessa convenzione di `food_grasso_di_pollo_raw`).
+
+```
+npm run add-food -- --fdc-id=171468 --food-id=food_pollo_grasso_separabile_crudo \
+  --name-it="Pollo, grasso separabile, crudo" \
+  --matrix-id=pollo_grasso_separabile --matrix-description-it="Pollo, grasso separabile, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_grasso_di_pollo_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171468 --food-id=food_pollo_grasso_separabile_crudo \
+  --name-it="Pollo, grasso separabile, crudo" \
+  --matrix-id=pollo_grasso_separabile --matrix-description-it="Pollo, grasso separabile, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_grasso_di_pollo_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Pompelmo bianco, California, crudo — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pompelmo_bianco_california_raw` (nuovo, verificato zero occorrenze; distinto da `food_pompelmo_bianco_raw`, FDC 174676 "all areas", gia eseguito — qui la cultivar/origine California, record FDC proprio). FDC ID 174677 (SR Legacy, "Grapefruit, raw, white, California" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **~13/17 nutrienti** (selenio, vitamina K e beta-carotene non riportati in pagina; fibra ambigua tra riquadro "0g" e label "non dichiarata", non assunta).
+- **Nutrienti** (per 100g): energia 37,0kcal, proteine 0,88g, grassi 0,10g, carboidrati 9,09g, calcio 12,0mg, ferro 0,080mg, magnesio 9,00mg, zinco 0,070mg, rame 0,032mg, vitamina C 33,3mg, folato totale 12,0µg, acido folico 0µg (esplicito), vitamina B12 0µg (esplicito).
+- **Analogia**: `food_pompelmo_bianco_raw` (stessa specie, varieta "all areas" gia eseguita).
+- **Categoria dieta**: `fresh_fruit`.
+- **Attributi**: `baseline-cooking-state=raw`, `carotenoid-matrix-state=raw_intact`, `botanical-family=Rutaceae`.
+
+```
+npm run add-food -- --fdc-id=174677 --food-id=food_pompelmo_bianco_california_raw \
+  --name-it="Pompelmo bianco, California, crudo" \
+  --matrix-id=pompelmo_bianco_california --matrix-description-it="Pompelmo bianco, California" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pompelmo_bianco_raw \
+  --diet-category=fresh_fruit --carotenoid-matrix-state=raw_intact --botanical-family=Rutaceae
+```
+```
+npm run add-food -- --fdc-id=174677 --food-id=food_pompelmo_bianco_california_raw \
+  --name-it="Pompelmo bianco, California, crudo" \
+  --matrix-id=pompelmo_bianco_california --matrix-description-it="Pompelmo bianco, California" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pompelmo_bianco_raw \
+  --diet-category=fresh_fruit --carotenoid-matrix-state=raw_intact --botanical-family=Rutaceae --apply
+```
+
+### Manzo, punta di petto (brisket), taglio flat half, rifilato a 1/8 di pollice, qualita choice, crudo — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_petto_piatta_scelta_raw` (nuovo, verificato zero occorrenze; distinto da `food_manzo_punta_di_petto_raw` (altro taglio, "point half") e da `food_manzo_punta_di_petto_piatta_cotta` (stesso taglio flat half ma rifilato a 0 di grasso, tutte le qualita, gia pronto non eseguito — qui invece rifilatura 1/8 di pollice, qualita choice specifica, crudo). FDC ID 173128 (SR Legacy, "Beef, brisket, flat half, separable lean and fat, trimmed to 1/8 fat, choice, raw" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 278kcal, proteine 18,1g, grassi 22,1g, carboidrati 0,12g, fibra 0g (esplicito), calcio 15,0mg, ferro 1,68mg, magnesio 19,0mg, zinco 4,42mg, rame 0,079mg, selenio 19,3µg, vitamina C 0mg (esplicito), folato totale 10,0µg, acido folico 0µg (esplicito), vitamina B12 1,69µg, vitamina K 1,80µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_bistecca_di_manzo_raw` (stessa convenzione gia usata per i tagli di manzo crudi di questa pipeline).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=raw`, flag `is-heme-iron` attivo.
+
+```
+npm run add-food -- --fdc-id=173128 --food-id=food_manzo_petto_piatta_scelta_raw \
+  --name-it="Manzo, punta di petto (brisket), taglio flat half, rifilato a 1/8 di pollice di grasso, qualita choice, crudo" \
+  --matrix-id=manzo_petto_piatta_scelta --matrix-description-it="Manzo, punta di petto, flat half, qualita choice, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=173128 --food-id=food_manzo_petto_piatta_scelta_raw \
+  --name-it="Manzo, punta di petto (brisket), taglio flat half, rifilato a 1/8 di pollice di grasso, qualita choice, crudo" \
+  --matrix-id=manzo_petto_piatta_scelta --matrix-description-it="Manzo, punta di petto, flat half, qualita choice, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bistecca_di_manzo_raw \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
+### Manzo, punta di petto (brisket), taglio flat half, rifilato a 1/8 di pollice, qualita choice, cotto (brasato) — preparato 2026-12-05 dal task (263° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_manzo_petto_piatta_scelta_cotta` (nuovo, verificato zero occorrenze; controparte cotta della voce precedente, stesso lotto; distinto da `food_manzo_punta_di_petto_piatta_cotta` gia pronto, che e la versione rifilata a 0 di grasso tutte le qualita). FDC ID 173130 (SR Legacy, "Beef, brisket, flat half, separable lean and fat, trimmed to 1/8 fat, choice, cooked, braised" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente, release USDA 2026-04-30). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 298kcal, proteine 28,7g, grassi 19,5g, carboidrati 0g (esplicito), fibra 0g (esplicito), calcio 16,0mg, ferro 2,46mg, magnesio 18,0mg, zinco 6,47mg, rame 0,11mg, selenio 26,2µg, vitamina C 0mg (esplicito), folato totale 9,00µg, acido folico 0µg (esplicito), vitamina B12 2,33µg, vitamina K 1,80µg, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_bistecca_di_manzo_cotta` (stessa convenzione gia usata per i tagli di manzo cotti di questa pipeline).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `baseline-cooking-state=braised`, flag `is-heme-iron` attivo.
+
+```
+npm run add-food -- --fdc-id=173130 --food-id=food_manzo_petto_piatta_scelta_cotta \
+  --name-it="Manzo, punta di petto (brisket), taglio flat half, rifilato a 1/8 di pollice di grasso, qualita choice, cotto (brasato)" \
+  --matrix-id=manzo_petto_piatta_scelta_cotta --matrix-description-it="Manzo, punta di petto, flat half, qualita choice, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=173130 --food-id=food_manzo_petto_piatta_scelta_cotta \
+  --name-it="Manzo, punta di petto (brisket), taglio flat half, rifilato a 1/8 di pollice di grasso, qualita choice, cotto (brasato)" \
+  --matrix-id=manzo_petto_piatta_scelta_cotta --matrix-description-it="Manzo, punta di petto, flat half, qualita choice, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
 ### Succo di pompelmo bianco, in scatola, zuccherato — preparato 2026-12-05 dal task (262° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_succo_di_pompelmo_bianco_zuccherato` (nuovo, verificato zero occorrenze; distinto da `food_succo_di_pompelmo_bianco`, non zuccherato, FDC 325287 — ancora solo "Pronto" non eseguito, non usabile come analogia per questo). FDC ID 174679 (SR Legacy, "Grapefruit juice, white, canned, sweetened" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
