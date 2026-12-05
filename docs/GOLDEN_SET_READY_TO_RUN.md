@@ -16,6 +16,112 @@
 
 ## Pronti
 
+### Succo di pompelmo bianco, in scatola, zuccherato — preparato 2026-12-05 dal task (262° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_succo_di_pompelmo_bianco_zuccherato` (nuovo, verificato zero occorrenze; distinto da `food_succo_di_pompelmo_bianco`, non zuccherato, FDC 325287 — ancora solo "Pronto" non eseguito, non usabile come analogia per questo). FDC ID 174679 (SR Legacy, "Grapefruit juice, white, canned, sweetened" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 46,0kcal, proteine 0,58g, grassi 0,090g, carboidrati 11,1g, fibra 0,10g, calcio 8,00mg, ferro 0,36mg, magnesio 10,0mg, zinco 0,060mg, rame 0,048mg, selenio 0,10µg, vitamina C 26,9mg, folato totale 10,0µg, acido folico 0µg, vitamina B12 0µg, vitamina K 0µg, beta-carotene 3,00µg (valore reale non nullo, non omesso).
+- **Analogia**: `food_succo_di_pompelmo_rosa_raw` (stesso tipo di prodotto — succo di pompelmo — verificata eseguita in `lotti_alimenti/lotto_12_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit` (succo di frutta, stessa convenzione dei succhi di pompelmo già fatti).
+- **Attributi**: `baseline-cooking-state=raw`, `carotenoid-matrix-state=cooked_or_disrupted` (succo in scatola, beta-carotene reale presente), `botanical-family=Rutaceae`.
+
+```
+npm run add-food -- --fdc-id=174679 --food-id=food_succo_di_pompelmo_bianco_zuccherato \
+  --name-it="Succo di pompelmo bianco, in scatola, zuccherato" \
+  --matrix-id=succo_di_pompelmo_bianco_zuccherato --matrix-description-it="Succo di pompelmo bianco, zuccherato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_pompelmo_rosa_raw \
+  --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rutaceae
+```
+```
+npm run add-food -- --fdc-id=174679 --food-id=food_succo_di_pompelmo_bianco_zuccherato \
+  --name-it="Succo di pompelmo bianco, in scatola, zuccherato" \
+  --matrix-id=succo_di_pompelmo_bianco_zuccherato --matrix-description-it="Succo di pompelmo bianco, zuccherato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_pompelmo_rosa_raw \
+  --diet-category=plant_non_fruit --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rutaceae --apply
+```
+
+### Latticello, essiccato in polvere — preparato 2026-12-05 dal task (262° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_latticello_in_polvere` (nuovo, verificato zero occorrenze). FDC ID 171274 (SR Legacy, "Milk, buttermilk, dried" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 387kcal, proteine 34,3g, grassi 5,78g, carboidrati 49,0g, fibra 0g, calcio 1184mg, ferro 0,30mg, magnesio 110mg, zinco 4,02mg, rame 0,11mg, selenio 20,3µg, vitamina C 5,70mg, folato totale 47,0µg, acido folico 0µg, vitamina B12 3,82µg, vitamina K 0,40µg, beta-carotene 9,00µg.
+- **Analogia**: `food_yogurt_magro_raw` (prodotto caseario, verificata eseguita in `lotti_alimenti/lotto_06_applica.txt`).
+- **Categoria dieta**: `egg_dairy`.
+- **Stato base**: `dried` (prodotto in polvere essiccata).
+
+```
+npm run add-food -- --fdc-id=171274 --food-id=food_latticello_in_polvere \
+  --name-it="Latticello, essiccato in polvere" \
+  --matrix-id=latticello_in_polvere --matrix-description-it="Latticello, in polvere" \
+  --baseline-cooking-state=dried --analogy-food-id=food_yogurt_magro_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171274 --food-id=food_latticello_in_polvere \
+  --name-it="Latticello, essiccato in polvere" \
+  --matrix-id=latticello_in_polvere --matrix-description-it="Latticello, in polvere" \
+  --baseline-cooking-state=dried --analogy-food-id=food_yogurt_magro_raw --diet-category=egg_dairy --apply
+```
+
+### Latticello fluido, colturato, a ridotto contenuto di grassi — preparato 2026-12-05 dal task (262° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_latticello_ridotto_grassi_raw` (nuovo, verificato zero occorrenze; distinto da `food_latticello_magro_raw`, FDC 170874 "lowfat" — ancora "Pronto" non eseguito, prodotto a denominazione/tenore di grasso diversa secondo SR Legacy, non un doppione mascherato). FDC ID 167697 (SR Legacy, "Milk, buttermilk, fluid, cultured, reduced fat" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 56,0kcal, proteine 4,10g, grassi 2,00g, carboidrati 5,30g, fibra 0g, calcio 143mg, ferro 0,060mg, magnesio 13,0mg, zinco 0,24mg, rame 0,0080mg, selenio 2,30µg, vitamina C 1,50mg, folato totale 6,00µg, acido folico 0µg, vitamina B12 0,37µg, vitamina K 0,10µg, beta-carotene 3,00µg.
+- **Analogia**: `food_yogurt_magro_raw` (prodotto caseario fermentato, verificata eseguita in `lotti_alimenti/lotto_06_applica.txt`).
+- **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=167697 --food-id=food_latticello_ridotto_grassi_raw \
+  --name-it="Latticello, fluido, colturato, a ridotto contenuto di grassi" \
+  --matrix-id=latticello_ridotto_grassi --matrix-description-it="Latticello, ridotto contenuto di grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_magro_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167697 --food-id=food_latticello_ridotto_grassi_raw \
+  --name-it="Latticello, fluido, colturato, a ridotto contenuto di grassi" \
+  --matrix-id=latticello_ridotto_grassi --matrix-description-it="Latticello, ridotto contenuto di grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_magro_raw --diet-category=egg_dairy --apply
+```
+
+### Crema di arachidi, a zucchero ridotto — preparato 2026-12-05 dal task (262° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_crema_di_arachidi_zucchero_ridotto` (nuovo, verificato zero occorrenze; distinto da `food_burro_di_arachidi_raw`, FDC 324860, già eseguito — qui prodotto "spread" a zucchero ridotto, record FDC diverso). FDC ID 172457 (SR Legacy, "Peanut spread, reduced sugar" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 650kcal, proteine 24,8g, grassi 54,9g, carboidrati 14,2g, fibra 7,80g, calcio 72,0mg, ferro 2,84mg, magnesio 164mg, zinco 3,51mg, rame 0,76mg, selenio 9,10µg, vitamina C 0mg, folato totale 144µg, acido folico 0µg, vitamina B12 0µg, vitamina K 0,60µg, beta-carotene 0µg.
+- **Analogia**: `food_arachidi_raw` (stesso legume, verificata eseguita in `lotti_alimenti/lotto_02_applica.txt`).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=raw` (convenzione creme/burri di frutta secca), `botanical-family=Fabaceae`.
+
+```
+npm run add-food -- --fdc-id=172457 --food-id=food_crema_di_arachidi_zucchero_ridotto \
+  --name-it="Crema di arachidi, a zucchero ridotto" \
+  --matrix-id=crema_di_arachidi_zucchero_ridotto --matrix-description-it="Crema di arachidi, zucchero ridotto" \
+  --baseline-cooking-state=raw --analogy-food-id=food_arachidi_raw --diet-category=plant_non_fruit --botanical-family=Fabaceae
+```
+```
+npm run add-food -- --fdc-id=172457 --food-id=food_crema_di_arachidi_zucchero_ridotto \
+  --name-it="Crema di arachidi, a zucchero ridotto" \
+  --matrix-id=crema_di_arachidi_zucchero_ridotto --matrix-description-it="Crema di arachidi, zucchero ridotto" \
+  --baseline-cooking-state=raw --analogy-food-id=food_arachidi_raw --diet-category=plant_non_fruit --botanical-family=Fabaceae --apply
+```
+
+### Frullato di latte, denso, al cioccolato — preparato 2026-12-05 dal task (262° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_milkshake_cioccolato` (nuovo, verificato zero occorrenze). FDC ID 170883 (SR Legacy, "Milk shakes, thick chocolate" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 119kcal, proteine 3,05g, grassi 2,70g, carboidrati 21,1g, fibra 0,30g, calcio 132mg, ferro 0,31mg, magnesio 16,0mg, zinco 0,48mg, rame 0,065mg, selenio 1,90µg, vitamina C 0mg, folato totale 5,00µg, acido folico 0µg, vitamina B12 0,32µg, vitamina K 0,20µg, beta-carotene 4,00µg.
+- **Analogia**: `food_latte_scremato_raw` (bevanda a base di latte, verificata eseguita in `lotti_alimenti/lotto_06_applica.txt`).
+- **Categoria dieta**: `egg_dairy`.
+- **Nota variante**: la versione alla vaniglia (FDC 170884) è variante di gusto dello stesso prodotto — vedi coda ⚠.
+
+```
+npm run add-food -- --fdc-id=170883 --food-id=food_milkshake_cioccolato \
+  --name-it="Frullato di latte, denso, al cioccolato" \
+  --matrix-id=milkshake_cioccolato --matrix-description-it="Frullato di latte, al cioccolato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170883 --food-id=food_milkshake_cioccolato \
+  --name-it="Frullato di latte, denso, al cioccolato" \
+  --matrix-id=milkshake_cioccolato --matrix-description-it="Frullato di latte, al cioccolato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw --diet-category=egg_dairy --apply
+```
+
 ### Prosciutto crudo, intero, magro e grasso, non riscaldato — preparato 2026-12-05 dal task (261° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_prosciutto_crudo_intero_non_riscaldato` (nuovo, verificato zero occorrenze). FDC ID 167875 (SR Legacy, "Pork, cured, ham, whole, separable lean and fat, unheated" — pagina getfoodfacts.com dedicata e pulita, FDC ID e dataType citati esplicitamente). **17/17 nutrienti**.
