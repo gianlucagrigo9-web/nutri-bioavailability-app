@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Agnello, Nuova Zelanda, importato, lombata (loin) disossata, solo magro, cotta (arrosto rapido) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_lombata_disossata_magra_cotta` (nuovo, verificato zero occorrenze; distinto da `food_agnello_nz_sella_lombata_cotta` FDC 174462, che è il taglio "loin saddle" non il loin disossato semplice). FDC ID 174451 (SR Legacy, "Lamb, New Zealand, imported, loin, boneless, separable lean only, cooked, fast roasted" — `tools.myfooddata.com/print/174451/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K, non riportati dalla fonte).
+- **Nutrienti** (per 100g): energia 156,5kcal, proteine 28,9g, grassi 4,5g, carboidrati 0g, fibra 0g, calcio 6,0mg, ferro 2,0mg, magnesio 28,0mg, zinco 2,7mg, rame 0,16mg, selenio 5,5µg, vitamina C 0mg, vitamina B12 1,4µg, beta-carotene 0µg.
+- **Analogia**: `food_agnello_nz_sella_lombata_cotta` (già "pronto" nella coda, stessa specie/famiglia di taglio magro di agnello NZ, cotto).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=174451 --food-id=food_agnello_nz_lombata_disossata_magra_cotta \
+  --name-it="Agnello, Nuova Zelanda, importato, lombata disossata, solo magro, cotta (arrosto rapido)" \
+  --matrix-id=agnello_nz_lombata_disossata_magra --matrix-description-it="Agnello NZ, lombata disossata, solo magro" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_nz_sella_lombata_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174451 --food-id=food_agnello_nz_lombata_disossata_magra_cotta \
+  --name-it="Agnello, Nuova Zelanda, importato, lombata disossata, solo magro, cotta (arrosto rapido)" \
+  --matrix-id=agnello_nz_lombata_disossata_magra --matrix-description-it="Agnello NZ, lombata disossata, solo magro" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_nz_sella_lombata_cotta \
+  --diet-category=meat_fish --apply
+```
+
 ### Salsa ranch, senza grassi — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_salsa_ranch_senza_grassi` (nuovo, verificato zero occorrenze; distinto da `food_salsa_ranch` FDC 173592 "regular" già eseguito sul DB reale). FDC ID 173591 (SR Legacy, "Salad dressing, ranch dressing, fat-free" — pagina `getfoodfacts.com/food/salad-dressing-ranch-dressing-fat-free-173591` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
