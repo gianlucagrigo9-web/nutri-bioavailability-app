@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Maiale, coscia (ham) intera, magra e grassa, cruda — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_maiale_coscia_intera_magra_grassa_raw` (nuovo, verificato zero occorrenze; distinto da `food_maiale_coscia_raw` gia' nel DB che e' il trim "lean only" della stessa coscia, FDC 168224). FDC ID 168222 (SR Legacy, "Pork, fresh, leg (ham), whole, separable lean and fat, raw" — pagina `getfoodfacts.com/food/pork-fresh-leg-ham-whole-separable-lean-and-fat-raw-168222` dedicata, FDC ID citato esplicitamente). **15/17 nutrienti** (mancano beta-carotene e vitamina K).
+- **Nutrienti** (per 100g): energia 245kcal, proteine 17,4g, grassi 18,9g, carboidrati 0g, fibra 0g, calcio 5,00mg, ferro 0,85mg, magnesio 20,0mg, zinco 1,93mg, rame 0,065mg, selenio 29,4µg, vitamina C 0,70mg, folato totale 7,00µg, acido folico 0µg, vitamina B12 0,63µg.
+- **Analogia**: `food_maiale_coscia_raw` (gia' eseguita, stessa coscia di maiale, trim "lean only" invece di "lean and fat").
+- **Categoria dieta**: `meat_fish` (carne suina).
+- **Attributi**: `baseline-cooking-state=raw`, `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=168222 --food-id=food_maiale_coscia_intera_magra_grassa_raw \
+  --name-it="Maiale, coscia (ham) intera, magra e grassa, cruda" \
+  --matrix-id=maiale_coscia_intera_magra_grassa --matrix-description-it="Maiale, coscia intera, magra e grassa, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_coscia_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168222 --food-id=food_maiale_coscia_intera_magra_grassa_raw \
+  --name-it="Maiale, coscia (ham) intera, magra e grassa, cruda" \
+  --matrix-id=maiale_coscia_intera_magra_grassa --matrix-description-it="Maiale, coscia intera, magra e grassa, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_coscia_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Bevanda di soia al cioccolato (marca SILK) — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_latte_soia_cioccolato_silk` (nuovo, verificato zero occorrenze). FDC ID 173770 (SR Legacy, "SILK Chocolate, soymilk" — pagina `getfoodfacts.com/food/silk-chocolate-soymilk-173770` dedicata, FDC ID citato esplicitamente). **13/17 nutrienti** (mancano rame, acido folico, beta-carotene, vitamina K).
