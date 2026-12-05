@@ -29,7 +29,7 @@
 // aggiungere al pasto la riga già cotta (es. "Carote, bollite e scolate"),
 // non simulare la cottura sulla riga cruda. Non nascosto: è lo stesso
 // limite già documentato nella versione precedente di questo file.
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { supabase } from '@/lib/supabaseClient';
 import { MicrobiotaEngine } from '@/lib/engine/microbiotaEngine';
 import { ComputationalNutritionEngine } from '@/lib/engine/computationalNutritionEngine';
@@ -41,6 +41,13 @@ import BarcodeScanner from '@/components/BarcodeScanner';
 import { DietType, filterFoodsByDietType } from '@/lib/engine/dietTypeFilter';
 import { buildDietNutrientTargets, generateDiet, DietGeneratorResult, OmittedNutrientTarget } from '@/lib/engine/dietGenerator';
 import { Sex } from '@/lib/engine/nutrientTargets';
+import { PantryGroup, PANTRY_GROUP_LABELS_IT, foodGroupFromFlags, searchPantry } from '@/lib/pantrySearch';
+
+// Quanti alimenti mostra la Dispensa alla volta (2026-12-05): con centinaia
+// di alimenti verificati, disegnarli tutti insieme rallenta ogni modifica al
+// piatto. "Mostra altri" aggiunge un altro blocco, la ricerca e i filtri
+// lavorano comunque su TUTTA la lista.
+const PANTRY_PAGE_SIZE = 60;
 
 const nutritionEngine = new ComputationalNutritionEngine();
 const microbiotaEngine = new MicrobiotaEngine();
@@ -413,6 +420,60 @@ export default function Home() {
   // nel piatto (mostra nome/marca/badge di fiducia prima dell'aggiunta).
   const [pendingScan, setPendingScan] = useState<ApproximatedFood | null>(null);
 
+  // Ricerca e filtro per gruppo della Dispensa (lib/pantrySearch.ts,
+  // tests/pantrySearch.test.ts). Questi hook stanno QUI, prima dei return
+  // anticipati di caricamento/errore, per rispettare le regole degli hook di
+  // React.
+  const [pantryQuery, setPantryQuery] = useState('');
+  const [pantryGroup, setPantryGroup] = useState<PantryGroup>('all');
+  const [pantryVisibleCount, setPantryVisibleCount] = useState(PANTRY_PAGE_SIZE);
+
+  // Alimenti ammessi per il tipo di dieta selezionato. Riusa
+  // filterFoodsByDietType (stessa funzione del motore/engine, non una
+  // riscrittura locale della regola "non classificato -> escluso") sui
+  // FoodItem derivati dai FoodRow, poi riporta il risultato a un Set di
+  // food_id. Memoizzato: prima veniva ricalcolato a ogni modifica del piatto.
+  const visibleFoodIds = useMemo(
+    () => new Set(filterFoodsByDietType(foods.map(foodRowToFoodItem), dietType).map((f) => f.id)),
+    [foods, dietType]
+  );
+
+  // Dispensa dopo ricerca e filtro per gruppo (ordinata). La lista dei
+  // risultati completa; ne viene disegnata solo una parte (pantryVisibleCount).
+  const pantryResults = useMemo(
+    () =>
+      searchPantry(
+        foods.filter((food) => visibleFoodIds.has(food.food_id)),
+        { query: pantryQuery, group: pantryGroup }
+      ),
+    [foods, visibleFoodIds, pantryQuery, pantryGroup]
+  );
+
+  // matrix_id che hanno almeno un fattore di ritenzione con fonte
+  // classificata internal_estimate (stessa regola di prima, calcolata una
+  // volta invece che per ogni alimento a ogni disegno della pagina).
+  const estimatedRetentionMatrices = useMemo(() => {
+    const set = new Set<string>();
+    for (const rf of retentionFactors) {
+      if (rf.source_id && sourcesMap[rf.source_id]?.source_type === 'internal_estimate') set.add(rf.matrix_id);
+    }
+    return set;
+  }, [retentionFactors, sourcesMap]);
+
+  // Quanti alimenti per gruppo (sul tipo di dieta scelto, senza ricerca):
+  // mostrati nei pulsanti dei gruppi.
+  const pantryGroupCounts = useMemo(() => {
+    const counts: Record<PantryGroup, number> = {
+      all: 0, meat_fish: 0, egg_dairy: 0, fresh_fruit: 0, plant_non_fruit: 0, unclassified: 0,
+    };
+    for (const food of foods) {
+      if (!visibleFoodIds.has(food.food_id)) continue;
+      counts.all += 1;
+      counts[foodGroupFromFlags(food)] += 1;
+    }
+    return counts;
+  }, [foods, visibleFoodIds]);
+
   useEffect(() => {
     async function fetchAllData() {
       // Solo foods_raw con verification_status='verified' -- gli stessi 20
@@ -482,14 +543,8 @@ export default function Home() {
     return <div className="p-10 text-rose-600 font-sans">{error}</div>;
   }
 
-  // Alimenti ammessi nella Dispensa per il tipo di dieta selezionato.
-  // Riusa filterFoodsByDietType (stessa funzione del motore/engine, non
-  // una riscrittura locale della regola "non classificato -> escluso")
-  // sui FoodItem derivati dai FoodRow, poi riporta il risultato a un
-  // Set di food_id per filtrare la lista FoodRow da rendere sotto.
-  const visibleFoodIds = new Set(
-    filterFoodsByDietType(foods.map(foodRowToFoodItem), dietType).map((f) => f.id)
-  );
+  // visibleFoodIds (alimenti ammessi per il tipo di dieta) e' calcolato piu'
+  // in alto con useMemo, vedi commento li'.
 
   // Genera un piano con l'euristica generateDiet, sui soli alimenti
   // compatibili col tipo di dieta selezionato sopra (visibleFoodIds) --
@@ -1096,7 +1151,10 @@ export default function Home() {
                 <button
                   key={value}
                   type="button"
-                  onClick={() => setDietType(value)}
+                  onClick={() => {
+                    setDietType(value);
+                    setPantryVisibleCount(PANTRY_PAGE_SIZE);
+                  }}
                   className={`text-xs font-semibold px-3 py-1.5 rounded-full transition-colors ${
                     dietType === value
                       ? 'bg-indigo-600 text-white'
@@ -1123,8 +1181,55 @@ export default function Home() {
                 <button onClick={() => setScanErrorMsg(null)} className="shrink-0 font-bold">✕</button>
               </div>
             )}
+            {/* Ricerca per nome (senza accenti, parole in qualunque ordine) e
+                filtro per gruppo alimentare -- lib/pantrySearch.ts. */}
+            <div className="relative mb-3">
+              <input
+                type="search"
+                value={pantryQuery}
+                onChange={(e) => {
+                  setPantryQuery(e.target.value);
+                  setPantryVisibleCount(PANTRY_PAGE_SIZE);
+                }}
+                placeholder="Cerca un alimento (es. salmone, mela cruda)…"
+                aria-label="Cerca un alimento nella dispensa"
+                className="w-full text-sm bg-white border border-slate-200 rounded-xl px-3 py-2 focus:outline-none focus:border-indigo-400"
+              />
+            </div>
+            <div className="flex flex-wrap gap-1.5 mb-3">
+              {(['all', 'meat_fish', 'egg_dairy', 'fresh_fruit', 'plant_non_fruit', 'unclassified'] as PantryGroup[])
+                .filter((g) => g !== 'unclassified' || pantryGroupCounts.unclassified > 0)
+                .map((g) => (
+                  <button
+                    key={g}
+                    type="button"
+                    onClick={() => {
+                      setPantryGroup(g);
+                      setPantryVisibleCount(PANTRY_PAGE_SIZE);
+                    }}
+                    className={`text-[11px] font-semibold px-2.5 py-1 rounded-full transition-colors ${
+                      pantryGroup === g
+                        ? 'bg-slate-800 text-white'
+                        : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                    }`}
+                  >
+                    {PANTRY_GROUP_LABELS_IT[g]} <span className="opacity-60">{pantryGroupCounts[g]}</span>
+                  </button>
+                ))}
+            </div>
+            <div className="text-[11px] text-slate-500 mb-2">
+              {pantryResults.length === pantryGroupCounts.all
+                ? `${pantryResults.length} alimenti`
+                : `${pantryResults.length} alimenti trovati su ${pantryGroupCounts.all}`}
+              {pantryResults.length > pantryVisibleCount && ` · ne mostro ${pantryVisibleCount}`}
+            </div>
+            {pantryResults.length === 0 && foods.length > 0 && (
+              <div className="bg-slate-50 text-slate-500 text-xs rounded-xl p-3 mb-3">
+                Nessun alimento corrisponde a questa ricerca. Prova con meno parole o scegli &quot;Tutti&quot;.
+              </div>
+            )}
             <div className="grid grid-cols-1 gap-3 max-h-[600px] overflow-y-auto pr-2">
-              {foods.filter((food) => visibleFoodIds.has(food.food_id)).map((food) => {
+              {pantryResults.slice(0, pantryVisibleCount).map((food) => {
                 const hasDraft = (food.nutrient_values ?? []).some((n) => n.verification_status === 'draft');
                 const pantryMissing = computeMissingNutrients((food.nutrient_values ?? []).map((n) => n.nutrient_code));
                 // "Stima": almeno un fattore di ritenzione applicabile a questa
@@ -1141,9 +1246,7 @@ export default function Home() {
                 // non esistere ancora (riga 'sources' non sincronizzata): in
                 // quel caso optional chaining restituisce undefined, trattato
                 // come non-estimate, mai come se fosse certamente misurato.
-                const hasEstimatedRetention = retentionFactors.some(
-                  (rf) => rf.matrix_id === food.matrix_id && rf.source_id && sourcesMap[rf.source_id]?.source_type === 'internal_estimate'
-                );
+                const hasEstimatedRetention = estimatedRetentionMatrices.has(food.matrix_id);
                 return (
                   <div
                     key={food.food_id}
@@ -1178,6 +1281,15 @@ export default function Home() {
                   </div>
                 );
               })}
+              {pantryResults.length > pantryVisibleCount && (
+                <button
+                  type="button"
+                  onClick={() => setPantryVisibleCount((c) => c + PANTRY_PAGE_SIZE)}
+                  className="bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-semibold rounded-xl py-3 transition-colors"
+                >
+                  Mostra altri {Math.min(PANTRY_PAGE_SIZE, pantryResults.length - pantryVisibleCount)} (restano {pantryResults.length - pantryVisibleCount})
+                </button>
+              )}
             </div>
           </div>
 
