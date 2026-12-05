@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Succo d'arancia, refrigerato (da concentrato), con calcio e vitamina D aggiunti — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_succo_arancia_refrigerato_calcio_vitd` (nuovo, verificato zero occorrenze; distinto da `food_succo_arancia_refrigerato_concentrato` (solo calcio) già "pronto" in coda — qui anche vitamina D). FDC ID 169101 (SR Legacy, "Orange juice, chilled, includes from concentrate, with added calcium and vitamin D" — pagina `getfoodfacts.com/food/orange-juice-chilled-includes-from-concentrate-with-added-calcium-and-vitamin-d-169101` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 47,0kcal, proteine 0,68g, grassi 0,12g, carboidrati 11,3g, fibra 0,30g, calcio 140mg, ferro 0,13mg, magnesio 11,0mg, zinco 0,070mg, rame 0,042mg, selenio 0,10µg, vitamina C 33,6mg, folato totale 19,0µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 8,00µg, vitamina K 0µg.
+- **Analogia**: `food_succo_di_arancia_raw` (verificato in `lotti_alimenti/lotto_*_applica.txt`, stessa base di succo d'arancia, qui fortificato).
+- **Categoria dieta**: `plant_non_fruit` (succo, non frutta fresca intera per PRD §4.9).
+- **Attributi**: `baseline-cooking-state=raw`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=169101 --food-id=food_succo_arancia_refrigerato_calcio_vitd \
+  --name-it="Succo d'arancia, refrigerato (da concentrato), con calcio e vitamina D aggiunti" \
+  --matrix-id=succo_arancia_calcio_vitd --matrix-description-it="Succo d'arancia, con calcio e vitamina D aggiunti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169101 --food-id=food_succo_arancia_refrigerato_calcio_vitd \
+  --name-it="Succo d'arancia, refrigerato (da concentrato), con calcio e vitamina D aggiunti" \
+  --matrix-id=succo_arancia_calcio_vitd --matrix-description-it="Succo d'arancia, con calcio e vitamina D aggiunti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Latte fluido 2% grassi, fortificato con proteine, con vitamine A e D aggiunte — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_latte_2_percento_proteine_fortificato_vitad_raw` (nuovo, verificato zero occorrenze; distinto dalla versione 1% già pronta in coda — qui 2% grassi, con proteine aggiunte). FDC ID 170871 (SR Legacy, "Milk, reduced fat, fluid, 2% milkfat, protein fortified, with added vitamin A and vitamin D" — pagina `getfoodfacts.com/food/milk-reduced-fat-fluid-2-milkfat-protein-fortified-with-added-vitamin-a-and-vita-170871` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
