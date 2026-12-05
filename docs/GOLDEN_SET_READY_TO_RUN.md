@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Pollo, carne scura, coscia (thigh), solo carne, con soluzione aggiunta, cruda — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pollo_coscia_scura_soluzione_crudo_solo_carne` (nuovo, verificato zero occorrenze; distinto da `food_pollo_coscia_scura_soluzione_cotto_brasato`/`_arrosto` sopra che includono la pelle). FDC ID 172859 (SR Legacy, "Chicken, dark meat, thigh, meat only, with added solution, raw" — `tools.myfooddata.com/nutrition-facts/172859/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 110,6kcal, proteine 19,06g, grassi 3,65g, carboidrati 0g, fibra 0g, calcio 8,0mg, ferro 0,60mg, magnesio 20,9mg, zinco 1,53mg, rame 0,059mg, selenio 20,9µg, vitamina C 0mg, folato totale 3,06µg, acido folico 0µg, vitamina B12 0,565µg, beta-carotene 0µg, vitamina K 0µg.
+- **Analogia**: `food_pollo_fuso_senza_pelle_crudo` (verificato in `lotti_alimenti/lotto_63_applica.txt`, carne di pollo scura senza pelle, cruda — taglio drumstick anziché thigh).
+- **Categoria dieta**: `meat_fish` (carne).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172859 --food-id=food_pollo_coscia_scura_soluzione_crudo_solo_carne \
+  --name-it="Pollo, carne scura, coscia, solo carne, con soluzione aggiunta, cruda" \
+  --matrix-id=pollo_coscia_scura_soluzione_solo_carne --matrix-description-it="Pollo, coscia scura, solo carne, con soluzione aggiunta" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_pollo_fuso_senza_pelle_crudo \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172859 --food-id=food_pollo_coscia_scura_soluzione_crudo_solo_carne \
+  --name-it="Pollo, carne scura, coscia, solo carne, con soluzione aggiunta, cruda" \
+  --matrix-id=pollo_coscia_scura_soluzione_solo_carne --matrix-description-it="Pollo, coscia scura, solo carne, con soluzione aggiunta" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_pollo_fuso_senza_pelle_crudo \
+  --diet-category=meat_fish --apply
+```
+
 ### Maiale, lonza, blade (chops), bone-in, solo magro, cotta (in padella) — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_maiale_lonza_blade_chop_bonein_magra_cotta_padella` (nuovo, verificato zero occorrenze; distinto da `food_maiale_lonza_blade_chop_bonein_magra_cotta_griglia` sopra, stesso taglio ma cottura in padella non alla griglia). FDC ID 167868 (SR Legacy, "Pork, fresh, loin, blade (chops), bone-in, separable lean only, cooked, pan-fried" — `tools.myfooddata.com/nutrition-facts/167868/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **17/17 nutrienti completo**.
