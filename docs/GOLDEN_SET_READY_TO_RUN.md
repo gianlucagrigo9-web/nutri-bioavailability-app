@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Mais dolce giallo, cotto, bollito, sgocciolato, con sale — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_mais_dolce_bollito_sale_cotto` (nuovo, verificato zero occorrenze; distinto da `food_mais_dolce_cotto` gia' nel DB, variante con sale aggiunto). FDC ID 168525 (SR Legacy, "Corn, sweet, yellow, cooked, boiled, drained, with salt" — pagina `getfoodfacts.com/food/corn-sweet-yellow-cooked-boiled-drained-with-salt-168525` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 96,0kcal, proteine 3,41g, grassi 1,50g, carboidrati 21,0g, fibra 2,40g, calcio 3,00mg, ferro 0,45mg, magnesio 26,0mg, zinco 0,62mg, rame 0,049mg, selenio 0,20µg, vitamina C 5,50mg, folato totale 23,0µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 66,0µg, vitamina K 0,40µg.
+- **Analogia**: `food_mais_dolce_cotto` (gia' eseguito, stesso prodotto base, senza sale).
+- **Categoria dieta**: `plant_non_fruit` (mais).
+- **Attributi**: `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=168525 --food-id=food_mais_dolce_bollito_sale_cotto \
+  --name-it="Mais dolce giallo, cotto, bollito, sgocciolato, con sale" \
+  --matrix-id=mais_dolce_bollito_sale --matrix-description-it="Mais dolce, cotto bollito, con sale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168525 --food-id=food_mais_dolce_bollito_sale_cotto \
+  --name-it="Mais dolce giallo, cotto, bollito, sgocciolato, con sale" \
+  --matrix-id=mais_dolce_bollito_sale --matrix-description-it="Mais dolce, cotto bollito, con sale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Pollo, carne scura, fuso (drumstick) solo carne, con soluzione aggiunta, cotto arrosto — preparato 2026-12-05 dal task (269° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_fuso_scuro_soluzione_solo_carne_cotto_arrosto` (nuovo, verificato zero occorrenze). FDC ID 172856 (SR Legacy, "Chicken, dark meat, drumstick, meat only, with added solution, cooked, roasted" — pagina `getfoodfacts.com/food/chicken-dark-meat-drumstick-meat-only-with-added-solution-cooked-roasted-172856` dedicata, FDC ID citato esplicitamente). **16/17 nutrienti** (manca il totale di vitamina K; solo menachinone-4 12,7µg e fillochinone 0µg).
