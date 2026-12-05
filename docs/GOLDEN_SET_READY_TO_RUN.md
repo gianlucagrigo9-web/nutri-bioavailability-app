@@ -16,6 +16,182 @@
 
 ## Pronti
 
+### Grasso di prosciutto, disossato, scaldato — preparato 2026-12-05 dal task (257° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_grasso_prosciutto_cotto` (nuovo, verificato con `grep`, zero occorrenze — solo il grasso separabile del prosciutto, non la fetta magra+grasso già coperta altrove). FDC ID 169155 (SR Legacy, `getfoodfacts.com/food/pork-cured-ham-separable-fat-boneless-heated-169155`, FDC esplicito, release USDA 2026-04-30). **16/17 nutrienti** (manca solo vitamina K).
+- **Nutrienti** (per 100g): energia 507 kcal; proteine 8,77 g; grassi 51,6 g; carboidrati 2,00 g; fibra 0 g; calcio 6,00 mg; ferro 0,53 mg; magnesio 16,0 mg; zinco 1,14 mg; rame 0,33 mg; selenio 16,0 µg; vitamina C 0 mg; folato totale 1,00 µg (acido folico 0 µg); vitamina B12 0,31 µg; beta-carotene 0 µg; altri carotenoidi 0 µg ciascuno.
+- **Analogia**: `food_strutto` (grasso animale suino fuso/scaldato, già eseguito sul DB reale, verificato con `grep` su `lotti_alimenti/*_applica.txt`).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `grasso_prosciutto_cotto`.
+- **Attributi**: `is_heme_iron` omesso (tessuto adiposo, non muscolo — ferro basso e non prevalentemente eme), resto omesso.
+
+```
+npm run add-food -- --fdc-id=169155 --food-id=food_grasso_prosciutto_cotto \
+  --name-it="Grasso di prosciutto di maiale, disossato, scaldato" \
+  --matrix-id=grasso_prosciutto_cotto --matrix-description-it="Grasso di prosciutto, scaldato" \
+  --baseline-cooking-state=heated --analogy-food-id=food_strutto --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169155 --food-id=food_grasso_prosciutto_cotto \
+  --name-it="Grasso di prosciutto di maiale, disossato, scaldato" \
+  --matrix-id=grasso_prosciutto_cotto --matrix-description-it="Grasso di prosciutto, scaldato" \
+  --baseline-cooking-state=heated --analogy-food-id=food_strutto --diet-category=meat_fish --apply
+```
+
+### Insalata di frutta mista, in scatola, sciroppo denso — preparato 2026-12-05 dal task (257° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_insalata_frutta_sciroppo_denso` (nuovo, verificato con `grep`, zero occorrenze — distinta dalla "macedonia" FDC 173028/168178 già citata in coda in lotti precedenti, miscela USDA diversa: pesca/pera/albicocca/ananas/ciliegia, non pesca/pera/ananas/uva/ciliegia). FDC ID 174672 (SR Legacy, `getfoodfacts.com/food/fruit-salad-peach-and-pear-and-apricot-and-pineapple-and-cherry-canned-extra-hea-174672`, FDC esplicito, release USDA 2026-04-30). **13/17 nutrienti** (mancano selenio, vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 88,0 kcal; proteine 0,33 g; grassi 0,060 g; carboidrati 22,8 g; fibra 1,00 g; calcio 6,00 mg; ferro 0,28 mg; magnesio 5,00 mg; zinco 0,070 mg; rame 0,063 mg; vitamina C 2,10 mg; folato totale 3,00 µg (acido folico 0 µg); vitamina B12 0 µg.
+- **Analogia**: `food_succo_di_mela_raw` (frutta trasformata/liquida, già eseguita sul DB reale, verificata con `grep`; nessuna famiglia botanica unica assegnabile — miscela di 5 specie diverse, non indovinata).
+- **Categoria dieta**: `plant_non_fruit` (frutta IN SCATOLA, non rientra nella definizione restrittiva `fresh_fruit` del PRD §4.9).
+- **Matrice**: nuova `insalata_frutta_sciroppo_denso`.
+- **Attributi**: `carotenoid_matrix_state=cooked_or_disrupted` (frutta inscatolata/cotta), botanical-family omesso (miscela multi-specie).
+
+```
+npm run add-food -- --fdc-id=174672 --food-id=food_insalata_frutta_sciroppo_denso \
+  --name-it="Insalata di frutta mista (pesca, pera, albicocca, ananas, ciliegia), in scatola, sciroppo denso" \
+  --matrix-id=insalata_frutta_sciroppo_denso --matrix-description-it="Insalata di frutta mista in scatola, sciroppo denso" \
+  --baseline-cooking-state=canned --analogy-food-id=food_succo_di_mela_raw --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174672 --food-id=food_insalata_frutta_sciroppo_denso \
+  --name-it="Insalata di frutta mista (pesca, pera, albicocca, ananas, ciliegia), in scatola, sciroppo denso" \
+  --matrix-id=insalata_frutta_sciroppo_denso --matrix-description-it="Insalata di frutta mista in scatola, sciroppo denso" \
+  --baseline-cooking-state=canned --analogy-food-id=food_succo_di_mela_raw --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Tortilla di mais blu, tradizione Hopi — preparato 2026-12-05 dal task (257° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_tortilla_mais_blu` (nuovo, verificato con `grep`, zero occorrenze). FDC ID 169829 (SR Legacy, `getfoodfacts.com/food/tortilla-blue-corn-sakwavikaviki-hopi-169829`, FDC esplicito, release USDA 2026-04-30). **12/17 nutrienti** (mancano vitamina C, folato totale, acido folico, vitamina B12, vitamina K).
+- **Nutrienti** (per 100g): energia 276 kcal; proteine 7,83 g; grassi 1,40 g; carboidrati 58,1 g; fibra 3,40 g; calcio 174 mg; ferro 2,89 mg; magnesio 32,0 mg; zinco 0,68 mg; rame 0,13 mg; selenio 8,80 µg; beta-carotene 1,00 µg; altri carotenoidi: alfa-carotene 0, beta-criptoxantina 0, licopene 0, luteina+zeaxantina 10,0 µg.
+- **Analogia**: `food_mais_dolce_cotto` (stessa specie *Zea mays*, già eseguita sul DB reale, verificata con `grep`; forma/prodotto funzionale diverso, dichiarato).
+- **Categoria dieta**: `plant_non_fruit` (tortilla di mais, nessun ingrediente animale).
+- **Matrice**: nuova `tortilla_mais_blu`.
+- **Attributi**: `botanical_family=Poaceae`, `baseline_cooking_state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169829 --food-id=food_tortilla_mais_blu \
+  --name-it="Tortilla di mais blu, tradizione Hopi" \
+  --matrix-id=tortilla_mais_blu --matrix-description-it="Tortilla di mais blu" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169829 --food-id=food_tortilla_mais_blu \
+  --name-it="Tortilla di mais blu, tradizione Hopi" \
+  --matrix-id=tortilla_mais_blu --matrix-description-it="Tortilla di mais blu" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Pollo (broiler/fryer), misto con pelle e frattaglie, impanato e fritto — preparato 2026-12-05 dal task (257° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_misto_pelle_frattaglie_impanato_fritto` (nuovo, verificato con `grep`, zero occorrenze — media USDA "meat and skin and giblets and neck", distinto dalle preparazioni di solo carne chiara/scura già coperte). FDC ID 171048 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-meat-and-skin-and-giblets-and-neck-cooked-fried-batte-171048`, FDC esplicito, release USDA 2026-04-30). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 291 kcal; proteine 22,8 g; grassi 17,5 g; carboidrati 9,03 g; fibra 0 g; calcio 21,0 mg; ferro 1,79 mg; magnesio 21,0 mg; zinco 1,91 mg; rame 0,089 mg; selenio 20,3 µg; vitamina C 0,40 mg; folato totale 32,0 µg (acido folico 9,00 µg); vitamina B12 0,83 µg.
+- **Analogia**: `food_coscia_di_pollo_cotta` (già eseguita sul DB reale, verificata con `grep`; stessa convenzione usata dal lotto precedente per preparazioni fritte simili).
+- **Categoria dieta**: `meat_fish` (pollame).
+- **Matrice**: nuova `pollo_misto_pelle_frattaglie_fritto`.
+- **Attributi**: `is_heme_iron` attivo, `baseline_cooking_state=fried`.
+
+```
+npm run add-food -- --fdc-id=171048 --food-id=food_pollo_misto_pelle_frattaglie_impanato_fritto \
+  --name-it="Pollo, misto di tagli con pelle, frattaglie e collo, impanato e fritto" \
+  --matrix-id=pollo_misto_pelle_frattaglie_fritto --matrix-description-it="Pollo misto con pelle e frattaglie, impanato fritto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171048 --food-id=food_pollo_misto_pelle_frattaglie_impanato_fritto \
+  --name-it="Pollo, misto di tagli con pelle, frattaglie e collo, impanato e fritto" \
+  --matrix-id=pollo_misto_pelle_frattaglie_fritto --matrix-description-it="Pollo misto con pelle e frattaglie, impanato fritto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Pollo (broiler/fryer), carne chiara senza pelle, stufata — preparato 2026-12-05 dal task (257° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_pollo_carne_chiara_senza_pelle_stufata` (nuovo, verificato con `grep`, zero occorrenze — "meat only" senza pelle, distinto da `food_pollo_carne_chiara_pelle_stufata` FDC 171462 con pelle già pronto nel lotto precedente). FDC ID 171467 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-light-meat-meat-only-cooked-stewed-171467`, FDC esplicito, release USDA 2026-04-30). **17/17 nutrienti** (vitamina K riportata come fillochinone 0,20µg + diidrofillochinone 0µg).
+- **Nutrienti** (per 100g): energia 159 kcal; proteine 28,9 g; grassi 3,99 g; carboidrati 0 g; fibra 0 g; calcio 13,0 mg; ferro 0,93 mg; magnesio 22,0 mg; zinco 1,19 mg; rame 0,044 mg; selenio 22,3 µg; vitamina C 0 mg; folato totale 3,00 µg (acido folico 0 µg); vitamina B12 0,23 µg; vitamina K 0,20 µg; beta-carotene 0 µg; altri carotenoidi 0 µg ciascuno.
+- **Analogia**: `food_coscia_di_pollo_cotta` (già eseguita sul DB reale, verificata con `grep`).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `pollo_carne_chiara_senza_pelle_stufata`.
+- **Attributi**: `is_heme_iron` attivo, `baseline_cooking_state=stewed`.
+
+```
+npm run add-food -- --fdc-id=171467 --food-id=food_pollo_carne_chiara_senza_pelle_stufata \
+  --name-it="Pollo, carne chiara, senza pelle, stufata" \
+  --matrix-id=pollo_carne_chiara_senza_pelle_stufata --matrix-description-it="Pollo, carne chiara senza pelle, stufata" \
+  --baseline-cooking-state=stewed --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171467 --food-id=food_pollo_carne_chiara_senza_pelle_stufata \
+  --name-it="Pollo, carne chiara, senza pelle, stufata" \
+  --matrix-id=pollo_carne_chiara_senza_pelle_stufata --matrix-description-it="Pollo, carne chiara senza pelle, stufata" \
+  --baseline-cooking-state=stewed --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Prosciutto di maiale, girello con osso, non riscaldato (categoria "plain", senza acqua aggiunta) — preparato 2026-12-05 dal task (257° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_prosciutto_girello_naturale_non_riscaldato` (nuovo, verificato con `grep`, zero occorrenze — distinto dalle varianti già in coda "ham -- water added" (FDC 168348) e "ham and water product" (FDC 169152/169163): questa è la categoria USDA base "ham" semplice, senza acqua aggiunta, mai coperta). FDC ID 168367 (SR Legacy, `getfoodfacts.com/food/pork-cured-ham-rump-bone-in-separable-lean-and-fat-unheated-168367`, FDC esplicito, release USDA 2026-04-30). **17/17 nutrienti** (vitamina K come menachinone-4 1,20µg, diidro/fillochinone 0µg).
+- **Nutrienti** (per 100g): energia 176 kcal; proteine 22,3 g; grassi 9,38 g; carboidrati 0,52 g; fibra 0 g; calcio 7,00 mg; ferro 1,01 mg; magnesio 22,0 mg; zinco 2,42 mg; rame 0,77 mg; selenio 20,6 µg; vitamina C 0 mg; folato totale 1,00 µg (acido folico 0 µg); vitamina B12 0,53 µg; beta-carotene 0 µg; altri carotenoidi 0 µg ciascuno.
+- **Analogia**: `food_lonza_di_maiale_cotta` (suino cotto, già eseguita sul DB reale, verificata con `grep`; nota: `food_prosciutto_cotto`, citato come analogia in voci precedenti di questo file, risulta NON eseguito sul DB reale né come `--food-id` né come `--analogy-food-id` in alcun `lotti_alimenti/*_applica.txt` — discrepanza già segnalata in PRD, non riutilizzata qui).
+- **Categoria dieta**: `meat_fish`.
+- **Matrice**: nuova `prosciutto_girello_naturale`.
+- **Attributi**: `is_heme_iron` attivo, `baseline_cooking_state=unheated`.
+
+```
+npm run add-food -- --fdc-id=168367 --food-id=food_prosciutto_girello_naturale_non_riscaldato \
+  --name-it="Prosciutto di maiale, girello, con osso, magro e grasso, non riscaldato" \
+  --matrix-id=prosciutto_girello_naturale --matrix-description-it="Prosciutto girello, non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168367 --food-id=food_prosciutto_girello_naturale_non_riscaldato \
+  --name-it="Prosciutto di maiale, girello, con osso, magro e grasso, non riscaldato" \
+  --matrix-id=prosciutto_girello_naturale --matrix-description-it="Prosciutto girello, non riscaldato" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_lonza_di_maiale_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Fagioli di Lima, piccoli (baby), secchi, crudi — preparato 2026-12-05 dal task (257° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_lima_baby_raw` (nuovo, verificato con `grep`, zero occorrenze — cultivar "thin seeded (baby)" distinta da `food_fagioli_lima_raw` FDC 174252 "large", già eseguita sul DB reale: record FDC diverso, nessun doppione mascherato). FDC ID 174255 (SR Legacy, `getfoodfacts.com/food/lima-beans-thin-seeded-baby-mature-seeds-raw-174255`, FDC esplicito, release USDA 2026-04-30). **17/17 nutrienti**.
+- **Nutrienti** (per 100g): energia 335 kcal; proteine 20,6 g; grassi 0,93 g; carboidrati 62,8 g; fibra 20,6 g; calcio 81,0 mg; ferro 6,19 mg; magnesio 188 mg; zinco 2,60 mg; rame 0,67 mg; selenio 7,00 µg; vitamina C 0 mg; folato totale 400 µg (acido folico 0 µg); vitamina B12 0 µg; vitamina K 5,90 µg; beta-carotene 0 µg; altri carotenoidi 0 µg ciascuno.
+- **Analogia**: `food_fagioli_lima_raw` (stessa specie *Phaseolus lunatus*, cultivar "large", già eseguita sul DB reale, verificata con `grep`).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Matrice**: nuova `fagioli_lima_baby_raw`.
+- **Attributi**: `botanical_family=Fabaceae`, `baseline_cooking_state=raw`.
+
+```
+npm run add-food -- --fdc-id=174255 --food-id=food_fagioli_lima_baby_raw \
+  --name-it="Fagioli di Lima, piccoli (baby), secchi, crudi" \
+  --matrix-id=fagioli_lima_baby_raw --matrix-description-it="Fagioli di Lima piccoli, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fagioli_lima_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174255 --food-id=food_fagioli_lima_baby_raw \
+  --name-it="Fagioli di Lima, piccoli (baby), secchi, crudi" \
+  --matrix-id=fagioli_lima_baby_raw --matrix-description-it="Fagioli di Lima piccoli, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fagioli_lima_raw --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli di Lima, piccoli (baby), bolliti, con sale — preparato 2026-12-05 dal task (257° lotto, dalla lista USDA checklist)
+
+- **food_id**: `food_fagioli_lima_baby_bolliti` (nuovo, verificato con `grep`, zero occorrenze — cultivar "thin seeded (baby)" distinta da `food_fagioli_lima_bolliti` FDC 173802 "large", già eseguita sul DB reale. Variante "senza sale" FDC 172422 accodata sotto come ⚠, stesso prodotto solo salatura diversa). FDC ID 173803 (SR Legacy, `getfoodfacts.com/food/lima-beans-thin-seeded-baby-mature-seeds-cooked-boiled-with-salt-173803`, FDC esplicito, release USDA 2026-04-30). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi).
+- **Nutrienti** (per 100g): energia 126 kcal; proteine 8,04 g; grassi 0,38 g; carboidrati 23,3 g; fibra 7,70 g; calcio 29,0 mg; ferro 2,40 mg; magnesio 53,0 mg; zinco 1,03 mg; rame 0,21 mg; selenio 4,90 µg; vitamina C 0 mg; folato totale 150 µg (acido folico 0 µg); vitamina B12 0 µg.
+- **Analogia**: `food_fagioli_lima_bolliti` (stessa specie *Phaseolus lunatus*, cultivar "large", già eseguita sul DB reale, verificata con `grep`).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Matrice**: nuova `fagioli_lima_baby_bolliti`.
+- **Attributi**: `botanical_family=Fabaceae`, `baseline_cooking_state=boiled`.
+
+```
+npm run add-food -- --fdc-id=173803 --food-id=food_fagioli_lima_baby_bolliti \
+  --name-it="Fagioli di Lima, piccoli (baby), bolliti, con sale" \
+  --matrix-id=fagioli_lima_baby_bolliti --matrix-description-it="Fagioli di Lima piccoli, bolliti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173803 --food-id=food_fagioli_lima_baby_bolliti \
+  --name-it="Fagioli di Lima, piccoli (baby), bolliti, con sale" \
+  --matrix-id=fagioli_lima_baby_bolliti --matrix-description-it="Fagioli di Lima piccoli, bolliti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_bolliti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Pollo (broiler/fryer), carne chiara con pelle, infarinata e fritta — preparato 2026-12-05 dal task (256° lotto, dalla lista USDA checklist)
 
 - **food_id**: `food_pollo_carne_chiara_pelle_farina_fritta` (nuovo, verificato con `grep`, zero occorrenze; distinto da `food_pollo_carne_chiara_pelle_pastellata_fritta` FDC 171459 già pronto nel lotto precedente — qui impanatura a farina, non pastella). FDC ID 171460 (SR Legacy, `getfoodfacts.com/food/chicken-broilers-or-fryers-light-meat-meat-and-skin-cooked-fried-flour-171460`, FDC esplicito, release USDA 2026-04-30). **~17/17 nutrienti** (tutti i 17 presenti, inclusi beta-carotene e altri carotenoidi a 0).
