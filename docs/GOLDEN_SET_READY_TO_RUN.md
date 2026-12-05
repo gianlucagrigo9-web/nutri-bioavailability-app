@@ -20,7 +20,7 @@
 
 - **food_id**: `food_pollo_coscia_scura_soluzione_cotto_brasato` (nuovo, verificato zero occorrenze; distinto da `food_pollo_coscia_scura_soluzione_cotto_arrosto` FDC 174505, già "pronto" in coda, stesso taglio/soluzione ma cottura arrosto non brasata). FDC ID 172862 (SR Legacy, "Chicken, dark meat, thigh, meat and skin, with added solution, cooked, braised" — `tools.myfooddata.com/nutrition-facts/172862/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **17/17 nutrienti completo**.
 - **Nutrienti** (per 100g): energia 215,3kcal, proteine 20,7g, grassi 14,6g, carboidrati 0,21g, fibra 0g, calcio 12,0mg, ferro 0,98mg, magnesio 20,9mg, zinco 1,65mg, rame 0,05mg, selenio 24,7µg, vitamina C 0mg, folato totale 4,0µg, acido folico 0µg, vitamina B12 0,32µg, beta-carotene 0µg, vitamina K 0,31µg.
-- **Analogia**: `food_pollo_coscia_scura_soluzione_cotto_arrosto` (stesso taglio/soluzione, qui cottura diversa — brasata invece di arrosto).
+- **Analogia**: `food_pollo_fuso_pelle_cotto_brasato` (verificato in `lotti_alimenti/lotto_*_applica.txt`, carne scura di pollo con pelle, stesso metodo di cottura brasato, taglio drumstick anziché thigh).
 - **Categoria dieta**: `meat_fish` (carne).
 - **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
 
@@ -28,14 +28,14 @@
 npm run add-food -- --fdc-id=172862 --food-id=food_pollo_coscia_scura_soluzione_cotto_brasato \
   --name-it="Pollo, carne scura, coscia, carne e pelle, con soluzione aggiunta, cotta (brasata)" \
   --matrix-id=pollo_coscia_scura_soluzione --matrix-description-it="Pollo, coscia scura, carne e pelle, con soluzione aggiunta" \
-  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_coscia_scura_soluzione_cotto_arrosto \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_pelle_cotto_brasato \
   --diet-category=meat_fish
 ```
 ```
 npm run add-food -- --fdc-id=172862 --food-id=food_pollo_coscia_scura_soluzione_cotto_brasato \
   --name-it="Pollo, carne scura, coscia, carne e pelle, con soluzione aggiunta, cotta (brasata)" \
   --matrix-id=pollo_coscia_scura_soluzione --matrix-description-it="Pollo, coscia scura, carne e pelle, con soluzione aggiunta" \
-  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_coscia_scura_soluzione_cotto_arrosto \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_pelle_cotto_brasato \
   --diet-category=meat_fish --apply
 ```
 
@@ -66,7 +66,7 @@ npm run add-food -- --fdc-id=168236 --food-id=food_maiale_lonza_blade_chop_bonei
 
 - **food_id**: `food_agnello_nz_lombata_disossata_magra_cotta` (nuovo, verificato zero occorrenze; distinto da `food_agnello_nz_sella_lombata_cotta` FDC 174462, che è il taglio "loin saddle" non il loin disossato semplice). FDC ID 174451 (SR Legacy, "Lamb, New Zealand, imported, loin, boneless, separable lean only, cooked, fast roasted" — `tools.myfooddata.com/print/174451/wt1`, FDC confermato da URL e link sorgente USDA; valori per 85g convertiti a 100g, fattore 100/85). **14/17 nutrienti** (mancano folato totale, acido folico e vitamina K, non riportati dalla fonte).
 - **Nutrienti** (per 100g): energia 156,5kcal, proteine 28,9g, grassi 4,5g, carboidrati 0g, fibra 0g, calcio 6,0mg, ferro 2,0mg, magnesio 28,0mg, zinco 2,7mg, rame 0,16mg, selenio 5,5µg, vitamina C 0mg, vitamina B12 1,4µg, beta-carotene 0µg.
-- **Analogia**: `food_agnello_nz_sella_lombata_cotta` (già "pronto" nella coda, stessa specie/famiglia di taglio magro di agnello NZ, cotto).
+- **Analogia**: `food_agnello_lombo_cotto` (verificato in `lotti_alimenti/lotto_*_applica.txt`, stesso taglio lombata/lombo di agnello, cotto).
 - **Categoria dieta**: `meat_fish` (carne).
 - **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
 
@@ -74,14 +74,14 @@ npm run add-food -- --fdc-id=168236 --food-id=food_maiale_lonza_blade_chop_bonei
 npm run add-food -- --fdc-id=174451 --food-id=food_agnello_nz_lombata_disossata_magra_cotta \
   --name-it="Agnello, Nuova Zelanda, importato, lombata disossata, solo magro, cotta (arrosto rapido)" \
   --matrix-id=agnello_nz_lombata_disossata_magra --matrix-description-it="Agnello NZ, lombata disossata, solo magro" \
-  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_nz_sella_lombata_cotta \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_lombo_cotto \
   --diet-category=meat_fish
 ```
 ```
 npm run add-food -- --fdc-id=174451 --food-id=food_agnello_nz_lombata_disossata_magra_cotta \
   --name-it="Agnello, Nuova Zelanda, importato, lombata disossata, solo magro, cotta (arrosto rapido)" \
   --matrix-id=agnello_nz_lombata_disossata_magra --matrix-description-it="Agnello NZ, lombata disossata, solo magro" \
-  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_nz_sella_lombata_cotta \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_lombo_cotto \
   --diet-category=meat_fish --apply
 ```
 
