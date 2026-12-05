@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Salsa ranch, senza grassi — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_salsa_ranch_senza_grassi` (nuovo, verificato zero occorrenze; distinto da `food_salsa_ranch` FDC 173592 "regular" già eseguito sul DB reale). FDC ID 173591 (SR Legacy, "Salad dressing, ranch dressing, fat-free" — pagina `getfoodfacts.com/food/salad-dressing-ranch-dressing-fat-free-173591` dedicata, FDC ID citato esplicitamente). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 119kcal, proteine 0,25g, grassi 1,92g, carboidrati 26,5g, fibra 0,10g, calcio 50,0mg, ferro 1,05mg, magnesio 8,00mg, zinco 0,40mg, rame 0,20mg, selenio 0,80µg, vitamina C 0mg, folato totale 6,00µg, acido folico 0µg, vitamina B12 0µg, beta-carotene 0µg, vitamina K (fillochinone) 2,30µg.
+- **Analogia**: `food_salsa_ranch` (già eseguito, stessa salsa, qui versione senza grassi).
+- **Categoria dieta**: `egg_dairy` (condimento a base di latticini).
+- **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173591 --food-id=food_salsa_ranch_senza_grassi \
+  --name-it="Salsa ranch, senza grassi" \
+  --matrix-id=salsa_ranch_senza_grassi --matrix-description-it="Salsa ranch, senza grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_salsa_ranch \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173591 --food-id=food_salsa_ranch_senza_grassi \
+  --name-it="Salsa ranch, senza grassi" \
+  --matrix-id=salsa_ranch_senza_grassi --matrix-description-it="Salsa ranch, senza grassi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_salsa_ranch \
+  --diet-category=egg_dairy --apply
+```
+
 ### Latte scremato fluido, con solidi di latte scremato aggiunti e vitamine A e D aggiunte — preparato 2026-12-05 dal task (272° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_latte_scremato_solidi_non_grassi_vitad_raw` (nuovo, verificato zero occorrenze; distinto da `food_latte_scremato_raw` FDC 171269 che non ha i solidi aggiunti). FDC ID 171270 (SR Legacy, "Milk, nonfat, fluid, with added nonfat milk solids, vitamin A and vitamin D (fat free or skim)" — `tools.myfooddata.com/print/171270/100g`, FDC confermato dall'URL e dal link sorgente `fdc.nal.usda.gov/food-details/171270/nutrients`). **17/17 nutrienti completo**.
