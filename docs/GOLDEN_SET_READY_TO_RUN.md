@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Struzzo, outside strip, crudo — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_struzzo_outside_strip_raw` (nuovo, verificato zero occorrenze; distinto da tutti gli altri tagli struzzo già pronti/eseguiti — "outside strip" non ancora coperto, valutato ⚠ al 182° lotto per mancanza di pagina getfoodfacts dedicata, ora trovata fonte alternativa). FDC ID 174485 (SR Legacy, "Ostrich, outside strip, raw" — NDB ID 5649 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/1173-...`). **15/17 nutrienti** (mancano vitamina K e beta-carotene).
+- **Nutrienti** (per 100g): energia 120kcal, proteine 23,36g, grassi 2,21g, carboidrati 0g, fibra 0g, calcio 10mg, ferro 3,7mg, magnesio 25mg, zinco 4mg, rame 0,1mg, selenio 38µg, vitamina C 0mg, vitamina B12 5,3µg, vitamina A 0µg RAE, folato 10µg.
+- **Analogia**: `food_struzzo_raw` (eseguita, stessa specie).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174485 --food-id=food_struzzo_outside_strip_raw \
+  --name-it="Struzzo, outside strip, crudo" \
+  --matrix-id=struzzo_outside_strip --matrix-description-it="Struzzo, outside strip" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_struzzo_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174485 --food-id=food_struzzo_outside_strip_raw \
+  --name-it="Struzzo, outside strip, crudo" \
+  --matrix-id=struzzo_outside_strip --matrix-description-it="Struzzo, outside strip" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_struzzo_raw \
+  --diet-category=meat_fish --apply
+```
+
 ### Juta (jute), potherb, cotta (bollita, scolata, senza sale) — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_juta_potherb_cotta` (nuovo, verificato zero occorrenze; completa la coppia con `food_juta_potherb_raw` valutato in questo stesso turno). FDC ID 168420 (SR Legacy, "Jute, potherb, cooked, boiled, drained, without salt" — NDB ID 11232 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/3021-...`, **valori convertiti da porzione 1 cup/87g**). **16/17 nutrienti** (manca solo beta-carotene).
