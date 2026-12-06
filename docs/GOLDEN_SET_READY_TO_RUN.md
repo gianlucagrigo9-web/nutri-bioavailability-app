@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Juta (jute), potherb, cotta (bollita, scolata, senza sale) — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_juta_potherb_cotta` (nuovo, verificato zero occorrenze; completa la coppia con `food_juta_potherb_raw` valutato in questo stesso turno). FDC ID 168420 (SR Legacy, "Jute, potherb, cooked, boiled, drained, without salt" — NDB ID 11232 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/3021-...`, **valori convertiti da porzione 1 cup/87g**). **16/17 nutrienti** (manca solo beta-carotene).
+- **Nutrienti** (per 100g): energia 37kcal, proteine 3,68g, grassi 0,2g, carboidrati 7,29g, fibra 2,3g, calcio 207mg, ferro 3,1mg, magnesio 63mg, zinco 0,8mg, rame 0,23mg, selenio 1,1µg, vitamina C 33mg, vitamina B12 0µg, vitamina A 264µg (unità non esplicitata dalla fonte come RAE), folato 103µg, vitamina K 108µg.
+- **Analogia**: `food_spinach_raw` (eseguita, verdura a foglia, stesso genere di matrice una volta cotta).
+- **Categoria dieta**: `plant_non_fruit` (verdura a foglia).
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Malvaceae`, `baseline-cooking-state=cooked`, `matrix-category-calcium=high_oxalate` (stessa inferenza categoria già dichiarata per il crudo).
+
+```
+npm run add-food -- --fdc-id=168420 --food-id=food_juta_potherb_cotta \
+  --name-it="Juta (jute), potherb, cotta (bollita, senza sale)" \
+  --matrix-id=juta_potherb --matrix-description-it="Juta (jute), potherb" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Malvaceae --baseline-cooking-state=cooked \
+  --matrix-category-calcium=high_oxalate --analogy-food-id=food_spinach_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168420 --food-id=food_juta_potherb_cotta \
+  --name-it="Juta (jute), potherb, cotta (bollita, senza sale)" \
+  --matrix-id=juta_potherb --matrix-description-it="Juta (jute), potherb" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Malvaceae --baseline-cooking-state=cooked \
+  --matrix-category-calcium=high_oxalate --analogy-food-id=food_spinach_raw --diet-category=plant_non_fruit --apply
+```
+
 ### Juta (jute), potherb, cruda — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_juta_potherb_raw` (nuovo, verificato zero occorrenze). FDC ID 168419 (SR Legacy, "Jute, potherb, raw" — NDB ID 11231 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/3020-...`, **valori convertiti da porzione 1 cup/28g**). **13/17 nutrienti** (mancano selenio, vitamina B12, vitamina K, beta-carotene).
