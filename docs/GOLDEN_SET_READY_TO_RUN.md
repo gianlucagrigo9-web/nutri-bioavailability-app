@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Pere, secche, solforate, stufate, senza zucchero aggiunto — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pere_secche_stufate_senza_zucchero` (nuovo, verificato zero occorrenze; distinto da `food_pere_in_scatola_succo` già eseguito (FDC 169936, inscatolate), prodotto diverso — pere secche, non in scatola — prima volta in pipeline). FDC ID 169122 (SR Legacy, "Pears, dried, sulfured, stewed, without added sugar" — tools.myfooddata.com/print/169122/100g, FDC in URL/fonte, valori diretti per 100g). **~12/17 nutrienti** (mancano zinco, magnesio, vitamina B12, folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 127kcal, proteine 0,91g, grassi 0,31g (saturi 0,02g), colesterolo 0mg, sodio 3mg, carboidrati 33,8g, fibra 6,4g, zuccheri 27,4g, vitamina C 4mg, vitamina D 0µg, ferro 1mg, calcio 16mg, potassio 258mg, fosforo 28mg.
+- **Analogia**: `food_pear_raw` (Golden Set originale, già eseguita — stessa convenzione già usata per le pere in scatola).
+- **Categoria dieta**: `plant_non_fruit` (per convenzione conserve/trasformati, PRD §4.9 — non `fresh_fruit`, come già per le pere in scatola).
+- **Attributi**: `baseline-cooking-state=dried_stewed`, `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=169122 --food-id=food_pere_secche_stufate_senza_zucchero \
+  --name-it="Pere, secche, solforate, stufate, senza zucchero aggiunto" \
+  --matrix-id=pere_secche_stufate --matrix-description-it="Pere secche, stufate, senza zucchero" \
+  --baseline-cooking-state=dried_stewed --analogy-food-id=food_pear_raw --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169122 --food-id=food_pere_secche_stufate_senza_zucchero \
+  --name-it="Pere, secche, solforate, stufate, senza zucchero aggiunto" \
+  --matrix-id=pere_secche_stufate --matrix-description-it="Pere secche, stufate, senza zucchero" \
+  --baseline-cooking-state=dried_stewed --analogy-food-id=food_pear_raw --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Porro (bulbo e parte inferiore delle foglie), liofilizzato — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_porro_liofilizzato` (nuovo, verificato zero occorrenze; distinto da `food_porri_raw` (crudo) e `food_porri_cotti` (cotto, senza sale) già eseguiti — qui forma disidratata, prodotto diverso). FDC ID 170485 (SR Legacy, "Leeks, (bulb and lower-leaf portion), freeze-dried" — tools.myfooddata.com/print/170485/100g, FDC in URL/fonte, valori diretti per 100g). **~13/17 nutrienti** (mancano zinco, vitamina B12, folato totale, vitamina K).
