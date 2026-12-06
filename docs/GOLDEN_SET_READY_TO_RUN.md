@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Quaglia, petto, solo carne, crudo — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_quaglia_petto_crudo` (nuovo, verificato zero occorrenze; distinto da `food_quaglia_carne_raw` già eseguito, FDC 172419, che è il generico "carne (senza pelle e ossa)" — qui taglio specifico "petto"). FDC ID 172829 (SR Legacy, "Quail, breast, meat only, raw" — tools.myfooddata.com/nutrition-facts/172829/wt1, FDC in URL/fonte, **valori derivati da porzione 85g**). **16/17 nutrienti** (manca solo vitamina K).
+- **Nutrienti** (per 100g): energia 123,5kcal, proteine 22,6g, grassi 2,94g (saturi 0,87g), colesterolo 58,0mg, sodio 55,0mg, carboidrati 0g, fibra 0g, calcio 10,0mg, ferro 2,35mg, magnesio 28,0mg, fosforo 228mg, potassio 260mg, zinco 2,70mg, rame 0,44mg, selenio 18,8µg, vitamina A RAE 11,0µg, vitamina C 5,06mg, tiamina 0,235mg, riboflavina 0,247mg, niacina 8,23mg, vitamina B6 0,529mg, folato totale 4,0µg, vitamina B12 0,47µg.
+- **Analogia**: `food_quaglia_carne_raw` (eseguita, stessa specie, taglio generico invece di petto).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172829 --food-id=food_quaglia_petto_crudo \
+  --name-it="Quaglia, petto, solo carne, crudo" \
+  --matrix-id=quaglia_petto_crudo --matrix-description-it="Quaglia, petto, solo carne, crudo" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_quaglia_carne_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172829 --food-id=food_quaglia_petto_crudo \
+  --name-it="Quaglia, petto, solo carne, crudo" \
+  --matrix-id=quaglia_petto_crudo --matrix-description-it="Quaglia, petto, solo carne, crudo" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_quaglia_carne_raw \
+  --diet-category=meat_fish --apply
+```
+
 ### Maiale, lonza, costola centro (arrosto), con osso, magra e grassa, cotta (arrosto) — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_maiale_lonza_costola_centro_osso_cotta_arrosto` (nuovo, verificato zero occorrenze; distinto dal taglio "costola centro DISOSSATA" già coperto nel 280° lotto — qui con osso, e distinto da `food_maiale_carre_cotto`, FDC 167894, che è lo stesso arrosto ma BOSSO e magro soltanto, non magro+grasso). FDC ID 167832 (SR Legacy, "Pork, fresh, loin, center rib (roasts), bone-in, separable lean and fat, cooked, roasted" — tools.myfooddata.com/print/167832/100g, FDC in URL/fonte, valori diretti per 100g). **~13/17 nutrienti** (mancano zinco, vitamina B12, folato totale, vitamina K).
