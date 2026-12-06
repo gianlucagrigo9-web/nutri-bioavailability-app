@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Cavolo rapa (kohlrabi), cotto (bollito, scolato), senza sale — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cavolo_rapa_cotto_senza_sale` (nuovo, verificato zero occorrenze; distinto da `food_cavolo_rapa_cotto` già eseguito, FDC 169357, che è la stessa cottura ma CON sale). FDC ID 168425 (SR Legacy, "Kohlrabi, cooked, boiled, drained, without salt" — tools.myfooddata.com/nutrition-facts/168425/wt1, FDC in URL/fonte, **valori derivati da porzione 165g**). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 29,1kcal, proteine 1,82g, grassi 0,109g, carboidrati 6,67g, fibra 1,09g, zuccheri 2,79g, calcio 25,0mg, ferro 0,40mg, magnesio 19,0mg, fosforo 45,0mg, potassio 340mg, sodio 21,0mg, zinco 0,309mg, rame 0,133mg, manganese 0,139mg, selenio 0,79µg, vitamina A RAE 2,0µg, vitamina C 54,0mg, tiamina 0,042mg, riboflavina 0,018mg, niacina 0,388mg, vitamina B6 0,152mg, folato totale 12,0µg, vitamina B12 0µg (esplicito), vitamina E 0,521mg, vitamina K 0,103µg.
+- **Analogia**: `food_cavolo_rapa_cotto` (eseguita, stessa cottura, con sale invece di senza).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=boiled`, `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Brassicaceae`.
+
+```
+npm run add-food -- --fdc-id=168425 --food-id=food_cavolo_rapa_cotto_senza_sale \
+  --name-it="Cavolo rapa (kohlrabi), cotto (bollito, scolato), senza sale" \
+  --matrix-id=cavolo_rapa_cotto_senza_sale --matrix-description-it="Cavolo rapa, cotto, senza sale" \
+  --baseline-cooking-state=boiled --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae \
+  --analogy-food-id=food_cavolo_rapa_cotto --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168425 --food-id=food_cavolo_rapa_cotto_senza_sale \
+  --name-it="Cavolo rapa (kohlrabi), cotto (bollito, scolato), senza sale" \
+  --matrix-id=cavolo_rapa_cotto_senza_sale --matrix-description-it="Cavolo rapa, cotto, senza sale" \
+  --baseline-cooking-state=boiled --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae \
+  --analogy-food-id=food_cavolo_rapa_cotto --diet-category=plant_non_fruit --apply
+```
+
 ### Piccione (squab), carne e pelle, crudo — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_piccione_carne_pelle_crudo` (nuovo, verificato zero occorrenze; distinto da `food_piccione_raw` (FDC 171079, "meat only") e da `food_piccione_carne_chiara_raw` (FDC 171080, "light meat without skin") già eseguiti — qui trim "meat AND skin", con pelle). FDC ID 174475 (SR Legacy, "Squab, (pigeon), meat and skin, raw" — tools.myfooddata.com/nutrition-facts/174475/wt1, FDC in URL/fonte, **valori derivati da porzione 85g**). **16/17 nutrienti** (manca solo vitamina K).
