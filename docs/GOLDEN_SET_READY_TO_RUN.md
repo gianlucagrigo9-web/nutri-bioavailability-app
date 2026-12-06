@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Maiale, lonza, costola centro (arrosto), con osso, magra e grassa, cotta (arrosto) — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_costola_centro_osso_cotta_arrosto` (nuovo, verificato zero occorrenze; distinto dal taglio "costola centro DISOSSATA" già coperto nel 280° lotto — qui con osso, e distinto da `food_maiale_carre_cotto`, FDC 167894, che è lo stesso arrosto ma BOSSO e magro soltanto, non magro+grasso). FDC ID 167832 (SR Legacy, "Pork, fresh, loin, center rib (roasts), bone-in, separable lean and fat, cooked, roasted" — tools.myfooddata.com/print/167832/100g, FDC in URL/fonte, valori diretti per 100g). **~13/17 nutrienti** (mancano zinco, vitamina B12, folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 248kcal, proteine 27g, grassi 14,7g (saturi 5,4g, trans 0,1g), colesterolo 78mg, sodio 91mg, carboidrati 0g, fibra 0g, zuccheri 0g, vitamina C 0mg, vitamina D 0,7µg, ferro 0,96mg, calcio 19mg, potassio 272mg, fosforo 230mg.
+- **Analogia**: `food_maiale_carre_cotto` (eseguita, stesso arrosto di lonza/costola centro, qui magro+grasso invece di magro soltanto, con osso invece di disossato).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=167832 --food-id=food_maiale_lonza_costola_centro_osso_cotta_arrosto \
+  --name-it="Maiale, lonza, costola centro (arrosto), con osso, magra e grassa, cotta (arrosto)" \
+  --matrix-id=maiale_lonza_costola_centro_osso_cotta --matrix-description-it="Maiale, lonza costola centro con osso, cotta arrosto" \
+  --is-heme-iron --baseline-cooking-state=roasted --analogy-food-id=food_maiale_carre_cotto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167832 --food-id=food_maiale_lonza_costola_centro_osso_cotta_arrosto \
+  --name-it="Maiale, lonza, costola centro (arrosto), con osso, magra e grassa, cotta (arrosto)" \
+  --matrix-id=maiale_lonza_costola_centro_osso_cotta --matrix-description-it="Maiale, lonza costola centro con osso, cotta arrosto" \
+  --is-heme-iron --baseline-cooking-state=roasted --analogy-food-id=food_maiale_carre_cotto \
+  --diet-category=meat_fish --apply
+```
+
 ### Latte di soia, cioccolato, non arricchito — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_latte_di_soia_cioccolato_non_arricchito` (nuovo, verificato zero occorrenze; distinto da `food_latte_di_soia_raw` (non aromatizzato, non arricchito) e da `food_latte_di_soia_zuccherato` già eseguiti — qui gusto cioccolato, NON arricchito di calcio/vitamine, a differenza del cluster "arricchito" già valutato e scartato nel 280° lotto). FDC ID 174293 (SR Legacy, "Soymilk, chocolate, unfortified" — tools.myfooddata.com/print/174293/100g, FDC in URL/fonte, valori diretti per 100g). **~13/17 nutrienti** (mancano zinco, vitamina B12, folato totale, vitamina K).
