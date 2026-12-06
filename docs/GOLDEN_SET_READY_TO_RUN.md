@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Agnello (USA, composito tagli al dettaglio, trim 1/4"), magro e grasso, cotto — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_composito_trim14_cotto` (nuovo, verificato zero occorrenze; distinto da `food_agnello_domestico_cotto` già eseguito, FDC 172546, che è lo stesso composito ma trim 1/8" — qui trim 1/4", più grasso residuo). FDC ID 172480 (SR Legacy, "Lamb, composite of trimmed retail cuts, separable lean and fat, trimmed to 1/4\" fat, choice, cooked" — tools.myfooddata.com/print/172480/100g, FDC in URL/fonte, valori diretti per 100g). **~15/17 nutrienti** (mancano folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 294kcal, proteine 24,5g, grassi 20,9g (saturi 8,8g), colesterolo 97mg, sodio 72mg, carboidrati 0g, fibra 0g, zuccheri 0g, vitamina C 0mg, vitamina D 0,1µg, ferro 1,9mg, calcio 17mg, potassio 310mg, fosforo 188mg.
+- **Analogia**: `food_agnello_domestico_cotto` (eseguita, stesso composito USDA "domestic", trim 1/8" invece di 1/4").
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172480 --food-id=food_agnello_composito_trim14_cotto \
+  --name-it="Agnello (USA, composito tagli al dettaglio, trim 1/4\"), magro e grasso, cotto" \
+  --matrix-id=agnello_composito_trim14_cotto --matrix-description-it="Agnello, composito USDA, trim 1/4, cotto" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_domestico_cotto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172480 --food-id=food_agnello_composito_trim14_cotto \
+  --name-it="Agnello (USA, composito tagli al dettaglio, trim 1/4\"), magro e grasso, cotto" \
+  --matrix-id=agnello_composito_trim14_cotto --matrix-description-it="Agnello, composito USDA, trim 1/4, cotto" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_agnello_domestico_cotto \
+  --diet-category=meat_fish --apply
+```
+
 ### Yogurt greco, magro (nonfat), naturale, CHOBANI — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_yogurt_greco_magro_chobani` (nuovo, verificato zero occorrenze; distinto da `food_yogurt_greco_magro` già eseguito, che è un record generico non di marca — qui prodotto CHOBANI specifico, rappresentante scelto fra 6 varianti di gusto trovate nel turno, vedi varianti scartate in coda). FDC ID 171312 (SR Legacy, "Yogurt, Greek, nonfat, plain, CHOBANI" — pagina getfoodfacts.com dedicata, FDC ID citato esplicitamente più volte). **~15/17 nutrienti** (mancano magnesio, zinco espliciti nel set controllato; presenti invece 42 nutrienti totali su pagina, inclusi tutti gli aminoacidi).
