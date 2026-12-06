@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Farinello (Chenopodium album), cotto (bollito, scolato), senza sale — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_farinello_cotto_senza_sale` (nuovo, verificato zero occorrenze; distinto dal crudo `food_farinello_raw` già eseguito — prima volta farinello COTTO in pipeline). FDC ID 169245 (SR Legacy, "Lambsquarters, cooked, boiled, drained, without salt" — tools.myfooddata.com/print/169245/wt1, FDC in URL/fonte, **valori derivati da porzione 180g**). **~13/17 nutrienti** (mancano zinco, magnesio, vitamina B12, folato totale, vitamina K — pagina senza pannello micronutrienti esteso).
+- **Nutrienti** (per 100g): energia 32,2kcal, proteine 3,22g, grassi 0,722g (saturi 0,05g), carboidrati 5,0g, fibra 2,11g, zuccheri 0,611g, vitamina C 37,0mg, ferro 0,722mg, calcio 258mg, potassio 288mg, fosforo 45,0mg, sodio 29,0mg (coerente con "senza sale").
+- **Analogia**: `food_farinello_raw` (eseguita, stessa specie, crudo invece di cotto — stessa convenzione raw→cotto già usata per kale/cavolo rapa).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=boiled`, `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Amaranthaceae` (nessun `matrix-category-calcium`, per coerenza con l'omissione già fatta sulla voce cruda).
+
+```
+npm run add-food -- --fdc-id=169245 --food-id=food_farinello_cotto_senza_sale \
+  --name-it="Farinello (Chenopodium album), cotto (bollito, scolato), senza sale" \
+  --matrix-id=farinello_cotto --matrix-description-it="Farinello, cotto, senza sale" \
+  --baseline-cooking-state=boiled --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Amaranthaceae \
+  --analogy-food-id=food_farinello_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169245 --food-id=food_farinello_cotto_senza_sale \
+  --name-it="Farinello (Chenopodium album), cotto (bollito, scolato), senza sale" \
+  --matrix-id=farinello_cotto --matrix-description-it="Farinello, cotto, senza sale" \
+  --baseline-cooking-state=boiled --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Amaranthaceae \
+  --analogy-food-id=food_farinello_raw --diet-category=plant_non_fruit --apply
+```
+
 ### Cavolo rapa (kohlrabi), cotto (bollito, scolato), senza sale — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_cavolo_rapa_cotto_senza_sale` (nuovo, verificato zero occorrenze; distinto da `food_cavolo_rapa_cotto` già eseguito, FDC 169357, che è la stessa cottura ma CON sale). FDC ID 168425 (SR Legacy, "Kohlrabi, cooked, boiled, drained, without salt" — tools.myfooddata.com/nutrition-facts/168425/wt1, FDC in URL/fonte, **valori derivati da porzione 165g**). **17/17 nutrienti completo**.
