@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Piccione (squab), carne e pelle, crudo — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_piccione_carne_pelle_crudo` (nuovo, verificato zero occorrenze; distinto da `food_piccione_raw` (FDC 171079, "meat only") e da `food_piccione_carne_chiara_raw` (FDC 171080, "light meat without skin") già eseguiti — qui trim "meat AND skin", con pelle). FDC ID 174475 (SR Legacy, "Squab, (pigeon), meat and skin, raw" — tools.myfooddata.com/nutrition-facts/174475/wt1, FDC in URL/fonte, **valori derivati da porzione 85g**). **16/17 nutrienti** (manca solo vitamina K).
+- **Nutrienti** (per 100g): energia 294kcal, proteine 18,5g, grassi 23,8g (saturi 8,5g), colesterolo 95,0mg, sodio 54,0mg, carboidrati 0g, fibra 0g, vitamina C 5,18mg, ferro 3,53mg, calcio 12,0mg, potassio 199mg, fosforo 248mg, magnesio 22,0mg, zinco 2,23mg, rame 0,44mg, selenio 13,3µg, vitamina A RAE 73,0µg, tiamina 0,212mg, riboflavina 0,223mg, niacina 6,0mg, vitamina B6 0,412mg, folato totale 6,0µg, vitamina B12 0,4µg.
+- **Analogia**: `food_piccione_raw` (eseguita, stessa specie, trim "meat only" invece di "meat and skin").
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174475 --food-id=food_piccione_carne_pelle_crudo \
+  --name-it="Piccione (squab), carne e pelle, crudo" \
+  --matrix-id=piccione_carne_pelle_crudo --matrix-description-it="Piccione, carne e pelle, crudo" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_piccione_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174475 --food-id=food_piccione_carne_pelle_crudo \
+  --name-it="Piccione (squab), carne e pelle, crudo" \
+  --matrix-id=piccione_carne_pelle_crudo --matrix-description-it="Piccione, carne e pelle, crudo" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_piccione_raw \
+  --diet-category=meat_fish --apply
+```
+
 ### Quaglia, petto, solo carne, crudo — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_quaglia_petto_crudo` (nuovo, verificato zero occorrenze; distinto da `food_quaglia_carne_raw` già eseguito, FDC 172419, che è il generico "carne (senza pelle e ossa)" — qui taglio specifico "petto"). FDC ID 172829 (SR Legacy, "Quail, breast, meat only, raw" — tools.myfooddata.com/nutrition-facts/172829/wt1, FDC in URL/fonte, **valori derivati da porzione 85g**). **16/17 nutrienti** (manca solo vitamina K).
