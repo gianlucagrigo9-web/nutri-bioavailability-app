@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Struzzo, oyster, cotto — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_struzzo_oyster_cotto` (nuovo, verificato zero occorrenze; distinto da `food_struzzo_oyster_raw` già pronto, valutato ⚠ al 182° lotto per mancanza di pagina dedicata, ora trovata fonte alternativa). FDC ID 172843 (SR Legacy, "Ostrich, oyster, cooked" — NDB ID 5652 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/1176-...`, **valori convertiti da porzione 85g**). **15/17 nutrienti** (mancano vitamina K e beta-carotene).
+- **Nutrienti** (per 100g): energia 159kcal, proteine 28,81g, grassi 3,97g, carboidrati 0g, fibra 0g, calcio 11,8mg, ferro 4,9mg, magnesio 29,4mg, zinco 4,9mg, rame 0,24mg, selenio 47µg, vitamina C 0mg, vitamina B12 6,35µg, vitamina A 0µg RAE, folato 17,6µg.
+- **Analogia**: `food_struzzo_cotto` (eseguita, stessa specie, stato cotto).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172843 --food-id=food_struzzo_oyster_cotto \
+  --name-it="Struzzo, oyster, cotto" \
+  --matrix-id=struzzo_oyster --matrix-description-it="Struzzo, oyster" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_struzzo_cotto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172843 --food-id=food_struzzo_oyster_cotto \
+  --name-it="Struzzo, oyster, cotto" \
+  --matrix-id=struzzo_oyster --matrix-description-it="Struzzo, oyster" \
+  --is-heme-iron --baseline-cooking-state=cooked --analogy-food-id=food_struzzo_cotto \
+  --diet-category=meat_fish --apply
+```
+
 ### Struzzo, outside strip, crudo — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_struzzo_outside_strip_raw` (nuovo, verificato zero occorrenze; distinto da tutti gli altri tagli struzzo già pronti/eseguiti — "outside strip" non ancora coperto, valutato ⚠ al 182° lotto per mancanza di pagina getfoodfacts dedicata, ora trovata fonte alternativa). FDC ID 174485 (SR Legacy, "Ostrich, outside strip, raw" — NDB ID 5649 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/1173-...`). **15/17 nutrienti** (mancano vitamina K e beta-carotene).
