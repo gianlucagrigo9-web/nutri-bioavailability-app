@@ -16,6 +16,52 @@
 
 ## Pronti
 
+### Fagioli giacinto (hyacinth-beans), semi immaturi, crudi — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fagioli_giacinto_raw` (nuovo, verificato zero occorrenze). FDC ID 169234 (SR Legacy, "Hyacinth-beans, immature seeds, raw" — NDB ID 11224 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/3015-...`; valori corroborati anche da una seconda fonte indipendente (foodstruct.com, tabella principale, scartata inizialmente per un'incongruenza fra la sua stessa tabella "per 100g" e i suoi grafici di copertura — ora risolta: i due valori coincidono con recipal entro l'arrotondamento). **16/17 nutrienti** (manca solo beta-carotene).
+- **Nutrienti** (per 100g): energia 46kcal, proteine 2,1g, grassi 0,2g, carboidrati 9,19g, fibra 3,75g, calcio 50mg, ferro 0,75mg, magnesio 37,5mg, zinco 0,375mg, rame 0,05mg, selenio 1,25µg, vitamina C 12,5mg, vitamina B12 0µg, vitamina A 37,5µg RAE (unità non esplicitata dalla fonte), folato 62,5µg, vitamina K 17,5µg.
+- **Analogia**: `food_fagiolini_raw` (eseguita, stesso baccello/legume immaturo, stessa famiglia Fabaceae).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Attributi**: `carotenoid-matrix-state=raw_intact`, `botanical-family=Fabaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169234 --food-id=food_fagioli_giacinto_raw \
+  --name-it="Fagioli giacinto (hyacinth-beans), semi immaturi, crudi" \
+  --matrix-id=fagioli_giacinto --matrix-description-it="Fagioli giacinto, semi immaturi" \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Fabaceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_fagiolini_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169234 --food-id=food_fagioli_giacinto_raw \
+  --name-it="Fagioli giacinto (hyacinth-beans), semi immaturi, crudi" \
+  --matrix-id=fagioli_giacinto --matrix-description-it="Fagioli giacinto, semi immaturi" \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Fabaceae --baseline-cooking-state=raw \
+  --analogy-food-id=food_fagiolini_raw --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli giacinto (hyacinth-beans), semi immaturi, cotti (bolliti, scolati, senza sale) — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fagioli_giacinto_cotti` (nuovo, verificato zero occorrenze). FDC ID 169235 (SR Legacy, "Hyacinth-beans, immature seeds, cooked, boiled, drained, without salt" — NDB ID 11225 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/3016-...`). **15/17 nutrienti** (mancano vitamina K e beta-carotene).
+- **Nutrienti** (per 100g): energia 50kcal, proteine 2,95g, grassi 0,27g, carboidrati 9,2g, fibra 3,4g, calcio 46mg, ferro 0,8mg, magnesio 40mg, zinco 0,3mg, rame 0,05mg, selenio 1,2µg, vitamina C 4,6mg, vitamina B12 0µg, vitamina A 11µg RAE (unità non esplicitata dalla fonte), folato 46µg.
+- **Analogia**: `food_fagiolini_raw` (eseguita, stesso baccello/legume immaturo, stessa famiglia Fabaceae; preferita a `food_fagioli_giacinto_raw` — preparato nello stesso turno ma non ancora sul DB al momento della scrittura di questo comando).
+- **Categoria dieta**: `plant_non_fruit` (legume).
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Fabaceae`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169235 --food-id=food_fagioli_giacinto_cotti \
+  --name-it="Fagioli giacinto (hyacinth-beans), semi immaturi, cotti (bolliti, senza sale)" \
+  --matrix-id=fagioli_giacinto --matrix-description-it="Fagioli giacinto, semi immaturi" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --baseline-cooking-state=cooked \
+  --analogy-food-id=food_fagiolini_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169235 --food-id=food_fagioli_giacinto_cotti \
+  --name-it="Fagioli giacinto (hyacinth-beans), semi immaturi, cotti (bolliti, senza sale)" \
+  --matrix-id=fagioli_giacinto --matrix-description-it="Fagioli giacinto, semi immaturi" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --baseline-cooking-state=cooked \
+  --analogy-food-id=food_fagiolini_raw --diet-category=plant_non_fruit --apply
+```
+
 ### Nettare di pera, in scatola, senza acido ascorbico aggiunto — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_pera_nettare_in_scatola` (nuovo, verificato zero occorrenze; primo nettare di pera in pipeline, distinto dalle pere a pezzi in scatola già pronte/eseguite). FDC ID 169940 (SR Legacy, "Pear nectar, canned, without added ascorbic acid" — pagina `getfoodfacts.com/food/pear-nectar-canned-without-added-ascorbic-acid-169940` dedicata, FDC ID esplicito in pagina). **17/17 nutrienti completo** — nessun valore mancante (selenio, folato, folico, vitamina K e beta-carotene tutti riportati, inclusi gli zeri espliciti).
