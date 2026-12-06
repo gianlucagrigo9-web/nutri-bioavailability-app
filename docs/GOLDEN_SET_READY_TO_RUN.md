@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Pesche, secche, solforate, stufate, senza zucchero aggiunto — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pesche_secche_stufate_senza_zucchero` (nuovo, verificato zero occorrenze; distinta dalla versione con zucchero valutata in questo stesso turno, NDB 9247 vs 9248). FDC ID 169935 (SR Legacy, "Peaches, dried, sulfured, stewed, without added sugar" — NDB ID 9247 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/2414-...`, **valori convertiti da porzione 258g**). **16/17 nutrienti** (manca beta-carotene; vitamina A non specificata RAE in pagina).
+- **Nutrienti** (per 100g): energia 77kcal, proteine 1,16g, grassi 0,25g, carboidrati 19,69g, fibra 2,7g, calcio 7,8mg, ferro 1,3mg, magnesio 13,6mg, zinco 0,19mg, rame 0,12mg, selenio 0,39µg, vitamina C 3,9mg, vitamina B12 0µg, vitamina A 11,6µg, folato 0µg, vitamina K 5,0µg.
+- **Analogia**: `food_pesche_disidratate_solforate_stufate` (eseguita, stesso frutto, stesso stato stufato, senza zucchero come questa).
+- **Categoria dieta**: `plant_non_fruit` (frutta secca/stufata, non frutta fresca per la definizione restrittiva PRD §4.9).
+- **Attributi**: `baseline-cooking-state=cooked` (stufata), `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=169935 --food-id=food_pesche_secche_stufate_senza_zucchero \
+  --name-it="Pesche, secche, solforate, stufate, senza zucchero aggiunto" \
+  --matrix-id=pesche_secche_stufate_senza_zucchero --matrix-description-it="Pesche secche, stufate, senza zucchero" \
+  --baseline-cooking-state=cooked --botanical-family=Rosaceae \
+  --analogy-food-id=food_pesche_disidratate_solforate_stufate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169935 --food-id=food_pesche_secche_stufate_senza_zucchero \
+  --name-it="Pesche, secche, solforate, stufate, senza zucchero aggiunto" \
+  --matrix-id=pesche_secche_stufate_senza_zucchero --matrix-description-it="Pesche secche, stufate, senza zucchero" \
+  --baseline-cooking-state=cooked --botanical-family=Rosaceae \
+  --analogy-food-id=food_pesche_disidratate_solforate_stufate --diet-category=plant_non_fruit --apply
+```
+
 ### Pesche, secche, solforate, stufate, con zucchero aggiunto — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_pesche_secche_stufate_zucchero` (nuovo, verificato zero occorrenze; distinta da `food_pesche_disidratate_solforate_stufate` — "dried" non "dehydrated", NDB 9248 vs 9245 — e dalla versione senza zucchero valutata in questo stesso turno). FDC ID 169115 (SR Legacy, "Peaches, dried, sulfured, stewed, with added sugar" — NDB ID 9248 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/2415-...`, **valori convertiti da porzione 1 cup/270g**). **15/17 nutrienti** (mancano vitamina K e beta-carotene).
