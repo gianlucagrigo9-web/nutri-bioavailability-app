@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Nettare di pera, in scatola, senza acido ascorbico aggiunto — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pera_nettare_in_scatola` (nuovo, verificato zero occorrenze; primo nettare di pera in pipeline, distinto dalle pere a pezzi in scatola già pronte/eseguite). FDC ID 169940 (SR Legacy, "Pear nectar, canned, without added ascorbic acid" — pagina `getfoodfacts.com/food/pear-nectar-canned-without-added-ascorbic-acid-169940` dedicata, FDC ID esplicito in pagina). **17/17 nutrienti completo** — nessun valore mancante (selenio, folato, folico, vitamina K e beta-carotene tutti riportati, inclusi gli zeri espliciti).
+- **Nutrienti** (per 100g): energia 60kcal, proteine 0,11g, grassi 0,01g, carboidrati 15,8g, fibra 0,6g, calcio 5mg, ferro 0,26mg, magnesio 3mg, zinco 0,07mg, rame 0,067mg, selenio 0µg, vitamina C 1,1mg, vitamina B12 0µg, vitamina A 0µg RAE, folato 1µg (folico 0µg), vitamina K 1,8µg, beta-carotene 1µg.
+- **Analogia**: `food_pear_raw` (eseguita, stesso frutto, forma diversa — nettare vs frutto intero).
+- **Categoria dieta**: `plant_non_fruit` (nettare/succo, non frutta fresca intera, stessa convenzione già usata per il nettare di pesca).
+- **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Rosaceae`, `baseline-cooking-state=cooked` (prodotto inscatolato trattato termicamente, stessa convenzione del nettare di pesca).
+
+```
+npm run add-food -- --fdc-id=169940 --food-id=food_pera_nettare_in_scatola \
+  --name-it="Nettare di pera, in scatola, senza acido ascorbico aggiunto" \
+  --matrix-id=pera_nettare_in_scatola --matrix-description-it="Nettare di pera, in scatola" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --baseline-cooking-state=cooked \
+  --analogy-food-id=food_pear_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169940 --food-id=food_pera_nettare_in_scatola \
+  --name-it="Nettare di pera, in scatola, senza acido ascorbico aggiunto" \
+  --matrix-id=pera_nettare_in_scatola --matrix-description-it="Nettare di pera, in scatola" \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae --baseline-cooking-state=cooked \
+  --analogy-food-id=food_pear_raw --diet-category=plant_non_fruit --apply
+```
+
 ### Pesche, secche, solforate, stufate, senza zucchero aggiunto — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_pesche_secche_stufate_senza_zucchero` (nuovo, verificato zero occorrenze; distinta dalla versione con zucchero valutata in questo stesso turno, NDB 9247 vs 9248). FDC ID 169935 (SR Legacy, "Peaches, dried, sulfured, stewed, without added sugar" — NDB ID 9247 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/2414-...`, **valori convertiti da porzione 258g**). **16/17 nutrienti** (manca beta-carotene; vitamina A non specificata RAE in pagina).
