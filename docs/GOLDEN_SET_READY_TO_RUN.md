@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Yogurt greco, magro (nonfat), naturale, CHOBANI — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_yogurt_greco_magro_chobani` (nuovo, verificato zero occorrenze; distinto da `food_yogurt_greco_magro` già eseguito, che è un record generico non di marca — qui prodotto CHOBANI specifico, rappresentante scelto fra 6 varianti di gusto trovate nel turno, vedi varianti scartate in coda). FDC ID 171312 (SR Legacy, "Yogurt, Greek, nonfat, plain, CHOBANI" — pagina getfoodfacts.com dedicata, FDC ID citato esplicitamente più volte). **~15/17 nutrienti** (mancano magnesio, zinco espliciti nel set controllato; presenti invece 42 nutrienti totali su pagina, inclusi tutti gli aminoacidi).
+- **Nutrienti** (per 100g): energia 54,0kcal, proteine 9,53g, grassi 0,24g, carboidrati 3,43g, fibra 0,20g, calcio 112mg, ferro 0,030mg, sodio 37,0mg, colesterolo 6,00mg, vitamina C 0,30mg, zuccheri (lattosio) 2,37g.
+- **Analogia**: `food_yogurt_greco_magro` (eseguita, stesso tipo generico di yogurt greco magro, qui versione di marca).
+- **Categoria dieta**: `egg_dairy` (latticino).
+- **Attributi**: `baseline-cooking-state=raw` (nessun `is-heme-iron`, nessuna famiglia botanica — prodotto animale non a base di ferro eme).
+
+```
+npm run add-food -- --fdc-id=171312 --food-id=food_yogurt_greco_magro_chobani \
+  --name-it="Yogurt greco, magro (nonfat), naturale, CHOBANI" \
+  --matrix-id=yogurt_greco_magro_chobani --matrix-description-it="Yogurt greco, magro, naturale, CHOBANI" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_greco_magro \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171312 --food-id=food_yogurt_greco_magro_chobani \
+  --name-it="Yogurt greco, magro (nonfat), naturale, CHOBANI" \
+  --matrix-id=yogurt_greco_magro_chobani --matrix-description-it="Yogurt greco, magro, naturale, CHOBANI" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_greco_magro \
+  --diet-category=egg_dairy --apply
+```
+
 ### Agnello (Nuova Zelanda), filetto (tenderloin), magro, crudo — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_agnello_nz_filetto_magro_raw` (nuovo, verificato zero occorrenze; distinto da `food_agnello_filetto_crudo` già eseguito, che è agnello AUSTRALIANO magro+grasso — qui NZ, solo magro). FDC ID 172623 (SR Legacy, "Lamb, New Zealand, imported, tenderloin, separable lean only, raw" — pagina getfoodfacts.com dedicata, FDC confermato in pagina, **valori derivati da porzione 113g**). **15/17 nutrienti** (mancano folato totale, vitamina K).
