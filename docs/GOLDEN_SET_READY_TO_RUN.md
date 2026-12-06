@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Porro (bulbo e parte inferiore delle foglie), liofilizzato — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_porro_liofilizzato` (nuovo, verificato zero occorrenze; distinto da `food_porri_raw` (crudo) e `food_porri_cotti` (cotto, senza sale) già eseguiti — qui forma disidratata, prodotto diverso). FDC ID 170485 (SR Legacy, "Leeks, (bulb and lower-leaf portion), freeze-dried" — tools.myfooddata.com/print/170485/100g, FDC in URL/fonte, valori diretti per 100g). **~13/17 nutrienti** (mancano zinco, vitamina B12, folato totale, vitamina K).
+- **Nutrienti** (per 100g, prodotto disidratato — valori concentrati rispetto al fresco): energia 321kcal, proteine 15,2g, grassi 2,1g (saturi 0,28g), colesterolo 0mg, sodio 35mg, carboidrati 74,7g, fibra 10,4g, vitamina C 118mg, vitamina D 0µg, ferro 7,6mg, calcio 360mg, potassio 2400mg, fosforo 346mg.
+- **Analogia**: `food_porri_raw` (eseguita, stesso ortaggio crudo, qui forma disidratata invece di fresco).
+- **Categoria dieta**: `plant_non_fruit`.
+- **Attributi**: `baseline-cooking-state=freeze_dried`, `carotenoid-matrix-state=cooked_or_disrupted` (processo di disidratazione disrompe la matrice cellulare), `botanical-family=Amaryllidaceae`.
+
+```
+npm run add-food -- --fdc-id=170485 --food-id=food_porro_liofilizzato \
+  --name-it="Porro (bulbo e parte inferiore delle foglie), liofilizzato" \
+  --matrix-id=porro_liofilizzato --matrix-description-it="Porro, liofilizzato" \
+  --baseline-cooking-state=freeze_dried --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Amaryllidaceae \
+  --analogy-food-id=food_porri_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170485 --food-id=food_porro_liofilizzato \
+  --name-it="Porro (bulbo e parte inferiore delle foglie), liofilizzato" \
+  --matrix-id=porro_liofilizzato --matrix-description-it="Porro, liofilizzato" \
+  --baseline-cooking-state=freeze_dried --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Amaryllidaceae \
+  --analogy-food-id=food_porri_raw --diet-category=plant_non_fruit --apply
+```
+
 ### Farinello (Chenopodium album), cotto (bollito, scolato), senza sale — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_farinello_cotto_senza_sale` (nuovo, verificato zero occorrenze; distinto dal crudo `food_farinello_raw` già eseguito — prima volta farinello COTTO in pipeline). FDC ID 169245 (SR Legacy, "Lambsquarters, cooked, boiled, drained, without salt" — tools.myfooddata.com/print/169245/wt1, FDC in URL/fonte, **valori derivati da porzione 180g**). **~13/17 nutrienti** (mancano zinco, magnesio, vitamina B12, folato totale, vitamina K — pagina senza pannello micronutrienti esteso).
