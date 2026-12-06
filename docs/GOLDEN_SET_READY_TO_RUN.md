@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Juta (jute), potherb, cruda — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_juta_potherb_raw` (nuovo, verificato zero occorrenze). FDC ID 168419 (SR Legacy, "Jute, potherb, raw" — NDB ID 11231 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/3020-...`, **valori convertiti da porzione 1 cup/28g**). **13/17 nutrienti** (mancano selenio, vitamina B12, vitamina K, beta-carotene).
+- **Nutrienti** (per 100g): energia 34kcal, proteine 4,65g, grassi 0,25g, carboidrati 5,8g, fibra 3,6g, calcio 214mg, ferro 4,6mg, magnesio 71mg, zinco 0,7mg, rame 0,36mg, vitamina C 36mg, vitamina A 286µg RAE (unità non esplicitata dalla fonte), folato 125µg.
+- **Analogia**: `food_spinach_raw` (eseguita, verdura a foglia, calcio/ferro elevati come la juta).
+- **Categoria dieta**: `plant_non_fruit` (verdura a foglia).
+- **Attributi**: `carotenoid-matrix-state=raw_intact`, `botanical-family=Malvaceae`, `baseline-cooking-state=raw`, `matrix-category-calcium=high_oxalate` (verdura a foglia scura, stessa convenzione già applicata a spinaci/rabarbaro — nessun dato diretto sull'ossalato in questo record, inferenza dalla categoria botanica/culinaria, coerente con la pratica già accettata per il rabarbaro).
+
+```
+npm run add-food -- --fdc-id=168419 --food-id=food_juta_potherb_raw \
+  --name-it="Juta (jute), potherb, cruda" \
+  --matrix-id=juta_potherb --matrix-description-it="Juta (jute), potherb" \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Malvaceae --baseline-cooking-state=raw \
+  --matrix-category-calcium=high_oxalate --analogy-food-id=food_spinach_raw --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168419 --food-id=food_juta_potherb_raw \
+  --name-it="Juta (jute), potherb, cruda" \
+  --matrix-id=juta_potherb --matrix-description-it="Juta (jute), potherb" \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Malvaceae --baseline-cooking-state=raw \
+  --matrix-category-calcium=high_oxalate --analogy-food-id=food_spinach_raw --diet-category=plant_non_fruit --apply
+```
+
 ### Fagioli giacinto (hyacinth-beans), semi immaturi, crudi — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_fagioli_giacinto_raw` (nuovo, verificato zero occorrenze). FDC ID 169234 (SR Legacy, "Hyacinth-beans, immature seeds, raw" — NDB ID 11224 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/3015-...`; valori corroborati anche da una seconda fonte indipendente (foodstruct.com, tabella principale, scartata inizialmente per un'incongruenza fra la sua stessa tabella "per 100g" e i suoi grafici di copertura — ora risolta: i due valori coincidono con recipal entro l'arrotondamento). **16/17 nutrienti** (manca solo beta-carotene).
