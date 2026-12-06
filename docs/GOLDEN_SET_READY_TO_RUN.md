@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Latte di soia, cioccolato, non arricchito — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_latte_di_soia_cioccolato_non_arricchito` (nuovo, verificato zero occorrenze; distinto da `food_latte_di_soia_raw` (non aromatizzato, non arricchito) e da `food_latte_di_soia_zuccherato` già eseguiti — qui gusto cioccolato, NON arricchito di calcio/vitamine, a differenza del cluster "arricchito" già valutato e scartato nel 280° lotto). FDC ID 174293 (SR Legacy, "Soymilk, chocolate, unfortified" — tools.myfooddata.com/print/174293/100g, FDC in URL/fonte, valori diretti per 100g). **~13/17 nutrienti** (mancano zinco, vitamina B12, folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 63kcal, proteine 2,3g, grassi 1,5g (saturi 0,24g), colesterolo 0mg, sodio 53mg, carboidrati 10g, fibra 0,4g, zuccheri 7,9g, vitamina C 1,7mg, vitamina D 0µg, ferro 0,48mg, calcio 25mg (livello basso, coerente con "non arricchito" — nessun segnale di fortificazione), potassio 143mg, fosforo 51mg.
+- **Analogia**: `food_latte_di_soia_raw` (eseguita, stessa base non arricchita, gusto diverso).
+- **Categoria dieta**: `plant_non_fruit` (bevanda vegetale a base di soia).
+- **Attributi**: `baseline-cooking-state=raw`, `botanical-family=Fabaceae`.
+
+```
+npm run add-food -- --fdc-id=174293 --food-id=food_latte_di_soia_cioccolato_non_arricchito \
+  --name-it="Latte di soia, cioccolato, non arricchito" \
+  --matrix-id=latte_di_soia_cioccolato --matrix-description-it="Latte di soia, cioccolato, non arricchito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174293 --food-id=food_latte_di_soia_cioccolato_non_arricchito \
+  --name-it="Latte di soia, cioccolato, non arricchito" \
+  --matrix-id=latte_di_soia_cioccolato --matrix-description-it="Latte di soia, cioccolato, non arricchito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Agnello (Nuova Zelanda), coscia (tunnel-boned, chump off, shank off), magra, cotta (slow roasted) — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_agnello_nz_coscia_tunnel_boned_magra_cotta` (nuovo, verificato zero occorrenze; distinto da `food_agnello_nz_coscia_tunnel_boned_magra_grassa_raw` — FDC 172642 citato come "Pronto" nel 280° lotto — che è magra+grassa e, per quanto etichettato "cruda" in quella voce, la riga USDA_CHECKLIST.csv classifica FDC 172642 come "cooked, slow roasted": **⚠ segnalazione per revisione umana, non corretta qui** — possibile scambio di FDC in quella voce precedente, da verificare prima di eseguirla; questa nuova voce usa un FDC diverso e non sovrappone comunque, essendo trim "lean only" non "lean and fat"). FDC ID 174447 (SR Legacy, "Lamb, New Zealand, imported, tunnel-boned leg, chump off, shank off, separable lean only, cooked, slow roasted" — getfoodfacts.com, FDC citato esplicitamente più volte, pagina con 98 nutrienti). **15/17 nutrienti** (mancano folato totale, vitamina K).
