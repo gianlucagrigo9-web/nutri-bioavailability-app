@@ -16,6 +16,263 @@
 
 ## Pronti
 
+### Agnello (Nuova Zelanda), filetto (tenderloin), magro, crudo — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_filetto_magro_raw` (nuovo, verificato zero occorrenze; distinto da `food_agnello_filetto_crudo` già eseguito, che è agnello AUSTRALIANO magro+grasso — qui NZ, solo magro). FDC ID 172623 (SR Legacy, "Lamb, New Zealand, imported, tenderloin, separable lean only, raw" — pagina getfoodfacts.com dedicata, FDC confermato in pagina, **valori derivati da porzione 113g**). **15/17 nutrienti** (mancano folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 116kcal, proteine 20,5g, grassi 3,8g, carboidrati 0g, fibra 0g, calcio 4,0mg, ferro 1,6mg, magnesio 26,0mg, zinco 2,1mg, rame 0,13mg, selenio 5,0µg, vitamina C 0mg, vitamina B12 1,9µg, vitamina A 1,0µg RAE, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_agnello_filetto_crudo` (eseguita, stesso taglio/filetto, trim diverso).
+- **Categoria dieta**: `meat_fish` (carne di agnello).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172623 --food-id=food_agnello_nz_filetto_magro_raw \
+  --name-it="Agnello, Nuova Zelanda, filetto (tenderloin), magro, crudo" \
+  --matrix-id=agnello_nz_filetto_magro --matrix-description-it="Agnello NZ, filetto, magro" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_filetto_crudo \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172623 --food-id=food_agnello_nz_filetto_magro_raw \
+  --name-it="Agnello, Nuova Zelanda, filetto (tenderloin), magro, crudo" \
+  --matrix-id=agnello_nz_filetto_magro --matrix-description-it="Agnello NZ, filetto, magro" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_filetto_crudo \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello (Nuova Zelanda), filetto (tenderloin), magro, cotto (fritto) — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_filetto_magro_cotto` (nuovo, verificato zero occorrenze; controparte cotta della voce cruda sopra). FDC ID 172622 (SR Legacy, "Lamb, New Zealand, imported, tenderloin, separable lean only, cooked, fast fried" — pagina getfoodfacts.com dedicata, FDC confermato in pagina). **15/17 nutrienti** (mancano folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 155kcal, proteine 27,9g, grassi 4,81g, carboidrati 0g, fibra 0g, calcio 5,00mg, ferro 2,12mg, magnesio 31,0mg, zinco 2,81mg, rame 0,18mg, selenio 6,50µg, vitamina C 0mg, vitamina B12 2,41µg, vitamina A 2,00µg RAE, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_agnello_filetto_crudo` (eseguita, stesso taglio/filetto; nessuna voce cotta dello stesso taglio ancora eseguita).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=172622 --food-id=food_agnello_nz_filetto_magro_cotto \
+  --name-it="Agnello, Nuova Zelanda, filetto (tenderloin), magro, cotto (fritto)" \
+  --matrix-id=agnello_nz_filetto_magro_cotto --matrix-description-it="Agnello NZ, filetto, magro, cotto" \
+  --is-heme-iron --baseline-cooking-state=fried --analogy-food-id=food_agnello_filetto_crudo \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172622 --food-id=food_agnello_nz_filetto_magro_cotto \
+  --name-it="Agnello, Nuova Zelanda, filetto (tenderloin), magro, cotto (fritto)" \
+  --matrix-id=agnello_nz_filetto_magro_cotto --matrix-description-it="Agnello NZ, filetto, magro, cotto" \
+  --is-heme-iron --baseline-cooking-state=fried --analogy-food-id=food_agnello_filetto_crudo \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello (Nuova Zelanda), testicoli, crudi — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_testicoli_raw` (nuovo, verificato zero occorrenze; prima volta questa frattaglia in pipeline). FDC ID 172619 (SR Legacy, "Lamb, New Zealand, imported, testes, raw" — confermato via myfooddata.com con link diretto a fdc.nal.usda.gov/food-details/172619, **valori derivati da porzione 113g**). **15/17 nutrienti** (mancano folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 68kcal, proteine 11,4g, grassi 2,4g, carboidrati 0,14g, fibra 0g, calcio 5,0mg, ferro 1,15mg, magnesio 11,0mg, zinco 1,15mg, rame 0,09mg, selenio 26,2µg, vitamina C 0mg, vitamina B12 9,9µg, vitamina A 10,0µg RAE, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_beef_liver_raw` (Golden Set originale, già eseguita — frattaglia/organo crudo ricco di ferro ed eme, stessa convenzione cross-specie già usata in questa pipeline per milza/fegato di altre specie).
+- **Categoria dieta**: `meat_fish` (frattaglia animale).
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172619 --food-id=food_agnello_nz_testicoli_raw \
+  --name-it="Agnello, Nuova Zelanda, testicoli, crudi" \
+  --matrix-id=agnello_nz_testicoli --matrix-description-it="Agnello NZ, testicoli" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_beef_liver_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172619 --food-id=food_agnello_nz_testicoli_raw \
+  --name-it="Agnello, Nuova Zelanda, testicoli, crudi" \
+  --matrix-id=agnello_nz_testicoli --matrix-description-it="Agnello NZ, testicoli" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_beef_liver_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello (Nuova Zelanda), testicoli, cotti (fritti) — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_testicoli_cotti` (nuovo, verificato zero occorrenze; controparte cotta della voce cruda sopra). FDC ID 172618 (SR Legacy, "Lamb, New Zealand, imported, testes, cooked, soaked and fried" — pagina getfoodfacts.com dedicata, FDC confermato in pagina ["USDA FoodData Central, SR Legacy, FDC 172618"]). **15/17 nutrienti** (mancano folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 125kcal, proteine 21,0g, grassi 4,56g, carboidrati 0g, fibra 0g, calcio 8,00mg, ferro 1,69mg, magnesio 16,0mg, zinco 2,12mg, rame 0,13mg, selenio 53,0µg, vitamina C 0mg, vitamina B12 8,88µg, vitamina A 22,0µg RAE, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_beef_liver_cooked` (Golden Set originale, già eseguita — stessa convenzione della voce cruda sopra).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=172618 --food-id=food_agnello_nz_testicoli_cotti \
+  --name-it="Agnello, Nuova Zelanda, testicoli, cotti (fritti)" \
+  --matrix-id=agnello_nz_testicoli_cotti --matrix-description-it="Agnello NZ, testicoli, cotti" \
+  --is-heme-iron --baseline-cooking-state=fried --analogy-food-id=food_beef_liver_cooked \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172618 --food-id=food_agnello_nz_testicoli_cotti \
+  --name-it="Agnello, Nuova Zelanda, testicoli, cotti (fritti)" \
+  --matrix-id=agnello_nz_testicoli_cotti --matrix-description-it="Agnello NZ, testicoli, cotti" \
+  --is-heme-iron --baseline-cooking-state=fried --analogy-food-id=food_beef_liver_cooked \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello (Nuova Zelanda), lingua (swiss cut), cotta (lessata) — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_lingua_cotta` (nuovo, verificato zero occorrenze; prima volta lingua di agnello in pipeline, distinta dalla lingua di manzo già eseguita). FDC ID 172620 (SR Legacy, "Lamb, New Zealand, imported, tongue - swiss cut, cooked, soaked and simmered" — pagina getfoodfacts.com dedicata, FDC confermato in pagina). **15/17 nutrienti** (mancano folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 272kcal, proteine 17,5g, grassi 22,0g, carboidrati 0,86g, fibra 0g, calcio 6,00mg, ferro 1,74mg, magnesio 15,0mg, zinco 2,07mg, rame 0,20mg, selenio 9,10µg, vitamina C 0mg, vitamina B12 5,22µg, vitamina A 1,00µg RAE, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_lingua_di_manzo_cotta` (già eseguita — stesso organo/frattaglia, lingua, specie diversa ma stesso stato di cottura simmered/lessata).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=simmered`.
+
+```
+npm run add-food -- --fdc-id=172620 --food-id=food_agnello_nz_lingua_cotta \
+  --name-it="Agnello, Nuova Zelanda, lingua (swiss cut), cotta (lessata)" \
+  --matrix-id=agnello_nz_lingua --matrix-description-it="Agnello NZ, lingua" \
+  --is-heme-iron --baseline-cooking-state=simmered --analogy-food-id=food_lingua_di_manzo_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172620 --food-id=food_agnello_nz_lingua_cotta \
+  --name-it="Agnello, Nuova Zelanda, lingua (swiss cut), cotta (lessata)" \
+  --matrix-id=agnello_nz_lingua --matrix-description-it="Agnello NZ, lingua" \
+  --is-heme-iron --baseline-cooking-state=simmered --analogy-food-id=food_lingua_di_manzo_cotta \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello (Nuova Zelanda), coscia (tunnel-boned, chump off, shank off), magra e grassa, cruda — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_coscia_tunnel_boned_magra_grassa_raw` (nuovo, verificato zero occorrenze; taglio "tunnel-boned" distinto da `food_agnello_coscia_trotter_off_crudo` già eseguita, che è agnello AUSTRALIANO). FDC ID 172642 (SR Legacy, "Lamb, New Zealand, imported, tunnel-boned leg, chump off, shank off, separable lean and fat, raw" — confermato via myfooddata.com con FDC in URL/fonte, **valori derivati da porzione 85g**). **15/17 nutrienti** (mancano folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 208kcal, proteine 23,4g, grassi 12,7g, carboidrati 0,04g, fibra 0g, calcio 4,0mg, ferro 1,6mg, magnesio 24,0mg, zinco 3,4mg, rame 0,14mg, selenio 4,4µg, vitamina C 0mg, vitamina B12 1,5µg, vitamina A 7,1µg RAE, beta-carotene 0µg (esplicito).
+- **Analogia**: `food_agnello_coscia_trotter_off_crudo` (eseguita, stesso taglio generale coscia, con osso/trim diverso).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172642 --food-id=food_agnello_nz_coscia_tunnel_boned_magra_grassa_raw \
+  --name-it="Agnello, Nuova Zelanda, coscia (tunnel-boned, chump off, shank off), magra e grassa, cruda" \
+  --matrix-id=agnello_nz_coscia_tunnel_boned --matrix-description-it="Agnello NZ, coscia tunnel-boned" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_coscia_trotter_off_crudo \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172642 --food-id=food_agnello_nz_coscia_tunnel_boned_magra_grassa_raw \
+  --name-it="Agnello, Nuova Zelanda, coscia (tunnel-boned, chump off, shank off), magra e grassa, cruda" \
+  --matrix-id=agnello_nz_coscia_tunnel_boned --matrix-description-it="Agnello NZ, coscia tunnel-boned" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_agnello_coscia_trotter_off_crudo \
+  --diet-category=meat_fish --apply
+```
+
+### Struzzo, taglio "round", crudo — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_struzzo_round_raw` (nuovo, verificato zero occorrenze; taglio distinto da tutti gli altri tagli di struzzo già fatti — oyster/fan/filetto/inside strip/lombata/tip trimmed/top loin/coscia interna-esterna). FDC ID 172844 (SR Legacy, "Ostrich, round, raw" — FDC non esplicito in pagina, ma NBD ID 5653 = ndb_number esatto della riga USDA_CHECKLIST.csv, confermato su recipal.com). **15/17 nutrienti** (mancano vitamina K, beta-carotene).
+- **Nutrienti** (per 100g): energia 116kcal, proteine 22,0g, grassi 2,5g, carboidrati 0g, fibra 0g, calcio 10mg, ferro 3,5mg, magnesio 20mg, zinco 3,8mg, rame 0,1mg, selenio 36µg, vitamina C 0mg, vitamina B12 5µg, vitamina A 0µg RAE, folato 10µg DFE.
+- **Analogia**: `food_struzzo_raw` (eseguita, stessa specie, taglio generico macinato, stato crudo).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172844 --food-id=food_struzzo_round_raw \
+  --name-it="Struzzo, taglio round, crudo" \
+  --matrix-id=struzzo_round --matrix-description-it="Struzzo, round" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_struzzo_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172844 --food-id=food_struzzo_round_raw \
+  --name-it="Struzzo, taglio round, crudo" \
+  --matrix-id=struzzo_round --matrix-description-it="Struzzo, round" \
+  --is-heme-iron --baseline-cooking-state=raw --analogy-food-id=food_struzzo_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Maiale, lonza, costola centro, disossata, magra e grassa, cotta (brasata) — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_costola_centro_disossata_magra_grassa_cotta_brasata` (nuovo, verificato zero occorrenze; taglio DISOSSATO distinto dal "center rib, bone-in" già eseguito — stesso taglio generale). FDC ID 167890 (SR Legacy, "Pork, fresh, loin, center rib (chops), boneless, separable lean and fat, cooked, braised" — FDC non esplicito in pagina, ma NBD ID 10195 = ndb_number esatto della riga USDA_CHECKLIST.csv). **15/17 nutrienti** (mancano vitamina K, beta-carotene).
+- **Nutrienti** (per 100g): energia 255kcal, proteine 26,29g, grassi 15,79g, carboidrati 0g, fibra 0g, calcio 0mg (esplicito), ferro 0,94mg, magnesio 17,6mg, zinco 2,12mg, rame 0,118mg, selenio 32,9µg, vitamina C 0mg, vitamina B12 0,47µg, vitamina A 0µg RAE, folato 5,9µg DFE.
+- **Analogia**: `food_maiale_lonza_costola_centro_osso_magra_grassa_cotta_brasata` (eseguita, stesso taglio/stato di cottura, solo con osso invece che disossato).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=167890 --food-id=food_maiale_lonza_costola_centro_disossata_magra_grassa_cotta_brasata \
+  --name-it="Maiale, lonza, costola centro, disossata, magra e grassa, cotta (brasata)" \
+  --matrix-id=maiale_lonza_costola_centro_disossata --matrix-description-it="Maiale, lonza costola centro, disossata" \
+  --is-heme-iron --baseline-cooking-state=braised --analogy-food-id=food_maiale_lonza_costola_centro_osso_magra_grassa_cotta_brasata \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167890 --food-id=food_maiale_lonza_costola_centro_disossata_magra_grassa_cotta_brasata \
+  --name-it="Maiale, lonza, costola centro, disossata, magra e grassa, cotta (brasata)" \
+  --matrix-id=maiale_lonza_costola_centro_disossata --matrix-description-it="Maiale, lonza costola centro, disossata" \
+  --is-heme-iron --baseline-cooking-state=braised --analogy-food-id=food_maiale_lonza_costola_centro_osso_magra_grassa_cotta_brasata \
+  --diet-category=meat_fish --apply
+```
+
+### Cavolo riccio (kale), cotto, bollito, scolato, senza sale — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_kale_cotto_bollito_senza_sale` (nuovo, verificato zero occorrenze; distinto dal crudo `food_kale_raw` e dal surgelato non cotto `food_kale_surgelato` già eseguiti/fatti — prima volta kale COTTO in pipeline). FDC ID 169238 (SR Legacy, "Kale, cooked, boiled, drained, without salt" — confermato via myfooddata.com con FDC in URL/fonte, **valori derivati da porzione 130g**). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 36,0kcal, proteine 2,90g, grassi 1,20g, carboidrati 5,30g, fibra 4,00g, calcio 150mg, ferro 0,85mg, magnesio 25,0mg, zinco 0,27mg, rame 0,07mg, selenio 0,90µg, vitamina C 17,8mg, vitamina B12 0µg, vitamina A 146µg RAE, folato 65,0µg, vitamina K 418µg, beta-carotene 1731µg.
+- **Analogia**: `food_kale_raw` (Golden Set originale, già eseguita — stessa specie, qui cotta invece che cruda).
+- **Categoria dieta**: `plant_non_fruit` (verdura, nessuna ambiguità).
+- **Attributi**: `matrix-category-calcium=low_oxalate` (stessa di `food_kale_raw`), `carotenoid-matrix-state=cooked_or_disrupted` (carotenoidi reali presenti, stato cotto/bollito), `botanical-family=Brassicaceae`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=169238 --food-id=food_kale_cotto_bollito_senza_sale \
+  --name-it="Cavolo riccio (kale), cotto, bollito, scolato, senza sale" \
+  --matrix-id=kale_cotto --matrix-description-it="Cavolo riccio (kale), cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_kale_raw \
+  --matrix-category-calcium=low_oxalate --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169238 --food-id=food_kale_cotto_bollito_senza_sale \
+  --name-it="Cavolo riccio (kale), cotto, bollito, scolato, senza sale" \
+  --matrix-id=kale_cotto --matrix-description-it="Cavolo riccio (kale), cotto" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_kale_raw \
+  --matrix-category-calcium=low_oxalate --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Pere, in scatola, nel loro succo (solidi e liquidi) — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pere_in_scatola_succo` (nuovo, verificato zero occorrenze; rappresentante scelto fra 6 varianti di confezionamento sciroppato trovate nel turno — vedi varianti scartate in coda). FDC ID 169936 (SR Legacy, "Pears, canned, juice pack, solids and liquids" — confermato via myfooddata.com con FDC in URL/fonte, **valori derivati da porzione 248g**). **17/17 nutrienti completo**.
+- **Nutrienti** (per 100g): energia 50,0kcal, proteine 0,34g, grassi 0,07g, carboidrati 12,9g, fibra 1,60g, calcio 9,0mg, ferro 0,29mg, magnesio 7,0mg, zinco 0,09mg, rame 0,05mg, selenio 0µg, vitamina C 1,6mg, vitamina B12 0µg, vitamina A 0µg RAE, folato 1,0µg, vitamina K 0,30µg, beta-carotene 3,0µg.
+- **Analogia**: `food_pear_raw` (Golden Set originale, già eseguita).
+- **Categoria dieta**: `plant_non_fruit` (per convenzione conserve/trasformati, PRD §4.9 — non `fresh_fruit`).
+- **Attributi**: `baseline-cooking-state=canned`, `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=169936 --food-id=food_pere_in_scatola_succo \
+  --name-it="Pere, in scatola, nel loro succo (solidi e liquidi)" \
+  --matrix-id=pere_in_scatola_succo --matrix-description-it="Pere, in scatola, nel succo" \
+  --baseline-cooking-state=canned --analogy-food-id=food_pear_raw --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169936 --food-id=food_pere_in_scatola_succo \
+  --name-it="Pere, in scatola, nel loro succo (solidi e liquidi)" \
+  --matrix-id=pere_in_scatola_succo --matrix-description-it="Pere, in scatola, nel succo" \
+  --baseline-cooking-state=canned --analogy-food-id=food_pear_raw --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Zenzero (radice), sottaceto, in scatola, con dolcificante artificiale — preparato 2026-12-06 dal task (280° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_zenzero_sottaceto_dolcificante_artificiale` (nuovo, verificato zero occorrenze; distinto dallo zenzero crudo/in polvere già eseguiti). FDC ID 169765 (SR Legacy, "Ginger root, pickled, canned, with artificial sweetener" — pagina getfoodfacts.com dedicata, FDC confermato in pagina). **17/17 nutrienti completo**; nessuna lista ingredienti reperita in pagina ma nome FDC già dichiara esplicitamente "artificial sweetener", nessuna ambiguità di composizione.
+- **Nutrienti** (per 100g): energia 20,0kcal, proteine 0,33g, grassi 0,10g, carboidrati 4,83g, fibra 2,60g, calcio 74,0mg, ferro 0,28mg, magnesio 4,00mg, zinco 0,040mg, rame 0,018mg, selenio 0,40µg, vitamina C 0mg, vitamina B12 0µg, vitamina A 0µg RAE, folato 1,00µg, vitamina K 2,20µg, beta-carotene 0µg.
+- **Analogia**: `food_zenzero_raw` (già eseguita, stessa specie/radice, qui sottaceto invece che cruda).
+- **Categoria dieta**: `plant_non_fruit` (verdura/radice, nessuna ambiguità).
+- **Attributi**: `baseline-cooking-state=pickled`, `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Zingiberaceae`.
+
+```
+npm run add-food -- --fdc-id=169765 --food-id=food_zenzero_sottaceto_dolcificante_artificiale \
+  --name-it="Zenzero (radice), sottaceto, in scatola, con dolcificante artificiale" \
+  --matrix-id=zenzero_sottaceto --matrix-description-it="Zenzero, sottaceto" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_zenzero_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Zingiberaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169765 --food-id=food_zenzero_sottaceto_dolcificante_artificiale \
+  --name-it="Zenzero (radice), sottaceto, in scatola, con dolcificante artificiale" \
+  --matrix-id=zenzero_sottaceto --matrix-description-it="Zenzero, sottaceto" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_zenzero_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Zingiberaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Struzzo, oyster, cotto — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_struzzo_oyster_cotto` (nuovo, verificato zero occorrenze; distinto da `food_struzzo_oyster_raw` già pronto, valutato ⚠ al 182° lotto per mancanza di pagina dedicata, ora trovata fonte alternativa). FDC ID 172843 (SR Legacy, "Ostrich, oyster, cooked" — NDB ID 5652 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/1176-...`, **valori convertiti da porzione 85g**). **15/17 nutrienti** (mancano vitamina K e beta-carotene).
