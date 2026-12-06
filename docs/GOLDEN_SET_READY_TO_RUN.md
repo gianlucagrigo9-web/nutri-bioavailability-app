@@ -16,6 +16,31 @@
 
 ## Pronti
 
+### Pesche, disidratate (basso contenuto d'acqua), solforate, crude — preparato 2026-12-06 dal task (279° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pesche_disidratate_raw` (nuovo, verificato zero occorrenze; distinta sia da `food_pesche_secche_raw` — essiccazione "dried" vs "dehydrated low-moisture", NDB diverso, 9244 vs 9246 — sia da `food_pesche_disidratate_solforate_stufate` — stessa che cotta). FDC ID 169932 (SR Legacy, "Peaches, dehydrated (low-moisture), sulfured, uncooked" — NDB ID 9244 = ndb_number esatto del CSV, confermato su `recipal.com/ingredients/2411-...`, **valori dichiarati direttamente per 100g sul retro pagina per macro, micronutrienti convertiti da porzione 1 cup/116g**). **14/17 nutrienti** (mancano selenio, vitamina K, beta-carotene).
+- **Nutrienti** (per 100g): energia 325kcal, proteine 4,89g, grassi 1,03g, carboidrati 83,18g, fibra 12,1g, calcio 34,5mg, ferro 5,5mg, magnesio 56,0mg, zinco 0,8mg, rame 0,5mg, vitamina C 10,3mg, vitamina B12 0µg, vitamina A 69µg, folato 8,6µg.
+- **Analogia**: `food_pesche_secche_raw` (eseguita — attendere conferma dal lotto odierno se non ancora eseguita —, stesso frutto, stesso processo di conservazione per essiccazione solforata, stato crudo).
+- **Categoria dieta**: `plant_non_fruit` (frutta secca, non frutta fresca per la definizione restrittiva PRD §4.9).
+- **Attributi**: `carotenoid-matrix-state=raw_intact`, `botanical-family=Rosaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169932 --food-id=food_pesche_disidratate_raw \
+  --name-it="Pesche, disidratate (basso contenuto d'acqua), solforate, crude" \
+  --matrix-id=pesche_disidratate_crude --matrix-description-it="Pesche, disidratate, solforate" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pesche_secche_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169932 --food-id=food_pesche_disidratate_raw \
+  --name-it="Pesche, disidratate (basso contenuto d'acqua), solforate, crude" \
+  --matrix-id=pesche_disidratate_crude --matrix-description-it="Pesche, disidratate, solforate" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pesche_secche_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Manzo, chuck per stufato, magro e grasso, tutti i gradi, crudo — preparato 2026-12-06 dal task (278° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_chuck_stufato_magra_grassa_allgrades_raw` (nuovo, verificato zero occorrenze; taglio "chuck for stew" distinto dal "chuck eye" già pronto/eseguito nei lotti precedenti). FDC ID 171206 (SR Legacy, "Beef, chuck for stew, separable lean and fat, all grades, raw" — NDB ID 23093 = ndb_number esatto della riga USDA_CHECKLIST.csv, confermato su `recipal.com/ingredients/11494-...`, **valori convertiti da porzione 3oz/85g** per i micronutrienti, macro dichiarati direttamente per 100g). **16/17 nutrienti** (manca beta-carotene).
