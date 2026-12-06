@@ -16,6 +16,29 @@
 
 ## Pronti
 
+### Agnello (Nuova Zelanda), coscia (tunnel-boned, chump off, shank off), magra, cotta (slow roasted) — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_nz_coscia_tunnel_boned_magra_cotta` (nuovo, verificato zero occorrenze; distinto da `food_agnello_nz_coscia_tunnel_boned_magra_grassa_raw` — FDC 172642 citato come "Pronto" nel 280° lotto — che è magra+grassa e, per quanto etichettato "cruda" in quella voce, la riga USDA_CHECKLIST.csv classifica FDC 172642 come "cooked, slow roasted": **⚠ segnalazione per revisione umana, non corretta qui** — possibile scambio di FDC in quella voce precedente, da verificare prima di eseguirla; questa nuova voce usa un FDC diverso e non sovrappone comunque, essendo trim "lean only" non "lean and fat"). FDC ID 174447 (SR Legacy, "Lamb, New Zealand, imported, tunnel-boned leg, chump off, shank off, separable lean only, cooked, slow roasted" — getfoodfacts.com, FDC citato esplicitamente più volte, pagina con 98 nutrienti). **15/17 nutrienti** (mancano folato totale, vitamina K).
+- **Nutrienti** (per 100g): energia 159kcal, proteine 25,3g, grassi 6,44g, carboidrati 0g, fibra 0g, colesterolo 79,0mg, calcio 4,00mg, ferro 1,71mg, magnesio 26,0mg, fosforo 213mg, potassio 369mg, sodio 62,0mg, zinco 3,69mg, rame 0,15mg, selenio 4,60µg, vitamina A RAE 2,00µg, vitamina C 0mg, niacina 5,89mg, vitamina B12 1,58µg.
+- **Analogia**: `food_agnello_coscia_trotter_off_cotto` (eseguita, coscia di agnello cotta arrosto con trim/osso diverso, stesso tipo di taglio generale).
+- **Categoria dieta**: `meat_fish`.
+- **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=174447 --food-id=food_agnello_nz_coscia_tunnel_boned_magra_cotta \
+  --name-it="Agnello, Nuova Zelanda, coscia (tunnel-boned, chump off, shank off), magra, cotta (slow roasted)" \
+  --matrix-id=agnello_nz_coscia_tunnel_boned_magra_cotta --matrix-description-it="Agnello NZ, coscia tunnel-boned, magra, cotta" \
+  --is-heme-iron --baseline-cooking-state=roasted --analogy-food-id=food_agnello_coscia_trotter_off_cotto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174447 --food-id=food_agnello_nz_coscia_tunnel_boned_magra_cotta \
+  --name-it="Agnello, Nuova Zelanda, coscia (tunnel-boned, chump off, shank off), magra, cotta (slow roasted)" \
+  --matrix-id=agnello_nz_coscia_tunnel_boned_magra_cotta --matrix-description-it="Agnello NZ, coscia tunnel-boned, magra, cotta" \
+  --is-heme-iron --baseline-cooking-state=roasted --analogy-food-id=food_agnello_coscia_trotter_off_cotto \
+  --diet-category=meat_fish --apply
+```
+
 ### Agnello (USA, composito tagli al dettaglio, trim 1/4"), magro e grasso, cotto — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_agnello_composito_trim14_cotto` (nuovo, verificato zero occorrenze; distinto da `food_agnello_domestico_cotto` già eseguito, FDC 172546, che è lo stesso composito ma trim 1/8" — qui trim 1/4", più grasso residuo). FDC ID 172480 (SR Legacy, "Lamb, composite of trimmed retail cuts, separable lean and fat, trimmed to 1/4\" fat, choice, cooked" — tools.myfooddata.com/print/172480/100g, FDC in URL/fonte, valori diretti per 100g). **~15/17 nutrienti** (mancano folato totale, vitamina K).
