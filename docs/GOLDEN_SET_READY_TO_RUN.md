@@ -282,6 +282,7 @@ npm run add-food -- --fdc-id=171494 --food-id=food_tacchino_coscia_intera_con_pe
 - **food_id**: `food_fagioli_lima_immaturi_raw` (nuovo, verificato zero occorrenze; **attenzione**: distinto da `food_fagioli_lima_raw` già eseguito, FDC 174252, che sono semi MATURI secchi — nutrizionalmente diversi dai semi immaturi/freschi qui). FDC ID 168396 (SR Legacy — rawpawiq.com, FDC confermato esplicitamente). **14/17 nutrienti** (mancano colesterolo, vit.D, B12).
 - **Nutrienti** (100g): energia 113kcal, proteine 6,84g, grassi 0,86g (sat 0,20g), sodio 8mg, carboidrati 20,20g, fibra 4,90g, zuccheri 1,48g, vit.C 23,40mg, ferro 3,14mg, calcio 34mg, potassio 467mg, fosforo 136mg, zinco 0,78mg, magnesio 58mg, folato 34µg, vit.K 5,60µg.
 - **Analogia**: `food_fagioli_lima_raw` (stessa specie, varietà semi maturi/secchi anziché immaturi/freschi — analogia dichiarata solo per famiglia botanica e categoria dieta, non per i valori nutrizionali che restano quelli della fonte FDC specifica). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=raw`.
+- Nota: il pendant cotto (semi immaturi bolliti) è **già in coda dal 282° lotto** come `food_fagioli_lima_immaturi_bolliti` (FDC 169135, senza sale, 17/17, non ancora eseguito) — non riproposto qui. La variante CON sale dello stesso alimento (FDC 169316, trovata in questo turno, 14/17) resta quindi ⚠ variante di sale di quella voce, non una voce nuova: ⚠ FDC 169316 "Lima beans, immature seeds, cooked, boiled, drained, with salt" — variante di sale di `food_fagioli_lima_immaturi_bolliti` (FDC 169135, senza sale, già in coda).
 
 ```
 npm run add-food -- --fdc-id=168396 --food-id=food_fagioli_lima_immaturi_raw \
@@ -295,27 +296,6 @@ npm run add-food -- --fdc-id=168396 --food-id=food_fagioli_lima_immaturi_raw \
   --name-it="Fagioli di Lima, semi immaturi (freschi), crudi" \
   --matrix-id=fagioli_lima_immaturi_raw --matrix-description-it="Fagioli di Lima, semi immaturi, crudi" \
   --baseline-cooking-state=raw --analogy-food-id=food_fagioli_lima_raw \
-  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
-```
-
-### Fagioli di Lima, semi immaturi (freschi), bolliti e scolati, con sale — preparato 2026-12-10 dal task (283° lotto)
-
-- **food_id**: `food_fagioli_lima_immaturi_bolliti` (nuovo, verificato zero occorrenze; pendant cotto della voce precedente). FDC ID 169316 (SR Legacy — rawpawiq.com, FDC confermato esplicitamente). **14/17 nutrienti** (mancano colesterolo, vit.D, B12).
-- **Nutrienti** (100g): energia 123kcal, proteine 6,81g, grassi 0,32g (sat 0,07g), sodio 253mg, carboidrati 23,60g, fibra 5,30g, zuccheri 1,63g, vit.C 10,10mg, ferro 2,45mg, calcio 32mg, potassio 570mg, fosforo 130mg, zinco 0,79mg, magnesio 74mg, folato 26µg, vit.K 6,20µg.
-- **Analogia**: `food_fagioli_lima_bolliti` (già presente, semi maturi/secchi bolliti — analogia dichiarata solo per famiglia botanica e categoria dieta). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=boiled`.
-
-```
-npm run add-food -- --fdc-id=169316 --food-id=food_fagioli_lima_immaturi_bolliti \
-  --name-it="Fagioli di Lima, semi immaturi (freschi), bolliti e scolati, con sale" \
-  --matrix-id=fagioli_lima_immaturi_bolliti --matrix-description-it="Fagioli di Lima, semi immaturi, bolliti" \
-  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_bolliti \
-  --botanical-family=Fabaceae --diet-category=plant_non_fruit
-```
-```
-npm run add-food -- --fdc-id=169316 --food-id=food_fagioli_lima_immaturi_bolliti \
-  --name-it="Fagioli di Lima, semi immaturi (freschi), bolliti e scolati, con sale" \
-  --matrix-id=fagioli_lima_immaturi_bolliti --matrix-description-it="Fagioli di Lima, semi immaturi, bolliti" \
-  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_bolliti \
   --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
 ```
 
