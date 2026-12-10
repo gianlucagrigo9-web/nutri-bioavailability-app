@@ -16,6 +16,114 @@
 
 ## Pronti
 
+### Manzo, chuck, blade roast, magro, rifilato 0" grasso, tutte le qualità, cotto brasato — preparato 2026-12-11 dal task (284° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_blade_roast_cotto` (nuovo, verificato zero occorrenze; pendant cotto di `food_manzo_chuck_blade_roast_raw` sopra, stesso taglio "blade roast", qui cottura brasata lean-only). FDC ID 170215 (SR Legacy — getfoodfacts.com, FDC confermato esplicitamente nell'URL e nel testo). **20/20 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 253kcal, proteine 31,1g, grassi 13,3g (sat 5,16g), colesterolo 106mg, sodio 71mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,20µg, ferro 3,68mg, calcio 13mg, potassio 263mg, fosforo 235mg, zinco 10,3mg, magnesio 23mg, B12 2,47µg, folato 6,00µg, vit.K 1,70µg.
+- **Analogia**: `food_manzo_spalla_cotta` (eseguita, stessa regione anatomica chuck/spalla, già usata per l'analoga voce "chuck arm pot roast cotto"). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=170215 --food-id=food_manzo_chuck_blade_roast_cotto \
+  --name-it="Manzo, chuck, blade roast, magro, rifilato 0 pollici di grasso, tutte le qualità, cotto, brasato" \
+  --matrix-id=manzo_chuck_blade_roast_cotto --matrix-description-it="Manzo chuck blade roast, cotto brasato" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_spalla_cotta --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170215 --food-id=food_manzo_chuck_blade_roast_cotto \
+  --name-it="Manzo, chuck, blade roast, magro, rifilato 0 pollici di grasso, tutte le qualità, cotto, brasato" \
+  --matrix-id=manzo_chuck_blade_roast_cotto --matrix-description-it="Manzo chuck blade roast, cotto brasato" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_spalla_cotta --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Yogurt surgelato, gusti diversi dal cioccolato, magro — preparato 2026-12-11 dal task (284° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_yogurt_surgelato_magro` (nuovo, verificato zero occorrenze; primo yogurt SURGELATO in pipeline, distinto dagli yogurt refrigerati già eseguiti). FDC ID 170908 (SR Legacy — getfoodfacts.com, FDC confermato esplicitamente nell'URL e nel testo). **20/20 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 139kcal, proteine 8,00g, grassi 2,50g (sat 1,51g), colesterolo 45mg, sodio 45mg, carboidrati 21,0g, fibra 0g, zuccheri 21,0g, vit.C 0mg, vit.D 0µg, ferro 0mg, calcio 200mg, potassio 108mg, fosforo 62mg, zinco 0,19mg, magnesio 7mg, B12 0,050µg, folato 3,00µg, vit.K 0,20µg.
+- **Analogia**: `food_yogurt_greco_fragola_magro` (eseguita, stesso macro-tipo lattiero-caseario magro). **Categoria dieta**: `egg_dairy`. **Attributi**: `baseline-cooking-state=raw`.
+- Variante NON preparata in questo lotto: ⚠ FDC 173464 (nonfat, con dolcificante a basse calorie — variante di formulazione/dolcificante di questa voce).
+
+```
+npm run add-food -- --fdc-id=170908 --food-id=food_yogurt_surgelato_magro \
+  --name-it="Yogurt, surgelato, gusti diversi dal cioccolato, magro" \
+  --matrix-id=yogurt_surgelato_magro --matrix-description-it="Yogurt surgelato magro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_greco_fragola_magro \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170908 --food-id=food_yogurt_surgelato_magro \
+  --name-it="Yogurt, surgelato, gusti diversi dal cioccolato, magro" \
+  --matrix-id=yogurt_surgelato_magro --matrix-description-it="Yogurt surgelato magro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_greco_fragola_magro \
+  --diet-category=egg_dairy --apply
+```
+
+### Tacchino, coscia intera (fuso+sovracoscia), con pelle, cruda — preparato 2026-12-11 dal task (284° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_coscia_intera_pelle_cruda` (nuovo, verificato zero occorrenze; pendant crudo di `food_tacchino_coscia_intera_con_pelle_cotta` FDC171494, voce "Pronta" dal 283° lotto — categoria SR Legacy generica "leg" che combina fuso+sovracoscia, distinta dalle parti separate già eseguite `food_tacchino_fuso_raw`/`food_coscia_di_tacchino_raw`). FDC ID 171493 (SR Legacy — getfoodfacts.com, FDC confermato esplicitamente nell'URL e nell'intestazione della tabella). **17/20 nutrienti** (mancano zuccheri non dichiarati, vit.D non dichiarata, vit.K non presente nel record).
+- **Nutrienti** (100g): energia 144kcal, proteine 19,5g, grassi 6,72g (sat 2,06g), colesterolo 71mg, sodio 74mg, carboidrati 0g, fibra 0g, vit.C 0mg, ferro 1,72mg, calcio 17mg, potassio 273mg, fosforo 177mg, zinco 3,09mg, magnesio 21mg, B12 0,39µg, folato 10,00µg.
+- **Analogia**: `food_tacchino_fuso_raw` (eseguita, parte anatomica più vicina della stessa zampa, cruda). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171493 --food-id=food_tacchino_coscia_intera_pelle_cruda \
+  --name-it="Tacchino, coscia intera (fuso e sovracoscia), con pelle, cruda" \
+  --matrix-id=tacchino_coscia_intera_pelle_cruda --matrix-description-it="Tacchino, coscia intera con pelle, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_fuso_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171493 --food-id=food_tacchino_coscia_intera_pelle_cruda \
+  --name-it="Tacchino, coscia intera (fuso e sovracoscia), con pelle, cruda" \
+  --matrix-id=tacchino_coscia_intera_pelle_cruda --matrix-description-it="Tacchino, coscia intera con pelle, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_fuso_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Fagioli di Lima, semi immaturi, surgelati, varietà fordhook, cotti bolliti, senza sale — preparato 2026-12-11 dal task (284° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fagioli_lima_fordhook_surgelati_bolliti` (nuovo, verificato zero occorrenze; distinto da `food_fagioli_lima_baby_surgelati`/`food_fagioli_lima_baby_raw` già in pipeline (varietà "baby") e da `food_fagioli_lima_raw`/`food_fagioli_lima_bolliti` (semi maturi secchi) — qui varietà "fordhook" immatura surgelata). FDC ID 169954 (SR Legacy — getfoodfacts.com, FDC confermato esplicitamente nell'URL e nel testo). **20/20 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 103kcal, proteine 6,07g, grassi 0,34g (sat 0,077g), colesterolo 0mg, sodio 69mg, carboidrati 19,3g, fibra 5,30g, zuccheri 1,34g, vit.C 12,8mg, vit.D 0µg, ferro 1,82mg, calcio 30mg, potassio 304mg, fosforo 97mg, zinco 0,74mg, magnesio 42mg, B12 0µg, folato 21,0µg, vit.K 5,10µg.
+- **Analogia**: `food_fagioli_lima_baby_surgelati` (stesso processo surgelato/bollito, varietà diversa). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=boiled`.
+- Variante NON preparata in questo lotto: ⚠ FDC 168498 (stessa voce con sale aggiunto — variante di sale di questa voce senza sale).
+
+```
+npm run add-food -- --fdc-id=169954 --food-id=food_fagioli_lima_fordhook_surgelati_bolliti \
+  --name-it="Fagioli di Lima, semi immaturi, surgelati, varieta fordhook, cotti, bolliti, scolati, senza sale" \
+  --matrix-id=fagioli_lima_fordhook_surgelati_bolliti --matrix-description-it="Fagioli di Lima fordhook surgelati, bolliti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_baby_surgelati \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169954 --food-id=food_fagioli_lima_fordhook_surgelati_bolliti \
+  --name-it="Fagioli di Lima, semi immaturi, surgelati, varieta fordhook, cotti, bolliti, scolati, senza sale" \
+  --matrix-id=fagioli_lima_fordhook_surgelati_bolliti --matrix-description-it="Fagioli di Lima fordhook surgelati, bolliti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_baby_surgelati \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Maiale, lonza, costine stile country, magre, crude — preparato 2026-12-11 dal task (284° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_costine_country_magro_crudo` (nuovo, verificato zero occorrenze; pendant crudo di `food_maiale_costine_stile_country_cotta` FDC169199 (voce "Pronta" dal 283° lotto), distinto da `food_maiale_costine_cotte`/`food_maiale_costine_arrosto` già eseguiti che sono spareribs, taglio diverso). FDC ID 168305 (SR Legacy — getfoodfacts.com, FDC confermato esplicitamente come "FoodData Central 168305, SR Legacy" e nel link al record USDA). **20/20 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 140kcal, proteine 20,8g, grassi 5,64g (sat 2,01g), colesterolo 74mg, sodio 67mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,50µg, ferro 0,90mg, calcio 21mg, potassio 338mg, fosforo 204mg, zinco 3,00mg, magnesio 23mg, B12 1,01µg, folato 0µg, vit.K 0µg.
+- **Analogia**: `food_maiale_lonza_sirloin_raw` (eseguita, stessa macroarea lonza di maiale, crudo). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+- Varianti NON preparate in questo lotto (stesso taglio/cluster, metodi di cottura diversi, già rappresentato dal lean+fat cotto alla griglia FDC169199 sopra): ⚠ FDC 169197 (lean only, boneless, cotta alla griglia — variante di metodo cottura); ⚠ FDC 168379 (lean only, boneless, cotta arrosto — variante di metodo cottura); ⚠ FDC 168306 (lean only, cotta brasata — variante di metodo cottura).
+
+```
+npm run add-food -- --fdc-id=168305 --food-id=food_maiale_costine_country_magro_crudo \
+  --name-it="Maiale, fresco, lonza, costine stile country, magre, crude" \
+  --matrix-id=maiale_costine_country_magro_crudo --matrix-description-it="Maiale, costine stile country magre, crude" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_lonza_sirloin_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168305 --food-id=food_maiale_costine_country_magro_crudo \
+  --name-it="Maiale, fresco, lonza, costine stile country, magre, crude" \
+  --matrix-id=maiale_costine_country_magro_crudo --matrix-description-it="Maiale, costine stile country magre, crude" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_lonza_sirloin_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
 ### Manzo, chuck, blade roast, magro e grasso, rifilato 1/8" grasso, tutte le qualità, crudo — preparato 2026-12-10 dal task (283° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_chuck_blade_roast_raw` (nuovo, verificato zero occorrenze; distinto da `food_manzo_spalla_raw`/`food_manzo_chuck_arm_pot_roast_raw` già eseguiti, taglio diverso "blade roast"). FDC ID 169493 (SR Legacy — getfoodfacts.com, FDC confermato esplicitamente nell'URL e nel testo). **15/17 nutrienti** (mancano vit.D, vit.K).
