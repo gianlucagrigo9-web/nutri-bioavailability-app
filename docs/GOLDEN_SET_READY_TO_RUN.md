@@ -16,6 +16,364 @@
 
 ## Pronti
 
+### Manzo, chuck, arm pot roast, separabile magro, rifilato 1/8" grasso, tutte le qualità, cotto (brasato) — preparato 2026-12-10 dal task (282° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_arm_pot_roast_cotto` (nuovo, verificato zero occorrenze; distinto da `food_manzo_spalla_cotta` già eseguito (FDC 168667, taglio "spalla" generico), qui taglio specifico "chuck arm pot roast"). FDC ID 174050 (SR Legacy, "Beef, chuck, arm pot roast, separable lean only, trimmed to 1/8\" fat, all grades, cooked, braised" — foodstruct.com, FDC citato esplicitamente via link a fdc.nal.usda.gov/food-details/174050). **17/17 nutrienti** (lieve incongruenza interna pagina su proteine/vit.D label vs tabella, non bloccante, stesso tipo già accettato altrove).
+- **Nutrienti** (100g): energia 214kcal, proteine 35g, grassi 7,4g (sat 2,8g), colesterolo 104mg, sodio 56mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,1µg, ferro 2,9mg, calcio 16mg, potassio 277mg, fosforo 213mg, zinco 8,3mg, magnesio 23mg, B12 2,5µg, folato 12µg, vit.K 1,6µg.
+- **Analogia**: `food_manzo_spalla_cotta` (già eseguita, stessa regione anatomica chuck/spalla).
+- **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=174050 --food-id=food_manzo_chuck_arm_pot_roast_cotto \
+  --name-it="Manzo, chuck, arm pot roast, magro, rifilato 1/8 pollice di grasso, tutte le qualità, cotto (brasato)" \
+  --matrix-id=manzo_chuck_arm_pot_roast_cotto --matrix-description-it="Manzo chuck arm pot roast, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_spalla_cotta --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174050 --food-id=food_manzo_chuck_arm_pot_roast_cotto \
+  --name-it="Manzo, chuck, arm pot roast, magro, rifilato 1/8 pollice di grasso, tutte le qualità, cotto (brasato)" \
+  --matrix-id=manzo_chuck_arm_pot_roast_cotto --matrix-description-it="Manzo chuck arm pot roast, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_spalla_cotta --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Manzo, chuck, arm pot roast, separabile magro, rifilato 1/8" grasso, tutte le qualità, crudo — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_manzo_chuck_arm_pot_roast_raw` (nuovo, verificato zero occorrenze; pendant crudo della voce precedente). FDC ID 174051 (SR Legacy, stesso nome senza "cotto, brasato" — foodstruct.com, FDC citato esplicitamente via link a fdc.nal.usda.gov/food-details/174051). **17/17 nutrienti**.
+- **Nutrienti** (100g): energia 132kcal, proteine 22g, grassi 4,2g (sat 1,6g), colesterolo 65mg, sodio 74mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0µg, ferro 1,9mg, calcio 16mg, potassio 337mg, fosforo 203mg, zinco 5,6mg, magnesio 23mg, B12 1,9µg, folato 13µg, vit.K 1,1µg.
+- **Analogia**: `food_manzo_spalla_raw` (già eseguita). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174051 --food-id=food_manzo_chuck_arm_pot_roast_raw \
+  --name-it="Manzo, chuck, arm pot roast, magro, rifilato 1/8 pollice di grasso, tutte le qualità, crudo" \
+  --matrix-id=manzo_chuck_arm_pot_roast_raw --matrix-description-it="Manzo chuck arm pot roast, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_spalla_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174051 --food-id=food_manzo_chuck_arm_pot_roast_raw \
+  --name-it="Manzo, chuck, arm pot roast, magro, rifilato 1/8 pollice di grasso, tutte le qualità, crudo" \
+  --matrix-id=manzo_chuck_arm_pot_roast_raw --matrix-description-it="Manzo chuck arm pot roast, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_spalla_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Pera, cruda, Anjou verde — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_pera_anjou_verde_raw` (nuovo, verificato zero occorrenze; distinto da `food_pear_raw` già eseguito (FDC 169118, generico), qui cultivar specifica Anjou verde, stesso filone delle cultivar di mela/patata già tentate in lotti precedenti). FDC ID 167779 (SR Legacy, "Pears, raw, green anjou" — getfoodfacts.com, pagina dedicata, FDC e dataType citati esplicitamente). **13/17 nutrienti** (mancano grassi saturi, colesterolo, vit.D, B12 — non riportati, non assunti zero).
+- **Nutrienti** (100g): energia 66kcal, proteine 0,44g, grassi 0,10g, sodio 1mg, carboidrati 15,8g, fibra 3,10g, zuccheri 9,73g, vit.C 4,40mg, ferro 0,24mg, calcio 11mg, potassio 127mg, fosforo 13mg, zinco 0,10mg, magnesio 7mg, folato 9µg, vit.K 4,30µg.
+- **Analogia**: `food_pear_raw` (già eseguita). **Categoria dieta**: `fresh_fruit`. **Attributi**: `botanical-family=Rosaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167779 --food-id=food_pera_anjou_verde_raw \
+  --name-it="Pera, cruda, Anjou verde" \
+  --matrix-id=pera_anjou_verde --matrix-description-it="Pera Anjou verde, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pear_raw --botanical-family=Rosaceae \
+  --diet-category=fresh_fruit
+```
+```
+npm run add-food -- --fdc-id=167779 --food-id=food_pera_anjou_verde_raw \
+  --name-it="Pera, cruda, Anjou verde" \
+  --matrix-id=pera_anjou_verde --matrix-description-it="Pera Anjou verde, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pear_raw --botanical-family=Rosaceae \
+  --diet-category=fresh_fruit --apply
+```
+
+### Latte di soia, gusto originale e vaniglia, con calcio e vitamine A e D aggiunti — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_latte_di_soia_vaniglia_calcio_vitd` (nuovo, verificato zero occorrenze; distinto da `food_latte_di_soia_raw` e `food_latte_di_soia_zuccherato` già eseguiti — qui prodotto fortificato specifico). FDC ID 172456 (SR Legacy, "Soymilk, original and vanilla, with added calcium, vitamins A and D" — getfoodfacts.com, pagina dedicata, FDC citato esplicitamente). **17/17 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 43kcal, proteine 2,60g, grassi 1,47g (sat 0,20g), colesterolo 0mg, sodio 47mg, carboidrati 4,92g, fibra 0,20g, zuccheri 3,65g, vit.C 0mg, vit.D 1,10µg, ferro 0,42mg, calcio 123mg, potassio 122mg, fosforo 43mg, zinco 0,26mg, magnesio 15mg, B12 0,85µg, folato 9µg, vit.K 3,00µg.
+- **Analogia**: `food_latte_di_soia_raw` (già eseguito). **Categoria dieta**: `plant_non_fruit` (bevanda vegetale, per convenzione). **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172456 --food-id=food_latte_di_soia_vaniglia_calcio_vitd \
+  --name-it="Latte di soia, gusto originale e vaniglia, con calcio e vitamine A e D aggiunti" \
+  --matrix-id=latte_soia_vaniglia_calcio_vitd --matrix-description-it="Latte di soia vaniglia fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172456 --food-id=food_latte_di_soia_vaniglia_calcio_vitd \
+  --name-it="Latte di soia, gusto originale e vaniglia, con calcio e vitamine A e D aggiunti" \
+  --matrix-id=latte_soia_vaniglia_calcio_vitd --matrix-description-it="Latte di soia vaniglia fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Latte di soia, gusto originale e vaniglia, versione light, con calcio e vitamine A e D aggiunti — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_latte_di_soia_vaniglia_light_calcio_vitd` (nuovo, verificato zero occorrenze; versione "light" della voce precedente, completa la coppia regolare/light). FDC ID 173766 (SR Legacy, "Soymilk, original and vanilla, light, with added calcium, vitamins A and D" — getfoodfacts.com, pagina dedicata, FDC citato esplicitamente). **17/17 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 30kcal, proteine 2,38g, grassi 0,77g (sat 0,005g), colesterolo 0mg, sodio 48mg, carboidrati 3,51g, fibra 0,30g, zuccheri 2,61g, vit.C 0mg, vit.D 1,20µg, ferro 0,43mg, calcio 123mg, potassio 117mg, fosforo 87mg, zinco 0,23mg, magnesio 15mg, B12 1,00µg, folato 9µg, vit.K 1,60µg.
+- **Analogia**: `food_latte_di_soia_raw`. **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173766 --food-id=food_latte_di_soia_vaniglia_light_calcio_vitd \
+  --name-it="Latte di soia, gusto originale e vaniglia, light, con calcio e vitamine A e D aggiunti" \
+  --matrix-id=latte_soia_vaniglia_light_calcio_vitd --matrix-description-it="Latte di soia vaniglia light fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173766 --food-id=food_latte_di_soia_vaniglia_light_calcio_vitd \
+  --name-it="Latte di soia, gusto originale e vaniglia, light, con calcio e vitamine A e D aggiunti" \
+  --matrix-id=latte_soia_vaniglia_light_calcio_vitd --matrix-description-it="Latte di soia vaniglia light fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Cachi, nativi (americani), crudi — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_cachi_nativi_raw` (nuovo, verificato zero occorrenze; distinto da `food_cachi_raw` già eseguito (FDC 169941, "Persimmons, japanese, raw" — specie Diospyros kaki), qui specie americana nativa Diospyros virginiana). FDC ID 169943 (SR Legacy, "Persimmons, native, raw" — getfoodfacts.com, pagina dedicata, FDC citato esplicitamente). **~11/17 nutrienti** (mancano grassi saturi, fibra, zuccheri, vit.D, zinco, magnesio, folato, vit.K — non riportati).
+- **Nutrienti** (100g): energia 127kcal, proteine 0,80g, grassi 0,40g, sodio 1mg, carboidrati 33,5g, vit.C 66,0mg, ferro 2,50mg, calcio 27mg, potassio 310mg, fosforo 26mg, B12 0µg.
+- **Analogia**: `food_cachi_raw` (stesso genere Diospyros, specie diversa, già eseguita). **Categoria dieta**: `fresh_fruit`. **Attributi**: `botanical-family=Ebenaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169943 --food-id=food_cachi_nativi_raw \
+  --name-it="Cachi, nativi (americani), crudi" \
+  --matrix-id=cachi_nativi --matrix-description-it="Cachi nativi americani, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cachi_raw --botanical-family=Ebenaceae \
+  --diet-category=fresh_fruit
+```
+```
+npm run add-food -- --fdc-id=169943 --food-id=food_cachi_nativi_raw \
+  --name-it="Cachi, nativi (americani), crudi" \
+  --matrix-id=cachi_nativi --matrix-description-it="Cachi nativi americani, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cachi_raw --botanical-family=Ebenaceae \
+  --diet-category=fresh_fruit --apply
+```
+
+### Lenticchie germogliate, cotte, saltate in padella, con sale — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_lenticchie_germogliate_saltate` (nuovo, verificato zero occorrenze; distinto da `food_lentils_boiled`/`food_lentils_raw` già presenti (lenticchie intere, non germogliate)). FDC ID 168551 (SR Legacy, "Lentils, sprouted, cooked, stir-fried, with salt" — getfoodfacts.com, pagina dedicata, FDC citato esplicitamente; variante "senza sale" FDC 168428 non ha pagina con FDC verificabile in questo turno, scartata per parsimonia). **~14/17 nutrienti** (mancano fibra dichiarata in modo contraddittorio sulla pagina, zuccheri, vit.K).
+- **Nutrienti** (100g): energia 101kcal, proteine 8,80g, grassi 0,45g (sat 0,053g), colesterolo 0mg, sodio 246mg, carboidrati 21,3g, vit.C 12,6mg, vit.D 0µg, ferro 3,10mg, calcio 14mg, potassio 284mg, fosforo 153mg, zinco 1,60mg, magnesio 35mg, B12 0µg, folato 67µg.
+- **Analogia**: `food_lentils_boiled` (già presente nel Golden Set). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=stir_fried`.
+
+```
+npm run add-food -- --fdc-id=168551 --food-id=food_lenticchie_germogliate_saltate \
+  --name-it="Lenticchie germogliate, cotte, saltate in padella, con sale" \
+  --matrix-id=lenticchie_germogliate_saltate --matrix-description-it="Lenticchie germogliate saltate" \
+  --baseline-cooking-state=stir_fried --analogy-food-id=food_lentils_boiled --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168551 --food-id=food_lenticchie_germogliate_saltate \
+  --name-it="Lenticchie germogliate, cotte, saltate in padella, con sale" \
+  --matrix-id=lenticchie_germogliate_saltate --matrix-description-it="Lenticchie germogliate saltate" \
+  --baseline-cooking-state=stir_fried --analogy-food-id=food_lentils_boiled --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Tofu, extra compatto, preparato con nigari — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_tofu_extra_firm_nigari` (nuovo, verificato zero occorrenze; distinto da `food_tofu_raw` già eseguito, qui consistenza/coagulante specifici). FDC ID 174290 (SR Legacy, "Tofu, extra firm, prepared with nigari" — foodstruct.com, FDC citato esplicitamente via link a fdc.nal.usda.gov/food-details/174290). **17/17 nutrienti, record completo** (lieve incongruenza zuccheri label 0g vs tabella 0,71g, non bloccante).
+- **Nutrienti** (100g): energia 83kcal, proteine 10g, grassi 5,3g (sat 0,92g), colesterolo 0mg, sodio 4mg, carboidrati 1,2g, fibra 1g, zuccheri 0,71g, vit.C 0mg, vit.D 0µg, ferro 2mg, calcio 282mg, potassio 130mg, fosforo 111mg, zinco 1,1mg, magnesio 35mg, B12 0µg, folato 9µg, vit.K 2,8µg.
+- **Analogia**: `food_tofu_raw` (già eseguito). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174290 --food-id=food_tofu_extra_firm_nigari \
+  --name-it="Tofu, extra compatto, preparato con nigari" \
+  --matrix-id=tofu_extra_firm_nigari --matrix-description-it="Tofu extra compatto al nigari" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tofu_raw --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174290 --food-id=food_tofu_extra_firm_nigari \
+  --name-it="Tofu, extra compatto, preparato con nigari" \
+  --matrix-id=tofu_extra_firm_nigari --matrix-description-it="Tofu extra compatto al nigari" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tofu_raw --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Tofu, fritto — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_tofu_fritto` (nuovo, verificato zero occorrenze; distinto da `food_tofu_raw` e `food_tofu_extra_firm_nigari` di questo stesso lotto, qui prodotto fritto). FDC ID 172451 (SR Legacy, "Tofu, fried" — tools.myfooddata.com/print/172451/100g, FDC citato esplicitamente come "USDA Standard Release" con link a fdc.nal.usda.gov/food-details/172451). **17/17 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 270kcal, proteine 18,8g, grassi 20,2g (sat 2,9g), colesterolo 0mg, sodio 16mg, carboidrati 8,9g, fibra 3,9g, zuccheri 2,7g, vit.C 0mg, vit.D 0µg, ferro 4,9mg, calcio 372mg, potassio 146mg, fosforo 287mg, zinco 2mg, magnesio 60mg, B12 0µg, folato 27µg, vit.K 7,8µg.
+- **Analogia**: `food_tofu_raw`. **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=172451 --food-id=food_tofu_fritto \
+  --name-it="Tofu, fritto" \
+  --matrix-id=tofu_fritto --matrix-description-it="Tofu fritto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_tofu_raw --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172451 --food-id=food_tofu_fritto \
+  --name-it="Tofu, fritto" \
+  --matrix-id=tofu_fritto --matrix-description-it="Tofu fritto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_tofu_raw --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Succo di ananas, in scatola/bottiglia, non zuccherato, con acido ascorbico aggiunto — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_succo_di_ananas_con_acido_ascorbico` (nuovo, verificato zero occorrenze; distinto da `food_ananas_raw` già eseguito (FDC 169124, ananas fresco); variante "senza acido ascorbico aggiunto" FDC 169947 non ha pagina con FDC verificabile in questo turno — a differenza del succo di mela, qui solo la versione con vit.C aggiunta ha fonte pulita, deviazione dichiarata). FDC ID 168187 (SR Legacy, "Pineapple juice, canned or bottled, unsweetened, with added ascorbic acid" — getfoodfacts.com, pagina dedicata, FDC citato esplicitamente). **17/17 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 53kcal, proteine 0,36g, grassi 0,12g (sat 0,008g), colesterolo 0mg, sodio 2mg, carboidrati 12,9g, fibra 0,20g, zuccheri 9,98g, vit.C 43,8mg, vit.D 0µg, ferro 0,31mg, calcio 13mg, potassio 130mg, fosforo 8mg, zinco 0,11mg, magnesio 12mg, B12 0µg, folato 18µg, vit.K 0,30µg.
+- **Analogia**: `food_ananas_raw` (già eseguito, stesso frutto). **Categoria dieta**: `plant_non_fruit` (per convenzione succhi/conserve). **Attributi**: `botanical-family=Bromeliaceae`, `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=168187 --food-id=food_succo_di_ananas_con_acido_ascorbico \
+  --name-it="Succo di ananas, in scatola o in bottiglia, non zuccherato, con acido ascorbico aggiunto" \
+  --matrix-id=succo_ananas_acido_ascorbico --matrix-description-it="Succo di ananas non zuccherato" \
+  --baseline-cooking-state=canned --analogy-food-id=food_ananas_raw --botanical-family=Bromeliaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168187 --food-id=food_succo_di_ananas_con_acido_ascorbico \
+  --name-it="Succo di ananas, in scatola o in bottiglia, non zuccherato, con acido ascorbico aggiunto" \
+  --matrix-id=succo_ananas_acido_ascorbico --matrix-description-it="Succo di ananas non zuccherato" \
+  --baseline-cooking-state=canned --analogy-food-id=food_ananas_raw --botanical-family=Bromeliaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Yogurt greco, naturale, a basso contenuto di grassi (lowfat) — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_yogurt_greco_magro_lowfat` (nuovo, verificato zero occorrenze; distinto da `food_yogurt_greco_magro` già eseguito (FDC 170894, "nonfat") e da `food_yogurt_greco` (whole milk, FDC 171304) — completa la matrice dei tre livelli di grasso con il lowfat intermedio). FDC ID 170903 (SR Legacy, "Yogurt, Greek, plain, lowfat" — foodstruct.com, FDC citato esplicitamente via link a fdc.nal.usda.gov/food-details/170903). **17/17 nutrienti** (lieve incongruenza interna pagina su zuccheri/calcio/folato fra sezioni, non bloccante, stesso tipo già accettato altrove).
+- **Nutrienti** (100g): energia 73kcal, proteine 10g, grassi 1,9g (sat 1,2g), colesterolo 10mg, sodio 34mg, carboidrati 3,9g, fibra 0g, zuccheri 3,6g, vit.C 0,8mg, vit.D 0µg, ferro 0,04mg, calcio 115mg, potassio 141mg, fosforo 137mg, zinco 0,6mg, magnesio 11mg, B12 0,52µg, folato 12µg, vit.K 0,2µg.
+- **Analogia**: `food_yogurt_greco_magro` (già eseguito). **Categoria dieta**: `egg_dairy`. **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170903 --food-id=food_yogurt_greco_magro_lowfat \
+  --name-it="Yogurt greco, naturale, a basso contenuto di grassi (lowfat)" \
+  --matrix-id=yogurt_greco_lowfat --matrix-description-it="Yogurt greco lowfat naturale" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_greco_magro \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170903 --food-id=food_yogurt_greco_magro_lowfat \
+  --name-it="Yogurt greco, naturale, a basso contenuto di grassi (lowfat)" \
+  --matrix-id=yogurt_greco_lowfat --matrix-description-it="Yogurt greco lowfat naturale" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_greco_magro \
+  --diet-category=egg_dairy --apply
+```
+
+### Fagioli di Lima, semi immaturi, in scatola, confezione normale (con sale) — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_fagioli_lima_immaturi_in_scatola` (nuovo, verificato zero occorrenze; distinto da `food_fagioli_lima_in_scatola` già eseguito (FDC 174254, semi maturi "large"), qui semi immaturi — prodotto diverso, come fagiolo verde fresco inscatolato vs secco; variante "no salt added" FDC 169317 non ha pagina con FDC verificabile in questo turno). FDC ID 169136 (SR Legacy, "Lima beans, immature seeds, canned, regular pack, solids and liquids" — getfoodfacts.com, pagina dedicata, FDC citato esplicitamente). **15/17 nutrienti** (mancano zuccheri, vit.K).
+- **Nutrienti** (100g): energia 71kcal, proteine 4,07g, grassi 0,29g (sat 0,066g), colesterolo 0mg, sodio 252mg, carboidrati 13,3g, fibra 3,60g, vit.C 7,30mg, vit.D 0µg, ferro 1,61mg, calcio 28mg, potassio 285mg, fosforo 71mg, zinco 0,64mg, magnesio 34mg, B12 0µg, folato 16µg.
+- **Analogia**: `food_fagioli_lima_raw` (già eseguito). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=169136 --food-id=food_fagioli_lima_immaturi_in_scatola \
+  --name-it="Fagioli di Lima, semi immaturi, in scatola, confezione normale (con sale)" \
+  --matrix-id=fagioli_lima_immaturi_scatola --matrix-description-it="Fagioli di Lima immaturi in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_fagioli_lima_raw --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169136 --food-id=food_fagioli_lima_immaturi_in_scatola \
+  --name-it="Fagioli di Lima, semi immaturi, in scatola, confezione normale (con sale)" \
+  --matrix-id=fagioli_lima_immaturi_scatola --matrix-description-it="Fagioli di Lima immaturi in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_fagioli_lima_raw --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli di Lima, semi immaturi, cotti, bolliti, sgocciolati, senza sale — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_fagioli_lima_immaturi_bolliti` (nuovo, verificato zero occorrenze; distinto da `food_fagioli_lima_bolliti` già eseguito (FDC 173802, semi maturi), qui semi immaturi freschi, non in scatola — completa il trittico fresco-bollito/in-scatola/crudo per i semi immaturi). FDC ID 169135 (SR Legacy, "Lima beans, immature seeds, cooked, boiled, drained, without salt" — getfoodfacts.com, pagina dedicata, FDC citato esplicitamente). **17/17 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 123kcal, proteine 6,81g, grassi 0,32g (sat 0,073g), colesterolo 0mg, sodio 17mg, carboidrati 23,6g, fibra 5,40g, zuccheri 1,63g, vit.C 10,1mg, vit.D 0µg, ferro 2,45mg, calcio 32mg, potassio 570mg, fosforo 130mg, zinco 0,79mg, magnesio 74mg, B12 0µg, folato 26µg, vit.K 6,20µg.
+- **Analogia**: `food_fagioli_lima_raw` (già eseguito, stesso alimento stato diverso). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=169135 --food-id=food_fagioli_lima_immaturi_bolliti \
+  --name-it="Fagioli di Lima, semi immaturi, cotti, bolliti, sgocciolati, senza sale" \
+  --matrix-id=fagioli_lima_immaturi_bolliti --matrix-description-it="Fagioli di Lima immaturi bolliti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_raw --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169135 --food-id=food_fagioli_lima_immaturi_bolliti \
+  --name-it="Fagioli di Lima, semi immaturi, cotti, bolliti, sgocciolati, senza sale" \
+  --matrix-id=fagioli_lima_immaturi_bolliti --matrix-description-it="Fagioli di Lima immaturi bolliti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_raw --botanical-family=Fabaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Agnello, composizione di tagli al dettaglio rifilati, separabile magro, rifilato 1/4" grasso, qualità choice, crudo — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_agnello_composito_tagli_al_dettaglio_magro` (nuovo, verificato zero occorrenze; distinto dai numerosi tagli specifici di agnello già eseguiti (coscia, spalla, lombo, ecc.), qui composizione media rappresentativa di più tagli al dettaglio). FDC ID 174307 (SR Legacy, "Lamb, composite of trimmed retail cuts, separable lean only, trimmed to 1/4\" fat, choice, raw" — foodstruct.com, FDC citato esplicitamente via link a fdc.nal.usda.gov/food-details/174307; **nota**: cercato originariamente FDC 172479, per cui questa pagina è risultata essere invece il match corretto per 174307 — nessun comando preparato per 172479 in questo turno). **17/17 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 134kcal, proteine 20g, grassi 5,3g (sat 1,9g), colesterolo 65mg, sodio 66mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0µg, ferro 1,8mg, calcio 10mg, potassio 280mg, fosforo 189mg, zinco 4,1mg, magnesio 26mg, B12 2,6µg, folato 23µg, vit.K 0µg.
+- **Analogia**: `food_agnello_raw` (agnello generico crudo, già eseguito). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174307 --food-id=food_agnello_composito_tagli_al_dettaglio_magro \
+  --name-it="Agnello, composizione di tagli al dettaglio rifilati, magro, rifilato 1/4 pollice di grasso, qualità choice, crudo" \
+  --matrix-id=agnello_composito_tagli_dettaglio --matrix-description-it="Agnello, composizione tagli al dettaglio, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174307 --food-id=food_agnello_composito_tagli_al_dettaglio_magro \
+  --name-it="Agnello, composizione di tagli al dettaglio rifilati, magro, rifilato 1/4 pollice di grasso, qualità choice, crudo" \
+  --matrix-id=agnello_composito_tagli_dettaglio --matrix-description-it="Agnello, composizione tagli al dettaglio, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Maiale, fresco, lombo, costine centro-lombo (country-style ribs), separabile magro e grasso, con osso, cotte arrosto — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_maiale_costine_lombo_oss_cotte_arrosto` (nuovo, verificato zero occorrenze; distinto dai tagli di lonza/sirloin già eseguiti, qui costine "country-style" con osso). FDC ID 167897 (SR Legacy, "Pork, fresh, loin, country-style ribs, separable lean and fat, bone-in, cooked, roasted" — getfoodfacts.com, pagina dedicata, FDC citato esplicitamente). **17/17 nutrienti, record completo**.
+- **Nutrienti** (100g): energia 359kcal, proteine 21,8g, grassi 29,5g (sat 10,7g), colesterolo 91mg, sodio 52mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0,30mg, vit.D 1,80µg, ferro 1mg, calcio 25mg, potassio 322mg, fosforo 214mg, zinco 2,2mg, magnesio 22mg, B12 0,76µg, folato 4µg, vit.K 0µg.
+- **Analogia**: `food_maiale_lonza_blade_cotta` (taglio di lonza di maiale cotto, già eseguito). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=167897 --food-id=food_maiale_costine_lombo_oss_cotte_arrosto \
+  --name-it="Maiale, fresco, lombo, costine centro-lombo (country-style ribs), magro e grasso, con osso, cotte arrosto" \
+  --matrix-id=maiale_costine_lombo_oss_arrosto --matrix-description-it="Maiale costine lombo con osso, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_maiale_lonza_blade_cotta --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167897 --food-id=food_maiale_costine_lombo_oss_cotte_arrosto \
+  --name-it="Maiale, fresco, lombo, costine centro-lombo (country-style ribs), magro e grasso, con osso, cotte arrosto" \
+  --matrix-id=maiale_costine_lombo_oss_arrosto --matrix-description-it="Maiale costine lombo con osso, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_maiale_lonza_blade_cotta --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Tacchino, coscia, pre-condita (pre-basted), carne e pelle, cotta arrosto — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_tacchino_coscia_prebasted_pelle_cotta` (nuovo, verificato zero occorrenze; distinto da `food_coscia_di_tacchino_con_pelle_cotta` già eseguito, qui prodotto "pre-basted" — iniettato/condito commerciale, distinto per sodio nettamente più alto). FDC ID 171502 (SR Legacy, "Turkey thigh, pre-basted, meat and skin, cooked, roasted" — getfoodfacts.com, pagina dedicata, FDC citato esplicitamente). **14/17 nutrienti** (mancano zuccheri, vit.D, vit.K — non riportati).
+- **Nutrienti** (100g): energia 157kcal, proteine 18,8g, grassi 8,54g (sat 2,65g), colesterolo 62mg, sodio 437mg, carboidrati 0g, fibra 0g, vit.C 0mg, ferro 1,51mg, calcio 8mg, potassio 241mg, fosforo 171mg, zinco 4,12mg, magnesio 17mg, B12 0,24µg, folato 6µg.
+- **Analogia**: `food_coscia_di_tacchino_con_pelle_cotta` (già eseguita, stesso taglio, versione non trattata). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=171502 --food-id=food_tacchino_coscia_prebasted_pelle_cotta \
+  --name-it="Tacchino, coscia, pre-condita (pre-basted), carne e pelle, cotta arrosto" \
+  --matrix-id=tacchino_coscia_prebasted_cotta --matrix-description-it="Tacchino coscia pre-condita, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_tacchino_con_pelle_cotta --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171502 --food-id=food_tacchino_coscia_prebasted_pelle_cotta \
+  --name-it="Tacchino, coscia, pre-condita (pre-basted), carne e pelle, cotta arrosto" \
+  --matrix-id=tacchino_coscia_prebasted_cotta --matrix-description-it="Tacchino coscia pre-condita, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_coscia_di_tacchino_con_pelle_cotta --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Tacchino, tutte le classi, petto, carne e pelle, cotto arrosto — preparato 2026-12-10 dal task (282° lotto)
+
+- **food_id**: `food_tacchino_petto_tuttelerclassi_pelle_cotto` (nuovo, verificato zero occorrenze; distinto da `food_tacchino_petto_con_pelle_cotto` già eseguito (FDC 171529, classe specifica), qui record "all classes" generico — FDC diverso, non duplicato). FDC ID 171492 (SR Legacy, "Turkey, all classes, breast, meat and skin, cooked, roasted" — getfoodfacts.com, pagina dedicata, FDC citato esplicitamente). **14/17 nutrienti** (mancano zuccheri, vit.D, vit.K — non riportati).
+- **Nutrienti** (100g): energia 189kcal, proteine 28,7g, grassi 7,41g (sat 2,10g), colesterolo 74mg, sodio 63mg, carboidrati 0g, fibra 0g, vit.C 0mg, ferro 1,40mg, calcio 21mg, potassio 288mg, fosforo 210mg, zinco 2,03mg, magnesio 27mg, B12 0,36µg, folato 6µg.
+- **Analogia**: `food_tacchino_petto_con_pelle_cotto` (già eseguito, stesso taglio classe diversa). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=171492 --food-id=food_tacchino_petto_tuttelerclassi_pelle_cotto \
+  --name-it="Tacchino, tutte le classi, petto, carne e pelle, cotto arrosto" \
+  --matrix-id=tacchino_petto_tuttelerclassi_cotto --matrix-description-it="Tacchino petto tutte le classi, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_tacchino_petto_con_pelle_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171492 --food-id=food_tacchino_petto_tuttelerclassi_pelle_cotto \
+  --name-it="Tacchino, tutte le classi, petto, carne e pelle, cotto arrosto" \
+  --matrix-id=tacchino_petto_tuttelerclassi_cotto --matrix-description-it="Tacchino petto tutte le classi, arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_tacchino_petto_con_pelle_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
 ### Pere, secche, solforate, stufate, senza zucchero aggiunto — preparato 2026-12-06 dal task (281° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_pere_secche_stufate_senza_zucchero` (nuovo, verificato zero occorrenze; distinto da `food_pere_in_scatola_succo` già eseguito (FDC 169936, inscatolate), prodotto diverso — pere secche, non in scatola — prima volta in pipeline). FDC ID 169122 (SR Legacy, "Pears, dried, sulfured, stewed, without added sugar" — tools.myfooddata.com/print/169122/100g, FDC in URL/fonte, valori diretti per 100g). **~12/17 nutrienti** (mancano zinco, magnesio, vitamina B12, folato totale, vitamina K).
