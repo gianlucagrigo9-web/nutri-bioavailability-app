@@ -16,6 +16,92 @@
 
 ## Pronti
 
+### Yogurt, gusto frutta, magro, con dolcificante ipocalorico — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_yogurt_frutta_lowfat_dolcif` (nuovo, verificato zero occorrenze; distinto da `food_yogurt_frutta_magro` FDC 169898 già pronto — qui versione con dolcificante ipocalorico invece di zucchero, e da `food_yogurt_frutta_nonfat_vitd` FDC 173458 già pronto — qui magro/lowfat non nonfat). FDC ID 173451 (SR Legacy — getfoodfacts.com/food/yogurt-fruit-lowfat-with-low-calorie-sweetener-173451, pagina dedicata con FDC esplicito). **20/20 nutrienti** (tutti dichiarati, inclusi gli zero).
+- **Nutrienti** (100g): energia 105kcal, proteine 4,86g, grassi 1,41g (sat 0,91g), colesterolo 6mg, sodio 58mg, carboidrati 18,6g, fibra 0g, zuccheri 2,90g, vit.C 0,70mg, vit.D 0µg, ferro 0,070mg, calcio 152mg, potassio 194mg, fosforo 133mg, zinco 0,82mg, magnesio 16,0mg, B12 0,52µg, folato 10,0µg, vit.K 1,20µg.
+- **Analogia**: `food_yogurt_bianco_magro_raw` (eseguito, stessa categoria yogurt magro). **Categoria dieta**: `egg_dairy`. **Attributi**: `baseline-cooking-state=raw`.
+- Variante NON preparata (stessa voce, fortificata vitamina D): ⚠ FDC 172218 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=173451 --food-id=food_yogurt_frutta_lowfat_dolcif \
+  --name-it="Yogurt, gusto frutta, magro, con dolcificante ipocalorico" \
+  --matrix-id=yogurt_frutta_lowfat_dolcif --matrix-description-it="Yogurt alla frutta magro, dolcificante ipocalorico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173451 --food-id=food_yogurt_frutta_lowfat_dolcif \
+  --name-it="Yogurt, gusto frutta, magro, con dolcificante ipocalorico" \
+  --matrix-id=yogurt_frutta_lowfat_dolcif --matrix-description-it="Yogurt alla frutta magro, dolcificante ipocalorico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Yogurt, bianco, magro, naturale (SR Legacy) — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_yogurt_naturale_lowfat_sr` (nuovo, verificato zero occorrenze; distinto da `food_yogurt_bianco_magro_raw` FDC 2647437 Foundation già eseguito — record SR Legacy diverso, stesso concetto ma fonte/FDC differenti, non un doppione). FDC ID 170886 (SR Legacy — getfoodfacts.com/food/yogurt-plain-low-fat-170886, pagina dedicata con FDC esplicito). **20/20 nutrienti** (tutti dichiarati, inclusi gli zero).
+- **Nutrienti** (100g): energia 63,0kcal, proteine 5,25g, grassi 1,55g (sat 1,00g), colesterolo 6mg, sodio 70mg, carboidrati 7,04g, fibra 0g, zuccheri 7,04g, vit.C 0,80mg, vit.D 0µg, ferro 0,080mg, calcio 183mg, potassio 234mg, fosforo 144mg, zinco 0,89mg, magnesio 17,0mg, B12 0,56µg, folato 11,0µg, vit.K 0,20µg.
+- **Analogia**: `food_yogurt_bianco_magro_raw` (eseguito, stesso alimento concettuale, fonte FDC diversa). **Categoria dieta**: `egg_dairy`. **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170886 --food-id=food_yogurt_naturale_lowfat_sr \
+  --name-it="Yogurt, bianco, magro, naturale" \
+  --matrix-id=yogurt_naturale_lowfat_sr --matrix-description-it="Yogurt bianco magro naturale, fonte SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170886 --food-id=food_yogurt_naturale_lowfat_sr \
+  --name-it="Yogurt, bianco, magro, naturale" \
+  --matrix-id=yogurt_naturale_lowfat_sr --matrix-description-it="Yogurt bianco magro naturale, fonte SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Yogurt, gusto vaniglia, magro, con dolcificante ipocalorico — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_yogurt_vaniglia_lowfat_dolcif` (nuovo, verificato zero occorrenze). FDC ID 173463 (SR Legacy — getfoodfacts.com/food/yogurt-vanilla-flavor-lowfat-milk-sweetened-with-low-calorie-sweetener-173463, pagina dedicata con FDC esplicito). **20/20 nutrienti** (tutti dichiarati, inclusi gli zero; nota: il pannello etichetta arrotondato mostra 90kcal/1,5g grassi contro 86,0kcal/1,25g della tabella per-100g, usata quest'ultima come più precisa).
+- **Nutrienti** (100g): energia 86,0kcal, proteine 4,93g, grassi 1,25g (sat 0,75g), colesterolo 5mg, sodio 66mg, carboidrati 13,8g, fibra 0g, zuccheri 5,43g, vit.C 0,80mg, vit.D 0µg, ferro 0,070mg, calcio 171mg, potassio 219mg, fosforo 135mg, zinco 0,83mg, magnesio 16,0mg, B12 0,53µg, folato 11,0µg, vit.K 0,10µg.
+- **Analogia**: `food_yogurt_bianco_magro_raw` (eseguito, stessa categoria yogurt magro). **Categoria dieta**: `egg_dairy`. **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173463 --food-id=food_yogurt_vaniglia_lowfat_dolcif \
+  --name-it="Yogurt, gusto vaniglia, magro, con dolcificante ipocalorico" \
+  --matrix-id=yogurt_vaniglia_lowfat_dolcif --matrix-description-it="Yogurt vaniglia magro, dolcificante ipocalorico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173463 --food-id=food_yogurt_vaniglia_lowfat_dolcif \
+  --name-it="Yogurt, gusto vaniglia, magro, con dolcificante ipocalorico" \
+  --matrix-id=yogurt_vaniglia_lowfat_dolcif --matrix-description-it="Yogurt vaniglia magro, dolcificante ipocalorico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Yogurt, gusto vaniglia o limone, senza grassi, con dolcificante ipocalorico — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_yogurt_vaniglia_limone_nonfat_dolcif` (nuovo, verificato zero occorrenze; distinto dalla voce lowfat sopra per contenuto di grassi). FDC ID 173445 (SR Legacy — getfoodfacts.com/food/yogurt-vanilla-or-lemon-flavor-nonfat-milk-sweetened-with-low-calorie-sweetener-173445, pagina dedicata con FDC esplicito). **20/20 nutrienti** (tutti dichiarati, inclusi gli zero; nota: pannello etichetta arrotondato mostra 45kcal contro 43,0kcal della tabella per-100g, usata quest'ultima).
+- **Nutrienti** (100g): energia 43,0kcal, proteine 3,86g, grassi 0,18g (sat 0,12g), colesterolo 2mg, sodio 59mg, carboidrati 7,50g, fibra 0g, zuccheri 7,50g, vit.C 1,10mg, vit.D 0µg, ferro 0,12mg, calcio 143mg, potassio 177mg, fosforo 109mg, zinco 0,67mg, magnesio 13,0mg, B12 0,43µg, folato 8,00µg, vit.K 0µg.
+- **Analogia**: `food_yogurt_bianco_magro_raw` (eseguito, stessa categoria yogurt magro/nonfat). **Categoria dieta**: `egg_dairy`. **Attributi**: `baseline-cooking-state=raw`.
+- Variante NON preparata (stessa voce, fortificata vitamina D): ⚠ FDC 172220 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=173445 --food-id=food_yogurt_vaniglia_limone_nonfat_dolcif \
+  --name-it="Yogurt, gusto vaniglia o limone, senza grassi, con dolcificante ipocalorico" \
+  --matrix-id=yogurt_vaniglia_limone_nonfat_dolcif --matrix-description-it="Yogurt vaniglia/limone nonfat, dolcificante ipocalorico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173445 --food-id=food_yogurt_vaniglia_limone_nonfat_dolcif \
+  --name-it="Yogurt, gusto vaniglia o limone, senza grassi, con dolcificante ipocalorico" \
+  --matrix-id=yogurt_vaniglia_limone_nonfat_dolcif --matrix-description-it="Yogurt vaniglia/limone nonfat, dolcificante ipocalorico" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Manzo, chuck, clod steak, magro, rifilato 1/4" grasso, tutte le qualità, cotto brasato — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_chuck_clod_steak_cotto` (nuovo, verificato zero occorrenze; taglio clod steak non ancora coperto, distinto da clod roast/blade roast/arm pot roast già fatti). FDC ID 171782 (SR Legacy — myfooddata.com/print/171782, descrizione testuale identica alla voce USDA checklist; l'ID FDC non compare esplicitamente nel testo visibile della pagina, solo nell'URL). **14/20 nutrienti**.
