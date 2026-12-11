@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Prezzemolo, liofilizzato — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_prezzemolo_liofilizzato_raw` (nuovo, verificato zero occorrenze). FDC ID 170486 (SR Legacy — link esplicito a food-details/170486/nutrients confermato da foodstruct.com). **20/20 nutrienti** (diversi a zero: grassi saturi, colesterolo, vit.D, zuccheri, B12, vit.K — plausibile per un'erba disidratata, non un'assunzione nostra).
+- **Analogia**: `food_prezzemolo_secco_raw` (eseguita, FDC 170930 — stessa pianta essiccata, stesso genere di prodotto). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Apiaceae`, `carotenoid-matrix-state=raw_intact`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170486 --food-id=food_prezzemolo_liofilizzato_raw \
+  --name-it="Prezzemolo, liofilizzato" \
+  --matrix-id=prezzemolo_liofilizzato --matrix-description-it="Prezzemolo, liofilizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_prezzemolo_secco_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Apiaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170486 --food-id=food_prezzemolo_liofilizzato_raw \
+  --name-it="Prezzemolo, liofilizzato" \
+  --matrix-id=prezzemolo_liofilizzato --matrix-description-it="Prezzemolo, liofilizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_prezzemolo_secco_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Apiaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Cipolle, surgelate, tritate, cotte (bollite, sgocciolate), senza sale — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_cipolle_surgelate_cotte` (nuovo, verificato zero occorrenze). FDC ID 170411 (SR Legacy — link esplicito a food-details/170411/nutrients confermato da foodstruct.com). **20/20 nutrienti**.
