@@ -16,6 +16,46 @@
 
 ## Pronti
 
+### Patate, fritte tipo "steak fries", surgelate, salate in lavorazione, come acquistate (non cotte) — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_fritta_steak_fries_surgelata` (nuovo, zero occorrenze; distinto da `food_patatine_fritte_fast_food` eseguito — qui prodotto surgelato pre-fritto non ancora cotto in casa). FDC ID 168444 (SR Legacy, "Potatoes, french fried, steak fries, salt added in processing, frozen, as purchased" — pagina `getfoodfacts.com/food/potatoes-french-fried-steak-fries-salt-added-in-processing-frozen-as-purchased-168444` dedicata, FDC esplicito). **16/16 nutrienti, record completo** (vit. K 1,80µg fillochinone, folato 38µg, vit. C 18,4mg, beta-carotene 2µg).
+- **Analogia**: `food_patatine_fritte_fast_food` (eseguito, stesso prodotto patata fritta, stato di cottura/preparazione diverso). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Solanaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (prodotto già tagliato/pre-fritto).
+
+```
+npm run add-food -- --fdc-id=168444 --food-id=food_patata_fritta_steak_fries_surgelata \
+  --name-it="Patate, fritte tipo steak fries, surgelate, salate in lavorazione, come acquistate" \
+  --matrix-id=patata_fritta_steak_fries_surgelata --matrix-description-it="Patate fritte steak fries, surgelate" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_patatine_fritte_fast_food \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168444 --food-id=food_patata_fritta_steak_fries_surgelata \
+  --name-it="Patate, fritte tipo steak fries, surgelate, salate in lavorazione, come acquistate" \
+  --matrix-id=patata_fritta_steak_fries_surgelata --matrix-description-it="Patate fritte steak fries, surgelate" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_patatine_fritte_fast_food \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Patate, fritte tipo "steak fries", surgelate, salate in lavorazione, cotte in forno — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_fritta_steak_fries_cotta_forno` (nuovo; completa la coppia col surgelato-non-cotto sopra, FDC168444). FDC ID 168445 (SR Legacy, "Potatoes, french fried, steak fries, salt added in processing, frozen, oven-heated" — pagina `getfoodfacts.com/food/potatoes-french-fried-steak-fries-salt-added-in-processing-frozen-oven-heated-168445` dedicata, FDC esplicito). **15/16 nutrienti** (mancano vit. A/carotenoidi espliciti; vit. K 2,30µg, folato 31µg, vit. C 14,0mg presenti).
+- **Analogia**: `food_patata_fritta_steak_fries_surgelata` (pronto sopra, stesso prodotto, stato di cottura diverso). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Solanaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=168445 --food-id=food_patata_fritta_steak_fries_cotta_forno \
+  --name-it="Patate, fritte tipo steak fries, surgelate, salate in lavorazione, cotte in forno" \
+  --matrix-id=patata_fritta_steak_fries_cotta_forno --matrix-description-it="Patate fritte steak fries, cotte in forno" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_fritta_steak_fries_surgelata \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168445 --food-id=food_patata_fritta_steak_fries_cotta_forno \
+  --name-it="Patate, fritte tipo steak fries, surgelate, salate in lavorazione, cotte in forno" \
+  --matrix-id=patata_fritta_steak_fries_cotta_forno --matrix-description-it="Patate fritte steak fries, cotte in forno" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_fritta_steak_fries_surgelata \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Vitello, spalla (arm), separabile magra, cotta brasata — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
 
 - **food_id**: `food_vitello_spalla_cotta_brasata` (nuovo, zero occorrenze; distinto da `food_vitello_spalla_cotta` pronto/eseguito — quello è FDC175284 stesso trim ma metodo roasted, questo è FDC175283 metodo braised). FDC ID 175283 (SR Legacy, "Veal, shoulder, arm, separable lean only, cooked, braised" — pagina `getfoodfacts.com/food/veal-shoulder-arm-separable-lean-only-cooked-braised-175283` dedicata, FDC esplicito). **14/16 nutrienti** (mancano vitamina K e vitamina D; colesterolo 155mg, B12 1,82µg, folato 19µg presenti).
