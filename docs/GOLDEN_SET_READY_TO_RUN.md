@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Succotash (mais e fagioli lima), in scatola, con mais in crema — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_succotash_in_scatola_crema_mais` (nuovo, zero occorrenze; piatto composito mais+fagioli lima, distinto dalla versione a chicco intero sotto). FDC ID 168478 (SR Legacy, "Succotash, (corn and limas), canned, with cream style corn" — getfoodfacts.com conferma esplicitamente l'FDC ID). **12/17 nutrienti** (energia 77kcal/100g, proteine 2,64g, grassi 0,54g, carb 17,6g, B12 0µg esplicito, vit.D 0µg esplicito, folato 44,0µg, ferro 0,55mg, zinco 0,43mg, calcio 11,0mg, vit.A RAE 7,00µg, selenio 0,60µg, vit.C 6,40mg; vit.K e carotenoidi non riportati dalla pagina).
+- **Analogia**: `food_mais_dolce_in_scatola` (eseguito; componente dominante del piatto, stesso stato in scatola). **Categoria dieta**: `plant_non_fruit` (mais+legumi).
+
+```
+npm run add-food -- --fdc-id=168478 --food-id=food_succotash_in_scatola_crema_mais \
+  --name-it="Succotash (mais e fagioli lima), in scatola, con mais in crema" \
+  --matrix-id=succotash_in_scatola_crema_mais --matrix-description-it="Succotash, in scatola, con mais in crema" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168478 --food-id=food_succotash_in_scatola_crema_mais \
+  --name-it="Succotash (mais e fagioli lima), in scatola, con mais in crema" \
+  --matrix-id=succotash_in_scatola_crema_mais --matrix-description-it="Succotash, in scatola, con mais in crema" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Zucca butternut, surgelata, cotta (bollita), senza sale — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_zucca_butternut_surgelata_cotta_bollita` (nuovo; distinto da `food_zucca_butternut_cotta` eseguito, che è fresca cotta al forno, e da `food_zucca_butternut_surgelata` eseguito, che è surgelata cruda). FDC ID 168474 (SR Legacy, "Squash, winter, butternut, frozen, cooked, boiled, without salt" — pagina myfooddata.com con riferimento FDC esplicito nella URL e nel link alla fonte USDA). **12/17 nutrienti** (energia 94kcal/240g, proteine 3g, grassi 0,17g, carb 24,1g, B12 0µg esplicito, vit.D 0µg esplicito, folato 38,4µg, ferro 1,4mg, zinco 0,29mg, calcio 45,6mg, vit.A RAE 400,8µg, selenio 1,2µg, vit.C 8,4mg; mancano vit.K e il dettaglio dei singoli carotenoidi su questa pagina).
