@@ -16,6 +16,286 @@
 
 ## Pronti
 
+### Piselli, edible-podded (taccole/snow pea), surgelati, cotti (bolliti, sgocciolati), con sale — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_piselli_edibili_surgelati_cotti` (nuovo, verificato zero occorrenze; prima voce di taccole/piselli edible-podded nel DB, distinta dai piselli comuni già presenti). FDC ID 170510 (SR Legacy — pagina rawpawiq.com, titolo "USDA Nutrient Data (FDC 170510)", FDC esplicito). **~16/17 nutrienti** (manca solo vit.B12, assente nei vegetali; carotenoidi e vit.K presenti).
+- **Analogia**: `food_piselli_bolliti` (eseguita — stesso genere Pisum, stato cotto). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Fabaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=170510 --food-id=food_piselli_edibili_surgelati_cotti \
+  --name-it="Piselli, edible-podded (taccole), surgelati, cotti (bolliti, sgocciolati), con sale" \
+  --matrix-id=piselli_edibili_surgelati_cotti --matrix-description-it="Piselli edible-podded, surgelati, cotti, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_piselli_bolliti \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170510 --food-id=food_piselli_edibili_surgelati_cotti \
+  --name-it="Piselli, edible-podded (taccole), surgelati, cotti (bolliti, sgocciolati), con sale" \
+  --matrix-id=piselli_edibili_surgelati_cotti --matrix-description-it="Piselli edible-podded, surgelati, cotti, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_piselli_bolliti \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Piselli e cipolle, surgelati, crudi (non preparati) — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_piselli_e_cipolle_surgelati_raw` (nuovo, verificato zero occorrenze; pendant crudo/non-cotto di `food_piselli_e_cipolle_surgelati_cotti` già nel DB dal 290° lotto, FDC 170021). FDC ID 170020 (SR Legacy, "Peas and onions, frozen, unprepared" — pagina triagemethod.com, descrizione e dataType concordanti). **🟡 Nota**: FDC non citato testualmente sulla pagina raggiunta, solo nello slug URL. **14/17 nutrienti** (manca beta-carotene/altri carotenoidi provitamina-A, vit.K).
+- **Analogia**: `food_piselli_surgelati` (eseguita — componente prevalente, stesso stato surgelato non cotto). **Categoria dieta**: `plant_non_fruit` (miscela vegetale, non ambigua). **Attributi**: `baseline-cooking-state=frozen` (nessun `botanical-family` — composito Fabaceae+Amaryllidaceae, stessa convenzione di `food_piselli_e_carote_surgelati_cotti`).
+
+```
+npm run add-food -- --fdc-id=170020 --food-id=food_piselli_e_cipolle_surgelati_raw \
+  --name-it="Piselli e cipolle, surgelati, crudi (non preparati)" \
+  --matrix-id=piselli_e_cipolle_surgelati_raw --matrix-description-it="Piselli e cipolle, surgelati, non cotti" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_piselli_surgelati \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170020 --food-id=food_piselli_e_cipolle_surgelati_raw \
+  --name-it="Piselli e cipolle, surgelati, crudi (non preparati)" \
+  --matrix-id=piselli_e_cipolle_surgelati_raw --matrix-description-it="Piselli e cipolle, surgelati, non cotti" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_piselli_surgelati \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Piselli e cipolle, in scatola — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_piselli_e_cipolle_in_scatola` (nuovo, verificato zero occorrenze). FDC ID 170019 (SR Legacy — pagina getfoodfacts.com/food/peas-and-onions-canned-solids-and-liquids-170019 dedicata e pulita, FDC esplicito). **14/17 nutrienti** (mancano beta-carotene/altri carotenoidi provitamina-A, vit.K).
+- **Analogia**: `food_piselli_in_scatola` (eseguita — componente prevalente, stesso stato in scatola). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=canned`, `carotenoid-matrix-state=cooked_or_disrupted` (nessun `botanical-family` — composito).
+
+```
+npm run add-food -- --fdc-id=170019 --food-id=food_piselli_e_cipolle_in_scatola \
+  --name-it="Piselli e cipolle, in scatola, scolati" \
+  --matrix-id=piselli_e_cipolle_in_scatola --matrix-description-it="Piselli e cipolle, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_piselli_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170019 --food-id=food_piselli_e_cipolle_in_scatola \
+  --name-it="Piselli e cipolle, in scatola, scolati" \
+  --matrix-id=piselli_e_cipolle_in_scatola --matrix-description-it="Piselli e cipolle, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_piselli_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Piselli e carote, surgelati, crudi (non preparati) — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_piselli_e_carote_surgelati_raw` (nuovo, verificato zero occorrenze; pendant crudo di `food_piselli_e_carote_surgelati_cotti` già nel DB dal 290° lotto, FDC 170018). FDC ID 170425 (SR Legacy, "Peas and carrots, frozen, unprepared" — pagina rawpawiq.com con FDC esplicito). **13/17 nutrienti** (mancano beta-carotene/altri carotenoidi, vit.B12, vit.K).
+- **Analogia**: `food_piselli_surgelati` (eseguita). **Categoria dieta**: `plant_non_fruit` (miscela vegetale, non ambigua). **Attributi**: `baseline-cooking-state=frozen` (nessun `botanical-family` — composito).
+
+```
+npm run add-food -- --fdc-id=170425 --food-id=food_piselli_e_carote_surgelati_raw \
+  --name-it="Piselli e carote, surgelati, crudi (non preparati)" \
+  --matrix-id=piselli_e_carote_surgelati_raw --matrix-description-it="Piselli e carote, surgelati, non cotti" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_piselli_surgelati \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170425 --food-id=food_piselli_e_carote_surgelati_raw \
+  --name-it="Piselli e carote, surgelati, crudi (non preparati)" \
+  --matrix-id=piselli_e_carote_surgelati_raw --matrix-description-it="Piselli e carote, surgelati, non cotti" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_piselli_surgelati \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Piselli e carote, in scatola, senza sale aggiunto — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_piselli_e_carote_in_scatola_senza_sale` (nuovo, verificato zero occorrenze). FDC ID 170512 (SR Legacy — pagina rawpawiq.com, titolo "USDA Nutrient Data (FDC 170512)", FDC esplicito). **16/17 nutrienti** (manca solo vit.B12, assente nei vegetali).
+- **Analogia**: `food_piselli_in_scatola` (eseguita). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=canned`, `carotenoid-matrix-state=cooked_or_disrupted` (nessun `botanical-family` — composito).
+
+```
+npm run add-food -- --fdc-id=170512 --food-id=food_piselli_e_carote_in_scatola_senza_sale \
+  --name-it="Piselli e carote, in scatola, senza sale aggiunto, scolati" \
+  --matrix-id=piselli_e_carote_in_scatola_senza_sale --matrix-description-it="Piselli e carote, in scatola, senza sale" \
+  --baseline-cooking-state=canned --analogy-food-id=food_piselli_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170512 --food-id=food_piselli_e_carote_in_scatola_senza_sale \
+  --name-it="Piselli e carote, in scatola, senza sale aggiunto, scolati" \
+  --matrix-id=piselli_e_carote_in_scatola_senza_sale --matrix-description-it="Piselli e carote, in scatola, senza sale" \
+  --baseline-cooking-state=canned --analogy-food-id=food_piselli_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Maiale, lonza (top loin, arrosto), disossata, con grasso, cotta (arrosto) — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_top_loin_roast_con_grasso_cotta` (nuovo, verificato zero occorrenze; taglio "roast" distinto dal taglio "chops" già in coda dal 290° lotto). FDC ID 167842 (SR Legacy — pagina getfoodfacts.com/food/pork-fresh-loin-top-loin-roasts-boneless-separable-lean-and-fat-cooked-roasted-167842, FDC esplicito). **17/17 nutrienti completo** (zeri espliciti per carotenoidi/vit.C/vit.K/folato, non assenze mancanti).
+- **Analogia**: `food_lonza_di_maiale_cotta` (eseguita — stesso taglio lonza, stato cotto). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=167842 --food-id=food_maiale_lonza_top_loin_roast_con_grasso_cotta \
+  --name-it="Maiale, lonza (top loin, arrosto), disossata, con grasso, cotta (arrosto)" \
+  --matrix-id=maiale_lonza_top_loin_roast_con_grasso_cotta --matrix-description-it="Maiale, lonza (top loin roast), con grasso, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167842 --food-id=food_maiale_lonza_top_loin_roast_con_grasso_cotta \
+  --name-it="Maiale, lonza (top loin, arrosto), disossata, con grasso, cotta (arrosto)" \
+  --matrix-id=maiale_lonza_top_loin_roast_con_grasso_cotta --matrix-description-it="Maiale, lonza (top loin roast), con grasso, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Agnello, spalla (arm), con grasso, trim 1/8poll, cruda — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_spalla_arm_18_con_grasso_raw` (nuovo, verificato zero occorrenze; trim 1/8" distinto dal trim 1/4" già rappresentato da `food_agnello_spalla_raw`). FDC ID 174380 (SR Legacy — pagina rawpawiq.com, titolo "USDA Nutrient Data (FDC 174380)", FDC esplicito). **11/17 nutrienti** (mancano carboidrati, fibre, beta-carotene, vit.C, vit.K, altri carotenoidi).
+- **Analogia**: `food_agnello_spalla_raw` (eseguita — stesso taglio spalla/arm, trim diverso). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174380 --food-id=food_agnello_spalla_arm_18_con_grasso_raw \
+  --name-it="Agnello, spalla (arm), con grasso, trim 1/8 pollici, cruda" \
+  --matrix-id=agnello_spalla_arm_18_con_grasso_raw --matrix-description-it="Agnello, spalla (arm), con grasso, trim 1/8 pollici, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_spalla_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174380 --food-id=food_agnello_spalla_arm_18_con_grasso_raw \
+  --name-it="Agnello, spalla (arm), con grasso, trim 1/8 pollici, cruda" \
+  --matrix-id=agnello_spalla_arm_18_con_grasso_raw --matrix-description-it="Agnello, spalla (arm), con grasso, trim 1/8 pollici, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_spalla_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Agnello, spalla (arm), solo magro, trim 1/4poll, cotta (brasata) — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_spalla_arm_14_magra_cotta` (nuovo, verificato zero occorrenze; separable lean ONLY, distinto dalle voci lean+fat della stessa zona). FDC ID 174331 (SR Legacy — pagina rawpawiq.com, titolo "USDA Nutrient Data (FDC 174331)", FDC esplicito). **11/17 nutrienti**.
+- **Analogia**: `food_agnello_spalla_magra_cotta` (eseguita — stesso taglio, già "solo magro" cotto). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=174331 --food-id=food_agnello_spalla_arm_14_magra_cotta \
+  --name-it="Agnello, spalla (arm), solo magro, trim 1/4 pollici, cotta (brasata)" \
+  --matrix-id=agnello_spalla_arm_14_magra_cotta --matrix-description-it="Agnello, spalla (arm), solo magro, cotta (brasata)" \
+  --baseline-cooking-state=braised --analogy-food-id=food_agnello_spalla_magra_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174331 --food-id=food_agnello_spalla_arm_14_magra_cotta \
+  --name-it="Agnello, spalla (arm), solo magro, trim 1/4 pollici, cotta (brasata)" \
+  --matrix-id=agnello_spalla_arm_14_magra_cotta --matrix-description-it="Agnello, spalla (arm), solo magro, cotta (brasata)" \
+  --baseline-cooking-state=braised --analogy-food-id=food_agnello_spalla_magra_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Agnello, spalla (arm), con grasso, trim 1/4poll, cotta (brasata) — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_spalla_arm_14_con_grasso_cotta` (nuovo, verificato zero occorrenze; pendant cotto-braised di `food_agnello_spalla_raw` esistente, stesso trim 1/4"). FDC ID 172501 (SR Legacy — pagina rawpawiq.com, titolo "USDA Nutrient Data (FDC 172501)", FDC esplicito). **11/17 nutrienti**.
+- **Analogia**: `food_agnello_spalla_cotta` (eseguita — stesso taglio, lean+fat, cotto). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=172501 --food-id=food_agnello_spalla_arm_14_con_grasso_cotta \
+  --name-it="Agnello, spalla (arm), con grasso, trim 1/4 pollici, cotta (brasata)" \
+  --matrix-id=agnello_spalla_arm_14_con_grasso_cotta --matrix-description-it="Agnello, spalla (arm), con grasso, cotta (brasata)" \
+  --baseline-cooking-state=braised --analogy-food-id=food_agnello_spalla_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172501 --food-id=food_agnello_spalla_arm_14_con_grasso_cotta \
+  --name-it="Agnello, spalla (arm), con grasso, trim 1/4 pollici, cotta (brasata)" \
+  --matrix-id=agnello_spalla_arm_14_con_grasso_cotta --matrix-description-it="Agnello, spalla (arm), con grasso, cotta (brasata)" \
+  --baseline-cooking-state=braised --analogy-food-id=food_agnello_spalla_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, chuck, shoulder clod, top blade steak, con grasso, tutte le qualità, crudo — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_spalla_clod_top_blade_raw` (nuovo, verificato zero occorrenze; taglio specifico "top blade/flat iron" distinto dal generico `food_manzo_spalla_raw`). FDC ID 172134 (SR Legacy — pagina rawpawiq.com, titolo "USDA Nutrient Data (FDC 172134)", FDC esplicito). **12/17 nutrienti**.
+- **Analogia**: `food_manzo_spalla_raw` (eseguita — stessa regione anatomica, chuck/spalla). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172134 --food-id=food_manzo_spalla_clod_top_blade_raw \
+  --name-it="Manzo, chuck, shoulder clod, top blade steak, con grasso, tutte le qualità, crudo" \
+  --matrix-id=manzo_spalla_clod_top_blade_raw --matrix-description-it="Manzo, shoulder clod, top blade steak, con grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_spalla_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172134 --food-id=food_manzo_spalla_clod_top_blade_raw \
+  --name-it="Manzo, chuck, shoulder clod, top blade steak, con grasso, tutte le qualità, crudo" \
+  --matrix-id=manzo_spalla_clod_top_blade_raw --matrix-description-it="Manzo, shoulder clod, top blade steak, con grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_spalla_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino, petto, solo carne (senza pelle), cotto (arrosto) — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_petto_senza_pelle_cotto` (nuovo, verificato zero occorrenze; distinto da `food_tacchino_petto_con_pelle_cotto` già nel DB). FDC ID 171496 (SR Legacy — pagina rawpawiq.com, titolo "USDA Nutrient Data (FDC 171496)", FDC esplicito). **11/17 nutrienti**.
+- **Analogia**: `food_tacchino_petto_con_pelle_cotto` (eseguita — stesso petto di tacchino, già cotto, differisce solo per la pelle). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=171496 --food-id=food_tacchino_petto_senza_pelle_cotto \
+  --name-it="Tacchino, petto, solo carne (senza pelle), cotto (arrosto)" \
+  --matrix-id=tacchino_petto_senza_pelle_cotto --matrix-description-it="Tacchino, petto, solo carne, cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_tacchino_petto_con_pelle_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171496 --food-id=food_tacchino_petto_senza_pelle_cotto \
+  --name-it="Tacchino, petto, solo carne (senza pelle), cotto (arrosto)" \
+  --matrix-id=tacchino_petto_senza_pelle_cotto --matrix-description-it="Tacchino, petto, solo carne, cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_tacchino_petto_con_pelle_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino, petto, solo carne (senza pelle), crudo — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_petto_senza_pelle_raw` (nuovo, verificato zero occorrenze; pendant crudo della voce cotta sopra; distinto da `food_tacchino_petto_pelle_crudo` già nel DB). FDC ID 171098 (SR Legacy, "Turkey, whole, breast, meat only, raw"). **🟡 Nota**: FDC non citato testualmente sulla pagina raggiunta (tools.myfooddata.com/nutrition-facts/171098), solo nell'URL/titolo; descrizione concordante. **17/17 nutrienti completo** (zeri espliciti per carotenoidi/vit.C/vit.K, coerenti con carne).
+- **Analogia**: `food_tacchino_petto_pelle_crudo` (eseguita — stesso petto, differisce solo per la pelle). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171098 --food-id=food_tacchino_petto_senza_pelle_raw \
+  --name-it="Tacchino, petto, solo carne (senza pelle), crudo" \
+  --matrix-id=tacchino_petto_senza_pelle_raw --matrix-description-it="Tacchino, petto, solo carne, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_petto_pelle_crudo \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171098 --food-id=food_tacchino_petto_senza_pelle_raw \
+  --name-it="Tacchino, petto, solo carne (senza pelle), crudo" \
+  --matrix-id=tacchino_petto_senza_pelle_raw --matrix-description-it="Tacchino, petto, solo carne, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_petto_pelle_crudo \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino, frattaglie (giblets), cotte (bollite) — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_frattaglie_cotte` (nuovo, verificato zero occorrenze; prima voce di frattaglie di tacchino nel DB — cuore+fegato+ventriglio misti). FDC ID 171084 (SR Legacy — pagina rawpawiq.com, titolo "USDA Nutrient Data (FDC 171084)", FDC esplicito). **11/17 nutrienti**.
+- **Analogia**: `food_tacchino_carne_scura_cotta` (eseguita — nessuna frattaglia già nel DB per questa specie; carne scura è l'analogia più vicina per contenuto di ferro eme). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=171084 --food-id=food_tacchino_frattaglie_cotte \
+  --name-it="Tacchino, frattaglie (giblets), cotte (bollite)" \
+  --matrix-id=tacchino_frattaglie_cotte --matrix-description-it="Tacchino, frattaglie, cotte" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_tacchino_carne_scura_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171084 --food-id=food_tacchino_frattaglie_cotte \
+  --name-it="Tacchino, frattaglie (giblets), cotte (bollite)" \
+  --matrix-id=tacchino_frattaglie_cotte --matrix-description-it="Tacchino, frattaglie, cotte" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_tacchino_carne_scura_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino, frattaglie (giblets), crude — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_frattaglie_crude` (nuovo, verificato zero occorrenze; pendant crudo della voce cotta sopra). FDC ID 171083 (SR Legacy — pagina rawpawiq.com, titolo "USDA Nutrient Data (FDC 171083)", FDC esplicito). **12/17 nutrienti**.
+- **Analogia**: `food_tacchino_carne_scura_raw` (eseguita). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171083 --food-id=food_tacchino_frattaglie_crude \
+  --name-it="Tacchino, frattaglie (giblets), crude" \
+  --matrix-id=tacchino_frattaglie_crude --matrix-description-it="Tacchino, frattaglie, crude" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_carne_scura_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171083 --food-id=food_tacchino_frattaglie_crude \
+  --name-it="Tacchino, frattaglie (giblets), crude" \
+  --matrix-id=tacchino_frattaglie_crude --matrix-description-it="Tacchino, frattaglie, crude" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_carne_scura_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Tacchino, dorso (back), solo carne (senza pelle), crudo — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_tacchino_dorso_senza_pelle_raw` (nuovo, verificato zero occorrenze; distinto da `food_tacchino_dorso_con_pelle_cotto` già nel DB, che è con pelle). FDC ID 171096 (SR Legacy, "Turkey, whole, back, meat only, raw" — pagina microgramapp.com con FDC esplicito in URL e link diretto a fdc.nal.usda.gov/food-details/171096/nutrients). **15/17 nutrienti** (mancano beta-carotene e altri carotenoidi provitamina-A, assenti nelle carni).
