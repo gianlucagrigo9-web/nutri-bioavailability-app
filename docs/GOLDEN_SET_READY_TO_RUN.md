@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Manzo, taglio plate (inside skirt), disossato, magro e grasso, tutte le qualità, cotto alla griglia — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_plate_inside_skirt_magro_grasso_cotto_griglia` (nuovo, zero occorrenze). FDC ID 173395 (SR Legacy, "Beef, plate steak, boneless, inside skirt, separable lean and fat, trimmed to 0" fat, all grades, cooked, grilled" — getfoodfacts.com conferma esplicitamente l'FDC ID). **16/17 nutrienti** (energia 208kcal/85g, proteine 25,0g, grassi 12,1g, colesterolo 78,2mg, B12 2,47µg, vit.K 1,36µg, vit.D 0,085µg, folato 5,95µg, ferro 2,07mg, zinco 6,85mg, calcio 5,95mg, vit.A RAE 5,95µg, carotenoidi tutti 0µg espliciti, selenio 28,3µg, vit.C 0mg).
+- **Analogia**: `food_manzo_punta_di_petto_piatta_cotta` (eseguito; stesso primale plate/brisket, magro e grasso, cotto). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=173395 --food-id=food_manzo_plate_inside_skirt_magro_grasso_cotto_griglia \
+  --name-it="Manzo, taglio plate (inside skirt), disossato, magro e grasso, tutte le qualità, cotto alla griglia" \
+  --matrix-id=manzo_plate_inside_skirt_magro_grasso_allgrades_cotto_griglia --matrix-description-it="Manzo, plate inside skirt, magro e grasso, cotto alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_punta_di_petto_piatta_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173395 --food-id=food_manzo_plate_inside_skirt_magro_grasso_cotto_griglia \
+  --name-it="Manzo, taglio plate (inside skirt), disossato, magro e grasso, tutte le qualità, cotto alla griglia" \
+  --matrix-id=manzo_plate_inside_skirt_magro_grasso_allgrades_cotto_griglia --matrix-description-it="Manzo, plate inside skirt, magro e grasso, cotto alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_punta_di_petto_piatta_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, top sirloin cap steak, disossato, magro, tutte le qualità, crudo — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_top_sirloin_cap_magro_crudo` (nuovo; completa la coppia crudo/cotto con FDC172170 sopra). FDC ID 172173 (SR Legacy, "Beef, loin, top sirloin cap steak, boneless, separable lean only, trimmed to 1/8" fat, all grades, raw" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **16/17 nutrienti** (energia 134kcal/100g, proteine 21,4g, grassi 5,36g, colesterolo 67,0mg, B12 2,69µg, vit.K 1,50µg, vit.D 0,10µg, folato 3,00µg, ferro 2,00mg, zinco 5,30mg, calcio 5,00mg, vit.A RAE 2,00µg, carotenoidi tutti 0µg espliciti, selenio 27,9µg, vit.C 0mg).
