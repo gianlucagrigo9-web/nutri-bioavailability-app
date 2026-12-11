@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Piselli e cipolle, surgelati, cotti (bolliti, sgocciolati), senza sale — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_piselli_e_cipolle_surgelati_cotti` (nuovo, verificato zero occorrenze). FDC ID 170021 (SR Legacy, "Peas and onions, frozen, cooked, boiled, drained, without salt"). **🟡 Nota**: FDC non citato testualmente sulla pagina raggiunta (tools.myfooddata.com/print/170021), solo nell'URL; descrizione testuale identica, **15/20 nutrienti** mostrati su quella pagina (zinco, magnesio, B12, folato, vit.K non mostrati nel layout stampato, non necessariamente assenti nel record FDC completo).
+- **Analogia**: `food_piselli_surgelati` (eseguita — componente prevalente). **Categoria dieta**: `plant_non_fruit` (miscela vegetale). **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=boiled` (nessun `botanical-family`, alimento composito).
+
+```
+npm run add-food -- --fdc-id=170021 --food-id=food_piselli_e_cipolle_surgelati_cotti \
+  --name-it="Piselli e cipolle, surgelati, cotti (bolliti, sgocciolati), senza sale" \
+  --matrix-id=piselli_e_cipolle_surgelati_cotti --matrix-description-it="Piselli e cipolle, surgelati, cotti, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_piselli_surgelati \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170021 --food-id=food_piselli_e_cipolle_surgelati_cotti \
+  --name-it="Piselli e cipolle, surgelati, cotti (bolliti, sgocciolati), senza sale" \
+  --matrix-id=piselli_e_cipolle_surgelati_cotti --matrix-description-it="Piselli e cipolle, surgelati, cotti, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_piselli_surgelati \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Piselli e carote, surgelati, cotti (bolliti, sgocciolati), senza sale — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_piselli_e_carote_surgelati_cotti` (nuovo, verificato zero occorrenze; prima voce composita piselli+carote nel DB). FDC ID 170018 (SR Legacy — pagina getfoodfacts.com/food/peas-and-carrots-frozen-cooked-boiled-drained-without-salt-170018 dedicata e pulita, FDC e dataType espliciti). **20/20 nutrienti**.
