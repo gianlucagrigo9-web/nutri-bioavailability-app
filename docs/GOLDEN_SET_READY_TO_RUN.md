@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Manzo, skirt esterna, cotta alla griglia (all grades) — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_skirt_esterno_cotto` (nuovo, zero occorrenze; distinto da `food_manzo_skirt_esterno_raw`, che è crudo e boneless select). FDC ID 171788 (SR Legacy, "Beef, plate, outside skirt steak, separable lean and fat, trimmed to 0\" fat, all grades, cooked, broiled" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **17 nutrienti su 19 valutati** (energia 255kcal/100g, proteine 23,5g, grassi 17,1g, carb 0g, B12 4,17µg, folato 7,00µg, ferro 2,58mg, zinco 5,51mg, calcio 11,0mg, vit.A RAE/beta-carotene/alfa-carotene/beta-criptoxantina/licopene/luteina+zeaxantina tutti 0µg espliciti, selenio 18,6µg, vit.C 0mg; mancano vit.K e vit.D non dichiarata sul record).
+- **Analogia**: `food_beef_ground_cooked` (eseguito; stesso animale, cotto). **Categoria dieta**: `meat_fish`. **is-heme-iron**. **baseline-cooking-state**=`broiled`.
+- **Nota**: distinta dalla variante "lean only" (FDC 168745, stesso taglio senza il grasso visibile) — resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=171788 --food-id=food_manzo_skirt_esterno_cotto \
+  --name-it="Manzo, skirt esterna, cotta alla griglia" \
+  --matrix-id=manzo_skirt_esterno_cotto --matrix-description-it="Manzo, skirt esterna, cotta" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171788 --food-id=food_manzo_skirt_esterno_cotto \
+  --name-it="Manzo, skirt esterna, cotta alla griglia" \
+  --matrix-id=manzo_skirt_esterno_cotto --matrix-description-it="Manzo, skirt esterna, cotta" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, skirt interna, cotta alla griglia (all grades) — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_skirt_interno_cotto` (nuovo, zero occorrenze). FDC ID 171787 (SR Legacy, "Beef, plate, inside skirt steak, separable lean and fat, trimmed to 0\" fat, all grades, cooked, broiled" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **17 nutrienti su 19 valutati** (energia 220kcal/100g, proteine 26,1g, grassi 12,1g, carb 0g, B12 3,72µg, folato 7,00µg, ferro 2,77mg, zinco 7,23mg, calcio 11,0mg, vit.A RAE/beta-carotene/alfa-carotene/beta-criptoxantina/licopene/luteina+zeaxantina tutti 0µg espliciti, selenio 19,8µg, vit.C 0mg; mancano vit.K e vit.D — "non dichiarata" sul record).
