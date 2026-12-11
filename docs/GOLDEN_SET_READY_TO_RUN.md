@@ -16,6 +16,86 @@
 
 ## Pronti
 
+### Tacchino, fuso (drumstick), con pelle, crudo — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_fuso_con_pelle_raw` (nuovo, verificato zero occorrenze; colma una lacuna reale — nel DB esiste già il pendant cotto `food_tacchino_fuso_con_pelle_cotto` FDC 171135, ma non la versione cruda). FDC ID 171134 (SR Legacy, "Turkey, retail parts, drumstick, meat and skin, raw"). **🟡 Nota di trasparenza**: nessuna pagina con FDC citato esplicitamente nel testo trovata in questo giro — match basato su descrizione testuale identica e dataType SR Legacy confermati da due fonti indipendenti (tools.myfooddata.com e triagemethod.com, URL con 171134), **20/20 nutrienti** concordanti fra le due.
+- **Analogia**: `food_coscia_di_tacchino_con_pelle_raw` (eseguita — stessa specie, stesso tipo di tessuto carne+pelle crudo). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171134 --food-id=food_tacchino_fuso_con_pelle_raw \
+  --name-it="Tacchino, fuso (drumstick), con pelle, crudo" \
+  --matrix-id=tacchino_fuso_con_pelle_raw --matrix-description-it="Tacchino, fuso (drumstick), con pelle, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_tacchino_con_pelle_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171134 --food-id=food_tacchino_fuso_con_pelle_raw \
+  --name-it="Tacchino, fuso (drumstick), con pelle, crudo" \
+  --matrix-id=tacchino_fuso_con_pelle_raw --matrix-description-it="Tacchino, fuso (drumstick), con pelle, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_coscia_di_tacchino_con_pelle_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino, fuso (drumstick), senza pelle, cotto (arrosto) — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_fuso_cotto` (nuovo, verificato zero occorrenze; colma una lacuna reale — pendant cotto di `food_tacchino_fuso_raw` già nel DB, finora mancante senza pelle). FDC ID 172878 (SR Legacy, "Turkey, retail parts, drumstick, meat only, cooked, roasted"). **🟡 Nota di trasparenza**: FDC non citato testualmente su nessuna pagina raggiunta in questo giro — match su descrizione testuale identica + NDB legacy 05723 incrociato (gopherproxy/recipal.com), **20/20 nutrienti** su recipal.com.
+- **Analogia**: `food_tacchino_fuso_raw` (eseguita — stesso taglio, pendant crudo). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=172878 --food-id=food_tacchino_fuso_cotto \
+  --name-it="Tacchino, fuso (drumstick), senza pelle, cotto (arrosto)" \
+  --matrix-id=tacchino_fuso_cotto --matrix-description-it="Tacchino, fuso (drumstick), cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_tacchino_fuso_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172878 --food-id=food_tacchino_fuso_cotto \
+  --name-it="Tacchino, fuso (drumstick), senza pelle, cotto (arrosto)" \
+  --matrix-id=tacchino_fuso_cotto --matrix-description-it="Tacchino, fuso (drumstick), cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_tacchino_fuso_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino, pelle (da parti al dettaglio, carne scura), cruda — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pelle_di_tacchino_raw` (nuovo, verificato zero occorrenze; prima voce "solo pelle" di tacchino nel DB). FDC ID 172873 (SR Legacy — pagina getfoodfacts.com/food/turkey-skin-from-retail-parts-from-dark-meat-raw-172873 dedicata e pulita, FDC esplicito). **20/20 nutrienti**.
+- **Analogia**: `food_pollo_pelle_cruda` (eseguita — stesso tipo di tessuto, pelle di pollame cruda, specie diversa ma stessa categoria). **Categoria dieta**: `meat_fish`. **Attributi**: `baseline-cooking-state=raw` (nessun flag `is-heme-iron`, coerente con l'analogia).
+
+```
+npm run add-food -- --fdc-id=172873 --food-id=food_pelle_di_tacchino_raw \
+  --name-it="Tacchino, pelle (da parti al dettaglio, carne scura), cruda" \
+  --matrix-id=pelle_di_tacchino_raw --matrix-description-it="Pelle di tacchino, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pollo_pelle_cruda \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172873 --food-id=food_pelle_di_tacchino_raw \
+  --name-it="Tacchino, pelle (da parti al dettaglio, carne scura), cruda" \
+  --matrix-id=pelle_di_tacchino_raw --matrix-description-it="Pelle di tacchino, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pollo_pelle_cruda \
+  --diet-category=meat_fish --apply
+```
+
+### Tacchino, pelle (da parti al dettaglio, carne scura), cotta (arrosto) — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pelle_di_tacchino_cotta` (nuovo, verificato zero occorrenze). FDC ID 172874 (SR Legacy, "Turkey, skin, from retail parts, from dark meat, cooked, roasted"). FDC confermato nell'URL di una pagina comparativa di getfoodfacts.com (slug ...-172874) e valori 20/20 su tools.myfooddata.com, descrizione testuale identica. **20/20 nutrienti**.
+- **Analogia**: `food_pollo_pelle_arrosto` (eseguita — stesso tessuto, pendant cotto). **Categoria dieta**: `meat_fish`. **Attributi**: `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=172874 --food-id=food_pelle_di_tacchino_cotta \
+  --name-it="Tacchino, pelle (da parti al dettaglio, carne scura), cotta (arrosto)" \
+  --matrix-id=pelle_di_tacchino_cotta --matrix-description-it="Pelle di tacchino, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_pollo_pelle_arrosto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172874 --food-id=food_pelle_di_tacchino_cotta \
+  --name-it="Tacchino, pelle (da parti al dettaglio, carne scura), cotta (arrosto)" \
+  --matrix-id=pelle_di_tacchino_cotta --matrix-description-it="Pelle di tacchino, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_pollo_pelle_arrosto \
+  --diet-category=meat_fish --apply
+```
+
 ### Prezzemolo, liofilizzato — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_prezzemolo_liofilizzato_raw` (nuovo, verificato zero occorrenze). FDC ID 170486 (SR Legacy — link esplicito a food-details/170486/nutrients confermato da foodstruct.com). **20/20 nutrienti** (diversi a zero: grassi saturi, colesterolo, vit.D, zuccheri, B12, vit.K — plausibile per un'erba disidratata, non un'assunzione nostra).
