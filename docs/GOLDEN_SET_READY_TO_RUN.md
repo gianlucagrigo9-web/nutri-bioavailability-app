@@ -16,6 +16,172 @@
 
 ## Pronti
 
+### Manzo, chuck/spalla, Denver Cut (under blade center steak), magro+grasso, trim 0", all grades, cruda — preparato 2026-12-11 dal task (293° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_spalla_denver_cut_raw` (nuovo, zero occorrenze; rappresentante unico del cluster Denver Cut — 8 varianti di grado/lean-fat scartate come ⚠, vedi coda). FDC ID 171213 (SR Legacy — pagina `getfoodfacts.com/food/beef-chuck-under-blade-center-steak-boneless-denver-cut-separable-lean-and-fat-t-171213` dedicata e pulita, FDC e dataType espliciti). **16/17 nutrienti** (manca solo altri carotenoidi provitamina A).
+- **Analogia**: `food_manzo_spalla_raw` (eseguito, stessa famiglia chuck/spalla). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=171213 --food-id=food_manzo_spalla_denver_cut_raw \
+  --name-it="Manzo, chuck/spalla, Denver Cut (under blade center steak), separabile magro+grasso, trim 0\", all grades, cruda" \
+  --matrix-id=manzo_spalla_denver_cut_raw --matrix-description-it="Manzo, Denver Cut, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_spalla_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171213 --food-id=food_manzo_spalla_denver_cut_raw \
+  --name-it="Manzo, chuck/spalla, Denver Cut (under blade center steak), separabile magro+grasso, trim 0\", all grades, cruda" \
+  --matrix-id=manzo_spalla_denver_cut_raw --matrix-description-it="Manzo, Denver Cut, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_spalla_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino, ala (wing), da pollo intero, solo carne, con soluzione aggiunta, cotta (arrosto) — preparato 2026-12-11 dal task (293° lotto, priorità A)
+
+- **food_id**: `food_tacchino_ala_senza_pelle_con_soluzione_cotto` (nuovo, zero occorrenze; distinto da `food_ala_di_tacchino_cotta`/`_senza_pelle_cotta` già eseguiti — qui con soluzione salina aggiunta). FDC ID 171527 (SR Legacy — pagina `tools.myfooddata.com`/`getfoodfacts.com/food/turkey-wing-from-whole-bird-meat-only-with-added-solution-roasted-171527` dedicata e pulita, FDC e dataType espliciti). **16/17 nutrienti** (manca solo altri carotenoidi provitamina A).
+- **Analogia**: `food_ala_di_tacchino_senza_pelle_cotta` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=171527 --food-id=food_tacchino_ala_senza_pelle_con_soluzione_cotto \
+  --name-it="Tacchino, ala (wing), da pollo intero, solo carne, con soluzione aggiunta, cotta (arrosto)" \
+  --matrix-id=tacchino_ala_senza_pelle_con_soluzione_cotto --matrix-description-it="Tacchino, ala, solo carne con soluzione, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_ala_di_tacchino_senza_pelle_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171527 --food-id=food_tacchino_ala_senza_pelle_con_soluzione_cotto \
+  --name-it="Tacchino, ala (wing), da pollo intero, solo carne, con soluzione aggiunta, cotta (arrosto)" \
+  --matrix-id=tacchino_ala_senza_pelle_con_soluzione_cotto --matrix-description-it="Tacchino, ala, solo carne con soluzione, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_ala_di_tacchino_senza_pelle_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino, ala (wing), affumicata, cotta, con pelle, disossata — preparato 2026-12-11 dal task (293° lotto, priorità A)
+
+- **food_id**: `food_tacchino_ala_affumicata_con_pelle_cotta` (nuovo, zero occorrenze; distinto da `food_ala_di_tacchino_cotta` arrosto — qui metodo affumicato). FDC ID 167709 (SR Legacy — pagina `getfoodfacts.com/food/turkey-wing-smoked-cooked-with-skin-bone-removed-167709` dedicata e pulita, FDC e dataType espliciti). **16/17 nutrienti** (manca solo altri carotenoidi provitamina A).
+- **Analogia**: `food_ala_di_tacchino_cotta` (eseguito, stesso taglio con pelle). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=167709 --food-id=food_tacchino_ala_affumicata_con_pelle_cotta \
+  --name-it="Tacchino, ala (wing), affumicata, cotta, con pelle, disossata" \
+  --matrix-id=tacchino_ala_affumicata_con_pelle_cotta --matrix-description-it="Tacchino, ala affumicata, cotta" \
+  --baseline-cooking-state=smoked --analogy-food-id=food_ala_di_tacchino_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167709 --food-id=food_tacchino_ala_affumicata_con_pelle_cotta \
+  --name-it="Tacchino, ala (wing), affumicata, cotta, con pelle, disossata" \
+  --matrix-id=tacchino_ala_affumicata_con_pelle_cotta --matrix-description-it="Tacchino, ala affumicata, cotta" \
+  --baseline-cooking-state=smoked --analogy-food-id=food_ala_di_tacchino_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino (young hen), solo pelle, cotta (arrosto) — preparato 2026-12-11 dal task (293° lotto, priorità A)
+
+- **food_id**: `food_tacchino_pelle_young_hen_cotta` (nuovo, zero occorrenze; prima voce "solo pelle" di tacchino cotta nel DB). FDC ID 171499 (SR Legacy — pagina `getfoodfacts.com/food/turkey-young-hen-skin-only-cooked-roasted-171499` dedicata e pulita, FDC e dataType espliciti). **14/17 nutrienti** (mancano vitamina K, beta-carotene, altri carotenoidi provitamina A).
+- **Analogia**: `food_grasso_di_tacchino_raw` (eseguito; tessuto non muscolare — niente `is-heme-iron`, stessa convenzione del grasso separabile). **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=171499 --food-id=food_tacchino_pelle_young_hen_cotta \
+  --name-it="Tacchino (young hen), solo pelle, cotta (arrosto)" \
+  --matrix-id=tacchino_pelle_young_hen_cotta --matrix-description-it="Tacchino, pelle, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_grasso_di_tacchino_raw --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171499 --food-id=food_tacchino_pelle_young_hen_cotta \
+  --name-it="Tacchino (young hen), solo pelle, cotta (arrosto)" \
+  --matrix-id=tacchino_pelle_young_hen_cotta --matrix-description-it="Tacchino, pelle, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_grasso_di_tacchino_raw --diet-category=meat_fish --apply
+```
+
+### Pepeao (fungo Auricularia), essiccato — preparato 2026-12-11 dal task (293° lotto, priorità A)
+
+- **food_id**: `food_pepeao_essiccato` (nuovo, zero occorrenze). FDC ID 168418 (SR Legacy — pagina `getfoodfacts.com/food/pepeao-dried-168418` dedicata e pulita, FDC e dataType espliciti). **~14/17 nutrienti** (fibra non chiara in pagina, mancano vitamina K e beta-carotene).
+- **Analogia**: `food_funghi_shiitake_secchi` (eseguito, stesso trattamento essiccato). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=168418 --food-id=food_pepeao_essiccato \
+  --name-it="Pepeao (fungo Auricularia), essiccato" \
+  --matrix-id=pepeao_essiccato --matrix-description-it="Pepeao, essiccato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_funghi_shiitake_secchi --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168418 --food-id=food_pepeao_essiccato \
+  --name-it="Pepeao (fungo Auricularia), essiccato" \
+  --matrix-id=pepeao_essiccato --matrix-description-it="Pepeao, essiccato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_funghi_shiitake_secchi --diet-category=plant_non_fruit --apply
+```
+
+### Peperoncino piccante rosso, in scatola, senza semi — preparato 2026-12-11 dal task (293° lotto, priorità A)
+
+- **food_id**: `food_peperoncino_rosso_in_scatola` (nuovo, zero occorrenze). FDC ID 170107 (SR Legacy — pagina `getfoodfacts.com/food/peppers-hot-chili-red-canned-excluding-seeds-solids-and-liquids-170107` dedicata e pulita, FDC e dataType espliciti). **16/17 nutrienti** (manca solo altri carotenoidi provitamina A).
+- **Analogia**: `food_peperoncino_piccante_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Solanaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=170107 --food-id=food_peperoncino_rosso_in_scatola \
+  --name-it="Peperoncino piccante rosso, in scatola, senza semi" \
+  --matrix-id=peperoncino_rosso_in_scatola --matrix-description-it="Peperoncino rosso, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_peperoncino_piccante_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170107 --food-id=food_peperoncino_rosso_in_scatola \
+  --name-it="Peperoncino piccante rosso, in scatola, senza semi" \
+  --matrix-id=peperoncino_rosso_in_scatola --matrix-description-it="Peperoncino rosso, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_peperoncino_piccante_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Peperoncino jalapeño, in scatola — preparato 2026-12-11 dal task (293° lotto, priorità A)
+
+- **food_id**: `food_peperoncino_jalapeno_in_scatola` (nuovo, zero occorrenze; distinto dal jalapeño crudo già eseguito). FDC ID 170080 (SR Legacy — pagina `getfoodfacts.com/food/peppers-jalapeno-canned-solids-and-liquids-170080` dedicata e pulita, FDC e dataType espliciti). **16/17 nutrienti** (manca solo altri carotenoidi provitamina A).
+- **Analogia**: `food_peperoncino_jalapeno_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Solanaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=170080 --food-id=food_peperoncino_jalapeno_in_scatola \
+  --name-it="Peperoncino jalapeño, in scatola" \
+  --matrix-id=peperoncino_jalapeno_in_scatola --matrix-description-it="Peperoncino jalapeño, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_peperoncino_jalapeno_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170080 --food-id=food_peperoncino_jalapeno_in_scatola \
+  --name-it="Peperoncino jalapeño, in scatola" \
+  --matrix-id=peperoncino_jalapeno_in_scatola --matrix-description-it="Peperoncino jalapeño, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_peperoncino_jalapeno_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Maiale, spalla, arm picnic, magro+grasso, cotta (brasata) — preparato 2026-12-11 dal task (293° lotto, priorità A)
+
+- **food_id**: `food_maiale_spalla_arm_picnic_con_grasso_cotta_brasata` (nuovo, zero occorrenze; distinto da `food_maiale_spalla_picnic_raw`/`_boston_cotta` già eseguiti, taglio arm picnic specifico). FDC ID 168256 (SR Legacy — pagina `getfoodfacts.com/food/pork-fresh-shoulder-arm-picnic-separable-lean-and-fat-cooked-braised-168256` dedicata e pulita, FDC e dataType espliciti). **16/17 nutrienti** (manca solo altri carotenoidi provitamina A).
+- **Analogia**: `food_maiale_spalla_boston_cotta` (eseguito, stessa famiglia spalla cotta). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=168256 --food-id=food_maiale_spalla_arm_picnic_con_grasso_cotta_brasata \
+  --name-it="Maiale, spalla, arm picnic, separabile magro+grasso, cotta (brasata)" \
+  --matrix-id=maiale_spalla_arm_picnic_con_grasso_cotta_brasata --matrix-description-it="Maiale, spalla arm picnic, cotta" \
+  --baseline-cooking-state=braised --analogy-food-id=food_maiale_spalla_boston_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168256 --food-id=food_maiale_spalla_arm_picnic_con_grasso_cotta_brasata \
+  --name-it="Maiale, spalla, arm picnic, separabile magro+grasso, cotta (brasata)" \
+  --matrix-id=maiale_spalla_arm_picnic_con_grasso_cotta_brasata --matrix-description-it="Maiale, spalla arm picnic, cotta" \
+  --baseline-cooking-state=braised --analogy-food-id=food_maiale_spalla_boston_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, spalla, blade (Boston), roast, magro+grasso, cotta (arrosto) — preparato 2026-12-11 dal task (293° lotto, priorità A)
+
+- **food_id**: `food_maiale_spalla_blade_boston_con_grasso_cotta_arrosto` (nuovo, zero occorrenze; distinto dai "chops"/picnic già nel DB, qui il taglio "roast"). FDC ID 168259 (SR Legacy — pagina `getfoodfacts.com/food/pork-fresh-shoulder-blade-boston-roasts-separable-lean-and-fat-cooked-roasted-168259` dedicata e pulita, FDC e dataType espliciti). **16/17 nutrienti** (manca solo altri carotenoidi provitamina A).
+- **Analogia**: `food_maiale_spalla_boston_cotta` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=168259 --food-id=food_maiale_spalla_blade_boston_con_grasso_cotta_arrosto \
+  --name-it="Maiale, spalla, blade (Boston), roast, separabile magro+grasso, cotta (arrosto)" \
+  --matrix-id=maiale_spalla_blade_boston_con_grasso_cotta_arrosto --matrix-description-it="Maiale, spalla blade Boston roast, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_maiale_spalla_boston_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168259 --food-id=food_maiale_spalla_blade_boston_con_grasso_cotta_arrosto \
+  --name-it="Maiale, spalla, blade (Boston), roast, separabile magro+grasso, cotta (arrosto)" \
+  --matrix-id=maiale_spalla_blade_boston_con_grasso_cotta_arrosto --matrix-description-it="Maiale, spalla blade Boston roast, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_maiale_spalla_boston_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, chuck/spalla, top blade steak, lean+fat, trim 0", choice, cruda — preparato 2026-12-11 dal task (292° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_spalla_top_blade_steak_raw` (nuovo, zero occorrenze). FDC ID 172125 (SR Legacy, NDB 23041 — pagina recipal.com, nome e NDB combacianti col CSV; FDC non citato testualmente). 🟡 **~12/17 nutrienti** (proteine, grassi, Fe, Zn, Ca, Na, K, B12, B6, Se, P, Mg).
