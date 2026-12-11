@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Piselli e carote, surgelati, cotti (bolliti, sgocciolati), senza sale — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_piselli_e_carote_surgelati_cotti` (nuovo, verificato zero occorrenze; prima voce composita piselli+carote nel DB). FDC ID 170018 (SR Legacy — pagina getfoodfacts.com/food/peas-and-carrots-frozen-cooked-boiled-drained-without-salt-170018 dedicata e pulita, FDC e dataType espliciti). **20/20 nutrienti**.
+- **Analogia**: `food_piselli_surgelati` (eseguita — componente prevalente, piselli surgelati già nel DB). **Categoria dieta**: `plant_non_fruit` (miscela vegetale, non ambigua). **Attributi**: `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=boiled` (nessun `botanical-family` — alimento composito di due famiglie diverse, Fabaceae+Apiaceae, non attribuibile a una sola, stessa convenzione già usata per altri alimenti compositi come `food_zuppa_di_piselli`).
+
+```
+npm run add-food -- --fdc-id=170018 --food-id=food_piselli_e_carote_surgelati_cotti \
+  --name-it="Piselli e carote, surgelati, cotti (bolliti, sgocciolati), senza sale" \
+  --matrix-id=piselli_e_carote_surgelati_cotti --matrix-description-it="Piselli e carote, surgelati, cotti, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_piselli_surgelati \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170018 --food-id=food_piselli_e_carote_surgelati_cotti \
+  --name-it="Piselli e carote, surgelati, cotti (bolliti, sgocciolati), senza sale" \
+  --matrix-id=piselli_e_carote_surgelati_cotti --matrix-description-it="Piselli e carote, surgelati, cotti, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_piselli_surgelati \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Pastinaca, cotta (bollita, sgocciolata), senza sale — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_pastinaca_cotta` (nuovo, verificato zero occorrenze; pendant cotto di `food_pastinaca_raw` già nel DB). FDC ID 170009 (SR Legacy — link esplicito a food-details/170009/nutrients confermato da foodstruct.com). **20/20 nutrienti**.
