@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Patata dolce, surgelata, cruda (non preparata) — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_dolce_surgelata_cruda` (nuovo, zero occorrenze). FDC ID 169306 (SR Legacy, "Sweet potato, frozen, unprepared (Includes foods for USDA's Food Distribution Program)" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **14 nutrienti su 19 valutati** (energia 96,0kcal/100g, proteine 1,71g, grassi 0,18g, carb 22,2g, B12 0µg esplicito, vit.D 0µg esplicito, folato 21,0µg, ferro 0,53mg, zinco 0,31mg, calcio 37,0mg, vit.A RAE 518µg, beta-carotene 6220µg, selenio 0,60µg, vit.C 13,3mg; mancano vit.K, alfa-carotene, beta-criptoxantina, licopene, luteina+zeaxantina, non riportati nel record SR Legacy).
+- **Analogia**: `food_patata_dolce_raw` (eseguito; stesso tubero, non cotto — il surgelamento non implica cottura). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`raw_intact` (nessuna cottura, solo surgelamento), **botanical-family**=`Convolvulaceae`, **baseline-cooking-state**=`raw`.
+
+```
+npm run add-food -- --fdc-id=169306 --food-id=food_patata_dolce_surgelata_cruda \
+  --name-it="Patata dolce, surgelata, cruda" \
+  --matrix-id=patata_dolce_surgelata_cruda --matrix-description-it="Patata dolce, surgelata, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_patata_dolce_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Convolvulaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169306 --food-id=food_patata_dolce_surgelata_cruda \
+  --name-it="Patata dolce, surgelata, cruda" \
+  --matrix-id=patata_dolce_surgelata_cruda --matrix-description-it="Patata dolce, surgelata, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_patata_dolce_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Convolvulaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Patata dolce, schiacciata, in scatola — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_patata_dolce_schiacciata_in_scatola` (nuovo, zero occorrenze; distinto da `food_patata_dolce_in_scatola`, che è FDC 170084 sciroppata sgocciolata). FDC ID 169305 (SR Legacy, "Sweet potato, canned, mashed" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **19/19 nutrienti** (energia 101kcal/100g, proteine 1,98g, grassi 0,20g, carb 23,2g, B12 0µg esplicito, vit.K 2,40µg, vit.D 0µg esplicito, folato 11,0µg, ferro 1,33mg, zinco 0,21mg, calcio 30,0mg, vit.A RAE 435µg, beta-carotene 5219µg, alfa-carotene/beta-criptoxantina/licopene/luteina+zeaxantina tutti 0µg espliciti, selenio 0,80µg, vit.C 5,20mg).
