@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Cipolla, fiocchi disidratati — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cipolla_fiocchi_disidratati_raw` (nuovo, verificato zero occorrenze). FDC ID 170002 (SR Legacy — link esplicito a food-details/170002/nutrients confermato da foodstruct.com, nessuna pagina getfoodfacts.com dedicata trovata in questo giro). **20/20 nutrienti**.
+- **Analogia**: `food_cipolla_polvere_raw` (eseguita, FDC 171327 — stesso prodotto disidratato/polverizzato della cipolla, stessa famiglia botanica). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Amaryllidaceae`, `baseline-cooking-state=raw` (disidratato, non cotto — stessa convenzione usata per la cipolla in polvere).
+
+```
+npm run add-food -- --fdc-id=170002 --food-id=food_cipolla_fiocchi_disidratati_raw \
+  --name-it="Cipolla, fiocchi disidratati" \
+  --matrix-id=cipolla_fiocchi_disidratati --matrix-description-it="Cipolla, fiocchi disidratati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cipolla_polvere_raw \
+  --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170002 --food-id=food_cipolla_fiocchi_disidratati_raw \
+  --name-it="Cipolla, fiocchi disidratati" \
+  --matrix-id=cipolla_fiocchi_disidratati --matrix-description-it="Cipolla, fiocchi disidratati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cipolla_polvere_raw \
+  --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Okra, surgelata, cotta (bollita, sgocciolata), con sale — preparato 2026-12-11 dal task (289° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_okra_surgelata_cotta_con_sale` (nuovo, verificato zero occorrenze). FDC ID 170099 (SR Legacy — getfoodfacts.com/food/okra-frozen-cooked-boiled-drained-with-salt-170099, FDC esplicito). **20/20 nutrienti**.
