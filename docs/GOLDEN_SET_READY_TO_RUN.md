@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Patata dolce, schiacciata, in scatola — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_dolce_schiacciata_in_scatola` (nuovo, zero occorrenze; distinto da `food_patata_dolce_in_scatola`, che è FDC 170084 sciroppata sgocciolata). FDC ID 169305 (SR Legacy, "Sweet potato, canned, mashed" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **19/19 nutrienti** (energia 101kcal/100g, proteine 1,98g, grassi 0,20g, carb 23,2g, B12 0µg esplicito, vit.K 2,40µg, vit.D 0µg esplicito, folato 11,0µg, ferro 1,33mg, zinco 0,21mg, calcio 30,0mg, vit.A RAE 435µg, beta-carotene 5219µg, alfa-carotene/beta-criptoxantina/licopene/luteina+zeaxantina tutti 0µg espliciti, selenio 0,80µg, vit.C 5,20mg).
+- **Analogia**: `food_patata_dolce_in_scatola` (eseguito; stesso tubero, stessa lavorazione in scatola). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`cooked_or_disrupted`, **botanical-family**=`Convolvulaceae`, **baseline-cooking-state**=`cooked` (prodotto in scatola, termotrattato).
+
+```
+npm run add-food -- --fdc-id=169305 --food-id=food_patata_dolce_schiacciata_in_scatola \
+  --name-it="Patata dolce, schiacciata, in scatola" \
+  --matrix-id=patata_dolce_schiacciata_in_scatola --matrix-description-it="Patata dolce, schiacciata, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_patata_dolce_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169305 --food-id=food_patata_dolce_schiacciata_in_scatola \
+  --name-it="Patata dolce, schiacciata, in scatola" \
+  --matrix-id=patata_dolce_schiacciata_in_scatola --matrix-description-it="Patata dolce, schiacciata, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_patata_dolce_in_scatola \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Taro, germogli, cotti, senza sale — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_taro_germogli_cotti` (nuovo, zero occorrenze; distinto da `food_taro_germogli_raw`, che è crudo). FDC ID 169309 (SR Legacy, "Taro shoots, cooked, without salt" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **13 nutrienti su 19 valutati** (energia 14,0kcal/100g, proteine 0,73g, grassi 0,080g, carb 3,20g, B12 0µg esplicito, vit.D 0µg esplicito, folato 3,00µg, ferro 0,41mg, zinco 0,54mg, calcio 14,0mg, vit.A RAE 3,00µg, selenio 1,00µg, vit.C 18,9mg; mancano vit.K e i 4 carotenoidi/luteina+zeaxantina, non riportati nel record SR Legacy).
