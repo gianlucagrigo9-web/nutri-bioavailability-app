@@ -16,6 +16,46 @@
 
 ## Pronti
 
+### Peperone verde dolce, saltato in padella — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_peperone_verde_saltato` (nuovo, verificato zero occorrenze; distinto dal peperone verde bollito già nel DB `food_peperoni_verdi_cotti` FDC 170109 — metodo di cottura diverso, con grasso aggiunto). FDC ID 170024 (SR Legacy — pagina getfoodfacts.com/food/peppers-sweet-green-sauteed-170024 dedicata e pulita, FDC e dataType espliciti). **20/20 nutrienti**.
+- **Analogia**: `food_peperoni_verdi_cotti` (eseguita). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Solanaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=sauteed`.
+
+```
+npm run add-food -- --fdc-id=170024 --food-id=food_peperone_verde_saltato \
+  --name-it="Peperone verde dolce, saltato in padella" \
+  --matrix-id=peperone_verde_saltato --matrix-description-it="Peperone verde dolce, saltato" \
+  --baseline-cooking-state=sauteed --analogy-food-id=food_peperoni_verdi_cotti \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170024 --food-id=food_peperone_verde_saltato \
+  --name-it="Peperone verde dolce, saltato in padella" \
+  --matrix-id=peperone_verde_saltato --matrix-description-it="Peperone verde dolce, saltato" \
+  --baseline-cooking-state=sauteed --analogy-food-id=food_peperoni_verdi_cotti \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Peperone rosso dolce, saltato in padella — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_peperone_rosso_saltato` (nuovo, verificato zero occorrenze; distinto dal peperone rosso bollito già nel DB `food_peperoni_rossi_cotti` FDC 170515). FDC ID 168550 (SR Legacy — pagina getfoodfacts.com/food/peppers-sweet-red-sauteed-168550 dedicata e pulita, FDC e dataType espliciti). **20/20 nutrienti**.
+- **Analogia**: `food_peperoni_rossi_cotti` (eseguita). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Solanaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=sauteed`.
+
+```
+npm run add-food -- --fdc-id=168550 --food-id=food_peperone_rosso_saltato \
+  --name-it="Peperone rosso dolce, saltato in padella" \
+  --matrix-id=peperone_rosso_saltato --matrix-description-it="Peperone rosso dolce, saltato" \
+  --baseline-cooking-state=sauteed --analogy-food-id=food_peperoni_rossi_cotti \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168550 --food-id=food_peperone_rosso_saltato \
+  --name-it="Peperone rosso dolce, saltato in padella" \
+  --matrix-id=peperone_rosso_saltato --matrix-description-it="Peperone rosso dolce, saltato" \
+  --baseline-cooking-state=sauteed --analogy-food-id=food_peperoni_rossi_cotti \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Piselli e cipolle, surgelati, cotti (bolliti, sgocciolati), senza sale — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_piselli_e_cipolle_surgelati_cotti` (nuovo, verificato zero occorrenze). FDC ID 170021 (SR Legacy, "Peas and onions, frozen, cooked, boiled, drained, without salt"). **🟡 Nota**: FDC non citato testualmente sulla pagina raggiunta (tools.myfooddata.com/print/170021), solo nell'URL; descrizione testuale identica, **15/20 nutrienti** mostrati su quella pagina (zinco, magnesio, B12, folato, vit.K non mostrati nel layout stampato, non necessariamente assenti nel record FDC completo).
