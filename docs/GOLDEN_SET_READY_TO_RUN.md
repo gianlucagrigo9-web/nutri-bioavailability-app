@@ -16,6 +16,46 @@
 
 ## Pronti
 
+### Arrosto di manzo, taglio bottom round (girello/fesa, qualità choice), solo magro, crudo — preparato 2026-12-11 dal task (307° lotto, terzo giro, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_bottom_round_roast_raw` (nuovo, zero occorrenze; prima voce per questo taglio, SR Legacy non ha una variante "all grades" cruda lean-only in questo giro, solo choice e select). FDC ID 174058 (SR Legacy, "Beef, round, bottom round, roast, separable lean only, trimmed to 1/8" fat, choice, raw" — pagina getfoodfacts.com conferma esplicitamente FDC ID 174058). **17/17 nutrienti**: energia 140kcal, proteine 22,2g, grassi 4,96g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 19,0mg, ferro 2,06mg, magnesio 24,0mg, zinco 4,16mg, rame 0,098mg, selenio 27,7µg, vitamina C 0mg esplicito, folato 13,0µg, B12 1,85µg, vitamina K 1,20µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg espliciti.
+- **Analogia**: `food_beef_ground_raw` (eseguito, Golden Set originale — carne bovina cruda, ferro eme; nessuna analogia più precisa per un taglio di girello). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì. Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family.
+
+```
+npm run add-food -- --fdc-id=174058 --food-id=food_manzo_bottom_round_roast_raw \
+  --name-it="Arrosto di manzo, taglio bottom round (choice), solo magro, crudo" \
+  --matrix-id=manzo_bottom_round_roast --matrix-description-it="Arrosto di manzo, taglio bottom round (choice), solo magro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174058 --food-id=food_manzo_bottom_round_roast_raw \
+  --name-it="Arrosto di manzo, taglio bottom round (choice), solo magro, crudo" \
+  --matrix-id=manzo_bottom_round_roast --matrix-description-it="Arrosto di manzo, taglio bottom round (choice), solo magro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Ribeye petite roast/filet di manzo (choice), solo magro, crudo — preparato 2026-12-11 dal task (307° lotto, terzo giro, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_ribeye_petite_roast_filet_raw` (nuovo, zero occorrenze; taglio del primale costola (rib), da non confondere con il cluster "loin, top sirloin petite roast/filet" già ⚠ nel 304° lotto — primale diverso, loin vs rib — correzione di un errore di questo stesso lotto, vedi nota sotto). FDC ID 174697 (SR Legacy, "Beef, ribeye petite roast/filet, boneless, separable lean only, trimmed to 0" fat, choice, raw" — pagina getfoodfacts.com conferma esplicitamente FDC ID 174697; nessuna fonte con FDC esplicito trovata per la variante "all grades" FDC174696 in questo giro). **17/17 nutrienti**: energia 138kcal, proteine 22,5g, grassi 5,29g, carboidrati 0,18g, fibra 0g esplicito, calcio 5,00mg, ferro 2,27mg, magnesio 26,0mg, zinco 5,28mg, rame 0,099mg, selenio 24,1µg, vitamina C 0mg esplicito, folato 4,00µg, B12 3,17µg, vitamina K 1,50µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg espliciti.
+- **Analogia**: `food_beef_ground_raw` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì. Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family.
+
+```
+npm run add-food -- --fdc-id=174697 --food-id=food_manzo_ribeye_petite_roast_filet_raw \
+  --name-it="Ribeye petite roast/filet di manzo (choice), solo magro, crudo" \
+  --matrix-id=manzo_ribeye_petite_roast_filet --matrix-description-it="Ribeye petite roast/filet di manzo (choice), solo magro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174697 --food-id=food_manzo_ribeye_petite_roast_filet_raw \
+  --name-it="Ribeye petite roast/filet di manzo (choice), solo magro, crudo" \
+  --matrix-id=manzo_ribeye_petite_roast_filet --matrix-description-it="Ribeye petite roast/filet di manzo (choice), solo magro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Costola di manzo, porzione ribs 10-12 (small end, non solo il muscolo rib eye), magro e grasso, cruda — preparato 2026-12-11 dal task (307° lotto, secondo giro, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_costola_di_manzo_piccola_raw` (nuovo, zero occorrenze; taglio diverso sia da `food_costata_di_manzo_raw` di questo stesso lotto — quello è solo il muscolo "rib eye" — sia da `food_costola_di_manzo_raw` — quello è "large end", ribs 6-9). FDC ID 169509 (SR Legacy, "Beef, rib, small end (ribs 10-12), separable lean and fat, trimmed to 1/8" fat, all grades, raw" — pagina getfoodfacts.com conferma esplicitamente FDC ID 169509). **17/17 nutrienti**: energia 254kcal, proteine 19,3g, grassi 19,1g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 23,0mg, ferro 1,39mg, magnesio 20,0mg, zinco 3,33mg, rame 0,065mg, selenio 21,5µg, vitamina C 0mg esplicito, folato 10,0µg, B12 1,00µg, vitamina K 1,70µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg espliciti.
