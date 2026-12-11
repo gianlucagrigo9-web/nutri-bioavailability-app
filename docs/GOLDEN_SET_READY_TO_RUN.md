@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Patata dolce, surgelata, cotta al forno, senza sale — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_dolce_surgelata_cotta_forno_senza_sale` (nuovo, zero occorrenze). FDC ID 169307 (SR Legacy, "Sweet potato, frozen, cooked, baked, without salt" — getfoodfacts.com conferma esplicitamente l'FDC ID). **17/17 nutrienti** (energia 100kcal/100g, proteine 1,71g, grassi 0,12g, carb 23,4g, B12 0µg esplicito, vit.K 2,50µg, vit.D 0µg esplicito, folato 22,0µg, ferro 0,54mg, zinco 0,30mg, calcio 35,0mg, vit.A RAE 1043µg, beta-carotene 12498µg, alfa-carotene 47,0µg, beta-criptoxantina/licopene/luteina+zeaxantina tutti 0µg espliciti, selenio 0,60µg, vit.C 9,10mg).
+- **Analogia**: `food_patata_dolce_cotta` (eseguito; stesso tubero, stesso metodo di cottura al forno, differisce solo per lo stadio surgelato dopo la cottura). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`cooked_or_disrupted`, **botanical-family**=`Convolvulaceae`.
+- **Nota**: distinta dalla variante "with salt" (FDC170542, stesso prodotto con sale aggiunto) — resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=169307 --food-id=food_patata_dolce_surgelata_cotta_forno_senza_sale \
+  --name-it="Patata dolce, surgelata, cotta al forno, senza sale" \
+  --matrix-id=patata_dolce_surgelata_cotta_forno_senza_sale --matrix-description-it="Patata dolce, surgelata, cotta al forno" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_dolce_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169307 --food-id=food_patata_dolce_surgelata_cotta_forno_senza_sale \
+  --name-it="Patata dolce, surgelata, cotta al forno, senza sale" \
+  --matrix-id=patata_dolce_surgelata_cotta_forno_senza_sale --matrix-description-it="Patata dolce, surgelata, cotta al forno" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_dolce_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Patata dolce, cotta, bollita senza buccia — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_patata_dolce_bollita_senza_buccia` (nuovo, zero occorrenze; distinto da `food_patata_dolce_cotta` eseguito, che è al forno con buccia). FDC ID 168484 (SR Legacy, "Sweet potato, cooked, boiled, without skin" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **17/17 nutrienti** (energia 76,0kcal/100g, proteine 1,37g, grassi 0,14g, carb 17,7g, B12 0µg esplicito, vit.K 2,10µg, vit.D 0µg esplicito, folato 6,00µg, ferro 0,72mg, zinco 0,20mg, calcio 27,0mg, vit.A RAE 787µg, beta-carotene 9444µg, alfa-carotene/criptoxantina/licopene/luteina+zeaxantina tutti 0µg espliciti, selenio 0,20µg, vit.C 12,8mg).
