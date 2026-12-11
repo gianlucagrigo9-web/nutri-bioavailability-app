@@ -16,6 +16,69 @@
 
 ## Pronti
 
+### Costine di manzo con osso (back ribs), magro e grasso, crude — preparato 2026-12-11 dal task (307° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_costine_di_manzo_con_osso_raw` (nuovo, zero occorrenze). FDC ID 172169 (SR Legacy, "Beef, rib, back ribs, bone-in, separable lean and fat, trimmed to 0" fat, all grades, raw" — pagina getfoodfacts.com conferma esplicitamente FDC ID 172169). **17/17 nutrienti**: energia 324kcal, proteine 16,1g, grassi 28,4g, carboidrati 0,78g, fibra 0g esplicito, calcio 10,0mg, ferro 1,63mg, magnesio 17,0mg, zinco 3,85mg, rame 0,060mg, selenio 17,1µg, vitamina C 0mg esplicito, folato 3,00µg, B12 1,55µg, vitamina K 1,50µg, beta-carotene 0µg esplicito, alfa-carotene/beta-criptoxantina (other_provitamin_a_carotenoids) 0µg espliciti.
+- **Analogia**: `food_beef_ground_raw` (Golden Set originale, eseguito — carne bovina cruda, ferro eme, nessuna analogia più precisa per un taglio di costine). **Categoria dieta**: `meat_fish` (carne bovina). **is-heme-iron**: sì. Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family (non applicabile a carne).
+- **Variante non moltiplicata (stesso taglio "back ribs", solo grado/trim/stato di cottura diversi, nessuna ricerca dedicata)**: FDC 172166/172167/173405/172168/173406/173383/172145/172146/172147/172148/173384.
+
+```
+npm run add-food -- --fdc-id=172169 --food-id=food_costine_di_manzo_con_osso_raw \
+  --name-it="Costine di manzo con osso (back ribs), magro e grasso, crude" \
+  --matrix-id=costine_di_manzo_con_osso --matrix-description-it="Costine di manzo con osso (back ribs), magro e grasso" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172169 --food-id=food_costine_di_manzo_con_osso_raw \
+  --name-it="Costine di manzo con osso (back ribs), magro e grasso, crude" \
+  --matrix-id=costine_di_manzo_con_osso --matrix-description-it="Costine di manzo con osso (back ribs), magro e grasso" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Costata di manzo (taglio ribs 10-12), magro e grasso, cruda — preparato 2026-12-11 dal task (307° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_costata_di_manzo_raw` (nuovo, zero occorrenze). FDC ID 168612 (SR Legacy, "Beef, rib, eye, small end (ribs 10-12), separable lean and fat, trimmed to 0" fat, choice, raw" — pagina getfoodfacts.com conferma esplicitamente FDC ID 168612). **14/17 nutrienti**: energia 274kcal, proteine 17,5g, grassi 22,1g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 10,0mg, ferro 1,87mg, magnesio 18,0mg, zinco 3,85mg, rame 0,060mg, selenio 16,5µg, vitamina C 0mg esplicito, folato 5,00µg, B12 3,11µg. **Mancano** vitamina K, beta-carotene, other_provitamin_a_carotenoids (alfa-carotene+beta-criptoxantina) — non presenti nelle tabelle della pagina, lasciati `null`.
+- **Analogia**: `food_beef_ground_raw` (eseguito — carne bovina cruda, ferro eme). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì. Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family.
+- **Variante non moltiplicata (stesso taglio "rib eye small end", solo grado/trim/stato di cottura diversi)**: FDC 169557/169556/168621/168648/169436/169438/169437.
+
+```
+npm run add-food -- --fdc-id=168612 --food-id=food_costata_di_manzo_raw \
+  --name-it="Costata di manzo (taglio ribs 10-12), magro e grasso, cruda" \
+  --matrix-id=costata_di_manzo --matrix-description-it="Costata di manzo (taglio ribs 10-12), magro e grasso" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168612 --food-id=food_costata_di_manzo_raw \
+  --name-it="Costata di manzo (taglio ribs 10-12), magro e grasso, cruda" \
+  --matrix-id=costata_di_manzo --matrix-description-it="Costata di manzo (taglio ribs 10-12), magro e grasso" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Costola di manzo (taglio ribs 6-9), magro e grasso, cruda — preparato 2026-12-11 dal task (307° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_costola_di_manzo_raw` (nuovo, zero occorrenze). FDC ID 168680 (SR Legacy, "Beef, rib, large end (ribs 6-9), separable lean and fat, trimmed to 1/8" fat, all grades, raw" — pagina getfoodfacts.com conferma esplicitamente FDC ID 168680). **14/17 nutrienti**: energia 316kcal, proteine 16,3g, grassi 27,3g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 8,00mg, ferro 1,71mg, magnesio 16,0mg, zinco 3,75mg, rame 0,059mg, selenio 15,8µg, vitamina C 0mg esplicito, folato 5,00µg, B12 2,71µg. **Mancano** vitamina K, beta-carotene, other_provitamin_a_carotenoids — non presenti sulla pagina, lasciati `null`.
+- **Analogia**: `food_beef_ground_raw` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì. Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family.
+- **Variante non moltiplicata (stesso taglio "rib large end", solo grado/trim/stato di cottura diversi)**: FDC 170619/170620/168681/168682/169506/169507/169505/168686/168687/168685/168683.
+
+```
+npm run add-food -- --fdc-id=168680 --food-id=food_costola_di_manzo_raw \
+  --name-it="Costola di manzo (taglio ribs 6-9), magro e grasso, cruda" \
+  --matrix-id=costola_di_manzo --matrix-description-it="Costola di manzo (taglio ribs 6-9), magro e grasso" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168680 --food-id=food_costola_di_manzo_raw \
+  --name-it="Costola di manzo (taglio ribs 6-9), magro e grasso, cruda" \
+  --matrix-id=costola_di_manzo --matrix-description-it="Costola di manzo (taglio ribs 6-9), magro e grasso" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), surgelate, crude (non preparate) — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_verdure_miste_surgelate_crude` (nuovo, zero occorrenze; controparte cruda del mix in scatola preparato in questo stesso lotto, qui surgelato non cotto). FDC ID 170471 (SR Legacy, "Vegetables, mixed, frozen, unprepared" — pagina myfooddata.com cita esplicitamente `fdc.nal.usda.gov/food-details/170471`). **13/19 nutrienti**, valori convertiti dalla porzione dichiarata sulla pagina (95g, ×100/95 — conversione aritmetica da dati reali dichiarati, non stimati): energia ~72kcal/100g, proteine ~3,4g, grassi ~0,52g, carb ~13,5g, fibra ~4,0g, calcio ~25,1mg, ferro ~0,95mg, zinco ~0,45mg, magnesio ~24,0mg, rame ~0,09mg, selenio ~0,40µg, sodio ~47,1mg, vit.C ~10,4mg, folato ~29,1µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, vit.A RAE ~254µg. **Mancano** beta-carotene, alfa-carotene, beta-criptoxantina, licopene, luteina+zeaxantina, vitamina K — la pagina li marca esplicitamente "--" (non disponibili, non zero), lasciati `null`.
