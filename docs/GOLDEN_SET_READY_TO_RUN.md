@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), surgelate, crude (non preparate) — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_verdure_miste_surgelate_crude` (nuovo, zero occorrenze; controparte cruda del mix in scatola preparato in questo stesso lotto, qui surgelato non cotto). FDC ID 170471 (SR Legacy, "Vegetables, mixed, frozen, unprepared" — pagina myfooddata.com cita esplicitamente `fdc.nal.usda.gov/food-details/170471`). **13/19 nutrienti**, valori convertiti dalla porzione dichiarata sulla pagina (95g, ×100/95 — conversione aritmetica da dati reali dichiarati, non stimati): energia ~72kcal/100g, proteine ~3,4g, grassi ~0,52g, carb ~13,5g, fibra ~4,0g, calcio ~25,1mg, ferro ~0,95mg, zinco ~0,45mg, magnesio ~24,0mg, rame ~0,09mg, selenio ~0,40µg, sodio ~47,1mg, vit.C ~10,4mg, folato ~29,1µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, vit.A RAE ~254µg. **Mancano** beta-carotene, alfa-carotene, beta-criptoxantina, licopene, luteina+zeaxantina, vitamina K — la pagina li marca esplicitamente "--" (non disponibili, non zero), lasciati `null`.
+- **Analogia**: `food_broccoli_raw` (Golden Set originale, eseguito — categoria "verdura cruda non alterata da cottura", nessuna analogia più precisa per un mix multi-specie crudo). **Categoria dieta**: `plant_non_fruit` (mix di soli vegetali). Nessun **botanical-family** (composito multi-specie). Nessun **carotenoid-matrix-state** (carotenoidi non riportati sulla fonte, non assunti nonostante lo stato crudo).
+
+```
+npm run add-food -- --fdc-id=170471 --food-id=food_verdure_miste_surgelate_crude \
+  --name-it="Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), surgelate, crude (non preparate)" \
+  --matrix-id=verdure_miste_surgelate_crude --matrix-description-it="Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), surgelate, crude" \
+  --baseline-cooking-state=raw --analogy-food-id=food_broccoli_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170471 --food-id=food_verdure_miste_surgelate_crude \
+  --name-it="Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), surgelate, crude (non preparate)" \
+  --matrix-id=verdure_miste_surgelate_crude --matrix-description-it="Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), surgelate, crude" \
+  --baseline-cooking-state=raw --analogy-food-id=food_broccoli_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Foglie di rapa e rape, surgelate, crude (non preparate) — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_foglie_di_rapa_e_rape_surgelate_crude` (nuovo, zero occorrenze; controparte cruda del mix cotto preparato in questo stesso lotto). FDC ID 170470 (SR Legacy per CSV, "Turnip greens and turnips, frozen, unprepared" — pagina logixpathchef.com conferma esplicitamente FDC ID 170470 e la descrizione). **13/19 nutrienti** (energia 21kcal/100g, proteine 2,46g, grassi 0,19g, carb 3,39g, fibra 2,4g, calcio 114mg, ferro 1,63mg, zinco 0,16mg, magnesio 18mg, rame 0,051mg, selenio 0,9µg, sodio 18mg, vit.C 25,8mg, folato 41µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, vit.A RAE 305µg; **mancano** beta-carotene, alfa-carotene, beta-criptoxantina, licopene, luteina+zeaxantina, vitamina K — non riportati sulla pagina trovata, lasciati `null`, non indovinati).
