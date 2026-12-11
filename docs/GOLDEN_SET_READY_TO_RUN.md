@@ -16,6 +16,70 @@
 
 ## Pronti
 
+### Funghi, portabella, esposti a luce ultravioletta, crudi — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_funghi_portabella_uv_raw` (nuovo, verificato zero occorrenze; nessun fungo UV-esposto ancora nel database — contenuto di vitamina D3 enormemente più alto del normale per esposizione UV controllata, dato centrale per la bioaccessibilità vitamina D). FDC ID 170143 (SR Legacy — recipal.com/ingredients/3639, ID interno "NBD 11998" citato, coincidente con l'ndb_number 11998 della voce USDA_CHECKLIST.csv per FDC 170143 — stesso alimento, stessa fonte, crosswalk confermato; descrizione testuale identica). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 22,0kcal, proteine 2,11g, grassi 0,35g (sat 0g), colesterolo 0mg, sodio ~9,3mg, carboidrati 3,87g, fibra ~1,2g, zuccheri ~2,3g, vit.C 0mg, **vit.D ~28,4µg** (valore eccezionalmente alto, coerente con l'esposizione UV dichiarata), ferro ~0,35mg, calcio 0mg, potassio ~361mg, fosforo ~105mg, zinco ~0,58mg, magnesio ~11,6mg, B12 ~0,047µg, folato ~29µg DFE, vit.K 0µg.
+- **Analogia**: `food_funghi_cremini_raw` (eseguita, stessa specie *Agaricus bisporus*, stato crudo; differisce solo per l'esposizione UV che altera la vit.D, non la matrice). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170143 --food-id=food_funghi_portabella_uv_raw \
+  --name-it="Funghi, portabella, esposti a luce ultravioletta, crudi" \
+  --matrix-id=funghi_portabella_uv_raw --matrix-description-it="Funghi portabella esposti a UV, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_funghi_cremini_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170143 --food-id=food_funghi_portabella_uv_raw \
+  --name-it="Funghi, portabella, esposti a luce ultravioletta, crudi" \
+  --matrix-id=funghi_portabella_uv_raw --matrix-description-it="Funghi portabella esposti a UV, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_funghi_cremini_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Funghi, portabella, esposti a luce ultravioletta, grigliati — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_funghi_portabella_uv_grigliati` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra — utile per valutare la ritenzione di vit.D dopo cottura). FDC ID 169377 (SR Legacy — recipal.com/ingredients/177579, ID interno "NBD 11939" citato, coincidente con l'ndb_number 11939 della voce USDA_CHECKLIST.csv per FDC 169377 — crosswalk confermato; valori per 100g derivati dalla porzione da 121g riportata, tranne energia/grassi/carboidrati/proteine già dati per 100g sulla pagina). **19/20 nutrienti**.
+- **Nutrienti** (100g): energia 29,0kcal, proteine 3,28g, grassi 0,58g (sat 0g), colesterolo 0mg, sodio ~10,7mg, carboidrati 4,44g, fibra ~2,48g, zuccheri ~2,48g, vit.C 0mg, **vit.D ~13,1µg** (ancora elevata dopo cottura, buona ritenzione rispetto al crudo ~28,4µg), ferro ~0,41mg, calcio 0mg, potassio ~438mg, fosforo ~132mg, zinco ~0,66mg, magnesio ~12,4mg, folato ~20,7µg DFE, vit.K 0µg. **Manca**: B12 (pagina mostra "-", non dichiarato).
+- **Analogia**: `food_funghi_cremini_raw` (eseguita, stessa specie *Agaricus bisporus*; nessun champignon cotto UV eseguito disponibile, usata la voce cruda più vicina come riferimento di matrice). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=grilled`.
+
+```
+npm run add-food -- --fdc-id=169377 --food-id=food_funghi_portabella_uv_grigliati \
+  --name-it="Funghi, portabella, esposti a luce ultravioletta, grigliati" \
+  --matrix-id=funghi_portabella_uv_grigliati --matrix-description-it="Funghi portabella esposti a UV, grigliati" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_funghi_cremini_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169377 --food-id=food_funghi_portabella_uv_grigliati \
+  --name-it="Funghi, portabella, esposti a luce ultravioletta, grigliati" \
+  --matrix-id=funghi_portabella_uv_grigliati --matrix-description-it="Funghi portabella esposti a UV, grigliati" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_funghi_cremini_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Tacchino, carne scura, con pelle, crudo — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_carne_scura_pelle_raw` (nuovo, verificato zero occorrenze; distinto da `food_tacchino_carne_scura_raw` già eseguito — qui con pelle, non solo carne; scartate le 4 varianti "with added solution" dello stesso filone, vedi blocco ⚠ di coda). FDC ID 171488 (SR Legacy — tools.myfooddata.com/print/171488/wt1/1; l'ID FDC non compare esplicitamente nel testo visibile della pagina, solo nell'URL, stesso trattamento già accettato altrove in questa pipeline). **15/20 nutrienti**.
+- **Nutrienti** (100g): energia ~168kcal, proteine ~20,0g, grassi ~8,9g (sat ~2,5g), colesterolo ~88mg, sodio ~115mg, carboidrati ~0,14g, fibra 0g, zuccheri ~0,11g, vit.C 0mg, vit.D ~0,5µg, ferro ~1,0mg, calcio ~11mg, potassio ~211mg, fosforo ~168mg. **Mancano**: zinco, magnesio, B12, folato, vit.K (non presenti sulla pagina).
+- **Analogia**: `food_tacchino_carne_scura_raw` (eseguita, stessa regione/stato crudo, differisce solo per presenza pelle). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+- Varianti NON preparate (stesso taglio/regione, con soluzione salina iniettata — non rappresentativo del tacchino naturale, Regola 1): ⚠ FDC 174520, 174509, 174507, 174510 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=171488 --food-id=food_tacchino_carne_scura_pelle_raw \
+  --name-it="Tacchino, carne scura, con pelle, crudo" \
+  --matrix-id=tacchino_carne_scura_pelle_raw --matrix-description-it="Tacchino carne scura con pelle, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_carne_scura_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171488 --food-id=food_tacchino_carne_scura_pelle_raw \
+  --name-it="Tacchino, carne scura, con pelle, crudo" \
+  --matrix-id=tacchino_carne_scura_pelle_raw --matrix-description-it="Tacchino carne scura con pelle, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_carne_scura_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
 ### Agnello, coscia, sirloin half, magro e grasso, rifilato 1/4" grasso, scelta, crudo — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_agnello_coscia_sirloin_meta_lean_fat_raw` (nuovo, verificato zero occorrenze; taglio "leg, sirloin half" distinto da "leg, shank half" già fatto nel 285° lotto, FDC diverso). FDC ID 172488 (SR Legacy — getfoodfacts.com/food/lamb-leg-sirloin-half-separable-lean-and-fat-trimmed-to-14-fat-choice-raw-172488, pagina dedicata con FDC esplicito). **17/20 nutrienti**.
