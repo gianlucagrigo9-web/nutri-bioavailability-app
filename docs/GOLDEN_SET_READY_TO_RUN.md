@@ -16,6 +16,90 @@
 
 ## Pronti
 
+### Prugne secche, in scatola, in sciroppo denso — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_prugne_secche_sciroppo_scatola` (nuovo, verificato zero occorrenze; distinto da `food_prugne_in_scatola_sciroppo_denso` FDC 169132 già pronto — quello è PLUM/prugna fresca in scatola, questo è PRUNE/prugna secca in scatola, NDB e FDC diversi, prodotto di partenza diverso). FDC ID 168159 (SR Legacy — getfoodfacts.com/food/prunes-canned-heavy-syrup-pack-solids-and-liquids-168159, pagina dedicata con FDC esplicito). **18/20 nutrienti**.
+- **Nutrienti** (100g): energia 105kcal, proteine 0,87g, grassi 0,20g (sat 0,016g), colesterolo 0mg, sodio 3,0mg, carboidrati 27,8g, fibra 3,80g, vit.C 2,80mg, vit.D 0µg, ferro 0,41mg, calcio 17,0mg, potassio 226mg, fosforo 26,0mg, zinco 0,19mg, magnesio 15,0mg, B12 0µg, folato 0µg. **Mancano**: zuccheri (pagina dichiara "not declared"), vit.K (non presente sul record).
+- **Analogia**: `food_prugne_in_scatola` (eseguita, stessa famiglia prugna in scatola/sciroppo, stato liquido simile). **Categoria dieta**: `plant_non_fruit` (frutta secca/in scatola, non "fresca" per la definizione ristretta del PRD). **Attributi**: `baseline-cooking-state=cooked`, `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=168159 --food-id=food_prugne_secche_sciroppo_scatola \
+  --name-it="Prugne secche, in scatola, in sciroppo denso" \
+  --matrix-id=prugne_secche_sciroppo_scatola --matrix-description-it="Prugne secche in scatola, sciroppo denso" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_in_scatola --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168159 --food-id=food_prugne_secche_sciroppo_scatola \
+  --name-it="Prugne secche, in scatola, in sciroppo denso" \
+  --matrix-id=prugne_secche_sciroppo_scatola --matrix-description-it="Prugne secche in scatola, sciroppo denso" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_in_scatola --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Prugne secche, disidratate (bassa umidità), non cotte — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_prugne_secche_disidratate_raw` (nuovo, verificato zero occorrenze; distinto da `food_prugne_secche_raw` FDC 168162 già eseguito — "dehydrated low-moisture" è un processo di essiccazione più spinto/diverso dal "dried, pitted" standard, FDC diverso). FDC ID 168160 (SR Legacy — getfoodfacts.com/food/prunes-dehydrated-low-moisture-uncooked-168160, pagina dedicata con FDC esplicito). **17/20 nutrienti**.
+- **Nutrienti** (100g): energia 339kcal, proteine 3,70g, grassi 0,73g (sat 0,059g), colesterolo 0mg, sodio 5,0mg, carboidrati 89,1g, vit.C 0mg, vit.D 0µg, ferro 3,52mg, calcio 72,0mg, potassio 1058mg, fosforo 112mg, zinco 0,75mg, magnesio 64,0mg, B12 0µg, folato 2,00µg. **Mancano**: fibra (pagina con dato interno incoerente fra sommario "0g" ed etichetta "non dichiarato" — non assunta, lasciata assente), zuccheri (non dichiarati), vit.K (non presente sul record).
+- **Analogia**: `food_prugne_secche_raw` (eseguita, stessa frutta secca, processo di essiccazione diverso). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=raw`, `carotenoid-matrix-state=raw_intact`, `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=168160 --food-id=food_prugne_secche_disidratate_raw \
+  --name-it="Prugne secche, disidratate (bassa umidità), non cotte" \
+  --matrix-id=prugne_secche_disidratate_raw --matrix-description-it="Prugne secche disidratate, bassa umidità" \
+  --baseline-cooking-state=raw --analogy-food-id=food_prugne_secche_raw --carotenoid-matrix-state=raw_intact --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168160 --food-id=food_prugne_secche_disidratate_raw \
+  --name-it="Prugne secche, disidratate (bassa umidità), non cotte" \
+  --matrix-id=prugne_secche_disidratate_raw --matrix-description-it="Prugne secche disidratate, bassa umidità" \
+  --baseline-cooking-state=raw --analogy-food-id=food_prugne_secche_raw --carotenoid-matrix-state=raw_intact --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Prugne secche, disidratate (bassa umidità), stufate — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_prugne_secche_disidratate_stufate` (nuovo, verificato zero occorrenze; stato cotto della voce precedente). FDC ID 168161 (SR Legacy — tools.myfooddata.com/print/168161/wt1; l'ID FDC non compare esplicitamente nel testo visibile della pagina, solo nell'URL, stesso trattamento già accettato per altre voci di questa pipeline — es. FDC 171782 nel 285° lotto — descrizione testuale identica). **13/20 nutrienti** 🟡 (soglia più bassa del solito ma sopra la metà, accettata per coerenza interna dei valori).
+- **Nutrienti** (100g, calcolati dalla pagina dividendo la porzione da 280g riportata): energia ~112,9kcal, proteine ~1,2g, grassi ~0,24g (sat ~0,02g), colesterolo 0mg, sodio ~2,0mg, carboidrati ~29,7g, vit.C 0mg, vit.D 0µg, ferro ~1,2mg, calcio ~24mg, potassio ~353mg, fosforo ~37mg. **Mancano**: fibra, zuccheri, zinco, magnesio, B12, folato, vit.K (non presenti sulla pagina).
+- **Analogia**: `food_prugne_secche_disidratate_raw` (voce gemella cruda preparata in questo stesso lotto — attenzione: non ancora nel database, va eseguita prima o insieme). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=cooked`, `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=168161 --food-id=food_prugne_secche_disidratate_stufate \
+  --name-it="Prugne secche, disidratate (bassa umidità), stufate" \
+  --matrix-id=prugne_secche_disidratate_stufate --matrix-description-it="Prugne secche disidratate, stufate" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_secche_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168161 --food-id=food_prugne_secche_disidratate_stufate \
+  --name-it="Prugne secche, disidratate (bassa umidità), stufate" \
+  --matrix-id=prugne_secche_disidratate_stufate --matrix-description-it="Prugne secche disidratate, stufate" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_secche_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Lamponi, surgelati, rossi, zuccherati — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_lamponi_surgelati_zuccherati` (nuovo, verificato zero occorrenze; distinto da `food_lamponi_surgelati` FDC 168209 già eseguito — quello è "unsweetened", questo ha zucchero aggiunto, FDC diverso, composizione macro diversa). FDC ID 167757 (SR Legacy — tools.myfooddata.com/print/167757/100g; l'ID FDC non compare esplicitamente nel testo visibile della pagina, solo nell'URL, stesso trattamento già accettato altrove in questa pipeline). **15/20 nutrienti**.
+- **Nutrienti** (100g): energia 103kcal, proteine 0,7g, grassi 0,16g (sat 0,01g), colesterolo 0mg, sodio 1mg, carboidrati 26,2g, fibra 4,4g, zuccheri 21,8g, vit.C 16,5mg, vit.D 0µg, ferro 0,65mg, calcio 15mg, potassio 114mg, fosforo 17mg. **Mancano**: zinco, magnesio, B12, folato, vit.K (non presenti sulla pagina).
+- **Analogia**: `food_lamponi_surgelati` (eseguita, stesso frutto surgelato, versione senza zucchero aggiunto). **Categoria dieta**: `plant_non_fruit` (zucchero aggiunto, non "frutta fresca" per la definizione ristretta del PRD — stesso trattamento già usato per frutta in sciroppo/zuccherata). **Attributi**: `baseline-cooking-state=frozen`, `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=167757 --food-id=food_lamponi_surgelati_zuccherati \
+  --name-it="Lamponi, surgelati, rossi, zuccherati" \
+  --matrix-id=lamponi_surgelati_zuccherati --matrix-description-it="Lamponi surgelati, zuccherati" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_lamponi_surgelati --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167757 --food-id=food_lamponi_surgelati_zuccherati \
+  --name-it="Lamponi, surgelati, rossi, zuccherati" \
+  --matrix-id=lamponi_surgelati_zuccherati --matrix-description-it="Lamponi surgelati, zuccherati" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_lamponi_surgelati --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Yogurt, gusto frutta, magro, con dolcificante ipocalorico — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_yogurt_frutta_lowfat_dolcif` (nuovo, verificato zero occorrenze; distinto da `food_yogurt_frutta_magro` FDC 169898 già pronto — qui versione con dolcificante ipocalorico invece di zucchero, e da `food_yogurt_frutta_nonfat_vitd` FDC 173458 già pronto — qui magro/lowfat non nonfat). FDC ID 173451 (SR Legacy — getfoodfacts.com/food/yogurt-fruit-lowfat-with-low-calorie-sweetener-173451, pagina dedicata con FDC esplicito). **20/20 nutrienti** (tutti dichiarati, inclusi gli zero).
