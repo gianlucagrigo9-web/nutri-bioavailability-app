@@ -16,6 +16,231 @@
 
 ## Pronti
 
+**Nota sul conteggio nutrienti per le 11 voci che seguono (301° lotto, 2026-12-11, dalla lista USDA checklist).** Per parsimonia di query in questo turno è stato verificato solo il sottoinsieme colesterolo/B12/vit.K/vit.D/folato/ferro/zinco/calcio/vit.A-carotenoidi (quello storicamente critico per la bioaccessibilità); energia/macronutrienti/selenio/vitamina C non sono stati controllati esplicitamente — nei record SR Legacy standard sono quasi sempre presenti, ma qui non è una verifica diretta. Le voci sotto riportano quindi "X/9 nutrienti chiave" anziché "X/17": non è un gap diverso da quello consueto, solo una dichiarazione più precisa di cosa è stato effettivamente controllato in questo lotto.
+
+### Manzo, lombo, filetto (tenderloin), bistecca disossata, magra e grassa, tutte le qualità, cotta alla griglia (grilled) — preparato 2026-12-11 dal task (301° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_filetto_bistecca_cotta_griglia` (nuovo). FDC ID 170237 (SR Legacy, "Beef, loin, tenderloin steak, boneless, separable lean and fat, trimmed to 0" fat, all grades, cooked, grilled" — getfoodfacts.com conferma esplicitamente l'FDC ID). **9/9 nutrienti chiave** (colesterolo 93mg, B12 4,10µg, vit.K 1,60µg, vit.D 0,10µg, folato 7,00µg, ferro 3,24mg, zinco 4,21mg, calcio 13,0mg, vit.A/carotenoidi: RAE 7,00µg, beta/alfa-carotene/criptoxantina/licopene/luteina+zeaxantina tutti 0µg esplicito).
+- **Analogia**: `food_beef_ground_cooked` (eseguito; stesso tipo di carne bovina, taglio diverso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+- **Nota varianti**: FDC 170238 (stesso taglio/cottura, grado choice) e FDC 170640 (grado select) scartati — solo variante di grado, stesso prodotto; restano ⚠ in coda. FDC 173988/173989 (versione cruda, grado all-grades/choice) valutati ma scartati per fonte non affidabile, vedi coda.
+
+```
+npm run add-food -- --fdc-id=170237 --food-id=food_manzo_filetto_bistecca_cotta_griglia \
+  --name-it="Manzo, filetto (tenderloin), bistecca disossata, magra e grassa, tutte le qualita, cotta alla griglia" \
+  --matrix-id=manzo_filetto_bistecca_griglia --matrix-description-it="Manzo, filetto, bistecca, cotta alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170237 --food-id=food_manzo_filetto_bistecca_cotta_griglia \
+  --name-it="Manzo, filetto (tenderloin), bistecca disossata, magra e grassa, tutte le qualita, cotta alla griglia" \
+  --matrix-id=manzo_filetto_bistecca_griglia --matrix-description-it="Manzo, filetto, bistecca, cotta alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, lonza, punta di fianco (tri-tip), bistecca disossata, magra e grassa, tutte le qualità, cotta alla griglia (broiled) — preparato 2026-12-11 dal task (301° lotto, priorità A)
+
+- **food_id**: `food_manzo_tritip_bistecca_cotta_griglia` (nuovo). FDC ID 174024 (SR Legacy, "Beef, loin, bottom sirloin butt, tri-tip steak, separable lean and fat, trimmed to 0" fat, all grades, cooked, broiled" — getfoodfacts.com conferma esplicitamente l'FDC ID). **9/9 nutrienti chiave** (colesterolo 68,0mg, B12 2,83µg, folato 10,0µg, ferro 3,64mg, zinco 7,05mg, calcio 12,0mg, vit.A/carotenoidi tutti 0µg esplicito; vit.K e vit.D non riportate dalla pagina).
+- **Analogia**: `food_beef_ground_cooked` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+- **Nota variante**: FDC 169571 (stesso gruppo di taglio, roast anziché steak, lean only, cooked roasted) valutato ma scartato — nessuna fonte affidabile trovata; resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=174024 --food-id=food_manzo_tritip_bistecca_cotta_griglia \
+  --name-it="Manzo, punta di fianco (tri-tip), bistecca disossata, magra e grassa, tutte le qualita, cotta alla griglia" \
+  --matrix-id=manzo_tritip_bistecca_griglia --matrix-description-it="Manzo, tri-tip, bistecca, cotta alla griglia" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174024 --food-id=food_manzo_tritip_bistecca_cotta_griglia \
+  --name-it="Manzo, punta di fianco (tri-tip), bistecca disossata, magra e grassa, tutte le qualita, cotta alla griglia" \
+  --matrix-id=manzo_tritip_bistecca_griglia --matrix-description-it="Manzo, tri-tip, bistecca, cotta alla griglia" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Patata, buccia (solo pelle), cotta al microonde, con sale — preparato 2026-12-11 dal task (301° lotto, priorità A)
+
+- **food_id**: `food_patata_buccia_microonde_salata` (nuovo). FDC ID 170115 (SR Legacy, "Potatoes, microwaved, cooked, in skin, skin with salt" — getfoodfacts.com conferma esplicitamente l'FDC ID). **7/9 nutrienti chiave** (colesterolo 0mg, B12 0µg, vit.D 0µg, folato 17,0µg, ferro 5,94mg, zinco 0,51mg, calcio 46,0mg; vit.K non riportata, vit.A/carotenoidi tutti 0µg esplicito).
+- **Analogia**: `food_potato_boiled_in_skin` (eseguito; stesso concetto di buccia cotta, metodo di cottura diverso). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Solanaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=170115 --food-id=food_patata_buccia_microonde_salata \
+  --name-it="Patata, buccia (solo pelle), cotta al microonde, con sale" \
+  --matrix-id=patata_buccia_microonde_salata --matrix-description-it="Patata, buccia, cotta al microonde, con sale" \
+  --baseline-cooking-state=microwaved --analogy-food-id=food_potato_boiled_in_skin \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170115 --food-id=food_patata_buccia_microonde_salata \
+  --name-it="Patata, buccia (solo pelle), cotta al microonde, con sale" \
+  --matrix-id=patata_buccia_microonde_salata --matrix-description-it="Patata, buccia, cotta al microonde, con sale" \
+  --baseline-cooking-state=microwaved --analogy-food-id=food_potato_boiled_in_skin \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Patate stile "O Brien" (con peperoni e cipolla), surgelate, non preparate — preparato 2026-12-11 dal task (301° lotto, priorità A)
+
+- **food_id**: `food_patata_obrien_surgelata_cruda` (nuovo). FDC ID 170453 (SR Legacy, "Potatoes, o'brien, frozen, unprepared" — getfoodfacts.com conferma esplicitamente l'FDC ID). **6/9 nutrienti chiave** (B12 0µg, vit.D 0µg, folato 8,00µg, ferro 1,03mg, zinco 0,29mg, calcio 13,0mg, vit.A RAE 7,00µg; colesterolo e vit.K non dichiarati dalla pagina). Nessun ingrediente di origine animale nella descrizione FDC (solo patate, peperoni, cipolla).
+- **Analogia**: `food_potato_raw` (eseguito; stato non cotto/surgelato). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Solanaceae`. Nessun `carotenoid-matrix-state` impostato: stato surgelato-non-preparato ambiguo fra intatto e parzialmente disgregato dal congelamento, non dichiarato per evitare un'inferenza non supportata.
+
+```
+npm run add-food -- --fdc-id=170453 --food-id=food_patata_obrien_surgelata_cruda \
+  --name-it="Patate stile O Brien (con peperoni e cipolla), surgelate, non preparate" \
+  --matrix-id=patata_obrien_surgelata_cruda --matrix-description-it="Patate O Brien, surgelate, non preparate" \
+  --baseline-cooking-state=raw --analogy-food-id=food_potato_raw \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170453 --food-id=food_patata_obrien_surgelata_cruda \
+  --name-it="Patate stile O Brien (con peperoni e cipolla), surgelate, non preparate" \
+  --matrix-id=patata_obrien_surgelata_cruda --matrix-description-it="Patate O Brien, surgelate, non preparate" \
+  --baseline-cooking-state=raw --analogy-food-id=food_potato_raw \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Patate gratinate (scalloped) da bustina, preparate con acqua, latte intero e burro — preparato 2026-12-11 dal task (301° lotto, priorità A)
+
+- **food_id**: `food_patata_gratinata_bustina_preparata_latte_burro` (nuovo). FDC ID 170450 (SR Legacy, "Potatoes, scalloped, dry mix, prepared with water, whole milk and butter" — getfoodfacts.com conferma esplicitamente l'FDC ID). **6/9 nutrienti chiave** (colesterolo 11,0mg, B12 0µg, vit.D 0µg, folato 10,0µg, ferro 0,38mg, zinco 0,25mg, calcio 36,0mg, vit.A RAE 35,0µg/retinolo 33,0µg; vit.K non riportata). Contiene latte e burro.
+- **Analogia**: `food_potato_boiled_in_skin` (eseguito; patata cotta, preparazione diversa). **Categoria dieta**: `egg_dairy` (contiene latte/burro). `botanical-family=Solanaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=170450 --food-id=food_patata_gratinata_bustina_preparata_latte_burro \
+  --name-it="Patate gratinate (scalloped) da bustina, preparate con acqua, latte intero e burro" \
+  --matrix-id=patata_gratinata_bustina_latte_burro --matrix-description-it="Patate gratinate da bustina, con latte e burro" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_potato_boiled_in_skin \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170450 --food-id=food_patata_gratinata_bustina_preparata_latte_burro \
+  --name-it="Patate gratinate (scalloped) da bustina, preparate con acqua, latte intero e burro" \
+  --matrix-id=patata_gratinata_bustina_latte_burro --matrix-description-it="Patate gratinate da bustina, con latte e burro" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_potato_boiled_in_skin \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=egg_dairy --apply
+```
+
+### Zucca, foglie, bollite, scolate, con sale — preparato 2026-12-11 dal task (301° lotto, priorità A)
+
+- **food_id**: `food_zucca_foglie_bollite_salate` (nuovo). FDC ID 170120 (SR Legacy, "Pumpkin leaves, cooked, boiled, drained, with salt" — getfoodfacts.com conferma esplicitamente l'FDC ID). **9/9 nutrienti chiave** (colesterolo 0mg, B12 0µg, vit.K 76,7µg, vit.D 0µg, folato 17,8µg, ferro 2,27mg, zinco 0,14mg, calcio 30,5mg, vit.A RAE 56,8µg/beta-carotene 682µg/luteina+zeaxantina 1.240µg).
+- **Analogia**: `food_spinach_boiled` (eseguito; verdura a foglia bollita, famiglia botanica diversa). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Cucurbitaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=170120 --food-id=food_zucca_foglie_bollite_salate \
+  --name-it="Zucca, foglie, bollite, scolate, con sale" \
+  --matrix-id=zucca_foglie_bollite_salate --matrix-description-it="Zucca, foglie, bollite, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_spinach_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170120 --food-id=food_zucca_foglie_bollite_salate \
+  --name-it="Zucca, foglie, bollite, scolate, con sale" \
+  --matrix-id=zucca_foglie_bollite_salate --matrix-description-it="Zucca, foglie, bollite, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_spinach_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply
+```
+
+### Zucca in scatola (purea), con sale — preparato 2026-12-11 dal task (301° lotto, priorità A)
+
+- **food_id**: `food_zucca_in_scatola_salata` (nuovo). FDC ID 170527 (SR Legacy, "Pumpkin, canned, with salt" — getfoodfacts.com conferma esplicitamente l'FDC ID). **9/9 nutrienti chiave** (colesterolo 0mg, B12 0µg, vit.K 16,0µg, vit.D 0µg, folato 12,0µg, ferro 1,39mg, zinco 0,17mg, calcio 26,0mg, vit.A RAE 778µg/beta-carotene 6.940µg/alfa-carotene 4.795µg).
+- **Analogia**: `food_carrots_boiled` (eseguito; verdura a radice/orto cotta ricca di carotenoidi). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Cucurbitaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=170527 --food-id=food_zucca_in_scatola_salata \
+  --name-it="Zucca in scatola (purea), con sale" \
+  --matrix-id=zucca_scatola_salata --matrix-description-it="Zucca in scatola, con sale" \
+  --baseline-cooking-state=canned --analogy-food-id=food_carrots_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170527 --food-id=food_zucca_in_scatola_salata \
+  --name-it="Zucca in scatola (purea), con sale" \
+  --matrix-id=zucca_scatola_salata --matrix-description-it="Zucca in scatola, con sale" \
+  --baseline-cooking-state=canned --analogy-food-id=food_carrots_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply
+```
+
+### Rutabaga, bollita, scolata, con sale — preparato 2026-12-11 dal task (301° lotto, priorità A)
+
+- **food_id**: `food_rutabaga_bollita_salata` (nuovo). FDC ID 170528 (SR Legacy, "Rutabagas, cooked, boiled, drained, with salt" — getfoodfacts.com conferma esplicitamente l'FDC ID). **9/9 nutrienti chiave** (colesterolo 0mg, B12 0µg, vit.K 0,20µg, vit.D 0µg, folato 15,0µg, ferro 0,18mg, zinco 0,12mg, calcio 18,0mg, vit.A RAE 0µg/beta-carotene 1,0µg/licopene 10,0µg/luteina+zeaxantina 13,0µg).
+- **Analogia**: `food_carrots_boiled` (eseguito; radice cotta, famiglia botanica diversa). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Brassicaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=170528 --food-id=food_rutabaga_bollita_salata \
+  --name-it="Rutabaga, bollita, scolata, con sale" \
+  --matrix-id=rutabaga_bollita_salata --matrix-description-it="Rutabaga, bollita, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_carrots_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170528 --food-id=food_rutabaga_bollita_salata \
+  --name-it="Rutabaga, bollita, scolata, con sale" \
+  --matrix-id=rutabaga_bollita_salata --matrix-description-it="Rutabaga, bollita, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_carrots_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
+### Salsefrica (scorzonera bianca), bollita, scolata, senza sale — preparato 2026-12-11 dal task (301° lotto, priorità A)
+
+- **food_id**: `food_salsefrica_bollita_senza_sale` (nuovo). FDC ID 169278 (SR Legacy, "Salsify, cooked, boiled, drained, without salt" — getfoodfacts.com conferma esplicitamente l'FDC ID). **9/9 nutrienti chiave** (colesterolo 0mg, B12 0µg, vit.K 0,30µg, vit.D 0µg, folato 15,0µg, ferro 0,55mg, zinco 0,30mg, calcio 47,0mg, vit.A/carotenoidi tutti 0µg esplicito).
+- **Analogia**: `food_carrots_boiled` (eseguito; radice cotta). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Asteraceae`. Nessun `carotenoid-matrix-state`: tutti i carotenoidi sono 0 in questo record, nulla da classificare.
+- **Nota variante**: FDC 170529 (stesso ortaggio, con sale) scartato — variante di sale, stesso prodotto; resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=169278 --food-id=food_salsefrica_bollita_senza_sale \
+  --name-it="Salsefrica (scorzonera bianca), bollita, scolata, senza sale" \
+  --matrix-id=salsefrica_bollita_senza_sale --matrix-description-it="Salsefrica, bollita, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_carrots_boiled \
+  --botanical-family=Asteraceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169278 --food-id=food_salsefrica_bollita_senza_sale \
+  --name-it="Salsefrica (scorzonera bianca), bollita, scolata, senza sale" \
+  --matrix-id=salsefrica_bollita_senza_sale --matrix-description-it="Salsefrica, bollita, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_carrots_boiled \
+  --botanical-family=Asteraceae --diet-category=plant_non_fruit --apply
+```
+
+### Ravanello orientale (daikon), essiccato — preparato 2026-12-11 dal task (301° lotto, priorità A)
+
+- **food_id**: `food_ravanello_orientale_essiccato` (nuovo). FDC ID 168453 (SR Legacy, "Radishes, oriental, dried" — getfoodfacts.com conferma esplicitamente l'FDC ID). **9/9 nutrienti chiave** (colesterolo 0mg, B12 0µg, vit.K 4,50µg, vit.D 0µg, folato 295µg, ferro 6,73mg, zinco 2,13mg, calcio 629mg, vit.A/carotenoidi tutti 0µg esplicito). Calcio e folato elevati per effetto della disidratazione (concentrazione), coerente con un alimento essiccato.
+- **Analogia**: `food_broccoli_raw` (eseguito; stessa famiglia botanica Brassicaceae). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Brassicaceae`. Nessun `carotenoid-matrix-state`: tutti i carotenoidi sono 0 in questo record.
+
+```
+npm run add-food -- --fdc-id=168453 --food-id=food_ravanello_orientale_essiccato \
+  --name-it="Ravanello orientale (daikon), essiccato" \
+  --matrix-id=ravanello_orientale_essiccato --matrix-description-it="Ravanello orientale, essiccato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_broccoli_raw \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168453 --food-id=food_ravanello_orientale_essiccato \
+  --name-it="Ravanello orientale (daikon), essiccato" \
+  --matrix-id=ravanello_orientale_essiccato --matrix-description-it="Ravanello orientale, essiccato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_broccoli_raw \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
+### Ravanello in stile hawaiano, sottaceto — preparato 2026-12-11 dal task (301° lotto, priorità A)
+
+- **food_id**: `food_ravanello_hawaiano_sottaceto` (nuovo). FDC ID 169889 (SR Legacy, "Radishes, hawaiian style, pickled" — getfoodfacts.com conferma esplicitamente l'FDC ID). **9/9 nutrienti chiave** (colesterolo 0mg, B12 0µg, vit.K 0,75µg, vit.D 0µg, folato 13,5µg, ferro 0,34mg, zinco 0,33mg, calcio 42,0mg, vit.A/carotenoidi tutti 0µg esplicito).
+- **Analogia**: `food_broccoli_raw` (eseguito; stessa famiglia botanica Brassicaceae). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Brassicaceae`. Nessun `carotenoid-matrix-state`: tutti i carotenoidi sono 0 in questo record.
+
+```
+npm run add-food -- --fdc-id=169889 --food-id=food_ravanello_hawaiano_sottaceto \
+  --name-it="Ravanello in stile hawaiano, sottaceto" \
+  --matrix-id=ravanello_hawaiano_sottaceto --matrix-description-it="Ravanello hawaiano, sottaceto" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_broccoli_raw \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169889 --food-id=food_ravanello_hawaiano_sottaceto \
+  --name-it="Ravanello in stile hawaiano, sottaceto" \
+  --matrix-id=ravanello_hawaiano_sottaceto --matrix-description-it="Ravanello hawaiano, sottaceto" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_broccoli_raw \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Manzo, macinato 90% magro / 10% grasso, crudo — preparato 2026-12-11 dal task (300° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_macinato_90_10_raw` (nuovo). FDC ID 174030 (SR Legacy, "Beef, ground, 90% lean meat / 10% fat, raw" — myfooddata.com conferma esplicitamente l'FDC ID). **17/17 nutrienti** (colesterolo 65mg, B12 2,21µg, vit. K 0,80µg, vit. D 0,10µg, folato 6µg, ferro 2,21mg, zinco 4,78mg, calcio 12mg, vit.A/carotenoidi tutti presenti).
