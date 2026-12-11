@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Manzo, top sirloin cap steak, disossato, magro, tutte le qualità, cotto alla griglia — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_top_sirloin_cap_magro_cotto_griglia` (nuovo, zero occorrenze). FDC ID 172170 (SR Legacy, "Beef, loin, top sirloin cap steak, boneless, separable lean only, trimmed to 1/8" fat, all grades, cooked, grilled" — getfoodfacts.com conferma esplicitamente l'FDC ID). **16/17 nutrienti** (energia 181kcal/100g, proteine 28,3g, grassi 7,23g, colesterolo 84,0mg, B12 2,74µg, vit.K 1,60µg, vit.D 0,10µg, folato 7,00µg, ferro 2,02mg, zinco 5,61mg, calcio 17,0mg, vit.A RAE 2,00µg, carotenoidi tutti 0µg espliciti, selenio 35,3µg, vit.C 0mg; manca solo conferma indipendente dell'energia in kcal/100g, il resto quadra).
+- **Analogia**: `food_manzo_filetto_magro_cotto` (eseguito; stesso tipo di taglio magro bovino, cotto alla griglia — nessun taglio "sirloin" risulta ancora eseguito sul DB reale). **Categoria dieta**: `meat_fish` (carne bovina). **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=172170 --food-id=food_manzo_top_sirloin_cap_magro_cotto_griglia \
+  --name-it="Manzo, top sirloin cap steak, disossato, magro, tutte le qualità, cotto alla griglia" \
+  --matrix-id=manzo_top_sirloin_cap_magro_allgrades_cotto_griglia --matrix-description-it="Manzo, top sirloin cap steak, magro, cotto alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_filetto_magro_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172170 --food-id=food_manzo_top_sirloin_cap_magro_cotto_griglia \
+  --name-it="Manzo, top sirloin cap steak, disossato, magro, tutte le qualità, cotto alla griglia" \
+  --matrix-id=manzo_top_sirloin_cap_magro_allgrades_cotto_griglia --matrix-description-it="Manzo, top sirloin cap steak, magro, cotto alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_filetto_magro_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, lombata (top loin, senza "steak"), lean and fat tutte le qualità, cotto alla griglia — preparato 2026-12-11 dal task (303° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_top_loin_lean_fat_allgrades_cotto_griglia` (nuovo). FDC ID 169539 (SR Legacy, "Beef, loin, top loin, separable lean and fat, trimmed to 1/8" fat, all grades, cooked, grilled" — getfoodfacts.com conferma esplicitamente l'FDC ID in URL e nel contenuto). **16/16 nutrienti verificati** (energia 264kcal, proteine 26,4g, grassi 16,8g, carb 0g, colesterolo 88,0mg, B12 1,56µg, vit.K 1,60µg, vit.D 0,30µg, folato 8,00µg, ferro 1,69mg, zinco 4,75mg, calcio 19,0mg, vit.A RAE 0µg esplicito, beta-carotene 0µg esplicito, selenio 28,5µg, vit.C 0mg).
