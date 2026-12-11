@@ -16,6 +16,168 @@
 
 ## Pronti
 
+### Manzo, chuck, under blade pot roast, disossato, separabile magro, trim 0", all grades, cotto (brasato) — preparato 2026-12-11 dal task (295° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_under_blade_pot_roast_lo_cotto` (nuovo, zero occorrenze; rappresentante di un cluster da 9 varianti grado/trim/sotto-taglio tutte "cooked, braised" — pot roast lean-only 3 gradi, steak lean+fat 3 gradi, steak lean-only 3 gradi — 8 scartate come ⚠, vedi coda). FDC ID 169444 (SR Legacy — pagina `getfoodfacts.com/food/beef-chuck-under-blade-pot-roast-boneless-separable-lean-only-trimmed-to-0-fat-a-169444` dedicata e pulita, FDC e dataType espliciti). **17/17 nutrienti**, nessun valore mancante (vitamina K 1,60µg, B12 3,39µg, sodio 65,0mg basso, nessun segnale di salamoia).
+- **Analogia**: `food_beef_ground_cooked` (golden set originale, eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=169444 --food-id=food_manzo_chuck_under_blade_pot_roast_lo_cotto \
+  --name-it="Manzo, chuck, under blade pot roast, disossato, separabile magro, trim 0\", all grades, cotto (brasato)" \
+  --matrix-id=manzo_chuck_under_blade_pot_roast_lo_cotto --matrix-description-it="Manzo, chuck under blade pot roast, magro, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169444 --food-id=food_manzo_chuck_under_blade_pot_roast_lo_cotto \
+  --name-it="Manzo, chuck, under blade pot roast, disossato, separabile magro, trim 0\", all grades, cotto (brasato)" \
+  --matrix-id=manzo_chuck_under_blade_pot_roast_lo_cotto --matrix-description-it="Manzo, chuck under blade pot roast, magro, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, composito di tagli al dettaglio, disossato, separabile magro+grasso, trim 0", all grades, crudo — preparato 2026-12-11 dal task (295° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_composito_tagli_misti_raw` (nuovo, zero occorrenze; distinto da `food_beef_ground_raw` già eseguito — quello è manzo macinato 85/15, questo è il composito generico "trimmed retail cuts" dell'USDA, categoria diversa). FDC ID 174757 (SR Legacy — pagina `rawpawiq.com/ingredient/beef-composite-of-trimmed-retail-cuts-trimmed-to-0-fat-all-grades-raw-174757` dedicata, titolo "USDA Nutrient Data (FDC 174757)", FDC esplicito). **~15/17 nutrienti** (manca beta-carotene/altri carotenoidi, non riportato su questa pagina; vitamina K1+K2 presenti, sodio 61mg basso).
+- **Analogia**: `food_beef_ground_raw` (golden set originale, eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=174757 --food-id=food_manzo_composito_tagli_misti_raw \
+  --name-it="Manzo, composito di tagli al dettaglio, disossato, separabile magro+grasso, trim 0\", all grades, crudo" \
+  --matrix-id=manzo_composito_tagli_misti_raw --matrix-description-it="Manzo, composito di tagli, magro+grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174757 --food-id=food_manzo_composito_tagli_misti_raw \
+  --name-it="Manzo, composito di tagli al dettaglio, disossato, separabile magro+grasso, trim 0\", all grades, crudo" \
+  --matrix-id=manzo_composito_tagli_misti_raw --matrix-description-it="Manzo, composito di tagli, magro+grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Vitello, composito di tagli al dettaglio, separabile magro+grasso, crudo — preparato 2026-12-11 dal task (295° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_vitello_composito_tagli_misti_magro_grasso_raw` (nuovo, zero occorrenze; distinto da `food_vitello_raw` già eseguito — quello è lo stesso composito ma trim "separable lean ONLY" FDC173817, questo è il trim "lean AND FAT" FDC173815, composizione grassa diversa, non un doppione). FDC ID 173815 (SR Legacy — pagina `rawpawiq.com/ingredient/veal-composite-of-trimmed-retail-cuts-raw-173815` dedicata, FDC esplicito). **~14/17 nutrienti** (mancano vitamina A/retinolo, vitamina C, vitamina D, vitamina K, beta-carotene, colina — non riportati su questa pagina; sodio 82mg basso).
+- **Analogia**: `food_vitello_raw` (eseguito, stesso composito generico, trim diverso — attributi categorici invariati dal trim). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=173815 --food-id=food_vitello_composito_tagli_misti_magro_grasso_raw \
+  --name-it="Vitello, composito di tagli al dettaglio, separabile magro+grasso, crudo" \
+  --matrix-id=vitello_composito_tagli_misti_mg_raw --matrix-description-it="Vitello, composito di tagli, magro+grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vitello_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173815 --food-id=food_vitello_composito_tagli_misti_magro_grasso_raw \
+  --name-it="Vitello, composito di tagli al dettaglio, separabile magro+grasso, crudo" \
+  --matrix-id=vitello_composito_tagli_misti_mg_raw --matrix-description-it="Vitello, composito di tagli, magro+grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vitello_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, macinato, 84% magro / 16% grasso, crudo — preparato 2026-12-11 dal task (295° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_macinato_84_16_raw` (nuovo, zero occorrenze; prima volta che il macinato di maiale per % magro/grasso specifico entra in questa pipeline; rappresentante del cluster "macinato crudo", 96%/4% FDC169190 scartato come ⚠ variante, vedi coda). FDC ID 168372 (SR Legacy — pagina `rawpawiq.com/ingredient/pork-ground-84-percent-lean-16-percent-fat-raw-168372` dedicata, FDC esplicito). **~14/17 nutrienti** (mancano vitamina A/RAE, vitamina C, vitamina K, beta-carotene; folato 2,00µg presente, sodio 68mg basso).
+- **Analogia**: `food_maiale_coscia_raw` (eseguito, taglio magro+grasso di maiale crudo più vicino disponibile). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=168372 --food-id=food_maiale_macinato_84_16_raw \
+  --name-it="Maiale, macinato, 84% magro / 16% grasso, crudo" \
+  --matrix-id=maiale_macinato_84_16_raw --matrix-description-it="Maiale macinato 84/16, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_coscia_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168372 --food-id=food_maiale_macinato_84_16_raw \
+  --name-it="Maiale, macinato, 84% magro / 16% grasso, crudo" \
+  --matrix-id=maiale_macinato_84_16_raw --matrix-description-it="Maiale macinato 84/16, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_coscia_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, macinato, 84% magro / 16% grasso, cotto (in padella) — preparato 2026-12-11 dal task (295° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_macinato_84_16_cotto_padella` (nuovo, zero occorrenze; rappresentante del cluster "macinato cotto" — 5 varianti scartate come ⚠: 72%/28% e 96%/4% pan-broiled, 72%/28%-84%/16%-96%/4% crumbles, vedi coda). FDC ID 168374 (SR Legacy — pagina `getfoodfacts.com/food/pork-ground-84-lean-16-fat-cooked-pan-broiled-168374` dedicata, FDC esplicito). **17/17 nutrienti** (unici a zero esplicito: retinolo/vit.A RAE/caroteni/vit.C/vit.K/acido folico — valori riportati 0 dalla fonte, coerenti con un taglio di carne, non un errore).
+- **Analogia**: `food_maiale_coscia_cotta` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=168374 --food-id=food_maiale_macinato_84_16_cotto_padella \
+  --name-it="Maiale, macinato, 84% magro / 16% grasso, cotto (in padella)" \
+  --matrix-id=maiale_macinato_84_16_cotto_padella --matrix-description-it="Maiale macinato 84/16, cotto in padella" \
+  --baseline-cooking-state=pan-fried --analogy-food-id=food_maiale_coscia_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168374 --food-id=food_maiale_macinato_84_16_cotto_padella \
+  --name-it="Maiale, macinato, 84% magro / 16% grasso, cotto (in padella)" \
+  --matrix-id=maiale_macinato_84_16_cotto_padella --matrix-description-it="Maiale macinato 84/16, cotto in padella" \
+  --baseline-cooking-state=pan-fried --analogy-food-id=food_maiale_coscia_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, frattaglie, budello (chitterlings), crudo — preparato 2026-12-11 dal task (295° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_budello_crudo` (nuovo, zero occorrenze; distinto da `food_maiale_budello_cotto` solo "pronto" dal 294° lotto, non ancora eseguito — nessun conflitto, coppia crudo/cotto dello stesso taglio). FDC ID 168266 (SR Legacy — pagina `getfoodfacts.com/food/pork-fresh-variety-meats-and-by-products-chitterlings-raw-168266` dedicata, FDC esplicito). **~15/17 nutrienti** (mancano vitamina D e vitamina K, non riportate; colesterolo 154mg e sodio 24mg bassi, coerenti con frattaglia cruda).
+- **Analogia**: `food_milza_di_maiale_raw` (eseguito, stessa categoria frattaglia di maiale cruda). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=168266 --food-id=food_maiale_budello_crudo \
+  --name-it="Maiale, frattaglie, budello (chitterlings), crudo" \
+  --matrix-id=maiale_budello_crudo --matrix-description-it="Maiale, budello, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_milza_di_maiale_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168266 --food-id=food_maiale_budello_crudo \
+  --name-it="Maiale, frattaglie, budello (chitterlings), crudo" \
+  --matrix-id=maiale_budello_crudo --matrix-description-it="Maiale, budello, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_milza_di_maiale_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, frattaglie, pancreas, cotto (brasato) — preparato 2026-12-11 dal task (295° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_pancreas_cotto_brasato` (nuovo, zero occorrenze; prima frattaglia-pancreas di maiale in questa pipeline). FDC ID 168274 (SR Legacy — pagina `getfoodfacts.com/food/pork-fresh-variety-meats-and-by-products-pancreas-cooked-braised-168274` dedicata, FDC esplicito). **~14/17 nutrienti** (mancano vitamina D, vitamina E, vitamina K, beta-carotene; vitamina B12 17,1µg alta ma coerente con una frattaglia ghiandolare cotta, non un errore; colesterolo 315mg, valore reale della fonte).
+- **Analogia**: `food_maiale_coscia_cotta` (eseguito; nessuna frattaglia cotta di maiale ancora eseguita come analogia più specifica disponibile). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=168274 --food-id=food_maiale_pancreas_cotto_brasato \
+  --name-it="Maiale, frattaglie, pancreas, cotto (brasato)" \
+  --matrix-id=maiale_pancreas_cotto_brasato --matrix-description-it="Maiale, pancreas, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_maiale_coscia_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168274 --food-id=food_maiale_pancreas_cotto_brasato \
+  --name-it="Maiale, frattaglie, pancreas, cotto (brasato)" \
+  --matrix-id=maiale_pancreas_cotto_brasato --matrix-description-it="Maiale, pancreas, cotto" \
+  --baseline-cooking-state=braised --analogy-food-id=food_maiale_coscia_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Patata Russet, polpa e buccia, cotta al forno — preparato 2026-12-11 dal task (295° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_russet_buccia_cotta_forno` (nuovo, zero occorrenze; distinto da `food_patata_russet_raw` già eseguito — qui cotta al forno con buccia). FDC ID 170030 (SR Legacy — pagina `rawpawiq.com/ingredient/potatoes-russet-flesh-and-skin-baked-170030` dedicata, FDC esplicito). **17/17 nutrienti** (record quasi completo: beta-carotene 6µg, luteina+zeaxantina 19µg, vitamina K1 2µg, folato 26µg, vitamina C 8,3mg tutti presenti).
+- **Analogia**: `food_patata_russet_raw` (eseguito, stessa varietà, stato di cottura diverso). **Categoria dieta**: `plant_non_fruit`. **botanical-family=Solanaceae**.
+
+```
+npm run add-food -- --fdc-id=170030 --food-id=food_patata_russet_buccia_cotta_forno \
+  --name-it="Patata Russet, polpa e buccia, cotta al forno" \
+  --matrix-id=patata_russet_buccia_cotta_forno --matrix-description-it="Patata Russet con buccia, cotta al forno" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_russet_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170030 --food-id=food_patata_russet_buccia_cotta_forno \
+  --name-it="Patata Russet, polpa e buccia, cotta al forno" \
+  --matrix-id=patata_russet_buccia_cotta_forno --matrix-description-it="Patata Russet con buccia, cotta al forno" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_russet_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Puff di patate, surgelati, non preparati — preparato 2026-12-11 dal task (295° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patate_puffs_surgelate_crude` (nuovo, zero occorrenze; distinto da `food_patate_puffs_surgelate_cotte` già nel lotto di esecuzione 71 — qui lo stesso prodotto surgelato ma non ancora cotto). FDC ID 170047 (SR Legacy — pagina `getfoodfacts.com/food/potato-puffs-frozen-unprepared-170047` dedicata, FDC esplicito). **~16/17 nutrienti** (mancano vitamina A/RAE/retinolo, vitamina D, vitamina B12 — zero esplicito dalla fonte, coerente con un prodotto vegetale non cotto; sodio 428mg elevato, coerente con impasto salato prima della cottura, non un errore).
+- **Analogia**: `food_patate_puffs_surgelate_cotte` (nel lotto di esecuzione 71, stesso prodotto, stato di cottura diverso). **Categoria dieta**: `plant_non_fruit`. **botanical-family=Solanaceae**.
+
+```
+npm run add-food -- --fdc-id=170047 --food-id=food_patate_puffs_surgelate_crude \
+  --name-it="Puff di patate, surgelati, non preparati" \
+  --matrix-id=patate_puffs_surgelate_crude --matrix-description-it="Puff di patate surgelati, non preparati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_patate_puffs_surgelate_cotte --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170047 --food-id=food_patate_puffs_surgelate_crude \
+  --name-it="Puff di patate, surgelati, non preparati" \
+  --matrix-id=patate_puffs_surgelate_crude --matrix-description-it="Puff di patate surgelati, non preparati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_patate_puffs_surgelate_cotte --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Manzo, chuck/spalla, pot roast o steak (under blade), disossato, separabile magro+grasso, trim 0", all grades, crudo — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_chuck_under_blade_pot_roast_lf_raw` (nuovo, zero occorrenze; distinto dal Denver Cut/under blade center steak già pronto nel 293° lotto — sotto-taglio diverso "pot roast or steak"; rappresentante unico di un cluster da 9 varianti grado/trim/cottura, 8 scartate come ⚠, vedi coda). FDC ID 170813 (SR Legacy — pagina `getfoodfacts.com/food/beef-chuck-under-blade-pot-roast-or-steak-boneless-separable-lean-and-fat-trimme-170813` dedicata e pulita, FDC e dataType espliciti). **17/17 nutrienti**, nessun valore mancante.
