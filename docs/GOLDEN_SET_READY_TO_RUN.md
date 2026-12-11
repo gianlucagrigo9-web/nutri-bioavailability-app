@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), in scatola, senza sale aggiunto — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_verdure_miste_in_scatola` (nuovo, zero occorrenze; prima voce per questo mix composito). FDC ID 169085 (SR Legacy, "Vegetables, mixed (corn, lima beans, peas, green beans, carrots) canned, no salt added" — getfoodfacts.com conferma esplicitamente FDC ID e dataType, release aprile 2026). **19/19 nutrienti** (energia 37,0kcal/100g, proteine 1,40g, grassi 0,20g, carb 7,31g, fibra 3,10g, calcio 21,0mg, ferro 0,65mg, zinco 0,51mg, magnesio 15,0mg, rame 0,10mg, selenio 0,30µg, sodio 26,0mg, vit.C 3,80mg, folato 18,0µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, beta-carotene 5670µg, alfa-carotene 2636µg, beta-criptoxantina 5,00µg, licopene 0µg esplicito, luteina+zeaxantina 493µg, vit.K 18,2µg, vit.A RAE 583µg).
+- **Analogia**: `food_mais_dolce_cotto` (eseguito, esito_lotto_15 — uno degli ingredienti principali del mix, stesso stato cotto/termotrattato). **Categoria dieta**: `plant_non_fruit` (mix di soli vegetali, nessun ingrediente animale nella descrizione USDA). **carotenoid-matrix-state**=`cooked_or_disrupted` (carotenoidi reali, prodotto in scatola termotrattato). Nessun **botanical-family** (composito multi-specie, nessuna famiglia singola — stesso precedente di `food_zuppa_di_pollo_e_verdure`).
+
+```
+npm run add-food -- --fdc-id=169085 --food-id=food_verdure_miste_in_scatola \
+  --name-it="Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), in scatola, senza sale aggiunto" \
+  --matrix-id=verdure_miste_in_scatola --matrix-description-it="Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169085 --food-id=food_verdure_miste_in_scatola \
+  --name-it="Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), in scatola, senza sale aggiunto" \
+  --matrix-id=verdure_miste_in_scatola --matrix-description-it="Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Rape, surgelate, cotte, senza sale — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_rape_surgelate_cotte` (nuovo, zero occorrenze; prima voce per la rapa comune — radice, *Brassica rapa* — distinta sia dal navone/rutabaga *Brassica napus* già coperto sia dalle foglie di rapa già coperte). FDC ID 170060 (SR Legacy, "Turnips, frozen, cooked, boiled, drained, without salt" — getfoodfacts.com conferma esplicitamente FDC ID e dataType, release aprile 2026). **19/19 nutrienti** (energia 23,0kcal/100g, proteine 1,53g, grassi 0,24g, carb 4,35g, fibra 2,00g, calcio 32,0mg, ferro 0,98mg, zinco 0,20mg, magnesio 14,0mg, rame 0,063mg, selenio 0,60µg, sodio 36,0mg, vit.C 3,90mg, folato 8,00µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, vit.K 0,10µg; tutti e 4 i carotenoidi e luteina+zeaxantina e vit.A RAE 0µg espliciti — coerente con radice bianca priva di pigmento).
