@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Zucca butternut, surgelata, cotta (bollita), senza sale — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_zucca_butternut_surgelata_cotta_bollita` (nuovo; distinto da `food_zucca_butternut_cotta` eseguito, che è fresca cotta al forno, e da `food_zucca_butternut_surgelata` eseguito, che è surgelata cruda). FDC ID 168474 (SR Legacy, "Squash, winter, butternut, frozen, cooked, boiled, without salt" — pagina myfooddata.com con riferimento FDC esplicito nella URL e nel link alla fonte USDA). **12/17 nutrienti** (energia 94kcal/240g, proteine 3g, grassi 0,17g, carb 24,1g, B12 0µg esplicito, vit.D 0µg esplicito, folato 38,4µg, ferro 1,4mg, zinco 0,29mg, calcio 45,6mg, vit.A RAE 400,8µg, selenio 1,2µg, vit.C 8,4mg; mancano vit.K e il dettaglio dei singoli carotenoidi su questa pagina).
+- **Analogia**: `food_zucca_butternut_cotta` (eseguito; stessa specie, stesso metodo di cottura bollita, differisce solo per lo stadio surgelato prima della cottura). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`cooked_or_disrupted`, **botanical-family**=`Cucurbitaceae`.
+- **Nota**: distinto dalla variante "with salt" (FDC170536, stesso prodotto con sale aggiunto) — resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=168474 --food-id=food_zucca_butternut_surgelata_cotta_bollita \
+  --name-it="Zucca butternut, surgelata, cotta (bollita), senza sale" \
+  --matrix-id=zucca_butternut_surgelata_cotta_bollita --matrix-description-it="Zucca butternut, surgelata, cotta" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_zucca_butternut_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168474 --food-id=food_zucca_butternut_surgelata_cotta_bollita \
+  --name-it="Zucca butternut, surgelata, cotta (bollita), senza sale" \
+  --matrix-id=zucca_butternut_surgelata_cotta_bollita --matrix-description-it="Zucca butternut, surgelata, cotta" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_zucca_butternut_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Zucca invernale, varietà miste, cruda — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_zucca_invernale_mista_raw` (nuovo, zero occorrenze; voce generica "all varieties", distinta dalle zucche invernali specifiche già eseguite — butternut, acorn, hubbard, a fiasco). FDC ID 170489 (SR Legacy, "Squash, winter, all varieties, raw" — pagina foodstruct.com con riferimento `fdc.nal.usda.gov/food-details/170489` esplicito nelle fonti). **13/17 nutrienti** (energia 34kcal/100g, proteine 0,95g, grassi 0,13g, carb 8,6g, B12 0µg esplicito, vit.K 1,1µg, vit.D 0µg esplicito, folato 24µg, ferro 0,58mg, zinco 0,21mg, calcio 28mg, vit.A 68µg (RAE non specificato esplicitamente ma coerente), selenio 0,4µg, vit.C 12mg; carotenoidi non riportati singolarmente dalla pagina).
