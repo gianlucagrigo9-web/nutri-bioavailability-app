@@ -16,6 +16,46 @@
 
 ## Pronti
 
+### Agnello, carré/costolette, con grasso, crudo — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_carre_con_grasso_raw` (nuovo, verificato zero occorrenze; distinto da `food_agnello_carre_raw` FDC 172493 già nel DB, che è "separable lean only, trimmed 1/4\" fat" — qui è "separable lean AND FAT, trimmed 1/8\" fat", profilo nutrizionale diverso). FDC ID 174377 (SR Legacy — link esplicito a food-details/174377/nutrients confermato da foodstruct.com). **20/20 nutrienti**.
+- **Analogia**: `food_agnello_carre_raw` (eseguita — stesso taglio anatomico, trim diverso). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174377 --food-id=food_agnello_carre_con_grasso_raw \
+  --name-it="Agnello, carré/costolette, con grasso, crudo" \
+  --matrix-id=agnello_carre_con_grasso_raw --matrix-description-it="Agnello, carré/costolette, con grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_carre_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174377 --food-id=food_agnello_carre_con_grasso_raw \
+  --name-it="Agnello, carré/costolette, con grasso, crudo" \
+  --matrix-id=agnello_carre_con_grasso_raw --matrix-description-it="Agnello, carré/costolette, con grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_carre_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Agnello, carré/costolette, con grasso, cotto (arrosto) — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_carre_con_grasso_cotto` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra). FDC ID 172552 (SR Legacy, "Lamb, rib, separable lean and fat, trimmed to 1/8\" fat, choice, cooked, roasted" — link esplicito a food-details/172552/nutrients confermato da foodstruct.com). **20/20 nutrienti**.
+- **Analogia**: `food_agnello_carre_cotta` (eseguita — stesso taglio anatomico, trim diverso). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=172552 --food-id=food_agnello_carre_con_grasso_cotto \
+  --name-it="Agnello, carré/costolette, con grasso, cotto (arrosto)" \
+  --matrix-id=agnello_carre_con_grasso_cotto --matrix-description-it="Agnello, carré/costolette, con grasso, cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_agnello_carre_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172552 --food-id=food_agnello_carre_con_grasso_cotto \
+  --name-it="Agnello, carré/costolette, con grasso, cotto (arrosto)" \
+  --matrix-id=agnello_carre_con_grasso_cotto --matrix-description-it="Agnello, carré/costolette, con grasso, cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_agnello_carre_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Maiale, lonza (top loin, bistecca), disossata, con grasso, cruda — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_maiale_lonza_top_loin_con_grasso_raw` (nuovo, verificato zero occorrenze; distinto da `food_lonza_di_maiale_raw` FDC 168230 già nel DB, che è lonza INTERA solo magra — qui è il taglio "top loin chop" disossato con grasso). FDC ID 167839 (SR Legacy — link esplicito a food-details/167839/nutrients confermato da foodstruct.com). **20/20 nutrienti**.
