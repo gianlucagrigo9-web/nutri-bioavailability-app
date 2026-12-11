@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Igname, cotto (bollito o al forno), senza sale — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_igname_cotto` (nuovo, zero occorrenze; gap "stato di cottura mancante su specie già coperta" — il crudo `food_igname_raw`, FDC170071, è solo "pronto" dal 170° lotto, non ancora eseguito, quindi non riusabile come analogia). FDC ID 170072 (SR Legacy, "Yam, cooked, boiled, drained, or baked, without salt" — getfoodfacts.com conferma esplicitamente FDC ID e dataType, release aprile 2026). **19/19 nutrienti** (energia 116kcal/100g, proteine 1,49g, grassi 0,14g, carb 27,5g, fibra 3,90g, calcio 14,0mg, ferro 0,52mg, zinco 0,20mg, magnesio 18,0mg, rame 0,15mg, selenio 0,70µg, sodio 8,00mg, vit.C 12,1mg, folato 16,0µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, beta-carotene 73,0µg, alfa-carotene/beta-criptox./licopene/luteina+zeax. 0µg espliciti, vit.K 2,30µg, vit.A RAE 6,00µg).
+- **Analogia**: `food_patata_dolce_cotta` (eseguito, esito_lotto_08 — tubero amidaceo cotto, nessuna analogia più precisa disponibile sul DB reale). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`cooked_or_disrupted` (beta-carotene reale, basso ma non-zero). **botanical-family**=`Dioscoreaceae` (fatto tassonomico diretto, genere *Dioscorea*).
+
+```
+npm run add-food -- --fdc-id=170072 --food-id=food_igname_cotto \
+  --name-it="Igname, cotto (bollito o al forno), senza sale" \
+  --matrix-id=igname_cotto --matrix-description-it="Igname, cotto (bollito o al forno), senza sale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_patata_dolce_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Dioscoreaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170072 --food-id=food_igname_cotto \
+  --name-it="Igname, cotto (bollito o al forno), senza sale" \
+  --matrix-id=igname_cotto --matrix-description-it="Igname, cotto (bollito o al forno), senza sale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_patata_dolce_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Dioscoreaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Verdure miste (mais, fagioli lima, piselli, fagiolini, carote), in scatola, senza sale aggiunto — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_verdure_miste_in_scatola` (nuovo, zero occorrenze; prima voce per questo mix composito). FDC ID 169085 (SR Legacy, "Vegetables, mixed (corn, lima beans, peas, green beans, carrots) canned, no salt added" — getfoodfacts.com conferma esplicitamente FDC ID e dataType, release aprile 2026). **19/19 nutrienti** (energia 37,0kcal/100g, proteine 1,40g, grassi 0,20g, carb 7,31g, fibra 3,10g, calcio 21,0mg, ferro 0,65mg, zinco 0,51mg, magnesio 15,0mg, rame 0,10mg, selenio 0,30µg, sodio 26,0mg, vit.C 3,80mg, folato 18,0µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, beta-carotene 5670µg, alfa-carotene 2636µg, beta-criptoxantina 5,00µg, licopene 0µg esplicito, luteina+zeaxantina 493µg, vit.K 18,2µg, vit.A RAE 583µg).
