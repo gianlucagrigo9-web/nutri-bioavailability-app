@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Foglie di rapa e rape, surgelate, crude (non preparate) — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_foglie_di_rapa_e_rape_surgelate_crude` (nuovo, zero occorrenze; controparte cruda del mix cotto preparato in questo stesso lotto). FDC ID 170470 (SR Legacy per CSV, "Turnip greens and turnips, frozen, unprepared" — pagina logixpathchef.com conferma esplicitamente FDC ID 170470 e la descrizione). **13/19 nutrienti** (energia 21kcal/100g, proteine 2,46g, grassi 0,19g, carb 3,39g, fibra 2,4g, calcio 114mg, ferro 1,63mg, zinco 0,16mg, magnesio 18mg, rame 0,051mg, selenio 0,9µg, sodio 18mg, vit.C 25,8mg, folato 41µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, vit.A RAE 305µg; **mancano** beta-carotene, alfa-carotene, beta-criptoxantina, licopene, luteina+zeaxantina, vitamina K — non riportati sulla pagina trovata, lasciati `null`, non indovinati).
+- **Analogia**: `food_foglie_di_rapa_raw` (eseguito, esito_lotto_21 — stessa specie dominante *Brassica rapa*, stesso stato crudo; non usato il cotto preparato sopra nello stesso lotto perché non ancora eseguito). **Categoria dieta**: `plant_non_fruit`. **matrix-category-calcium**=`low_oxalate` (per analogia diretta con `food_foglie_di_rapa_raw`, stessa specie). **botanical-family**=`Brassicaceae`. Nessun **carotenoid-matrix-state** (carotenoidi non riportati sulla fonte, non assunti).
+
+```
+npm run add-food -- --fdc-id=170470 --food-id=food_foglie_di_rapa_e_rape_surgelate_crude \
+  --name-it="Foglie di rapa e rape, surgelate, crude (non preparate)" \
+  --matrix-id=foglie_di_rapa_e_rape_surgelate_crude --matrix-description-it="Foglie di rapa e rape, surgelate, crude" \
+  --baseline-cooking-state=raw --analogy-food-id=food_foglie_di_rapa_raw \
+  --matrix-category-calcium=low_oxalate --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170470 --food-id=food_foglie_di_rapa_e_rape_surgelate_crude \
+  --name-it="Foglie di rapa e rape, surgelate, crude (non preparate)" \
+  --matrix-id=foglie_di_rapa_e_rape_surgelate_crude --matrix-description-it="Foglie di rapa e rape, surgelate, crude" \
+  --baseline-cooking-state=raw --analogy-food-id=food_foglie_di_rapa_raw \
+  --matrix-category-calcium=low_oxalate --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Igname, cotto (bollito o al forno), senza sale — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_igname_cotto` (nuovo, zero occorrenze; gap "stato di cottura mancante su specie già coperta" — il crudo `food_igname_raw`, FDC170071, è solo "pronto" dal 170° lotto, non ancora eseguito, quindi non riusabile come analogia). FDC ID 170072 (SR Legacy, "Yam, cooked, boiled, drained, or baked, without salt" — getfoodfacts.com conferma esplicitamente FDC ID e dataType, release aprile 2026). **19/19 nutrienti** (energia 116kcal/100g, proteine 1,49g, grassi 0,14g, carb 27,5g, fibra 3,90g, calcio 14,0mg, ferro 0,52mg, zinco 0,20mg, magnesio 18,0mg, rame 0,15mg, selenio 0,70µg, sodio 8,00mg, vit.C 12,1mg, folato 16,0µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, beta-carotene 73,0µg, alfa-carotene/beta-criptox./licopene/luteina+zeax. 0µg espliciti, vit.K 2,30µg, vit.A RAE 6,00µg).
