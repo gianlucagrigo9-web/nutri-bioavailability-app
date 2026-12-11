@@ -16,6 +16,46 @@
 
 ## Pronti
 
+### Patate, intere, surgelate, cotte bollite e scolate, senza sale — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_intera_surgelata_bollita_senza_sale` (nuovo, zero occorrenze; distinto da `food_patata_bollita_senza_buccia_senza_sale` eseguito — qui prodotto surgelato pre-lavorato, non patata fresca). FDC ID 170049 (SR Legacy, "Potatoes, frozen, whole, cooked, boiled, drained, without salt" — pagina `getfoodfacts.com/food/potatoes-frozen-whole-cooked-boiled-drained-without-salt-170049` dedicata, FDC esplicito). **14/16 nutrienti** (mancano vitamina K e carotenoidi; colesterolo 0mg esplicito, folato 8µg, vit. C 9,40mg presenti). Versione "con sale" (FDC170116) non preparata questo turno — variante, vedi coda.
+- **Analogia**: `food_patata_bollita_senza_buccia_senza_sale` (eseguito, stesso stato bollito/scolato senza sale, patata fresca vs surgelata). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Solanaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=170049 --food-id=food_patata_intera_surgelata_bollita_senza_sale \
+  --name-it="Patate, intere, surgelate, cotte bollite e scolate, senza sale" \
+  --matrix-id=patata_intera_surgelata_bollita --matrix-description-it="Patate intere surgelate, bollite senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_patata_bollita_senza_buccia_senza_sale \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170049 --food-id=food_patata_intera_surgelata_bollita_senza_sale \
+  --name-it="Patate, intere, surgelate, cotte bollite e scolate, senza sale" \
+  --matrix-id=patata_intera_surgelata_bollita --matrix-description-it="Patate intere surgelate, bollite senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_patata_bollita_senza_buccia_senza_sale \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Patate, hash brown, surgelate, semplici, non preparate — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_hashbrown_surgelata_non_preparata` (nuovo, zero occorrenze). FDC ID 170043 (SR Legacy, "Potatoes, hash brown, frozen, plain, unprepared" — pagina `getfoodfacts.com/food/potatoes-hash-brown-frozen-plain-unprepared-170043` dedicata, FDC esplicito). **12/16 nutrienti** (mancano colesterolo, vitamina K e carotenoidi espliciti; vit. B12 0µg esplicito, folato 4µg, vit. C 8,20mg presenti). Versione preparata/pan-fried (FDC170044) senza pagina FDC-confermata trovata, ⚠ (vedi coda).
+- **Analogia**: `food_patata_fritta_steak_fries_surgelata` (pronto in questo stesso lotto, stesso tipo prodotto patata surgelata pre-lavorata). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Solanaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (prodotto già grattugiato/pre-lavorato).
+
+```
+npm run add-food -- --fdc-id=170043 --food-id=food_patata_hashbrown_surgelata_non_preparata \
+  --name-it="Patate, hash brown, surgelate, semplici, non preparate" \
+  --matrix-id=patata_hashbrown_surgelata --matrix-description-it="Patate hash brown surgelate, non preparate" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_patata_fritta_steak_fries_surgelata \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170043 --food-id=food_patata_hashbrown_surgelata_non_preparata \
+  --name-it="Patate, hash brown, surgelate, semplici, non preparate" \
+  --matrix-id=patata_hashbrown_surgelata --matrix-description-it="Patate hash brown surgelate, non preparate" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_patata_fritta_steak_fries_surgelata \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Patate, fritte tipo "steak fries", surgelate, salate in lavorazione, come acquistate (non cotte) — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
 
 - **food_id**: `food_patata_fritta_steak_fries_surgelata` (nuovo, zero occorrenze; distinto da `food_patatine_fritte_fast_food` eseguito — qui prodotto surgelato pre-fritto non ancora cotto in casa). FDC ID 168444 (SR Legacy, "Potatoes, french fried, steak fries, salt added in processing, frozen, as purchased" — pagina `getfoodfacts.com/food/potatoes-french-fried-steak-fries-salt-added-in-processing-frozen-as-purchased-168444` dedicata, FDC esplicito). **16/16 nutrienti, record completo** (vit. K 1,80µg fillochinone, folato 38µg, vit. C 18,4mg, beta-carotene 2µg).
