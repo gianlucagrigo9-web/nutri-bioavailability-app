@@ -16,7 +16,7 @@
 
 ## Pronti
 
-### Manzo, macinato 90% magro / 10% grasso, crudo — preparato 2026-12-11 dal task (298° lotto, dalla lista USDA checklist, priorità A)
+### Manzo, macinato 90% magro / 10% grasso, crudo — preparato 2026-12-11 dal task (300° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_macinato_90_10_raw` (nuovo). FDC ID 174030 (SR Legacy, "Beef, ground, 90% lean meat / 10% fat, raw" — myfooddata.com conferma esplicitamente l'FDC ID). **17/17 nutrienti** (colesterolo 65mg, B12 2,21µg, vit. K 0,80µg, vit. D 0,10µg, folato 6µg, ferro 2,21mg, zinco 4,78mg, calcio 12mg, vit.A/carotenoidi tutti presenti).
 - **Analogia**: `food_beef_ground_raw` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
@@ -36,7 +36,7 @@ npm run add-food -- --fdc-id=174030 --food-id=food_manzo_macinato_90_10_raw \
   --is-heme-iron --diet-category=meat_fish --apply
 ```
 
-### Manzo, macinato 90% magro / 10% grasso, hamburger cotto alla griglia (broiled) — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Manzo, macinato 90% magro / 10% grasso, hamburger cotto alla griglia (broiled) — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_manzo_macinato_90_10_cotto_griglia` (nuovo). FDC ID 174031 (SR Legacy, "Beef, ground, 90% lean meat / 10% fat, patty, cooked, broiled" — myfooddata.com conferma l'FDC ID). **17/17 nutrienti** (colesterolo 88mg, B12 2,6µg, vit. K 1,1µg, vit. D 0 [esplicito], folato 8µg, ferro 2,7mg, zinco 6,4mg, calcio 13mg).
 - **Analogia**: `food_beef_ground_cooked` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
@@ -57,7 +57,7 @@ npm run add-food -- --fdc-id=174031 --food-id=food_manzo_macinato_90_10_cotto_gr
   --is-heme-iron --diet-category=meat_fish --apply
 ```
 
-### Manzo, macinato 93% magro / 7% grasso, crudo — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Manzo, macinato 93% magro / 7% grasso, crudo — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_manzo_macinato_93_7_raw` (nuovo). FDC ID 173110 (SR Legacy, "Beef, ground, 93% lean meat / 7% fat, raw" — myfooddata.com conferma l'FDC ID). **17/17 nutrienti** (colesterolo 63mg, B12 2,2µg, vit. K 0,50µg, vit. D 0,10µg, folato 5µg, ferro 2,3mg, zinco 5,0mg, calcio 10mg).
 - **Analogia**: `food_beef_ground_raw` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
@@ -77,7 +77,7 @@ npm run add-food -- --fdc-id=173110 --food-id=food_manzo_macinato_93_7_raw \
   --is-heme-iron --diet-category=meat_fish --apply
 ```
 
-### Manzo, macinato 93% magro / 7% grasso, hamburger cotto alla griglia — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Manzo, macinato 93% magro / 7% grasso, hamburger cotto alla griglia — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_manzo_macinato_93_7_cotto_griglia` (nuovo). FDC ID 174752 (SR Legacy, "Beef, ground, 93% lean meat / 7% fat, patty, cooked, broiled" — freefoodlabels.com conferma nome e numero [etichettato "NBD ID", stessa numerazione SR Legacy]). **8/8 nutrienti chiave verificati** (colesterolo 88mg, B12 2,51µg, vit. K 1,2µg, folato 7µg, ferro 2,78mg, zinco 6,41mg, calcio 9mg; vit. D riportata in modo incoerente sulla pagina — 2 IU vs 0µg — trattata come presente ma da ricontrollare in fase di verifica umana).
 - **Analogia**: `food_beef_ground_cooked` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
@@ -98,7 +98,7 @@ npm run add-food -- --fdc-id=174752 --food-id=food_manzo_macinato_93_7_cotto_gri
   --is-heme-iron --diet-category=meat_fish --apply
 ```
 
-### Manzo, macinato 95% magro / 5% grasso, crudo — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Manzo, macinato 95% magro / 5% grasso, crudo — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_manzo_macinato_95_5_raw` (nuovo). FDC ID 171790 (SR Legacy, "Beef, ground, 95% lean meat / 5% fat, raw" — rawpawiq.com conferma l'FDC ID, fonte USDA SR Legacy). **17/17 nutrienti** (colesterolo 62mg, B12 2,24µg, vit. K 0,30µg, vit. D 0,10µg, folato 5µg, ferro 2,38mg, zinco 5,09mg, calcio 9mg).
 - **Analogia**: `food_beef_ground_raw` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
@@ -118,7 +118,7 @@ npm run add-food -- --fdc-id=171790 --food-id=food_manzo_macinato_95_5_raw \
   --is-heme-iron --diet-category=meat_fish --apply
 ```
 
-### Manzo, macinato 95% magro / 5% grasso, hamburger cotto alla griglia — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Manzo, macinato 95% magro / 5% grasso, hamburger cotto alla griglia — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_manzo_macinato_95_5_cotto_griglia` (nuovo). FDC ID 171791 (SR Legacy, "Beef, ground, 95% lean meat / 5% fat, patty, cooked, broiled" — rawpawiq.com conferma l'FDC ID). **17/17 nutrienti** (colesterolo 88mg, B12 2,47µg, vit. K 1,30µg, vit. D 2 IU, folato 7µg, ferro 2,83mg, zinco 6,43mg, calcio 7mg).
 - **Analogia**: `food_beef_ground_cooked` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
@@ -139,7 +139,7 @@ npm run add-food -- --fdc-id=171791 --food-id=food_manzo_macinato_95_5_cotto_gri
   --is-heme-iron --diet-category=meat_fish --apply
 ```
 
-### Manzo, macinato 97% magro / 3% grasso, crudo — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Manzo, macinato 97% magro / 3% grasso, crudo — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_manzo_macinato_97_3_raw` (nuovo). FDC ID 173111 (SR Legacy, "Beef, ground, 97% lean meat / 3% fat, raw" — microgramapp.com conferma l'FDC ID). **16/17 nutrienti** (B12 2,3µg, vit. K 0,10µg, vit. D 0,10µg, folato 4µg, ferro 2,4mg, zinco 5,2mg, calcio 8mg; manca solo colesterolo, non mostrato dalla pagina).
 - **Analogia**: `food_beef_ground_raw` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
@@ -160,7 +160,7 @@ npm run add-food -- --fdc-id=173111 --food-id=food_manzo_macinato_97_3_raw \
   --is-heme-iron --diet-category=meat_fish --apply
 ```
 
-### Vitello, fegato, cotto in padella (pan-fried) — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Vitello, fegato, cotto in padella (pan-fried) — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_fegato_di_vitello_cotto_padella` (nuovo; distinto da `food_fegato_di_vitello_cotto` già eseguito, che è la versione brasata). FDC ID 174358 (SR Legacy, "Veal, variety meats and by-products, liver, cooked, pan-fried" — logixpathchef.com conferma l'FDC ID). **17/17 nutrienti** (colesterolo 485mg, B12 72,5µg, vit. K 1,6µg, vit. D 0 [esplicito], folato 350µg, ferro 5,98mg, zinco 11,9mg, calcio 7mg).
 - **Analogia**: `food_fegato_di_vitello_cotto` (eseguito, stesso organo/specie, metodo di cottura diverso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
@@ -180,7 +180,7 @@ npm run add-food -- --fdc-id=174358 --food-id=food_fegato_di_vitello_cotto_padel
   --is-heme-iron --diet-category=meat_fish --apply
 ```
 
-### Patate, cotte al microonde in buccia, polpa e buccia, con sale — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Patate, cotte al microonde in buccia, polpa e buccia, con sale — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_patate_microonde_buccia_salate` (nuovo). FDC ID 170521 (SR Legacy, "Potatoes, microwaved, cooked, in skin, flesh and skin, with salt" — rawpawiq.com conferma l'FDC ID). **16/17 nutrienti** (vit. C 15,10mg, B6 0,34mg, folato 12µg, ferro 1,24mg, potassio 447mg, magnesio 27mg; manca solo vit. K, non mostrata dalla pagina).
 - **Analogia**: `food_potato_boiled_in_skin` (eseguito, stessa preparazione "in buccia"). **Categoria dieta**: `plant_non_fruit`.
@@ -200,7 +200,7 @@ npm run add-food -- --fdc-id=170521 --food-id=food_patate_microonde_buccia_salat
   --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
 ```
 
-### Patate "o'brien" (a cubetti con peperoni e cipolle), surgelate, preparate — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Patate "o'brien" (a cubetti con peperoni e cipolle), surgelate, preparate — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_patate_obrien_surgelate_preparate` (nuovo). FDC ID 170454 (SR Legacy, "Potatoes, o'brien, frozen, prepared" — getfoodfacts.com conferma l'FDC ID). **17/17 nutrienti** (vit. C 10,4mg, B6 0,38mg, folato 12µg, ferro 0,96mg, potassio 473mg, magnesio 34mg, calcio 20mg).
 - **Analogia**: `food_potato_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`.
@@ -220,7 +220,7 @@ npm run add-food -- --fdc-id=170454 --food-id=food_patate_obrien_surgelate_prepa
   --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
 ```
 
-### Patate rosse, polpa e buccia, cotte al forno — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Patate rosse, polpa e buccia, cotte al forno — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_patate_rosse_cotte_forno` (nuovo). FDC ID 170435 (SR Legacy, "Potatoes, red, flesh and skin, baked" — getfoodfacts.com conferma l'FDC ID). **17/17 nutrienti** (vit. C 12,6mg, B6 0,21mg, folato 27µg, ferro 0,70mg, potassio 545mg, magnesio 28mg).
 - **Analogia**: `food_patate_rosse_raw` (eseguito, stessa cultivar). **Categoria dieta**: `plant_non_fruit`.
@@ -240,7 +240,7 @@ npm run add-food -- --fdc-id=170435 --food-id=food_patate_rosse_cotte_forno \
   --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
 ```
 
-### Patate bianche, polpa e buccia, cotte al forno — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Patate bianche, polpa e buccia, cotte al forno — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_patate_bianche_cotte_forno` (nuovo). FDC ID 170434 (SR Legacy, "Potatoes, white, flesh and skin, baked" — rawpawiq.com conferma l'FDC ID). **17/17 nutrienti** (vit. C 12,6mg, B6 0,21mg, folato 38µg, ferro 0,64mg, potassio 544mg, magnesio 27mg).
 - **Analogia**: `food_patata_bianca_raw` (eseguito, stessa cultivar). **Categoria dieta**: `plant_non_fruit`.
@@ -260,7 +260,7 @@ npm run add-food -- --fdc-id=170434 --food-id=food_patate_bianche_cotte_forno \
   --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
 ```
 
-### Patate, arrosto, surgelate, sale aggiunto in lavorazione, non preparate — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Patate, arrosto, surgelate, sale aggiunto in lavorazione, non preparate — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_patate_arrosto_surgelate_non_preparate` (nuovo). FDC ID 170031 (SR Legacy, "Potatoes, roasted, salt added in processing, frozen, unprepared" — rawpawiq.com conferma l'FDC ID). **13/17 nutrienti** (vit. C 1,70mg, ferro 0,50mg, potassio 450mg; mancano B6, folato e magnesio, non mostrati dalla pagina — gap dichiarato, non stimato).
 - **Analogia**: `food_potato_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`.
@@ -280,7 +280,7 @@ npm run add-food -- --fdc-id=170031 --food-id=food_patate_arrosto_surgelate_non_
   --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
 ```
 
-### Patate gratinate (scalloped), fatte in casa, con burro — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Patate gratinate (scalloped), fatte in casa, con burro — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_patate_gratinate_burro` (nuovo). FDC ID 170038 (SR Legacy, "Potatoes, scalloped, home-prepared with butter" — getfoodfacts.com conferma l'FDC ID). **17/17 nutrienti** (vit. C 10,6mg, B6 0,18mg, folato 11µg, ferro 0,57mg, potassio 378mg, calcio 57mg, vit. D 0 [esplicito], colesterolo 12mg).
 - **Analogia**: `food_potato_raw` (eseguito). **Categoria dieta**: `egg_dairy` (contiene latte e burro, non rappresenta la sola patata — stesso criterio già usato per `food_zuppa_di_patate_crema`).
@@ -300,7 +300,7 @@ npm run add-food -- --fdc-id=170038 --food-id=food_patate_gratinate_burro \
   --diet-category=egg_dairy --apply
 ```
 
-### Fiori di zucca, cotti (bolliti, scolati), senza sale — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Fiori di zucca, cotti (bolliti, scolati), senza sale — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_fiori_di_zucca_cotti` (nuovo). FDC ID 169271 (SR Legacy, "Pumpkin flowers, cooked, boiled, drained, without salt" — rawpawiq.com conferma l'FDC ID). **17/17 nutrienti** (beta-carotene 1040µg, vit. A 87µg RAE, vit. C 5,00mg, folato 41µg, ferro 0,88mg, potassio 106mg, calcio 37mg).
 - **Analogia**: `food_zucca_cotta` (eseguito, stessa pianta/famiglia, organo diverso). **Categoria dieta**: `plant_non_fruit`.
@@ -320,7 +320,7 @@ npm run add-food -- --fdc-id=169271 --food-id=food_fiori_di_zucca_cotti \
   --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply
 ```
 
-### Foglie di zucca, cotte (bollite, scolate), senza sale — preparato 2026-12-11 dal task (298° lotto, priorità A)
+### Foglie di zucca, cotte (bollite, scolate), senza sale — preparato 2026-12-11 dal task (300° lotto, priorità A)
 
 - **food_id**: `food_foglie_di_zucca_cotte_senza_sale` (nuovo). FDC ID 168447 (SR Legacy, "Pumpkin leaves, cooked, boiled, drained, without salt" — rawpawiq.com conferma l'FDC ID). **17/17 nutrienti** (vit. A 80µg RAE, beta-carotene 960µg, vit. C 1,00mg, folato 25µg, ferro 3,20mg, potassio 438mg, calcio 43mg).
 - **Analogia**: `food_zucca_cotta` (eseguito, stessa pianta/famiglia, organo diverso). **Categoria dieta**: `plant_non_fruit`.
