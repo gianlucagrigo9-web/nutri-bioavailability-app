@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Zucca invernale, varietà miste, cruda — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_zucca_invernale_mista_raw` (nuovo, zero occorrenze; voce generica "all varieties", distinta dalle zucche invernali specifiche già eseguite — butternut, acorn, hubbard, a fiasco). FDC ID 170489 (SR Legacy, "Squash, winter, all varieties, raw" — pagina foodstruct.com con riferimento `fdc.nal.usda.gov/food-details/170489` esplicito nelle fonti). **13/17 nutrienti** (energia 34kcal/100g, proteine 0,95g, grassi 0,13g, carb 8,6g, B12 0µg esplicito, vit.K 1,1µg, vit.D 0µg esplicito, folato 24µg, ferro 0,58mg, zinco 0,21mg, calcio 28mg, vit.A 68µg (RAE non specificato esplicitamente ma coerente), selenio 0,4µg, vit.C 12mg; carotenoidi non riportati singolarmente dalla pagina).
+- **Analogia**: `food_zucca_butternut_raw` (eseguito; stessa famiglia botanica, zucca invernale cruda — usata come riferimento più vicino per una voce "varietà miste"). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`raw_intact`, **botanical-family**=`Cucurbitaceae`.
+
+```
+npm run add-food -- --fdc-id=170489 --food-id=food_zucca_invernale_mista_raw \
+  --name-it="Zucca invernale, varietà miste, cruda" \
+  --matrix-id=zucca_invernale_mista_raw --matrix-description-it="Zucca invernale, varietà miste, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucca_butternut_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170489 --food-id=food_zucca_invernale_mista_raw \
+  --name-it="Zucca invernale, varietà miste, cruda" \
+  --matrix-id=zucca_invernale_mista_raw --matrix-description-it="Zucca invernale, varietà miste, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucca_butternut_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Zucchine, surgelate, cotte (bollite), senza sale — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_zucchine_surgelate_cotte_bollite` (nuovo, zero occorrenze; distinto da `food_zucchine_cotte` eseguito, che è fresco cotto, e da `food_zucchine_surgelate` eseguito, che è surgelato crudo). FDC ID 168470 (SR Legacy, "Squash, summer, zucchini, includes skin, frozen, cooked, boiled, drained, without salt" — pagina myfooddata.com con URL/riferimento `fdc.nal.usda.gov/food-details/168470` esplicito). **14/17 nutrienti** (energia 38kcal/223g, proteine 2,6g, grassi 0,29g, B12 0µg esplicito, vit.K 9,4µg, vit.D 0µg esplicito, folato 17,8µg, ferro 1,1mg, zinco 0,45mg, calcio 37,9mg, vit.A RAE 20,1µg, beta-carotene 236,4µg, luteina+zeaxantina 4185,7µg, selenio 0,45µg, vit.C 8,3mg).
