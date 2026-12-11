@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Cipolle, surgelate, tritate, cotte (bollite, sgocciolate), senza sale — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cipolle_surgelate_cotte` (nuovo, verificato zero occorrenze). FDC ID 170411 (SR Legacy — link esplicito a food-details/170411/nutrients confermato da foodstruct.com). **20/20 nutrienti**.
+- **Nota**: distinto da `food_cipolle_surgelate` già nel DB (FDC 170410 = surgelate tritate NON cotte/unprepared) — qui è la versione cotta dello stesso prodotto, colma una lacuna reale. **Analogia**: `food_cipolle_cotte` (eseguita, FDC 170001 — stessa disgregazione da cottura). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Amaryllidaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=170411 --food-id=food_cipolle_surgelate_cotte \
+  --name-it="Cipolle, surgelate, tritate, cotte (bollite, sgocciolate), senza sale" \
+  --matrix-id=cipolle_surgelate_cotte --matrix-description-it="Cipolle, surgelate, cotte, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_cipolle_cotte \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170411 --food-id=food_cipolle_surgelate_cotte \
+  --name-it="Cipolle, surgelate, tritate, cotte (bollite, sgocciolate), senza sale" \
+  --matrix-id=cipolle_surgelate_cotte --matrix-description-it="Cipolle, surgelate, cotte, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_cipolle_cotte \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Cipollotto, solo foglie verdi, crudo — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_cipollotto_foglie_verdi_raw` (nuovo, verificato zero occorrenze). FDC ID 170006 (SR Legacy — pagina getfoodfacts.com/food/onions-young-green-tops-only-170006 dedicata e pulita, FDC ID e dataType "SR Legacy" citati esplicitamente). **20/20 nutrienti**.
