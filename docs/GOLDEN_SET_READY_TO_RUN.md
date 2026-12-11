@@ -16,6 +16,28 @@
 
 ## Pronti
 
+### Foglie di rapa e rape, surgelate, cotte, senza sale — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_foglie_di_rapa_e_rape_surgelate_cotte` (nuovo, zero occorrenze; prodotto misto foglie+radice, distinto sia da `food_foglie_di_rapa_cotte` (solo foglie, FDC170466) sia da `food_rapa_*` non ancora coperto). FDC ID 170062 (SR Legacy, "Turnip greens and turnips, frozen, cooked, boiled, drained, without salt" — getfoodfacts.com conferma esplicitamente FDC ID e dataType, release aprile 2026). **19/19 nutrienti** (energia 35,0kcal/100g, proteine 2,99g, grassi 0,38g, carb 4,85g, fibra 3,10g, calcio 128mg, ferro 1,75mg, zinco 0,37mg, magnesio 24,0mg, rame 0,13mg, selenio 1,10µg, sodio 19,0mg, vit.C 18,2mg, folato 33,0µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, beta-carotene 5167µg, alfa-carotene/licopene/beta-criptox. 0µg espliciti, luteina+zeaxantina 9532µg, vit.K 415µg, vit.A RAE 431µg).
+- **Analogia**: `food_foglie_di_rapa_cotte` (eseguito, esito_lotto_36 — stessa specie dominante *Brassica rapa*, stesso stato cotto). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`cooked_or_disrupted` (carotenoidi reali). **matrix-category-calcium**=`low_oxalate` (per analogia diretta con `food_foglie_di_rapa_raw`, stessa specie). **botanical-family**=`Brassicaceae`.
+
+```
+npm run add-food -- --fdc-id=170062 --food-id=food_foglie_di_rapa_e_rape_surgelate_cotte \
+  --name-it="Foglie di rapa e rape, surgelate, cotte, senza sale" \
+  --matrix-id=foglie_di_rapa_e_rape_surgelate_cotte --matrix-description-it="Foglie di rapa e rape, surgelate, cotte, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_foglie_di_rapa_cotte \
+  --carotenoid-matrix-state=cooked_or_disrupted --matrix-category-calcium=low_oxalate \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170062 --food-id=food_foglie_di_rapa_e_rape_surgelate_cotte \
+  --name-it="Foglie di rapa e rape, surgelate, cotte, senza sale" \
+  --matrix-id=foglie_di_rapa_e_rape_surgelate_cotte --matrix-description-it="Foglie di rapa e rape, surgelate, cotte, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_foglie_di_rapa_cotte \
+  --carotenoid-matrix-state=cooked_or_disrupted --matrix-category-calcium=low_oxalate \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Fagiolo alato, tubero, crudo — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_fagiolo_alato_tubero_raw` (nuovo, zero occorrenze). FDC ID 170070 (SR Legacy, "Winged bean tuber, raw" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **13 nutrienti su 19 valutati** (energia 148kcal/100g, proteine 11,6g, grassi 0,90g, carb 28,1g, B12 0µg esplicito, vit.D 0µg esplicito, folato 19,0µg, ferro 2,00mg, zinco 1,39mg, calcio 30,0mg, vit.A RAE 0µg esplicito, selenio 0,70µg, vit.C 0mg esplicito; mancano vit.K e i 4 carotenoidi/luteina+zeaxantina, non riportati nel record SR Legacy).
