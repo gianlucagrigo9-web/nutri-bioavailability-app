@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Rape, surgelate, cotte, senza sale — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_rape_surgelate_cotte` (nuovo, zero occorrenze; prima voce per la rapa comune — radice, *Brassica rapa* — distinta sia dal navone/rutabaga *Brassica napus* già coperto sia dalle foglie di rapa già coperte). FDC ID 170060 (SR Legacy, "Turnips, frozen, cooked, boiled, drained, without salt" — getfoodfacts.com conferma esplicitamente FDC ID e dataType, release aprile 2026). **19/19 nutrienti** (energia 23,0kcal/100g, proteine 1,53g, grassi 0,24g, carb 4,35g, fibra 2,00g, calcio 32,0mg, ferro 0,98mg, zinco 0,20mg, magnesio 14,0mg, rame 0,063mg, selenio 0,60µg, sodio 36,0mg, vit.C 3,90mg, folato 8,00µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, vit.K 0,10µg; tutti e 4 i carotenoidi e luteina+zeaxantina e vit.A RAE 0µg espliciti — coerente con radice bianca priva di pigmento).
+- **Analogia**: `food_navone_cotto` (eseguito, esito_lotto_38 — stessa famiglia Brassicaceae, ortaggio a radice cotto, stesso profilo di assenza carotenoidi). **Categoria dieta**: `plant_non_fruit`. **botanical-family**=`Brassicaceae`. Nessun **carotenoid-matrix-state** (beta-carotene 0µg esplicito, nessun segnale reale da dichiarare). Nessun **matrix-category-calcium** (nessuna fonte sull'ossalato della rapa, non indovinato, stesso precedente di `food_navone_cotto`).
+
+```
+npm run add-food -- --fdc-id=170060 --food-id=food_rape_surgelate_cotte \
+  --name-it="Rape, surgelate, cotte, senza sale" \
+  --matrix-id=rape_surgelate_cotte --matrix-description-it="Rape, surgelate, cotte, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_navone_cotto \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170060 --food-id=food_rape_surgelate_cotte \
+  --name-it="Rape, surgelate, cotte, senza sale" \
+  --matrix-id=rape_surgelate_cotte --matrix-description-it="Rape, surgelate, cotte, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_navone_cotto \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Foglie di rapa e rape, surgelate, cotte, senza sale — preparato 2026-12-11 dal task (306° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_foglie_di_rapa_e_rape_surgelate_cotte` (nuovo, zero occorrenze; prodotto misto foglie+radice, distinto sia da `food_foglie_di_rapa_cotte` (solo foglie, FDC170466) sia da `food_rapa_*` non ancora coperto). FDC ID 170062 (SR Legacy, "Turnip greens and turnips, frozen, cooked, boiled, drained, without salt" — getfoodfacts.com conferma esplicitamente FDC ID e dataType, release aprile 2026). **19/19 nutrienti** (energia 35,0kcal/100g, proteine 2,99g, grassi 0,38g, carb 4,85g, fibra 3,10g, calcio 128mg, ferro 1,75mg, zinco 0,37mg, magnesio 24,0mg, rame 0,13mg, selenio 1,10µg, sodio 19,0mg, vit.C 18,2mg, folato 33,0µg, acido folico 0µg esplicito, B12 0µg esplicito, vit.D 0µg esplicito, beta-carotene 5167µg, alfa-carotene/licopene/beta-criptox. 0µg espliciti, luteina+zeaxantina 9532µg, vit.K 415µg, vit.A RAE 431µg).
