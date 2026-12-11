@@ -16,6 +16,243 @@
 
 ## Pronti
 
+### Yogurt, vaniglia, magro, fortificato con vitamina D — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_yogurt_vaniglia_lowfat_vitd` (nuovo, verificato zero occorrenze). FDC ID 172219 (SR Legacy — getfoodfacts.com/food/yogurt-vanilla-low-fat-fortified-with-vitamin-d-172219, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 85,0kcal, proteine 4,93g, grassi 1,25g (sat 0,81g), colesterolo 5,00mg, sodio 66,0mg, carboidrati 13,8g, fibra 0g, zuccheri 13,8g, vit.C 0,80mg, vit.D 1,20µg, ferro 0,070mg, calcio 171mg, potassio 219mg, fosforo 135mg, zinco 0,83mg, magnesio 16,0mg, B12 0,53µg, folato 11,0µg, vit.K 0,10µg.
+- **Analogia**: `food_yogurt_bianco_magro_raw` (eseguito, stesso yogurt magro di base — qui gusto vaniglia e fortificazione vit.D, differenze non modellabili con i flag categorici disponibili). **Categoria dieta**: `egg_dairy`. **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172219 --food-id=food_yogurt_vaniglia_lowfat_vitd \
+  --name-it="Yogurt, vaniglia, magro, fortificato con vitamina D" \
+  --matrix-id=yogurt_vaniglia_lowfat_vitd --matrix-description-it="Yogurt, vaniglia, magro, fortificato con vitamina D" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172219 --food-id=food_yogurt_vaniglia_lowfat_vitd \
+  --name-it="Yogurt, vaniglia, magro, fortificato con vitamina D" \
+  --matrix-id=yogurt_vaniglia_lowfat_vitd --matrix-description-it="Yogurt, vaniglia, magro, fortificato con vitamina D" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Annona (sugar-apple/sweetsop), cruda — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_annona_raw` (nuovo, verificato zero occorrenze). FDC ID 168175 (SR Legacy — getfoodfacts.com/food/sugar-apples-sweetsop-raw-168175, FDC esplicito). **17/20 nutrienti** (mancano zuccheri, vit.D, vit.K — non riportati in pagina).
+- **Nutrienti** (100g): energia 94,0kcal, proteine 2,06g, grassi 0,29g (sat 0,048g), colesterolo 0mg, sodio 9,00mg, carboidrati 23,6g, fibra 4,40g, vit.C 36,3mg, ferro 0,60mg, calcio 24,0mg, potassio 247mg, fosforo 32,0mg, zinco 0,10mg, magnesio 21,0mg, B12 0µg, folato 14,0µg.
+- **Analogia**: `food_guava_raw` (eseguita, frutto tropicale a polpa morbida consumato crudo — approssimazione, nessun altro Annonaceae già nel DB). **Categoria dieta**: `fresh_fruit`. **Attributi**: `baseline-cooking-state=raw`, `carotenoid-matrix-state=raw_intact`, `botanical-family=Annonaceae`.
+
+```
+npm run add-food -- --fdc-id=168175 --food-id=food_annona_raw \
+  --name-it="Annona (sugar-apple/sweetsop), cruda" \
+  --matrix-id=annona --matrix-description-it="Annona (sugar-apple/sweetsop)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_guava_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Annonaceae --diet-category=fresh_fruit
+```
+```
+npm run add-food -- --fdc-id=168175 --food-id=food_annona_raw \
+  --name-it="Annona (sugar-apple/sweetsop), cruda" \
+  --matrix-id=annona --matrix-description-it="Annona (sugar-apple/sweetsop)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_guava_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Annonaceae --diet-category=fresh_fruit --apply
+```
+
+### Mandarini, in scatola, nel loro succo (non scolati) — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_mandarini_in_scatola_con_succo` (nuovo, verificato zero occorrenze; distinto da `food_mandarini_in_scatola` già eseguito, FDC168184, che è la versione SCOLATA). FDC ID 169106 (SR Legacy — getfoodfacts.com/food/tangerines-mandarin-oranges-canned-juice-pack-169106, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 37,0kcal, proteine 0,62g, grassi 0,030g (sat 0,0030g), colesterolo 0mg, sodio 5,00mg, carboidrati 9,57g, fibra 0,70g, zuccheri 8,87g, vit.C 34,2mg, vit.D 0µg, ferro 0,27mg, calcio 11,0mg, potassio 133mg, fosforo 10,0mg, zinco 0,51mg, magnesio 11,0mg, B12 0µg, folato 5,00µg, vit.K 0µg.
+- **Analogia**: `food_mandarini_raw` (eseguita, stesso frutto fresco). **Categoria dieta**: `plant_non_fruit` (frutta in scatola, non fresca — coerente col precedente stabilito per frutta processata). **Attributi**: `baseline-cooking-state=cooked`, `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Rutaceae`.
+- Variante NON preparata (stesso pack, sciroppo leggero invece di succo): ⚠ FDC 169924 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=169106 --food-id=food_mandarini_in_scatola_con_succo \
+  --name-it="Mandarini, in scatola, nel loro succo" \
+  --matrix-id=mandarini_in_scatola_con_succo --matrix-description-it="Mandarini, in scatola, nel loro succo (non scolati)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mandarini_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rutaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169106 --food-id=food_mandarini_in_scatola_con_succo \
+  --name-it="Mandarini, in scatola, nel loro succo" \
+  --matrix-id=mandarini_in_scatola_con_succo --matrix-description-it="Mandarini, in scatola, nel loro succo (non scolati)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mandarini_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rutaceae --diet-category=plant_non_fruit --apply
+```
+
+### Tacchino, macinato, 85% magro/15% grasso, crudo — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_macinato_85_15_raw` (nuovo, verificato zero occorrenze; distinto da `food_tacchino_macinato_raw` già eseguito, FDC171505, che non specifica la percentuale di magro). FDC ID 174493 (SR Legacy — getfoodfacts.com/food/turkey-ground-85-lean-15-fat-raw-174493, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 180kcal, proteine 16,9g, grassi 12,5g (sat 3,41g), colesterolo 78,0mg, sodio 54,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,40µg, ferro 1,32mg, calcio 33,0mg, potassio 202mg, fosforo 179mg, zinco 2,75mg, magnesio 19,0mg, B12 1,30µg, folato 6,00µg, vit.K 0µg.
+- **Analogia**: `food_tacchino_macinato_raw` (eseguito, stesso prodotto macinato generico). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174493 --food-id=food_tacchino_macinato_85_15_raw \
+  --name-it="Tacchino, macinato, 85% magro/15% grasso, crudo" \
+  --matrix-id=tacchino_macinato_85_15_raw --matrix-description-it="Tacchino, macinato, 85% magro/15% grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174493 --food-id=food_tacchino_macinato_85_15_raw \
+  --name-it="Tacchino, macinato, 85% magro/15% grasso, crudo" \
+  --matrix-id=tacchino_macinato_85_15_raw --matrix-description-it="Tacchino, macinato, 85% magro/15% grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Tacchino, macinato, 85% magro/15% grasso, cotto (in padella, sbriciolato) — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_macinato_85_15_cotto` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra). FDC ID 174494 (SR Legacy — getfoodfacts.com/food/turkey-ground-85-lean-15-fat-pan-broiled-crumbles-174494, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 258kcal, proteine 25,1g, grassi 17,4g (sat 4,57g), colesterolo 106mg, sodio 85,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,20µg, ferro 1,98mg, calcio 49,0mg, potassio 276mg, fosforo 263mg, zinco 3,56mg, magnesio 28,0mg, B12 1,60µg, folato 7,00µg, vit.K 0µg.
+- **Analogia**: `food_tacchino_macinato_cotto` (eseguito, stesso prodotto macinato generico cotto). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=pan_broiled`.
+- Variante NON preparata (stesso prodotto, a polpette/patties invece che sbriciolato): ⚠ FDC 174495 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=174494 --food-id=food_tacchino_macinato_85_15_cotto \
+  --name-it="Tacchino, macinato, 85% magro/15% grasso, cotto (in padella, sbriciolato)" \
+  --matrix-id=tacchino_macinato_85_15_cotto --matrix-description-it="Tacchino, macinato, 85% magro/15% grasso, cotto (in padella, sbriciolato)" \
+  --baseline-cooking-state=pan_broiled --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174494 --food-id=food_tacchino_macinato_85_15_cotto \
+  --name-it="Tacchino, macinato, 85% magro/15% grasso, cotto (in padella, sbriciolato)" \
+  --matrix-id=tacchino_macinato_85_15_cotto --matrix-description-it="Tacchino, macinato, 85% magro/15% grasso, cotto (in padella, sbriciolato)" \
+  --baseline-cooking-state=pan_broiled --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Tacchino, macinato, 93% magro/7% grasso, crudo — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_macinato_93_7_raw` (nuovo, verificato zero occorrenze). FDC ID 172850 (SR Legacy — getfoodfacts.com/food/turkey-ground-93-lean-7-fat-raw-172850, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 150kcal, proteine 18,7g, grassi 8,34g (sat 2,17g), colesterolo 74,0mg, sodio 69,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,40µg, ferro 1,17mg, calcio 21,0mg, potassio 213mg, fosforo 193mg, zinco 2,53mg, magnesio 21,0mg, B12 1,20µg, folato 7,00µg, vit.K 0µg.
+- **Analogia**: `food_tacchino_macinato_raw` (eseguito). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172850 --food-id=food_tacchino_macinato_93_7_raw \
+  --name-it="Tacchino, macinato, 93% magro/7% grasso, crudo" \
+  --matrix-id=tacchino_macinato_93_7_raw --matrix-description-it="Tacchino, macinato, 93% magro/7% grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172850 --food-id=food_tacchino_macinato_93_7_raw \
+  --name-it="Tacchino, macinato, 93% magro/7% grasso, crudo" \
+  --matrix-id=tacchino_macinato_93_7_raw --matrix-description-it="Tacchino, macinato, 93% magro/7% grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Tacchino, macinato, 93% magro/7% grasso, cotto (in padella, sbriciolato) — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_macinato_93_7_cotto` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra). FDC ID 172851 (SR Legacy — getfoodfacts.com/food/turkey-ground-93-lean-7-fat-pan-broiled-crumbles-172851, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 213kcal, proteine 27,1g, grassi 11,6g (sat 2,97g), colesterolo 104mg, sodio 90,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,20µg, ferro 1,56mg, calcio 31,0mg, potassio 304mg, fosforo 259mg, zinco 3,77mg, magnesio 29,0mg, B12 1,90µg, folato 7,00µg, vit.K 0µg.
+- **Analogia**: `food_tacchino_macinato_cotto` (eseguito). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=pan_broiled`.
+- Variante NON preparata (a polpette invece che sbriciolato): ⚠ FDC 174492 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=172851 --food-id=food_tacchino_macinato_93_7_cotto \
+  --name-it="Tacchino, macinato, 93% magro/7% grasso, cotto (in padella, sbriciolato)" \
+  --matrix-id=tacchino_macinato_93_7_cotto --matrix-description-it="Tacchino, macinato, 93% magro/7% grasso, cotto (in padella, sbriciolato)" \
+  --baseline-cooking-state=pan_broiled --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172851 --food-id=food_tacchino_macinato_93_7_cotto \
+  --name-it="Tacchino, macinato, 93% magro/7% grasso, cotto (in padella, sbriciolato)" \
+  --matrix-id=tacchino_macinato_93_7_cotto --matrix-description-it="Tacchino, macinato, 93% magro/7% grasso, cotto (in padella, sbriciolato)" \
+  --baseline-cooking-state=pan_broiled --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Tacchino, macinato, senza grassi, crudo — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_macinato_senza_grassi_raw` (nuovo, verificato zero occorrenze). FDC ID 172847 (SR Legacy — getfoodfacts.com/food/turkey-ground-fat-free-raw-172847, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 112kcal, proteine 23,6g, grassi 1,95g (sat 0,49g), colesterolo 55,0mg, sodio 51,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,40µg, ferro 0,77mg, calcio 3,00mg, potassio 295mg, fosforo 227mg, zinco 1,76mg, magnesio 29,0mg, B12 0,51µg, folato 8,00µg, vit.K 0µg.
+- **Analogia**: `food_tacchino_macinato_raw` (eseguito). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172847 --food-id=food_tacchino_macinato_senza_grassi_raw \
+  --name-it="Tacchino, macinato, senza grassi, crudo" \
+  --matrix-id=tacchino_macinato_senza_grassi_raw --matrix-description-it="Tacchino, macinato, senza grassi, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172847 --food-id=food_tacchino_macinato_senza_grassi_raw \
+  --name-it="Tacchino, macinato, senza grassi, crudo" \
+  --matrix-id=tacchino_macinato_senza_grassi_raw --matrix-description-it="Tacchino, macinato, senza grassi, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Tacchino, macinato, senza grassi, cotto (in padella, sbriciolato) — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_macinato_senza_grassi_cotto` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra). FDC ID 172848 (SR Legacy — getfoodfacts.com/food/turkey-ground-fat-free-pan-broiled-crumbles-172848, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 151kcal, proteine 31,7g, grassi 2,71g (sat 0,72g), colesterolo 71,0mg, sodio 61,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,20µg, ferro 1,02mg, calcio 6,00mg, potassio 357mg, fosforo 290mg, zinco 2,20mg, magnesio 35,0mg, B12 0,70µg, folato 8,00µg, vit.K 0µg.
+- **Analogia**: `food_tacchino_macinato_cotto` (eseguito). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=pan_broiled`.
+- Variante NON preparata (a polpette invece che sbriciolato): ⚠ FDC 172849 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=172848 --food-id=food_tacchino_macinato_senza_grassi_cotto \
+  --name-it="Tacchino, macinato, senza grassi, cotto (in padella, sbriciolato)" \
+  --matrix-id=tacchino_macinato_senza_grassi_cotto --matrix-description-it="Tacchino, macinato, senza grassi, cotto (in padella, sbriciolato)" \
+  --baseline-cooking-state=pan_broiled --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172848 --food-id=food_tacchino_macinato_senza_grassi_cotto \
+  --name-it="Tacchino, macinato, senza grassi, cotto (in padella, sbriciolato)" \
+  --matrix-id=tacchino_macinato_senza_grassi_cotto --matrix-description-it="Tacchino, macinato, senza grassi, cotto (in padella, sbriciolato)" \
+  --baseline-cooking-state=pan_broiled --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Manzo, reale (chuck), costine disossate, separabile magro+grasso, trim 0", all grades, crudo — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_costine_reale_disossate_raw` (nuovo, verificato zero occorrenze; distinto da `food_manzo_costine_raw`/`_cotte` già eseguiti, FDC168614/168615, che sono il taglio "rib, shortribs" — primale diverso, costata non reale). FDC ID 170826 (SR Legacy — getfoodfacts.com/food/beef-chuck-short-ribs-boneless-separable-lean-and-fat-trimmed-to-0-fat-all-grade-170826, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 235kcal, proteine 17,5g, grassi 18,3g (sat 7,98g), colesterolo 75,0mg, sodio 78,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,10µg, ferro 2,24mg, calcio 12,0mg, potassio 277mg, fosforo 165mg, zinco 7,07mg, magnesio 18,0mg, B12 3,00µg, folato 3,00µg, vit.K 1,50µg.
+- **Analogia**: `food_manzo_reale_raw` (eseguita, stesso primale chuck/reale, qui sottotaglio "short ribs disossate" con più grasso separabile). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+- Varianti NON preparate (stesso taglio, solo grado diverso): ⚠ FDC 170827 (choice), FDC 170828 (select) — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=170826 --food-id=food_manzo_costine_reale_disossate_raw \
+  --name-it="Manzo, reale (chuck), costine disossate, separabile magro e grasso, trim 0 pollici, tutti i gradi, crudo" \
+  --matrix-id=manzo_costine_reale_disossate_raw --matrix-description-it="Manzo, reale (chuck), costine disossate, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_reale_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170826 --food-id=food_manzo_costine_reale_disossate_raw \
+  --name-it="Manzo, reale (chuck), costine disossate, separabile magro e grasso, trim 0 pollici, tutti i gradi, crudo" \
+  --matrix-id=manzo_costine_reale_disossate_raw --matrix-description-it="Manzo, reale (chuck), costine disossate, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_reale_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Manzo, reale (chuck), costine disossate, separabile magro+grasso, trim 0", all grades, cotto (brasato) — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_costine_reale_disossate_cotte` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra). FDC ID 171222 (SR Legacy — getfoodfacts.com/food/beef-chuck-short-ribs-boneless-separable-lean-and-fat-trimmed-to-0-fat-all-grade-171222, FDC esplicito, metodo di cottura confermato "braised"). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 305kcal, proteine 25,5g, grassi 22,6g (sat 10,0g), colesterolo 100mg, sodio 70,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,10µg, ferro 2,70mg, calcio 14,0mg, potassio 239mg, fosforo 170mg, zinco 9,73mg, magnesio 20,0mg, B12 3,45µg, folato 6,00µg, vit.K 1,60µg.
+- **Analogia**: `food_manzo_reale_cotta` (eseguita, stesso primale chuck/reale cotto). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+- Varianti NON preparate (stesso taglio, solo grado o lean-only diverso): ⚠ FDC 171223 (choice), FDC 170825 (select), FDC 169569 (lean-only, all grades) — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=171222 --food-id=food_manzo_costine_reale_disossate_cotte \
+  --name-it="Manzo, reale (chuck), costine disossate, separabile magro e grasso, trim 0 pollici, tutti i gradi, cotto (brasato)" \
+  --matrix-id=manzo_costine_reale_disossate_cotte --matrix-description-it="Manzo, reale (chuck), costine disossate, cotto (brasato)" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_reale_cotta --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171222 --food-id=food_manzo_costine_reale_disossate_cotte \
+  --name-it="Manzo, reale (chuck), costine disossate, separabile magro e grasso, trim 0 pollici, tutti i gradi, cotto (brasato)" \
+  --matrix-id=manzo_costine_reale_disossate_cotte --matrix-description-it="Manzo, reale (chuck), costine disossate, cotto (brasato)" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_reale_cotta --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
 ### Cime di senape, cotte (bollite, senza sale) — preparato 2026-12-11 dal task (287° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_cime_di_senape_cotte` (nuovo, verificato zero occorrenze). FDC ID 169257 (SR Legacy — getfoodfacts.com/food/mustard-greens-cooked-boiled-drained-without-salt-169257, pagina dedicata con FDC esplicito). **20/20 nutrienti**.
