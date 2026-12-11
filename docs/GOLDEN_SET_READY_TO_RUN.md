@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Taro, germogli, cotti, senza sale — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_taro_germogli_cotti` (nuovo, zero occorrenze; distinto da `food_taro_germogli_raw`, che è crudo). FDC ID 169309 (SR Legacy, "Taro shoots, cooked, without salt" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **13 nutrienti su 19 valutati** (energia 14,0kcal/100g, proteine 0,73g, grassi 0,080g, carb 3,20g, B12 0µg esplicito, vit.D 0µg esplicito, folato 3,00µg, ferro 0,41mg, zinco 0,54mg, calcio 14,0mg, vit.A RAE 3,00µg, selenio 1,00µg, vit.C 18,9mg; mancano vit.K e i 4 carotenoidi/luteina+zeaxantina, non riportati nel record SR Legacy).
+- **Analogia**: `food_foglie_di_taro_cotte` (eseguito; stessa pianta, Araceae, cotta). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`cooked_or_disrupted`, **botanical-family**=`Araceae`, **baseline-cooking-state**=`boiled` (metodo non specificato dal record FDC oltre "cooked"; adottata convenzione già usata per `food_taro_cotto`).
+- **Nota**: distinta dalla variante "with salt" (FDC 170135, stesso prodotto con sale aggiunto) — resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=169309 --food-id=food_taro_germogli_cotti \
+  --name-it="Taro, germogli, cotti, senza sale" \
+  --matrix-id=taro_germogli_cotti --matrix-description-it="Taro, germogli, cotti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_foglie_di_taro_cotte \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Araceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169309 --food-id=food_taro_germogli_cotti \
+  --name-it="Taro, germogli, cotti, senza sale" \
+  --matrix-id=taro_germogli_cotti --matrix-description-it="Taro, germogli, cotti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_foglie_di_taro_cotte \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Araceae --diet-category=plant_non_fruit --apply
+```
+
 ### Patata dolce, surgelata, cotta al forno, senza sale — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_patata_dolce_surgelata_cotta_forno_senza_sale` (nuovo, zero occorrenze). FDC ID 169307 (SR Legacy, "Sweet potato, frozen, cooked, baked, without salt" — getfoodfacts.com conferma esplicitamente l'FDC ID). **17/17 nutrienti** (energia 100kcal/100g, proteine 1,71g, grassi 0,12g, carb 23,4g, B12 0µg esplicito, vit.K 2,50µg, vit.D 0µg esplicito, folato 22,0µg, ferro 0,54mg, zinco 0,30mg, calcio 35,0mg, vit.A RAE 1043µg, beta-carotene 12498µg, alfa-carotene 47,0µg, beta-criptoxantina/licopene/luteina+zeaxantina tutti 0µg espliciti, selenio 0,60µg, vit.C 9,10mg).
