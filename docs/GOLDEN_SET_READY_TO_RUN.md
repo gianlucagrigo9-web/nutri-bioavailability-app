@@ -16,6 +16,46 @@
 
 ## Pronti
 
+### Tacchino, dorso (back), solo carne (senza pelle), crudo — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_dorso_senza_pelle_raw` (nuovo, verificato zero occorrenze; distinto da `food_tacchino_dorso_con_pelle_cotto` già nel DB, che è con pelle). FDC ID 171096 (SR Legacy, "Turkey, whole, back, meat only, raw" — pagina microgramapp.com con FDC esplicito in URL e link diretto a fdc.nal.usda.gov/food-details/171096/nutrients). **15/17 nutrienti** (mancano beta-carotene e altri carotenoidi provitamina-A, assenti nelle carni).
+- **Analogia**: `food_tacchino_carne_scura_raw` (eseguita — stesso tessuto, carne scura di tacchino senza pelle). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171096 --food-id=food_tacchino_dorso_senza_pelle_raw \
+  --name-it="Tacchino, dorso (back), solo carne, crudo" \
+  --matrix-id=tacchino_dorso_senza_pelle_raw --matrix-description-it="Tacchino, dorso, solo carne, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_carne_scura_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171096 --food-id=food_tacchino_dorso_senza_pelle_raw \
+  --name-it="Tacchino, dorso (back), solo carne, crudo" \
+  --matrix-id=tacchino_dorso_senza_pelle_raw --matrix-description-it="Tacchino, dorso, solo carne, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_carne_scura_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino, dorso (back), solo carne (senza pelle), cotto (arrosto) — preparato 2026-12-11 dal task (291° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_dorso_senza_pelle_cotto` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra). FDC ID 171097 (SR Legacy, "Turkey, whole, back, meat only, cooked, roasted" — pagina rawpawiq.com, titolo "USDA Nutrient Data (FDC 171097)", FDC esplicito). **11/17 nutrienti** (mancano carboidrati, fibre, beta-carotene, vit.C, vit.K, altri carotenoidi — non mostrati su questa pagina, non necessariamente assenti nel record FDC completo).
+- **Analogia**: `food_tacchino_carne_scura_cotta` (eseguita). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=171097 --food-id=food_tacchino_dorso_senza_pelle_cotto \
+  --name-it="Tacchino, dorso (back), solo carne, cotto (arrosto)" \
+  --matrix-id=tacchino_dorso_senza_pelle_cotto --matrix-description-it="Tacchino, dorso, solo carne, cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_tacchino_carne_scura_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171097 --food-id=food_tacchino_dorso_senza_pelle_cotto \
+  --name-it="Tacchino, dorso (back), solo carne, cotto (arrosto)" \
+  --matrix-id=tacchino_dorso_senza_pelle_cotto --matrix-description-it="Tacchino, dorso, solo carne, cotto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_tacchino_carne_scura_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Germogli di fitolacca (poke/pokeberry shoots), cotti (bolliti, sgocciolati), senza sale — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_fitolacca_germogli_cotti` (nuovo, verificato zero occorrenze; pendant cotto di `food_fitolacca_germogli_raw` FDC 170432, già preparato in coda al 227° lotto ma non ancora eseguito — stessa nota di trasparenza: pianta tossica se consumata cruda, tradizionalmente bollita due volte, qui è proprio la preparazione cotta/sicura). FDC ID 170433 (SR Legacy — pagina getfoodfacts.com/food/pokeberry-shoots-poke-cooked-boiled-drained-without-salt-170433 dedicata e pulita, FDC e dataType espliciti). **20/20 nutrienti**.
