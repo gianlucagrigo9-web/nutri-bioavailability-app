@@ -16,6 +16,182 @@
 
 ## Pronti
 
+### Cime di senape, cotte (bollite, senza sale) — preparato 2026-12-11 dal task (287° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cime_di_senape_cotte` (nuovo, verificato zero occorrenze). FDC ID 169257 (SR Legacy — getfoodfacts.com/food/mustard-greens-cooked-boiled-drained-without-salt-169257, pagina dedicata con FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 26,0kcal, proteine 2,56g, grassi 0,47g (sat 0,012g), colesterolo 0mg, sodio 9,00mg, carboidrati 4,51g, fibra 2,00g, zuccheri 1,41g, vit.C 25,3mg, vit.D 0µg, ferro 0,87mg, calcio 118mg, potassio 162mg, fosforo 42,0mg, zinco 0,22mg, magnesio 13,0mg, B12 0µg, folato 9,00µg, vit.K 593µg.
+- **Analogia**: `food_foglie_di_rapa_raw` (eseguita, parente botanico più vicino fra le Brassicaceae già coperte, stesso bucket low_oxalate; stato cotto impostato direttamente in base al dato reale, non copiato dall'analogia). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `matrix-category-calcium=low_oxalate`, `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Brassicaceae`, `baseline-cooking-state=boiled`.
+- Varianti NON preparate (stesso cluster, variante di sale/surgelazione): ⚠ FDC 170503 (con sale) e FDC 170504 (surgelate, con sale) — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=169257 --food-id=food_cime_di_senape_cotte \
+  --name-it="Cime di senape, cotte (bollite, senza sale)" \
+  --matrix-id=cime_di_senape_cotte --matrix-description-it="Cime di senape, cotte (bollite, senza sale)" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_foglie_di_rapa_raw \
+  --matrix-category-calcium=low_oxalate --carotenoid-matrix-state=cooked_or_disrupted \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169257 --food-id=food_cime_di_senape_cotte \
+  --name-it="Cime di senape, cotte (bollite, senza sale)" \
+  --matrix-id=cime_di_senape_cotte --matrix-description-it="Cime di senape, cotte (bollite, senza sale)" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_foglie_di_rapa_raw \
+  --matrix-category-calcium=low_oxalate --carotenoid-matrix-state=cooked_or_disrupted \
+  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli alati, semi maturi, cotti (bolliti, senza sale) — preparato 2026-12-11 dal task (287° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fagioli_alati_maturi_cotti` (nuovo, verificato zero occorrenze; pendant cotto di `food_fagioli_alati_maturi_raw` FDC174283 preparato nel 286° lotto, non ancora eseguito — non usabile come analogia perché non eseguito, vedi sotto). FDC ID 172453 (SR Legacy — tools.myfooddata.com/nutrition-facts/172453/wt1, FDC non citato esplicitamente nel testo, solo nell'URL, descrizione testuale identica). **13/20 nutrienti** 🟡 (mancano fibra, zuccheri, vit.D, vit.K; FDC solo da URL).
+- **Nutrienti** (100g, derivati da porzione 172g): energia 147kcal, proteine 10,6g, grassi 5,8g (sat 0,8g), colesterolo 0mg, sodio 13,0mg, carboidrati 14,9g, vit.C 0mg, ferro 4,3mg, calcio 142,0mg, potassio 280,0mg, fosforo 153,0mg, zinco 1,5mg, magnesio 54,0mg, B12 0µg, folato 10,0µg.
+- **Analogia**: `food_fagioli_alati_boiled` (eseguita, stessa specie *Psophocarpus tetragonolobus*, semi IMMATURI bolliti — maturità diversa ma stato di cottura e famiglia coincidono). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=boiled`.
+- Variante NON preparata: ⚠ FDC 172477 (con sale) — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=172453 --food-id=food_fagioli_alati_maturi_cotti \
+  --name-it="Fagioli alati, semi maturi, cotti (bolliti, senza sale)" \
+  --matrix-id=fagioli_alati_maturi_cotti --matrix-description-it="Fagioli alati, semi maturi, cotti (bolliti, senza sale)" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_alati_boiled \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172453 --food-id=food_fagioli_alati_maturi_cotti \
+  --name-it="Fagioli alati, semi maturi, cotti (bolliti, senza sale)" \
+  --matrix-id=fagioli_alati_maturi_cotti --matrix-description-it="Fagioli alati, semi maturi, cotti (bolliti, senza sale)" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_alati_boiled \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli asparago (yardlong bean), semi maturi, cotti (bolliti, senza sale) — preparato 2026-12-11 dal task (287° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fagioli_asparago_cotti` (nuovo, verificato zero occorrenze; pendant cotto esatto di `food_fagioli_asparago_raw` FDC174281 già eseguito — stessa specie, stessa maturità, solo stato di cottura diverso). FDC ID 174282 (SR Legacy — tools.myfooddata.com/print/174282/wt1, FDC non citato esplicitamente nel testo, solo nell'URL, descrizione testuale identica). **14/20 nutrienti** 🟡 (mancano zuccheri, zinco, magnesio, B12, folato, vit.K; FDC solo da URL).
+- **Nutrienti** (100g, derivati da porzione 171g): energia 118kcal, proteine 8,3g, grassi 0,45g (sat 0,12g), colesterolo 0mg, sodio 5,0mg, carboidrati 21,1g, fibra 3,8g, vit.C 0,40mg, vit.D 0µg, ferro 2,6mg, calcio 42mg, potassio 315mg, fosforo 181mg.
+- **Analogia**: `food_fagioli_asparago_raw` (eseguita, FDC174281, stessa specie e maturità, pendant crudo diretto). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Fabaceae`, `baseline-cooking-state=boiled`.
+- Variante NON preparata: ⚠ FDC 174306 (con sale) — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=174282 --food-id=food_fagioli_asparago_cotti \
+  --name-it="Fagioli asparago (yardlong bean), semi maturi, cotti (bolliti, senza sale)" \
+  --matrix-id=fagioli_asparago_cotti --matrix-description-it="Fagioli asparago (yardlong bean), semi maturi, cotti (bolliti, senza sale)" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_asparago_raw \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174282 --food-id=food_fagioli_asparago_cotti \
+  --name-it="Fagioli asparago (yardlong bean), semi maturi, cotti (bolliti, senza sale)" \
+  --matrix-id=fagioli_asparago_cotti --matrix-description-it="Fagioli asparago (yardlong bean), semi maturi, cotti (bolliti, senza sale)" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_asparago_raw \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Agnello, lombo, trimmato a 1/4 di pollice di grasso, cotto (arrosto) — preparato 2026-12-11 dal task (287° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_lombo_trim14_cotto` (nuovo, verificato zero occorrenze; distinto da `food_agnello_lombo_cotto` già eseguito, che è trim 1/8", alla griglia — qui trim 1/4", arrosto). FDC ID 172490 (SR Legacy — getfoodfacts.com/food/lamb-loin-separable-lean-and-fat-trimmed-to-14-fat-choice-cooked-roasted-172490, pagina dedicata con FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 309kcal, proteine 22,6g, grassi 23,6g (sat 10,2g), colesterolo 95,0mg, sodio 64,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,10µg, ferro 2,12mg, calcio 18,0mg, potassio 246mg, fosforo 180mg, zinco 3,41mg, magnesio 23,0mg, B12 2,21µg, folato 19,0µg, vit.K 4,70µg (fillochinone).
+- **Analogia**: `food_agnello_lombo_cotto` (eseguita, stesso taglio lombo, trim/metodo di cottura diversi ma stesso tipo di carne). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+- Variante NON preparata: ⚠ FDC 172489 (stesso trim 1/4", alla griglia invece che arrosto, variante di metodo di cottura) — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=172490 --food-id=food_agnello_lombo_trim14_cotto \
+  --name-it="Agnello, lombo, trimmato a 1/4 di pollice di grasso, cotto (arrosto)" \
+  --matrix-id=agnello_lombo_trim14_cotto --matrix-description-it="Agnello, lombo, trimmato a 1/4 di pollice di grasso, cotto (arrosto)" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_agnello_lombo_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172490 --food-id=food_agnello_lombo_trim14_cotto \
+  --name-it="Agnello, lombo, trimmato a 1/4 di pollice di grasso, cotto (arrosto)" \
+  --matrix-id=agnello_lombo_trim14_cotto --matrix-description-it="Agnello, lombo, trimmato a 1/4 di pollice di grasso, cotto (arrosto)" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_agnello_lombo_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello, coscia intera (stinco e lombata), trimmata a 1/8 di pollice di grasso, cotta (arrosto) — preparato 2026-12-11 dal task (287° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_coscia_intera_trim18_cotta` (nuovo, verificato zero occorrenze; taglio domestico US "leg, whole (shank and sirloin)" — distinto da `food_agnello_coscia_trotter_off_*` che è il taglio australiano "trotter off"). FDC ID 174373 (SR Legacy — tools.myfooddata.com/print/174373/100g, FDC non citato esplicitamente nel testo, solo nell'URL, descrizione testuale identica). **13/20 nutrienti** 🟡 (mancano zuccheri, vit.D, zinco, magnesio, B12, folato, vit.K; FDC solo da URL).
+- **Nutrienti** (100g): energia 242kcal, proteine 26,2g, grassi 14,4g (sat 5,9g), colesterolo 92mg, sodio 67mg, carboidrati 0g, fibra 0g, vit.C 0mg, ferro 2mg, calcio 10mg, potassio 319mg, fosforo 194mg.
+- **Analogia**: `food_agnello_coscia_lombata_australiano_trim18_cotto` (eseguita, FDC174404, stesso taglio generale "leg whole shank+sirloin", stesso trim 1/8", stesso metodo arrosto — solo origine/grado diversi, Australia vs USA choice). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+- Variante NON preparata (stesso taglio, trim 1/4" invece di 1/8"): ⚠ FDC 174312 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=174373 --food-id=food_agnello_coscia_intera_trim18_cotta \
+  --name-it="Agnello, coscia intera (stinco e lombata), trimmata a 1/8 di pollice di grasso, cotta (arrosto)" \
+  --matrix-id=agnello_coscia_intera_trim18_cotta --matrix-description-it="Agnello, coscia intera (stinco e lombata), trimmata a 1/8 di pollice di grasso, cotta (arrosto)" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_agnello_coscia_lombata_australiano_trim18_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174373 --food-id=food_agnello_coscia_intera_trim18_cotta \
+  --name-it="Agnello, coscia intera (stinco e lombata), trimmata a 1/8 di pollice di grasso, cotta (arrosto)" \
+  --matrix-id=agnello_coscia_intera_trim18_cotta --matrix-description-it="Agnello, coscia intera (stinco e lombata), trimmata a 1/8 di pollice di grasso, cotta (arrosto)" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_agnello_coscia_lombata_australiano_trim18_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Maiale, lonza, sirloin (chops), disossata, cotta (alla griglia/padella) — preparato 2026-12-11 dal task (287° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_sirloin_chops_cotta` (nuovo, verificato zero occorrenze; sottotaglio "chops" distinto dai "roasts" già eseguiti con FDC diverso). FDC ID 167899 (SR Legacy — tools.myfooddata.com/print/167899/wt1, FDC non citato esplicitamente nel testo, solo nell'URL, descrizione testuale identica, valori derivati da porzione 85g). **14/20 nutrienti** 🟡 (mancano zinco, magnesio, B12, folato, vit.K; FDC solo da URL).
+- **Nutrienti** (100g, derivati da porzione 85g): energia ~171kcal, proteine ~28,2g, grassi ~5,5g (sat ~1,8g), colesterolo ~76,0mg, sodio ~65,1mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D ~0,71µg, ferro ~0,87mg, calcio ~11,1mg, potassio ~420mg, fosforo ~292mg.
+- **Analogia**: `food_maiale_lonza_sirloin_disossata_cotta` (eseguita, FDC168311, stesso sottotaglio disossato, lean-only arrosto — qui lean+fat, chops). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=broiled`.
+- Variante NON preparata (stesso taglio, lean-only invece di lean+fat): ⚠ FDC 168310 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=167899 --food-id=food_maiale_lonza_sirloin_chops_cotta \
+  --name-it="Maiale, lonza, sirloin (chops), disossata, cotta (alla griglia)" \
+  --matrix-id=maiale_lonza_sirloin_chops_cotta --matrix-description-it="Maiale, lonza, sirloin (chops), disossata, cotta (alla griglia)" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_maiale_lonza_sirloin_disossata_cotta --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167899 --food-id=food_maiale_lonza_sirloin_chops_cotta \
+  --name-it="Maiale, lonza, sirloin (chops), disossata, cotta (alla griglia)" \
+  --matrix-id=maiale_lonza_sirloin_chops_cotta --matrix-description-it="Maiale, lonza, sirloin (chops), disossata, cotta (alla griglia)" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_maiale_lonza_sirloin_disossata_cotta --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Tacchino, fuso (drumstick), con soluzione aggiunta, crudo — preparato 2026-12-11 dal task (287° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_fuso_soluzione_raw` (nuovo, verificato zero occorrenze; distinto da `food_tacchino_fuso_raw` già eseguito, che NON ha soluzione aggiunta — composizione sodio/umidità diversa). FDC ID 171525 (SR Legacy — tools.myfooddata.com/print/171525/wt1, FDC non citato esplicitamente nel testo, solo nell'URL, descrizione testuale identica, valori derivati da porzione 114g). **15/20 nutrienti** 🟡 (mancano zinco, magnesio, B12, folato, vit.K; FDC solo da URL).
+- **Nutrienti** (100g, derivati da porzione 114g): energia 115kcal, proteine 19,3g, grassi 4,1g (sat 1,1g), colesterolo 79,0mg, sodio 167mg, carboidrati 0,15g, fibra 0g, zuccheri 0,10g, vit.C 0mg, vit.D 0,30µg, ferro 0,88mg, calcio 15,0mg, potassio 226mg, fosforo 191mg.
+- **Analogia**: `food_tacchino_fuso_raw` (eseguita, FDC171136, stesso taglio/specie, SENZA soluzione aggiunta — unica differenza nota, sodio più alto qui per la soluzione). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171525 --food-id=food_tacchino_fuso_soluzione_raw \
+  --name-it="Tacchino, fuso (drumstick), con soluzione aggiunta, crudo" \
+  --matrix-id=tacchino_fuso_soluzione_raw --matrix-description-it="Tacchino, fuso (drumstick), con soluzione aggiunta, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_fuso_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171525 --food-id=food_tacchino_fuso_soluzione_raw \
+  --name-it="Tacchino, fuso (drumstick), con soluzione aggiunta, crudo" \
+  --matrix-id=tacchino_fuso_soluzione_raw --matrix-description-it="Tacchino, fuso (drumstick), con soluzione aggiunta, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_fuso_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Tacchino, fuso (drumstick), con soluzione aggiunta, cotto (arrosto) — preparato 2026-12-11 dal task (287° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_fuso_soluzione_cotto` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra). FDC ID 171128 (SR Legacy — tools.myfooddata.com/nutrition-facts/171128/wt1, FDC non citato esplicitamente nel testo, solo nell'URL, descrizione testuale identica). **20/20 nutrienti** 🟡 (FDC solo da URL, altrimenti pagina completa).
+- **Nutrienti** (100g): energia 158kcal, proteine 26,1g, grassi 6,0g (sat 1,8g), colesterolo 105,1mg, sodio 201,1mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,31µg, ferro 1,07mg, calcio 16,0mg, potassio 227,1mg, fosforo 208,0mg, zinco 3,41mg, magnesio 24,0mg, B12 1,65µg, folato 8,0µg, vit.K 0µg.
+- **Analogia**: `food_tacchino_fuso_con_pelle_cotto` (eseguita, FDC171135, stesso taglio drumstick, arrosto — con pelle anziché meat-only, senza soluzione; attributi categorici comunque coincidenti). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+
+```
+npm run add-food -- --fdc-id=171128 --food-id=food_tacchino_fuso_soluzione_cotto \
+  --name-it="Tacchino, fuso (drumstick), con soluzione aggiunta, cotto (arrosto)" \
+  --matrix-id=tacchino_fuso_soluzione_cotto --matrix-description-it="Tacchino, fuso (drumstick), con soluzione aggiunta, cotto (arrosto)" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_tacchino_fuso_con_pelle_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171128 --food-id=food_tacchino_fuso_soluzione_cotto \
+  --name-it="Tacchino, fuso (drumstick), con soluzione aggiunta, cotto (arrosto)" \
+  --matrix-id=tacchino_fuso_soluzione_cotto --matrix-description-it="Tacchino, fuso (drumstick), con soluzione aggiunta, cotto (arrosto)" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_tacchino_fuso_con_pelle_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
 ### Funghi, portabella, grigliati (non esposti a UV) — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_funghi_portabella_grigliati` (nuovo, verificato zero occorrenze; controparte NON-UV della voce UV preparata in questo stesso lotto — utile confronto diretto vit.D 0,30µg qui contro ~13,1µg nella versione UV-esposta). FDC ID 169243 (SR Legacy — getfoodfacts.com/food/mushrooms-portabella-grilled-169243, pagina dedicata con FDC esplicito). **19/20 nutrienti** (vit.K non data come valore unico ma come componenti: fillochinone 0µg, usato questo come da convenzione).
