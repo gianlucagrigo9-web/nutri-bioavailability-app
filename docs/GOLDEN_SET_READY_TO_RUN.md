@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Fagiolo alato, tubero, crudo — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fagiolo_alato_tubero_raw` (nuovo, zero occorrenze). FDC ID 170070 (SR Legacy, "Winged bean tuber, raw" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **13 nutrienti su 19 valutati** (energia 148kcal/100g, proteine 11,6g, grassi 0,90g, carb 28,1g, B12 0µg esplicito, vit.D 0µg esplicito, folato 19,0µg, ferro 2,00mg, zinco 1,39mg, calcio 30,0mg, vit.A RAE 0µg esplicito, selenio 0,70µg, vit.C 0mg esplicito; mancano vit.K e i 4 carotenoidi/luteina+zeaxantina, non riportati nel record SR Legacy).
+- **Analogia**: `food_patata_dolce_raw` (eseguito; tubero crudo, nessuna analogia più precisa disponibile nel DB — nota: il fagiolo alato è un legume (Fabaceae) con proteina insolitamente alta per un tubero, 11,6g/100g, a differenza della patata dolce; l'analogia riguarda solo lo stato crudo/non disrupted, non la composizione). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`raw_intact`, **botanical-family**=`Fabaceae` (fatto tassonomico diretto — Psophocarpus tetragonolobus), **baseline-cooking-state**=`raw`.
+
+```
+npm run add-food -- --fdc-id=170070 --food-id=food_fagiolo_alato_tubero_raw \
+  --name-it="Fagiolo alato, tubero, crudo" \
+  --matrix-id=fagiolo_alato_tubero_raw --matrix-description-it="Fagiolo alato, tubero, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_patata_dolce_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170070 --food-id=food_fagiolo_alato_tubero_raw \
+  --name-it="Fagiolo alato, tubero, crudo" \
+  --matrix-id=fagiolo_alato_tubero_raw --matrix-description-it="Fagiolo alato, tubero, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_patata_dolce_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Foglie di rapa, in scatola, senza sale aggiunto — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_foglie_di_rapa_in_scatola` (nuovo, zero occorrenze; attenzione — distinto da `food_cime_di_rapa_raw`, che nel DB è "cime di rapa"/broccoli raab, FDC 170381, pianta diversa pur stessa famiglia). FDC ID 168119 (SR Legacy, "Turnip greens, canned, no salt added" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **19/19 nutrienti** (energia 19,0kcal/100g, proteine 1,36g, grassi 0,30g, carb 2,81g, B12 0µg esplicito, vit.K 287µg, vit.D 0µg esplicito, folato(DFE) 92,0µg, ferro 1,51mg, zinco 0,23mg, calcio 118mg, vit.A RAE 298µg, beta-carotene 3573µg, alfa-carotene/beta-criptoxantina 0µg espliciti, licopene 0µg esplicito, luteina+zeaxantina 6591µg, selenio 0,70µg, vit.C 15,5mg).
