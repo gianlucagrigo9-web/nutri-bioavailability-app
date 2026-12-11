@@ -16,6 +16,152 @@
 
 ## Pronti
 
+### Manzo, lombata (top loin, senza "steak"), lean and fat tutte le qualità, cotto alla griglia — preparato 2026-12-11 dal task (303° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_top_loin_lean_fat_allgrades_cotto_griglia` (nuovo). FDC ID 169539 (SR Legacy, "Beef, loin, top loin, separable lean and fat, trimmed to 1/8" fat, all grades, cooked, grilled" — getfoodfacts.com conferma esplicitamente l'FDC ID in URL e nel contenuto). **16/16 nutrienti verificati** (energia 264kcal, proteine 26,4g, grassi 16,8g, carb 0g, colesterolo 88,0mg, B12 1,56µg, vit.K 1,60µg, vit.D 0,30µg, folato 8,00µg, ferro 1,69mg, zinco 4,75mg, calcio 19,0mg, vit.A RAE 0µg esplicito, beta-carotene 0µg esplicito, selenio 28,5µg, vit.C 0mg).
+- **Analogia**: `food_beef_ground_cooked` (eseguito; stesso tipo di carne bovina, taglio/metodo di cottura diverso — nessun taglio "top loin"/"tenderloin"/"sirloin" risulta ancora eseguito sul DB reale, verificato con `grep` dedicato). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+- **Nota**: distinto dal taglio "top loin **steak**" (con lip-on, stesso primale ma denominazione USDA diversa) tentato più sotto nella coda — nessuna fonte con FDC esplicito e pannello sufficiente trovata per quel taglio in questo turno. Controparte cruda (choice, FDC169540) tentata ma pannello myfooddata incompleto (9/14, manca B12/zinco/folato/vit.K/carotenoidi) senza conferma FDC — non preparata, resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=169539 --food-id=food_manzo_top_loin_lean_fat_allgrades_cotto_griglia \
+  --name-it="Manzo, lombata (top loin), lean and fat, tutte le qualità, cotto alla griglia" \
+  --matrix-id=manzo_top_loin_lean_fat_allgrades_cotto_griglia --matrix-description-it="Manzo, lombata (top loin), lean and fat, cotto alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169539 --food-id=food_manzo_top_loin_lean_fat_allgrades_cotto_griglia \
+  --name-it="Manzo, lombata (top loin), lean and fat, tutte le qualità, cotto alla griglia" \
+  --matrix-id=manzo_top_loin_lean_fat_allgrades_cotto_griglia --matrix-description-it="Manzo, lombata (top loin), lean and fat, cotto alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Soia verde (edamame), cotta bollita, con sale — preparato 2026-12-11 dal task (303° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_soia_verde_bollita_con_sale` (nuovo). FDC ID 170530 (SR Legacy, "Soybeans, green, cooked, boiled, drained, with salt" — getfoodfacts.com conferma esplicitamente l'FDC ID in URL e nel contenuto). **14/16 nutrienti** (energia 141kcal, proteine 12,3g, grassi 6,40g, carb 11,1g, colesterolo 0mg, B12 0µg, vit.D 0µg, folato 111µg, ferro 2,50mg, zinco 0,91mg, calcio 145mg, vit.A RAE 8,00µg, selenio 1,40µg, vit.C 17,0mg; **mancano vit.K e beta-carotene**, non riportati dalla fonte).
+- **Analogia**: `food_edamame_cotto` (eseguito; stesso alimento di base — soia verde cotta — ma FDC diverso, forma di cottura/condimento diverso; `food_soia_verde_bollita_senza_sale`, FDC169283, preparato nel 302° lotto resta solo "Pronto" non eseguito, non riusabile come analogia). **botanical_family**: `Fabaceae`. **Categoria dieta**: `plant_non_fruit`.
+- **Nota**: completa la coppia con/senza sale della stessa preparazione (bollita, sgocciolata) dopo la voce senza sale preparata nel 302° lotto.
+
+```
+npm run add-food -- --fdc-id=170530 --food-id=food_soia_verde_bollita_con_sale \
+  --name-it="Soia verde (edamame), cotta, bollita, sgocciolata, con sale" \
+  --matrix-id=soia_verde_bollita_con_sale --matrix-description-it="Soia verde (edamame), bollita, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_edamame_cotto \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170530 --food-id=food_soia_verde_bollita_con_sale \
+  --name-it="Soia verde (edamame), cotta, bollita, sgocciolata, con sale" \
+  --matrix-id=soia_verde_bollita_con_sale --matrix-description-it="Soia verde (edamame), bollita, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_edamame_cotto \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Spinaci, cotti (bolliti, sgocciolati), senza sale — preparato 2026-12-11 dal task (303° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_spinaci_bolliti_senza_sale` (nuovo). FDC ID 168463 (SR Legacy, "Spinach, cooked, boiled, drained, without salt" — getfoodfacts.com conferma esplicitamente l'FDC ID in titolo, URL e intestazione tabella). **16/16 nutrienti verificati** (energia 23,0kcal, proteine 2,97g, grassi 0,26g, carb 3,75g, colesterolo 0mg, B12 0µg, vit.K 494µg, vit.D 0µg, folato 146µg, ferro 3,57mg, zinco 0,76mg, calcio 136mg, vit.A RAE 524µg, beta-carotene 6.288µg, selenio 1,50µg, vit.C 9,80mg).
+- **Analogia**: `food_spinach_boiled` (eseguito; stesso alimento, stessa preparazione — variante solo nel sale). **matrix_category_calcium**: `high_oxalate` (spinaci). **carotenoid_matrix_state**: `cooked_or_disrupted`. **Categoria dieta**: `plant_non_fruit`.
+- **Nota**: distinto dalla voce "boiled with salt" (FDC170531, variante di sale non preparata separatamente, vedi coda) e dalla voce frozen (FDC170124, pannello insufficiente, vedi coda).
+
+```
+npm run add-food -- --fdc-id=168463 --food-id=food_spinaci_bolliti_senza_sale \
+  --name-it="Spinaci, cotti, bolliti, sgocciolati, senza sale" \
+  --matrix-id=spinaci_bolliti_senza_sale --matrix-description-it="Spinaci, bolliti, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_spinach_boiled \
+  --matrix-category-calcium=high_oxalate --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168463 --food-id=food_spinaci_bolliti_senza_sale \
+  --name-it="Spinaci, cotti, bolliti, sgocciolati, senza sale" \
+  --matrix-id=spinaci_bolliti_senza_sale --matrix-description-it="Spinaci, bolliti, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_spinach_boiled \
+  --matrix-category-calcium=high_oxalate --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Zucca estiva, tutte le varietà, cotta bollita, con sale — preparato 2026-12-11 dal task (303° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_zucca_estiva_tutte_varieta_bollita_salata` (nuovo). FDC ID 170125 (SR Legacy, "Squash, summer, all varieties, cooked, boiled, drained, with salt" — getfoodfacts.com conferma esplicitamente FDC ID e nome). **16/16 nutrienti verificati** (energia 20,0kcal, proteine 0,91g, grassi 0,31g, carb 4,31g, colesterolo 0mg, B12 0µg, vit.K 3,50µg, vit.D 0µg, folato 20,0µg, ferro 0,36mg, zinco 0,39mg, calcio 27,0mg, vit.A RAE 11,0µg, beta-carotene 127µg, selenio 0,20µg, vit.C 5,50mg).
+- **Analogia**: `food_zucca_cotta` (eseguito; stessa categoria zucca estiva cotta). **botanical_family**: `Cucurbitaceae`. **carotenoid_matrix_state**: `cooked_or_disrupted`. **Categoria dieta**: `plant_non_fruit`.
+- **Nota**: categoria aggregata "all varieties" distinta dalle singole cultivar (crookneck, scallop, zucchine) già nel DB o in coda.
+
+```
+npm run add-food -- --fdc-id=170125 --food-id=food_zucca_estiva_tutte_varieta_bollita_salata \
+  --name-it="Zucca estiva, tutte le varietà, cotta, bollita, sgocciolata, con sale" \
+  --matrix-id=zucca_estiva_tutte_varieta_bollita_salata --matrix-description-it="Zucca estiva, tutte le varietà, bollita, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_zucca_cotta \
+  --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170125 --food-id=food_zucca_estiva_tutte_varieta_bollita_salata \
+  --name-it="Zucca estiva, tutte le varietà, cotta, bollita, sgocciolata, con sale" \
+  --matrix-id=zucca_estiva_tutte_varieta_bollita_salata --matrix-description-it="Zucca estiva, tutte le varietà, bollita, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_zucca_cotta \
+  --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Zucchine (con buccia), cotte bollite, con sale — preparato 2026-12-11 dal task (303° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_zucchine_bollite_con_sale` (nuovo). FDC ID 170534 (SR Legacy, "Squash, summer, zucchini, includes skin, cooked, boiled, drained, with salt" — getfoodfacts.com conferma esplicitamente l'FDC ID sulla pagina). **16/16 nutrienti verificati** (energia 15,0kcal, proteine 1,14g, grassi 0,36g, carb 2,69g, colesterolo 0mg, B12 0µg, vit.K 4,20µg, vit.D 0µg, folato 28,0µg, ferro 0,37mg, zinco 0,33mg, calcio 18,0mg, vit.A RAE 56,0µg, beta-carotene 670µg, selenio 0,20µg, vit.C 12,9mg).
+- **Analogia**: `food_zucchine_cotte` (eseguito; stesso alimento — zucchine cotte bollite — ma FDC diverso, FDC169292 senza sale vs questo FDC170534 con sale). **botanical_family**: `Cucurbitaceae`. **carotenoid_matrix_state**: `cooked_or_disrupted`. **Categoria dieta**: `plant_non_fruit`.
+- **Nota**: verificato che non duplica `food_zucchine_cotte` (FDC diverso, variante di sale).
+
+```
+npm run add-food -- --fdc-id=170534 --food-id=food_zucchine_bollite_con_sale \
+  --name-it="Zucchine, con buccia, cotte, bollite, sgocciolate, con sale" \
+  --matrix-id=zucchine_bollite_con_sale --matrix-description-it="Zucchine, bollite, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_zucchine_cotte \
+  --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170534 --food-id=food_zucchine_bollite_con_sale \
+  --name-it="Zucchine, con buccia, cotte, bollite, sgocciolate, con sale" \
+  --matrix-id=zucchine_bollite_con_sale --matrix-description-it="Zucchine, bollite, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_zucchine_cotte \
+  --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Zucchine, stile italiano, in scatola — preparato 2026-12-11 dal task (303° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_zucchine_italiane_in_scatola` (nuovo). FDC ID 168471 (SR Legacy, "Squash, summer, zucchini, italian style, canned" — getfoodfacts.com conferma esplicitamente l'FDC ID e il nome). **14/16 nutrienti** (energia 29,0kcal, proteine 1,03g, grassi 0,11g, carb 6,85g, colesterolo 0mg, B12 0µg, vit.D 0µg, folato 30,0µg, ferro 0,68mg, zinco 0,26mg, calcio 17,0mg, vit.A RAE 27,0µg, selenio 0,40µg, vit.C 2,30mg; **mancano vit.K e beta-carotene**, non riportati dalla fonte).
+- **Analogia**: `food_zucchine_cotte` (eseguito; stesso alimento di base, forma/conservazione diversa — in scatola con salsa di pomodoro secondo il nome FDC, nessun ingrediente animale). **botanical_family**: `Cucurbitaceae`. **carotenoid_matrix_state**: `cooked_or_disrupted` (prodotto in scatola, già cotto/processato). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=168471 --food-id=food_zucchine_italiane_in_scatola \
+  --name-it="Zucchine, stile italiano, in scatola" \
+  --matrix-id=zucchine_italiane_in_scatola --matrix-description-it="Zucchine, stile italiano, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_zucchine_cotte \
+  --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168471 --food-id=food_zucchine_italiane_in_scatola \
+  --name-it="Zucchine, stile italiano, in scatola" \
+  --matrix-id=zucchine_italiane_in_scatola --matrix-description-it="Zucchine, stile italiano, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_zucchine_cotte \
+  --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+### Zucca invernale acorn, cotta al forno, con sale — preparato 2026-12-11 dal task (303° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_zucca_acorn_cotta_forno_salata` (nuovo). FDC ID 170128 (SR Legacy, "Squash, winter, acorn, cooked, baked, with salt" — getfoodfacts.com conferma esplicitamente l'FDC ID e il nome). **14/16 nutrienti** (energia 56,0kcal, proteine 1,12g, grassi 0,14g, carb 14,6g, colesterolo 0mg, B12 0µg, vit.D 0µg, folato 19,0µg, ferro 0,93mg, zinco 0,17mg, calcio 44,0mg, vit.A RAE 21,0µg, selenio 0,70µg, vit.C 10,8mg; **mancano vit.K e beta-carotene**, non riportati dalla fonte).
+- **Analogia**: `food_zucca_cotta` (eseguito; stessa categoria zucca cotta, cultivar/cottura diversa — nessuna zucca invernale acorn ancora nel DB). **botanical_family**: `Cucurbitaceae`. **carotenoid_matrix_state**: `cooked_or_disrupted`. **Categoria dieta**: `plant_non_fruit`.
+- **Nota**: prima voce per la cultivar "acorn" nella pipeline; controparte bollita/schiacciata (FDC169294/170129) tentata ma nessuna fonte con FDC esplicito trovata, resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=170128 --food-id=food_zucca_acorn_cotta_forno_salata \
+  --name-it="Zucca invernale, acorn, cotta al forno, con sale" \
+  --matrix-id=zucca_acorn_cotta_forno_salata --matrix-description-it="Zucca invernale acorn, cotta al forno, con sale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_zucca_cotta \
+  --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170128 --food-id=food_zucca_acorn_cotta_forno_salata \
+  --name-it="Zucca invernale, acorn, cotta al forno, con sale" \
+  --matrix-id=zucca_acorn_cotta_forno_salata --matrix-description-it="Zucca invernale acorn, cotta al forno, con sale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_zucca_cotta \
+  --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 ### Manzo macinato 97% magro/3% grasso, sbriciolato (crumbles), cotto in padella (pan-browned) — preparato 2026-12-11 dal task (302° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_macinato_97_3_sbriciolato_cotto` (nuovo). FDC ID 174756 (SR Legacy, "Beef, ground, 97% lean meat / 3% fat, crumbles, cooked, pan-browned" — getfoodfacts.com conferma esplicitamente l'FDC ID in URL e nel contenuto). **16/16 nutrienti verificati** (energia 175kcal, proteine 29,5g, grassi 5,46g, carb 0g, colesterolo 89,0mg, B12 2,80µg, vit.K 1,60µg, vit.D 0µg, folato 7,00µg, ferro 3,29mg, zinco 7,15mg, calcio 7,00mg, vit.A RAE 3,00µg, beta-carotene 0µg esplicito, selenio 21,6µg, vit.C 0mg).
