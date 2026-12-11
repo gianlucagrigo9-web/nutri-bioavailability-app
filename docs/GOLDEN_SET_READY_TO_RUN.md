@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Succotash (mais e fagioli lima), in scatola, a chicco intero — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_succotash_in_scatola_mais_chicco_intero` (nuovo; completa la coppia con la versione crema mais sopra, FDC168478). FDC ID 168479 (SR Legacy, "Succotash, (corn and limas), canned, with whole kernel corn, solids and liquids" — getfoodfacts.com conferma esplicitamente l'FDC ID). **12/17 nutrienti** (energia 63kcal/100g, proteine 2,60g, grassi 0,49g, carb 14,0g, B12 0µg esplicito, vit.D 0µg esplicito, folato 32,0µg, ferro 0,53mg, zinco 0,50mg, calcio 11,0mg, vit.A RAE 7,00µg, selenio 0,60µg, vit.C 4,60mg; vit.K e carotenoidi non riportati dalla pagina).
+- **Analogia**: `food_mais_dolce_in_scatola` (eseguito; componente dominante, stesso stato in scatola). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=168479 --food-id=food_succotash_in_scatola_mais_chicco_intero \
+  --name-it="Succotash (mais e fagioli lima), in scatola, a chicco intero" \
+  --matrix-id=succotash_in_scatola_mais_chicco_intero --matrix-description-it="Succotash, in scatola, a chicco intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168479 --food-id=food_succotash_in_scatola_mais_chicco_intero \
+  --name-it="Succotash (mais e fagioli lima), in scatola, a chicco intero" \
+  --matrix-id=succotash_in_scatola_mais_chicco_intero --matrix-description-it="Succotash, in scatola, a chicco intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Succotash (mais e fagioli lima), in scatola, con mais in crema — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_succotash_in_scatola_crema_mais` (nuovo, zero occorrenze; piatto composito mais+fagioli lima, distinto dalla versione a chicco intero sotto). FDC ID 168478 (SR Legacy, "Succotash, (corn and limas), canned, with cream style corn" — getfoodfacts.com conferma esplicitamente l'FDC ID). **12/17 nutrienti** (energia 77kcal/100g, proteine 2,64g, grassi 0,54g, carb 17,6g, B12 0µg esplicito, vit.D 0µg esplicito, folato 44,0µg, ferro 0,55mg, zinco 0,43mg, calcio 11,0mg, vit.A RAE 7,00µg, selenio 0,60µg, vit.C 6,40mg; vit.K e carotenoidi non riportati dalla pagina).
