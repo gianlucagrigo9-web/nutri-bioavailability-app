@@ -16,6 +16,114 @@
 
 ## Pronti
 
+### Manzo, composito di tagli al dettaglio, disossato, separabile magro, trim 0", all grades, crudo — preparato 2026-12-11 dal task (296° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_composito_tagli_misti_lo_raw` (nuovo, zero occorrenze; completa la coppia crudo/cotto col lean-only cotto `food_manzo_composito_tagli_misti_lo_cotto` pronto sopra, FDC170208 — stesso trim/grado, solo stato diverso). FDC ID 174760 (SR Legacy — pagina `rawpawiq.com/ingredient/beef-composite-of-trimmed-retail-cuts-trimmed-to-0-fat-all-grades-raw-174760` dedicata, FDC esplicito). **15/17 nutrienti** (mancano vitamina C e beta-carotene, coerenti con carne magra cruda; tutto il resto presente inclusi B12 2,10µg, vit. K 1,30µg, vit. E 0,19mg).
+- **Analogia**: `food_beef_ground_raw` (golden set originale, eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=174760 --food-id=food_manzo_composito_tagli_misti_lo_raw \
+  --name-it="Manzo, composito di tagli al dettaglio, disossato, separabile magro, trim 0\", all grades, crudo" \
+  --matrix-id=manzo_composito_tagli_misti_lo_raw --matrix-description-it="Manzo, composito di tagli, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174760 --food-id=food_manzo_composito_tagli_misti_lo_raw \
+  --name-it="Manzo, composito di tagli al dettaglio, disossato, separabile magro, trim 0\", all grades, crudo" \
+  --matrix-id=manzo_composito_tagli_misti_lo_raw --matrix-description-it="Manzo, composito di tagli, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Vitello, fesa (top round), separabile magro, cotto in padella, non impanato — preparato 2026-12-11 dal task (296° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_vitello_fesa_magra_cotta_padella` (nuovo, zero occorrenze; distinto da `food_vitello_fesa_cotta` (eseguito, FDC173821) che è lo stesso taglio ma trim lean and fat, arrosto — qui trim lean-only, metodo pan-fried). FDC ID 175272 (SR Legacy — pagina `rawpawiq.com/ingredient/veal-leg-top-round-cooked-pan-fried-not-breaded-175272` dedicata, FDC esplicito). **14/17 nutrienti** (mancano vitamina C, vitamina D e beta-carotene, coerenti con carne magra cotta).
+- **Analogia**: `food_vitello_fesa_cotta` (eseguito, stesso taglio base). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=175272 --food-id=food_vitello_fesa_magra_cotta_padella \
+  --name-it="Vitello, fesa (top round), separabile magro, cotto in padella, non impanato" \
+  --matrix-id=vitello_fesa_magra_cotta_padella --matrix-description-it="Vitello, fesa, magro, cotto in padella" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_vitello_fesa_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=175272 --food-id=food_vitello_fesa_magra_cotta_padella \
+  --name-it="Vitello, fesa (top round), separabile magro, cotto in padella, non impanato" \
+  --matrix-id=vitello_fesa_magra_cotta_padella --matrix-description-it="Vitello, fesa, magro, cotto in padella" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_vitello_fesa_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, stinco (hock) sottaceto — preparato 2026-12-11 dal task (296° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_stinco_sottaceto` (nuovo, zero occorrenze; distinto dallo stinco fresco `food_maiale_stinco_raw`/`food_maiale_stinco_cotta` già eseguiti — prodotto conservato sottaceto, non lo stesso alimento). FDC ID 169157 (SR Legacy — pagina `getfoodfacts.com/food/pork-pickled-pork-hocks-169157` dedicata, FDC esplicito). **16/17 nutrienti** (manca solo vitamina D, "not declared" sulla fonte; sodio 1050mg/100g molto alto, coerente con prodotto sottaceto).
+- **Analogia**: `food_maiale_stinco_cotta` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=169157 --food-id=food_maiale_stinco_sottaceto \
+  --name-it="Maiale, stinco (hock) sottaceto" \
+  --matrix-id=maiale_stinco_sottaceto --matrix-description-it="Maiale, stinco sottaceto" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_maiale_stinco_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169157 --food-id=food_maiale_stinco_sottaceto \
+  --name-it="Maiale, stinco (hock) sottaceto" \
+  --matrix-id=maiale_stinco_sottaceto --matrix-description-it="Maiale, stinco sottaceto" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_maiale_stinco_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Patate, cotte al forno, solo buccia, con sale — preparato 2026-12-11 dal task (296° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_buccia_cotta_forno_salata` (nuovo, zero occorrenze; distinto da `food_patata_cotta_forno_buccia_senza_sale` pronto sopra — quello è polpa+buccia senza sale, questo è solo la buccia, con sale). FDC ID 170113 (SR Legacy — pagina `getfoodfacts.com/food/potatoes-baked-skin-only-with-salt-170113` dedicata, FDC esplicito). **17/17 nutrienti** (completo; ferro 7,04mg/100g e sodio 257mg/100g elevati, coerenti con la buccia concentrata e salata).
+- **Analogia**: `food_patata_russet_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`. **botanical-family=Solanaceae**.
+
+```
+npm run add-food -- --fdc-id=170113 --food-id=food_patata_buccia_cotta_forno_salata \
+  --name-it="Patate, cotte al forno, solo buccia, con sale" \
+  --matrix-id=patata_buccia_cotta_forno_salata --matrix-description-it="Patata cotta al forno, solo buccia, con sale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_russet_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170113 --food-id=food_patata_buccia_cotta_forno_salata \
+  --name-it="Patate, cotte al forno, solo buccia, con sale" \
+  --matrix-id=patata_buccia_cotta_forno_salata --matrix-description-it="Patata cotta al forno, solo buccia, con sale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_russet_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Patate, bollite in buccia, polpa, senza sale — preparato 2026-12-11 dal task (296° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_bollita_in_buccia_senza_sale` (nuovo, zero occorrenze; distinto da `food_patata_bollita_senza_buccia_senza_sale` pronto sopra — quello è bollita SENZA buccia, questo è bollita CON buccia, polpa). FDC ID 170438 (SR Legacy — pagina `getfoodfacts.com/food/potatoes-boiled-cooked-in-skin-flesh-without-salt-170438` dedicata, FDC esplicito). **17/17 nutrienti** (completo).
+- **Analogia**: `food_patate_bollite` (eseguito). **Categoria dieta**: `plant_non_fruit`. **botanical-family=Solanaceae**.
+
+```
+npm run add-food -- --fdc-id=170438 --food-id=food_patata_bollita_in_buccia_senza_sale \
+  --name-it="Patate, bollite in buccia, polpa, senza sale" \
+  --matrix-id=patata_bollita_in_buccia_senza_sale --matrix-description-it="Patata bollita in buccia, polpa, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_patate_bollite --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170438 --food-id=food_patata_bollita_in_buccia_senza_sale \
+  --name-it="Patate, bollite in buccia, polpa, senza sale" \
+  --matrix-id=patata_bollita_in_buccia_senza_sale --matrix-description-it="Patata bollita in buccia, polpa, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_patate_bollite --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Patate, bollite in buccia, solo buccia, senza sale — preparato 2026-12-11 dal task (296° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_buccia_bollita_senza_sale` (nuovo, zero occorrenze; distinto dalla voce precedente che è la polpa — qui è la sola buccia bollita). FDC ID 170439 (SR Legacy — pagina `getfoodfacts.com/food/potatoes-boiled-cooked-in-skin-skin-without-salt-170439` dedicata, FDC esplicito). **14/17 nutrienti** (mancano vitamina K, beta-carotene e vitamina E, non riportati sulla fonte).
+- **Analogia**: `food_patate_bollite` (eseguito). **Categoria dieta**: `plant_non_fruit`. **botanical-family=Solanaceae**.
+
+```
+npm run add-food -- --fdc-id=170439 --food-id=food_patata_buccia_bollita_senza_sale \
+  --name-it="Patate, bollite in buccia, solo buccia, senza sale" \
+  --matrix-id=patata_buccia_bollita_senza_sale --matrix-description-it="Patata bollita in buccia, solo buccia, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_patate_bollite --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170439 --food-id=food_patata_buccia_bollita_senza_sale \
+  --name-it="Patate, bollite in buccia, solo buccia, senza sale" \
+  --matrix-id=patata_buccia_bollita_senza_sale --matrix-description-it="Patata bollita in buccia, solo buccia, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_patate_bollite --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Manzo, composito di tagli al dettaglio, disossato, separabile magro, trim 0", all grades, cotto — preparato 2026-12-11 dal task (295° lotto, seconda metà, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_composito_tagli_misti_lo_cotto` (nuovo, zero occorrenze; completa la coppia crudo/cotto del composito generico manzo insieme a `food_manzo_composito_tagli_misti_raw` pronto sopra — trim lean-only perché il lean+fat cotto equivalente, FDC170609/170206, non ha fonte dedicata trovata, vedi coda). FDC ID 170208 (SR Legacy — pagina `rawpawiq.com/ingredient/beef-composite-of-trimmed-retail-cuts-trimmed-to-0-fat-all-grades-cooked-170208` dedicata, FDC esplicito). **~15/17 nutrienti** (mancano beta-carotene/altri carotenoidi, non riportati; sodio 64mg basso).
