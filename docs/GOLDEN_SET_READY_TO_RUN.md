@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Succotash (mais e fagioli lima), surgelato, non preparato — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_succotash_surgelato_raw` (nuovo; completa lo stadio surgelato crudo rispetto a `food_succotash_surgelato_cotto_bollito` sopra). FDC ID 168480 (SR Legacy, "Succotash, (corn and limas), frozen, unprepared" — getfoodfacts.com conferma esplicitamente l'FDC ID). **12/17 nutrienti** (energia 145kcal/156g, proteine 6,72g, grassi 1,39g, carb 31,1g, B12 0µg esplicito, vit.D 0µg esplicito, folato 65,5µg, ferro 1,47mg, zinco 0,73mg, calcio 25,0mg, vit.A RAE 20,3µg, selenio 0,94µg, vit.C 13,3mg; vit.K e carotenoidi non riportati dalla pagina).
+- **Analogia**: `food_fagioli_lima_baby_surgelati` (eseguito; componente legume, stesso stadio surgelato non cotto). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=168480 --food-id=food_succotash_surgelato_raw \
+  --name-it="Succotash (mais e fagioli lima), surgelato, non preparato" \
+  --matrix-id=succotash_surgelato_raw --matrix-description-it="Succotash, surgelato, non preparato" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_fagioli_lima_baby_surgelati \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168480 --food-id=food_succotash_surgelato_raw \
+  --name-it="Succotash (mais e fagioli lima), surgelato, non preparato" \
+  --matrix-id=succotash_surgelato_raw --matrix-description-it="Succotash, surgelato, non preparato" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_fagioli_lima_baby_surgelati \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Succotash (mais e fagioli lima), surgelato, cotto (bollito), senza sale — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_succotash_surgelato_cotto_bollito` (nuovo; distinto da `food_succotash_cotto_bollito` sopra, che è fresco cotto). FDC ID 168481 (SR Legacy, "Succotash, (corn and limas), frozen, cooked, boiled, drained, without salt" — getfoodfacts.com conferma esplicitamente l'FDC ID). **16/17 nutrienti** (energia 158kcal/170g, proteine 7,33g, grassi 1,51g, carb 33,9g, B12 0µg esplicito, vit.K 4,59µg, vit.D 0µg esplicito, folato 56,1µg, ferro 1,51mg, zinco 0,77mg, calcio 25,5mg, vit.A RAE 17,0µg, beta-carotene 139µg, alfa-carotene 15,3µg, criptoxantina 104µg, luteina+zeaxantina 581µg, selenio 1,02µg, vit.C 10,0mg).
