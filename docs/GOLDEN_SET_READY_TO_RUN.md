@@ -16,6 +16,198 @@
 
 ## Pronti
 
+### Manzo, chuck/spalla, pot roast o steak (under blade), disossato, separabile magro+grasso, trim 0", all grades, crudo — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_under_blade_pot_roast_lf_raw` (nuovo, zero occorrenze; distinto dal Denver Cut/under blade center steak già pronto nel 293° lotto — sotto-taglio diverso "pot roast or steak"; rappresentante unico di un cluster da 9 varianti grado/trim/cottura, 8 scartate come ⚠, vedi coda). FDC ID 170813 (SR Legacy — pagina `getfoodfacts.com/food/beef-chuck-under-blade-pot-roast-or-steak-boneless-separable-lean-and-fat-trimme-170813` dedicata e pulita, FDC e dataType espliciti). **17/17 nutrienti**, nessun valore mancante.
+- **Analogia**: `food_manzo_spalla_raw` (eseguito, stessa famiglia chuck/spalla, crudo). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=170813 --food-id=food_manzo_chuck_under_blade_pot_roast_lf_raw \
+  --name-it="Manzo, chuck/spalla, pot roast o steak (under blade), disossato, separabile magro+grasso, trim 0\", all grades, crudo" \
+  --matrix-id=manzo_chuck_pot_roast_lf_raw --matrix-description-it="Manzo, chuck pot roast, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_spalla_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170813 --food-id=food_manzo_chuck_under_blade_pot_roast_lf_raw \
+  --name-it="Manzo, chuck/spalla, pot roast o steak (under blade), disossato, separabile magro+grasso, trim 0\", all grades, crudo" \
+  --matrix-id=manzo_chuck_pot_roast_lf_raw --matrix-description-it="Manzo, chuck pot roast, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_spalla_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Agnello, fegato, cotto (in padella) — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_fegato_cotto_padella` (nuovo, zero occorrenze; prima frattaglia di agnello in questa pipeline). FDC ID 172533 (SR Legacy — pagina `getfoodfacts.com/food/lamb-variety-meats-and-by-products-liver-cooked-pan-fried-172533` dedicata e pulita, FDC e dataType espliciti). **14/17 nutrienti** — mancano vitamina K, beta-carotene e vitamina D (non riportati dalla fonte, gap dichiarato).
+- **Analogia**: `food_beef_liver_cooked` (Golden Set originale, eseguito — stessa categoria "frattaglia/fegato cotto", stesso precedente già usato per la milza di maiale in questa pipeline). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=172533 --food-id=food_agnello_fegato_cotto_padella \
+  --name-it="Agnello, fegato, cotto (in padella)" \
+  --matrix-id=agnello_fegato_cotto_padella --matrix-description-it="Agnello, fegato, cotto" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_beef_liver_cooked --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172533 --food-id=food_agnello_fegato_cotto_padella \
+  --name-it="Agnello, fegato, cotto (in padella)" \
+  --matrix-id=agnello_fegato_cotto_padella --matrix-description-it="Agnello, fegato, cotto" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_beef_liver_cooked --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, spalla, intera, separabile magro+grasso, cruda — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_spalla_intera_magra_grassa_raw` (nuovo, zero occorrenze; distinto da arm picnic/Boston già eseguiti — taglio "spalla intera" generico). FDC ID 167843 (SR Legacy — pagina `getfoodfacts.com/food/pork-fresh-shoulder-whole-separable-lean-and-fat-raw-167843` dedicata e pulita, FDC e dataType espliciti). **17/17 nutrienti**, nessun valore mancante (lieve incongruenza energia tabella/etichetta 236 vs 240kcal/100g, non bloccante, stesso tipo già accettato altrove).
+- **Analogia**: `food_maiale_coscia_raw` (eseguito, stessa specie, crudo). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=167843 --food-id=food_maiale_spalla_intera_magra_grassa_raw \
+  --name-it="Maiale, spalla, intera, separabile magro+grasso, cruda" \
+  --matrix-id=maiale_spalla_intera_magra_grassa_raw --matrix-description-it="Maiale, spalla intera, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_coscia_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167843 --food-id=food_maiale_spalla_intera_magra_grassa_raw \
+  --name-it="Maiale, spalla, intera, separabile magro+grasso, cruda" \
+  --matrix-id=maiale_spalla_intera_magra_grassa_raw --matrix-description-it="Maiale, spalla intera, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_coscia_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, spalla, intera, separabile magro+grasso, cotta (arrosto) — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_spalla_intera_magra_grassa_cotta_arrosto` (nuovo, zero occorrenze; controparte cotta della voce cruda sopra, stesso turno — non riusabile come analogia reciproca perché nessuna delle due è ancora eseguita). FDC ID 167844 (SR Legacy — pagina `getfoodfacts.com/food/pork-fresh-shoulder-whole-separable-lean-and-fat-cooked-roasted-167844` dedicata e pulita, FDC e dataType espliciti). **17/17 nutrienti**, nessun valore mancante.
+- **Analogia**: `food_maiale_spalla_boston_cotta` (eseguito, maiale, spalla, cotta). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=167844 --food-id=food_maiale_spalla_intera_magra_grassa_cotta_arrosto \
+  --name-it="Maiale, spalla, intera, separabile magro+grasso, cotta (arrosto)" \
+  --matrix-id=maiale_spalla_intera_magra_grassa_cotta_arrosto --matrix-description-it="Maiale, spalla intera, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_maiale_spalla_boston_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167844 --food-id=food_maiale_spalla_intera_magra_grassa_cotta_arrosto \
+  --name-it="Maiale, spalla, intera, separabile magro+grasso, cotta (arrosto)" \
+  --matrix-id=maiale_spalla_intera_magra_grassa_cotta_arrosto --matrix-description-it="Maiale, spalla intera, cotta" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_maiale_spalla_boston_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, budello (chitterlings), cotto (bollito/brasato) — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_budello_cotto` (nuovo, zero occorrenze; prima frattaglia "budello" in questa pipeline). FDC ID 167856 (SR Legacy — pagina `getfoodfacts.com/food/pork-fresh-variety-meats-and-by-products-chitterlings-cooked-simmered-167856` dedicata e pulita, FDC e dataType espliciti). **17/17 nutrienti**, nessun valore mancante.
+- **Analogia**: `food_maiale_spalla_boston_cotta` (eseguito, maiale, cotto — nessuna analogia organo-specifica eseguita disponibile). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=167856 --food-id=food_maiale_budello_cotto \
+  --name-it="Maiale, budello (chitterlings), cotto (bollito/brasato)" \
+  --matrix-id=maiale_budello_cotto --matrix-description-it="Maiale, budello, cotto" \
+  --baseline-cooking-state=simmered --analogy-food-id=food_maiale_spalla_boston_cotta --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167856 --food-id=food_maiale_budello_cotto \
+  --name-it="Maiale, budello (chitterlings), cotto (bollito/brasato)" \
+  --matrix-id=maiale_budello_cotto --matrix-description-it="Maiale, budello, cotto" \
+  --baseline-cooking-state=simmered --analogy-food-id=food_maiale_spalla_boston_cotta --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, carne separata meccanicamente, cruda — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_carne_separata_meccanicamente_raw` (nuovo, zero occorrenze). FDC ID 168272 (SR Legacy — pagina `getfoodfacts.com/food/pork-fresh-variety-meats-and-by-products-mechanically-separated-raw-168272` dedicata e pulita, FDC e dataType espliciti). **14/17 nutrienti** — mancano vitamina K, beta-carotene e vitamina D (non riportati dalla fonte, gap dichiarato). Calcio molto alto (315mg/100g) per presenza di frammenti ossei residui nel processo di separazione meccanica — valore reale della fonte, non un errore, coerente con la natura del prodotto.
+- **Analogia**: `food_maiale_macinato_raw` (eseguito, maiale, prodotto composito crudo). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=168272 --food-id=food_maiale_carne_separata_meccanicamente_raw \
+  --name-it="Maiale, carne separata meccanicamente, cruda" \
+  --matrix-id=maiale_carne_separata_meccanicamente_raw --matrix-description-it="Maiale, carne separata meccanicamente, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_macinato_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168272 --food-id=food_maiale_carne_separata_meccanicamente_raw \
+  --name-it="Maiale, carne separata meccanicamente, cruda" \
+  --matrix-id=maiale_carne_separata_meccanicamente_raw --matrix-description-it="Maiale, carne separata meccanicamente, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_macinato_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, grasso omentale (leaf fat), crudo — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_grasso_leaf_fat_raw` (nuovo, zero occorrenze; deposito di grasso viscerale puro, distinto dal lardo/backfat). FDC ID 167861 (SR Legacy — pagina `getfoodfacts.com/food/pork-fresh-variety-meats-and-by-products-leaf-fat-raw-167861` dedicata e pulita, FDC e dataType espliciti). **14/17 nutrienti** — mancano vitamina K, beta-carotene e vitamina D (non riportati dalla fonte, gap dichiarato).
+- **Analogia**: `food_maiale_pancia_raw` (eseguito, maiale, prodotto crudo ad alto contenuto di grasso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=167861 --food-id=food_maiale_grasso_leaf_fat_raw \
+  --name-it="Maiale, grasso omentale (leaf fat), crudo" \
+  --matrix-id=maiale_grasso_leaf_fat_raw --matrix-description-it="Maiale, grasso omentale, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_pancia_raw --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167861 --food-id=food_maiale_grasso_leaf_fat_raw \
+  --name-it="Maiale, grasso omentale (leaf fat), crudo" \
+  --matrix-id=maiale_grasso_leaf_fat_raw --matrix-description-it="Maiale, grasso omentale, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_maiale_pancia_raw --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Cetriolini, sott'aceto, agri (sour) — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cetriolini_sottaceto_agri` (nuovo, zero occorrenze; distinto da `food_cetriolini_sott_aceto` (dill/kosher dill, FDC324653) già pronto — qui varietà "sour" diversa). FDC ID 169379 (SR Legacy — pagina `getfoodfacts.com/food/pickles-cucumber-sour-169379` dedicata e pulita, FDC e dataType espliciti). **17/17 nutrienti**, nessun valore mancante (lieve incongruenza energia etichetta/tabella 5 vs 7,15kcal/100g, non bloccante).
+- **Analogia**: `food_cetrioli_raw` (eseguito, cetrioli freschi, stessa famiglia botanica Cucurbitaceae). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=169379 --food-id=food_cetriolini_sottaceto_agri \
+  --name-it="Cetriolini, sott'aceto, agri" \
+  --matrix-id=cetriolini_sottaceto_agri --matrix-description-it="Cetriolini, sott'aceto agri" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_cetrioli_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169379 --food-id=food_cetriolini_sottaceto_agri \
+  --name-it="Cetriolini, sott'aceto, agri" \
+  --matrix-id=cetriolini_sottaceto_agri --matrix-description-it="Cetriolini, sott'aceto agri" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_cetrioli_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Relish di cetriolini, per hot dog — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_relish_di_cetriolini_hot_dog` (nuovo, zero occorrenze; distinto da `food_relish_di_cetriolini_hamburger` (FDC169386) già pronto). FDC ID 168560 (SR Legacy — pagina `getfoodfacts.com/food/pickle-relish-hot-dog-168560` dedicata e pulita, FDC e dataType espliciti). **15/17 nutrienti** — mancano vitamina K e beta-carotene (non riportati dalla fonte, gap dichiarato).
+- **Analogia**: `food_cetrioli_raw` (eseguito, stessa famiglia botanica Cucurbitaceae). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=168560 --food-id=food_relish_di_cetriolini_hot_dog \
+  --name-it="Relish di cetriolini, per hot dog" \
+  --matrix-id=relish_cetriolini_hot_dog --matrix-description-it="Relish di cetriolini, hot dog" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_cetrioli_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168560 --food-id=food_relish_di_cetriolini_hot_dog \
+  --name-it="Relish di cetriolini, per hot dog" \
+  --matrix-id=relish_cetriolini_hot_dog --matrix-description-it="Relish di cetriolini, hot dog" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_cetrioli_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Relish di cetriolini, dolce (sweet) — preparato 2026-12-11 dal task (294° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_relish_di_cetriolini_sweet` (nuovo, zero occorrenze; distinto da hot dog/hamburger già pronti). FDC ID 168561 (SR Legacy — pagina `getfoodfacts.com/food/pickle-relish-sweet-168561` dedicata e pulita, FDC e dataType espliciti). **17/17 nutrienti**, nessun valore mancante.
+- **Analogia**: `food_cetrioli_raw` (eseguito, stessa famiglia botanica Cucurbitaceae). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=168561 --food-id=food_relish_di_cetriolini_sweet \
+  --name-it="Relish di cetriolini, dolce" \
+  --matrix-id=relish_cetriolini_sweet --matrix-description-it="Relish di cetriolini, dolce" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_cetrioli_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168561 --food-id=food_relish_di_cetriolini_sweet \
+  --name-it="Relish di cetriolini, dolce" \
+  --matrix-id=relish_cetriolini_sweet --matrix-description-it="Relish di cetriolini, dolce" \
+  --baseline-cooking-state=pickled --analogy-food-id=food_cetrioli_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Manzo, chuck/spalla, Denver Cut (under blade center steak), magro+grasso, trim 0", all grades, cruda — preparato 2026-12-11 dal task (293° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_spalla_denver_cut_raw` (nuovo, zero occorrenze; rappresentante unico del cluster Denver Cut — 8 varianti di grado/lean-fat scartate come ⚠, vedi coda). FDC ID 171213 (SR Legacy — pagina `getfoodfacts.com/food/beef-chuck-under-blade-center-steak-boneless-denver-cut-separable-lean-and-fat-t-171213` dedicata e pulita, FDC e dataType espliciti). **16/17 nutrienti** (manca solo altri carotenoidi provitamina A).
