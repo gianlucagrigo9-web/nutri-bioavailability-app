@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Germogli di fitolacca (poke/pokeberry shoots), cotti (bolliti, sgocciolati), senza sale — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fitolacca_germogli_cotti` (nuovo, verificato zero occorrenze; pendant cotto di `food_fitolacca_germogli_raw` FDC 170432, già preparato in coda al 227° lotto ma non ancora eseguito — stessa nota di trasparenza: pianta tossica se consumata cruda, tradizionalmente bollita due volte, qui è proprio la preparazione cotta/sicura). FDC ID 170433 (SR Legacy — pagina getfoodfacts.com/food/pokeberry-shoots-poke-cooked-boiled-drained-without-salt-170433 dedicata e pulita, FDC e dataType espliciti). **20/20 nutrienti**.
+- **Analogia**: `food_spinacio_acqua_cotto` (eseguita — altra verdura a foglia cotta). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Phytolaccaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=170433 --food-id=food_fitolacca_germogli_cotti \
+  --name-it="Germogli di fitolacca (poke/pokeberry shoots), cotti (bolliti, sgocciolati), senza sale" \
+  --matrix-id=fitolacca_germogli_cotti --matrix-description-it="Germogli di fitolacca (poke), cotti, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_spinacio_acqua_cotto \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Phytolaccaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170433 --food-id=food_fitolacca_germogli_cotti \
+  --name-it="Germogli di fitolacca (poke/pokeberry shoots), cotti (bolliti, sgocciolati), senza sale" \
+  --matrix-id=fitolacca_germogli_cotti --matrix-description-it="Germogli di fitolacca (poke), cotti, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_spinacio_acqua_cotto \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Phytolaccaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Peperone verde dolce, saltato in padella — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_peperone_verde_saltato` (nuovo, verificato zero occorrenze; distinto dal peperone verde bollito già nel DB `food_peperoni_verdi_cotti` FDC 170109 — metodo di cottura diverso, con grasso aggiunto). FDC ID 170024 (SR Legacy — pagina getfoodfacts.com/food/peppers-sweet-green-sauteed-170024 dedicata e pulita, FDC e dataType espliciti). **20/20 nutrienti**.
