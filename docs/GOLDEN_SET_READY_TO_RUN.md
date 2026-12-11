@@ -16,6 +16,66 @@
 
 ## Pronti
 
+### Maiale, lonza (top loin, bistecca), disossata, con grasso, cruda — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_top_loin_con_grasso_raw` (nuovo, verificato zero occorrenze; distinto da `food_lonza_di_maiale_raw` FDC 168230 già nel DB, che è lonza INTERA solo magra — qui è il taglio "top loin chop" disossato con grasso). FDC ID 167839 (SR Legacy — link esplicito a food-details/167839/nutrients confermato da foodstruct.com). **20/20 nutrienti**.
+- **Analogia**: `food_lonza_di_maiale_raw` (eseguita — stessa regione anatomica, maiale crudo). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167839 --food-id=food_maiale_lonza_top_loin_con_grasso_raw \
+  --name-it="Maiale, lonza (top loin), disossata, con grasso, cruda" \
+  --matrix-id=maiale_lonza_top_loin_con_grasso --matrix-description-it="Maiale, lonza (top loin), con grasso, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167839 --food-id=food_maiale_lonza_top_loin_con_grasso_raw \
+  --name-it="Maiale, lonza (top loin), disossata, con grasso, cruda" \
+  --matrix-id=maiale_lonza_top_loin_con_grasso --matrix-description-it="Maiale, lonza (top loin), con grasso, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, lonza (top loin, bistecca), disossata, solo magro, cruda — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_top_loin_magro_raw` (nuovo, verificato zero occorrenze). FDC ID 168251 (SR Legacy, "Pork, fresh, loin, top loin (chops), boneless, separable lean only, raw"). **🟡 Nota**: FDC non citato testualmente sulla pagina raggiunta, solo nell'URL (tools.myfooddata.com/nutrition-facts/168251), descrizione e valori (bassissimo grasso, coerente con "lean only") concordanti. **20/20 nutrienti**.
+- **Analogia**: `food_filetto_di_maiale_raw` (eseguita, FDC 168249 — altro taglio di lonza di maiale "lean only" crudo, stesso profilo). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168251 --food-id=food_maiale_lonza_top_loin_magro_raw \
+  --name-it="Maiale, lonza (top loin), disossata, solo magro, cruda" \
+  --matrix-id=maiale_lonza_top_loin_magro --matrix-description-it="Maiale, lonza (top loin), solo magro, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_filetto_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168251 --food-id=food_maiale_lonza_top_loin_magro_raw \
+  --name-it="Maiale, lonza (top loin), disossata, solo magro, cruda" \
+  --matrix-id=maiale_lonza_top_loin_magro --matrix-description-it="Maiale, lonza (top loin), solo magro, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_filetto_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, lonza (top loin, bistecca), disossata, solo magro, cotta (brasata) — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_top_loin_magro_cotto` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra). FDC ID 168252 (SR Legacy, "Pork, fresh, loin, top loin (chops), boneless, separable lean only, cooked, braised"). **🟡 Nota**: pagina raggiunta (tools.myfooddata.com/print/168252) mostra solo 15/20 nutrienti nel layout stampato (mancano zinco, magnesio, B12, folato, vit.K — non necessariamente assenti nel record FDC completo, solo non mostrati su questa pagina), descrizione e FDC nell'URL concordanti.
+- **Analogia**: `food_filetto_di_maiale_cotto` (eseguita — altro taglio di lonza "lean only" cotto, stesso profilo). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=168252 --food-id=food_maiale_lonza_top_loin_magro_cotto \
+  --name-it="Maiale, lonza (top loin), disossata, solo magro, cotta (brasata)" \
+  --matrix-id=maiale_lonza_top_loin_magro_cotto --matrix-description-it="Maiale, lonza (top loin), solo magro, cotta" \
+  --baseline-cooking-state=braised --analogy-food-id=food_filetto_di_maiale_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168252 --food-id=food_maiale_lonza_top_loin_magro_cotto \
+  --name-it="Maiale, lonza (top loin), disossata, solo magro, cotta (brasata)" \
+  --matrix-id=maiale_lonza_top_loin_magro_cotto --matrix-description-it="Maiale, lonza (top loin), solo magro, cotta" \
+  --baseline-cooking-state=braised --analogy-food-id=food_filetto_di_maiale_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Tacchino, fuso (drumstick), con pelle, crudo — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_tacchino_fuso_con_pelle_raw` (nuovo, verificato zero occorrenze; colma una lacuna reale — nel DB esiste già il pendant cotto `food_tacchino_fuso_con_pelle_cotto` FDC 171135, ma non la versione cruda). FDC ID 171134 (SR Legacy, "Turkey, retail parts, drumstick, meat and skin, raw"). **🟡 Nota di trasparenza**: nessuna pagina con FDC citato esplicitamente nel testo trovata in questo giro — match basato su descrizione testuale identica e dataType SR Legacy confermati da due fonti indipendenti (tools.myfooddata.com e triagemethod.com, URL con 171134), **20/20 nutrienti** concordanti fra le due.
