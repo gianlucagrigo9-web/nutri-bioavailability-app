@@ -16,6 +16,72 @@
 
 ## Pronti
 
+### Agnello, coscia, sirloin half, magro e grasso, rifilato 1/4" grasso, scelta, crudo — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_coscia_sirloin_meta_lean_fat_raw` (nuovo, verificato zero occorrenze; taglio "leg, sirloin half" distinto da "leg, shank half" già fatto nel 285° lotto, FDC diverso). FDC ID 172488 (SR Legacy — getfoodfacts.com/food/lamb-leg-sirloin-half-separable-lean-and-fat-trimmed-to-14-fat-choice-raw-172488, pagina dedicata con FDC esplicito). **17/20 nutrienti**.
+- **Nutrienti** (100g): energia 272kcal, proteine 16,9g, grassi 22,1g (sat 9,73g), colesterolo 72mg, sodio 56mg, carboidrati 0g, fibra 0g, vit.C 0mg, ferro 1,61mg, calcio 10,0mg, potassio 231mg, fosforo 159mg, zinco 3,08mg, magnesio 22,0mg, B12 2,48µg, folato 18,0µg. **Mancano**: zuccheri, vit.D, vit.K (non dichiarati sulla pagina).
+- **Analogia**: `food_agnello_coscia_trotter_off_crudo` (eseguita, stessa regione coscia, stesso stato crudo). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+- Varianti NON preparate (stesso taglio, differiscono solo per rifilatura grasso/lean-only): ⚠ FDC 172549 (trim 1/8"), 174317 (lean only) — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=172488 --food-id=food_agnello_coscia_sirloin_meta_lean_fat_raw \
+  --name-it="Agnello, coscia, sirloin half, magro e grasso, rifilato 1/4 di pollice di grasso, scelta, crudo" \
+  --matrix-id=agnello_coscia_sirloin_meta_raw --matrix-description-it="Agnello coscia sirloin half, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_coscia_trotter_off_crudo --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172488 --food-id=food_agnello_coscia_sirloin_meta_lean_fat_raw \
+  --name-it="Agnello, coscia, sirloin half, magro e grasso, rifilato 1/4 di pollice di grasso, scelta, crudo" \
+  --matrix-id=agnello_coscia_sirloin_meta_raw --matrix-description-it="Agnello coscia sirloin half, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_coscia_trotter_off_crudo --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Agnello, coscia, sirloin half, magro e grasso, rifilato 1/4" grasso, scelta, cotto arrosto — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_coscia_sirloin_meta_lean_fat_cotta` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra). FDC ID 174316 (SR Legacy — tools.myfooddata.com/print/174316/wt1/1; l'ID FDC non compare esplicitamente nel testo visibile della pagina, solo nell'URL, stesso trattamento già accettato altrove in questa pipeline — descrizione testuale identica, valori per 100g derivati dalla porzione da 85g riportata). **13/20 nutrienti** 🟡 (soglia più bassa, accettata per coerenza interna e perché completa la coppia crudo/cotto dello stesso taglio appena aggiunto).
+- **Nutrienti** (100g): energia ~292kcal, proteine ~24,6g, grassi ~20,7g (sat ~8,7g), colesterolo ~97,1mg, sodio ~68,0mg, carboidrati 0g, fibra 0g, vit.C 0mg, ferro ~2,0mg, calcio ~11,1mg, potassio ~301,1mg, fosforo ~182,9mg. **Mancano**: zuccheri, vit.D, zinco, magnesio, B12, folato, vit.K (non presenti sulla pagina).
+- **Analogia**: `food_agnello_coscia_trotter_off_cotto` (eseguita, stessa regione coscia, stesso stato cotto arrosto). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+- Variante NON preparata (stesso taglio, lean only): ⚠ FDC 174318 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=174316 --food-id=food_agnello_coscia_sirloin_meta_lean_fat_cotta \
+  --name-it="Agnello, coscia, sirloin half, magro e grasso, rifilato 1/4 di pollice di grasso, scelta, cotto, arrosto" \
+  --matrix-id=agnello_coscia_sirloin_meta_cotta --matrix-description-it="Agnello coscia sirloin half, cotto arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_agnello_coscia_trotter_off_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174316 --food-id=food_agnello_coscia_sirloin_meta_lean_fat_cotta \
+  --name-it="Agnello, coscia, sirloin half, magro e grasso, rifilato 1/4 di pollice di grasso, scelta, cotto, arrosto" \
+  --matrix-id=agnello_coscia_sirloin_meta_cotta --matrix-description-it="Agnello coscia sirloin half, cotto arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_agnello_coscia_trotter_off_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Maiale, fresco, lonza, sirloin (braciole), disossato, magro e grasso, cotto brasato — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_sirloin_chops_disossata_lean_fat_brasata` (nuovo, verificato zero occorrenze; distinto da `food_maiale_lonza_sirloin_cotta` eseguito — qui taglio specifico "chops" disossato brasato). FDC ID 167898 (SR Legacy — tools.myfooddata.com/print/167898/100g; l'ID FDC non compare esplicitamente nel testo visibile della pagina, solo nell'URL, stesso trattamento già accettato altrove in questa pipeline). **15/20 nutrienti**.
+- **Nutrienti** (100g): energia 171kcal, proteine 28,4g, grassi 5,5g (sat 1,9g), colesterolo 80mg, sodio 56mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,4µg, ferro 0,71mg, calcio 11mg, potassio 411mg, fosforo 291mg. **Mancano**: zinco, magnesio, B12, folato, vit.K (non presenti sulla pagina).
+- **Analogia**: `food_maiale_lonza_sirloin_cotta` (eseguita, stesso macro-taglio lonza sirloin cotto). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+- Variante NON preparata (stesso taglio, lean only): ⚠ FDC 168309 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=167898 --food-id=food_maiale_lonza_sirloin_chops_disossata_lean_fat_brasata \
+  --name-it="Maiale, fresco, lonza, sirloin (braciole), disossato, magro e grasso, cotto, brasato" \
+  --matrix-id=maiale_lonza_sirloin_chops_brasata --matrix-description-it="Maiale lonza sirloin chops disossata, cotta brasata" \
+  --baseline-cooking-state=braised --analogy-food-id=food_maiale_lonza_sirloin_cotta --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167898 --food-id=food_maiale_lonza_sirloin_chops_disossata_lean_fat_brasata \
+  --name-it="Maiale, fresco, lonza, sirloin (braciole), disossato, magro e grasso, cotto, brasato" \
+  --matrix-id=maiale_lonza_sirloin_chops_brasata --matrix-description-it="Maiale lonza sirloin chops disossata, cotta brasata" \
+  --baseline-cooking-state=braised --analogy-food-id=food_maiale_lonza_sirloin_cotta --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
 ### Prugne secche, in scatola, in sciroppo denso — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_prugne_secche_sciroppo_scatola` (nuovo, verificato zero occorrenze; distinto da `food_prugne_in_scatola_sciroppo_denso` FDC 169132 già pronto — quello è PLUM/prugna fresca in scatola, questo è PRUNE/prugna secca in scatola, NDB e FDC diversi, prodotto di partenza diverso). FDC ID 168159 (SR Legacy — getfoodfacts.com/food/prunes-canned-heavy-syrup-pack-solids-and-liquids-168159, pagina dedicata con FDC esplicito). **18/20 nutrienti**.
