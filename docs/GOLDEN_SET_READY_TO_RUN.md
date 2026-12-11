@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Zucchine, surgelate, cotte (bollite), senza sale — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_zucchine_surgelate_cotte_bollite` (nuovo, zero occorrenze; distinto da `food_zucchine_cotte` eseguito, che è fresco cotto, e da `food_zucchine_surgelate` eseguito, che è surgelato crudo). FDC ID 168470 (SR Legacy, "Squash, summer, zucchini, includes skin, frozen, cooked, boiled, drained, without salt" — pagina myfooddata.com con URL/riferimento `fdc.nal.usda.gov/food-details/168470` esplicito). **14/17 nutrienti** (energia 38kcal/223g, proteine 2,6g, grassi 0,29g, B12 0µg esplicito, vit.K 9,4µg, vit.D 0µg esplicito, folato 17,8µg, ferro 1,1mg, zinco 0,45mg, calcio 37,9mg, vit.A RAE 20,1µg, beta-carotene 236,4µg, luteina+zeaxantina 4185,7µg, selenio 0,45µg, vit.C 8,3mg).
+- **Analogia**: `food_zucchine_cotte` (eseguito; stessa specie, cotta — differisce solo per lo stadio surgelato prima della cottura). **Categoria dieta**: `plant_non_fruit` (ortaggio-frutto). **carotenoid-matrix-state**=`cooked_or_disrupted`, **botanical-family**=`Cucurbitaceae`.
+- **Nota**: distinto dalla variante "with salt" (FDC170535, stesso prodotto con sale aggiunto) — resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=168470 --food-id=food_zucchine_surgelate_cotte_bollite \
+  --name-it="Zucchine, surgelate, cotte (bollite), senza sale" \
+  --matrix-id=zucchine_surgelate_cotte_bollite --matrix-description-it="Zucchine, surgelate, cotte" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_zucchine_cotte \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168470 --food-id=food_zucchine_surgelate_cotte_bollite \
+  --name-it="Zucchine, surgelate, cotte (bollite), senza sale" \
+  --matrix-id=zucchine_surgelate_cotte_bollite --matrix-description-it="Zucchine, surgelate, cotte" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_zucchine_cotte \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Manzo, taglio plate (inside skirt), disossato, magro, tutte le qualità, cotto alla griglia — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_plate_inside_skirt_magro_cotto_griglia` (nuovo, zero occorrenze; distinto da `food_manzo_plate_inside_skirt_magro_grasso_cotto_griglia` sopra che è trim lean+fat). FDC ID 173373 (SR Legacy, "Beef, plate steak, boneless, inside skirt, separable lean only, trimmed to 0" fat, all grades, cooked, grilled" — getfoodfacts.com conferma esplicitamente l'FDC ID). **16/17 nutrienti** (energia 199kcal/85g, proteine 25,5g, grassi 10,8g, colesterolo 78,2mg, B12 2,51µg, vit.K 1,36µg, vit.D 0,085µg, folato 5,95µg, ferro 2,10mg, zinco 7,00mg, calcio 5,95mg, vit.A RAE 1,70µg, carotenoidi tutti 0µg espliciti, selenio 28,9µg, vit.C 0mg).
