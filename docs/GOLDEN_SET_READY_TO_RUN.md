@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Patata dolce, patatine fritte, surgelate, con sale (in lavorazione) — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_dolce_patatine_fritte_surgelate` (nuovo, zero occorrenze). FDC ID 167606 (SR Legacy, "Sweet Potatoes, french fried, frozen as packaged, salt added in processing" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **17/17 nutrienti** (energia 182kcal/100g, proteine 2,16g, grassi 8,92g, carb 35,6g, B12 0µg esplicito, vit.K 4,60µg, vit.D 0µg esplicito, folato 32,0µg, ferro 0,77mg, zinco 0,38mg, calcio 52,0mg, vit.A RAE 434µg, beta-carotene 5204µg, alfa-carotene 0µg esplicito, luteina+zeaxantina 8,00µg, selenio 0,40µg, vit.C 7,50mg).
+- **Analogia**: `food_patata_dolce_cotta` (eseguito; stesso tubero, già fritto/parzialmente cotto prima del congelamento). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`cooked_or_disrupted` (tagliata e fritta), **botanical-family**=`Convolvulaceae`.
+- **Nota**: non esiste una versione USDA "senza sale" di questo prodotto commerciale (il sale è aggiunto in lavorazione, non in cottura domestica) — accettata comunque perché priva di alternativa nella checklist.
+
+```
+npm run add-food -- --fdc-id=167606 --food-id=food_patata_dolce_patatine_fritte_surgelate \
+  --name-it="Patata dolce, patatine fritte, surgelate, con sale aggiunto in lavorazione" \
+  --matrix-id=patata_dolce_patatine_fritte_surgelate --matrix-description-it="Patata dolce, patatine fritte, surgelate" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_patata_dolce_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167606 --food-id=food_patata_dolce_patatine_fritte_surgelate \
+  --name-it="Patata dolce, patatine fritte, surgelate, con sale aggiunto in lavorazione" \
+  --matrix-id=patata_dolce_patatine_fritte_surgelate --matrix-description-it="Patata dolce, patatine fritte, surgelate" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_patata_dolce_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Succotash (mais e fagioli lima), surgelato, non preparato — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_succotash_surgelato_raw` (nuovo; completa lo stadio surgelato crudo rispetto a `food_succotash_surgelato_cotto_bollito` sopra). FDC ID 168480 (SR Legacy, "Succotash, (corn and limas), frozen, unprepared" — getfoodfacts.com conferma esplicitamente l'FDC ID). **12/17 nutrienti** (energia 145kcal/156g, proteine 6,72g, grassi 1,39g, carb 31,1g, B12 0µg esplicito, vit.D 0µg esplicito, folato 65,5µg, ferro 1,47mg, zinco 0,73mg, calcio 25,0mg, vit.A RAE 20,3µg, selenio 0,94µg, vit.C 13,3mg; vit.K e carotenoidi non riportati dalla pagina).
