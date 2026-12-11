@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Manzo, bistecca di skirt esterna, disossata, cruda (select) — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_skirt_esterno_raw` (nuovo, zero occorrenze). FDC ID 172163 (SR Legacy, "Beef, plate steak, boneless, outside skirt, separable lean and fat, trimmed to 0\" fat, select, raw" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **19/19 nutrienti** (energia 222kcal/100g, proteine 18,4g, grassi 16,3g, carb 0,36g, B12 4,92µg, vit.K 1,50µg, vit.D 0,10µg, folato 3,00µg, ferro 3,63mg, zinco 5,13mg, calcio 6,00mg, vit.A RAE 5,00µg, beta-carotene/alfa-carotene/beta-criptoxantina/licopene/luteina+zeaxantina tutti 0µg espliciti, selenio 23,1µg, vit.C 0mg).
+- **Analogia**: `food_beef_raw` (eseguito; stesso animale, crudo). **Categoria dieta**: `meat_fish`. **is-heme-iron** (sì, carne rossa). **baseline-cooking-state**=`raw`. Nota: è un taglio con grasso (16,3g/100g), coerente con "lean and fat" dichiarato dal record.
+- **Nota**: distinta dalle varianti "lean only" (FDC 172140/173376/173377/173378, stesso taglio senza il grasso visibile, vari gradi) — restano ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=172163 --food-id=food_manzo_skirt_esterno_raw \
+  --name-it="Manzo, bistecca di skirt esterna, disossata, cruda" \
+  --matrix-id=manzo_skirt_esterno_raw --matrix-description-it="Manzo, skirt esterna, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172163 --food-id=food_manzo_skirt_esterno_raw \
+  --name-it="Manzo, bistecca di skirt esterna, disossata, cruda" \
+  --matrix-id=manzo_skirt_esterno_raw --matrix-description-it="Manzo, skirt esterna, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Patata dolce, surgelata, cruda (non preparata) — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_patata_dolce_surgelata_cruda` (nuovo, zero occorrenze). FDC ID 169306 (SR Legacy, "Sweet potato, frozen, unprepared (Includes foods for USDA's Food Distribution Program)" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **14 nutrienti su 19 valutati** (energia 96,0kcal/100g, proteine 1,71g, grassi 0,18g, carb 22,2g, B12 0µg esplicito, vit.D 0µg esplicito, folato 21,0µg, ferro 0,53mg, zinco 0,31mg, calcio 37,0mg, vit.A RAE 518µg, beta-carotene 6220µg, selenio 0,60µg, vit.C 13,3mg; mancano vit.K, alfa-carotene, beta-criptoxantina, licopene, luteina+zeaxantina, non riportati nel record SR Legacy).
