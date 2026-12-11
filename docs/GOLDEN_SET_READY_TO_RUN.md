@@ -16,6 +16,222 @@
 
 ## Pronti
 
+### Manzo, chuck, clod steak, magro, rifilato 1/4" grasso, tutte le qualità, cotto brasato — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_clod_steak_cotto` (nuovo, verificato zero occorrenze; taglio clod steak non ancora coperto, distinto da clod roast/blade roast/arm pot roast già fatti). FDC ID 171782 (SR Legacy — myfooddata.com/print/171782, descrizione testuale identica alla voce USDA checklist; l'ID FDC non compare esplicitamente nel testo visibile della pagina, solo nell'URL). **14/20 nutrienti**.
+- **Nutrienti** (100g): energia 189kcal, proteine 29,3g, grassi 7g (sat 2,3g), colesterolo 94mg, sodio 60mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, ferro 3,8mg, calcio 8mg, potassio 287mg, fosforo 233mg. **Mancano**: vit.D, zinco, magnesio, B12, folato, vit.K (non riportati sulla pagina).
+- **Analogia**: `food_manzo_chuck_stufato_magra_grassa_allgrades_cotta_brasata` (eseguita, stessa regione chuck, stesso stato cotto brasato). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+- Varianti NON preparate in questo lotto: ⚠ FDC 168730 (clod roast, lean only, trimmed 0" fat, select — variante di grado di FDC 169553, non ancora verificato in questo lotto) — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=171782 --food-id=food_manzo_chuck_clod_steak_cotto \
+  --name-it="Manzo, chuck, clod steak, magro, rifilato 1/4 di pollice di grasso, tutte le qualità, cotto, brasato" \
+  --matrix-id=manzo_chuck_clod_steak_cotto --matrix-description-it="Manzo chuck clod steak, cotto brasato" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_chuck_stufato_magra_grassa_allgrades_cotta_brasata --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171782 --food-id=food_manzo_chuck_clod_steak_cotto \
+  --name-it="Manzo, chuck, clod steak, magro, rifilato 1/4 di pollice di grasso, tutte le qualità, cotto, brasato" \
+  --matrix-id=manzo_chuck_clod_steak_cotto --matrix-description-it="Manzo chuck clod steak, cotto brasato" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_chuck_stufato_magra_grassa_allgrades_cotta_brasata --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Manzo, chuck, mock tender steak, disossato, magro e grasso, rifilato 0" grasso, tutte le qualità, crudo — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_mock_tender_steak_raw` (nuovo, verificato zero occorrenze; pendant crudo della voce cotta sotto). FDC ID 170824 (SR Legacy — myfooddata.com/print/170824, descrizione testuale identica). **15/20 nutrienti**.
+- **Nutrienti** (100g): energia 128kcal, proteine 21,1g, grassi 4,8g (sat 2,1g), colesterolo 67mg, sodio 80mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,10µg, ferro 2,4mg, calcio 11mg, potassio 343mg, fosforo 223mg. **Mancano**: zinco, magnesio, B12, folato, vit.K.
+- **Analogia**: `food_manzo_chuck_blade_roast_raw` (eseguita, stessa regione chuck, stesso stato crudo). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+- Variante NON preparata: ⚠ FDC 170822 (stesso taglio, grado choice invece di all grades — variante di grado) — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=170824 --food-id=food_manzo_chuck_mock_tender_steak_raw \
+  --name-it="Manzo, chuck, mock tender steak, disossato, magro e grasso, rifilato 0 pollici di grasso, tutte le qualità, crudo" \
+  --matrix-id=manzo_chuck_mock_tender_steak_raw --matrix-description-it="Manzo chuck mock tender steak, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_chuck_blade_roast_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170824 --food-id=food_manzo_chuck_mock_tender_steak_raw \
+  --name-it="Manzo, chuck, mock tender steak, disossato, magro e grasso, rifilato 0 pollici di grasso, tutte le qualità, crudo" \
+  --matrix-id=manzo_chuck_mock_tender_steak_raw --matrix-description-it="Manzo chuck mock tender steak, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_chuck_blade_roast_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Manzo, chuck, mock tender steak, disossato, magro e grasso, rifilato 0" grasso, tutte le qualità, cotto brasato — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_chuck_mock_tender_steak_cotto` (nuovo, verificato zero occorrenze; pendant cotto della voce cruda sopra). FDC ID 170821 (SR Legacy — myfooddata.com, descrizione testuale identica; valori per 100g derivati aritmeticamente dalla porzione da 141g riportata sulla pagina). **15/20 nutrienti**.
+- **Nutrienti** (100g): energia 220kcal, proteine 32,1g, grassi 10,2g (sat 3,6g), colesterolo 113mg, sodio 67mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,10µg, ferro 3,3mg, calcio 14,0mg, potassio 298mg, fosforo 230mg. **Mancano**: zinco, magnesio, B12, folato, vit.K.
+- **Analogia**: `food_manzo_chuck_blade_roast_cotto` (eseguita, stessa regione chuck, stesso stato cotto). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+
+```
+npm run add-food -- --fdc-id=170821 --food-id=food_manzo_chuck_mock_tender_steak_cotto \
+  --name-it="Manzo, chuck, mock tender steak, disossato, magro e grasso, rifilato 0 pollici di grasso, tutte le qualità, cotto, brasato" \
+  --matrix-id=manzo_chuck_mock_tender_steak_cotto --matrix-description-it="Manzo chuck mock tender steak, cotto brasato" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_chuck_blade_roast_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170821 --food-id=food_manzo_chuck_mock_tender_steak_cotto \
+  --name-it="Manzo, chuck, mock tender steak, disossato, magro e grasso, rifilato 0 pollici di grasso, tutte le qualità, cotto, brasato" \
+  --matrix-id=manzo_chuck_mock_tender_steak_cotto --matrix-description-it="Manzo chuck mock tender steak, cotto brasato" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_chuck_blade_roast_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Yogurt, gusto frutta, senza grassi, fortificato con vitamina D — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_yogurt_frutta_nonfat_vitd` (nuovo, verificato zero occorrenze; rappresentante del gruppo "yogurt alla frutta magro/nonfat ± fortificato vitD" — vedi varianti di proteine/grammatura non preparate in coda). FDC ID 173458 (SR Legacy — myfooddata.com/print/173458, descrizione testuale identica; valori per 100g derivati dividendo per 1,7 la porzione etichettata da 170g, come riportato dalla fonte stessa). **15/20 nutrienti**.
+- **Nutrienti** (100g): energia ~95kcal, proteine ~4,4g, grassi ~0,2g (sat ~0,12g), colesterolo ~2,0mg, sodio ~58mg, carboidrati ~19,0g, fibra 0g, zuccheri ~19,0g, vit.C ~0,71mg, vit.D ~1,3µg, ferro ~0,07mg, calcio ~152mg, potassio ~194mg, fosforo ~119mg. **Mancano**: zinco, magnesio, B12, folato, vit.K.
+- **Analogia**: `food_yogurt_cioccolato_magro_vitd` (eseguita, stesso macro-tipo yogurt magro fortificato vitamina D). **Categoria dieta**: `egg_dairy`. **Attributi**: `baseline-cooking-state=raw`.
+- Varianti NON preparate (stesso gruppo "yogurt alla frutta magro/nonfat ± fortificato", differiscono solo per grammi di proteina/fortificazione per porzione): ⚠ FDC 171285, 173457, 171286, 173456, 170889 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=173458 --food-id=food_yogurt_frutta_nonfat_vitd \
+  --name-it="Yogurt, gusto frutta, senza grassi, fortificato con vitamina D" \
+  --matrix-id=yogurt_frutta_nonfat_vitd --matrix-description-it="Yogurt alla frutta nonfat fortificato vitamina D" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_cioccolato_magro_vitd \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173458 --food-id=food_yogurt_frutta_nonfat_vitd \
+  --name-it="Yogurt, gusto frutta, senza grassi, fortificato con vitamina D" \
+  --matrix-id=yogurt_frutta_nonfat_vitd --matrix-description-it="Yogurt alla frutta nonfat fortificato vitamina D" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_cioccolato_magro_vitd \
+  --diet-category=egg_dairy --apply
+```
+
+### Prugne, in scatola, viola, in sciroppo denso, con liquido — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_prugne_in_scatola_sciroppo_denso` (nuovo, verificato zero occorrenze; distinto da `food_prugne_in_scatola` già eseguito, che è nel proprio succo non in sciroppo denso). FDC ID 169132 (SR Legacy — myfooddata.com/print/169132, descrizione testuale identica). **15/20 nutrienti**.
+- **Nutrienti** (100g): energia 89kcal, proteine 0,36g, grassi 0,1g (sat 0,01g), colesterolo 0mg, sodio 19mg, carboidrati 23,2g, fibra 0,9g, zuccheri 22,3g (zuccheri aggiunti non riportati), vit.C 0,4mg, vit.D 0µg, ferro 0,84mg, calcio 9mg, potassio 91mg, fosforo 13mg. **Mancano**: zinco, magnesio, B12, folato, vit.K.
+- **Analogia**: `food_prugne_in_scatola` (eseguita, stesso alimento in scatola, pack diverso). **Categoria dieta**: `plant_non_fruit` (frutta in scatola, non "fresca" per la definizione ristretta del PRD — stesso trattamento già usato per prugne/pompelmo/amarene/fichi in scatola). **Attributi**: `baseline-cooking-state=cooked`, `carotenoid-matrix-state=cooked_or_disrupted`, `botanical-family=Rosaceae`.
+- Variante NON preparata (stesso alimento, pack più leggero): ⚠ FDC 169952 (light syrup) — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=169132 --food-id=food_prugne_in_scatola_sciroppo_denso \
+  --name-it="Prugne, in scatola, viola, in sciroppo denso, con liquido" \
+  --matrix-id=prugne_scatola_sciroppo_denso --matrix-description-it="Prugne in scatola, sciroppo denso" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_in_scatola --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169132 --food-id=food_prugne_in_scatola_sciroppo_denso \
+  --name-it="Prugne, in scatola, viola, in sciroppo denso, con liquido" \
+  --matrix-id=prugne_scatola_sciroppo_denso --matrix-description-it="Prugne in scatola, sciroppo denso" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_in_scatola --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Succo di prugne, in scatola — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_succo_prugne_in_scatola` (nuovo, verificato zero occorrenze; primo succo di prugne in pipeline). FDC ID 167753 (SR Legacy — myfooddata.com, descrizione testuale identica; valori per 100g derivati dividendo per 2,56 la porzione da 1 cup/256g riportata). **20/20 nutrienti, record completo**.
+- **Nutrienti** (100g): energia ~71kcal, proteine 0,6g, grassi 0,03g (sat 0,004g), colesterolo 0mg, sodio 4,0mg, carboidrati 17,5g, fibra 1,0g, zuccheri 16,4g, vit.C 4,1mg, vit.D 0µg, ferro 1,2mg, calcio 12,0mg, potassio 276mg, fosforo 25mg, zinco 0,21mg, magnesio 14,0mg, B12 0µg, folato 0µg, vit.K 3,4µg.
+- **Analogia**: `food_prugne_in_scatola` (eseguita, stesso frutto, forma liquida invece che solida). **Categoria dieta**: `plant_non_fruit` (succo, non "frutta fresca" per la definizione ristretta del PRD). **Attributi**: `baseline-cooking-state=cooked`, `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=167753 --food-id=food_succo_prugne_in_scatola \
+  --name-it="Succo di prugne, in scatola" \
+  --matrix-id=succo_prugne_scatola --matrix-description-it="Succo di prugne in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_in_scatola --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167753 --food-id=food_succo_prugne_in_scatola \
+  --name-it="Succo di prugne, in scatola" \
+  --matrix-id=succo_prugne_scatola --matrix-description-it="Succo di prugne in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_in_scatola --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Agnello, coscia, metà stinco, magro e grasso, rifilato 1/4" grasso, scelta, cotto arrosto — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_coscia_meta_stinco_cotta` (nuovo, verificato zero occorrenze; taglio "leg, shank half" distinto da stinco/foreshank e da coscia intera già coperti). FDC ID 172485 (SR Legacy — myfooddata.com/nutrition-facts/172485, descrizione testuale identica; valori per 100g derivati dalla porzione da 85g riportata). **17/20 nutrienti**.
+- **Nutrienti** (100g): energia 225kcal, proteine 26,4g, grassi 12,5g (sat 5,1g), colesterolo 90mg, sodio 65,1mg, carboidrati 0g, fibra 0g, vit.C 0mg, ferro 2,0mg, calcio 10,0mg, potassio 326,0mg, fosforo 198,0mg, zinco 4,7mg, magnesio 25,1mg, B12 2,7µg, folato 22,0µg. **Mancano**: zuccheri, vit.D, vit.K (non riportati sulla pagina).
+- **Analogia**: `food_agnello_coscia_trotter_off_cotto` (eseguita, stessa regione coscia, stesso stato cotto). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=roasted`.
+- Varianti NON preparate (stesso taglio, differiscono solo per rifilatura grasso e lean-only/lean+fat): ⚠ FDC 172548, 172487, 172486 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=172485 --food-id=food_agnello_coscia_meta_stinco_cotta \
+  --name-it="Agnello, coscia, metà stinco, magro e grasso, rifilato 1/4 di pollice di grasso, scelta, cotto, arrosto" \
+  --matrix-id=agnello_coscia_meta_stinco_cotta --matrix-description-it="Agnello coscia metà stinco, cotto arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_agnello_coscia_trotter_off_cotto --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172485 --food-id=food_agnello_coscia_meta_stinco_cotta \
+  --name-it="Agnello, coscia, metà stinco, magro e grasso, rifilato 1/4 di pollice di grasso, scelta, cotto, arrosto" \
+  --matrix-id=agnello_coscia_meta_stinco_cotta --matrix-description-it="Agnello coscia metà stinco, cotto arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_agnello_coscia_trotter_off_cotto --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Maiale, fresco, lonza, sirloin (braciole o arrosti), disossato, crudo — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_sirloin_disossata_raw` (nuovo, verificato zero occorrenze; distinto da `food_maiale_lonza_sirloin_raw` già eseguito, che è con osso). FDC ID 167901 (SR Legacy — myfooddata.com/nutrition-facts/167901, descrizione testuale quasi identica: la pagina non riporta esplicitamente "separable lean only" ma il contenuto di grasso, 2,6g/100g, è coerente con la parte magra). **20/20 nutrienti**, ma classificata 🟡 per questa incertezza sulla dicitura "lean only" non confermata esplicitamente sulla pagina.
+- **Nutrienti** (100g): energia 121kcal, proteine 22,8g, grassi 2,6g (sat 0,91g), colesterolo 63,1mg, sodio 63,1mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,40µg, ferro 0,56mg, calcio 9,1mg, potassio 354mg, fosforo 251mg, zinco 1,76mg, magnesio 23,1mg, B12 0,49µg, folato 0µg, vit.K 0µg. Valori derivati dalla porzione da 85g riportata.
+- **Analogia**: `food_lonza_di_maiale_raw` (eseguita, stesso macro-taglio lonza di maiale cruda). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167901 --food-id=food_maiale_lonza_sirloin_disossata_raw \
+  --name-it="Maiale, fresco, lonza, sirloin (braciole o arrosti), disossato, crudo" \
+  --matrix-id=maiale_lonza_sirloin_disossata_raw --matrix-description-it="Maiale lonza sirloin disossata, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167901 --food-id=food_maiale_lonza_sirloin_disossata_raw \
+  --name-it="Maiale, fresco, lonza, sirloin (braciole o arrosti), disossato, crudo" \
+  --matrix-id=maiale_lonza_sirloin_disossata_raw --matrix-description-it="Maiale lonza sirloin disossata, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lonza_di_maiale_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Maiale, fresco, lonza, sirloin (braciole), con osso, magro e grasso, cotto alla griglia (broiled) — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_sirloin_osso_cotta_griglia` (nuovo, verificato zero occorrenze; distinto da `food_maiale_lonza_sirloin_cotta` già eseguito, che è arrosto non alla griglia/broiled). FDC ID 167835 (SR Legacy — myfooddata.com/nutrition-facts/167835, descrizione testuale identica). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 222kcal, proteine 26,9g, grassi 11,8g (sat 4,0g), colesterolo 87,1mg, sodio 86,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 1,0µg, ferro 1,0mg, calcio 60,0mg, potassio 363,1mg, fosforo 280,0mg, zinco 3,6mg, magnesio 23,1mg, B12 0,75µg, folato 0µg, vit.K 0µg. Valori derivati dalla porzione da 85g riportata.
+- **Analogia**: `food_maiale_lonza_sirloin_cotta` (eseguita, stesso taglio con osso, stato cotto). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=broiled`.
+- Varianti NON preparate (stesso taglio, lean-only invece di lean+fat): ⚠ FDC 167838, 168247 — vedi blocco ⚠ di coda.
+
+```
+npm run add-food -- --fdc-id=167835 --food-id=food_maiale_lonza_sirloin_osso_cotta_griglia \
+  --name-it="Maiale, fresco, lonza, sirloin (braciole), con osso, magro e grasso, cotto, alla griglia" \
+  --matrix-id=maiale_lonza_sirloin_osso_cotta_griglia --matrix-description-it="Maiale lonza sirloin con osso, cotto alla griglia" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_maiale_lonza_sirloin_cotta --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167835 --food-id=food_maiale_lonza_sirloin_osso_cotta_griglia \
+  --name-it="Maiale, fresco, lonza, sirloin (braciole), con osso, magro e grasso, cotto, alla griglia" \
+  --matrix-id=maiale_lonza_sirloin_osso_cotta_griglia --matrix-description-it="Maiale lonza sirloin con osso, cotto alla griglia" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_maiale_lonza_sirloin_cotta --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+### Funghi, bianchi, esposti a luce ultravioletta, crudi — preparato 2026-12-11 dal task (285° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fungo_bianco_uv_raw` (nuovo, verificato zero occorrenze; variante arricchita di vitamina D del comune champignon bianco, FDC distinto). FDC ID 169376 (SR Legacy — myfooddata.com/nutrition-facts/169376, descrizione testuale identica). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 21,4kcal, proteine 3,1g, grassi 0,34g (sat 0,04g), colesterolo 0mg, sodio 5,0mg, carboidrati 3,3g, fibra 1,0g, zuccheri 2,0g, vit.C 2,1mg, vit.D 26,1µg, ferro 0,5mg, calcio 3,0mg, potassio 318mg, fosforo 86mg, zinco 0,51mg, magnesio 9,0mg, B12 0µg, folato 17,0µg, vit.K ~1,0µg. Valori derivati dalla porzione da 70g riportata.
+- **Analogia**: `food_mushroom_white_raw` (eseguita, stesso trattamento "fungo crudo, non pianta", Golden Set originale). **Categoria dieta**: `plant_non_fruit` (fungo, nessun ingrediente animale). **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169376 --food-id=food_fungo_bianco_uv_raw \
+  --name-it="Funghi, bianchi, esposti a luce ultravioletta, crudi" \
+  --matrix-id=fungo_bianco_uv_raw --matrix-description-it="Funghi bianchi esposti a UV" \
+  --baseline-cooking-state=raw --analogy-food-id=food_mushroom_white_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169376 --food-id=food_fungo_bianco_uv_raw \
+  --name-it="Funghi, bianchi, esposti a luce ultravioletta, crudi" \
+  --matrix-id=fungo_bianco_uv_raw --matrix-description-it="Funghi bianchi esposti a UV" \
+  --baseline-cooking-state=raw --analogy-food-id=food_mushroom_white_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Manzo, chuck, blade roast, magro, rifilato 0" grasso, tutte le qualità, cotto brasato — preparato 2026-12-11 dal task (284° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_chuck_blade_roast_cotto` (nuovo, verificato zero occorrenze; pendant cotto di `food_manzo_chuck_blade_roast_raw` sopra, stesso taglio "blade roast", qui cottura brasata lean-only). FDC ID 170215 (SR Legacy — getfoodfacts.com, FDC confermato esplicitamente nell'URL e nel testo). **20/20 nutrienti, record completo**.
