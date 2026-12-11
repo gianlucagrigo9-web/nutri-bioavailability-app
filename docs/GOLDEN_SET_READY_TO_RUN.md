@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Patata dolce, cotta, bollita senza buccia — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_dolce_bollita_senza_buccia` (nuovo, zero occorrenze; distinto da `food_patata_dolce_cotta` eseguito, che è al forno con buccia). FDC ID 168484 (SR Legacy, "Sweet potato, cooked, boiled, without skin" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **17/17 nutrienti** (energia 76,0kcal/100g, proteine 1,37g, grassi 0,14g, carb 17,7g, B12 0µg esplicito, vit.K 2,10µg, vit.D 0µg esplicito, folato 6,00µg, ferro 0,72mg, zinco 0,20mg, calcio 27,0mg, vit.A RAE 787µg, beta-carotene 9444µg, alfa-carotene/criptoxantina/licopene/luteina+zeaxantina tutti 0µg espliciti, selenio 0,20µg, vit.C 12,8mg).
+- **Analogia**: `food_patata_dolce_cotta` (eseguito; stesso tubero, cotto, metodo diverso — bollita invece di al forno). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`cooked_or_disrupted`, **botanical-family**=`Convolvulaceae`.
+
+```
+npm run add-food -- --fdc-id=168484 --food-id=food_patata_dolce_bollita_senza_buccia \
+  --name-it="Patata dolce, cotta, bollita senza buccia" \
+  --matrix-id=patata_dolce_bollita_senza_buccia --matrix-description-it="Patata dolce, bollita senza buccia" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_patata_dolce_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168484 --food-id=food_patata_dolce_bollita_senza_buccia \
+  --name-it="Patata dolce, cotta, bollita senza buccia" \
+  --matrix-id=patata_dolce_bollita_senza_buccia --matrix-description-it="Patata dolce, bollita senza buccia" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_patata_dolce_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Patata dolce, patatine fritte, surgelate, con sale (in lavorazione) — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_patata_dolce_patatine_fritte_surgelate` (nuovo, zero occorrenze). FDC ID 167606 (SR Legacy, "Sweet Potatoes, french fried, frozen as packaged, salt added in processing" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **17/17 nutrienti** (energia 182kcal/100g, proteine 2,16g, grassi 8,92g, carb 35,6g, B12 0µg esplicito, vit.K 4,60µg, vit.D 0µg esplicito, folato 32,0µg, ferro 0,77mg, zinco 0,38mg, calcio 52,0mg, vit.A RAE 434µg, beta-carotene 5204µg, alfa-carotene 0µg esplicito, luteina+zeaxantina 8,00µg, selenio 0,40µg, vit.C 7,50mg).
