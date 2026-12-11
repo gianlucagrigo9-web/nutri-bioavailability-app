@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Cipollotto, solo foglie verdi, crudo — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cipollotto_foglie_verdi_raw` (nuovo, verificato zero occorrenze). FDC ID 170006 (SR Legacy — pagina getfoodfacts.com/food/onions-young-green-tops-only-170006 dedicata e pulita, FDC ID e dataType "SR Legacy" citati esplicitamente). **20/20 nutrienti**.
+- **Analogia**: `food_cipollotto_raw` (eseguita, FDC 170005 — stessa pianta, bulbo+foglie; qui solo la parte verde fogliare, cruda). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Amaryllidaceae`, `carotenoid-matrix-state=raw_intact`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170006 --food-id=food_cipollotto_foglie_verdi_raw \
+  --name-it="Cipollotto, solo foglie verdi, crudo" \
+  --matrix-id=cipollotto_foglie_verdi --matrix-description-it="Cipollotto, foglie verdi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cipollotto_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170006 --food-id=food_cipollotto_foglie_verdi_raw \
+  --name-it="Cipollotto, solo foglie verdi, crudo" \
+  --matrix-id=cipollotto_foglie_verdi --matrix-description-it="Cipollotto, foglie verdi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cipollotto_raw \
+  --carotenoid-matrix-state=raw_intact --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Cipolla gialla, saltata in padella — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_cipolla_gialla_saltata` (nuovo, verificato zero occorrenze). FDC ID 170004 (SR Legacy — pagina getfoodfacts.com/food/onions-yellow-sauteed-170004 dedicata e pulita, FDC ID e dataType citati esplicitamente). **20/20 nutrienti**.
