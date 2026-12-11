@@ -16,6 +16,66 @@
 
 ## Pronti
 
+### Manzo, grass-fed, macinato, crudo — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_grassfed_macinato_raw` (nuovo, zero occorrenze; distinto dal generico `food_beef_ground_raw` già eseguito — qui grass-fed, FDC separato). FDC ID 168608 (SR Legacy, "Beef, grass-fed, ground, raw" — pagina `getfoodfacts.com/food/beef-grass-fed-ground-raw-168608` dedicata, FDC esplicito). **15/16 nutrienti** (manca solo vitamina D; colesterolo 62mg, B12 1,97µg, vit. K 1,10µg, folato 6µg presenti).
+- **Analogia**: `food_beef_ground_raw` (eseguito, stesso prodotto generico macinato crudo, allevamento diverso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=168608 --food-id=food_manzo_grassfed_macinato_raw \
+  --name-it="Manzo, grass-fed, macinato, crudo" \
+  --matrix-id=manzo_grassfed_macinato_raw --matrix-description-it="Manzo macinato, grass-fed, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168608 --food-id=food_manzo_grassfed_macinato_raw \
+  --name-it="Manzo, grass-fed, macinato, crudo" \
+  --matrix-id=manzo_grassfed_macinato_raw --matrix-description-it="Manzo macinato, grass-fed, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, grass-fed, controfiletto (strip steak), magro, crudo — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_grassfed_controfiletto_magro_raw` (nuovo, zero occorrenze; distinto da `food_manzo_controfiletto_raw` eseguito — qui grass-fed e trim lean-only). FDC ID 169429 (SR Legacy, "Beef, grass-fed, strip steaks, lean only, raw" — pagina `getfoodfacts.com/food/beef-grass-fed-strip-steaks-lean-only-raw-169429` dedicata, FDC esplicito). **15/16 nutrienti** (manca solo vitamina D; colesterolo 55mg, B12 1,27µg, vit. K 0,90µg, folato 13µg presenti).
+- **Analogia**: `food_manzo_controfiletto_raw` (eseguito, stesso taglio anatomico, allevamento/trim diversi). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=169429 --food-id=food_manzo_grassfed_controfiletto_magro_raw \
+  --name-it="Manzo, grass-fed, controfiletto (strip steak), magro, crudo" \
+  --matrix-id=manzo_grassfed_controfiletto_magro_raw --matrix-description-it="Manzo, controfiletto grass-fed magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_controfiletto_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169429 --food-id=food_manzo_grassfed_controfiletto_magro_raw \
+  --name-it="Manzo, grass-fed, controfiletto (strip steak), magro, crudo" \
+  --matrix-id=manzo_grassfed_controfiletto_magro_raw --matrix-description-it="Manzo, controfiletto grass-fed magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_controfiletto_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, macinato 70% magro / 30% grasso, hamburger, cotto alla griglia (broiled) — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_macinato_70_30_patty_cotto` (nuovo, zero occorrenze; distinto dal generico `food_beef_ground_cooked` già eseguito — qui % lean/fat dichiarata e forma hamburger). FDC ID 168651 (SR Legacy, "Beef, ground, 70% lean meat / 30% fat, patty, cooked, broiled" — pagina `getfoodfacts.com/food/beef-ground-70-lean-meat-30-fat-patty-cooked-broiled-168651` dedicata, FDC esplicito). **16/16 nutrienti** (record completo: colesterolo 88mg, B12 2,90µg, vit. K 3,00µg, folato 11µg, vit. D 0µg esplicito).
+- **Analogia**: `food_beef_ground_cooked` (eseguito, stesso prodotto generico macinato cotto, % lean/fat diversa). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=168651 --food-id=food_manzo_macinato_70_30_patty_cotto \
+  --name-it="Manzo, macinato 70% magro / 30% grasso, hamburger, cotto alla griglia" \
+  --matrix-id=manzo_macinato_70_30_patty_cotto --matrix-description-it="Manzo macinato 70/30, hamburger cotto" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168651 --food-id=food_manzo_macinato_70_30_patty_cotto \
+  --name-it="Manzo, macinato 70% magro / 30% grasso, hamburger, cotto alla griglia" \
+  --matrix-id=manzo_macinato_70_30_patty_cotto --matrix-description-it="Manzo macinato 70/30, hamburger cotto" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, flank steak, separabile magro, trim 0", all grades, crudo — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_flank_magro_raw` (nuovo, zero occorrenze; distinto da `food_manzo_flank_cotto_griglia` eseguito/pronto che è trim lean+fat). FDC ID 174776 (SR Legacy, "Beef, flank, steak, separable lean only, trimmed to 0\" fat, all grades, raw" — pagina `foodstruct.com/food/beef-flank-steak-separableleanonly-trimmedto0fat-allgrades-raw`, FDC esplicito nel link FoodCentral). **16/16 nutrienti elencati** (colesterolo 62mg, B12 1,1µg, vit. K 1,2µg, folato 13µg; vitamina D 0µg esplicito).
