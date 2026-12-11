@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Succotash (mais e fagioli lima), cotto (bollito), senza sale — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_succotash_cotto_bollito` (nuovo, zero occorrenze). FDC ID 168477 (SR Legacy, "Succotash, (corn and limas), cooked, boiled, drained, without salt" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **12/17 nutrienti** (energia 221kcal/192g, proteine 9,73g, grassi 1,54g, carb 46,8g, B12 0µg esplicito, vit.D 0µg esplicito, folato 63,4µg, ferro 2,92mg, zinco 1,21mg, calcio 32,6mg, vit.A RAE 28,8µg, selenio 1,15µg, vit.C 15,7mg; vit.K e carotenoidi non riportati dalla pagina).
+- **Analogia**: `food_fagioli_lima_bolliti` (eseguito; componente legume del piatto, stesso metodo di cottura bollito). **Categoria dieta**: `plant_non_fruit`.
+- **Nota**: distinto dalla versione "with salt" (FDC170540, variante di sale) — resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=168477 --food-id=food_succotash_cotto_bollito \
+  --name-it="Succotash (mais e fagioli lima), cotto (bollito), senza sale" \
+  --matrix-id=succotash_cotto_bollito --matrix-description-it="Succotash, cotto (bollito)" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_bolliti \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168477 --food-id=food_succotash_cotto_bollito \
+  --name-it="Succotash (mais e fagioli lima), cotto (bollito), senza sale" \
+  --matrix-id=succotash_cotto_bollito --matrix-description-it="Succotash, cotto (bollito)" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_lima_bolliti \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Succotash (mais e fagioli lima), in scatola, a chicco intero — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_succotash_in_scatola_mais_chicco_intero` (nuovo; completa la coppia con la versione crema mais sopra, FDC168478). FDC ID 168479 (SR Legacy, "Succotash, (corn and limas), canned, with whole kernel corn, solids and liquids" — getfoodfacts.com conferma esplicitamente l'FDC ID). **12/17 nutrienti** (energia 63kcal/100g, proteine 2,60g, grassi 0,49g, carb 14,0g, B12 0µg esplicito, vit.D 0µg esplicito, folato 32,0µg, ferro 0,53mg, zinco 0,50mg, calcio 11,0mg, vit.A RAE 7,00µg, selenio 0,60µg, vit.C 4,60mg; vit.K e carotenoidi non riportati dalla pagina).
