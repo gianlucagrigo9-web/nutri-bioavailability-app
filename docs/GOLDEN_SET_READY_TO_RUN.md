@@ -16,6 +16,46 @@
 
 ## Pronti
 
+### Vitello, spalla (arm), separabile magra, cotta brasata — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_vitello_spalla_cotta_brasata` (nuovo, zero occorrenze; distinto da `food_vitello_spalla_cotta` pronto/eseguito — quello è FDC175284 stesso trim ma metodo roasted, questo è FDC175283 metodo braised). FDC ID 175283 (SR Legacy, "Veal, shoulder, arm, separable lean only, cooked, braised" — pagina `getfoodfacts.com/food/veal-shoulder-arm-separable-lean-only-cooked-braised-175283` dedicata, FDC esplicito). **14/16 nutrienti** (mancano vitamina K e vitamina D; colesterolo 155mg, B12 1,82µg, folato 19µg presenti).
+- **Analogia**: `food_vitello_spalla_cotta` (pronto/eseguito, stesso taglio/trim arm lean-only, metodo di cottura diverso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=175283 --food-id=food_vitello_spalla_cotta_brasata \
+  --name-it="Vitello, spalla (arm), separabile magra, cotta brasata" \
+  --matrix-id=vitello_spalla_cotta_brasata --matrix-description-it="Vitello, spalla magra, cotta brasata" \
+  --baseline-cooking-state=braised --analogy-food-id=food_vitello_spalla_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=175283 --food-id=food_vitello_spalla_cotta_brasata \
+  --name-it="Vitello, spalla (arm), separabile magra, cotta brasata" \
+  --matrix-id=vitello_spalla_cotta_brasata --matrix-description-it="Vitello, spalla magra, cotta brasata" \
+  --baseline-cooking-state=braised --analogy-food-id=food_vitello_spalla_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Vitello, spalla, blade chop, separabile magra e grassa, cotta alla griglia — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_vitello_spalla_bladechop_magra_grassa_cotta_griglia` (nuovo, zero occorrenze; sotto-taglio "blade chop" distinto dall'"arm" già coperto). FDC ID 172651 (SR Legacy, "Veal, shoulder, blade chop, separable lean and fat, cooked, grilled" — pagina `getfoodfacts.com/food/veal-shoulder-blade-chop-separable-lean-and-fat-cooked-grilled-172651` dedicata, FDC esplicito). **16/16 nutrienti, record completo** (colesterolo 78mg, B12 3,44µg, vit. K 1,40µg, folato 6µg, vit. D 1,30µg).
+- **Analogia**: `food_vitello_spalla_magra_grassa_cotta` (eseguito, stesso trim lean+fat, sotto-taglio e metodo di cottura diversi — stessa specie/muscolo spalla). **Categoria dieta**: `meat_fish`. **is-heme-iron**. Crudo corrispondente (FDC173835) senza pagina FDC-confermata trovata, ⚠ (vedi coda).
+
+```
+npm run add-food -- --fdc-id=172651 --food-id=food_vitello_spalla_bladechop_magra_grassa_cotta_griglia \
+  --name-it="Vitello, spalla, blade chop, separabile magra e grassa, cotta alla griglia" \
+  --matrix-id=vitello_spalla_bladechop_cotta_griglia --matrix-description-it="Vitello, spalla blade chop, cotta alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_vitello_spalla_magra_grassa_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172651 --food-id=food_vitello_spalla_bladechop_magra_grassa_cotta_griglia \
+  --name-it="Vitello, spalla, blade chop, separabile magra e grassa, cotta alla griglia" \
+  --matrix-id=vitello_spalla_bladechop_cotta_griglia --matrix-description-it="Vitello, spalla blade chop, cotta alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_vitello_spalla_magra_grassa_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, grass-fed, macinato, crudo — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_grassfed_macinato_raw` (nuovo, zero occorrenze; distinto dal generico `food_beef_ground_raw` già eseguito — qui grass-fed, FDC separato). FDC ID 168608 (SR Legacy, "Beef, grass-fed, ground, raw" — pagina `getfoodfacts.com/food/beef-grass-fed-ground-raw-168608` dedicata, FDC esplicito). **15/16 nutrienti** (manca solo vitamina D; colesterolo 62mg, B12 1,97µg, vit. K 1,10µg, folato 6µg presenti).
