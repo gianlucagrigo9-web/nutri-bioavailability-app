@@ -16,6 +16,111 @@
 
 ## Pronti
 
+### Manzo macinato 97% magro/3% grasso, sbriciolato (crumbles), cotto in padella (pan-browned) — preparato 2026-12-11 dal task (302° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_macinato_97_3_sbriciolato_cotto` (nuovo). FDC ID 174756 (SR Legacy, "Beef, ground, 97% lean meat / 3% fat, crumbles, cooked, pan-browned" — getfoodfacts.com conferma esplicitamente l'FDC ID in URL e nel contenuto). **16/16 nutrienti verificati** (energia 175kcal, proteine 29,5g, grassi 5,46g, carb 0g, colesterolo 89,0mg, B12 2,80µg, vit.K 1,60µg, vit.D 0µg, folato 7,00µg, ferro 3,29mg, zinco 7,15mg, calcio 7,00mg, vit.A RAE 3,00µg, beta-carotene 0µg esplicito, selenio 21,6µg, vit.C 0mg).
+- **Analogia**: `food_beef_ground_cooked` (eseguito; stesso tipo di carne bovina macinata, forma/metodo di cottura diverso — `food_manzo_macinato_97_3_raw` esiste solo come "Pronto" non ancora eseguito, quindi non riusabile come analogia). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+- **Nota**: completa lo stato cotto (forma crumbles) della variante 97/3 magro/grasso, dopo che le forme patty (FDC 173112/173113, 300°/301° lotto) erano risultate irraggiungibili. FDC 173114 (stessa % lean/fat, forma loaf cotta al forno) resta variante di forma non cercata, vedi coda.
+
+```
+npm run add-food -- --fdc-id=174756 --food-id=food_manzo_macinato_97_3_sbriciolato_cotto \
+  --name-it="Manzo, macinato 97% magro/3% grasso, sbriciolato, cotto in padella" \
+  --matrix-id=manzo_macinato_97_3_sbriciolato_cotto --matrix-description-it="Manzo macinato 97/3, sbriciolato, cotto in padella" \
+  --baseline-cooking-state=pan_browned --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174756 --food-id=food_manzo_macinato_97_3_sbriciolato_cotto \
+  --name-it="Manzo, macinato 97% magro/3% grasso, sbriciolato, cotto in padella" \
+  --matrix-id=manzo_macinato_97_3_sbriciolato_cotto --matrix-description-it="Manzo macinato 97/3, sbriciolato, cotto in padella" \
+  --baseline-cooking-state=pan_browned --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Soia verde (edamame), cotta bollita, senza sale — preparato 2026-12-11 dal task (302° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_soia_verde_bollita_senza_sale` (nuovo). FDC ID 169283 (SR Legacy, "Soybeans, green, cooked, boiled, drained, without salt" — getfoodfacts.com conferma esplicitamente l'FDC ID in URL e nel contenuto). **14/16 nutrienti** (energia 141kcal, proteine 12,3g, grassi 6,40g, carb 11,1g, colesterolo 0mg, B12 0µg, vit.D 0µg, folato (DFE) 111µg, ferro 2,50mg, zinco 0,91mg, calcio 145mg, vit.A RAE 8,00µg, selenio 1,40µg, vit.C 17,0mg; **mancano vit.K e beta-carotene**, non riportati dalla fonte).
+- **Analogia**: `food_edamame_cotto` (eseguito; stesso alimento — soia verde/edamame cotta — ma FDC diverso: FDC 168411 "Edamame, frozen, prepared" vs questo FDC 169283 "boiled, drained", forma di cottura diversa non duplicata). **botanical_family**: `Fabaceae`. **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=169283 --food-id=food_soia_verde_bollita_senza_sale \
+  --name-it="Soia verde (edamame), cotta, bollita, senza sale" \
+  --matrix-id=soia_verde_bollita --matrix-description-it="Soia verde (edamame), bollita" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_edamame_cotto \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169283 --food-id=food_soia_verde_bollita_senza_sale \
+  --name-it="Soia verde (edamame), cotta, bollita, senza sale" \
+  --matrix-id=soia_verde_bollita --matrix-description-it="Soia verde (edamame), bollita" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_edamame_cotto \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+### Spinaci in scatola, senza sale aggiunto — preparato 2026-12-11 dal task (302° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_spinaci_in_scatola_senza_sale` (nuovo). FDC ID 170123 (SR Legacy, "Spinach, canned, no salt added, solids and liquids" — pagina tools.myfooddata.com con FDC ID nell'URL esattamente corrispondente, nome esatto, pannello completo coerente col profilo noto degli spinaci — nessuna etichetta "FDC ID" testuale sulla pagina, stesso tipo di match già accettato in lotti precedenti per myfooddata). **16/16 nutrienti** (energia 19kcal, proteine 2,09g, grassi 0,37g, carb 2,91g, colesterolo 0mg, B12 0µg, vit.K 380,8µg, vit.D 0µg, folato 58,0µg, ferro 1,58mg, zinco 0,42mg, calcio 83,0mg, vit.A RAE 404µg, beta-carotene 4850µg, selenio 1,20µg, vit.C 13,5mg).
+- **Analogia**: `food_spinach_boiled` (eseguito, Golden Set originale; distinto dalla voce "Pronta" non eseguita FDC169286 "canned, regular pack, drained" — prodotto diverso: questo è senza sale e non sgocciolato). **matrix_category_calcium**: `high_oxalate` (per analogia con gli spinaci già tracciati). **carotenoid_matrix_state**: `cooked_or_disrupted` (inscatolamento con trattamento termico). **botanical_family**: `Amaranthaceae`. **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=170123 --food-id=food_spinaci_in_scatola_senza_sale \
+  --name-it="Spinaci, in scatola, senza sale aggiunto" \
+  --matrix-id=spinaci_in_scatola --matrix-description-it="Spinaci, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_spinach_boiled \
+  --matrix-category-calcium=high_oxalate --carotenoid-matrix-state=cooked_or_disrupted \
+  --botanical-family=Amaranthaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170123 --food-id=food_spinaci_in_scatola_senza_sale \
+  --name-it="Spinaci, in scatola, senza sale aggiunto" \
+  --matrix-id=spinaci_in_scatola --matrix-description-it="Spinaci, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_spinach_boiled \
+  --matrix-category-calcium=high_oxalate --carotenoid-matrix-state=cooked_or_disrupted \
+  --botanical-family=Amaranthaceae --diet-category=plant_non_fruit --apply
+```
+
+### Spinaci surgelati, cotti (bolliti), senza sale — preparato 2026-12-11 dal task (302° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_spinaci_surgelati_cotti_senza_sale` (nuovo). FDC ID 169288 (SR Legacy, "Spinach, frozen, chopped or leaf, cooked, boiled, drained, without salt" — pagina tools.myfooddata.com con FDC ID nell'URL esattamente corrispondente, nome esatto, pannello completo coerente). **16/16 nutrienti** (energia 33,7kcal, proteine 4,0g, grassi 0,87g, carb 4,84g, colesterolo 0mg, B12 0µg, vit.K 540,7µg, vit.D 0µg, folato 121,1µg, ferro 2,0mg, zinco 0,49mg, calcio 153,1mg, vit.A RAE 603µg, beta-carotene 7237µg, selenio 5,5µg, vit.C 2,2mg — valori più concentrati del crudo/in scatola, coerenti con la perdita di acqua da surgelamento+bollitura).
+- **Analogia**: `food_spinach_boiled` (eseguito; completa lo stato cotto della voce "surgelati non preparati" FDC169287, solo "Pronta" non eseguita, quindi non riusabile come analogia). **matrix_category_calcium**: `high_oxalate`. **carotenoid_matrix_state**: `cooked_or_disrupted`. **botanical_family**: `Amaranthaceae`. **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=169288 --food-id=food_spinaci_surgelati_cotti_senza_sale \
+  --name-it="Spinaci, surgelati, cotti, bolliti, senza sale" \
+  --matrix-id=spinaci_surgelati_cotti --matrix-description-it="Spinaci surgelati, cotti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_spinach_boiled \
+  --matrix-category-calcium=high_oxalate --carotenoid-matrix-state=cooked_or_disrupted \
+  --botanical-family=Amaranthaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169288 --food-id=food_spinaci_surgelati_cotti_senza_sale \
+  --name-it="Spinaci, surgelati, cotti, bolliti, senza sale" \
+  --matrix-id=spinaci_surgelati_cotti --matrix-description-it="Spinaci surgelati, cotti" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_spinach_boiled \
+  --matrix-category-calcium=high_oxalate --carotenoid-matrix-state=cooked_or_disrupted \
+  --botanical-family=Amaranthaceae --diet-category=plant_non_fruit --apply
+```
+
+### Zucca estiva, varietà crookneck/straightneck, in scatola, sgocciolata, senza sale — preparato 2026-12-11 dal task (302° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_zucca_crookneck_in_scatola_senza_sale` (nuovo). FDC ID 168466 (SR Legacy, "Squash, summer, crookneck and straightneck, canned, drained, solid, without salt" — getfoodfacts.com conferma esplicitamente l'FDC ID in URL e nel contenuto). **16/16 nutrienti** (energia 13,0kcal, proteine 0,61g, grassi 0,070g, carb 2,96g, colesterolo 0mg, B12 0µg, vit.K 2,80µg, vit.D 0µg, folato 10,0µg, ferro 0,71mg, zinco 0,29mg, calcio 12,0mg, vit.A RAE 5,00µg, beta-carotene 61,0µg, selenio 0,20µg, vit.C 2,70mg).
+- **Analogia**: `food_zucca_cotta` (eseguito; stessa famiglia Cucurbitaceae, cultivar/organo diverso — prima voce per la cultivar crookneck in questa pipeline). **botanical_family**: `Cucurbitaceae`. **carotenoid_matrix_state**: `cooked_or_disrupted` (inscatolamento con trattamento termico). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=168466 --food-id=food_zucca_crookneck_in_scatola_senza_sale \
+  --name-it="Zucca estiva, crookneck/straightneck, in scatola, sgocciolata, senza sale" \
+  --matrix-id=zucca_crookneck_in_scatola --matrix-description-it="Zucca crookneck, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_zucca_cotta \
+  --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168466 --food-id=food_zucca_crookneck_in_scatola_senza_sale \
+  --name-it="Zucca estiva, crookneck/straightneck, in scatola, sgocciolata, senza sale" \
+  --matrix-id=zucca_crookneck_in_scatola --matrix-description-it="Zucca crookneck, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_zucca_cotta \
+  --botanical-family=Cucurbitaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
 **Nota sul conteggio nutrienti per le 11 voci che seguono (301° lotto, 2026-12-11, dalla lista USDA checklist).** Per parsimonia di query in questo turno è stato verificato solo il sottoinsieme colesterolo/B12/vit.K/vit.D/folato/ferro/zinco/calcio/vit.A-carotenoidi (quello storicamente critico per la bioaccessibilità); energia/macronutrienti/selenio/vitamina C non sono stati controllati esplicitamente — nei record SR Legacy standard sono quasi sempre presenti, ma qui non è una verifica diretta. Le voci sotto riportano quindi "X/9 nutrienti chiave" anziché "X/17": non è un gap diverso da quello consueto, solo una dichiarazione più precisa di cosa è stato effettivamente controllato in questo lotto.
 
 ### Manzo, lombo, filetto (tenderloin), bistecca disossata, magra e grassa, tutte le qualità, cotta alla griglia (grilled) — preparato 2026-12-11 dal task (301° lotto, dalla lista USDA checklist, priorità A)
