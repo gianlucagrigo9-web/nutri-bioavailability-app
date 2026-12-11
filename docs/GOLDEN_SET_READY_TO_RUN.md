@@ -16,6 +16,183 @@
 
 ## Pronti
 
+### Okra, surgelata, cotta (bollita, sgocciolata), con sale — preparato 2026-12-11 dal task (289° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_okra_surgelata_cotta_con_sale` (nuovo, verificato zero occorrenze). FDC ID 170099 (SR Legacy — getfoodfacts.com/food/okra-frozen-cooked-boiled-drained-with-salt-170099, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 29,0kcal, proteine 1,63g, grassi 0,24g (sat 0,063g), colesterolo 0mg, sodio 239mg, carboidrati 6,41g, fibra 2,10g, zuccheri 2,87g, vit.C 9,60mg, vit.D 0µg, ferro 0,52mg, calcio 74,0mg, potassio 184mg, fosforo 37,0mg, zinco 0,49mg, magnesio 40,0mg, B12 0µg, folato 100µg, vit.K 47,8µg.
+- **Analogia**: `food_fagiolini_cotti` (eseguita — unica verdura a baccello cotta già nel DB; nessuna pianta della famiglia Malvaceae presente per un'analogia più stretta, flag calcio/zinco non impostati per mancanza di fonte specifica). **Categoria dieta**: `plant_non_fruit` (verdura, non ambigua). **Attributi**: `botanical-family=Malvaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=boiled`.
+- Nota: la variante "senza sale" (FDC 169263, stesso taglio) non ha trovato fonte con FDC esplicito confermato in questo giro (solo pagine aggregate senza FDC/NDB corrispondente) — resta da rivalutare, vedi coda ⚠.
+
+```
+npm run add-food -- --fdc-id=170099 --food-id=food_okra_surgelata_cotta_con_sale \
+  --name-it="Okra, surgelata, cotta (bollita, sgocciolata), con sale" \
+  --matrix-id=okra_surgelata_cotta_con_sale --matrix-description-it="Okra, surgelata, cotta, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagiolini_cotti \
+  --botanical-family=Malvaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170099 --food-id=food_okra_surgelata_cotta_con_sale \
+  --name-it="Okra, surgelata, cotta (bollita, sgocciolata), con sale" \
+  --matrix-id=okra_surgelata_cotta_con_sale --matrix-description-it="Okra, surgelata, cotta, con sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_fagiolini_cotti \
+  --botanical-family=Malvaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Tacchino, affumicato, cotto, senza pelle (osso rimosso) — preparato 2026-12-11 dal task (289° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_affumicato_senza_pelle_cotto` (nuovo, verificato zero occorrenze). FDC ID 167713 (SR Legacy — getfoodfacts.com/food/turkey-light-or-dark-meat-smoked-cooked-skin-and-bone-removed-167713, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 162kcal, proteine 29,3g, grassi 5,00g (sat 1,37g), colesterolo 76,0mg, sodio 996mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,10µg, ferro 1,78mg, calcio 25,0mg, potassio 298mg, fosforo 213mg, zinco 3,10mg, magnesio 26,0mg, B12 0,37µg, folato 7,00µg, vit.K 0µg.
+- **Analogia**: `food_tacchino_intero_con_pelle_cotto` (eseguita, stesso tacchino cotto; qui affumicato e senza pelle — sodio molto più alto per l'affumicatura/salamoia, differenza nota non modellabile con i flag disponibili). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=smoked`.
+- Nota: la variante "con pelle" (FDC 168120, stesso taglio) non ha trovato fonte con FDC esplicito confermato in questo giro — resta da rivalutare, vedi coda ⚠.
+
+```
+npm run add-food -- --fdc-id=167713 --food-id=food_tacchino_affumicato_senza_pelle_cotto \
+  --name-it="Tacchino, affumicato, cotto, senza pelle (osso rimosso)" \
+  --matrix-id=tacchino_affumicato_senza_pelle_cotto --matrix-description-it="Tacchino, affumicato, cotto, senza pelle" \
+  --baseline-cooking-state=smoked --analogy-food-id=food_tacchino_intero_con_pelle_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167713 --food-id=food_tacchino_affumicato_senza_pelle_cotto \
+  --name-it="Tacchino, affumicato, cotto, senza pelle (osso rimosso)" \
+  --matrix-id=tacchino_affumicato_senza_pelle_cotto --matrix-description-it="Tacchino, affumicato, cotto, senza pelle" \
+  --baseline-cooking-state=smoked --analogy-food-id=food_tacchino_intero_con_pelle_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Cipolle, in scatola (con liquido di governo) — preparato 2026-12-11 dal task (289° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cipolle_in_scatola` (nuovo, verificato zero occorrenze; distinta da `food_cipolle_cotte` FDC170001 e `food_cipolle_surgelate` FDC170410, già eseguite). FDC ID 170003 (SR Legacy — getfoodfacts.com/food/onions-canned-solids-and-liquids-170003, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 19,0kcal, proteine 0,85g, grassi 0,090g (sat 0,016g), colesterolo 0mg, sodio 371mg, carboidrati 4,02g, fibra 1,20g, zuccheri 2,20g, vit.C 4,30mg, vit.D 0µg, ferro 0,13mg, calcio 45,0mg, potassio 111mg, fosforo 28,0mg, zinco 0,29mg, magnesio 6,00mg, B12 0µg, folato 10,0µg, vit.K 0,20µg.
+- **Analogia**: `food_cipolle_cotte` (eseguita, stessa verdura cotta/processata; qui in scatola con liquido di governo — sodio più alto). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Amaryllidaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=170003 --food-id=food_cipolle_in_scatola \
+  --name-it="Cipolle, in scatola (con liquido di governo)" \
+  --matrix-id=cipolle_in_scatola --matrix-description-it="Cipolle, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_cipolle_cotte \
+  --botanical-family=Amaryllidaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170003 --food-id=food_cipolle_in_scatola \
+  --name-it="Cipolle, in scatola (con liquido di governo)" \
+  --matrix-id=cipolle_in_scatola --matrix-description-it="Cipolle, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_cipolle_cotte \
+  --botanical-family=Amaryllidaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Maiale, lonza, top loin chops, disossata, magra e grassa, cotta (in padella) — preparato 2026-12-11 dal task (289° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_top_chops_magra_grassa_cotta_padella` (nuovo, verificato zero occorrenze). FDC ID 167887 (SR Legacy — getfoodfacts.com/food/pork-fresh-loin-top-loin-chops-boneless-separable-lean-and-fat-cooked-pan-fried-167887, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 196kcal, proteine 29,4g, grassi 7,86g (sat 3,06g), colesterolo 70,0mg, sodio 86,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,60µg, ferro 0,82mg, calcio 12,0mg, potassio 376mg, fosforo 283mg, zinco 2,26mg, magnesio 25,0mg, B12 0,82µg, folato 0µg, vit.K 0µg.
+- **Analogia**: `food_maiale_lonza_blade_cotta` (eseguita, stesso primale lonza suina cotta). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=pan_fried`.
+- Nota: varianti cotte dello stesso taglio differenti solo per metodo di cottura non preparate in questo giro (vedi coda ⚠: FDC167840 brasata, FDC167841 alla griglia) — stesso taglio, stesso food_id consigliato come analogia per un futuro giro.
+
+```
+npm run add-food -- --fdc-id=167887 --food-id=food_maiale_lonza_top_chops_magra_grassa_cotta_padella \
+  --name-it="Maiale, lonza, top loin chops, disossata, magra e grassa, cotta (in padella)" \
+  --matrix-id=maiale_lonza_top_chops_magra_grassa_cotta_padella --matrix-description-it="Maiale, lonza, top loin chops, cotta in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_maiale_lonza_blade_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167887 --food-id=food_maiale_lonza_top_chops_magra_grassa_cotta_padella \
+  --name-it="Maiale, lonza, top loin chops, disossata, magra e grassa, cotta (in padella)" \
+  --matrix-id=maiale_lonza_top_chops_magra_grassa_cotta_padella --matrix-description-it="Maiale, lonza, top loin chops, cotta in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_maiale_lonza_blade_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Tacchino, disossato meccanicamente, da carcasse, crudo — preparato 2026-12-11 dal task (289° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_tacchino_disossato_meccanicamente_raw` (nuovo, verificato zero occorrenze). FDC ID 171504 (SR Legacy, release USDA 2026-04-30 — getfoodfacts.com/food/turkey-mechanically-deboned-from-turkey-frames-raw-171504, FDC esplicito). **17/20 nutrienti** (mancano zuccheri, vit.D, vit.K).
+- **Nutrienti** (100g): energia 201kcal, proteine 13,3g, grassi 16,0g (sat 5,31g), colesterolo 95,0mg, sodio 48,0mg, carboidrati 0g, fibra 0g, vit.C 0mg, ferro 1,61mg, calcio 145mg, potassio 173mg, fosforo 115mg, zinco 2,90mg, magnesio 13,0mg, B12 0,26µg, folato 7,00µg.
+- **Analogia**: `food_tacchino_macinato_raw` (eseguita, carne di tacchino trasformata/macinata — qui disossata meccanicamente da carcasse, possibili frammenti ossei residui e grasso più alto, differenza nota). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171504 --food-id=food_tacchino_disossato_meccanicamente_raw \
+  --name-it="Tacchino, disossato meccanicamente, da carcasse, crudo" \
+  --matrix-id=tacchino_disossato_meccanicamente_raw --matrix-description-it="Tacchino, disossato meccanicamente, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171504 --food-id=food_tacchino_disossato_meccanicamente_raw \
+  --name-it="Tacchino, disossato meccanicamente, da carcasse, crudo" \
+  --matrix-id=tacchino_disossato_meccanicamente_raw --matrix-description-it="Tacchino, disossato meccanicamente, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Maiale, lonza, filetto (tenderloin), magro, cotto (alla griglia) — preparato 2026-12-11 dal task (289° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_maiale_lonza_filetto_magro_cotto_griglia` (nuovo, verificato zero occorrenze). FDC ID 168313 (SR Legacy — getfoodfacts.com/food/pork-fresh-loin-tenderloin-separable-lean-only-cooked-broiled-168313, FDC esplicito). **17/20 nutrienti** (mancano zuccheri, vit.D, vit.K).
+- **Nutrienti** (100g): energia 187kcal, proteine 30,4g, grassi 6,33g (sat 2,24g), colesterolo 94,0mg, sodio 65,0mg, carboidrati 0g, fibra 0g, vit.C 1,00mg, ferro 1,43mg, calcio 5,00mg, potassio 451mg, fosforo 295mg, zinco 2,95mg, magnesio 36,0mg, B12 1,00µg, folato 6,00µg.
+- **Analogia**: `food_maiale_lonza_blade_cotta` (eseguita, stesso primale lonza suina cotta). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=broiled`.
+- Nota: le varianti con soluzione salina aggiunta dello stesso taglio (FDC169184 cruda, FDC169185 cotta) non rappresentano il taglio naturale e NON sono state preparate — vedi coda ⚠.
+
+```
+npm run add-food -- --fdc-id=168313 --food-id=food_maiale_lonza_filetto_magro_cotto_griglia \
+  --name-it="Maiale, lonza, filetto (tenderloin), magro, cotto (alla griglia)" \
+  --matrix-id=maiale_lonza_filetto_magro_cotto_griglia --matrix-description-it="Maiale, lonza, filetto, cotto alla griglia" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_maiale_lonza_blade_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168313 --food-id=food_maiale_lonza_filetto_magro_cotto_griglia \
+  --name-it="Maiale, lonza, filetto (tenderloin), magro, cotto (alla griglia)" \
+  --matrix-id=maiale_lonza_filetto_magro_cotto_griglia --matrix-description-it="Maiale, lonza, filetto, cotto alla griglia" \
+  --baseline-cooking-state=broiled --analogy-food-id=food_maiale_lonza_blade_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Agnello, lombo, magro, crudo — preparato 2026-12-11 dal task (289° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_agnello_lombo_magro_raw` (nuovo, verificato zero occorrenze; distinta da `food_agnello_lombo_raw` già eseguito, lean+fat). FDC ID 172491 (SR Legacy — foodstruct.com, FDC esplicito citato come riferimento FoodCentral). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 143kcal, proteine 21,0g, grassi 5,9g (sat 2,1g), colesterolo 66mg, sodio 68mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0µg, ferro 1,9mg, calcio 12mg, potassio 276mg, fosforo 190mg, zinco 3,2mg, magnesio 27mg, B12 2,2µg, folato 24µg, vit.K 0µg.
+- **Analogia**: `food_agnello_lombo_raw` (eseguita, stesso taglio lombo agnello crudo; qui separable lean only anziché lean+fat). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172491 --food-id=food_agnello_lombo_magro_raw \
+  --name-it="Agnello, lombo, magro, crudo" \
+  --matrix-id=agnello_lombo_magro_raw --matrix-description-it="Agnello, lombo, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_lombo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172491 --food-id=food_agnello_lombo_magro_raw \
+  --name-it="Agnello, lombo, magro, crudo" \
+  --matrix-id=agnello_lombo_magro_raw --matrix-description-it="Agnello, lombo, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_agnello_lombo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, chuck, short ribs, disossate, magre, trim0", choice, cotte (brasate) — preparato 2026-12-11 dal task (289° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_costine_disossate_magre_cotte` (nuovo, verificato zero occorrenze; distinta da `food_manzo_costine_cotte` FDC168615 già eseguito — qui taglio più specifico "disossate, trim 0\", lean only"). FDC ID 169567 (SR Legacy — getfoodfacts.com/food/beef-chuck-short-ribs-boneless-separable-lean-only-trimmed-to-0-fat-choice-cooke-169567, FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 250kcal, proteine 28,8g, grassi 14,9g (sat 4,22g), colesterolo 102mg, sodio 75,0mg, carboidrati 0g, fibra 0g, zuccheri 0g, vit.C 0mg, vit.D 0,20µg, ferro 3,19mg, calcio 14,0mg, potassio 264mg, fosforo 200mg, zinco 11,9mg, magnesio 23,0mg, B12 4,06µg, folato 7,00µg, vit.K 1,60µg.
+- **Analogia**: `food_manzo_costine_cotte` (eseguita, stesso tipo di taglio costine di manzo cotte; qui versione disossata magra specifica più grasso rifilato preciso). **Categoria dieta**: `meat_fish`. **Attributi**: `is-heme-iron`, `baseline-cooking-state=braised`.
+- Nota: la versione cruda dello stesso taglio preciso (FDC170796 "all grades", FDC170783 "choice", FDC171193 "select") non ha trovato fonte con FDC esplicito confermato in questo giro (getfoodfacts sembra non indicizzare le varianti crude/aggregate di questo taglio) — resta da rivalutare, vedi coda ⚠.
+
+```
+npm run add-food -- --fdc-id=169567 --food-id=food_manzo_costine_disossate_magre_cotte \
+  --name-it="Manzo, chuck, short ribs, disossate, magre, cotte (brasate)" \
+  --matrix-id=manzo_costine_disossate_magre_cotte --matrix-description-it="Manzo, chuck, short ribs disossate magre, cotte brasate" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_costine_cotte \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169567 --food-id=food_manzo_costine_disossate_magre_cotte \
+  --name-it="Manzo, chuck, short ribs, disossate, magre, cotte (brasate)" \
+  --matrix-id=manzo_costine_disossate_magre_cotte --matrix-description-it="Manzo, chuck, short ribs disossate magre, cotte brasate" \
+  --baseline-cooking-state=braised --analogy-food-id=food_manzo_costine_cotte \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Yogurt, vaniglia, magro, fortificato con vitamina D — preparato 2026-12-11 dal task (288° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_yogurt_vaniglia_lowfat_vitd` (nuovo, verificato zero occorrenze). FDC ID 172219 (SR Legacy — getfoodfacts.com/food/yogurt-vanilla-low-fat-fortified-with-vitamin-d-172219, FDC esplicito). **20/20 nutrienti**.
