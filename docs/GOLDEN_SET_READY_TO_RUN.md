@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Funghi, portabella, grigliati (non esposti a UV) — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_funghi_portabella_grigliati` (nuovo, verificato zero occorrenze; controparte NON-UV della voce UV preparata in questo stesso lotto — utile confronto diretto vit.D 0,30µg qui contro ~13,1µg nella versione UV-esposta). FDC ID 169243 (SR Legacy — getfoodfacts.com/food/mushrooms-portabella-grilled-169243, pagina dedicata con FDC esplicito). **19/20 nutrienti** (vit.K non data come valore unico ma come componenti: fillochinone 0µg, usato questo come da convenzione).
+- **Nutrienti** (100g): energia 29,0kcal, proteine 3,28g, grassi 0,58g (sat 0,064g), colesterolo 0mg, sodio 11,0mg, carboidrati 4,44g, fibra 2,20g, zuccheri 2,26g, vit.C 0mg, vit.D 0,30µg, ferro 0,40mg, calcio 3,0mg, potassio 437mg, fosforo 135mg, zinco 0,65mg, magnesio 13,0mg, B12 0µg, folato 19,0µg, vit.K 0µg (fillochinone).
+- **Analogia**: `food_funghi_champignon_cotti` (eseguita, stessa specie *Agaricus bisporus*, stato cotto). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=grilled`.
+
+```
+npm run add-food -- --fdc-id=169243 --food-id=food_funghi_portabella_grigliati \
+  --name-it="Funghi, portabella, grigliati" \
+  --matrix-id=funghi_portabella_grigliati --matrix-description-it="Funghi portabella grigliati, non UV" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_funghi_champignon_cotti \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169243 --food-id=food_funghi_portabella_grigliati \
+  --name-it="Funghi, portabella, grigliati" \
+  --matrix-id=funghi_portabella_grigliati --matrix-description-it="Funghi portabella grigliati, non UV" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_funghi_champignon_cotti \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Funghi, shiitake, saltati in padella — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_funghi_shiitake_saltati` (nuovo, verificato zero occorrenze; distinto da `food_funghi_shiitake_cotti` FDC 168437 eseguito — quello è cotto bollito, questo è saltato in padella, metodo di cottura diverso). FDC ID 168435 (SR Legacy — getfoodfacts.com/food/mushrooms-shiitake-stir-fried-168435, pagina dedicata con FDC esplicito). **20/20 nutrienti**.
