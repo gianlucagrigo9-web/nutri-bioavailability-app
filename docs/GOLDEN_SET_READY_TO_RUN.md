@@ -16,6 +16,69 @@
 
 ## Pronti
 
+### Funghi, shiitake, saltati in padella — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_funghi_shiitake_saltati` (nuovo, verificato zero occorrenze; distinto da `food_funghi_shiitake_cotti` FDC 168437 eseguito — quello è cotto bollito, questo è saltato in padella, metodo di cottura diverso). FDC ID 168435 (SR Legacy — getfoodfacts.com/food/mushrooms-shiitake-stir-fried-168435, pagina dedicata con FDC esplicito). **20/20 nutrienti**.
+- **Nutrienti** (100g): energia 39,0kcal, proteine 3,45g, grassi 0,35g (sat 0,032g), colesterolo 0mg, sodio 5,0mg, carboidrati 7,68g, fibra 3,60g, zuccheri 0,30g, vit.C 0mg, vit.D 0,50µg, ferro 0,53mg, calcio 2,0mg, potassio 326mg, fosforo 111mg, zinco 0,96mg, magnesio 19,0mg, B12 0µg, folato 14,0µg, vit.K 0µg.
+- **Analogia**: `food_funghi_shiitake_cotti` (eseguita, stessa specie, stato cotto diverso). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=stir_fried`.
+
+```
+npm run add-food -- --fdc-id=168435 --food-id=food_funghi_shiitake_saltati \
+  --name-it="Funghi, shiitake, saltati in padella" \
+  --matrix-id=funghi_shiitake_saltati --matrix-description-it="Funghi shiitake saltati in padella" \
+  --baseline-cooking-state=stir_fried --analogy-food-id=food_funghi_shiitake_cotti \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168435 --food-id=food_funghi_shiitake_saltati \
+  --name-it="Funghi, shiitake, saltati in padella" \
+  --matrix-id=funghi_shiitake_saltati --matrix-description-it="Funghi shiitake saltati in padella" \
+  --baseline-cooking-state=stir_fried --analogy-food-id=food_funghi_shiitake_cotti \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli mungo, germogliati, cotti, saltati in padella — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_germogli_fagiolo_mungo_saltati` (nuovo, verificato zero occorrenze; distinto da `food_fagioli_mung_bolliti` (semi maturi, non germogliati, FDC 175255 — non eseguito) e da `food_germogli_fagiolo_mungo_raw` eseguito — qui germogliato E saltato, stato di cottura diverso). FDC ID 169138 (SR Legacy — tools.myfooddata.com/print/169138/100g; l'ID FDC non compare esplicitamente nel testo visibile della pagina, solo nell'URL, stesso trattamento già accettato altrove in questa pipeline). **13/20 nutrienti** 🟡 (soglia più bassa, accettata per coerenza interna e unicità dello stato di cottura germogliato+saltato, mai coperto).
+- **Nutrienti** (100g): energia 50kcal, proteine 4,3g, grassi 0,21g (sat 0,04g), colesterolo 0mg, sodio 9mg, carboidrati 10,6g, fibra 1,9g, vit.C 16mg, vit.D 0µg, ferro 1,9mg, calcio 13mg, potassio 219mg, fosforo 79mg. **Mancano**: zuccheri, zinco, magnesio, B12, folato, vit.K, (non presenti sulla pagina).
+- **Analogia**: `food_germogli_fagiolo_mungo_raw` (eseguita, stesso germoglio, stato di cottura diverso). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=stir_fried`.
+
+```
+npm run add-food -- --fdc-id=169138 --food-id=food_germogli_fagiolo_mungo_saltati \
+  --name-it="Fagioli mungo, germogliati, cotti, saltati in padella" \
+  --matrix-id=germogli_mungo_saltati --matrix-description-it="Germogli di fagiolo mungo, saltati in padella" \
+  --baseline-cooking-state=stir_fried --analogy-food-id=food_germogli_fagiolo_mungo_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169138 --food-id=food_germogli_fagiolo_mungo_saltati \
+  --name-it="Fagioli mungo, germogliati, cotti, saltati in padella" \
+  --matrix-id=germogli_mungo_saltati --matrix-description-it="Germogli di fagiolo mungo, saltati in padella" \
+  --baseline-cooking-state=stir_fried --analogy-food-id=food_germogli_fagiolo_mungo_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Fagioli alati (winged bean), semi maturi, crudi — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_fagioli_alati_maturi_raw` (nuovo, verificato zero occorrenze; distinto da `food_fagioli_alati_raw` eseguito — quello è semi IMMATURI, questo semi MATURI, forma/composizione nutrizionale molto diversa — legume secco vs fagiolino). FDC ID 174283 (SR Legacy — triagemethod.com, pagina dedicata "winged-beans-mature-seeds-raw", descrizione testuale identica, nessun FDC ID citato esplicitamente sulla pagina — un solo tentativo, nessun altro URL con FDC esplicito trovato). **18/20 nutrienti** 🟡 (FDC non confermato esplicitamente, ma profilo nutrizionale coerente con legume secco maturo ad alta densità, nessun'altra fonte trovata).
+- **Nutrienti** (100g): energia 409kcal, proteine 29,6g, grassi 16,3g (sat 2,3g), colesterolo 0mg, sodio 38,0mg, carboidrati 41,7g, fibra 25,9g, vit.C 0mg, vit.D 0µg, ferro 13,4mg, calcio 440mg, potassio 977mg, fosforo 451mg, zinco 4,5mg, magnesio 179mg, B12 0µg, folato 45,0µg. **Mancano**: zuccheri, vit.K (non presenti sulla pagina).
+- **Analogia**: `food_fagioli_alati_raw` (eseguita, stessa specie *Psophocarpus*, stadio di maturazione diverso). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174283 --food-id=food_fagioli_alati_maturi_raw \
+  --name-it="Fagioli alati (winged bean), semi maturi, crudi" \
+  --matrix-id=fagioli_alati_maturi_raw --matrix-description-it="Fagioli alati, semi maturi, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fagioli_alati_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174283 --food-id=food_fagioli_alati_maturi_raw \
+  --name-it="Fagioli alati (winged bean), semi maturi, crudi" \
+  --matrix-id=fagioli_alati_maturi_raw --matrix-description-it="Fagioli alati, semi maturi, crudi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fagioli_alati_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Funghi, portabella, esposti a luce ultravioletta, crudi — preparato 2026-12-11 dal task (286° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_funghi_portabella_uv_raw` (nuovo, verificato zero occorrenze; nessun fungo UV-esposto ancora nel database — contenuto di vitamina D3 enormemente più alto del normale per esposizione UV controllata, dato centrale per la bioaccessibilità vitamina D). FDC ID 170143 (SR Legacy — recipal.com/ingredients/3639, ID interno "NBD 11998" citato, coincidente con l'ndb_number 11998 della voce USDA_CHECKLIST.csv per FDC 170143 — stesso alimento, stessa fonte, crosswalk confermato; descrizione testuale identica). **20/20 nutrienti**.
