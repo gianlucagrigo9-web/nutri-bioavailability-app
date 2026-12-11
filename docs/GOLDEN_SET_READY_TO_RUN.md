@@ -16,6 +16,151 @@
 
 ## Pronti
 
+### Manzo, macinato 80% magro / 20% grasso, crudo — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_macinato_80_20_raw` (nuovo, zero occorrenze; distinto dal generico `food_beef_ground_raw` già eseguito e da `food_manzo_grassfed_macinato_raw`/70-30 — qui % lean/fat 80/20 dichiarata, il taglio più comune in vendita). FDC ID 174036 (SR Legacy, "Beef, ground, 80% lean meat / 20% fat, raw" — pagina `getfoodfacts.com/food/beef-ground-80-lean-meat-20-fat-raw-174036` dedicata, FDC esplicito). **17/17 nutrienti** (colesterolo 71mg, B12 2,14µg, vit. K 1,80µg, vit. D 0,10µg, folato 7µg, tutti espliciti).
+- **Analogia**: `food_beef_ground_raw` (eseguito, stesso prodotto generico macinato crudo, % lean/fat diversa). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+- **Nota variante**: FDC 171797 (stesso 80/20, patty cotto alla griglia) valutato ma scartato — nessuna pagina getfoodfacts.com trovata, unica fonte disponibile non conferma l'FDC ID e riporta solo 9/16 nutrienti (match scarso, un solo tentativo per regola). Resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=174036 --food-id=food_manzo_macinato_80_20_raw \
+  --name-it="Manzo, macinato 80% magro / 20% grasso, crudo" \
+  --matrix-id=manzo_macinato_80_20_raw --matrix-description-it="Manzo macinato 80/20, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174036 --food-id=food_manzo_macinato_80_20_raw \
+  --name-it="Manzo, macinato 80% magro / 20% grasso, crudo" \
+  --matrix-id=manzo_macinato_80_20_raw --matrix-description-it="Manzo macinato 80/20, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Vitello, cervello, cotto in padella — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_vitello_cervello_cotto_padella` (nuovo, zero occorrenze; prima frattaglia-organo di vitello nel DB, distinta da tutti i tagli muscolari vitello già presenti). FDC ID 174353 (SR Legacy, "Veal, variety meats and by-products, brain, cooked, pan-fried" — pagina `getfoodfacts.com/food/veal-variety-meats-and-by-products-brain-cooked-pan-fried-174353` dedicata, FDC esplicito). **13/17 nutrienti** (mancano vitamina D, vitamina K, beta-carotene, altro carotenoide provitamina A — stesso tipo di gap già accettato per altre frattaglie in questa pipeline; colesterolo 2.120mg/100g, atteso e coerente per tessuto cerebrale, non un'anomalia).
+- **Analogia**: `food_beef_liver_raw` (eseguita, stessa categoria "frattaglia/organo", specie diversa). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=174353 --food-id=food_vitello_cervello_cotto_padella \
+  --name-it="Vitello, cervello, cotto in padella" \
+  --matrix-id=vitello_cervello_cotto_padella --matrix-description-it="Vitello, cervello, cotto in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_beef_liver_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174353 --food-id=food_vitello_cervello_cotto_padella \
+  --name-it="Vitello, cervello, cotto in padella" \
+  --matrix-id=vitello_cervello_cotto_padella --matrix-description-it="Vitello, cervello, cotto in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_beef_liver_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Patate, purea disidratata, granuli senza latte, forma secca — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_purea_disidratata_granuli_secca` (nuovo, zero occorrenze; primo prodotto "purea di patate" nel DB). FDC ID 170039 (SR Legacy, "Potatoes, mashed, dehydrated, granules without milk, dry form" — pagina `getfoodfacts.com/food/potatoes-mashed-dehydrated-granules-without-milk-dry-form-170039` dedicata, FDC esplicito). **17/17 nutrienti** (colesterolo 0mg, B12 0µg, vit. D 0µg espliciti, beta-carotene 7µg, vit. K 9µg, folato 40µg presenti; nessuna firma di arricchimento).
+- **Analogia**: `food_potato_raw` (eseguita, Golden Set originale — stesso tubero, forma disidratata/non cotta in acqua invece di cruda fresca). **Categoria dieta**: `plant_non_fruit` (solo patata disidratata, nessun latticino). `carotenoid-matrix-state=cooked_or_disrupted` (granuli pre-cotti e disidratati), `botanical-family=Solanaceae`.
+- **Variante non preparata**: FDC 170041 (stesso prodotto "con latte", dry form) — vedi coda.
+
+```
+npm run add-food -- --fdc-id=170039 --food-id=food_patata_purea_disidratata_granuli_secca \
+  --name-it="Patate, purea disidratata, granuli senza latte, forma secca" \
+  --matrix-id=patata_purea_disidratata_granuli_secca --matrix-description-it="Purea di patate disidratata, granuli, forma secca" \
+  --baseline-cooking-state=dehydrated --analogy-food-id=food_potato_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170039 --food-id=food_patata_purea_disidratata_granuli_secca \
+  --name-it="Patate, purea disidratata, granuli senza latte, forma secca" \
+  --matrix-id=patata_purea_disidratata_granuli_secca --matrix-description-it="Purea di patate disidratata, granuli, forma secca" \
+  --baseline-cooking-state=dehydrated --analogy-food-id=food_potato_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Patate, purea da fiocchi disidratati, con latte intero e burro — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_purea_fiocchi_disidratata_latte_burro` (nuovo, zero occorrenze). FDC ID 170446 (SR Legacy, "Potatoes, mashed, dehydrated, prepared from flakes without milk, whole milk and butter added" — pagina `getfoodfacts.com/food/potatoes-mashed-dehydrated-prepared-from-flakes-without-milk-whole-milk-and-butt-170446` dedicata, FDC esplicito). **17/17 nutrienti** (colesterolo 14mg e calcio 32mg coerenti col latte/burro aggiunti; vit. K riportata solo per frazioni, non come totale, ma presente).
+- **Analogia**: `food_potato_raw` (eseguita, Golden Set originale). **Categoria dieta**: `egg_dairy` — motivo: prodotto composito patata+latte+burro dichiarati nel nome FDC stesso (non ambiguo), vegetariano sì ma non vegano per il latticino aggiunto; nessuna delle altre 3 categorie produce i flag dieta corretti (stessa logica già usata per i prodotti a base carne con legante lattiero in questa pipeline, qui capovolta: l'ingrediente più restrittivo per la dieta è il latticino, non la carne). `baseline-cooking-state=cooked` (fiocchi pre-cotti, poi ricostituiti con latte caldo e burro).
+- **Variante non preparata**: FDC 169372 (stessa preparazione da fiocchi, con margarina invece di burro) — vedi coda.
+
+```
+npm run add-food -- --fdc-id=170446 --food-id=food_patata_purea_fiocchi_disidratata_latte_burro \
+  --name-it="Patate, purea da fiocchi disidratati, con latte intero e burro" \
+  --matrix-id=patata_purea_fiocchi_disidratata_latte_burro --matrix-description-it="Purea di patate da fiocchi disidratati, latte e burro" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170446 --food-id=food_patata_purea_fiocchi_disidratata_latte_burro \
+  --name-it="Patate, purea da fiocchi disidratati, con latte intero e burro" \
+  --matrix-id=patata_purea_fiocchi_disidratata_latte_burro --matrix-description-it="Purea di patate da fiocchi disidratati, latte e burro" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Patate, purea da granuli disidratati, con latte intero e burro — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_purea_granuli_disidratata_latte_burro` (nuovo, zero occorrenze; distinto dalla versione a fiocchi sopra — processo granuli diverso, profilo macro diverso: più grassi/sodio/carboidrati). FDC ID 170040 (SR Legacy, "Potatoes, mashed, dehydrated, prepared from granules without milk, whole milk and butter added" — pagina `getfoodfacts.com/food/potatoes-mashed-dehydrated-prepared-from-granules-without-milk-whole-milk-and-bu-170040` dedicata, FDC esplicito). **16/17 nutrienti** (manca solo vitamina K; colesterolo 14mg, beta-carotene 30µg presenti).
+- **Analogia**: `food_potato_raw` (eseguita, Golden Set originale). **Categoria dieta**: `egg_dairy` (stesso motivo della voce fiocchi sopra — latte e burro aggiunti). `baseline-cooking-state=cooked`.
+- **Varianti non preparate**: FDC 170042 (granuli con latte in polvere, acqua+margarina) e FDC 168554 (granuli senza latte in polvere, latte+margarina) — vedi coda.
+
+```
+npm run add-food -- --fdc-id=170040 --food-id=food_patata_purea_granuli_disidratata_latte_burro \
+  --name-it="Patate, purea da granuli disidratati, con latte intero e burro" \
+  --matrix-id=patata_purea_granuli_disidratata_latte_burro --matrix-description-it="Purea di patate da granuli disidratati, latte e burro" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170040 --food-id=food_patata_purea_granuli_disidratata_latte_burro \
+  --name-it="Patate, purea da granuli disidratati, con latte intero e burro" \
+  --matrix-id=patata_purea_granuli_disidratata_latte_burro --matrix-description-it="Purea di patate da granuli disidratati, latte e burro" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Patate, purea fatta in casa, con latte intero e burro — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_purea_casalinga_latte_burro` (nuovo, zero occorrenze; distinto dalle versioni disidratate sopra — patata fresca bollita e schiacciata in casa, non da prodotto disidratato). FDC ID 168555 (SR Legacy, "Potatoes, mashed, home-prepared, whole milk and butter added" — pagina `getfoodfacts.com/food/potatoes-mashed-home-prepared-whole-milk-and-butter-added-168555` dedicata, FDC esplicito). **17/17 nutrienti** (colesterolo 11mg, vit. K 2,00µg, beta-carotene 9µg, B12 0,070µg tutti presenti).
+- **Analogia**: `food_potato_raw` (eseguita, Golden Set originale). **Categoria dieta**: `egg_dairy` (latte e burro aggiunti, stesso motivo delle voci disidratate sopra). `baseline-cooking-state=boiled` (patata fresca bollita e schiacciata).
+- **Varianti non preparate**: FDC 170493 (solo latte, senza burro) e FDC 170037 (latte+margarina) — vedi coda.
+
+```
+npm run add-food -- --fdc-id=168555 --food-id=food_patata_purea_casalinga_latte_burro \
+  --name-it="Patate, purea fatta in casa, con latte intero e burro" \
+  --matrix-id=patata_purea_casalinga_latte_burro --matrix-description-it="Purea di patate fatta in casa, latte e burro" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_potato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168555 --food-id=food_patata_purea_casalinga_latte_burro \
+  --name-it="Patate, purea fatta in casa, con latte intero e burro" \
+  --matrix-id=patata_purea_casalinga_latte_burro --matrix-description-it="Purea di patate fatta in casa, latte e burro" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_potato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Patate, purea pronta al consumo (confezionata) — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_purea_pronta_confezionata` (nuovo, zero occorrenze). FDC ID 169768 (SR Legacy, "Potatoes, mashed, ready-to-eat" — pagina `getfoodfacts.com/food/potatoes-mashed-ready-to-eat-169768` dedicata, FDC esplicito). **17/17 nutrienti** (lattosio 1,17g/100g confermato nel pannello, segno di latticino presente anche senza elenco ingredienti; colesterolo 13mg, B12 0,22µg presenti).
+- **Analogia**: `food_potato_raw` (eseguita, Golden Set originale). **Categoria dieta**: `egg_dairy` — motivo: lattosio esplicito nel record conferma latticino, stessa logica delle voci con latte sopra. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169768 --food-id=food_patata_purea_pronta_confezionata \
+  --name-it="Patate, purea pronta al consumo (confezionata)" \
+  --matrix-id=patata_purea_pronta_confezionata --matrix-description-it="Purea di patate pronta al consumo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169768 --food-id=food_patata_purea_pronta_confezionata \
+  --name-it="Patate, purea pronta al consumo (confezionata)" \
+  --matrix-id=patata_purea_pronta_confezionata --matrix-description-it="Purea di patate pronta al consumo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Patate, intere, surgelate, cotte bollite e scolate, senza sale — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
 
 - **food_id**: `food_patata_intera_surgelata_bollita_senza_sale` (nuovo, zero occorrenze; distinto da `food_patata_bollita_senza_buccia_senza_sale` eseguito — qui prodotto surgelato pre-lavorato, non patata fresca). FDC ID 170049 (SR Legacy, "Potatoes, frozen, whole, cooked, boiled, drained, without salt" — pagina `getfoodfacts.com/food/potatoes-frozen-whole-cooked-boiled-drained-without-salt-170049` dedicata, FDC esplicito). **14/16 nutrienti** (mancano vitamina K e carotenoidi; colesterolo 0mg esplicito, folato 8µg, vit. C 9,40mg presenti). Versione "con sale" (FDC170116) non preparata questo turno — variante, vedi coda.
