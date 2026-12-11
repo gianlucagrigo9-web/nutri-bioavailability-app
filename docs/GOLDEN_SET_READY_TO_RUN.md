@@ -16,6 +16,46 @@
 
 ## Pronti
 
+### Manzo, flank steak, separabile magro, trim 0", all grades, crudo — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_flank_magro_raw` (nuovo, zero occorrenze; distinto da `food_manzo_flank_cotto_griglia` eseguito/pronto che è trim lean+fat). FDC ID 174776 (SR Legacy, "Beef, flank, steak, separable lean only, trimmed to 0\" fat, all grades, raw" — pagina `foodstruct.com/food/beef-flank-steak-separableleanonly-trimmedto0fat-allgrades-raw`, FDC esplicito nel link FoodCentral). **16/16 nutrienti elencati** (colesterolo 62mg, B12 1,1µg, vit. K 1,2µg, folato 13µg; vitamina D 0µg esplicito).
+- **Analogia**: `food_manzo_chuck_eye_bistecca_disossata_magra_all_grades_raw` (eseguito, stesso trim lean-only/grado, taglio diverso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=174776 --food-id=food_manzo_flank_magro_raw \
+  --name-it="Manzo, flank steak, separabile magro, trim 0\", all grades, crudo" \
+  --matrix-id=manzo_flank_magro_raw --matrix-description-it="Manzo, flank steak magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_chuck_eye_bistecca_disossata_magra_all_grades_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174776 --food-id=food_manzo_flank_magro_raw \
+  --name-it="Manzo, flank steak, separabile magro, trim 0\", all grades, crudo" \
+  --matrix-id=manzo_flank_magro_raw --matrix-description-it="Manzo, flank steak magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_chuck_eye_bistecca_disossata_magra_all_grades_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, flank steak, separabile magro, trim 0", all grades, cotto alla griglia (broiled) — preparato 2026-12-11 dal task (lotto da lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_flank_magro_cotto_griglia` (nuovo; completa la coppia crudo/cotto col lean-only raw sopra, FDC174776). FDC ID 174774 (SR Legacy, "Beef, flank, steak, separable lean only, trimmed to 0\" fat, all grades, cooked, broiled" — pagina `foodstruct.com/food/beef-flank-steak-separableleanonly-trimmedto0fat-allgrades-cooked-broiled`, FDC esplicito). **16/16 nutrienti elencati** (colesterolo 78mg, B12 1,6µg, vit. K 1,3µg, folato 9µg; vit. D 0µg esplicito).
+- **Analogia**: `food_manzo_flank_magro_raw` (pronto sopra, stesso taglio/trim, stato diverso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=174774 --food-id=food_manzo_flank_magro_cotto_griglia \
+  --name-it="Manzo, flank steak, separabile magro, trim 0\", all grades, cotto alla griglia" \
+  --matrix-id=manzo_flank_magro_cotto_griglia --matrix-description-it="Manzo, flank steak magro, cotto alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_flank_magro_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174774 --food-id=food_manzo_flank_magro_cotto_griglia \
+  --name-it="Manzo, flank steak, separabile magro, trim 0\", all grades, cotto alla griglia" \
+  --matrix-id=manzo_flank_magro_cotto_griglia --matrix-description-it="Manzo, flank steak magro, cotto alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_flank_magro_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, flank steak, separabile magro e grasso, trim 0", all grades, cotto alla griglia — preparato 2026-12-11 dal task (297° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_flank_cotto_griglia` (nuovo, zero occorrenze). FDC ID 168733 (SR Legacy, "Beef, flank, steak, separable lean and fat, trimmed to 0\" fat, all grades, cooked, broiled" — pagina `getfoodfacts.com/food/beef-flank-steak-separable-lean-and-fat-trimmed-to-0-fat-all-grades-cooked-broil-168733` dedicata, FDC esplicito). **16/17 nutrienti** (manca solo vitamina D; colesterolo 79mg, B12 1,63µg, vit. K 1,40µg presenti). Il crudo corrispondente (FDC169563) non ha pagina getfoodfacts/rawpawiq dedicata, resta ⚠ (vedi coda).
