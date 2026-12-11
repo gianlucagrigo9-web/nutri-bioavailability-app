@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Foglie di rapa, in scatola, senza sale aggiunto — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_foglie_di_rapa_in_scatola` (nuovo, zero occorrenze; attenzione — distinto da `food_cime_di_rapa_raw`, che nel DB è "cime di rapa"/broccoli raab, FDC 170381, pianta diversa pur stessa famiglia). FDC ID 168119 (SR Legacy, "Turnip greens, canned, no salt added" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **19/19 nutrienti** (energia 19,0kcal/100g, proteine 1,36g, grassi 0,30g, carb 2,81g, B12 0µg esplicito, vit.K 287µg, vit.D 0µg esplicito, folato(DFE) 92,0µg, ferro 1,51mg, zinco 0,23mg, calcio 118mg, vit.A RAE 298µg, beta-carotene 3573µg, alfa-carotene/beta-criptoxantina 0µg espliciti, licopene 0µg esplicito, luteina+zeaxantina 6591µg, selenio 0,70µg, vit.C 15,5mg).
+- **Analogia**: `food_spinach_boiled` (eseguito; verdura a foglia, cotta/in scatola, profilo simile per vit.K e luteina+zeaxantina — stessa usata per `food_foglie_di_taro_cotte`). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`cooked_or_disrupted` (in scatola, termotrattato), **botanical-family**=`Brassicaceae` (Brassica rapa, foglie — fatto tassonomico diretto, non per analogia), **baseline-cooking-state**=`cooked`. Nessun matrix-category-calcium dichiarato (NULL): nessuna analogia solida disponibile per il bucket ossalati di questa specifica verdura.
+
+```
+npm run add-food -- --fdc-id=168119 --food-id=food_foglie_di_rapa_in_scatola \
+  --name-it="Foglie di rapa, in scatola, senza sale aggiunto" \
+  --matrix-id=foglie_di_rapa_in_scatola --matrix-description-it="Foglie di rapa, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_spinach_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168119 --food-id=food_foglie_di_rapa_in_scatola \
+  --name-it="Foglie di rapa, in scatola, senza sale aggiunto" \
+  --matrix-id=foglie_di_rapa_in_scatola --matrix-description-it="Foglie di rapa, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_spinach_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Pomodoro, cotto — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_pomodoro_cotto` (nuovo, zero occorrenze; distinto da `food_tomato_raw`, che è crudo). FDC ID 170050 (SR Legacy, "Tomatoes, red, ripe, cooked" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **19/19 nutrienti** (energia 18,0kcal/100g, proteine 0,95g, grassi 0,11g, carb 4,01g, B12 0µg esplicito, vit.K 2,80µg, vit.D 0µg esplicito, folato 13,0µg, ferro 0,68mg, zinco 0,14mg, calcio 11,0mg, vit.A RAE 24,0µg, beta-carotene 293µg, alfa-carotene/beta-criptoxantina 0µg espliciti, licopene 3041µg, luteina+zeaxantina 94,0µg, selenio 0,50µg, vit.C 22,8mg).
