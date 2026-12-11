@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Cipolla gialla, saltata in padella — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_cipolla_gialla_saltata` (nuovo, verificato zero occorrenze). FDC ID 170004 (SR Legacy — pagina getfoodfacts.com/food/onions-yellow-sauteed-170004 dedicata e pulita, FDC ID e dataType citati esplicitamente). **20/20 nutrienti**.
+- **Analogia**: `food_cipolle_cotte` (eseguita, FDC 170001 — cipolla cotta già nel DB, matrice vegetale disgregata dalla cottura come qui). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Amaryllidaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=sauteed`.
+
+```
+npm run add-food -- --fdc-id=170004 --food-id=food_cipolla_gialla_saltata \
+  --name-it="Cipolla gialla, saltata in padella" \
+  --matrix-id=cipolla_gialla_saltata --matrix-description-it="Cipolla gialla, saltata" \
+  --baseline-cooking-state=sauteed --analogy-food-id=food_cipolle_cotte \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170004 --food-id=food_cipolla_gialla_saltata \
+  --name-it="Cipolla gialla, saltata in padella" \
+  --matrix-id=cipolla_gialla_saltata --matrix-description-it="Cipolla gialla, saltata" \
+  --baseline-cooking-state=sauteed --analogy-food-id=food_cipolle_cotte \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Cipolla, fiocchi disidratati — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_cipolla_fiocchi_disidratati_raw` (nuovo, verificato zero occorrenze). FDC ID 170002 (SR Legacy — link esplicito a food-details/170002/nutrients confermato da foodstruct.com, nessuna pagina getfoodfacts.com dedicata trovata in questo giro). **20/20 nutrienti**.
