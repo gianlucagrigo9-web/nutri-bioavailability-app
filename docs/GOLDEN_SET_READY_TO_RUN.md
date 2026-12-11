@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Pastinaca, cotta (bollita, sgocciolata), senza sale — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pastinaca_cotta` (nuovo, verificato zero occorrenze; pendant cotto di `food_pastinaca_raw` già nel DB). FDC ID 170009 (SR Legacy — link esplicito a food-details/170009/nutrients confermato da foodstruct.com). **20/20 nutrienti**.
+- **Analogia**: `food_pastinaca_raw` (eseguita). **Categoria dieta**: `plant_non_fruit`. **Attributi**: `botanical-family=Apiaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=170009 --food-id=food_pastinaca_cotta \
+  --name-it="Pastinaca, cotta (bollita, sgocciolata), senza sale" \
+  --matrix-id=pastinaca_cotta --matrix-description-it="Pastinaca, cotta, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_pastinaca_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Apiaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170009 --food-id=food_pastinaca_cotta \
+  --name-it="Pastinaca, cotta (bollita, sgocciolata), senza sale" \
+  --matrix-id=pastinaca_cotta --matrix-description-it="Pastinaca, cotta, senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_pastinaca_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Apiaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Agnello, carré/costolette, con grasso, crudo — preparato 2026-12-11 dal task (290° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_agnello_carre_con_grasso_raw` (nuovo, verificato zero occorrenze; distinto da `food_agnello_carre_raw` FDC 172493 già nel DB, che è "separable lean only, trimmed 1/4\" fat" — qui è "separable lean AND FAT, trimmed 1/8\" fat", profilo nutrizionale diverso). FDC ID 174377 (SR Legacy — link esplicito a food-details/174377/nutrients confermato da foodstruct.com). **20/20 nutrienti**.
