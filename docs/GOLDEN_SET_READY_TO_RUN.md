@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Pomodoro, pelato, in scatola, nel proprio succo — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_pomodoro_pelato_in_scatola` (nuovo, zero occorrenze). FDC ID 170051 (SR Legacy, "Tomatoes, red, ripe, canned, packed in tomato juice" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **19/19 nutrienti** (energia 16,0kcal/100g, proteine 0,79g, grassi 0,25g, carb 3,47g, B12 0µg esplicito, vit.K 2,60µg, vit.D 0µg esplicito, folato 8,00µg, ferro 0,57mg, zinco 0,12mg, calcio 33,0mg, vit.A RAE 20,0µg, beta-carotene 245µg, alfa-carotene/beta-criptoxantina 0µg espliciti, licopene 2537µg, luteina+zeaxantina 78,0µg, selenio 0,70µg, vit.C 12,6mg).
+- **Analogia**: `food_tomato_raw` (eseguito; stessa pianta, Solanaceae, processata/cotta termicamente). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**=`cooked_or_disrupted`, **botanical-family**=`Solanaceae`, **baseline-cooking-state**=`cooked`.
+- **Nota**: distinta dalla variante "con chiles verdi" (FDC 170053, composito con peperoncino) — resta ⚠ in coda.
+
+```
+npm run add-food -- --fdc-id=170051 --food-id=food_pomodoro_pelato_in_scatola \
+  --name-it="Pomodoro, pelato, in scatola, nel proprio succo" \
+  --matrix-id=pomodoro_pelato_in_scatola --matrix-description-it="Pomodoro, pelato, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tomato_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170051 --food-id=food_pomodoro_pelato_in_scatola \
+  --name-it="Pomodoro, pelato, in scatola, nel proprio succo" \
+  --matrix-id=pomodoro_pelato_in_scatola --matrix-description-it="Pomodoro, pelato, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tomato_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Pomodoro, schiacciato, in scatola — preparato 2026-12-11 dal task (305° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_pomodoro_schiacciato_in_scatola` (nuovo, zero occorrenze). FDC ID 170501 (SR Legacy, "Tomatoes, crushed, canned" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **19/19 nutrienti** (energia 32,0kcal/100g, proteine 1,64g, grassi 0,28g, carb 7,29g, B12 0µg esplicito, vit.K 5,30µg, vit.D 0µg esplicito, folato 13,0µg, ferro 1,30mg, zinco 0,27mg, calcio 34,0mg, vit.A RAE 11,0µg, beta-carotene 129µg, alfa-carotene/beta-criptoxantina 0µg espliciti, licopene 5106µg, luteina+zeaxantina 158µg, selenio 0,60µg, vit.C 9,20mg).
