@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Manzo, top sirloin cap steak, disossato, magro, tutte le qualità, crudo — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_top_sirloin_cap_magro_crudo` (nuovo; completa la coppia crudo/cotto con FDC172170 sopra). FDC ID 172173 (SR Legacy, "Beef, loin, top sirloin cap steak, boneless, separable lean only, trimmed to 1/8" fat, all grades, raw" — getfoodfacts.com conferma esplicitamente l'FDC ID, release aprile 2026). **16/17 nutrienti** (energia 134kcal/100g, proteine 21,4g, grassi 5,36g, colesterolo 67,0mg, B12 2,69µg, vit.K 1,50µg, vit.D 0,10µg, folato 3,00µg, ferro 2,00mg, zinco 5,30mg, calcio 5,00mg, vit.A RAE 2,00µg, carotenoidi tutti 0µg espliciti, selenio 27,9µg, vit.C 0mg).
+- **Analogia**: `food_manzo_filetto_magro_crudo` (eseguito; stesso tipo di taglio magro bovino crudo). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=172173 --food-id=food_manzo_top_sirloin_cap_magro_crudo \
+  --name-it="Manzo, top sirloin cap steak, disossato, magro, tutte le qualità, crudo" \
+  --matrix-id=manzo_top_sirloin_cap_magro_allgrades_crudo --matrix-description-it="Manzo, top sirloin cap steak, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_filetto_magro_crudo \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172173 --food-id=food_manzo_top_sirloin_cap_magro_crudo \
+  --name-it="Manzo, top sirloin cap steak, disossato, magro, tutte le qualità, crudo" \
+  --matrix-id=manzo_top_sirloin_cap_magro_allgrades_crudo --matrix-description-it="Manzo, top sirloin cap steak, magro, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_filetto_magro_crudo \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, top sirloin cap steak, disossato, magro, tutte le qualità, cotto alla griglia — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_top_sirloin_cap_magro_cotto_griglia` (nuovo, zero occorrenze). FDC ID 172170 (SR Legacy, "Beef, loin, top sirloin cap steak, boneless, separable lean only, trimmed to 1/8" fat, all grades, cooked, grilled" — getfoodfacts.com conferma esplicitamente l'FDC ID). **16/17 nutrienti** (energia 181kcal/100g, proteine 28,3g, grassi 7,23g, colesterolo 84,0mg, B12 2,74µg, vit.K 1,60µg, vit.D 0,10µg, folato 7,00µg, ferro 2,02mg, zinco 5,61mg, calcio 17,0mg, vit.A RAE 2,00µg, carotenoidi tutti 0µg espliciti, selenio 35,3µg, vit.C 0mg; manca solo conferma indipendente dell'energia in kcal/100g, il resto quadra).
