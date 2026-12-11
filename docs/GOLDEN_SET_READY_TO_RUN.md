@@ -16,6 +16,186 @@
 
 ## Pronti
 
+### Manzo, flank steak, separabile magro e grasso, trim 0", all grades, cotto alla griglia — preparato 2026-12-11 dal task (297° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_flank_cotto_griglia` (nuovo, zero occorrenze). FDC ID 168733 (SR Legacy, "Beef, flank, steak, separable lean and fat, trimmed to 0\" fat, all grades, cooked, broiled" — pagina `getfoodfacts.com/food/beef-flank-steak-separable-lean-and-fat-trimmed-to-0-fat-all-grades-cooked-broil-168733` dedicata, FDC esplicito). **16/17 nutrienti** (manca solo vitamina D; colesterolo 79mg, B12 1,63µg, vit. K 1,40µg presenti). Il crudo corrispondente (FDC169563) non ha pagina getfoodfacts/rawpawiq dedicata, resta ⚠ (vedi coda).
+- **Analogia**: `food_manzo_chuck_eye_bistecca_magra_grassa_all_grades_cotta_griglia` (eseguito, stesso trim/grado/metodo, taglio diverso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=168733 --food-id=food_manzo_flank_cotto_griglia \
+  --name-it="Manzo, flank steak, separabile magro e grasso, trim 0\", all grades, cotto alla griglia" \
+  --matrix-id=manzo_flank_cotto_griglia --matrix-description-it="Manzo, flank steak, cotto alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_chuck_eye_bistecca_magra_grassa_all_grades_cotta_griglia \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168733 --food-id=food_manzo_flank_cotto_griglia \
+  --name-it="Manzo, flank steak, separabile magro e grasso, trim 0\", all grades, cotto alla griglia" \
+  --matrix-id=manzo_flank_cotto_griglia --matrix-description-it="Manzo, flank steak, cotto alla griglia" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_chuck_eye_bistecca_magra_grassa_all_grades_cotta_griglia \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Vitello, costata, separabile magra, cotta arrosto — preparato 2026-12-11 dal task (297° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_vitello_costata_magra_cotto_arrosto` (nuovo, zero occorrenze; distinto da `food_vitello_costata_cotto` eseguito — quello è trim lean and fat, qui lean only). FDC ID 173830 (SR Legacy, "Veal, rib, separable lean only, cooked, roasted" — pagina `getfoodfacts.com/food/veal-rib-separable-lean-only-cooked-roasted-173830` dedicata, FDC esplicito). **~14/17 nutrienti** (mancano zuccheri, vitamina D e vitamina K; B12 1,58µg, folato 14µg presenti). Il crudo lean-only corrispondente (FDC173828) non ha pagina dedicata, ⚠ (vedi coda).
+- **Analogia**: `food_vitello_lonza_cotta` (eseguito, stesso trim lean-only e stesso metodo arrosto, taglio diverso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=173830 --food-id=food_vitello_costata_magra_cotto_arrosto \
+  --name-it="Vitello, costata, separabile magra, cotta arrosto" \
+  --matrix-id=vitello_costata_magra_cotto_arrosto --matrix-description-it="Vitello, costata, magra, cotta arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_vitello_lonza_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173830 --food-id=food_vitello_costata_magra_cotto_arrosto \
+  --name-it="Vitello, costata, separabile magra, cotta arrosto" \
+  --matrix-id=vitello_costata_magra_cotto_arrosto --matrix-description-it="Vitello, costata, magra, cotta arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_vitello_lonza_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Vitello, stinco, separabile magro e grasso, crudo (record USDA "shank" generico) — preparato 2026-12-11 dal task (297° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_vitello_stinco_generico_raw` (nuovo, zero occorrenze; distinto da `food_vitello_stinco_raw` eseguito — quello è FDC172568 "shank (fore and hind)" NDB17276, questo è FDC172648 "shank" NDB17435, record USDA diverso nonostante stesso trim/nome quasi identico, verificato via CSV). FDC ID 172648 (SR Legacy — pagina `getfoodfacts.com/food/veal-shank-separable-lean-and-fat-raw-172648` dedicata, FDC esplicito). **17/17 nutrienti**, record completo.
+- **Analogia**: `food_vitello_stinco_raw` (eseguito, stesso trim, cut quasi identico). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=172648 --food-id=food_vitello_stinco_generico_raw \
+  --name-it="Vitello, stinco, separabile magro e grasso, crudo" \
+  --matrix-id=vitello_stinco_generico_raw --matrix-description-it="Vitello, stinco, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vitello_stinco_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172648 --food-id=food_vitello_stinco_generico_raw \
+  --name-it="Vitello, stinco, separabile magro e grasso, crudo" \
+  --matrix-id=vitello_stinco_generico_raw --matrix-description-it="Vitello, stinco, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vitello_stinco_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Vitello, spalla (taglio arm), separabile magra e grassa, cruda — preparato 2026-12-11 dal task (297° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_vitello_spalla_magra_grassa_raw` (nuovo, zero occorrenze; distinto da `food_vitello_spalla_raw` eseguito — quello è FDC175282 trim lean-only, questo è FDC173833 trim lean and fat). FDC ID 173833 (SR Legacy, "Veal, shoulder, arm, separable lean and fat, raw" — pagina `getfoodfacts.com/food/veal-shoulder-arm-separable-lean-and-fat-raw-173833` dedicata, FDC esplicito). **17/17 nutrienti**, record completo (vit. K 4,60µg, folato 15µg).
+- **Analogia**: `food_vitello_spalla_raw` (eseguito, stesso cut, trim diverso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=173833 --food-id=food_vitello_spalla_magra_grassa_raw \
+  --name-it="Vitello, spalla (taglio arm), separabile magra e grassa, cruda" \
+  --matrix-id=vitello_spalla_magra_grassa_raw --matrix-description-it="Vitello, spalla (arm), magra e grassa, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vitello_spalla_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173833 --food-id=food_vitello_spalla_magra_grassa_raw \
+  --name-it="Vitello, spalla (taglio arm), separabile magra e grassa, cruda" \
+  --matrix-id=vitello_spalla_magra_grassa_raw --matrix-description-it="Vitello, spalla (arm), magra e grassa, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vitello_spalla_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Vitello, spalla (taglio arm), separabile magra e grassa, cotta arrosto — preparato 2026-12-11 dal task (297° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_vitello_spalla_magra_grassa_cotta` (nuovo, zero occorrenze; completa la coppia crudo/cotto col lean+fat raw pronto sopra, FDC173833). FDC ID 175281 (SR Legacy, "Veal, shoulder, arm, separable lean and fat, cooked, roasted" — pagina `getfoodfacts.com/food/veal-shoulder-arm-separable-lean-and-fat-cooked-roasted-175281` dedicata, FDC esplicito). **~14/17 nutrienti** (mancano zuccheri, vitamina D e vitamina K; B12 1,53µg, folato 17µg presenti). Il cotto braised corrispondente (FDC173834) non ha pagina dedicata, ⚠ (vedi coda).
+- **Analogia**: `food_vitello_spalla_cotta` (eseguito, FDC175284, stesso cut e metodo, trim diverso). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=175281 --food-id=food_vitello_spalla_magra_grassa_cotta \
+  --name-it="Vitello, spalla (taglio arm), separabile magra e grassa, cotta arrosto" \
+  --matrix-id=vitello_spalla_magra_grassa_cotta --matrix-description-it="Vitello, spalla (arm), magra e grassa, cotta arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_vitello_spalla_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=175281 --food-id=food_vitello_spalla_magra_grassa_cotta \
+  --name-it="Vitello, spalla (taglio arm), separabile magra e grassa, cotta arrosto" \
+  --matrix-id=vitello_spalla_magra_grassa_cotta --matrix-description-it="Vitello, spalla (arm), magra e grassa, cotta arrosto" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_vitello_spalla_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Patate, cotte al forno, solo polpa, con sale — preparato 2026-12-11 dal task (297° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_polpa_cotta_forno_salata` (nuovo, zero occorrenze; distinto da `food_patata_cotta_forno_buccia_senza_sale` (flesh+skin) e dal gemello senza sale sotto). FDC ID 170112 (SR Legacy, "Potatoes, baked, flesh, with salt" — pagina `getfoodfacts.com/food/potatoes-baked-flesh-with-salt-170112` dedicata, FDC esplicito). **17/17 nutrienti**, record completo (vit. C 12,8mg, folato 9µg, vit. K 0,30µg, beta-carotene 0µg).
+- **Analogia**: `food_patata_russet_buccia_cotta_forno` (eseguito, stesso metodo di cottura al forno). **Categoria dieta**: `plant_non_fruit`. **botanical-family=Solanaceae**.
+
+```
+npm run add-food -- --fdc-id=170112 --food-id=food_patata_polpa_cotta_forno_salata \
+  --name-it="Patate, cotte al forno, solo polpa, con sale" \
+  --matrix-id=patata_polpa_cotta_forno_salata --matrix-description-it="Patate cotte al forno, solo polpa, con sale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_russet_buccia_cotta_forno \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170112 --food-id=food_patata_polpa_cotta_forno_salata \
+  --name-it="Patate, cotte al forno, solo polpa, con sale" \
+  --matrix-id=patata_polpa_cotta_forno_salata --matrix-description-it="Patate cotte al forno, solo polpa, con sale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_russet_buccia_cotta_forno \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Patate, cotte al forno, solo polpa, senza sale — preparato 2026-12-11 dal task (297° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_polpa_cotta_forno_senza_sale` (nuovo, zero occorrenze; completa la coppia col salato pronto sopra; distinto da `food_patata_cotta_forno_buccia_senza_sale` FDC170093 che è flesh+skin). FDC ID 170033 (SR Legacy, "Potatoes, baked, flesh, without salt" — pagina `getfoodfacts.com/food/potatoes-baked-flesh-without-salt-170033` dedicata, FDC esplicito). **17/17 nutrienti**, record completo, stessi valori del salato sopra tranne il sodio (5mg vs 241mg).
+- **Analogia**: `food_patata_cotta_forno_buccia_senza_sale` (eseguito, stesso metodo e stato sale, frazione diversa). **Categoria dieta**: `plant_non_fruit`. **botanical-family=Solanaceae**.
+
+```
+npm run add-food -- --fdc-id=170033 --food-id=food_patata_polpa_cotta_forno_senza_sale \
+  --name-it="Patate, cotte al forno, solo polpa, senza sale" \
+  --matrix-id=patata_polpa_cotta_forno_senza_sale --matrix-description-it="Patate cotte al forno, solo polpa, senza sale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_cotta_forno_buccia_senza_sale \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170033 --food-id=food_patata_polpa_cotta_forno_senza_sale \
+  --name-it="Patate, cotte al forno, solo polpa, senza sale" \
+  --matrix-id=patata_polpa_cotta_forno_senza_sale --matrix-description-it="Patate cotte al forno, solo polpa, senza sale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_cotta_forno_buccia_senza_sale \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Patate, cotte al forno, solo buccia, senza sale — preparato 2026-12-11 dal task (297° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patata_buccia_cotta_forno_senza_sale` (nuovo, zero occorrenze; completa la coppia col `food_patata_buccia_cotta_forno_salata` FDC170113 già pronto nel 296° lotto). FDC ID 170034 (SR Legacy, "Potatoes, baked, skin, without salt" — pagina `getfoodfacts.com/food/potatoes-baked-skin-without-salt-170034` dedicata, FDC esplicito). **17/17 nutrienti**, record completo (ferro 7,04mg e fibre 7,90g alti, coerenti con la concentrazione di micronutrienti nella buccia).
+- **Analogia**: `food_patata_russet_buccia_cotta_forno` (eseguito, stesso metodo di cottura al forno). **Categoria dieta**: `plant_non_fruit`. **botanical-family=Solanaceae**.
+
+```
+npm run add-food -- --fdc-id=170034 --food-id=food_patata_buccia_cotta_forno_senza_sale \
+  --name-it="Patate, cotte al forno, solo buccia, senza sale" \
+  --matrix-id=patata_buccia_cotta_forno_senza_sale --matrix-description-it="Patate cotte al forno, solo buccia, senza sale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_russet_buccia_cotta_forno \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170034 --food-id=food_patata_buccia_cotta_forno_senza_sale \
+  --name-it="Patate, cotte al forno, solo buccia, senza sale" \
+  --matrix-id=patata_buccia_cotta_forno_senza_sale --matrix-description-it="Patate cotte al forno, solo buccia, senza sale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_patata_russet_buccia_cotta_forno \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Patate, in scatola, con liquido di governo — preparato 2026-12-11 dal task (297° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_patate_in_scatola_liquido` (nuovo, zero occorrenze; distinto da `food_patate_in_scatola` eseguito — quello è FDC170444 "canned, drained solids", questo è FDC170443 "canned, solids and liquids" con liquido di governo). FDC ID 170443 (SR Legacy — pagina `getfoodfacts.com/food/potatoes-canned-solids-and-liquids-170443` dedicata, FDC esplicito). **~14/17 nutrienti** (mancano zuccheri, vitamina E e vitamina K, non riportati in pagina; sodio 217mg coerente con liquido di governo salato).
+- **Analogia**: `food_patate_in_scatola` (eseguito, stesso prodotto conservato, frazione diversa). **Categoria dieta**: `plant_non_fruit`. **botanical-family=Solanaceae**.
+
+```
+npm run add-food -- --fdc-id=170443 --food-id=food_patate_in_scatola_liquido \
+  --name-it="Patate, in scatola, con liquido di governo" \
+  --matrix-id=patate_in_scatola_liquido --matrix-description-it="Patate in scatola, con liquido di governo" \
+  --baseline-cooking-state=canned --analogy-food-id=food_patate_in_scatola \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170443 --food-id=food_patate_in_scatola_liquido \
+  --name-it="Patate, in scatola, con liquido di governo" \
+  --matrix-id=patate_in_scatola_liquido --matrix-description-it="Patate in scatola, con liquido di governo" \
+  --baseline-cooking-state=canned --analogy-food-id=food_patate_in_scatola \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Manzo, composito di tagli al dettaglio, disossato, separabile magro, trim 0", all grades, crudo — preparato 2026-12-11 dal task (296° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_composito_tagli_misti_lo_raw` (nuovo, zero occorrenze; completa la coppia crudo/cotto col lean-only cotto `food_manzo_composito_tagli_misti_lo_cotto` pronto sopra, FDC170208 — stesso trim/grado, solo stato diverso). FDC ID 174760 (SR Legacy — pagina `rawpawiq.com/ingredient/beef-composite-of-trimmed-retail-cuts-trimmed-to-0-fat-all-grades-raw-174760` dedicata, FDC esplicito). **15/17 nutrienti** (mancano vitamina C e beta-carotene, coerenti con carne magra cruda; tutto il resto presente inclusi B12 2,10µg, vit. K 1,30µg, vit. E 0,19mg).
