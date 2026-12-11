@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Manzo, taglio plate (inside skirt), disossato, magro e grasso, tutte le qualità, crudo — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_plate_inside_skirt_magro_grasso_raw` (nuovo; completa la coppia crudo/cotto con FDC173395 sopra). FDC ID 172158 (SR Legacy, "Beef, plate steak, boneless, inside skirt, separable lean and fat, trimmed to 0" fat, all grades, raw" — getfoodfacts.com conferma esplicitamente l'FDC ID). **16/17 nutrienti** (energia 211kcal/113g, proteine 23,0g, grassi 13,2g, colesterolo 73,5mg, B12 2,61µg, vit.K 1,70µg, vit.D 0,11µg, folato 3,39µg, ferro 1,93mg, zinco 6,77mg, calcio 6,78mg, vit.A RAE 4,52µg, carotenoidi tutti 0µg espliciti, selenio 25,1µg, vit.C 0mg).
+- **Analogia**: `food_manzo_punta_di_petto_raw` (eseguito; stesso primale plate/brisket, magro e grasso, crudo). **Categoria dieta**: `meat_fish`. **is-heme-iron**.
+
+```
+npm run add-food -- --fdc-id=172158 --food-id=food_manzo_plate_inside_skirt_magro_grasso_raw \
+  --name-it="Manzo, taglio plate (inside skirt), disossato, magro e grasso, tutte le qualità, crudo" \
+  --matrix-id=manzo_plate_inside_skirt_magro_grasso_allgrades_crudo --matrix-description-it="Manzo, plate inside skirt, magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_punta_di_petto_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172158 --food-id=food_manzo_plate_inside_skirt_magro_grasso_raw \
+  --name-it="Manzo, taglio plate (inside skirt), disossato, magro e grasso, tutte le qualità, crudo" \
+  --matrix-id=manzo_plate_inside_skirt_magro_grasso_allgrades_crudo --matrix-description-it="Manzo, plate inside skirt, magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_punta_di_petto_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, taglio plate (inside skirt), disossato, magro e grasso, tutte le qualità, cotto alla griglia — preparato 2026-12-11 dal task (304° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_plate_inside_skirt_magro_grasso_cotto_griglia` (nuovo, zero occorrenze). FDC ID 173395 (SR Legacy, "Beef, plate steak, boneless, inside skirt, separable lean and fat, trimmed to 0" fat, all grades, cooked, grilled" — getfoodfacts.com conferma esplicitamente l'FDC ID). **16/17 nutrienti** (energia 208kcal/85g, proteine 25,0g, grassi 12,1g, colesterolo 78,2mg, B12 2,47µg, vit.K 1,36µg, vit.D 0,085µg, folato 5,95µg, ferro 2,07mg, zinco 6,85mg, calcio 5,95mg, vit.A RAE 5,95µg, carotenoidi tutti 0µg espliciti, selenio 28,3µg, vit.C 0mg).
