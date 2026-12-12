@@ -14,6 +14,186 @@
 
 ---
 
+### Luncheon meat (SPAM), maiale con prosciutto, macinato, in scatola — preparato 2026-12-12 dal task (324° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_luncheon_meat_spam_maiale_prosciutto` (nuovo, zero occorrenze). FDC ID 172951 (**SR Legacy**, "Luncheon meat, pork with ham, minced, canned, includes Spam (Hormel)" — pagina `getfoodfacts.com/food/luncheon-meat-pork-with-ham-minced-canned-includes-spam-hormel-172951` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 315kcal/100g, proteine 13,4g, grassi 26,6g, carboidrati 4,60g, fibra 0g, calcio 0mg, ferro 0,64mg, zinco 1,59mg, magnesio 14,0mg, rame 0,051mg, selenio 22,9µg, vitamina C 0mg, folato 3,00µg, B12 0,45µg (non nullo, conferma origine animale), vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_prosciutto_cotto` (eseguito; salume di maiale cotto in scatola). **Categoria dieta**: `meat_fish` (maiale/prosciutto, ingrediente animale obbligatorio). `is-heme-iron` (carne di maiale).
+
+```
+npm run add-food -- --fdc-id=172951 --food-id=food_luncheon_meat_spam_maiale_prosciutto \
+  --name-it="Luncheon meat (SPAM), maiale con prosciutto, macinato, in scatola" \
+  --matrix-id=luncheon_meat_spam_maiale_prosciutto --matrix-description-it="Luncheon meat (SPAM), maiale con prosciutto, macinato" \
+  --baseline-cooking-state=canned --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172951 --food-id=food_luncheon_meat_spam_maiale_prosciutto \
+  --name-it="Luncheon meat (SPAM), maiale con prosciutto, macinato, in scatola" \
+  --matrix-id=luncheon_meat_spam_maiale_prosciutto --matrix-description-it="Luncheon meat (SPAM), maiale con prosciutto, macinato" \
+  --baseline-cooking-state=canned --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Mortadella, manzo e maiale — preparato 2026-12-12 dal task (324° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_mortadella_manzo_maiale` (nuovo, zero occorrenze). FDC ID 174573 (**SR Legacy**, "Mortadella, beef, pork" — pagina `getfoodfacts.com/food/mortadella-beef-pork-174573` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 311kcal/100g, proteine 16,4g, grassi 25,4g, carboidrati 3,05g, fibra 0g, calcio 18,0mg, ferro 1,40mg, zinco 2,10mg, magnesio 11,0mg, rame 0,060mg, selenio 22,6µg, vitamina C 0mg, folato 3,00µg, B12 1,48µg (non nullo), vitamina K 1,60µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_prosciutto_cotto` (eseguito; salume cotto misto manzo/maiale). **Categoria dieta**: `meat_fish`. `is-heme-iron` (manzo e maiale).
+
+```
+npm run add-food -- --fdc-id=174573 --food-id=food_mortadella_manzo_maiale \
+  --name-it="Mortadella, manzo e maiale" \
+  --matrix-id=mortadella_manzo_maiale --matrix-description-it="Mortadella, manzo e maiale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174573 --food-id=food_mortadella_manzo_maiale \
+  --name-it="Mortadella, manzo e maiale" \
+  --matrix-id=mortadella_manzo_maiale --matrix-description-it="Mortadella, manzo e maiale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Salsa chili di pomodoro, in bottiglia, con sale — preparato 2026-12-12 dal task (324° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_chili_pomodoro_in_bottiglia` (nuovo, zero occorrenze). FDC ID 171595 (**SR Legacy**, "Sauce, tomato chili sauce, bottled, with salt" — pagina `getfoodfacts.com/food/sauce-tomato-chili-sauce-bottled-with-salt-171595` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 92,0kcal/100g, proteine 2,50g, grassi 0,30g, carboidrati 19,8g, fibra 2,40g, calcio 20,0mg, ferro 0,80mg, zinco 0,16mg, magnesio 12,0mg, rame 0,13mg, selenio 1,10µg, vitamina C 16,0mg, folato 9,00µg, acido folico 0µg, B12 0µg, vitamina K 5,20µg, beta-carotene 402µg, alfa-carotene 13,0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_ketchup` (eseguito; salsa di pomodoro in bottiglia, stesso precedente botanico/di cottura). **Categoria dieta**: `plant_non_fruit` (salsa di pomodoro, nessun ingrediente animale). `carotenoid-matrix-state=cooked_or_disrupted` (salsa cotta/in bottiglia, stessa convenzione del ketchup). `botanical-family=Solanaceae` (pomodoro).
+
+```
+npm run add-food -- --fdc-id=171595 --food-id=food_salsa_chili_pomodoro_in_bottiglia \
+  --name-it="Salsa chili di pomodoro, in bottiglia, con sale" \
+  --matrix-id=salsa_chili_pomodoro_in_bottiglia --matrix-description-it="Salsa chili di pomodoro, in bottiglia" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171595 --food-id=food_salsa_chili_pomodoro_in_bottiglia \
+  --name-it="Salsa chili di pomodoro, in bottiglia, con sale" \
+  --matrix-id=salsa_chili_pomodoro_in_bottiglia --matrix-description-it="Salsa chili di pomodoro, in bottiglia" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Salsa bianca sottile fatta in casa, con burro — preparato 2026-12-12 dal task (324° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_besciamella_sottile_burro` (nuovo, zero occorrenze). FDC ID 174542 (**SR Legacy**, "Sauce, white, thin, prepared-from-recipe, with butter" — pagina `getfoodfacts.com/food/sauce-white-thin-prepared-from-recipe-with-butter-174542` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 72,0kcal/100g, proteine 3,95g, grassi 2,56g, carboidrati 8,29g, fibra 0,10g, calcio 131mg, ferro 0,22mg, zinco 0,47mg, magnesio 12,0mg, rame 0,019mg, selenio 4,70µg, vitamina C 0mg, folato 10,0µg, acido folico 4,00µg (fortificazione da farina), B12 0,55µg (non nullo, conferma latte/burro), vitamina K 0,20µg, beta-carotene 5,00µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_salsa_al_formaggio` (eseguito; salsa a base di latte/burro). **Categoria dieta**: `egg_dairy` (burro e latte, B12 non nullo). `is-fortified-folate` (acido folico 4µg separato, da farina arricchita nella preparazione).
+
+```
+npm run add-food -- --fdc-id=174542 --food-id=food_salsa_besciamella_sottile_burro \
+  --name-it="Salsa bianca sottile, fatta in casa, con burro" \
+  --matrix-id=salsa_besciamella_sottile_burro --matrix-description-it="Salsa bianca sottile (besciamella leggera), con burro" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_al_formaggio \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174542 --food-id=food_salsa_besciamella_sottile_burro \
+  --name-it="Salsa bianca sottile, fatta in casa, con burro" \
+  --matrix-id=salsa_besciamella_sottile_burro --matrix-description-it="Salsa bianca sottile (besciamella leggera), con burro" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_al_formaggio \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+### Cioccolatini OH HENRY! Bar (NESTLE) — preparato 2026-12-12 dal task (324° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_oh_henry_bar` (nuovo, zero occorrenze). FDC ID 167997 (**SR Legacy**, "Candies, NESTLE, OH HENRY! Bar" — pagina `getfoodfacts.com/food/candies-nestle-oh-henry-bar-167997` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 462kcal/100g, proteine 7,7g, grassi 23,0g, carboidrati 65,5g, fibra 1,9g, calcio 69,0mg, ferro 0,50mg, zinco 1,19mg, magnesio 51,0mg, rame 0,35mg, selenio 3,20µg, vitamina C 0mg, folato 44,0µg, B12 0,20µg (non nullo, conferma latte), vitamina K 1,20µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente usato per MILKY WAY/MARS Almond). **Categoria dieta**: `egg_dairy` (cioccolato al latte con arachidi e caramello, B12 non nullo). `matrix-category-calcium=medium_oxalate` (stessa convenzione delle altre voci cioccolato).
+
+```
+npm run add-food -- --fdc-id=167997 --food-id=food_cioccolato_oh_henry_bar \
+  --name-it="Cioccolatini OH HENRY! Bar (NESTLE)" \
+  --matrix-id=cioccolato_oh_henry_bar --matrix-description-it="Barretta di cioccolato OH HENRY! con arachidi e caramello" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167997 --food-id=food_cioccolato_oh_henry_bar \
+  --name-it="Cioccolatini OH HENRY! Bar (NESTLE)" \
+  --matrix-id=cioccolato_oh_henry_bar --matrix-description-it="Barretta di cioccolato OH HENRY! con arachidi e caramello" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
+### Pane all'uvetta, non arricchito — preparato 2026-12-12 dal task (324° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_uvetta_non_arricchito` (nuovo, zero occorrenze). FDC ID 172817 (**SR Legacy**, "Bread, raisin, unenriched" — pagina `getfoodfacts.com/food/bread-raisin-unenriched-172817` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 274kcal/100g, proteine 7,9g, grassi 4,4g, carboidrati 52,3g, fibra 4,3g, calcio 66,0mg, ferro 1,83mg, zinco 0,72mg, magnesio 26,0mg, rame 0,20mg, vitamina C 0,10mg, folato 34,0µg, acido folico 0µg (non arricchito, coerente col nome), B12 0µg; **mancano sulla pagina consultata** selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati, non assunti=0).
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base di cereali). **Categoria dieta**: `plant_non_fruit` (pane, nessun segnale di latticini — B12 nullo, nessun burro/latte nel nome). `botanical-family=Poaceae` (grano).
+
+```
+npm run add-food -- --fdc-id=172817 --food-id=food_pane_uvetta_non_arricchito \
+  --name-it="Pane all'uvetta, non arricchito" \
+  --matrix-id=pane_uvetta_non_arricchito --matrix-description-it="Pane all'uvetta, non arricchito" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172817 --food-id=food_pane_uvetta_non_arricchito \
+  --name-it="Pane all'uvetta, non arricchito" \
+  --matrix-id=pane_uvetta_non_arricchito --matrix-description-it="Pane all'uvetta, non arricchito" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Pane ipocalorico alla crusca d'avena — preparato 2026-12-12 dal task (324° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_crusca_avena_ipocalorico` (nuovo, zero occorrenze). FDC ID 172682 (**SR Legacy**, "Bread, reduced-calorie, oat bran" — pagina ufficiale USDA `fdc.nal.usda.gov/portal-data/external/172682`, FDC confermato esplicitamente nel titolo). **17/17 nutrienti**: energia 201kcal/100g, proteine 8,00g, grassi 3,20g, carboidrati 41,3g, fibra 12,0g, calcio 57mg, ferro 3,15mg, zinco 1,05mg, magnesio 55,0mg, rame 0,291mg, selenio 20,6µg, vitamina C 0mg, folato 81µg, acido folico 47µg (fortificazione da farina arricchita USA), B12 0µg, vitamina K 1,7µg, beta-carotene 1µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base di cereali). **Categoria dieta**: `plant_non_fruit` (pane, nessun segnale di latticini, B12 nullo). `botanical-family=Poaceae` (avena/grano). `is-fortified-folate` (acido folico 47µg, farina arricchita stile USA — qui dichiarato esplicitamente, non nascosto). **Nota**: FDC 172683 "Bread, reduced-calorie, oat bran, toasted" è la stessa pagnotta tostata → variante, non ripresa separatamente (vedi coda).
+
+```
+npm run add-food -- --fdc-id=172682 --food-id=food_pane_crusca_avena_ipocalorico \
+  --name-it="Pane ipocalorico alla crusca d'avena" \
+  --matrix-id=pane_crusca_avena_ipocalorico --matrix-description-it="Pane ipocalorico alla crusca d'avena" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172682 --food-id=food_pane_crusca_avena_ipocalorico \
+  --name-it="Pane ipocalorico alla crusca d'avena" \
+  --matrix-id=pane_crusca_avena_ipocalorico --matrix-description-it="Pane ipocalorico alla crusca d'avena" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+### Preparato in polvere per bevanda al cacao — preparato 2026-12-12 dal task (324° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cacao_in_polvere` (nuovo, zero occorrenze). FDC ID 174122 (**SR Legacy**, "Beverages, Cocoa mix, powder" — pagina `getfoodfacts.com/food/beverages-cocoa-mix-powder-174122` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 398kcal/100g, proteine 6,67g, grassi 4,00g, carboidrati 83,7g, fibra 3,70g, calcio 133mg, ferro 1,19mg, zinco 1,46mg, magnesio 83,0mg, rame 0,29mg, selenio 5,00µg, vitamina C 0,20mg, folato 6,00µg, acido folico 0µg, B12 0,35µg (non nullo, conferma latte in polvere), vitamina K 0,90µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_latte_cioccolato_scremato_fortificato` (eseguito; bevanda a base di latte e cacao). **Categoria dieta**: `egg_dairy` (latte in polvere nell'impasto, B12 non nullo). **Nota**: FDC 174123 "Cocoa mix, powder, prepared with water" è lo stesso prodotto diluito in acqua → variante, non ripresa separatamente (vedi coda).
+
+```
+npm run add-food -- --fdc-id=174122 --food-id=food_bevanda_cacao_in_polvere \
+  --name-it="Preparato in polvere per bevanda al cacao" \
+  --matrix-id=bevanda_cacao_in_polvere --matrix-description-it="Preparato in polvere per bevanda al cacao (cocoa mix)" \
+  --baseline-cooking-state=dried --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174122 --food-id=food_bevanda_cacao_in_polvere \
+  --name-it="Preparato in polvere per bevanda al cacao" \
+  --matrix-id=bevanda_cacao_in_polvere --matrix-description-it="Preparato in polvere per bevanda al cacao (cocoa mix)" \
+  --baseline-cooking-state=dried --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy --apply
+```
+
+### Preparato in polvere per bevanda al cacao ipocalorica, con calcio aggiunto e aspartame — preparato 2026-12-12 dal task (324° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cacao_ipocalorica_aspartame` (nuovo, zero occorrenze). FDC ID 175114 (**SR Legacy**, "Beverages, Cocoa mix, low calorie, powder, with added calcium, phosphorus, aspartame, without added sodium or vitamin A" — pagina `getfoodfacts.com/food/beverages-cocoa-mix-low-calorie-powder-with-added-calcium-phosphorus-aspartame-w-175114` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 359kcal/100g, proteine 25,1g, grassi 3,00g, carboidrati 58,0g, fibra 1,10g, calcio 1440mg (fortificazione dichiarata nel nome del prodotto), ferro 4,96mg, zinco 3,44mg, magnesio 208mg, rame 0,73mg, selenio 24,0µg, vitamina C 0mg, folato 27,0µg, acido folico 0µg, B12 2,78µg (non nullo, conferma latte in polvere), vitamina K 4,20µg, beta-carotene 1,00µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_latte_cioccolato_scremato_fortificato` (eseguito; bevanda a base di latte e cacao fortificata). **Categoria dieta**: `egg_dairy` (latte in polvere, B12 non nullo). Calcio/fosforo aggiunti dichiarati esplicitamente nel nome del prodotto — nessun dato indovinato, firma analitica coerente con la fortificazione dichiarata.
+
+```
+npm run add-food -- --fdc-id=175114 --food-id=food_bevanda_cacao_ipocalorica_aspartame \
+  --name-it="Bevanda al cacao ipocalorica in polvere, con calcio aggiunto e aspartame" \
+  --matrix-id=bevanda_cacao_ipocalorica_aspartame --matrix-description-it="Preparato in polvere per bevanda al cacao ipocalorica, con calcio aggiunto e aspartame" \
+  --baseline-cooking-state=dried --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175114 --food-id=food_bevanda_cacao_ipocalorica_aspartame \
+  --name-it="Bevanda al cacao ipocalorica in polvere, con calcio aggiunto e aspartame" \
+  --matrix-id=bevanda_cacao_ipocalorica_aspartame --matrix-description-it="Preparato in polvere per bevanda al cacao ipocalorica, con calcio aggiunto e aspartame" \
+  --baseline-cooking-state=dried --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy --apply
+```
+
 ### Bevanda nutrizionale ENSURE (ABBOTT), pronta da bere — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_ensure_nutritional_shake` (nuovo, zero occorrenze). FDC ID 174823 (**SR Legacy**, "Beverages, ABBOTT, ENSURE, Nutritional Shake, Ready-to-Drink" — pagina `getfoodfacts.com/food/beverages-abbott-ensure-nutritional-shake-ready-to-drink-174823` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 105kcal/100g, proteine 3,80g, grassi 2,53g, carboidrati 16,9g, fibra 0g, calcio 127mg, ferro 1,90mg, zinco 1,58mg, magnesio 42,0mg, rame 0,21mg, selenio 7,40µg, vitamina C 12,7mg, folato 42,0µg, B12 0,63µg, vitamina K 8,40µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
