@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Petto di pollo affettato da deli, senza grassi, aromatizzato mesquite — preparato 2026-12-12 dal task (318° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pollo_petto_affettato_mesquite_senza_grassi` (nuovo, zero occorrenze). FDC ID 172962 (**SR Legacy**, "Chicken breast, fat-free, mesquite flavor, sliced" — pagina `getfoodfacts.com/food/chicken-breast-fat-free-mesquite-flavor-sliced-172962` dedicata, FDC confermato esplicitamente con release date). **17/17 nutrienti**: energia 80,0kcal/100g, proteine 16,8g, grassi 0,39g, carboidrati 2,25g, fibra 0g, calcio 4,00mg, ferro 0,30mg, magnesio 36,0mg, zinco 0,60mg, rame 0,23mg, selenio 6,10µg, folato 1,00µg, B12 0,070µg (non nullo, conferma origine animale), vitamina C 0mg, vitamina K 0µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_pollo_petto_senza_pelle_cotto_bollito` (eseguito, vedi `esito_lotto_62_applica.txt`; stesso taglio — petto di pollo senza pelle, cotto — adattato a prodotto deli affettato). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì (carne di pollo).
+
+```
+npm run add-food -- --fdc-id=172962 --food-id=food_pollo_petto_affettato_mesquite_senza_grassi \
+  --name-it="Petto di pollo affettato da deli, senza grassi, aromatizzato mesquite" \
+  --matrix-id=pollo_petto_affettato_mesquite_senza_grassi --matrix-description-it="Petto di pollo da deli affettato, senza grassi, aroma mesquite" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172962 --food-id=food_pollo_petto_affettato_mesquite_senza_grassi \
+  --name-it="Petto di pollo affettato da deli, senza grassi, aromatizzato mesquite" \
+  --matrix-id=pollo_petto_affettato_mesquite_senza_grassi --matrix-description-it="Petto di pollo da deli affettato, senza grassi, aroma mesquite" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Snack mais tostato KRAFT CORNNUTS, semplice — preparato 2026-12-12 dal task (318° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_mais_tostato_cornnuts_kraft` (nuovo, zero occorrenze). FDC ID 167950 (**SR Legacy**, "Snacks, KRAFT, CORNNUTS, plain" — pagina `getfoodfacts.com/food/snacks-kraft-cornnuts-plain-167950` dedicata, FDC confermato esplicitamente in titolo e link al record USDA). **17/17 nutrienti**: energia 446kcal/100g, proteine 8,50g, grassi 15,6g, carboidrati 71,9g, fibra 6,90g, calcio 9,00mg, ferro 1,67mg, magnesio 113mg, zinco 1,78mg, rame 0,12mg, selenio 14,8µg, folato 0µg, B12 0µg (nulli, confermano assenza di latte/uova), vitamina C 0mg, vitamina K 9,30µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
