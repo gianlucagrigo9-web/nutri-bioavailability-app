@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Pane chapati/roti, semplice, preparazione commerciale — preparato 2026-12-12 dal task (318° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_chapati_roti_plain` (nuovo, zero occorrenze). FDC ID 171844 (**SR Legacy**, "Bread, chapati or roti, plain, commercially prepared" — pagina `getfoodfacts.com/food/bread-chapati-or-roti-plain-commercially-prepared-171844` dedicata, FDC confermato esplicitamente). **12/17 nutrienti**: energia 297kcal/100g, proteine 11,3g, grassi 7,45g, carboidrati 46,4g, fibra 4,90g, calcio 93,0mg, ferro 3,01mg, magnesio 62,0mg, zinco 1,57mg, rame 0,25mg, selenio 53,7µg, folato 61,0µg. Mancano: B12, vitamina C, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_pasta_enriched_dry` (eseguito; stesso precedente usato per pasta integrale e farina bianca arricchita — famiglia grano/Poaceae, matrix_category_calcium NULL). **Categoria dieta**: `plant_non_fruit` (pane di grano, nessun ingrediente animale). **botanical-family**: `Poaceae`.
+
+```
+npm run add-food -- --fdc-id=171844 --food-id=food_chapati_roti_plain \
+  --name-it="Pane chapati/roti, semplice, preparazione commerciale" \
+  --matrix-id=chapati_roti_plain --matrix-description-it="Pane chapati/roti semplice" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pasta_enriched_dry \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171844 --food-id=food_chapati_roti_plain \
+  --name-it="Pane chapati/roti, semplice, preparazione commerciale" \
+  --matrix-id=chapati_roti_plain --matrix-description-it="Pane chapati/roti semplice" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pasta_enriched_dry \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Cioccolatini MARS Almond Bar — preparato 2026-12-12 dal task (317° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cioccolato_mars_almond_bar` (nuovo, zero occorrenze). FDC ID 167994 (**SR Legacy**, "Candies, MARS SNACKFOOD US, MARS Almond Bar" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-mars-almond-bar-167994` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 467kcal/100g, proteine 8,10g, grassi 23,0g, carboidrati 62,7g, fibra 2,00g, calcio 168mg, ferro 1,10mg, magnesio 72,0mg, zinco 1,11mg, rame 0,25mg, selenio 1,60µg, folato 9,00µg, B12 0,36µg (non nullo, conferma latte), vitamina C 0,70mg, vitamina K 10,9µg, beta-carotene 1,00µg, alfa-carotene 0, beta-criptoxantina 0.
