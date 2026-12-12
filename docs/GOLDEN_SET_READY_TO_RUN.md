@@ -74,6 +74,26 @@ npm run add-food -- --fdc-id=167947 --food-id=food_cioccolato_toblerone \
   --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
 ```
 
+### Pâté di fegato di pollo, in scatola — preparato 2026-12-12 dal task (326° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pate_di_fegato_di_pollo` (nuovo, zero occorrenze). FDC ID 172928 (**SR Legacy**, "Pate, chicken liver, canned" — pagina `foodstruct.com/food/chicken-liver-pate`, con link diretto a `fdc.nal.usda.gov/food-details/172928/nutrients`, FDC confermato esplicitamente). **16/17 nutrienti**: energia 201kcal/100g, proteine 13,0g, grassi 13,0g, carboidrati 6,60g, fibra 0g, calcio 10,0mg, ferro 9,20mg, zinco 2,10mg, magnesio 13,0mg, rame 0,18mg, selenio 46,0µg, vitamina C 10,0mg, folato 321µg, B12 8,10µg, vitamina K 0µg. Mancante: beta-carotene (non riportato, atteso ~0 per fegato).
+- **Analogia**: `food_fegato_di_pollo_cotto` (eseguito; stessa specie e organo, stessa base ferro eme). **Categoria dieta**: `meat_fish` (frattaglia di pollo). `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=172928 --food-id=food_pate_di_fegato_di_pollo \
+  --name-it="Pâté di fegato di pollo, in scatola" \
+  --matrix-id=pate_di_fegato_di_pollo --matrix-description-it="Pâté di fegato di pollo, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fegato_di_pollo_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172928 --food-id=food_pate_di_fegato_di_pollo \
+  --name-it="Pâté di fegato di pollo, in scatola" \
+  --matrix-id=pate_di_fegato_di_pollo --matrix-description-it="Pâté di fegato di pollo, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fegato_di_pollo_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Pane, con crusca di riso — preparato 2026-12-12 dal task (325° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pane_crusca_di_riso` (nuovo, zero occorrenze). FDC ID 174923 (**SR Legacy**, "Bread, rice bran" — pagina `getfoodfacts.com/food/bread-rice-bran-174923` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 243kcal/100g, proteine 8,90g, grassi 4,60g, carboidrati 43,5g, fibra 4,90g, calcio 69,0mg, ferro 3,61mg, zinco 1,31mg, magnesio 80,0mg, rame 0,18mg, selenio 28,7µg, vitamina C 0mg, folato 86,0µg (DFE 125µg — DFE>totale indica acido folico aggiunto, farina arricchita standard USA), B12 0µg, vitamina K 1,00µg, beta-carotene/alfa-carotene 0µg, beta-criptoxantina 0µg.
