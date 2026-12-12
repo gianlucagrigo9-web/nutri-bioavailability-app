@@ -14,6 +14,26 @@
 
 ---
 
+### Pane naan integrale, preparato commercialmente, refrigerato — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_naan_integrale` (nuovo, zero occorrenze). FDC ID 174077 (**SR Legacy**, "Bread, naan, whole wheat, commercially prepared, refrigerated" — pagina `getfoodfacts.com/food/bread-naan-whole-wheat-commercially-prepared-refrigerated-174077` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 286kcal/100g, proteine 10,2g, grassi 6,70g, carboidrati 46,2g, fibra 4,80g, calcio 59,0mg, ferro 1,73mg, zinco 1,24mg, magnesio 68,0mg, rame 0,16mg, selenio 11,4µg, vitamina C 0mg, folato 16,0µg (basso, nessun segno di arricchimento massivo), B12 0µg, vitamina K 3,30µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base di cereali, stessa famiglia Poaceae). **Categoria dieta**: `plant_non_fruit` (B12 nullo esplicito, nessun ingrediente animale dichiarato nel nome FDC). **botanical-family**: `Poaceae`.
+
+```
+npm run add-food -- --fdc-id=174077 --food-id=food_pane_naan_integrale \
+  --name-it="Pane naan integrale, preparato commercialmente, refrigerato" \
+  --matrix-id=pane_naan_integrale --matrix-description-it="Pane naan integrale, preparato commercialmente, refrigerato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174077 --food-id=food_pane_naan_integrale \
+  --name-it="Pane naan integrale, preparato commercialmente, refrigerato" \
+  --matrix-id=pane_naan_integrale --matrix-description-it="Pane naan integrale, preparato commercialmente, refrigerato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Snack di mais estruso, gusto barbecue — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_snack_mais_barbecue` (nuovo, zero occorrenze). FDC ID 167538 (**SR Legacy**, "Snacks, corn-based, extruded, chips, barbecue-flavor" — pagina `getfoodfacts.com/food/snacks-corn-based-extruded-chips-barbecue-flavor-167538` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 523kcal/100g, proteine 7,00g, grassi 32,7g, carboidrati 56,2g, fibra 5,20g, calcio 131mg, ferro 1,54mg, zinco 1,06mg, magnesio 77,0mg, rame 0,17mg, selenio 4,10µg, vitamina C 1,70mg, folato 39,0µg, B12 0µg esplicito. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
