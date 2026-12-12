@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Chili senza fagioli, in scatola — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_chili_senza_fagioli_in_scatola` (nuovo, zero occorrenze). FDC ID 172098 (**SR Legacy**, "Chili, no beans, canned entree" — pagina `getfoodfacts.com/food/chili-no-beans-canned-entree-172098` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 118kcal, proteine 7,53g, grassi 7,10g, carboidrati 6,10g, fibra 0,50g, calcio 30,0mg, ferro 2,01mg, magnesio 20,0mg, zinco 1,12mg, rame 0,19mg, selenio 6,50µg, vitamina C 1,80mg, folato 8,00µg, B12 1,02µg, vitamina K 2,20µg, beta-carotene 138µg, alfa-carotene 19,0µg, beta-criptoxantina 30,0µg.
+- **Analogia**: `food_beef_ground_cooked` (Golden Set originale, eseguito; chili di manzo macinato in sugo, carne rossa cotta). **Categoria dieta**: `meat_fish` (chili di manzo senza fagioli, non ambiguo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=172098 --food-id=food_chili_senza_fagioli_in_scatola \
+  --name-it="Chili senza fagioli, in scatola" \
+  --matrix-id=chili_senza_fagioli_manzo --matrix-description-it="Chili di manzo in sugo di pomodoro speziato, senza fagioli, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172098 --food-id=food_chili_senza_fagioli_in_scatola \
+  --name-it="Chili senza fagioli, in scatola" \
+  --matrix-id=chili_senza_fagioli_manzo --matrix-description-it="Chili di manzo in sugo di pomodoro speziato, senza fagioli, in scatola" \
+  --baseline-cooking-state=canned --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Dip salsa con queso, TOSTITOS, medium — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_dip_tostitos_salsa_queso_medio` (nuovo, zero occorrenze). FDC ID 174069 (**SR Legacy**, "Dip, TOSTITOS, salsa con queso, medium" — pagina `getfoodfacts.com/food/dip-tostitos-salsa-con-queso-medium-174069` dedicata, FDC confermato esplicitamente, release 2026-04-30). **15/17 nutrienti** (per 100g): energia 133kcal, proteine 2,92g, grassi 8,26g, carboidrati 11,7g, fibra 0,60g, calcio 90,0mg, ferro 0,14mg, magnesio 7,00mg, zinco 0,44mg, rame 0,0040mg, selenio 3,00µg, vitamina C 0,60mg, vitamina K 1,80µg (fillo+menachinone), beta-carotene 95,0µg, beta-criptoxantina 25,0µg (alfa-carotene 0 esplicito). **Mancano**: folato, B12 (non riportati).
