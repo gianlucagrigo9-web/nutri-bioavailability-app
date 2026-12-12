@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Cioccolatini MARS Almond Bar — preparato 2026-12-12 dal task (317° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_mars_almond_bar` (nuovo, zero occorrenze). FDC ID 167994 (**SR Legacy**, "Candies, MARS SNACKFOOD US, MARS Almond Bar" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-mars-almond-bar-167994` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 467kcal/100g, proteine 8,10g, grassi 23,0g, carboidrati 62,7g, fibra 2,00g, calcio 168mg, ferro 1,10mg, magnesio 72,0mg, zinco 1,11mg, rame 0,25mg, selenio 1,60µg, folato 9,00µg, B12 0,36µg (non nullo, conferma latte), vitamina C 0,70mg, vitamina K 10,9µg, beta-carotene 1,00µg, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente usato per KRACKEL/M&Ms/MILKY WAY). **Categoria dieta**: `egg_dairy` (cioccolato al latte con mandorle, B12 non nullo). **matrix-category-calcium**: `medium_oxalate` (stessa convenzione delle altre voci cioccolato).
+
+```
+npm run add-food -- --fdc-id=167994 --food-id=food_cioccolato_mars_almond_bar \
+  --name-it="Cioccolatini MARS Almond Bar" \
+  --matrix-id=cioccolato_mars_almond_bar --matrix-description-it="Barretta di cioccolato al latte con mandorle MARS" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167994 --food-id=food_cioccolato_mars_almond_bar \
+  --name-it="Cioccolatini MARS Almond Bar" \
+  --matrix-id=cioccolato_mars_almond_bar --matrix-description-it="Barretta di cioccolato al latte con mandorle MARS" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
 ### Cioccolatini MILKY WAY Bar — preparato 2026-12-12 dal task (317° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cioccolato_milky_way_bar` (nuovo, zero occorrenze). FDC ID 168756 (**SR Legacy**, "Candies, MARS SNACKFOOD US, MILKY WAY Bar" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-milky-way-bar-168756` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 456kcal/100g, proteine 4,01g, grassi 17,2g, carboidrati 71,2g, fibra 1,00g, calcio 115mg, ferro 0,49mg, magnesio 20,0mg, zinco 0,69mg, rame 0,15mg, selenio 2,00µg, folato 4,00µg, B12 0,18µg (non nullo, conferma latte), vitamina C 0,70mg, vitamina K 3,60µg, beta-carotene 4,00µg, alfa-carotene 0, beta-criptoxantina 0.
