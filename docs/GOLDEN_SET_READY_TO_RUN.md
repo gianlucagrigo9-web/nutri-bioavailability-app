@@ -2010,6 +2010,28 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Tè nero NESTEA, pronto al consumo, al limone — preparato 2026-12-13 dal task (333° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_te_nestea_nero_limone` (nuovo, zero occorrenze). FDC ID 174847 (**SR Legacy**, "Beverages, NESTEA, tea, black, ready-to-drink, lemon" — pagina `getfoodfacts.com/food/beverages-nestea-tea-black-ready-to-drink-lemon-174847` dedicata, FDC confermato esplicitamente). **10/17 nutrienti**: energia 36,0kcal/100g, proteine 0g, grassi 0g, carboidrati 9,09g, fibra 0g, calcio 3,00mg, ferro 0mg, zinco 0,060mg, magnesio 1,00mg, rame 0,0080mg. Mancanti: selenio, vitamina C, folato, B12, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione già usata per il tè freddo ARIZONA, vedi voce "Eseguiti"/Pronti precedente — bevanda pronta al consumo). **Categoria dieta**: `plant_non_fruit` (bevanda, nessun ingrediente animale). `baseline-cooking-state=raw`. `botanical-family` omesso (NULL — tè diluito/aromatizzato, nessuna matrice vegetale reale dichiarata).
+
+```
+npm run add-food -- --fdc-id=174847 --food-id=food_te_nestea_nero_limone \
+  --name-it="Te nero NESTEA, pronto al consumo, al limone" \
+  --matrix-id=te_nestea_nero_limone --matrix-description-it="Te nero pronto al consumo al limone (marca NESTEA)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174847 --food-id=food_te_nestea_nero_limone \
+  --name-it="Te nero NESTEA, pronto al consumo, al limone" \
+  --matrix-id=te_nestea_nero_limone --matrix-description-it="Te nero pronto al consumo al limone (marca NESTEA)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Torta Angel Food, da preparato in polvere, preparata — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_angel_food_mix_secco_preparata` (nuovo, zero occorrenze — distinto da `food_torta_angel_food` già pronto/FDC172694, che è "commercially prepared": questo è "dry mix, prepared", FDC diverso). FDC ID 172695 (**SR Legacy**, "Cake, angelfood, dry mix, prepared" — pagina `foodstruct.com/food/cake-angelfood-drymix-prepared`, FDC confermato esplicitamente tramite link di riferimento USDA). **14/17 nutrienti**: energia 257kcal/100g, proteine 6,1g, grassi 0,3g, carboidrati 58,7g, fibra 0,2g, calcio 84mg, ferro 0,23mg, zinco 0,13mg, magnesio 8mg, rame 0,07mg, selenio 15µg, vitamina C 0mg, folato 19µg, B12 0,03µg, vitamina K 0,1µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
