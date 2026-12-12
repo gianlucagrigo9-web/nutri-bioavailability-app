@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Cioccolatini MILKY WAY Bar — preparato 2026-12-12 dal task (317° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_milky_way_bar` (nuovo, zero occorrenze). FDC ID 168756 (**SR Legacy**, "Candies, MARS SNACKFOOD US, MILKY WAY Bar" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-milky-way-bar-168756` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 456kcal/100g, proteine 4,01g, grassi 17,2g, carboidrati 71,2g, fibra 1,00g, calcio 115mg, ferro 0,49mg, magnesio 20,0mg, zinco 0,69mg, rame 0,15mg, selenio 2,00µg, folato 4,00µg, B12 0,18µg (non nullo, conferma latte), vitamina C 0,70mg, vitamina K 3,60µg, beta-carotene 4,00µg, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente usato per KRACKEL/M&Ms/premiscela biscotti). **Categoria dieta**: `egg_dairy` (cioccolato al latte, B12 non nullo). **matrix-category-calcium**: `medium_oxalate` (stessa convenzione delle altre voci cioccolato).
+
+```
+npm run add-food -- --fdc-id=168756 --food-id=food_cioccolato_milky_way_bar \
+  --name-it="Cioccolatini MILKY WAY Bar" \
+  --matrix-id=cioccolato_milky_way_bar --matrix-description-it="Barretta di cioccolato al latte MILKY WAY" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168756 --food-id=food_cioccolato_milky_way_bar \
+  --name-it="Cioccolatini MILKY WAY Bar" \
+  --matrix-id=cioccolato_milky_way_bar --matrix-description-it="Barretta di cioccolato al latte MILKY WAY" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
 ### Snack multicereali SUNCHIPS, gusto originale — preparato 2026-12-12 dal task (317° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_snack_sunchips_originale` (nuovo, zero occorrenze). FDC ID 174784 (**SR Legacy**, "Snacks, FRITOLAY, SUNCHIPS, Multigrain Snack, original flavor" — pagina `getfoodfacts.com/food/snacks-fritolay-sunchips-multigrain-snack-original-flavor-174784` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 491kcal/100g, proteine 7,95g, grassi 21,1g, carboidrati 67,3g, fibra 8,80g, calcio 20,0mg, ferro 1,74mg, magnesio 76,0mg, zinco 1,65mg, rame 0,23mg, selenio 12,2µg, folato 25,0µg, B12 0µg (coerente con assenza di latticini), vitamina C 0mg, vitamina K 2,40µg (fillochinone), beta-carotene 29,0µg, alfa-carotene 19,0µg, beta-criptoxantina 0.
