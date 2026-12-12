@@ -1262,6 +1262,292 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Torta Angel Food, da preparato in polvere, preparata — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_angel_food_mix_secco_preparata` (nuovo, zero occorrenze — distinto da `food_torta_angel_food` già pronto/FDC172694, che è "commercially prepared": questo è "dry mix, prepared", FDC diverso). FDC ID 172695 (**SR Legacy**, "Cake, angelfood, dry mix, prepared" — pagina `foodstruct.com/food/cake-angelfood-drymix-prepared`, FDC confermato esplicitamente tramite link di riferimento USDA). **14/17 nutrienti**: energia 257kcal/100g, proteine 6,1g, grassi 0,3g, carboidrati 58,7g, fibra 0,2g, calcio 84mg, ferro 0,23mg, zinco 0,13mg, magnesio 8mg, rame 0,07mg, selenio 15µg, vitamina C 0mg, folato 19µg, B12 0,03µg, vitamina K 0,1µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_albume_uovo_raw` (eseguito; torta a base di albume montato — grassi 0,3g/100g conferma pochissimo burro/tuorlo, B12 0,03µg tracce minime di ingredienti animali nella ricetta). **Categoria dieta**: `egg_dairy` (uovo — vegetariano sì, vegano no).
+
+```
+npm run add-food -- --fdc-id=172695 --food-id=food_torta_angel_food_mix_secco_preparata \
+  --name-it="Torta Angel Food, da preparato in polvere, preparata" \
+  --matrix-id=torta_angel_food_mix_secco_preparata --matrix-description-it="Torta Angel Food, da preparato in polvere (mix secco), preparata e cotta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172695 --food-id=food_torta_angel_food_mix_secco_preparata \
+  --name-it="Torta Angel Food, da preparato in polvere, preparata" \
+  --matrix-id=torta_angel_food_mix_secco_preparata --matrix-description-it="Torta Angel Food, da preparato in polvere (mix secco), preparata e cotta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Barretta di granola morbida, mandorle, glassa di copertura (confectioners coating) — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_barretta_granola_morbida_mandorle_glassata` (nuovo, zero occorrenze). FDC ID 173148 (**SR Legacy**, "Snacks, granola bars, soft, almond, confectioners coating" — corroborato da due fonti indipendenti con lo stesso numero FDC nel link di riferimento, foodstruct.com e myfooddata.com, valori energia/proteine/grassi/carboidrati/fibra/calcio/ferro/vitC coincidenti). **14/17 nutrienti**: energia 455kcal/100g, proteine 8,6g, grassi 20,0g, carboidrati 60,1g, fibra 4,3g, calcio 136mg, ferro 1,5mg, zinco 1,4mg, magnesio 95mg, rame 0,34mg, selenio 6,5µg, vitamina C 0,2mg, folato 18µg, B12 0,14µg, vitamina K 1,5µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; la glassa di copertura "confectioners coating" di questo tipo di barretta contiene derivati del latte — B12 0,14µg lo conferma). **Categoria dieta**: `egg_dairy` (vegetariano sì, vegano no).
+- **Varianti non lavorate separatamente** (stessa famiglia barretta granola morbida, differiscono solo per copertura/gusto — non moltiplicare): ⚠ FDC 167545 "soft, coated, milk chocolate coating, chocolate chip", ⚠ FDC 167547 "soft, coated, milk chocolate coating, peanut butter", ⚠ FDC 169674 "soft, uncoated, chocolate chip", ⚠ FDC 169675 "soft, uncoated, chocolate chip, graham and marshmallow", ⚠ FDC 169676 "soft, uncoated, nut and raisin", ⚠ FDC 167955 "soft, uncoated, peanut butter", ⚠ FDC 167548 "soft, uncoated, peanut butter and chocolate chip" — tutte variante di gruppo, rappresentante FDC173148.
+
+```
+npm run add-food -- --fdc-id=173148 --food-id=food_barretta_granola_morbida_mandorle_glassata \
+  --name-it="Barretta di granola morbida, mandorle, con glassa di copertura" \
+  --matrix-id=barretta_granola_morbida_mandorle_glassata --matrix-description-it="Barretta di granola morbida, mandorle, con glassa di copertura (confectioners coating)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173148 --food-id=food_barretta_granola_morbida_mandorle_glassata \
+  --name-it="Barretta di granola morbida, mandorle, con glassa di copertura" \
+  --matrix-id=barretta_granola_morbida_mandorle_glassata --matrix-description-it="Barretta di granola morbida, mandorle, con glassa di copertura (confectioners coating)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Bouillon di manzo, condensato, in scatola — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bouillon_di_manzo_condensato` (nuovo, zero occorrenze — distinto da `food_brodo_di_manzo` già eseguito/FDC171538, che è "canned, ready-to-serve": questo è "canned, condensed", forma concentrata da diluire). FDC ID 171548 (**SR Legacy**, "Soup, beef broth bouillon and consomme, canned, condensed" — pagina `getfoodfacts.com/food/soup-beef-broth-bouillon-and-consomme-canned-condensed-171548` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 11,0kcal/100g, proteine 2,52g, grassi 0g, carboidrati 0,32g, fibra 0g, calcio 7,00mg, ferro 0,43mg, zinco 0,010mg, magnesio 4,00mg, rame 0,0020mg, selenio 1,40µg, vitamina C 0,70mg, folato 5,00µg, B12 0,14µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_bistecca_di_manzo_raw` (eseguito; stesso precedente già usato per `food_brodo_di_manzo` — B12 0,14µg conferma origine animale). **Categoria dieta**: `meat_fish`. `is-heme-iron`.
+- **Varianti non lavorate separatamente** (stesso bouillon di manzo, forme di concentrazione/diluizione/sodio diverse — non moltiplicare): ⚠ FDC 171560 "powder, dry", ⚠ FDC 172922 "powder, prepared with water", ⚠ FDC 174557 "prepared with equal volume water", ⚠ FDC 171561 "cubed, dry", ⚠ FDC 172923 "cubed, prepared with water", ⚠ FDC 172889 "less/reduced sodium, ready to serve" — rappresentante FDC171548 (forma condensata, più vicina al prodotto da scaffale).
+
+```
+npm run add-food -- --fdc-id=171548 --food-id=food_bouillon_di_manzo_condensato \
+  --name-it="Bouillon di manzo, condensato, in scatola" \
+  --matrix-id=bouillon_di_manzo_condensato --matrix-description-it="Bouillon di manzo, condensato, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171548 --food-id=food_bouillon_di_manzo_condensato \
+  --name-it="Bouillon di manzo, condensato, in scatola" \
+  --matrix-id=bouillon_di_manzo_condensato --matrix-description-it="Bouillon di manzo, condensato, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Caramelle di cioccolato dietetiche (a ridotto contenuto di zucchero/calorie) — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_cioccolato_dietetiche` (nuovo, zero occorrenze). FDC ID 169881 (**SR Legacy**, "Candies, chocolate covered, low sugar or low calorie" — corroborato da due fonti indipendenti con lo stesso numero FDC nel link di riferimento, foodstruct.com e myfooddata.com, valori energia/proteine/grassi/carboidrati/fibra/calcio/ferro/vitC coincidenti). **14/17 nutrienti**: energia 590kcal/100g, proteine 12,4g, grassi 43,3g, carboidrati 37,7g, fibra 3,5g, calcio 285mg, ferro 1,5mg, zinco 2,5mg, magnesio 129mg, rame 0,85mg, selenio 4,9µg, vitamina C 1,4mg, folato 25µg, B12 0,85µg, vitamina K 7,5µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; calcio 285mg e B12 0,85µg confermano il latte come ingrediente). **Categoria dieta**: `egg_dairy`. `matrix-category-calcium=medium_oxalate` (come l'analogia).
+
+```
+npm run add-food -- --fdc-id=169881 --food-id=food_caramelle_cioccolato_dietetiche \
+  --name-it="Caramelle di cioccolato dietetiche (a ridotto contenuto di zucchero o calorie)" \
+  --matrix-id=caramelle_cioccolato_dietetiche --matrix-description-it="Caramelle di cioccolato dietetiche (a ridotto contenuto di zucchero o calorie)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169881 --food-id=food_caramelle_cioccolato_dietetiche \
+  --name-it="Caramelle di cioccolato dietetiche (a ridotto contenuto di zucchero o calorie)" \
+  --matrix-id=caramelle_cioccolato_dietetiche --matrix-description-it="Caramelle di cioccolato dietetiche (a ridotto contenuto di zucchero o calorie)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
+### Torta Boston cream pie, prodotta commercialmente — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_boston_cream_pie` (nuovo, zero occorrenze). FDC ID 172696 (**SR Legacy**, "Cake, boston cream pie, commercially prepared" — pagina `getfoodfacts.com/food/cake-boston-cream-pie-commercially-prepared-172696` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 252kcal/100g, proteine 2,40g, grassi 8,50g, carboidrati 42,9g, fibra 1,40g, calcio 23,0mg, ferro 0,38mg, zinco 0,16mg, magnesio 6,00mg, rame 0,042mg, selenio 4,10µg, vitamina C 0,20mg, folato 14,0µg, B12 0,16µg, vitamina K 3,10µg, beta-carotene 2,00µg, alfa-carotene 0µg, beta-criptoxantina 1,00µg.
+- **Analogia**: `food_tuorlo_uovo_raw` (eseguito; farcitura a crema pasticcera a base di tuorlo d'uovo — presenza di vitamina K e beta-criptoxantina tracciano ingredienti a base di uovo/burro tipici della crema pasticcera). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=172696 --food-id=food_torta_boston_cream_pie \
+  --name-it="Torta Boston cream pie, prodotta commercialmente" \
+  --matrix-id=torta_boston_cream_pie --matrix-description-it="Torta Boston cream pie, prodotta commercialmente" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172696 --food-id=food_torta_boston_cream_pie \
+  --name-it="Torta Boston cream pie, prodotta commercialmente" \
+  --matrix-id=torta_boston_cream_pie --matrix-description-it="Torta Boston cream pie, prodotta commercialmente" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Bevanda al punch di frutta, da concentrato surgelato, diluita con acqua — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_punch_alla_frutta_diluita` (nuovo, zero occorrenze). FDC ID 174153 (**SR Legacy**, "Beverages, Fruit punch drink, frozen concentrate, prepared with water" — pagina `getfoodfacts.com/food/beverages-fruit-punch-drink-frozen-concentrate-prepared-with-water-174153` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 46,0kcal/100g, proteine 0,060g, grassi 0g, carboidrati 11,7g, fibra 0,10g, calcio 4,00mg, ferro 0,090mg, zinco 0,020mg, magnesio 2,00mg, rame 0,032mg, selenio 0µg, vitamina C 43,8mg, folato 1,00µg, B12 0µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda di origine vegetale a base di succo di frutta diluito — B12 0µg conferma assenza di ingredienti animali). **Categoria dieta**: `plant_non_fruit` (bevanda trasformata, non frutta fresca per la definizione restrittiva PRD §4.9).
+- **Varianti non lavorate separatamente** (stesso prodotto, forme di concentrazione/fortificazione diverse — non moltiplicare): ⚠ FDC 174152 "frozen concentrate" (non diluito, forma concentrata del rappresentante), ⚠ FDC 174151 "with added nutrients, canned" (variante fortificata con vitamine/minerali aggiunti) — rappresentante FDC174153.
+
+```
+npm run add-food -- --fdc-id=174153 --food-id=food_bevanda_punch_alla_frutta_diluita \
+  --name-it="Bevanda al punch di frutta, da concentrato surgelato, diluita con acqua" \
+  --matrix-id=bevanda_punch_alla_frutta_diluita --matrix-description-it="Bevanda al punch di frutta, da concentrato surgelato, diluita con acqua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174153 --food-id=food_bevanda_punch_alla_frutta_diluita \
+  --name-it="Bevanda al punch di frutta, da concentrato surgelato, diluita con acqua" \
+  --matrix-id=bevanda_punch_alla_frutta_diluita --matrix-description-it="Bevanda al punch di frutta, da concentrato surgelato, diluita con acqua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Salame italiano, maiale e manzo, essiccato, a ridotto contenuto di sodio — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salame_italiano_essiccato_meno_sodio` (nuovo, zero occorrenze — distinto da `food_salame_raw` già eseguito/FDC172938, che è salame stagionato solo maiale). FDC ID 172966 (**SR Legacy**, "Salami, Italian, pork and beef, dry, sliced, 50% less sodium" — pagina `getfoodfacts.com/food/salami-italian-pork-and-beef-dry-sliced-50-less-sodium-172966` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 350kcal/100g, proteine 21,8g, grassi 26,4g, carboidrati 6,40g, fibra 0g, calcio 8,00mg, ferro 1,51mg, zinco 3,23mg, magnesio 17,0mg, rame 0,080mg, selenio 26,1µg, vitamina C 0mg, folato 2,00µg, B12 1,90µg, vitamina K 1,30µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_salame_raw` (eseguito; stesso tipo di prodotto, salame stagionato — differisce per presenza di manzo oltre al maiale e riduzione del sodio). **Categoria dieta**: `meat_fish`. `is-heme-iron`.
+- **Varianti non lavorate separatamente** (stesso gruppo prodotto, salame maiale/manzo con descrizione/sodio diverso — non moltiplicare): ⚠ FDC 174582 "dry or hard, pork, beef" (stesso prodotto, variante di descrizione "hard"), ⚠ FDC 174598 "pork, beef, less sodium" (stesso gruppo prodotto, manca solo il descrittore "Italian"/"dry" nel nome) — rappresentante FDC172966.
+
+```
+npm run add-food -- --fdc-id=172966 --food-id=food_salame_italiano_essiccato_meno_sodio \
+  --name-it="Salame italiano, maiale e manzo, essiccato, a ridotto contenuto di sodio" \
+  --matrix-id=salame_italiano_essiccato_meno_sodio --matrix-description-it="Salame italiano, maiale e manzo, essiccato, affettato, a ridotto contenuto di sodio (-50%)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172966 --food-id=food_salame_italiano_essiccato_meno_sodio \
+  --name-it="Salame italiano, maiale e manzo, essiccato, a ridotto contenuto di sodio" \
+  --matrix-id=salame_italiano_essiccato_meno_sodio --matrix-description-it="Salame italiano, maiale e manzo, essiccato, affettato, a ridotto contenuto di sodio (-50%)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Salame cotto, manzo — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salame_cotto_manzo` (nuovo, zero occorrenze). FDC ID 172935 (**SR Legacy**, "Salami, cooked, beef" — pagina `getfoodfacts.com/food/salami-cooked-beef-172935` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 261kcal/100g, proteine 12,6g, grassi 22,2g, carboidrati 1,90g, fibra 0g, calcio 6,00mg, ferro 2,20mg, zinco 1,77mg, magnesio 13,0mg, rame 0,19mg, selenio 14,6µg, vitamina C 0mg, folato 2,00µg, B12 3,06µg, vitamina K 1,30µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_salame_raw` (eseguito; stessa categoria salame, differisce per stato di cottura — cotto anziché stagionato a crudo). **Categoria dieta**: `meat_fish`. `is-heme-iron`.
+- **Varianti non lavorate separatamente** (stesso gruppo salame cotto — non moltiplicare): ⚠ FDC 172936 "cooked, beef and pork" (stesso prodotto con aggiunta di maiale), ⚠ FDC 172937 "cooked, turkey" (specie diversa, tacchino anziché manzo — raggruppato per parsimonia, non usato per calcolare nulla) — rappresentante FDC172935.
+
+```
+npm run add-food -- --fdc-id=172935 --food-id=food_salame_cotto_manzo \
+  --name-it="Salame cotto, manzo" \
+  --matrix-id=salame_cotto_manzo --matrix-description-it="Salame cotto, manzo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172935 --food-id=food_salame_cotto_manzo \
+  --name-it="Salame cotto, manzo" \
+  --matrix-id=salame_cotto_manzo --matrix-description-it="Salame cotto, manzo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Barretta di cocco zuccherata (non ricoperta di cioccolato) — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_barretta_cocco_zuccherata` (nuovo, zero occorrenze). FDC ID 170282 (**SR Legacy**, "Candies, coconut bar, not chocolate covered" — pagina `foodstruct.com/food/candies-coconutbar-notchocolatecovered`, FDC confermato esplicitamente tramite link di riferimento USDA). **14/17 nutrienti**: energia 481kcal/100g, proteine 2,1g, grassi 27,7g, carboidrati 55,9g, fibra 6,4g, calcio 43mg, ferro 0,77mg, zinco 1mg, magnesio 27mg, rame 0,36mg, selenio 8,6µg, vitamina C 2,7mg, folato 22µg, B12 0µg, vitamina K 0,1µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cocco_zuccherato_fiocchi` (eseguito; stessa base di cocco zuccherato — B12 0µg conferma assenza di latticini/uova). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Arecaceae` (come l'analogia).
+
+```
+npm run add-food -- --fdc-id=170282 --food-id=food_barretta_cocco_zuccherata \
+  --name-it="Barretta di cocco zuccherata (non ricoperta di cioccolato)" \
+  --matrix-id=barretta_cocco_zuccherata --matrix-description-it="Barretta di cocco zuccherata, non ricoperta di cioccolato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cocco_zuccherato_fiocchi \
+  --botanical-family=Arecaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170282 --food-id=food_barretta_cocco_zuccherata \
+  --name-it="Barretta di cocco zuccherata (non ricoperta di cioccolato)" \
+  --matrix-id=barretta_cocco_zuccherata --matrix-description-it="Barretta di cocco zuccherata, non ricoperta di cioccolato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cocco_zuccherato_fiocchi \
+  --botanical-family=Arecaceae --diet-category=plant_non_fruit --apply
+```
+
+### Torta cherry fudge con glassa al cioccolato — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_cherry_fudge_glassa_cioccolato` (nuovo, zero occorrenze). FDC ID 174933 (**SR Legacy**, "Cake, cherry fudge with chocolate frosting" — pagina `foodstruct.com/food/cake-cherryfudgewithchocolatefrosting`, link di riferimento USDA cita esplicitamente FDC174933 e il nome alimento corrisponde esattamente). **14/17 nutrienti**: energia 264kcal/100g, proteine 2,4g, grassi 12,5g, carboidrati 38g, fibra 0,5g, calcio 48mg, ferro 1,1mg, zinco 0,28mg, magnesio 19mg, rame 0,06mg, selenio 3,4µg, vitamina C 14mg, folato 10µg, B12 0,21µg, vitamina K 2,4µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; glassa al cioccolato con base lattiero-casearia — B12 0,21µg conferma). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=174933 --food-id=food_torta_cherry_fudge_glassa_cioccolato \
+  --name-it="Torta cherry fudge con glassa al cioccolato" \
+  --matrix-id=torta_cherry_fudge_glassa_cioccolato --matrix-description-it="Torta cherry fudge con glassa al cioccolato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174933 --food-id=food_torta_cherry_fudge_glassa_cioccolato \
+  --name-it="Torta cherry fudge con glassa al cioccolato" \
+  --matrix-id=torta_cherry_fudge_glassa_cioccolato --matrix-description-it="Torta cherry fudge con glassa al cioccolato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Acqua minerale naturalmente gassata, Gerolsteiner — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_acqua_minerale_gerolsteiner_gassata` (nuovo, zero occorrenze). FDC ID 173183 (**SR Legacy**, "Beverages, GEROLSTEINER BRUNNEN GmbH & Co. KG (Gerolsteiner), naturally sparkling, mineral bottled water" — pagina `foodstruct.com/food/beverages-gerolsteinerbrunnengmbh-and-co.kggerolsteiner-naturallysparkling-mineralbottledwater`, FDC confermato esplicitamente tramite link di riferimento USDA). **14/17 nutrienti** (molti valori a zero esplicito — dato reale analizzato, non assente): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, calcio 33mg, ferro 0mg, zinco 0mg, magnesio 11mg, rame 0mg, selenio 0µg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_acqua_di_cocco_raw` (eseguito; unica bevanda "acqua" già classificata nel DB, usata solo per l'attributo categoria dieta, non per la composizione). **Categoria dieta**: `plant_non_fruit` (acqua minerale, nessun ingrediente animale).
+- **Variante/duplicato non lavorato separatamente**: ⚠ FDC 174827 "GEROLSTEINER BRUNNEN GmbH & Co. KG, Gerolsteiner naturally sparkling mineral water" — stesso prodotto, doppia scheda SR Legacy (duplicato, non una variante reale) — rappresentante FDC173183.
+
+```
+npm run add-food -- --fdc-id=173183 --food-id=food_acqua_minerale_gerolsteiner_gassata \
+  --name-it="Acqua minerale naturalmente gassata, Gerolsteiner" \
+  --matrix-id=acqua_minerale_gerolsteiner_gassata --matrix-description-it="Acqua minerale naturalmente gassata, Gerolsteiner" \
+  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173183 --food-id=food_acqua_minerale_gerolsteiner_gassata \
+  --name-it="Acqua minerale naturalmente gassata, Gerolsteiner" \
+  --matrix-id=acqua_minerale_gerolsteiner_gassata --matrix-description-it="Acqua minerale naturalmente gassata, Gerolsteiner" \
+  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Sandwich spread, maiale e manzo — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sandwich_spread_maiale_manzo` (nuovo, zero occorrenze). FDC ID 174583 (**SR Legacy**, "Sandwich spread, pork, beef" — pagina `getfoodfacts.com/food/sandwich-spread-pork-beef-174583` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 235kcal/100g, proteine 7,66g, grassi 17,3g, carboidrati 11,9g, fibra 0,20g, calcio 12,0mg, ferro 0,79mg, zinco 1,02mg, magnesio 8,00mg, rame 0,13mg, selenio 9,70µg, vitamina C 0mg, folato 2,00µg, B12 1,12µg, vitamina K 1,60µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_salame_raw` (eseguito; prodotto di salumeria trasformato a base di maiale e manzo). **Categoria dieta**: `meat_fish`. `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=174583 --food-id=food_sandwich_spread_maiale_manzo \
+  --name-it="Sandwich spread, maiale e manzo" \
+  --matrix-id=sandwich_spread_maiale_manzo --matrix-description-it="Sandwich spread, maiale e manzo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174583 --food-id=food_sandwich_spread_maiale_manzo \
+  --name-it="Sandwich spread, maiale e manzo" \
+  --matrix-id=sandwich_spread_maiale_manzo --matrix-description-it="Sandwich spread, maiale e manzo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Caramelle di chicchi di caffè ricoperti di cioccolato fondente — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_chicchi_di_caffe_cioccolato_fondente` (nuovo, zero occorrenze). FDC ID 169634 (**SR Legacy**, "Candies, dark chocolate coated coffee beans" — pagina `foodstruct.com/food/candies-darkchocolatecoatedcoffeebeans`, link di riferimento USDA cita esplicitamente FDC169634). **14/17 nutrienti**: energia 540kcal/100g, proteine 7,5g, grassi 30g, carboidrati 60g, fibra 7,5g, calcio 100mg, ferro 2,7mg, zinco 1,3mg, magnesio 107mg, rame 0,56mg, selenio 2,8µg, vitamina C 0mg, folato 3µg, B12 0µg, vitamina K 5,9µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_caffe_solubile_raw` (eseguito; chicco di caffè come ingrediente centrale — B12 0µg conferma assenza di latticini, cioccolato fondente senza latte in questa ricetta). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=169634 --food-id=food_caramelle_chicchi_di_caffe_cioccolato_fondente \
+  --name-it="Caramelle di chicchi di caffè ricoperti di cioccolato fondente" \
+  --matrix-id=caramelle_chicchi_di_caffe_cioccolato_fondente --matrix-description-it="Caramelle di chicchi di caffè ricoperti di cioccolato fondente" \
+  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169634 --food-id=food_caramelle_chicchi_di_caffe_cioccolato_fondente \
+  --name-it="Caramelle di chicchi di caffè ricoperti di cioccolato fondente" \
+  --matrix-id=caramelle_chicchi_di_caffe_cioccolato_fondente --matrix-description-it="Caramelle di chicchi di caffè ricoperti di cioccolato fondente" \
+  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Barretta croccante con farcitura di crema di arachidi — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_barretta_croccante_crema_arachidi` (nuovo, zero occorrenze). FDC ID 170275 (**SR Legacy**, "Candies, crispy bar with peanut butter filling" — pagina `foodstruct.com/food/candies-crispybarwithpeanutbutterfilling`, link di riferimento USDA cita esplicitamente FDC170275). **14/17 nutrienti**: energia 542kcal/100g, proteine 9,5g, grassi 31,3g, carboidrati 55,5g, fibra 3,3g, calcio 70mg, ferro 1,3mg, zinco 0,99mg, magnesio 49mg, rame 0,2mg, selenio 0,7µg, vitamina C 0,6mg, folato 40µg, B12 0,15µg, vitamina K 5,9µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_crema_di_arachidi_zucchero_ridotto` (eseguito; farcitura a base di crema di arachidi — B12 0,15µg conferma presenza di ingredienti lattiero-caseari nella copertura croccante). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=170275 --food-id=food_barretta_croccante_crema_arachidi \
+  --name-it="Barretta croccante con farcitura di crema di arachidi" \
+  --matrix-id=barretta_croccante_crema_arachidi --matrix-description-it="Barretta croccante con farcitura di crema di arachidi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_crema_di_arachidi_zucchero_ridotto \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170275 --food-id=food_barretta_croccante_crema_arachidi \
+  --name-it="Barretta croccante con farcitura di crema di arachidi" \
+  --matrix-id=barretta_croccante_crema_arachidi --matrix-description-it="Barretta croccante con farcitura di crema di arachidi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_crema_di_arachidi_zucchero_ridotto \
+  --diet-category=egg_dairy --apply
+```
+
 ### Pane pumpernickel — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pane_pumpernickel` (nuovo, zero occorrenze). FDC ID 174918 (**SR Legacy**, "Bread, pumpernickel" — pagina `getfoodfacts.com/food/bread-pumpernickel-174918` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 250kcal/100g, proteine 8,70g, grassi 3,10g, carboidrati 47,5g, fibra 6,50g, calcio 68,0mg, ferro 2,87mg, zinco 1,48mg, magnesio 54,0mg, rame 0,29mg, selenio 24,5µg, vitamina C 0mg, folato 93,0µg (DFE 134µg), B12 0µg (nullo — nessun segno di latte/uovo), vitamina K 0,80µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
