@@ -14,6 +14,27 @@
 
 ---
 
+### Pane di crusca d'avena — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_crusca_avena` (nuovo, zero occorrenze). FDC ID 172676 (**SR Legacy**, "Bread, oat bran" — pagina `getfoodfacts.com/food/bread-oat-bran-172676` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 236kcal/100g, proteine 10,4g, grassi 4,40g, carboidrati 39,8g, fibra 4,50g, calcio 65,0mg, ferro 3,12mg, zinco 0,89mg, magnesio 35,0mg, rame 0,14mg, selenio 30,0µg, vitamina C 0mg, folato 81,0µg, B12 0µg, vitamina K 1,20µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base di cereali, famiglia Poaceae). **Categoria dieta**: `plant_non_fruit` (B12 nullo esplicito, nessun ingrediente animale dichiarato). **botanical-family**: `Poaceae`.
+- **Nota variante**: FDC 172677 "Bread, oat bran, toasted" è variante (stesso pane tostato) — vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=172676 --food-id=food_pane_crusca_avena \
+  --name-it="Pane di crusca d'avena" \
+  --matrix-id=pane_crusca_avena --matrix-description-it="Pane di crusca d'avena" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172676 --food-id=food_pane_crusca_avena \
+  --name-it="Pane di crusca d'avena" \
+  --matrix-id=pane_crusca_avena --matrix-description-it="Pane di crusca d'avena" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Taquitos surgelati, manzo e formaggio, scaldati al forno — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_taquitos_manzo_formaggio` (nuovo, zero occorrenze). FDC ID 169772 (**SR Legacy**, "Taquitos, frozen, beef and cheese, oven-heated" — FDC confermato nella sezione fonti della pagina `foodstruct.com/hy/food/taquitos,-frozen,-beef-and-cheese,-oven-heated` come link diretto al record USDA FoodData Central). **14/17 nutrienti**: energia 287kcal/100g, proteine 9,4g, grassi 13g, carboidrati 33g, fibra 2,8g, calcio 97mg, ferro 2,7mg, zinco 1,1mg, magnesio 24mg, rame 0,1mg, selenio 15µg, vitamina C 0mg, folato 68µg, B12 0,28µg, vitamina K 22µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (solo vitamina A totale 35µg riportata).
