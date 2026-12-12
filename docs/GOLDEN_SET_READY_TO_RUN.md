@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Snack mais tostato KRAFT CORNNUTS, semplice — preparato 2026-12-12 dal task (318° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_mais_tostato_cornnuts_kraft` (nuovo, zero occorrenze). FDC ID 167950 (**SR Legacy**, "Snacks, KRAFT, CORNNUTS, plain" — pagina `getfoodfacts.com/food/snacks-kraft-cornnuts-plain-167950` dedicata, FDC confermato esplicitamente in titolo e link al record USDA). **17/17 nutrienti**: energia 446kcal/100g, proteine 8,50g, grassi 15,6g, carboidrati 71,9g, fibra 6,90g, calcio 9,00mg, ferro 1,67mg, magnesio 113mg, zinco 1,78mg, rame 0,12mg, selenio 14,8µg, folato 0µg, B12 0µg (nulli, confermano assenza di latte/uova), vitamina C 0mg, vitamina K 9,30µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_popcorn_raw` (eseguito; chicco di mais intero, stessa famiglia Poaceae, matrice disgregata da cottura/tostatura come il popcorn soffiato). **Categoria dieta**: `plant_non_fruit` (mais tostato, B12/folato nulli confermano assenza ingredienti animali). **carotenoid-matrix-state**: `cooked_or_disrupted` (stesso criterio di food_popcorn_raw). **botanical-family**: `Poaceae`.
+
+```
+npm run add-food -- --fdc-id=167950 --food-id=food_mais_tostato_cornnuts_kraft \
+  --name-it="Snack mais tostato KRAFT CORNNUTS, semplice" \
+  --matrix-id=mais_tostato_cornnuts_kraft --matrix-description-it="Mais tostato croccante, semplice" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_popcorn_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167950 --food-id=food_mais_tostato_cornnuts_kraft \
+  --name-it="Snack mais tostato KRAFT CORNNUTS, semplice" \
+  --matrix-id=mais_tostato_cornnuts_kraft --matrix-description-it="Mais tostato croccante, semplice" \
+  --baseline-cooking-state=roasted --analogy-food-id=food_popcorn_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Barretta granola KELLOGG's Low Fat, mandorla/zucchero di canna — preparato 2026-12-12 dal task (318° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_granola_bar_kellogg_mandorla` (nuovo, zero occorrenze). FDC ID 169688 (**SR Legacy**, "Snacks, KELLOGG, KELLOGG'S Low Fat Granola Bar, Crunchy Almond/Brown Sugar" — pagina `getfoodfacts.com/food/snacks-kellogg-kelloggs-low-fat-granola-bar-crunchy-almondbrown-sugar-169688` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 390kcal/100g, proteine 8,00g, grassi 7,40g, carboidrati 78,0g, fibra 6,20g, calcio 35,0mg, ferro 8,60mg (fortificato), magnesio 87,0mg, zinco 2,20mg, rame 0,70mg, folato 0µg, B12 0µg (nullo, esclude latticini/uova come nella voce biscotto cereali misti del 316° lotto), vitamina C 0mg. Mancano: selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
