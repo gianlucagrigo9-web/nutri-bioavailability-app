@@ -14,6 +14,86 @@
 
 ---
 
+### Fudge al cioccolato con noci, preparato da ricetta — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_fudge_cioccolato_con_noci` (nuovo, zero occorrenze). FDC ID 167988 (**SR Legacy**, "Candies, fudge, chocolate, with nuts, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-fudge-chocolate-with-nuts-prepared-from-recipe-167988`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 460kcal/100g, proteine 4,38g, grassi 18,9g, carboidrati 68,2g, fibra 2,50g, calcio 57,0mg, ferro 1,97mg, zinco 1,43mg, magnesio 55,0mg, rame 0,53mg, selenio 2,90µg, vitamina C 0,20mg, folato 16,0µg, B12 0,070µg, vitamina K 1,60µg, beta-carotene 10,0µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente per fudge/dolciumi al cioccolato con latticini). **Categoria dieta**: `egg_dairy` (burro/latte non opzionali, B12 conferma).
+
+```
+npm run add-food -- --fdc-id=167988 --food-id=food_fudge_cioccolato_con_noci \
+  --name-it="Fudge al cioccolato con noci, preparato da ricetta" \
+  --matrix-id=fudge_cioccolato_con_noci --matrix-description-it="Fudge al cioccolato con noci, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167988 --food-id=food_fudge_cioccolato_con_noci \
+  --name-it="Fudge al cioccolato con noci, preparato da ricetta" \
+  --matrix-id=fudge_cioccolato_con_noci --matrix-description-it="Fudge al cioccolato con noci, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Fudge al burro di arachidi, preparato da ricetta — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_fudge_burro_di_arachidi` (nuovo, zero occorrenze). FDC ID 167578 (**SR Legacy**, "Candies, fudge, peanut butter, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-fudge-peanut-butter-prepared-from-recipe-167578`, FDC confermato esplicitamente). **14/17 nutrienti**: energia 387kcal/100g, proteine 3,78g, grassi 6,59g, carboidrati 77,8g, fibra 0,70g, calcio 42,0mg, ferro 0,22mg, zinco 0,48mg, magnesio 20,0mg, rame 0,056mg, selenio 2,20µg, vitamina C 0mg, folato 9,00µg, B12 0,14µg, vitamina K 0,10µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; ricetta tradizionale con burro/latte, stesso criterio dei fudge già pronti). **Categoria dieta**: `egg_dairy` (burro/latte non opzionali nella ricetta, B12 0,14µg conferma).
+
+```
+npm run add-food -- --fdc-id=167578 --food-id=food_fudge_burro_di_arachidi \
+  --name-it="Fudge al burro di arachidi, preparato da ricetta" \
+  --matrix-id=fudge_burro_di_arachidi --matrix-description-it="Fudge al burro di arachidi, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167578 --food-id=food_fudge_burro_di_arachidi \
+  --name-it="Fudge al burro di arachidi, preparato da ricetta" \
+  --matrix-id=fudge_burro_di_arachidi --matrix-description-it="Fudge al burro di arachidi, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Torta di pan di zenzero (gingerbread), da mix secco non preparato — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_pan_di_zenzero_mix_secco` (nuovo, zero occorrenze). FDC ID 172701 (**SR Legacy**, "Cake, gingerbread, dry mix" — pagina `foodstruct.com/food/cake-gingerbread-drymix`, FDC confermato tramite link FoodCentral). **14/17 nutrienti**: energia 437kcal/100g, proteine 4,4g, grassi 14g, carboidrati 75g, fibra 1,7g, calcio 94mg, ferro 4,7mg, zinco 0,36mg, magnesio 21mg, rame 0,25mg, selenio 2,1µg, vitamina C 0,2mg, folato 51µg, B12 0µg, vitamina K 6,4µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte, vitamina A totale 0µg).
+- **Analogia**: `food_pane_azzimo` (eseguito; mix secco a base di farina, nessun latticino/uovo ancora aggiunto). **Categoria dieta**: `plant_non_fruit` (mix secco non preparato — farina, zucchero, spezie; B12 0 esclude ingredienti animali nel prodotto come venduto). `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=172701 --food-id=food_torta_pan_di_zenzero_mix_secco \
+  --name-it="Torta di pan di zenzero (gingerbread), da mix secco, non preparato" \
+  --matrix-id=torta_pan_di_zenzero_mix_secco --matrix-description-it="Pan di zenzero, mix secco non preparato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172701 --food-id=food_torta_pan_di_zenzero_mix_secco \
+  --name-it="Torta di pan di zenzero (gingerbread), da mix secco, non preparato" \
+  --matrix-id=torta_pan_di_zenzero_mix_secco --matrix-description-it="Pan di zenzero, mix secco non preparato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Zuppa di formaggio, in scatola, preparata con pari volume di latte — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_formaggio_con_latte` (nuovo, zero occorrenze). FDC ID 172894 (**SR Legacy**, "Soup, cheese, canned, prepared with equal volume milk" — pagina `getfoodfacts.com/food/soup-cheese-canned-prepared-with-equal-volume-milk-172894`, FDC confermato esplicitamente). **13/17 nutrienti**: energia 92,0kcal/100g, proteine 3,77g, grassi 5,80g, carboidrati 6,47g, fibra 0,40g, calcio 115mg, ferro 0,32mg, zinco 0,27mg, magnesio 8,00mg, rame 0,056mg, selenio 2,80µg, vitamina C 0,50mg, folato 4,00µg, B12 0,17µg. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_zuppa_di_patate_crema` (eseguito; zuppa in scatola a base di formaggio/latte, stesso criterio). **Categoria dieta**: `egg_dairy` (formaggio e latte non opzionali, B12 0,17µg conferma).
+
+```
+npm run add-food -- --fdc-id=172894 --food-id=food_zuppa_formaggio_con_latte \
+  --name-it="Zuppa di formaggio, in scatola, preparata con pari volume di latte" \
+  --matrix-id=zuppa_formaggio_con_latte --matrix-description-it="Zuppa di formaggio in scatola, preparata con latte" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_patate_crema \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172894 --food-id=food_zuppa_formaggio_con_latte \
+  --name-it="Zuppa di formaggio, in scatola, preparata con pari volume di latte" \
+  --matrix-id=zuppa_formaggio_con_latte --matrix-description-it="Zuppa di formaggio in scatola, preparata con latte" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_patate_crema \
+  --diet-category=egg_dairy --apply
+```
+
 ### Torta di frutta candita (fruitcake), preparazione commerciale — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_frutta_canditi_commerciale` (nuovo, zero occorrenze). FDC ID 174939 (**SR Legacy**, "Cake, fruitcake, commercially prepared" — pagina `getfoodfacts.com/food/cake-fruitcake-commercially-prepared-174939`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 324kcal/100g, proteine 2,90g, grassi 9,10g, carboidrati 61,6g, fibra 3,70g, calcio 33,0mg, ferro 2,07mg, zinco 0,27mg, magnesio 16,0mg, rame 0,050mg, selenio 2,00µg, vitamina C 0,50mg, folato 20,0µg, B12 0,010µg, vitamina K 1,50µg, beta-carotene 3,00µg, alfa-carotene 1,00µg, beta-criptoxantina 1,00µg.
