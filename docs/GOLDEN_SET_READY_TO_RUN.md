@@ -16,6 +16,46 @@
 
 ## Pronti
 
+### Zuppa di pollo CAMPBELL'S CHUNKY con pasta (noodle), in scatola, pronta da scaldare — preparato 2026-12-12 dal task (311° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_pollo_chunky_campbells_cotta` (nuovo, zero occorrenze; distinto dal generico già eseguito `food_zuppa_di_pollo_con_pasta` FDC171543 — prodotto specifico di marca, FDC diverso). FDC ID 174548 (**SR Legacy**, "CAMPBELL'S CHUNKY, Classic Chicken Noodle Soup" — pagina `getfoodfacts.com/food/campbells-chunky-classic-chicken-noodle-soup-174548` dedicata, FDC confermato esplicitamente in più punti della pagina). **14/17 nutrienti** (per 100g): energia 47kcal, proteine 3,41g, grassi 1,30g, carboidrati 5,41g, fibra 1,00g, calcio 11,0mg, ferro 0,34mg, magnesio 7,00mg, zinco 0,18mg, rame 0,025mg, selenio 5,70µg, beta-carotene 198µg, vitamina C 0mg esplicito, altri carotenoidi provitamina A (alfa-carotene) 20,0µg. **Mancano**: folato, B12, vitamina K.
+- **Analogia**: `food_petto_di_pollo_raw` (eseguito, stesso schema già usato per `food_zuppa_di_pollo_con_pasta`). **Categoria dieta**: `meat_fish` (contiene pollo, non ambiguo). **is-heme-iron**: sì. **carotenoid-matrix-state**: `cooked_or_disrupted` (zuppa cotta in scatola, carote presenti). **is-fortified-folate**: sì (pasta/noodle arricchita, stesso motivo del precedente). Nessun matrix-category-calcium/botanical-family.
+
+```
+npm run add-food -- --fdc-id=174548 --food-id=food_zuppa_pollo_chunky_campbells_cotta \
+  --name-it="Zuppa di pollo CAMPBELL'S CHUNKY con pasta, in scatola (pronta da scaldare)" \
+  --matrix-id=zuppa_pollo_chunky_campbells --matrix-description-it="Zuppa di pollo con pasta, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw \
+  --is-heme-iron --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174548 --food-id=food_zuppa_pollo_chunky_campbells_cotta \
+  --name-it="Zuppa di pollo CAMPBELL'S CHUNKY con pasta, in scatola (pronta da scaldare)" \
+  --matrix-id=zuppa_pollo_chunky_campbells --matrix-description-it="Zuppa di pollo con pasta, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw \
+  --is-heme-iron --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+### Torta salata di manzo surgelata (beef pot pie), preparata/cotta — preparato 2026-12-12 dal task (311° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_salata_manzo_surgelata_cotta` (nuovo, zero occorrenze). FDC ID 172093 (**SR Legacy**, "Beef Pot Pie, frozen entree, prepared" — pagina `getfoodfacts.com/food/beef-pot-pie-frozen-entree-prepared-172093` dedicata, FDC confermato esplicitamente nel testo e nel link al record USDA). **15/17 nutrienti** (per 100g): energia 220kcal, proteine 7,25g, grassi 11,4g, carboidrati 22,1g, fibra 0,80g, calcio 14,0mg, ferro 1,25mg, magnesio 13,0mg, zinco 1,10mg, rame 0,030mg, selenio 5,30µg, vitamina C 0,30mg, folato 18,0µg (28,0µg DFE), B12 0,32µg, vitamina K 2,70µg (fillochinone). **Mancano**: beta-carotene, altri carotenoidi provitamina A.
+- **Analogia**: `food_bistecca_di_manzo_raw` (eseguito, stesso schema già usato per `food_zuppa_di_manzo_con_pasta`). **Categoria dieta**: `meat_fish` (contiene manzo, non ambiguo nonostante crosta/verdure). **is-heme-iron**: sì. **is-fortified-folate**: sì (crosta di farina arricchita). Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family (non assunto, stesso schema del precedente che non lo imposta).
+
+```
+npm run add-food -- --fdc-id=172093 --food-id=food_torta_salata_manzo_surgelata_cotta \
+  --name-it="Torta salata di manzo surgelata (beef pot pie), preparata" \
+  --matrix-id=torta_salata_manzo_surgelata --matrix-description-it="Torta salata di manzo surgelata, preparata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172093 --food-id=food_torta_salata_manzo_surgelata_cotta \
+  --name-it="Torta salata di manzo surgelata (beef pot pie), preparata" \
+  --matrix-id=torta_salata_manzo_surgelata --matrix-description-it="Torta salata di manzo surgelata, preparata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
 ### Manzo, short loin, top loin (controfiletto), magro e grasso, trim 1/8", all grades, crudo — preparato 2026-12-12 dal task (309° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_top_loin_corto_allgrades_magro_grasso_raw` (nuovo, zero occorrenze; distinto dal taglio "top loin" cotto già pronto `food_manzo_top_loin_lean_fat_allgrades_cotto_griglia` FDC169539 — qui il corrispettivo crudo, stesso trim/grado, FDC diverso). FDC ID 169538 (**SR Legacy**, "Beef, short loin, top loin, steak, separable lean and fat, trimmed to 1/8" fat, all grades, raw" — pagina `getfoodfacts.com/food/beef-short-loin-top-loin-steak-separable-lean-and-fat-trimmed-to-18-fat-all-grad-169538` dedicata e pulita, FDC e dataType espliciti). **16/17 nutrienti**: energia 228kcal, proteine 20,6g, grassi 15,5g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 24,0mg, ferro 1,47mg, magnesio 21,0mg, zinco 3,53mg, rame 0,069mg, selenio 22,8µg, vitamina C 0mg esplicito, folato 11,0µg, B12 1,06µg, vitamina K 1,50µg, beta-carotene 0µg esplicito. **Manca**: altri carotenoidi provitamina A (non riportati in pagina, non assunti zero).
