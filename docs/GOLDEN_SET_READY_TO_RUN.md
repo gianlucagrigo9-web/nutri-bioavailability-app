@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Snack di patate disidratate, chips semplici — preparato 2026-12-12 dal task (317° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_disidratate_semplici` (nuovo, zero occorrenze). FDC ID 168853 (**SR Legacy**, "Snack, potato chips, made from dried potatoes, plain" — pagina `getfoodfacts.com/food/snack-potato-chips-made-from-dried-potatoes-plain-168853` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 545kcal/100g, proteine 4,62g, grassi 35,3g, carboidrati 55,4g, fibra 2,90g, calcio 17,0mg, ferro 0,80mg, magnesio 40,0mg, zinco 0,58mg, rame 0,14mg, selenio 0,40µg, folato 19,0µg, B12 0µg (coerente con assenza di latticini), vitamina C 1,20mg, vitamina K 7,20µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_patatine_fritte_fast_food` (eseguito, lotto 34; stesso alimento di base — patata trasformata/fritta — categoria simile). **Categoria dieta**: `plant_non_fruit` (patata disidratata, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=168853 --food-id=food_patatine_chips_disidratate_semplici \
+  --name-it="Snack di patate disidratate, chips semplici" \
+  --matrix-id=patatine_chips_disidratate_semplici --matrix-description-it="Chips da patate disidratate, semplici" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168853 --food-id=food_patatine_chips_disidratate_semplici \
+  --name-it="Snack di patate disidratate, chips semplici" \
+  --matrix-id=patatine_chips_disidratate_semplici --matrix-description-it="Chips da patate disidratate, semplici" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Bratwurst, maiale/manzo/tacchino, lite, affumicato — preparato 2026-12-12 dal task (317° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bratwurst_maiale_manzo_tacchino_lite` (nuovo, zero occorrenze). FDC ID 172958 (**SR Legacy**, "Bratwurst, pork, beef and turkey, lite, smoked" — pagina `getfoodfacts.com/food/bratwurst-pork-beef-and-turkey-lite-smoked-172958` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (vitamina K non riportata): energia 186kcal/100g, proteine 14,4g, grassi 13,5g, carboidrati 1,62g, fibra 0g, calcio 14,0mg, ferro 0,94mg, magnesio 14,0mg, zinco 2,68mg, rame 0,063mg, selenio 20,2µg, folato 5,00µg, B12 1,60µg, vitamina C 0mg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
