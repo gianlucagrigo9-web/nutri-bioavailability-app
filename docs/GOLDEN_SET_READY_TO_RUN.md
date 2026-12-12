@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Ciotola di riso con pollo, piatto surgelato, preparato — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_riso_pollo_surgelato` (nuovo, zero occorrenze). FDC ID 173339 (**SR Legacy**, "Rice bowl with chicken, frozen entree, prepared (includes fried, teriyaki, and sweet and sour varieties)" — pagina `getfoodfacts.com/food/rice-bowl-with-chicken-frozen-entree-prepared-includes-fried-teriyaki-and-sweet--173339` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 126kcal/100g, proteine 5,65g, grassi 1,56g, carboidrati 22,5g, fibra 0,70g, calcio 13,0mg, ferro 0,35mg, zinco 0,38mg, magnesio 14,0mg, rame 0,030mg, selenio 7,10µg, vitamina C 3,00mg, folato 18,0µg (22,0µg DFE), B12 0,32µg (non nullo, conferma pollo), vitamina K 3,80µg, beta-carotene 287µg, alfa-carotene 107µg, beta-criptoxantina 43,0µg (da verdure/sughi della ricetta).
+- **Analogia**: `food_pollo_petto_senza_pelle_cotto_bollito` (eseguito; componente dominante dichiarata nel nome, ricetta composita riso+pollo+salsa). **Categoria dieta**: `meat_fish` (pollo ingrediente non opzionale, nome stesso del prodotto — non ambiguo nonostante sia un piatto composito). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=173339 --food-id=food_riso_pollo_surgelato \
+  --name-it="Ciotola di riso con pollo, piatto surgelato, preparato" \
+  --matrix-id=riso_pollo_surgelato --matrix-description-it="Ciotola di riso con pollo, piatto surgelato (fritto/teriyaki/agrodolce)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173339 --food-id=food_riso_pollo_surgelato \
+  --name-it="Ciotola di riso con pollo, piatto surgelato, preparato" \
+  --matrix-id=riso_pollo_surgelato --matrix-description-it="Ciotola di riso con pollo, piatto surgelato (fritto/teriyaki/agrodolce)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Salsa enchilada, rossa, delicata, pronta all'uso — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_salsa_enchilada_rossa` (nuovo, zero occorrenze). FDC ID 174074 (**SR Legacy**, "Sauce, enchilada, red, mild, ready to serve" — pagina `getfoodfacts.com/food/sauce-enchilada-red-mild-ready-to-serve-174074` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 30,0kcal/100g, proteine 0,62g, grassi 0,91g, carboidrati 4,87g, fibra 0,50g, calcio 7,00mg, ferro 0,67mg, zinco 0,090mg, magnesio 6,00mg, rame 0,031mg, selenio 0,40µg, vitamina C 0,30mg, folato 5,00µg, B12 0µg, vitamina K 2,80µg, beta-carotene 362µg, alfa-carotene 74,0µg, beta-criptoxantina 62,0µg (coerente con peperoncino/pomodoro, nessuna ambiguità).
