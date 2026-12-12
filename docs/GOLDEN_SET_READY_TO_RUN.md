@@ -16,6 +16,94 @@
 
 ## Pronti
 
+### Salsiccia da colazione, di manzo, precotta (non preparata) — preparato 2026-12-12 dal task (312° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_colazione_manzo_precotta` (nuovo, zero occorrenze). FDC ID 746779 (**Foundation**, "Sausage, breakfast sausage, beef, pre-cooked, unprepared" — pagina `getfoodfacts.com/food/sausage-breakfast-sausage-beef-pre-cooked-unprepared-746779` dedicata, FDC confermato esplicitamente, release 2026-04-30). **12/17 nutrienti** (per 100g): energia 328kcal, proteine 13,3g, grassi 28,7g, carboidrati 3,37g, calcio 35,0mg, ferro 1,55mg, magnesio 19,7mg, zinco 2,14mg, rame 0,075mg, selenio 11,6µg, vitamina C 19,2mg (verosimile acido ascorbico/eritorbato usato in cura, non anomalia), B12 1,13µg. **Mancano**: fibra, folato, vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati).
+- **Analogia**: `food_beef_ground_cooked` (eseguito; stessa specie, carne bovina cotta). **Categoria dieta**: `meat_fish` (carne di manzo, non ambiguo). **is-heme-iron**: sì. Nessun altro flag assunto (folato non riportato, nessuna base per is-fortified-folate).
+
+```
+npm run add-food -- --fdc-id=746779 --food-id=food_salsiccia_colazione_manzo_precotta \
+  --name-it="Salsiccia da colazione, di manzo, precotta (non preparata)" \
+  --matrix-id=salsiccia_colazione_manzo --matrix-description-it="Salsiccia da colazione di manzo, precotta industrialmente" \
+  --baseline-cooking-state=precooked --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=746779 --food-id=food_salsiccia_colazione_manzo_precotta \
+  --name-it="Salsiccia da colazione, di manzo, precotta (non preparata)" \
+  --matrix-id=salsiccia_colazione_manzo --matrix-description-it="Salsiccia da colazione di manzo, precotta industrialmente" \
+  --baseline-cooking-state=precooked --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Nuggets di pollo (carne scura e chiara), precotti, surgelati, non riscaldati — preparato 2026-12-12 dal task (312° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pollo_nuggets_precotti_surgelati` (nuovo, zero occorrenze). FDC ID 172111 (**SR Legacy**, "Chicken, nuggets, dark and white meat, precooked, frozen, not reheated" — pagina `getfoodfacts.com/food/chicken-nuggets-dark-and-white-meat-precooked-frozen-not-reheated-172111` dedicata, FDC confermato, release 2026-04-30). **17/17 nutrienti**, nessun valore mancante: energia 268kcal, proteine 12,0g, grassi 17,3g, carboidrati 16,1g, fibra 1,60g, calcio 47,0mg, ferro 0,95mg, magnesio 25,0mg, zinco 0,78mg, rame 0,10mg, selenio 17,0µg, vitamina C 0,40mg, folato 35,0µg, B12 0,23µg, vitamina K 10,0µg, beta-carotene 48,0µg, beta-criptoxantina 25,0µg (alfa-carotene 0µg esplicito).
+- **Analogia**: `food_coscia_di_pollo_cotta` (eseguito; stesso schema già usato per prodotti di pollo impanati/fritti analoghi, es. coscia impanata FDC173624). **Categoria dieta**: `meat_fish` (pollo, non ambiguo). **is-heme-iron**: sì. Nessun carotenoid-matrix-state/is-fortified-folate assunto (stesso schema del precedente di pollo impanato: prodotto industriale impanato, nessuna analogia sicura per stabilire fortificazione o stato matrice carotenoidi).
+- **Variante non replicata**: `⚠ FDC 172112 Chicken, nuggets, white meat, precooked, frozen, not reheated — variante di food_pollo_nuggets_precotti_surgelati (stesso prodotto, solo carne bianca anziché mista)`.
+
+```
+npm run add-food -- --fdc-id=172111 --food-id=food_pollo_nuggets_precotti_surgelati \
+  --name-it="Nuggets di pollo (carne scura e chiara), precotti, surgelati" \
+  --matrix-id=pollo_nuggets_precotti --matrix-description-it="Nuggets di pollo precotti industrialmente, surgelati" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_coscia_di_pollo_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172111 --food-id=food_pollo_nuggets_precotti_surgelati \
+  --name-it="Nuggets di pollo (carne scura e chiara), precotti, surgelati" \
+  --matrix-id=pollo_nuggets_precotti --matrix-description-it="Nuggets di pollo precotti industrialmente, surgelati" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_coscia_di_pollo_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Zuppa di manzo e verdure vecchio stile CAMPBELL'S CHUNKY, in scatola — preparato 2026-12-12 dal task (312° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_manzo_verdure_vecchio_stile_campbells_cotta` (nuovo, zero occorrenze). FDC ID 172912 (**SR Legacy**, "CAMPBELL'S CHUNKY, Old Fashioned Vegetable Beef Soup" — pagina `getfoodfacts.com/food/campbells-chunky-old-fashioned-vegetable-beef-soup-172912` dedicata, FDC confermato). **14/17 nutrienti** (per 100g): energia 49,0kcal, proteine 3,16g, grassi 1,23g, carboidrati 6,24g, fibra 1,30g, calcio 17,0mg, ferro 0,54mg, magnesio 10,0mg, zinco 0,59mg, rame 0,027mg, selenio 3,00µg, vitamina C 0mg esplicito, beta-carotene 1255µg, altri carotenoidi provitamina A (alfa-carotene) 605µg (beta-criptoxantina 0µg esplicito). **Mancano**: folato, B12, vitamina K (non riportati nella scheda).
+- **Analogia**: `food_bistecca_di_manzo_raw` (eseguito; contiene manzo, stesso schema già usato per altre zuppe di manzo). **Categoria dieta**: `meat_fish` (contiene manzo, non ambiguo). **is-heme-iron**: sì. **carotenoid-matrix-state**: `cooked_or_disrupted` (zuppa in scatola cotta, con carote/verdure). Nessun is-fortified-folate (folato non riportato, nessuna base per giudicare fortificazione).
+
+```
+npm run add-food -- --fdc-id=172912 --food-id=food_zuppa_manzo_verdure_vecchio_stile_campbells_cotta \
+  --name-it="Zuppa di manzo e verdure vecchio stile CAMPBELL'S CHUNKY, in scatola" \
+  --matrix-id=zuppa_manzo_verdure_campbells --matrix-description-it="Zuppa di manzo e verdure, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --carotenoid-matrix-state=cooked_or_disrupted --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172912 --food-id=food_zuppa_manzo_verdure_vecchio_stile_campbells_cotta \
+  --name-it="Zuppa di manzo e verdure vecchio stile CAMPBELL'S CHUNKY, in scatola" \
+  --matrix-id=zuppa_manzo_verdure_campbells --matrix-description-it="Zuppa di manzo e verdure, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --carotenoid-matrix-state=cooked_or_disrupted --diet-category=meat_fish --apply
+```
+
+### Vino rosso, Merlot (rappresentativo della famiglia vini rossi da tavola SR Legacy) — preparato 2026-12-12 dal task (312° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_vino_rosso_merlot` (nuovo, zero occorrenze). FDC ID 171925 (**SR Legacy**, "Alcoholic Beverage, wine, table, red, Merlot" — pagina `getfoodfacts.com/food/alcoholic-beverage-wine-table-red-merlot-171925` dedicata, FDC confermato). **14/17 nutrienti** (per 100g): energia 83,0kcal, proteine 0,070g, grassi 0g esplicito, carboidrati 2,51g, fibra 0g esplicito, calcio 8,00mg, ferro 0,46mg, magnesio 12,0mg, zinco 0,14mg, rame 0,011mg, selenio 0,20µg, vitamina C 0mg esplicito, folato 1,00µg, B12 0µg esplicito. **Mancano**: vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati).
+- **Analogia**: `food_grapes_european_raw` (eseguito; stessa fonte botanica — il vino è un prodotto fermentato dell'uva). **Categoria dieta**: `plant_non_fruit` (bevanda alcolica fermentata dall'uva; non rientra nella "frutta fresca" per la definizione restrittiva PRD §4.9; nessun ingrediente animale). Nessun is-heme-iron/matrix-category-calcium/carotenoid-matrix-state assunto (nessun dato carotenoide riportato nella scheda).
+- **Varianti non replicate** (SR Legacy contiene molte varietà di vino rosso da tavola con profilo nutrizionale pressoché identico sui 17 nutrienti tracciati — non una voce completa per ciascuna):
+  - `⚠ FDC 174109 Alcoholic Beverage, wine, table, red, Mouvedre — variante di food_vino_rosso_merlot`
+  - `⚠ FDC 173193 Alcoholic Beverage, wine, table, red, Petite Sirah — variante di food_vino_rosso_merlot`
+  - `⚠ FDC 174835 Alcoholic Beverage, wine, table, red, Pinot Noir — variante di food_vino_rosso_merlot`
+  - `⚠ FDC 174839 Alcoholic Beverage, wine, table, red, Sangiovese — variante di food_vino_rosso_merlot`
+  - `⚠ FDC 174836 Alcoholic Beverage, wine, table, red, Syrah — variante di food_vino_rosso_merlot`
+  - `⚠ FDC 173192 Alcoholic Beverage, wine, table, red, Zinfandel — variante di food_vino_rosso_merlot`
+
+```
+npm run add-food -- --fdc-id=171925 --food-id=food_vino_rosso_merlot \
+  --name-it="Vino rosso, Merlot" \
+  --matrix-id=vino_rosso_merlot --matrix-description-it="Vino rosso da tavola, Merlot" \
+  --baseline-cooking-state=fermented --analogy-food-id=food_grapes_european_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171925 --food-id=food_vino_rosso_merlot \
+  --name-it="Vino rosso, Merlot" \
+  --matrix-id=vino_rosso_merlot --matrix-description-it="Vino rosso da tavola, Merlot" \
+  --baseline-cooking-state=fermented --analogy-food-id=food_grapes_european_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Zuppa di pollo CAMPBELL'S CHUNKY con pasta (noodle), in scatola, pronta da scaldare — preparato 2026-12-12 dal task (311° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_zuppa_pollo_chunky_campbells_cotta` (nuovo, zero occorrenze; distinto dal generico già eseguito `food_zuppa_di_pollo_con_pasta` FDC171543 — prodotto specifico di marca, FDC diverso). FDC ID 174548 (**SR Legacy**, "CAMPBELL'S CHUNKY, Classic Chicken Noodle Soup" — pagina `getfoodfacts.com/food/campbells-chunky-classic-chicken-noodle-soup-174548` dedicata, FDC confermato esplicitamente in più punti della pagina). **14/17 nutrienti** (per 100g): energia 47kcal, proteine 3,41g, grassi 1,30g, carboidrati 5,41g, fibra 1,00g, calcio 11,0mg, ferro 0,34mg, magnesio 7,00mg, zinco 0,18mg, rame 0,025mg, selenio 5,70µg, beta-carotene 198µg, vitamina C 0mg esplicito, altri carotenoidi provitamina A (alfa-carotene) 20,0µg. **Mancano**: folato, B12, vitamina K.
