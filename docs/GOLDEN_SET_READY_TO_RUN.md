@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Wurstel, carne (manzo e maiale) — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_wurstel_carne` (nuovo, zero occorrenze). FDC ID 172968 (**SR Legacy**, "Frankfurter, meat" — pagina `getfoodfacts.com/food/frankfurter-meat-172968` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 290kcal/100g, proteine 10,3g, grassi 25,8g, carboidrati 4,17g, fibra 0g, calcio 99,0mg (alto per un salume, verosimilmente da additivi/carne meccanicamente separata — riportato come da fonte senza correzione), ferro 1,09mg, zinco 1,20mg, magnesio 15,0mg, rame 0,097mg, selenio 12,5µg, folato 6,00µg, B12 1,57µg (non nullo, conferma origine animale); mancano vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_wurstel_di_manzo_raw` (eseguito, salume già nel DB della stessa categoria prodotto). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì.
+- **Gruppo varianti non riprese singolarmente** (stesso prodotto base, solo sale/grassi/stato di cottura diversi, stessa convenzione dei tagli di carne): Frankfurter low sodium FDC168131, meat and poultry boiled FDC171633, meat and poultry grilled FDC171634, meat and poultry low fat FDC169866, meat and poultry unheated FDC173875, meat heated FDC174615 — tutti ⚠ variante di `food_wurstel_carne`.
+
+```
+npm run add-food -- --fdc-id=172968 --food-id=food_wurstel_carne \
+  --name-it="Wurstel, carne (manzo e maiale)" \
+  --matrix-id=wurstel_carne --matrix-description-it="Wurstel di carne (manzo e maiale)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_wurstel_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172968 --food-id=food_wurstel_carne \
+  --name-it="Wurstel, carne (manzo e maiale)" \
+  --matrix-id=wurstel_carne --matrix-description-it="Wurstel di carne (manzo e maiale)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_wurstel_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Petto di pollo, rotolo, arrosto in forno — preparato 2026-12-12 dal task (319° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pollo_petto_rotolo_arrosto` (nuovo, zero occorrenze). FDC ID 174608 (**SR Legacy**, "Chicken breast, roll, oven-roasted" — pagina `getfoodfacts.com/food/chicken-breast-roll-oven-roasted-174608` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 134kcal/100g, proteine 14,6g, grassi 7,65g, carboidrati 1,79g, fibra 0g, calcio 6,00mg, ferro 0,32mg, magnesio 17,0mg, zinco 0,65mg, rame 0,069mg, selenio 11,7µg, folato 3,00µg, B12 0,24µg (non nullo, conferma origine animale), vitamina C 0mg, vitamina K 0,50µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
