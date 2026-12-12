@@ -54,6 +54,26 @@ npm run add-food -- --fdc-id=171143 --food-id=food_zuppa_di_fagioli_con_wurstel 
   --is-heme-iron --diet-category=meat_fish --apply
 ```
 
+### Cioccolatini TOBLERONE, cioccolato al latte con miele e torrone di mandorle — preparato 2026-12-12 dal task (326° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_toblerone` (nuovo, zero occorrenze). FDC ID 167947 (**SR Legacy**, "Candies, TOBLERONE, milk chocolate with honey and almond nougat" — pagina `getfoodfacts.com/food/candies-toblerone-milk-chocolate-with-honey-and-almond-nougat-167947`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 489kcal/100g, proteine 5,71g, grassi 28,6g, carboidrati 61,2g, fibra 2,50g, calcio 126mg, ferro 1,60mg, zinco 1,53mg, magnesio 47,0mg, rame 0,34mg, selenio 3,60µg, vitamina C 0mg, folato 9,00µg, B12 0,47µg, vitamina K 19,4µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso impasto base cioccolato al latte, stessa categoria calcio). **Categoria dieta**: `egg_dairy` (cioccolato al latte con miele — latticini e miele, nessun ingrediente di carne/pesce). `matrix-category-calcium=medium_oxalate` (cacao, come per l'analogia).
+
+```
+npm run add-food -- --fdc-id=167947 --food-id=food_cioccolato_toblerone \
+  --name-it="Cioccolatini TOBLERONE, cioccolato al latte con miele e torrone di mandorle" \
+  --matrix-id=cioccolato_toblerone --matrix-description-it="Cioccolatini TOBLERONE, cioccolato al latte con miele e torrone di mandorle" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167947 --food-id=food_cioccolato_toblerone \
+  --name-it="Cioccolatini TOBLERONE, cioccolato al latte con miele e torrone di mandorle" \
+  --matrix-id=cioccolato_toblerone --matrix-description-it="Cioccolatini TOBLERONE, cioccolato al latte con miele e torrone di mandorle" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
 ### Pane, con crusca di riso — preparato 2026-12-12 dal task (325° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pane_crusca_di_riso` (nuovo, zero occorrenze). FDC ID 174923 (**SR Legacy**, "Bread, rice bran" — pagina `getfoodfacts.com/food/bread-rice-bran-174923` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 243kcal/100g, proteine 8,90g, grassi 4,60g, carboidrati 43,5g, fibra 4,90g, calcio 69,0mg, ferro 3,61mg, zinco 1,31mg, magnesio 80,0mg, rame 0,18mg, selenio 28,7µg, vitamina C 0mg, folato 86,0µg (DFE 125µg — DFE>totale indica acido folico aggiunto, farina arricchita standard USA), B12 0µg, vitamina K 1,00µg, beta-carotene/alfa-carotene 0µg, beta-criptoxantina 0µg.
