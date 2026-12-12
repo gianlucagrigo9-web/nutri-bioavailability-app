@@ -518,6 +518,246 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Pane pumpernickel — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_pumpernickel` (nuovo, zero occorrenze). FDC ID 174918 (**SR Legacy**, "Bread, pumpernickel" — pagina `getfoodfacts.com/food/bread-pumpernickel-174918` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 250kcal/100g, proteine 8,70g, grassi 3,10g, carboidrati 47,5g, fibra 6,50g, calcio 68,0mg, ferro 2,87mg, zinco 1,48mg, magnesio 54,0mg, rame 0,29mg, selenio 24,5µg, vitamina C 0mg, folato 93,0µg (DFE 134µg), B12 0µg (nullo — nessun segno di latte/uovo), vitamina K 0,80µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_pane_azzimo` (eseguito; pane a base di cereali). **Categoria dieta**: `plant_non_fruit` (pane di segale, B12 nullo conferma assenza di latticini/uova nella ricetta).
+
+```
+npm run add-food -- --fdc-id=174918 --food-id=food_pane_pumpernickel \
+  --name-it="Pane pumpernickel" \
+  --matrix-id=pane_pumpernickel --matrix-description-it="Pane di segale integrale tipo pumpernickel" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174918 --food-id=food_pane_pumpernickel \
+  --name-it="Pane pumpernickel" \
+  --matrix-id=pane_pumpernickel --matrix-description-it="Pane di segale integrale tipo pumpernickel" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Salsa teriyaki pronta, a sodio ridotto — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_teriyaki_ridotto_sodio` (nuovo, zero occorrenze). FDC ID 172890 (**SR Legacy**, "Sauce, teriyaki, ready-to-serve, reduced sodium" — pagina `getfoodfacts.com/food/sauce-teriyaki-ready-to-serve-reduced-sodium-172890` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 89,0kcal/100g, proteine 5,93g, grassi 0,020g, carboidrati 15,6g, fibra 0,10g, calcio 25,0mg, ferro 1,70mg, zinco 0,10mg, magnesio 61,0mg, rame 0,10mg, selenio 0,80µg, vitamina C 0mg, folato 8,00µg, B12 0µg (nullo, coerente con salsa a base di soia senza carne), vitamina K/beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_ketchup` (eseguito; precedente consolidato per salse/condimenti pronti, nessuna categoria botanica applicabile). **Categoria dieta**: `plant_non_fruit` (salsa a base di soia/zucchero, B12 nullo conferma assenza di carne).
+
+```
+npm run add-food -- --fdc-id=172890 --food-id=food_salsa_teriyaki_ridotto_sodio \
+  --name-it="Salsa teriyaki, pronta, a sodio ridotto" \
+  --matrix-id=salsa_teriyaki_ridotto_sodio --matrix-description-it="Salsa teriyaki pronta al consumo, a contenuto di sodio ridotto" \
+  --baseline-cooking-state=raw --analogy-food-id=food_ketchup \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172890 --food-id=food_salsa_teriyaki_ridotto_sodio \
+  --name-it="Salsa teriyaki, pronta, a sodio ridotto" \
+  --matrix-id=salsa_teriyaki_ridotto_sodio --matrix-description-it="Salsa teriyaki pronta al consumo, a contenuto di sodio ridotto" \
+  --baseline-cooking-state=raw --analogy-food-id=food_ketchup \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Cornnuts (mais tostato), gusto barbecue — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_snack_cornnuts_barbecue` (nuovo, zero occorrenze). FDC ID 169672 (**SR Legacy**, "Snacks, cornnuts, barbecue-flavor" — pagina `getfoodfacts.com/food/snacks-cornnuts-barbecue-flavor-169672` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 436kcal/100g, proteine 9,00g, grassi 14,3g, carboidrati 71,7g, fibra 8,40g, calcio 17,0mg, ferro 1,70mg, zinco 1,88mg, magnesio 109mg, rame 0,14mg, vitamina C 0,40mg, folato 0µg, B12 0µg (nullo, coerente con snack di mais senza latticini/carne); mancano selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_popcorn_raw` (eseguito; precedente consolidato per snack di mais). **Categoria dieta**: `plant_non_fruit` (mais tostato, B12 nullo conferma assenza di latticini nonostante il gusto barbecue).
+
+```
+npm run add-food -- --fdc-id=169672 --food-id=food_snack_cornnuts_barbecue \
+  --name-it="Cornnuts (mais tostato), gusto barbecue" \
+  --matrix-id=snack_cornnuts_barbecue --matrix-description-it="Snack di chicchi di mais tostati (cornnuts), gusto barbecue" \
+  --baseline-cooking-state=raw --analogy-food-id=food_popcorn_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169672 --food-id=food_snack_cornnuts_barbecue \
+  --name-it="Cornnuts (mais tostato), gusto barbecue" \
+  --matrix-id=snack_cornnuts_barbecue --matrix-description-it="Snack di chicchi di mais tostati (cornnuts), gusto barbecue" \
+  --baseline-cooking-state=raw --analogy-food-id=food_popcorn_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Bevanda di vongole e succo di pomodoro, in scatola — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_clam_pomodoro` (nuovo, zero occorrenze). FDC ID 171882 (**SR Legacy**, "Beverages, Clam and tomato juice, canned" — pagina `getfoodfacts.com/food/beverages-clam-and-tomato-juice-canned-171882` dedicata, FDC confermato esplicitamente). **16/17 nutrienti**: energia 48,0kcal/100g, proteine 0,60g, grassi 0,20g, carboidrati 10,9g, fibra 0,40g, calcio 8,00mg, ferro 0,15mg, zinco 0,080mg, magnesio 5,00mg, rame 0,029mg, selenio 0,40µg, vitamina C 5,00mg, folato 8,00µg, B12 0,030µg (non nullo, conferma il contenuto di vongole dichiarato nel nome), beta-carotene 89,0µg, alfa-carotene/beta-criptoxantina 0µg; manca vitamina K.
+- **Analogia**: `food_vongole_raw` (eseguito; stesso ingrediente molluschi). **Categoria dieta**: `meat_fish` (vongole, mollusco — B12 non nullo lo conferma).
+
+```
+npm run add-food -- --fdc-id=171882 --food-id=food_bevanda_clam_pomodoro \
+  --name-it="Bevanda di vongole e succo di pomodoro, in scatola" \
+  --matrix-id=bevanda_clam_pomodoro --matrix-description-it="Bevanda a base di succo di vongole e pomodoro, in scatola (tipo Clamato)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vongole_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171882 --food-id=food_bevanda_clam_pomodoro \
+  --name-it="Bevanda di vongole e succo di pomodoro, in scatola" \
+  --matrix-id=bevanda_clam_pomodoro --matrix-description-it="Bevanda a base di succo di vongole e pomodoro, in scatola (tipo Clamato)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_vongole_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Salsa agrodolce, preparata da ricetta — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_agrodolce_pronta` (nuovo, zero occorrenze). FDC ID 174543 (**SR Legacy**, "Sauce, sweet and sour, prepared-from-recipe" — pagina `getfoodfacts.com/food/sauce-sweet-and-sour-prepared-from-recipe-174543` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 79,0kcal/100g, proteine 1,84g, grassi 0,58g, carboidrati 16,7g, fibra 0,40g, calcio 16,0mg, ferro 0,67mg, zinco 0,18mg, magnesio 13,0mg, rame 0,10mg, selenio 1,60µg, vitamina C 5,00mg, folato 10,0µg, B12 0µg (nullo, coerente con salsa vegetale senza carne), vitamina K 1,00µg, beta-carotene 65,0µg, alfa-carotene 2,00µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_ketchup` (eseguito; precedente consolidato per salse/condimenti pronti). **Categoria dieta**: `plant_non_fruit` (salsa a base di zucchero/aceto/frutta, B12 nullo e profilo macro bassi in grassi/proteine coerenti con assenza di carne).
+
+```
+npm run add-food -- --fdc-id=174543 --food-id=food_salsa_agrodolce_pronta \
+  --name-it="Salsa agrodolce, preparata da ricetta" \
+  --matrix-id=salsa_agrodolce_pronta --matrix-description-it="Salsa agrodolce (sweet and sour), preparata da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_ketchup \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174543 --food-id=food_salsa_agrodolce_pronta \
+  --name-it="Salsa agrodolce, preparata da ricetta" \
+  --matrix-id=salsa_agrodolce_pronta --matrix-description-it="Salsa agrodolce (sweet and sour), preparata da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_ketchup \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Bevanda al gusto cioccolato, a base di siero di latte e latte — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cioccolato_siero_latte` (nuovo, zero occorrenze). FDC ID 167711 (**SR Legacy**, "Beverages, Chocolate-flavored drink, whey and milk based" — pagina `getfoodfacts.com/food/beverages-chocolate-flavored-drink-whey-and-milk-based-167711` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 49,0kcal/100g, proteine 0,64g, grassi 0,40g, carboidrati 10,7g, fibra 0,60g, calcio 100mg, ferro 0,33mg, zinco 0,16mg, magnesio 11,0mg, rame 0,074mg, selenio 0,70µg, vitamina C 2,00mg, folato 1,00µg, B12 0,060µg (non nullo, conferma base latte/siero), vitamina K 0,10µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_latte_cioccolato_scremato_fortificato` (eseguito; stessa categoria bevanda a base di latte aromatizzata al cioccolato). **Categoria dieta**: `egg_dairy` (siero di latte e latte dichiarati nel nome, calcio 100mg e B12 non nullo lo confermano).
+
+```
+npm run add-food -- --fdc-id=167711 --food-id=food_bevanda_cioccolato_siero_latte \
+  --name-it="Bevanda al gusto cioccolato, a base di siero di latte e latte" \
+  --matrix-id=bevanda_cioccolato_siero_latte --matrix-description-it="Bevanda pronta al gusto cioccolato, a base di proteine del siero di latte e latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167711 --food-id=food_bevanda_cioccolato_siero_latte \
+  --name-it="Bevanda al gusto cioccolato, a base di siero di latte e latte" \
+  --matrix-id=bevanda_cioccolato_siero_latte --matrix-description-it="Bevanda pronta al gusto cioccolato, a base di proteine del siero di latte e latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy --apply
+```
+
+### Pane proteico (include glutine) — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_proteico_glutine` (nuovo, zero occorrenze). FDC ID 174917 (**SR Legacy**, "Bread, protein (includes gluten)" — pagina `getfoodfacts.com/food/bread-protein-includes-gluten-174917` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 245kcal/100g, proteine 12,1g, grassi 2,20g, carboidrati 43,8g, fibra 3,00g, calcio 124mg, ferro 4,15mg, zinco 1,82mg, magnesio 65,0mg, rame 0,42mg, selenio 32,9µg, vitamina C 0mg, folato 116µg (DFE 173µg), B12 0µg (nullo — nessun segno di latte/uovo), vitamina K 1,30µg, beta-carotene 3,00µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_pane_azzimo` (eseguito; pane a base di cereali). **Categoria dieta**: `plant_non_fruit` (pane arricchito di glutine, B12 nullo conferma assenza di latticini/uova).
+
+```
+npm run add-food -- --fdc-id=174917 --food-id=food_pane_proteico_glutine \
+  --name-it="Pane proteico (include glutine)" \
+  --matrix-id=pane_proteico_glutine --matrix-description-it="Pane arricchito con proteine (glutine aggiunto)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174917 --food-id=food_pane_proteico_glutine \
+  --name-it="Pane proteico (include glutine)" \
+  --matrix-id=pane_proteico_glutine --matrix-description-it="Pane arricchito con proteine (glutine aggiunto)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Snack di mais estruso, puffs/twist gusto formaggio — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_snack_mais_puffs_formaggio` (nuovo, zero occorrenze). FDC ID 167949 (**SR Legacy**, "Snacks, corn-based, extruded, puffs or twists, cheese-flavor" — pagina `getfoodfacts.com/food/snacks-corn-based-extruded-puffs-or-twists-cheese-flavor-167949` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 567kcal/100g, proteine 5,46g, grassi 36,5g, carboidrati 54,5g, fibra 0,80g, calcio 53,0mg, ferro 1,69mg, zinco 0,37mg, magnesio 18,0mg, rame 0,041mg, selenio 8,10µg, vitamina C 0,10mg, folato 80,0µg, B12 0,20µg (non nullo, coerente con formaggio reale in polvere, non solo aroma), beta-carotene 23,0µg, alfa-carotene 0µg, beta-criptoxantina 29,0µg.
+- **Analogia**: `food_formaggio_cottage_raw` (eseguito; stesso ingrediente lattiero-caseario di riferimento). **Categoria dieta**: `egg_dairy` (B12 e beta-criptoxantina non nulli confermano formaggio reale, non solo aroma — vegetariano sì, vegano no).
+
+```
+npm run add-food -- --fdc-id=167949 --food-id=food_snack_mais_puffs_formaggio \
+  --name-it="Snack di mais estruso, puffs/twist gusto formaggio" \
+  --matrix-id=snack_mais_puffs_formaggio --matrix-description-it="Snack di mais estruso a base di puffs o twist, gusto formaggio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cottage_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167949 --food-id=food_snack_mais_puffs_formaggio \
+  --name-it="Snack di mais estruso, puffs/twist gusto formaggio" \
+  --matrix-id=snack_mais_puffs_formaggio --matrix-description-it="Snack di mais estruso a base di puffs o twist, gusto formaggio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cottage_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Lebanon bologna, manzo — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salume_lebanon_bologna_manzo` (nuovo, zero occorrenze). FDC ID 173868 (**SR Legacy**, "Lebanon bologna, beef" — pagina `getfoodfacts.com/food/lebanon-bologna-beef-173868` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 172kcal/100g, proteine 19,0g, grassi 10,4g, carboidrati 0,44g, fibra 0g, calcio 20,0mg, ferro 2,15mg, zinco 3,84mg, magnesio 20,0mg, rame 0,073mg, selenio 15,7µg, vitamina C 0,90mg, folato 6,00µg, B12 2,90µg (alto, conferma manzo), vitamina K 0,30µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_beef_ground_cooked` (eseguito; stesso ingrediente manzo). **Categoria dieta**: `meat_fish` (salume di manzo fermentato/affumicato, ingrediente animale obbligatorio).
+
+```
+npm run add-food -- --fdc-id=173868 --food-id=food_salume_lebanon_bologna_manzo \
+  --name-it="Lebanon bologna, manzo" \
+  --matrix-id=salume_lebanon_bologna_manzo --matrix-description-it="Salume affumicato fermentato di manzo (Lebanon bologna)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_cooked \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173868 --food-id=food_salume_lebanon_bologna_manzo \
+  --name-it="Lebanon bologna, manzo" \
+  --matrix-id=salume_lebanon_bologna_manzo --matrix-description-it="Salume affumicato fermentato di manzo (Lebanon bologna)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_cooked \
+  --diet-category=meat_fish --apply
+```
+
+### Cioccolatini NESTLE BUTTERFINGER Crisp — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_butterfinger_crisp` (nuovo, zero occorrenze). FDC ID 170278 (**SR Legacy**, "Candies, NESTLE, BUTTERFINGER Crisp" — pagina `getfoodfacts.com/food/candies-nestle-butterfinger-crisp-170278` dedicata, FDC confermato esplicitamente; prodotto distinto dal BUTTERFINGER Bar FDC167565 già preparato nel 322° lotto — riso soffiato invece di wafer, non una semplice variante). **17/17 nutrienti**: energia 465kcal/100g, proteine 6,67g, grassi 18,3g, carboidrati 68,5g, fibra 1,70g, calcio 33,0mg, ferro 0,60mg, zinco 1,23mg, magnesio 89,0mg, rame 0,42mg, selenio 11,0µg, vitamina C 0,10mg, folato 25,0µg, B12 0,050µg, vitamina K 3,20µg, beta-carotene 1,00µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente usato per le altre candy NESTLE a base di cioccolato al latte). **Categoria dieta**: `egg_dairy` (cioccolato al latte).
+
+```
+npm run add-food -- --fdc-id=170278 --food-id=food_cioccolato_butterfinger_crisp \
+  --name-it="Cioccolatini NESTLE BUTTERFINGER Crisp" \
+  --matrix-id=cioccolato_butterfinger_crisp --matrix-description-it="Barretta di cioccolato NESTLE BUTTERFINGER Crisp (riso soffiato e burro d'arachidi)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170278 --food-id=food_cioccolato_butterfinger_crisp \
+  --name-it="Cioccolatini NESTLE BUTTERFINGER Crisp" \
+  --matrix-id=cioccolato_butterfinger_crisp --matrix-description-it="Barretta di cioccolato NESTLE BUTTERFINGER Crisp (riso soffiato e burro d'arachidi)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Bevanda al carruba (carob), preparata con latte intero — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_carob_mix_latte_intero` (nuovo, zero occorrenze). FDC ID 174115 (**SR Legacy**, "Beverages, Carob-flavor beverage mix, powder, prepared with whole milk" — pagina `getfoodfacts.com/food/beverages-carob-flavor-beverage-mix-powder-prepared-with-whole-milk-174115` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 75,0kcal/100g, proteine 3,16g, grassi 3,11g, carboidrati 8,68g, fibra 0,40g, calcio 98,0mg, ferro 0,25mg, zinco 0,37mg, magnesio 10,0mg, rame 0,025mg, selenio 3,60µg, vitamina C 0mg, folato 5,00µg, B12 0,42µg (non nullo, conferma latte intero); mancano vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_latte_cioccolato_scremato_fortificato` (eseguito; stessa categoria bevanda a base di latte aromatizzata). **Categoria dieta**: `egg_dairy` (latte intero dichiarato nel nome, calcio e B12 lo confermano).
+
+```
+npm run add-food -- --fdc-id=174115 --food-id=food_bevanda_carob_mix_latte_intero \
+  --name-it="Bevanda al carruba (carob), preparata con latte intero" \
+  --matrix-id=bevanda_carob_mix_latte_intero --matrix-description-it="Bevanda aromatizzata al carruba, preparata con latte intero" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174115 --food-id=food_bevanda_carob_mix_latte_intero \
+  --name-it="Bevanda al carruba (carob), preparata con latte intero" \
+  --matrix-id=bevanda_carob_mix_latte_intero --matrix-description-it="Bevanda aromatizzata al carruba, preparata con latte intero" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy --apply
+```
+
+### Bevanda in polvere aromatizzata al carruba (carob) — preparato 2026-12-12 dal task (323° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_carob_mix_polvere` (nuovo, zero occorrenze). FDC ID 174114 (**SR Legacy**, "Beverages, Carob-flavor beverage mix, powder" — pagina `getfoodfacts.com/food/beverages-carob-flavor-beverage-mix-powder-174114` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 372kcal/100g, proteine 1,80g, grassi 0,20g, carboidrati 93,3g, fibra 8,00g, calcio 32,0mg, ferro 4,60mg, zinco 0,080mg, magnesio 5,00mg, rame 0,060mg, selenio 1,50µg, vitamina C 0mg, folato 0µg, B12 0µg (nullo — polvere secca senza latte, a differenza della versione preparata con latte intero sopra); mancano vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_sciroppo_di_mais_raw` (eseguito; precedente consolidato per prodotti di confetteria/polvere raffinati senza categoria botanica applicabile). **Categoria dieta**: `plant_non_fruit` (polvere di carruba secca, B12 e calcio bassi confermano assenza di latte nella polvere non preparata).
+
+```
+npm run add-food -- --fdc-id=174114 --food-id=food_bevanda_carob_mix_polvere \
+  --name-it="Bevanda in polvere aromatizzata al carruba (carob)" \
+  --matrix-id=bevanda_carob_mix_polvere --matrix-description-it="Bevanda in polvere aromatizzata al carruba (da preparare)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174114 --food-id=food_bevanda_carob_mix_polvere \
+  --name-it="Bevanda in polvere aromatizzata al carruba (carob)" \
+  --matrix-id=bevanda_carob_mix_polvere --matrix-description-it="Bevanda in polvere aromatizzata al carruba (da preparare)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Proteina di soia in polvere, EAS (ABBOTT) — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_proteina_soia_polvere_eas` (nuovo, zero occorrenze). FDC ID 174813 (**SR Legacy**, "Beverages, ABBOTT, EAS soy protein powder" — pagina `getfoodfacts.com/food/beverages-abbott-eas-soy-protein-powder-174813` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 405kcal/100g, proteine 47,6g, grassi 3,57g, carboidrati 43,9g, fibra 0g, calcio 95,0mg, ferro 6,43mg, zinco 2,29mg, magnesio 22,0mg, rame 1,00mg, selenio 0,70µg, vitamina C 0mg, folato 100µg (folato totale, acido folico separato 0µg esplicito — nessun segno di arricchimento specifico), B12 0µg, vitamina K 2,70µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
