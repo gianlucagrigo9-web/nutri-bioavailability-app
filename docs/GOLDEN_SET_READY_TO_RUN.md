@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Tortine di mais (snack soffiato) — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_tortine_di_mais` (nuovo, zero occorrenze). FDC ID 168857 (**SR Legacy**, "Snacks, corn cakes" — pagina `getfoodfacts.com/food/snacks-corn-cakes-168857` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 387kcal/100g, proteine 8,10g, grassi 2,40g, carboidrati 83,4g, fibra 1,90g, calcio 19,0mg, ferro 1,40mg, zinco 2,00mg, magnesio 114mg, rame 0,42mg, selenio 9,90µg, vitamina C 0mg, folato 19,0µg, B12 0µg, vitamina K 0µg, beta-carotene 5,00µg, alfa-carotene 0µg, beta-criptoxantina 4,00µg.
+- **Analogia**: `food_popcorn_raw` (eseguito; stessa materia prima, mais soffiato/estruso). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**: `cooked_or_disrupted` (matrice soffiata/estrusa). **botanical-family**: `Poaceae`.
+
+```
+npm run add-food -- --fdc-id=168857 --food-id=food_tortine_di_mais \
+  --name-it="Tortine di mais (snack soffiato)" \
+  --matrix-id=tortine_di_mais --matrix-description-it="Tortine di mais soffiato (snack)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_popcorn_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168857 --food-id=food_tortine_di_mais \
+  --name-it="Tortine di mais (snack soffiato)" \
+  --matrix-id=tortine_di_mais --matrix-description-it="Tortine di mais soffiato (snack)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_popcorn_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Caramelle rivestite di yogurt, con vitamina C — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_caramelle_yogurt_vitc` (nuovo, zero occorrenze). FDC ID 174798 (**SR Legacy**, "Snacks, candy bits, yogurt covered with vitamin C" — pagina `getfoodfacts.com/food/snacks-candy-bits-yogurt-covered-with-vitamin-c-174798` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 415kcal/100g, proteine 0g, grassi 7,50g, carboidrati 86,9g, fibra 0,20g, calcio 500mg (alto, prodotto fortificato con vitamina C dichiarata nel nome — riportato come da fonte senza correzione), ferro 0,19mg, zinco 0,86mg, magnesio 23,0mg, rame 0,021mg, selenio 6,00µg, vitamina C 180mg, folato 10,0µg, B12 0,76µg (non nullo, conferma rivestimento di yogurt/latticino), vitamina K 13,5µg, beta-carotene/alfa-carotene/beta-criptoxantina tutti 0µg.
