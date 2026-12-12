@@ -14,6 +14,308 @@
 
 ---
 
+### Pane, di grano — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_di_grano` (nuovo, zero occorrenze). FDC ID 172686 (**SR Legacy**, "Bread, wheat" — pagina `foodstruct.com/food/bread-wheat`, References con link diretto a `fdc.nal.usda.gov/food-details/172686/nutrients`, FDC confermato). **14/17 nutrienti**: energia 267kcal/100g, proteine 10,7g, grassi 3,20g, carboidrati 48,7g, fibra 4,00g, calcio 133mg, ferro 3,50mg, zinco 1,20mg, magnesio 45,0mg, rame 0,16mg, selenio 29,0µg, vitamina C 0,20mg, folato 85,0µg, B12 0µg, vitamina K 4,90µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_pane_azzimo` (eseguito; pane da forno, stessa famiglia botanica). **Categoria dieta**: `plant_non_fruit` (farina, acqua, lievito — B12 nullo, folato moderato non chiaramente da fortificazione). `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=172686 --food-id=food_pane_di_grano \
+  --name-it="Pane, di grano" \
+  --matrix-id=pane_di_grano --matrix-description-it="Pane, di grano" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172686 --food-id=food_pane_di_grano \
+  --name-it="Pane, di grano" \
+  --matrix-id=pane_di_grano --matrix-description-it="Pane, di grano" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Zuppa di manzo e funghi, iposodica (chunk style, in scatola) — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_di_manzo_funghi` (nuovo, zero occorrenze). FDC ID 171611 (**SR Legacy**, "Soup, beef and mushroom, low sodium, chunk style" — pagina `getfoodfacts.com/food/soup-beef-and-mushroom-low-sodium-chunk-style-171611` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 69,0kcal/100g, proteine 4,30g, grassi 2,30g, carboidrati 9,58g, fibra 0,20g, calcio 13,0mg, ferro 0,97mg, zinco 0,56mg, magnesio 2,00mg, rame 0,026mg, selenio 2,20µg, vitamina C 3,60mg, folato 5,00µg, B12 0,17µg, vitamina K 6,00µg, beta-carotene 961µg, alfa-carotene 438µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_zuppa_di_verdure_con_brodo_di_manzo` (eseguito; stessa famiglia zuppa in scatola con brodo di manzo e verdure). **Categoria dieta**: `meat_fish` (B12 presente conferma carne di manzo). `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=171611 --food-id=food_zuppa_di_manzo_funghi \
+  --name-it="Zuppa di manzo e funghi, iposodica (chunk style, in scatola)" \
+  --matrix-id=zuppa_di_manzo_funghi --matrix-description-it="Zuppa di manzo e funghi, iposodica" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_verdure_con_brodo_di_manzo \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171611 --food-id=food_zuppa_di_manzo_funghi \
+  --name-it="Zuppa di manzo e funghi, iposodica (chunk style, in scatola)" \
+  --matrix-id=zuppa_di_manzo_funghi --matrix-description-it="Zuppa di manzo e funghi, iposodica" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_verdure_con_brodo_di_manzo \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### FUZE Vitalize, arancia e mango, fortificata (vitamine A, C, E, B6) — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_fuze_vitalize_arancia_mango` (nuovo, zero occorrenze). FDC ID 173173 (**SR Legacy**, "Beverages, FUZE, orange mango, fortified with vitamins A, C, E, B6" — pagina `getfoodfacts.com/food/beverages-fuze-orange-mango-fortified-with-vitamins-a-c-e-b6-173173` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 38,0kcal/100g, proteine 0,68g, grassi 0,060g, carboidrati 9,20g, fibra 0,20g, calcio 9,00mg, ferro 0,10mg, zinco 0,050mg, magnesio 10,0mg, rame 0,044mg, selenio 0,10µg, vitamina C 24,0mg, folato 44,0µg, B12 0µg, vitamina K 0,10µg, beta-carotene 232µg, alfa-carotene 0µg, beta-criptoxantina 15,0µg (profilo coerente con succo di arancia/mango reale, non solo aromi sintetici).
+- **Analogia**: `food_succo_di_arancia_raw` (eseguito; bevanda a base di succo di frutta, stessa categoria). **Categoria dieta**: `plant_non_fruit` (succo di frutta fortificato con vitamine, nessun ingrediente animale — B12 nullo). Nessuna famiglia botanica assegnata (miscela arancia/mango, due famiglie diverse, non forzata).
+
+```
+npm run add-food -- --fdc-id=173173 --food-id=food_fuze_vitalize_arancia_mango \
+  --name-it="FUZE Vitalize, arancia e mango, fortificata (vitamine A, C, E, B6)" \
+  --matrix-id=fuze_arancia_mango --matrix-description-it="FUZE Vitalize, arancia e mango, fortificata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173173 --food-id=food_fuze_vitalize_arancia_mango \
+  --name-it="FUZE Vitalize, arancia e mango, fortificata (vitamine A, C, E, B6)" \
+  --matrix-id=fuze_arancia_mango --matrix-description-it="FUZE Vitalize, arancia e mango, fortificata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Caramelle TWIZZLERS, gusto ciliegia (bites) — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_twizzlers_ciliegia` (nuovo, zero occorrenze). FDC ID 167563 (**SR Legacy**, "Candies, TWIZZLERS CHERRY BITES" — pagina `foodstruct.com/food/candies-twizzlerscherrybites`, References con link diretto a `fdc.nal.usda.gov/food-details/167563/nutrients`, FDC confermato). **12/17 nutrienti**: energia 338kcal/100g, proteine 3,00g, grassi 1,70g, carboidrati 79,4g, fibra 0,10g, calcio 12,0mg, ferro 0,55mg, zinco 0mg, magnesio 0mg, rame 0mg, selenio 0µg, vitamina C 0mg. Mancanti: folato, B12, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_zucchero_bianco` (eseguito; caramella a base di sciroppo di mais/zucchero/farina, senza latticini nella ricetta standard TWIZZLERS). **Categoria dieta**: `plant_non_fruit` (zinco/magnesio/rame tutti nulli, nessun segno di latte).
+
+```
+npm run add-food -- --fdc-id=167563 --food-id=food_caramelle_twizzlers_ciliegia \
+  --name-it="Caramelle TWIZZLERS, gusto ciliegia (bites)" \
+  --matrix-id=caramelle_twizzlers_ciliegia --matrix-description-it="Caramelle TWIZZLERS, gusto ciliegia" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167563 --food-id=food_caramelle_twizzlers_ciliegia \
+  --name-it="Caramelle TWIZZLERS, gusto ciliegia (bites)" \
+  --matrix-id=caramelle_twizzlers_ciliegia --matrix-description-it="Caramelle TWIZZLERS, gusto ciliegia" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Pane, di grano germogliato — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_di_grano_germogliato` (nuovo, zero occorrenze). FDC ID 171850 (**SR Legacy**, "Bread, wheat, sprouted" — pagina `getfoodfacts.com/food/bread-wheat-sprouted-171850` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 188kcal/100g, proteine 13,2g, grassi 0g, carboidrati 33,9g, fibra 5,30g, calcio 0mg, ferro 1,89mg, zinco 1,25mg, magnesio 66,0mg, rame 0,21mg, selenio 30,0µg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina K 1,10µg, beta-carotene 3,00µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_pane_azzimo` (eseguito; pane da forno). **Categoria dieta**: `plant_non_fruit` (B12 e folato nulli, pane non arricchito, nessun ingrediente animale). `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=171850 --food-id=food_pane_di_grano_germogliato \
+  --name-it="Pane, di grano germogliato" \
+  --matrix-id=pane_di_grano_germogliato --matrix-description-it="Pane, di grano germogliato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171850 --food-id=food_pane_di_grano_germogliato \
+  --name-it="Pane, di grano germogliato" \
+  --matrix-id=pane_di_grano_germogliato --matrix-description-it="Pane, di grano germogliato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Salume pepato (peppered loaf), maiale e manzo — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salume_pepato_maiale_manzo` (nuovo, zero occorrenze). FDC ID 174574 (**SR Legacy**, "Peppered loaf, pork, beef" — pagina `getfoodfacts.com/food/peppered-loaf-pork-beef-174574` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 149kcal/100g, proteine 17,3g, grassi 6,37g, carboidrati 4,53g, fibra 0g, calcio 54,0mg, ferro 1,07mg, zinco 3,23mg, magnesio 20,0mg, rame 0,12mg, selenio 11,3µg, vitamina C 0mg, folato 2,00µg, B12 1,96µg, vitamina K 1,60µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_mortadella_manzo_maiale` (eseguito; stesso salume misto maiale/manzo, stessa famiglia). **Categoria dieta**: `meat_fish` (B12 presente, carne). `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=174574 --food-id=food_salume_pepato_maiale_manzo \
+  --name-it="Salume pepato (peppered loaf), maiale e manzo" \
+  --matrix-id=salume_pepato_maiale_manzo --matrix-description-it="Salume pepato, maiale e manzo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174574 --food-id=food_salume_pepato_maiale_manzo \
+  --name-it="Salume pepato (peppered loaf), maiale e manzo" \
+  --matrix-id=salume_pepato_maiale_manzo --matrix-description-it="Salume pepato, maiale e manzo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Zuppa di manzo e verdure, pronta da servire (in scatola) — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_manzo_verdure_pronta` (nuovo, zero occorrenze). FDC ID 171190 (**SR Legacy**, "Soup, beef and vegetables, canned, ready-to-serve" — pagina `getfoodfacts.com/food/soup-beef-and-vegetables-canned-ready-to-serve-171190` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 48,0kcal/100g, proteine 3,18g, grassi 1,16g, carboidrati 6,16g, fibra 1,20g, calcio 18,0mg, ferro 0,51mg, zinco 0,56mg, magnesio 10,0mg, rame 0,026mg, selenio 3,00µg, vitamina C 3,60mg, folato 9,00µg, B12 0,17µg, vitamina K 6,00µg, beta-carotene 1110µg, alfa-carotene 528µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_zuppa_di_verdure_con_brodo_di_manzo` (eseguito; stessa famiglia zuppa in scatola manzo+verdure). **Categoria dieta**: `meat_fish` (B12 presente). `is-heme-iron`.
+- **1 ⚠ variante**: Soup, beef and vegetables, reduced sodium, canned, ready-to-serve FDC174065 — stesso prodotto solo iposodico, non ripreso separatamente.
+
+```
+npm run add-food -- --fdc-id=171190 --food-id=food_zuppa_manzo_verdure_pronta \
+  --name-it="Zuppa di manzo e verdure, pronta da servire (in scatola)" \
+  --matrix-id=zuppa_manzo_verdure_pronta --matrix-description-it="Zuppa di manzo e verdure, pronta da servire" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_verdure_con_brodo_di_manzo \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171190 --food-id=food_zuppa_manzo_verdure_pronta \
+  --name-it="Zuppa di manzo e verdure, pronta da servire (in scatola)" \
+  --matrix-id=zuppa_manzo_verdure_pronta --matrix-description-it="Zuppa di manzo e verdure, pronta da servire" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_verdure_con_brodo_di_manzo \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Caramelle al tamarindo — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_tamarindo` (nuovo, zero occorrenze). FDC ID 170281 (**SR Legacy**, "Candies, Tamarind" — pagina `foodstruct.com/food/candies-tamarind`, References con link diretto a `fdc.nal.usda.gov/food-details/170281/nutrients`, FDC confermato). **14/17 nutrienti**: energia 368kcal/100g, proteine 0g, grassi 0g, carboidrati 92,0g, fibra 2,50g, calcio 0mg, ferro 0mg, zinco 0,080mg, magnesio 45,0mg, rame 0,050mg, selenio 1,00µg, vitamina C 0mg, folato 7,00µg, B12 0µg, vitamina K 1,40µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_tamarindo_raw` (eseguito; stessa polpa di base). **Categoria dieta**: `plant_non_fruit` (caramella a base di polpa di tamarindo e zucchero, B12 nullo).
+
+```
+npm run add-food -- --fdc-id=170281 --food-id=food_caramelle_tamarindo \
+  --name-it="Caramelle al tamarindo" \
+  --matrix-id=caramelle_tamarindo --matrix-description-it="Caramelle al tamarindo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tamarindo_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170281 --food-id=food_caramelle_tamarindo \
+  --name-it="Caramelle al tamarindo" \
+  --matrix-id=caramelle_tamarindo --matrix-description-it="Caramelle al tamarindo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tamarindo_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Pepperoni, manzo e maiale, affettato — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pepperoni_manzo_maiale` (nuovo, zero occorrenze). FDC ID 174575 (**SR Legacy**, "Pepperoni, beef and pork, sliced" — pagina `foodstruct.com/food/pepperoni`, References con link diretto a `fdc.nal.usda.gov/food-details/174575/nutrients`, FDC confermato). **14/17 nutrienti**: energia 504kcal/100g, proteine 19,3g, grassi 46,3g, carboidrati 1,20g, fibra 0g, calcio 19,0mg, ferro 1,30mg, zinco 2,40mg, magnesio 18,0mg, rame 0,090mg, selenio 29,0µg, vitamina C 0mg, folato 5,00µg, B12 1,30µg, vitamina K 5,80µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_mortadella_manzo_maiale` (eseguito; salume misto maiale/manzo). **Categoria dieta**: `meat_fish` (B12 presente). `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=174575 --food-id=food_pepperoni_manzo_maiale \
+  --name-it="Pepperoni, manzo e maiale, affettato" \
+  --matrix-id=pepperoni_manzo_maiale --matrix-description-it="Pepperoni, manzo e maiale, affettato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174575 --food-id=food_pepperoni_manzo_maiale \
+  --name-it="Pepperoni, manzo e maiale, affettato" \
+  --matrix-id=pepperoni_manzo_maiale --matrix-description-it="Pepperoni, manzo e maiale, affettato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Barretta ai cereali, con cocco, ricoperta di cioccolato — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_granola_barretta_cocco_cioccolato` (nuovo, zero occorrenze). FDC ID 169863 (**SR Legacy**, "Snacks, granola bar, with coconut, chocolate coated" — pagina `getfoodfacts.com/food/snacks-granola-bar-with-coconut-chocolate-coated-169863` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 531kcal/100g, proteine 5,20g, grassi 32,2g, carboidrati 55,2g, fibra 6,20g, calcio 42,0mg, ferro 1,75mg, zinco 1,17mg, magnesio 56,0mg, rame 0,32mg, selenio 16,4µg, vitamina C 0,50mg, folato 9,00µg, B12 0,070µg, vitamina K 1,40µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; rivestimento di cioccolato al latte). **Categoria dieta**: `egg_dairy` (B12 traccia conferma cioccolato al latte, non fondente).
+
+```
+npm run add-food -- --fdc-id=169863 --food-id=food_granola_barretta_cocco_cioccolato \
+  --name-it="Barretta ai cereali, con cocco, ricoperta di cioccolato" \
+  --matrix-id=granola_barretta_cocco_cioccolato --matrix-description-it="Barretta ai cereali, con cocco, ricoperta di cioccolato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169863 --food-id=food_granola_barretta_cocco_cioccolato \
+  --name-it="Barretta ai cereali, con cocco, ricoperta di cioccolato" \
+  --matrix-id=granola_barretta_cocco_cioccolato --matrix-description-it="Barretta ai cereali, con cocco, ricoperta di cioccolato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Cioccolatino WHATCHAMACALLIT Candy Bar — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_whatchamacallit` (nuovo, zero occorrenze). FDC ID 168770 (**SR Legacy**, "Candies, WHATCHAMACALLIT Candy Bar" — pagina `getfoodfacts.com/food/candies-whatchamacallit-candy-bar-168770` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 494kcal/100g, proteine 8,04g, grassi 23,7g, carboidrati 63,2g, fibra 1,90g, calcio 118mg, ferro 1,13mg, zinco 0,43mg, magnesio 28,0mg, rame 0,12mg, selenio 0,70µg, vitamina C 0,90mg, folato 18,0µg, B12 0,37µg, vitamina K 4,30µg, beta-carotene 1,00µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; cioccolato al latte con caramello e riso soffiato). **Categoria dieta**: `egg_dairy` (B12 e calcio confermano cioccolato al latte).
+
+```
+npm run add-food -- --fdc-id=168770 --food-id=food_cioccolato_whatchamacallit \
+  --name-it="Cioccolatino WHATCHAMACALLIT Candy Bar" \
+  --matrix-id=cioccolato_whatchamacallit --matrix-description-it="Cioccolatino WHATCHAMACALLIT Candy Bar" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168770 --food-id=food_cioccolato_whatchamacallit \
+  --name-it="Cioccolatino WHATCHAMACALLIT Candy Bar" \
+  --matrix-id=cioccolato_whatchamacallit --matrix-description-it="Cioccolatino WHATCHAMACALLIT Candy Bar" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Picnic loaf, maiale e manzo — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_picnic_loaf_maiale_manzo` (nuovo, zero occorrenze). FDC ID 172933 (**SR Legacy**, "Picnic loaf, pork, beef" — pagina `getfoodfacts.com/food/picnic-loaf-pork-beef-172933` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 232kcal/100g, proteine 14,9g, grassi 16,6g, carboidrati 4,76g, fibra 0g, calcio 47,0mg, ferro 1,02mg, zinco 2,18mg, magnesio 15,0mg, rame 0,070mg, selenio 35,7µg, vitamina C 0mg, folato 2,00µg, B12 1,50µg. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_mortadella_manzo_maiale` (eseguito; salume misto maiale/manzo). **Categoria dieta**: `meat_fish` (B12 presente). `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=172933 --food-id=food_picnic_loaf_maiale_manzo \
+  --name-it="Picnic loaf, maiale e manzo" \
+  --matrix-id=picnic_loaf_maiale_manzo --matrix-description-it="Picnic loaf, maiale e manzo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172933 --food-id=food_picnic_loaf_maiale_manzo \
+  --name-it="Picnic loaf, maiale e manzo" \
+  --matrix-id=picnic_loaf_maiale_manzo --matrix-description-it="Picnic loaf, maiale e manzo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Salsiccia di maiale, link/patty, cotta in padella — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_di_maiale_padella_cotta` (nuovo, zero occorrenze). FDC ID 174578 (**SR Legacy**, "Pork sausage, link/patty, cooked, pan-fried" — pagina `getfoodfacts.com/food/pork-sausage-linkpatty-cooked-pan-fried-174578` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 325kcal/100g, proteine 18,5g, grassi 27,3g, carboidrati 1,42g, fibra 0g, calcio 9,00mg, ferro 1,20mg, zinco 2,45mg, magnesio 16,0mg, rame 0,071mg, selenio 20,7µg, vitamina C 0mg, folato 1,00µg, B12 0,98µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguito; stessa salsiccia di maiale, versione cruda già in DB). **Categoria dieta**: `meat_fish` (carne di maiale). `is-heme-iron`.
+- **2 ⚠ varianti** (stesso prodotto "fully cooked", solo stato di preparazione diverso, non ripresi separatamente): Pork sausage, link/patty, fully cooked, microwaved FDC172971; Pork sausage, link/patty, fully cooked, unheated FDC173876.
+
+```
+npm run add-food -- --fdc-id=174578 --food-id=food_salsiccia_di_maiale_padella_cotta \
+  --name-it="Salsiccia di maiale, link/patty, cotta in padella" \
+  --matrix-id=salsiccia_maiale_padella --matrix-description-it="Salsiccia di maiale, link/patty, cotta in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174578 --food-id=food_salsiccia_di_maiale_padella_cotta \
+  --name-it="Salsiccia di maiale, link/patty, cotta in padella" \
+  --matrix-id=salsiccia_maiale_padella --matrix-description-it="Salsiccia di maiale, link/patty, cotta in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Caramelle butterscotch — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_butterscotch` (nuovo, zero occorrenze). FDC ID 167972 (**SR Legacy**, "Candies, butterscotch" — pagina `foodstruct.com/food/butterscotch`, References con link diretto a `fdc.nal.usda.gov/food-details/167972/nutrients`, FDC confermato). **14/17 nutrienti**: energia 391kcal/100g, proteine 0,030g, grassi 3,30g, carboidrati 90,4g, fibra 0g, calcio 4,00mg, ferro 0,010mg, zinco 0,090mg, magnesio 0mg, rame 0mg, selenio 0,60µg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina K 0,30µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_zucchero_bianco` (eseguito; caramella dura a base di zucchero). **Categoria dieta**: `plant_non_fruit` (B12 e folato nulli, nessun latticino rilevabile nei dati nonostante il nome "butterscotch").
+
+```
+npm run add-food -- --fdc-id=167972 --food-id=food_caramelle_butterscotch \
+  --name-it="Caramelle butterscotch" \
+  --matrix-id=caramelle_butterscotch --matrix-description-it="Caramelle butterscotch" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167972 --food-id=food_caramelle_butterscotch \
+  --name-it="Caramelle butterscotch" \
+  --matrix-id=caramelle_butterscotch --matrix-description-it="Caramelle butterscotch" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Pane bianco, di grano (white wheat) — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_bianco_di_grano` (nuovo, zero occorrenze). FDC ID 167532 (**SR Legacy**, "Bread, white wheat" — pagina `getfoodfacts.com/food/bread-white-wheat-167532` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 238kcal/100g, proteine 10,7g, grassi 2,15g, carboidrati 43,9g, fibra 9,20g, calcio 684mg (fortificato), ferro 4,89mg, zinco 0,95mg, magnesio 26,0mg, rame 0,15mg, selenio 16,1µg, vitamina C 0mg, folato 127µg (DFE 162µg, fortificato), B12 0µg, vitamina K 7,70µg, beta-carotene 2,00µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_pane_azzimo` (eseguito; pane da forno). **Categoria dieta**: `plant_non_fruit` (B12 nullo esclude latticini, calcio/folato alti da fortificazione standard USA). `botanical-family=Poaceae`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=167532 --food-id=food_pane_bianco_di_grano \
+  --name-it="Pane bianco, di grano (white wheat)" \
+  --matrix-id=pane_bianco_di_grano --matrix-description-it="Pane bianco, di grano (white wheat)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167532 --food-id=food_pane_bianco_di_grano \
+  --name-it="Pane bianco, di grano (white wheat)" \
+  --matrix-id=pane_bianco_di_grano --matrix-description-it="Pane bianco, di grano (white wheat)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
 ### Pane, grissini, semplice — preparato 2026-12-12 dal task (326° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pane_grissini` (nuovo, zero occorrenze). FDC ID 174929 (**SR Legacy**, "Bread, sticks, plain" — pagina `microgramapp.com/foods/bread-sticks-plain-174929`, link diretto a `fdc.nal.usda.gov/food-details/174929/nutrients`, FDC confermato). **14/17 nutrienti**: energia 412kcal/100g, proteine 12,0g, grassi 9,50g, carboidrati 68,4g, fibra 3,00g, calcio 22,0mg, ferro 4,30mg, zinco 0,88mg, magnesio 32,0mg, rame 0,19mg, selenio 37,5µg, vitamina C 0mg, folato DFE 255µg (alto, indica farina arricchita standard USA), B12 0µg, vitamina K 2,20µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte, verosimilmente 0 per un prodotto da forno semplice).
