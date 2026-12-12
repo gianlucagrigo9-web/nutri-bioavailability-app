@@ -14,6 +14,66 @@
 
 ---
 
+### Torta di frutta candita (fruitcake), preparazione commerciale — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_frutta_canditi_commerciale` (nuovo, zero occorrenze). FDC ID 174939 (**SR Legacy**, "Cake, fruitcake, commercially prepared" — pagina `getfoodfacts.com/food/cake-fruitcake-commercially-prepared-174939`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 324kcal/100g, proteine 2,90g, grassi 9,10g, carboidrati 61,6g, fibra 3,70g, calcio 33,0mg, ferro 2,07mg, zinco 0,27mg, magnesio 16,0mg, rame 0,050mg, selenio 2,00µg, vitamina C 0,50mg, folato 20,0µg, B12 0,010µg, vitamina K 1,50µg, beta-carotene 3,00µg, alfa-carotene 1,00µg, beta-criptoxantina 1,00µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente per dolci da forno a base di latticini/uova). **Categoria dieta**: `egg_dairy` (burro/uova non opzionali, B12 traccia conferma).
+
+```
+npm run add-food -- --fdc-id=174939 --food-id=food_torta_frutta_canditi_commerciale \
+  --name-it="Torta di frutta candita (fruitcake), preparazione commerciale" \
+  --matrix-id=torta_frutta_canditi_commerciale --matrix-description-it="Fruitcake con frutta candita, preparazione commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174939 --food-id=food_torta_frutta_canditi_commerciale \
+  --name-it="Torta di frutta candita (fruitcake), preparazione commerciale" \
+  --matrix-id=torta_frutta_canditi_commerciale --matrix-description-it="Fruitcake con frutta candita, preparazione commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Bevanda di malto al cioccolato (drink mix), preparata con latte intero — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_malto_cioccolato_preparata_latte_intero` (nuovo, zero occorrenze). FDC ID 174867 (**SR Legacy**, "Beverages, Malted drink mix, chocolate, powder, prepared with whole milk" — pagina `getfoodfacts.com/food/beverages-malted-drink-mix-chocolate-powder-prepared-with-whole-milk-174867`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 85,0kcal/100g, proteine 3,37g, grassi 3,29g, carboidrati 11,2g, fibra 0,50g, calcio 98,0mg, ferro 0,21mg, zinco 0,41mg, magnesio 15,0mg, rame 0,037mg, selenio 5,40µg, vitamina C 0,10mg, folato 9,00µg, B12 0,42µg, vitamina K 0,30µg, beta-carotene 5,00µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; bevanda preparata con latte intero, stesso criterio latticini). **Categoria dieta**: `egg_dairy` (latte intero ingrediente esplicito non opzionale, B12 0,42µg conferma).
+
+```
+npm run add-food -- --fdc-id=174867 --food-id=food_bevanda_malto_cioccolato_preparata_latte_intero \
+  --name-it="Bevanda di malto al cioccolato (drink mix), preparata con latte intero" \
+  --matrix-id=bevanda_malto_cioccolato_latte_intero --matrix-description-it="Drink mix al malto e cioccolato, preparato con latte intero" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174867 --food-id=food_bevanda_malto_cioccolato_preparata_latte_intero \
+  --name-it="Bevanda di malto al cioccolato (drink mix), preparata con latte intero" \
+  --matrix-id=bevanda_malto_cioccolato_latte_intero --matrix-description-it="Drink mix al malto e cioccolato, preparato con latte intero" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Salsiccia di manzo, salagione, cotta, affumicata — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_di_manzo_affumicata` (nuovo, zero occorrenze). FDC ID 170606 (**SR Legacy**, "Sausage, beef, cured, cooked, smoked" — pagina `foodstruct.com/food/beef-cured-sausage-cooked-smoked`, FDC confermato tramite link FoodCentral). **14/17 nutrienti**: energia 312kcal/100g, proteine 14,1g, grassi 26,9g, carboidrati 2,4g, fibra 0g, calcio 7mg, ferro 1,8mg, zinco 2,8mg, magnesio 13mg, rame 0,07mg, selenio 15µg, vitamina C 0mg, folato 4µg, B12 1,9µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_bistecca_di_manzo_raw` (eseguito; stessa carne di manzo, salume affumicato). **Categoria dieta**: `meat_fish` (carne di manzo, B12 1,9µg coerente). `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=170606 --food-id=food_salsiccia_di_manzo_affumicata \
+  --name-it="Salsiccia di manzo, salagione, cotta, affumicata" \
+  --matrix-id=salsiccia_di_manzo_affumicata --matrix-description-it="Salsiccia di manzo salata, cotta e affumicata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170606 --food-id=food_salsiccia_di_manzo_affumicata \
+  --name-it="Salsiccia di manzo, salagione, cotta, affumicata" \
+  --matrix-id=salsiccia_di_manzo_affumicata --matrix-description-it="Salsiccia di manzo salata, cotta e affumicata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Bevanda di malto liquore (malt liquor) — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_malto_liquore` (nuovo, zero occorrenze). FDC ID 171907 (**SR Legacy**, "Beverages, Malt liquor beverage" — pagina `getfoodfacts.com/food/beverages-malt-liquor-beverage-171907`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 40,0kcal/100g, proteine 0,35g, grassi 0g, carboidrati 0g, fibra 0g, calcio 3,00mg, ferro 0,030mg, zinco 0,080mg, magnesio 5,00mg, rame 0,0050mg, selenio 0µg, vitamina C 0mg, folato 4,00µg, B12 0µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
