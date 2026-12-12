@@ -34,6 +34,26 @@ npm run add-food -- --fdc-id=174929 --food-id=food_pane_grissini \
   --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply
 ```
 
+### Zuppa di fagioli con wurstel, in scatola (condensata) — preparato 2026-12-12 dal task (326° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_di_fagioli_con_wurstel` (nuovo, zero occorrenze). FDC ID 171143 (**SR Legacy**, "Soup, bean with frankfurters, canned, condensed" — pagina `foodcontents.com/foods/soup-bean-with-frankfurters-canned-condensed.html`, FDC confermato esplicitamente nel testo e nel link alla scheda USDA). **13/17 nutrienti**: energia 142kcal/100g, proteine 7,60g, grassi 5,31g, carboidrati 16,75g, fibra 4,60g, calcio 66,0mg, ferro 1,78mg, zinco 0,90mg, magnesio 37,0mg, rame 0,30mg, selenio 6,90µg, vitamina C 0,70mg, folato 24,0µg, B12 0,060µg. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_zuppa_di_fagioli_con_pancetta` (eseguito, FDC 171142 — stessa famiglia di zuppa in scatola fagioli+salume di maiale, differisce solo per il tipo di salume). **Categoria dieta**: `meat_fish` (contiene wurstel/frankfurter, carne di maiale). `is-heme-iron` (presenza di carne).
+
+```
+npm run add-food -- --fdc-id=171143 --food-id=food_zuppa_di_fagioli_con_wurstel \
+  --name-it="Zuppa di fagioli con wurstel, in scatola (condensata)" \
+  --matrix-id=zuppa_di_fagioli_con_wurstel --matrix-description-it="Zuppa di fagioli con wurstel, in scatola (condensata)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_fagioli_con_pancetta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171143 --food-id=food_zuppa_di_fagioli_con_wurstel \
+  --name-it="Zuppa di fagioli con wurstel, in scatola (condensata)" \
+  --matrix-id=zuppa_di_fagioli_con_wurstel --matrix-description-it="Zuppa di fagioli con wurstel, in scatola (condensata)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_fagioli_con_pancetta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Pane, con crusca di riso — preparato 2026-12-12 dal task (325° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pane_crusca_di_riso` (nuovo, zero occorrenze). FDC ID 174923 (**SR Legacy**, "Bread, rice bran" — pagina `getfoodfacts.com/food/bread-rice-bran-174923` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 243kcal/100g, proteine 8,90g, grassi 4,60g, carboidrati 43,5g, fibra 4,90g, calcio 69,0mg, ferro 3,61mg, zinco 1,31mg, magnesio 80,0mg, rame 0,18mg, selenio 28,7µg, vitamina C 0mg, folato 86,0µg (DFE 125µg — DFE>totale indica acido folico aggiunto, farina arricchita standard USA), B12 0µg, vitamina K 1,00µg, beta-carotene/alfa-carotene 0µg, beta-criptoxantina 0µg.
