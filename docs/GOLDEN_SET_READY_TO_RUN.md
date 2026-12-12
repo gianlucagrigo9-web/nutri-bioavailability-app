@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Salsiccia da colazione di tacchino, delicata, cruda — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_tacchino_colazione_raw` (nuovo, zero occorrenze). FDC ID 746783 (**Foundation**, "Sausage, turkey, breakfast links, mild, raw" — pagina `getfoodfacts.com/food/sausage-turkey-breakfast-links-mild-raw-746783` confermata, release 2026-04-30). **12/17 nutrienti** (per 100g): energia 169kcal, proteine 16,7g, grassi 10,4g, carboidrati 0,93g, calcio 32,0mg, ferro 1,17mg, magnesio 18,9mg, zinco 2,58mg, rame 0,070mg, selenio 12,5µg, B12 1,20µg, vitamina K 0,40µg (fillochinone; +36,6µg menachinone-4). **Mancano**: fibra (non riportata in tabella strutturata), vitamina C, folato, beta-carotene, altri carotenoidi provitamina A (non riportati) — stesso tipo di gap già visto per la salsiccia da colazione di manzo del 312° lotto.
+- **Analogia**: `food_petto_di_tacchino_cotto` (eseguito; stessa specie, tacchino — nessuna analogia di tacchino crudo già eseguita in DB). **Categoria dieta**: `meat_fish` (salsiccia di tacchino, non ambiguo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=746783 --food-id=food_salsiccia_tacchino_colazione_raw \
+  --name-it="Salsiccia da colazione di tacchino, delicata, cruda" \
+  --matrix-id=salsiccia_tacchino_colazione --matrix-description-it="Salsiccia da colazione di tacchino a link, gusto delicato, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_petto_di_tacchino_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=746783 --food-id=food_salsiccia_tacchino_colazione_raw \
+  --name-it="Salsiccia da colazione di tacchino, delicata, cruda" \
+  --matrix-id=salsiccia_tacchino_colazione --matrix-description-it="Salsiccia da colazione di tacchino a link, gusto delicato, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_petto_di_tacchino_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Pancetta di tacchino, cotta al microonde — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pancetta_tacchino_microonde` (nuovo, zero occorrenze). FDC ID 171639 (**SR Legacy**, "Bacon, turkey, microwaved" — pagina `getfoodfacts.com/food/bacon-turkey-microwaved-171639` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 368kcal, proteine 29,5g, grassi 25,9g, carboidrati 4,24g, fibra 0g (esplicito), calcio 163mg, ferro 2,63mg, magnesio 30,0mg, zinco 4,71mg, rame 0,12mg, selenio 28,5µg, vitamina C 0mg (esplicito), folato 15,0µg, B12 1,88µg, vitamina K 0µg (esplicito), beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (tutti espliciti).
