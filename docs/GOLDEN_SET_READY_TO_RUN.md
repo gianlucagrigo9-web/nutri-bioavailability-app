@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Pancetta di tacchino, a basso contenuto di sodio, cruda — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pancetta_tacchino_basso_sodio_raw` (nuovo, zero occorrenze). FDC ID 171640 (**SR Legacy**, "Bacon, turkey, low sodium" — pagina `getfoodfacts.com/food/bacon-turkey-low-sodium-171640` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 253kcal, proteine 13,3g, grassi 20,0g, carboidrati 4,80g, fibra 0g (esplicito), calcio 10,0mg, ferro 0,72mg, magnesio 19,0mg, zinco 1,61mg, rame 0,063mg, selenio 19,4µg, vitamina C 24,0mg, folato 6,00µg, B12 0,66µg, vitamina K 10,8µg (fillochinone), beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (tutti espliciti).
+- **Analogia**: `food_petto_di_tacchino_cotto` (eseguito; stessa specie, tacchino — nessun'altra pancetta di tacchino già eseguita in DB per un'analogia più diretta). **Categoria dieta**: `meat_fish` (pancetta di tacchino, non ambiguo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=171640 --food-id=food_pancetta_tacchino_basso_sodio_raw \
+  --name-it="Pancetta di tacchino, a basso contenuto di sodio, cruda" \
+  --matrix-id=pancetta_tacchino_basso_sodio --matrix-description-it="Pancetta di tacchino formulata, a basso contenuto di sodio, cruda/non preparata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_petto_di_tacchino_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171640 --food-id=food_pancetta_tacchino_basso_sodio_raw \
+  --name-it="Pancetta di tacchino, a basso contenuto di sodio, cruda" \
+  --matrix-id=pancetta_tacchino_basso_sodio --matrix-description-it="Pancetta di tacchino formulata, a basso contenuto di sodio, cruda/non preparata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_petto_di_tacchino_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Involtino primavera (egg roll) di maiale, refrigerato, riscaldato — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_involtino_primavera_maiale_riscaldato` (nuovo, zero occorrenze). FDC ID 172103 (**SR Legacy**, "Egg rolls, pork, refrigerated, heated" — pagina `getfoodfacts.com/food/egg-rolls-pork-refrigerated-heated-172103` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 227kcal, proteine 9,94g, grassi 8,18g, carboidrati 28,5g, fibra 0g (esplicito), calcio 34,0mg, ferro 1,55mg, magnesio 20,0mg, zinco 0,90mg, rame 0,092mg, selenio 22,8µg, vitamina C 29,3mg, folato 80,0µg, B12 0,15µg, vitamina K 22,6µg, beta-carotene 3845µg, alfa-carotene 1674µg (beta-criptoxantina 0 esplicito).
