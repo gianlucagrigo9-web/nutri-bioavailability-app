@@ -14,6 +14,66 @@
 
 ---
 
+### Bevanda di malto liquore (malt liquor) — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_malto_liquore` (nuovo, zero occorrenze). FDC ID 171907 (**SR Legacy**, "Beverages, Malt liquor beverage" — pagina `getfoodfacts.com/food/beverages-malt-liquor-beverage-171907`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 40,0kcal/100g, proteine 0,35g, grassi 0g, carboidrati 0g, fibra 0g, calcio 3,00mg, ferro 0,030mg, zinco 0,080mg, magnesio 5,00mg, rame 0,0050mg, selenio 0µg, vitamina C 0mg, folato 4,00µg, B12 0µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_farina_di_malto_d_orzo_raw` (eseguito; stessa base di malto d'orzo fermentato). **Categoria dieta**: `plant_non_fruit` (bevanda fermentata da cereali, B12 0 esclude latticini). `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=171907 --food-id=food_bevanda_malto_liquore \
+  --name-it="Bevanda di malto liquore (malt liquor)" \
+  --matrix-id=bevanda_malto_liquore --matrix-description-it="Bevanda alcolica di malto liquore" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_malto_d_orzo_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171907 --food-id=food_bevanda_malto_liquore \
+  --name-it="Bevanda di malto liquore (malt liquor)" \
+  --matrix-id=bevanda_malto_liquore --matrix-description-it="Bevanda alcolica di malto liquore" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_malto_d_orzo_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Chips di platano, salate — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_chips_platano_salati` (nuovo, zero occorrenze). FDC ID 173142 (**SR Legacy**, "Snacks, plantain chips, salted" — pagina `foodstruct.com/food/plantain-chips`, FDC confermato tramite link FoodCentral). **14/17 nutrienti**: energia 531kcal/100g, proteine 2,3g, grassi 29,6g, carboidrati 63,8g, fibra 3,5g, calcio 9mg, ferro 0,97mg, zinco 0,37mg, magnesio 71mg, rame 0,2mg, selenio 0,4µg, vitamina C 32mg, folato 35µg, B12 0µg, vitamina K 29µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte, solo vitamina A totale 69µg).
+- **Analogia**: `food_platano_non_maturo_raw` (eseguito; stessa specie, platano fritto affettato). **Categoria dieta**: `plant_non_fruit` (platano fritto/salato, non frutta fresca nella definizione ristretta; B12 0 esclude latticini). `botanical-family=Musaceae`.
+
+```
+npm run add-food -- --fdc-id=173142 --food-id=food_chips_platano_salati \
+  --name-it="Chips di platano, salate" \
+  --matrix-id=chips_platano_salati --matrix-description-it="Chips di platano fritte, salate" \
+  --baseline-cooking-state=fried --analogy-food-id=food_platano_non_maturo_raw \
+  --botanical-family=Musaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173142 --food-id=food_chips_platano_salati \
+  --name-it="Chips di platano, salate" \
+  --matrix-id=chips_platano_salati --matrix-description-it="Chips di platano fritte, salate" \
+  --baseline-cooking-state=fried --analogy-food-id=food_platano_non_maturo_raw \
+  --botanical-family=Musaceae --diet-category=plant_non_fruit --apply
+```
+
+### Fudge al cioccolato, preparato da ricetta (senza noci) — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_fudge_cioccolato` (nuovo, zero occorrenze). FDC ID 167987 (**SR Legacy**, "Candies, fudge, chocolate, prepared-from-recipe" — pagina `foodstruct.com/food/fudge`, FDC confermato tramite link FoodCentral). **14/17 nutrienti**: energia 411kcal/100g, proteine 2,4g, grassi 10,4g, carboidrati 76,4g, fibra 1,7g, calcio 49mg, ferro 1,8mg, zinco 1,1mg, magnesio 36mg, rame 0,33mg, selenio 2,5µg, vitamina C 0mg, folato 4µg, B12 0,09µg, vitamina K 1,4µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente già usato per fudge/dolciumi al cioccolato con latticini nel 330° lotto). **Categoria dieta**: `egg_dairy` (cioccolato e burro/latte ingredienti non opzionali, B12 presente).
+
+```
+npm run add-food -- --fdc-id=167987 --food-id=food_fudge_cioccolato \
+  --name-it="Fudge al cioccolato, preparato da ricetta" \
+  --matrix-id=fudge_cioccolato --matrix-description-it="Fudge al cioccolato, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167987 --food-id=food_fudge_cioccolato \
+  --name-it="Fudge al cioccolato, preparato da ricetta" \
+  --matrix-id=fudge_cioccolato --matrix-description-it="Fudge al cioccolato, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Zuppa di broccoli e formaggio, in scatola, condensata — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_zuppa_broccoli_formaggio` (nuovo, zero occorrenze). FDC ID 171178 (**SR Legacy**, "Soup, broccoli cheese, canned, condensed, commercial" — pagina `getfoodfacts.com/food/soup-broccoli-cheese-canned-condensed-commercial-171178`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 87,0kcal/100g, proteine 2,10g, grassi 5,30g, carboidrati 7,70g, fibra 1,80g, calcio 41,0mg, ferro 0,30mg, zinco 0,26mg, magnesio 13,0mg, rame 0,030mg, selenio 1,50µg, vitamina C 2,00mg, folato 40,0µg, B12 0,020µg, vitamina K 51,8µg, beta-carotene 435µg, alfa-carotene/beta-criptoxantina 0µg.
