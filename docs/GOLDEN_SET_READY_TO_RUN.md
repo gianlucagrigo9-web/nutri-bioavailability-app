@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Bratwurst, maiale/manzo/tacchino, lite, affumicato — preparato 2026-12-12 dal task (317° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bratwurst_maiale_manzo_tacchino_lite` (nuovo, zero occorrenze). FDC ID 172958 (**SR Legacy**, "Bratwurst, pork, beef and turkey, lite, smoked" — pagina `getfoodfacts.com/food/bratwurst-pork-beef-and-turkey-lite-smoked-172958` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (vitamina K non riportata): energia 186kcal/100g, proteine 14,4g, grassi 13,5g, carboidrati 1,62g, fibra 0g, calcio 14,0mg, ferro 0,94mg, magnesio 14,0mg, zinco 2,68mg, rame 0,063mg, selenio 20,2µg, folato 5,00µg, B12 1,60µg, vitamina C 0mg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_bratwurst_di_vitello_cotto` (eseguito, lotto 72; salume misto di carne di categoria simile). **Categoria dieta**: `meat_fish` (salume di carne, nessuna ambiguità). **is-heme-iron**: sì.
+- **Varianti non riprese singolarmente**: FDC172956 "Bratwurst, beef and pork, smoked" → ⚠ fonte insufficiente (nessuna pagina getfoodfacts.com indicizzata, myfooddata senza FDC esplicito).
+
+```
+npm run add-food -- --fdc-id=172958 --food-id=food_bratwurst_maiale_manzo_tacchino_lite \
+  --name-it="Bratwurst, maiale/manzo/tacchino, lite, affumicato" \
+  --matrix-id=bratwurst_maiale_manzo_tacchino_lite --matrix-description-it="Bratwurst, salume misto lite affumicato" \
+  --baseline-cooking-state=smoked --analogy-food-id=food_bratwurst_di_vitello_cotto \
+  --diet-category=meat_fish --is-heme-iron
+```
+```
+npm run add-food -- --fdc-id=172958 --food-id=food_bratwurst_maiale_manzo_tacchino_lite \
+  --name-it="Bratwurst, maiale/manzo/tacchino, lite, affumicato" \
+  --matrix-id=bratwurst_maiale_manzo_tacchino_lite --matrix-description-it="Bratwurst, salume misto lite affumicato" \
+  --baseline-cooking-state=smoked --analogy-food-id=food_bratwurst_di_vitello_cotto \
+  --diet-category=meat_fish --is-heme-iron --apply
+```
+
 ### Premiscela secca per biscotti al latticello — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_premiscela_biscotti_latticello` (nuovo, zero occorrenze). FDC ID 174902 (**SR Legacy**, "Biscuits, plain or buttermilk, dry mix" — pagina `getfoodfacts.com/food/biscuits-plain-or-buttermilk-dry-mix-174902` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 428kcal/100g, proteine 8,00g, grassi 15,4g, carboidrati 63,4g, fibra 2,10g, calcio 179mg, ferro 2,77mg, magnesio 25,0mg, zinco 0,60mg, rame 0,15mg, selenio 7,50µg, folato 125µg, B12 0,39µg (non nullo, conferma presenza di latticello/latte), vitamina C 0,30mg, vitamina K 6,50µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
