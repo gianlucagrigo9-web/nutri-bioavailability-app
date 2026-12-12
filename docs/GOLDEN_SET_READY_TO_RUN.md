@@ -16,6 +16,106 @@
 
 ## Pronti
 
+### Bologna di manzo a ridotto contenuto di sodio — preparato 2026-12-12 dal task (314° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bologna_manzo_sodio_ridotto` (nuovo, zero occorrenze). FDC ID 168118 (**SR Legacy**, "Beef, bologna, reduced sodium" — pagina `getfoodfacts.com/food/beef-bologna-reduced-sodium-168118` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 310kcal, proteine 11,7g, grassi 28,4g, carboidrati 2,00g, fibra 0, calcio 12,0mg, ferro 1,40mg, magnesio 10,0mg, zinco 2,00mg, rame 0,030mg, selenio 11,7µg, vitamina C 0mg (esplicito), folato 5,00µg, B12 1,41µg, vitamina K 0,30µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (espliciti).
+- **Analogia**: `food_salame_raw` (eseguito; stessa categoria, salume di carne stagionato/affettato pronto al consumo). **Categoria dieta**: `meat_fish` (bologna di manzo, non ambiguo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=168118 --food-id=food_bologna_manzo_sodio_ridotto \
+  --name-it="Bologna di manzo, a ridotto contenuto di sodio" \
+  --matrix-id=bologna_manzo_sodio_ridotto --matrix-description-it="Bologna di manzo a ridotto contenuto di sodio, affettata, pronta al consumo" \
+  --baseline-cooking-state=cured_unheated --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168118 --food-id=food_bologna_manzo_sodio_ridotto \
+  --name-it="Bologna di manzo, a ridotto contenuto di sodio" \
+  --matrix-id=bologna_manzo_sodio_ridotto --matrix-description-it="Bologna di manzo a ridotto contenuto di sodio, affettata, pronta al consumo" \
+  --baseline-cooking-state=cured_unheated --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Popcorn da microonde, a basso contenuto di grassi e sodio — preparato 2026-12-12 dal task (314° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_popcorn_microonde_basso_grasso_sodio` (nuovo, zero occorrenze). FDC ID 168139 (**SR Legacy**, "Popcorn, microwave, low fat and sodium" — pagina `getfoodfacts.com/food/popcorn-microwave-low-fat-and-sodium-168139` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 429kcal, proteine 12,6g, grassi 9,50g, carboidrati 73,4g, fibra 14,2g, calcio 11,0mg, ferro 2,28mg, magnesio 151mg, zinco 3,83mg, rame 0,55mg, selenio 8,60µg, vitamina C 0mg (esplicito), folato 17,0µg, B12 0 (esplicito), vitamina K 15,7µg, beta-carotene 66,0µg, alfa-carotene 43,0µg, beta-criptoxantina 0.
+- **Analogia**: `food_popcorn_raw` (eseguito; stesso alimento base, popcorn soffiato). **Categoria dieta**: `plant_non_fruit` (cereale, non ambiguo). Carotenoid-matrix-state `cooked_or_disrupted` per coerenza con la voce popcorn già eseguita (mais soffiato, matrice disgregata dal calore).
+
+```
+npm run add-food -- --fdc-id=168139 --food-id=food_popcorn_microonde_basso_grasso_sodio \
+  --name-it="Popcorn da microonde, a basso contenuto di grassi e sodio" \
+  --matrix-id=popcorn_microonde_basso_grasso_sodio --matrix-description-it="Popcorn da microonde a basso contenuto di grassi e sodio, soffiato" \
+  --baseline-cooking-state=popped --analogy-food-id=food_popcorn_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168139 --food-id=food_popcorn_microonde_basso_grasso_sodio \
+  --name-it="Popcorn da microonde, a basso contenuto di grassi e sodio" \
+  --matrix-id=popcorn_microonde_basso_grasso_sodio --matrix-description-it="Popcorn da microonde a basso contenuto di grassi e sodio, soffiato" \
+  --baseline-cooking-state=popped --analogy-food-id=food_popcorn_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Gravy di pollo, disidratato in polvere — preparato 2026-12-12 dal task (314° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gravy_pollo_secco` (nuovo, zero occorrenze). FDC ID 171567 (**SR Legacy**, "Gravy, chicken, dry" — nessuna pagina getfoodfacts.com dedicata trovata; pagina `freefoodlabels.com/usda-nutrition-facts/nutrition-facts-gravy-chicken-dry.html` con nome esattamente corrispondente, che riporta il numero 171567 etichettandolo pero' "NBD ID" anziche' "FDC ID" — verificato contro `docs/USDA_CHECKLIST.csv` che l'ndb_number di questa riga e' 6120, diverso da 171567: l'etichetta del sito e' quindi un refuso, il numero mostrato e' comunque il nostro FDC target). **13/17 nutrienti**: energia 381kcal, proteine 11,3g, grassi 9,73g, carboidrati 62,1g, calcio 146mg, ferro 1,33mg, magnesio 40,0mg, zinco 1,39mg, rame 0,112mg, selenio 5,20µg, vitamina C 0,60mg, folato 136µg DFE, B12 0,480µg. **Mancano**: fibra, vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati dalla fonte) — stesso pattern di assenza gia' visto per il gravy di manzo Heinz gia' eseguito.
+- **Analogia**: `food_gravy_di_pollo` (eseguito; stessa categoria esatta, gravy di pollo). **Categoria dieta**: `meat_fish` (gravy a base di brodo/grasso di pollo, non ambiguo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=171567 --food-id=food_gravy_pollo_secco \
+  --name-it="Gravy di pollo, disidratato in polvere" \
+  --matrix-id=gravy_pollo_secco --matrix-description-it="Gravy di pollo disidratato, preparato da miscela in polvere" \
+  --baseline-cooking-state=dried --analogy-food-id=food_gravy_di_pollo \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171567 --food-id=food_gravy_pollo_secco \
+  --name-it="Gravy di pollo, disidratato in polvere" \
+  --matrix-id=gravy_pollo_secco --matrix-description-it="Gravy di pollo disidratato, preparato da miscela in polvere" \
+  --baseline-cooking-state=dried --analogy-food-id=food_gravy_di_pollo \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Cioccolatini KRACKEL, cioccolato al latte con riso soffiato croccante — preparato 2026-12-12 dal task (314° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_krackel_crisp_riso` (nuovo, zero occorrenze). FDC ID 167993 (**SR Legacy**, "Candies, KRACKEL Chocolate Bar" — pagina `getfoodfacts.com/food/candies-krackel-chocolate-bar-167993` dedicata, FDC confermato esplicitamente, release 2026-04-30). **12/17 nutrienti**: energia 523kcal, proteine 6,62g, grassi 26,6g, carboidrati 64,3g, fibra 2,20g, calcio 158mg, ferro 1,06mg, magnesio 13,0mg, zinco 0,49mg, rame 0,020mg, selenio 3,50µg, vitamina C 0,80mg, folato 6,00µg. **Mancano**: B12, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla pagina).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa categoria, cioccolato al latte con inclusione croccante). **Categoria dieta**: `egg_dairy` (cioccolato al latte, contiene latticini, vegetariano non vegano, non ambiguo). Nessun flag heme-iron.
+
+```
+npm run add-food -- --fdc-id=167993 --food-id=food_cioccolato_krackel_crisp_riso \
+  --name-it="Cioccolatini KRACKEL, cioccolato al latte con riso soffiato croccante" \
+  --matrix-id=cioccolato_krackel_crisp_riso --matrix-description-it="Barretta di cioccolato al latte con riso soffiato croccante, confezionata" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167993 --food-id=food_cioccolato_krackel_crisp_riso \
+  --name-it="Cioccolatini KRACKEL, cioccolato al latte con riso soffiato croccante" \
+  --matrix-id=cioccolato_krackel_crisp_riso --matrix-description-it="Barretta di cioccolato al latte con riso soffiato croccante, confezionata" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Panino da colazione JIMMY DEAN, salsiccia uovo e formaggio, surgelato non preparato — preparato 2026-12-12 dal task (314° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_panino_colazione_salsiccia_uovo_formaggio_jimmy_dean` (nuovo, zero occorrenze). FDC ID 169784 (**SR Legacy**, "JIMMY DEAN, Sausage, Egg, and Cheese Breakfast Biscuit, frozen, unprepared" — nessuna pagina getfoodfacts.com dedicata trovata; pagina `freefoodlabels.com/usda-nutrition-facts/nutrition-facts-jimmy-dean-sausage-egg-and-cheese-breakfast-biscuit-frozen-unprepared.html` con nome esattamente corrispondente, numero 169784 etichettato "NBD ID" anziche' "FDC ID" — stesso refuso di etichetta gia' verificato per il gravy di pollo in questa stessa coda, numero comunque confermato come il nostro FDC target dal nome identico). **13/17 nutrienti**: energia 328kcal, proteine 9,29g, grassi 22,9g, carboidrati 21,1g, fibra 2,0g, calcio 137mg, ferro 1,84mg, magnesio 15mg, zinco 0,94mg, rame 0,068mg, selenio 17,7µg, folato 52µg, B12 0,64µg. **Mancano**: vitamina C, vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati dalla fonte).
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguito; componente dominante per il contributo di ferro eme, panino composito con salsiccia di maiale, uovo e formaggio). **Categoria dieta**: `meat_fish` (contiene salsiccia di maiale, non vegetariano, non ambiguo). **is-heme-iron**: sì (per il componente di salsiccia).
+
+```
+npm run add-food -- --fdc-id=169784 --food-id=food_panino_colazione_salsiccia_uovo_formaggio_jimmy_dean \
+  --name-it="Panino da colazione JIMMY DEAN, salsiccia uovo e formaggio, surgelato non preparato" \
+  --matrix-id=panino_colazione_salsiccia_uovo_formaggio_jimmy_dean --matrix-description-it="Panino da colazione surgelato con salsiccia di maiale, uovo e formaggio, non preparato" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169784 --food-id=food_panino_colazione_salsiccia_uovo_formaggio_jimmy_dean \
+  --name-it="Panino da colazione JIMMY DEAN, salsiccia uovo e formaggio, surgelato non preparato" \
+  --matrix-id=panino_colazione_salsiccia_uovo_formaggio_jimmy_dean --matrix-description-it="Panino da colazione surgelato con salsiccia di maiale, uovo e formaggio, non preparato" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Cioccolatini REESESTICKS, cialde croccanti al burro d'arachidi e cioccolato al latte — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cioccolato_reesesticks_burro_arachidi` (nuovo, zero occorrenze). FDC ID 169628 (**SR Legacy**, "Candies, HERSHEY, REESESTICKS crispy wafers, peanut butter, milk chocolate" — pagina `getfoodfacts.com/food/candies-hershey-reesesticks-crispy-wafers-peanut-butter-milk-chocolate-169628` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 521kcal, proteine 9,53g, grassi 31,3g, carboidrati 55,4g, fibra 3,30g, calcio 70,0mg, ferro 1,30mg, magnesio 49,0mg, zinco 0,99mg, rame 0,20mg, selenio 0,70µg, vitamina C 0,60mg, folato 40,0µg, B12 0,15µg, vitamina K 5,90µg, beta-carotene 4,00µg, alfa-carotene 0, beta-criptoxantina 0 (espliciti).
