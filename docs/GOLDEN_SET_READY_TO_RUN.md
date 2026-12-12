@@ -146,6 +146,50 @@ npm run add-food -- --fdc-id=167579 --food-id=food_fudge_vaniglia_ricetta \
 
 ---
 
+### Popcorn gusto formaggio — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_popcorn_gusto_formaggio` (nuovo, zero occorrenze). FDC ID 167960 (**SR Legacy**, "Snacks, popcorn, cheese-flavor" — pagina `getfoodfacts.com/food/snacks-popcorn-cheese-flavor-167960`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 526kcal/100g, proteine 9,30g, grassi 33,2g, carboidrati 51,6g, fibra 9,90g, calcio 113mg, ferro 2,24mg, zinco 2,01mg, magnesio 91,0mg, rame 0,14mg, selenio 12,0µg, vitamina C 0,50mg, folato 11,0µg, B12 0,53µg, vitamina K 8,20µg, beta-carotene 62,0µg, alfa-carotene 40,0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguito; il formaggio è l'ingrediente non opzionale che caratterizza il gusto, B12 0,53µg conferma presenza significativa di latticino). **Categoria dieta**: `egg_dairy` (formaggio non opzionale).
+
+```
+npm run add-food -- --fdc-id=167960 --food-id=food_popcorn_gusto_formaggio \
+  --name-it="Popcorn, gusto formaggio" \
+  --matrix-id=popcorn_gusto_formaggio --matrix-description-it="Popcorn, gusto formaggio" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167960 --food-id=food_popcorn_gusto_formaggio \
+  --name-it="Popcorn, gusto formaggio" \
+  --matrix-id=popcorn_gusto_formaggio --matrix-description-it="Popcorn, gusto formaggio" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Caramelle gommose senza zucchero, dietetiche (sorbitolo) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_gommose_senza_zucchero_sorbitolo` (nuovo, zero occorrenze). FDC ID 169061 (**SR Legacy**, "Candies, gum drops, no sugar or low calorie (sorbitol)" — pagina `getfoodfacts.com/food/candies-gum-drops-no-sugar-or-low-calorie-sorbitol-169061`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 354kcal/100g, proteine 0g, grassi 0,20g, carboidrati 88,1g, fibra 0g, calcio 0mg, ferro 0mg, zinco 0mg, magnesio 0mg, rame 0mg, selenio 0,50µg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_sciroppo_di_mais_raw` (eseguito; stesso precedente usato per le caramelle di frutta del 331° lotto). **Categoria dieta**: `plant_non_fruit` (proteine 0g esclude gelatina animale — tipica di gumdrops a base di amido/pectina/gomma, non gelatina).
+
+```
+npm run add-food -- --fdc-id=169061 --food-id=food_caramelle_gommose_senza_zucchero_sorbitolo \
+  --name-it="Caramelle gommose senza zucchero, dietetiche (sorbitolo)" \
+  --matrix-id=caramelle_gommose_senza_zucchero_sorbitolo --matrix-description-it="Caramelle gommose senza zucchero, dietetiche (dolcificate con sorbitolo)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169061 --food-id=food_caramelle_gommose_senza_zucchero_sorbitolo \
+  --name-it="Caramelle gommose senza zucchero, dietetiche (sorbitolo)" \
+  --matrix-id=caramelle_gommose_senza_zucchero_sorbitolo --matrix-description-it="Caramelle gommose senza zucchero, dietetiche (dolcificate con sorbitolo)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Fudge al cioccolato con noci, preparato da ricetta — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_fudge_cioccolato_con_noci` (nuovo, zero occorrenze). FDC ID 167988 (**SR Legacy**, "Candies, fudge, chocolate, with nuts, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-fudge-chocolate-with-nuts-prepared-from-recipe-167988`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 460kcal/100g, proteine 4,38g, grassi 18,9g, carboidrati 68,2g, fibra 2,50g, calcio 57,0mg, ferro 1,97mg, zinco 1,43mg, magnesio 55,0mg, rame 0,53mg, selenio 2,90µg, vitamina C 0,20mg, folato 16,0µg, B12 0,070µg, vitamina K 1,60µg, beta-carotene 10,0µg, alfa-carotene/beta-criptoxantina 0µg.
