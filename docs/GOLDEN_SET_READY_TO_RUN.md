@@ -14,6 +14,26 @@
 
 ---
 
+### Taquitos surgelati, pollo e formaggio, scaldati al forno — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_taquitos_pollo_formaggio` (nuovo, zero occorrenze). FDC ID 169771 (**SR Legacy**, "Taquitos, frozen, chicken and cheese, oven-heated" — pagina `getfoodfacts.com/food/taquitos-frozen-chicken-and-cheese-oven-heated-169771` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 284kcal/100g, proteine 9,21g, grassi 12,5g, carboidrati 33,6g, fibra 2,90g, calcio 104mg, ferro 2,47mg, zinco 0,71mg, magnesio 24,0mg, rame 0,10mg, selenio 16,7µg, vitamina C 0mg, folato 68,0µg, B12 0,18µg, vitamina K 16,9µg, beta-carotene 63,0µg, alfa-carotene 1,00µg, beta-criptoxantina 26,0µg.
+- **Analogia**: `food_pollo_carne_scura_cotta` (eseguito; componente di pollo cotto dominante nel piatto). **Categoria dieta**: `meat_fish` (pollo presente, ingrediente animale obbligatorio).
+
+```
+npm run add-food -- --fdc-id=169771 --food-id=food_taquitos_pollo_formaggio \
+  --name-it="Taquitos surgelati, pollo e formaggio, scaldati al forno" \
+  --matrix-id=taquitos_pollo_formaggio --matrix-description-it="Taquitos surgelati, pollo e formaggio, scaldati al forno" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_scura_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169771 --food-id=food_taquitos_pollo_formaggio \
+  --name-it="Taquitos surgelati, pollo e formaggio, scaldati al forno" \
+  --matrix-id=taquitos_pollo_formaggio --matrix-description-it="Taquitos surgelati, pollo e formaggio, scaldati al forno" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_scura_cotta \
+  --diet-category=meat_fish --apply
+```
+
 ### Pane di crusca d'avena — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pane_crusca_avena` (nuovo, zero occorrenze). FDC ID 172676 (**SR Legacy**, "Bread, oat bran" — pagina `getfoodfacts.com/food/bread-oat-bran-172676` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 236kcal/100g, proteine 10,4g, grassi 4,40g, carboidrati 39,8g, fibra 4,50g, calcio 65,0mg, ferro 3,12mg, zinco 0,89mg, magnesio 35,0mg, rame 0,14mg, selenio 30,0µg, vitamina C 0mg, folato 81,0µg, B12 0µg, vitamina K 1,20µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
