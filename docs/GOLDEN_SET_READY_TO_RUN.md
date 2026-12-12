@@ -14,6 +14,94 @@
 
 ---
 
+### Torta pan di zenzero, preparata da ricetta (con uovo/burro/latte) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_pan_di_zenzero_da_ricetta` (nuovo, zero occorrenze — distinto da `food_torta_pan_di_zenzero_mix_secco` FDC172701 già pronto, che è il mix secco NON preparato). FDC ID 172702 (**SR Legacy**, "Cake, gingerbread, prepared from recipe" — pagina `getfoodfacts.com/food/cake-gingerbread-prepared-from-recipe-172702`, FDC confermato esplicitamente). **13/17 nutrienti**: energia 356kcal/100g, proteine 3,90g, grassi 16,4g, carboidrati 49,2g, calcio 71,0mg, ferro 2,88mg, zinco 0,39mg, magnesio 70,0mg, rame 0,20mg, selenio 16,3µg, vitamina C 0,10mg, folato 33,0µg, B12 0,060µg. Mancanti: fibra (dato dichiarato inaffidabile dalla fonte stessa, non un numero verificato), vitamina K, beta-carotene, alfa-carotene/beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente già usato per i dolci da forno a base di latticini/uova in questo progetto, es. coffeecake 331° lotto). **Categoria dieta**: `egg_dairy` (uovo/burro/latte ingredienti non opzionali della ricetta, B12 0,060µg lo conferma — a differenza del mix secco FDC172701 dove B12=0).
+
+```
+npm run add-food -- --fdc-id=172702 --food-id=food_torta_pan_di_zenzero_da_ricetta \
+  --name-it="Torta pan di zenzero, preparata da ricetta" \
+  --matrix-id=torta_pan_di_zenzero_da_ricetta --matrix-description-it="Torta pan di zenzero, preparata da ricetta (con uovo, burro e latte)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172702 --food-id=food_torta_pan_di_zenzero_da_ricetta \
+  --name-it="Torta pan di zenzero, preparata da ricetta" \
+  --matrix-id=torta_pan_di_zenzero_da_ricetta --matrix-description-it="Torta pan di zenzero, preparata da ricetta (con uovo, burro e latte)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda malto naturale in polvere, a base latte — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_malto_naturale_polvere_dairy_based` (nuovo, zero occorrenze). FDC ID 173220 (**SR Legacy**, "Beverages, Malted drink mix, natural, powder, dairy based" — pagina `getfoodfacts.com/food/beverages-malted-drink-mix-natural-powder-dairy-based-173220`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 428kcal/100g, proteine 14,3g, grassi 9,52g, carboidrati 71,2g, fibra 0,10g, calcio 298mg, ferro 0,70mg, zinco 0,99mg, magnesio 93,0mg, rame 0,20mg, selenio 16,4µg, vitamina C 2,90mg, folato 46,0µg, B12 0,80µg, vitamina K 5,40µg, beta-carotene 11,0µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente già usato per la bevanda malto-cioccolato con latte intero del 331° lotto — qui "dairy based" senza cacao, ma stessa base latte/malto). **Categoria dieta**: `egg_dairy` (latte in polvere non opzionale, "dairy based" esplicito nel nome, B12 0,80µg lo conferma).
+
+```
+npm run add-food -- --fdc-id=173220 --food-id=food_bevanda_malto_naturale_polvere_dairy_based \
+  --name-it="Bevanda malto naturale in polvere, a base latte" \
+  --matrix-id=bevanda_malto_naturale_polvere_dairy_based --matrix-description-it="Bevanda malto naturale in polvere, a base latte (non ricostituita)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173220 --food-id=food_bevanda_malto_naturale_polvere_dairy_based \
+  --name-it="Bevanda malto naturale in polvere, a base latte" \
+  --matrix-id=bevanda_malto_naturale_polvere_dairy_based --matrix-description-it="Bevanda malto naturale in polvere, a base latte (non ricostituita)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Popcorn caramellato con arachidi — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_popcorn_caramellato_con_arachidi` (nuovo, zero occorrenze). FDC ID 167551 (**SR Legacy**, "Snacks, popcorn, caramel-coated, with peanuts" — pagina `getfoodfacts.com/food/snacks-popcorn-caramel-coated-with-peanuts-167551`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 400kcal/100g, proteine 6,40g, grassi 7,80g, carboidrati 80,7g, fibra 3,80g, calcio 66,0mg, ferro 3,91mg, zinco 1,24mg, magnesio 80,0mg, rame 0,30mg, selenio 3,90µg, vitamina C 0mg, folato 16,0µg, B12 0µg, vitamina K 3,90µg, beta-carotene 35,0µg, alfa-carotene 23,0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_popcorn_raw` (eseguito; stesso ingrediente base, qui con copertura di caramello e arachidi). B12 0µg conferma nessun ingrediente di origine animale significativo (niente burro in quantità rilevante). **Categoria dieta**: `plant_non_fruit` (mais soffiato + arachidi + zucchero caramellato, nessun ingrediente animale confermato). Botanical-family omesso: ingrediente composito mais/arachidi, nessuna famiglia botanica unica rappresentativa.
+
+```
+npm run add-food -- --fdc-id=167551 --food-id=food_popcorn_caramellato_con_arachidi \
+  --name-it="Popcorn caramellato con arachidi" \
+  --matrix-id=popcorn_caramellato_con_arachidi --matrix-description-it="Popcorn caramellato con arachidi" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_popcorn_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167551 --food-id=food_popcorn_caramellato_con_arachidi \
+  --name-it="Popcorn caramellato con arachidi" \
+  --matrix-id=popcorn_caramellato_con_arachidi --matrix-description-it="Popcorn caramellato con arachidi" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_popcorn_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Brodo di pollo in cubetti, disidratato (dado) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_brodo_di_pollo_cubetti_disidratato` (nuovo, zero occorrenze). FDC ID 171563 (**SR Legacy**, "Soup, chicken broth cubes, dry" — pagina `getfoodfacts.com/food/soup-chicken-broth-cubes-dry-171563`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 198kcal/100g, proteine 14,6g, grassi 4,70g, carboidrati 23,5g, fibra 0g, calcio 190mg, ferro 1,87mg, zinco 0,20mg, magnesio 56,0mg, rame 0mg, selenio 27,9µg, vitamina C 1,00mg, folato 32,0µg, B12 0,30µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_brodo_di_pollo` (eseguito; stesso alimento base, qui in forma disidratata/concentrata in cubetti). **Categoria dieta**: `meat_fish` (dado a base di pollo, B12 0,30µg lo conferma — vegetariano NO).
+
+```
+npm run add-food -- --fdc-id=171563 --food-id=food_brodo_di_pollo_cubetti_disidratato \
+  --name-it="Brodo di pollo in cubetti, disidratato (dado)" \
+  --matrix-id=brodo_di_pollo_cubetti_disidratato --matrix-description-it="Brodo di pollo in cubetti, disidratato (dado), non ricostituito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_brodo_di_pollo \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171563 --food-id=food_brodo_di_pollo_cubetti_disidratato \
+  --name-it="Brodo di pollo in cubetti, disidratato (dado)" \
+  --matrix-id=brodo_di_pollo_cubetti_disidratato --matrix-description-it="Brodo di pollo in cubetti, disidratato (dado), non ricostituito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_brodo_di_pollo \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Fudge al cioccolato con noci, preparato da ricetta — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_fudge_cioccolato_con_noci` (nuovo, zero occorrenze). FDC ID 167988 (**SR Legacy**, "Candies, fudge, chocolate, with nuts, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-fudge-chocolate-with-nuts-prepared-from-recipe-167988`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 460kcal/100g, proteine 4,38g, grassi 18,9g, carboidrati 68,2g, fibra 2,50g, calcio 57,0mg, ferro 1,97mg, zinco 1,43mg, magnesio 55,0mg, rame 0,53mg, selenio 2,90µg, vitamina C 0,20mg, folato 16,0µg, B12 0,070µg, vitamina K 1,60µg, beta-carotene 10,0µg, alfa-carotene/beta-criptoxantina 0µg.
