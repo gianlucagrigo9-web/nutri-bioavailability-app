@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Involtino primavera (egg roll) di maiale, refrigerato, riscaldato — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_involtino_primavera_maiale_riscaldato` (nuovo, zero occorrenze). FDC ID 172103 (**SR Legacy**, "Egg rolls, pork, refrigerated, heated" — pagina `getfoodfacts.com/food/egg-rolls-pork-refrigerated-heated-172103` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 227kcal, proteine 9,94g, grassi 8,18g, carboidrati 28,5g, fibra 0g (esplicito), calcio 34,0mg, ferro 1,55mg, magnesio 20,0mg, zinco 0,90mg, rame 0,092mg, selenio 22,8µg, vitamina C 29,3mg, folato 80,0µg, B12 0,15µg, vitamina K 22,6µg, beta-carotene 3845µg, alfa-carotene 1674µg (beta-criptoxantina 0 esplicito).
+- **Analogia**: `food_lonza_di_maiale_cotta` (eseguito; piatto composito con ripieno di maiale cotto, stessa specie — stesso schema già usato per impanati/composti di carne, es. nuggets di pollo). **Categoria dieta**: `meat_fish` (ripieno di maiale, non ambiguo — il ripieno di carne determina la categoria indipendentemente dall'eventuale uovo nell'involucro).
+
+```
+npm run add-food -- --fdc-id=172103 --food-id=food_involtino_primavera_maiale_riscaldato \
+  --name-it="Involtino primavera (egg roll) di maiale, refrigerato, riscaldato" \
+  --matrix-id=involtino_primavera_maiale --matrix-description-it="Involtino primavera con ripieno di maiale e verdure, refrigerato, riscaldato" \
+  --baseline-cooking-state=heated --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172103 --food-id=food_involtino_primavera_maiale_riscaldato \
+  --name-it="Involtino primavera (egg roll) di maiale, refrigerato, riscaldato" \
+  --matrix-id=involtino_primavera_maiale --matrix-description-it="Involtino primavera con ripieno di maiale e verdure, refrigerato, riscaldato" \
+  --baseline-cooking-state=heated --analogy-food-id=food_lonza_di_maiale_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Chorizo di maiale, cotto in padella — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_chorizo_maiale_cotto_padella` (nuovo, zero occorrenze). FDC ID 746781 (**Foundation**, "Sausage, pork, chorizo, link or ground, cooked, pan-fried" — pagina `getfoodfacts.com/food/sausage-pork-chorizo-link-or-ground-cooked-pan-fried-332864` confermata mostrare esplicitamente FDC 746781, release 2026-04-30). **12/17 nutrienti** (per 100g): energia 346kcal, proteine 19,3g, grassi 28,1g, carboidrati 2,63g, calcio 37,0mg, ferro 2,34mg, magnesio 30,1mg, zinco 2,19mg, rame 0,13mg, selenio 25,9µg, folato 10,0µg, B12 1,21µg, vitamina K 6,00µg (fillochinone; +16,8µg menachinone-4). **Mancano**: fibra (dichiarata "non dichiarata" in etichetta, non un valore misurato affidabile), vitamina C, beta-carotene, altri carotenoidi provitamina A (non riportati).
