@@ -14,6 +14,68 @@
 
 ---
 
+### Salsiccia di maiale, a ridotto contenuto di grassi, cotta in padella — preparato 2026-12-12 dal task (328° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_di_maiale_ridotto_grassi_cotta` (nuovo, zero occorrenze). FDC ID 171636 (**SR Legacy**, "Pork sausage, link/patty, reduced fat, cooked, pan-fried" — corroborato da due fonti indipendenti che citano lo stesso numero nell'URL, myfooddata.com/171636 e fittestme.ai/.../171636). **17/17 nutrienti**: energia 267kcal/100g, proteine 21,0g, grassi 20,4g, carboidrati 0,15g, fibra 0g, calcio 19,1mg, ferro 1,9mg, zinco 3,2mg, magnesio 22,0mg, rame 0,08mg, selenio 30,0µg, vitamina C 0mg, folato 1,0µg, B12 1,16µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguito; stesso prodotto base, maiale in salsiccia, differisce solo per riduzione grassi e stato di cottura). **Categoria dieta**: `meat_fish` (B12 1,16µg conferma origine animale). `is-heme-iron`.
+- **Variante non lavorata separatamente** (stesso gruppo prodotto, salsiccia di maiale con grado di grasso/sodio diverso — non moltiplicare): ⚠ FDC 171635 "Pork sausage, link/patty, reduced fat, unprepared" (stesso prodotto crudo, variante di stato di cottura), ⚠ FDC 172934 "Pork sausage, link/patty, unprepared" (versione normale non a ridotto contenuto di grassi), ⚠ FDC 173882 "Pork sausage, reduced sodium, cooked" (variante sodio) — tutte variante di gruppo, rappresentante FDC 171636.
+
+```
+npm run add-food -- --fdc-id=171636 --food-id=food_salsiccia_di_maiale_ridotto_grassi_cotta \
+  --name-it="Salsiccia di maiale, a ridotto contenuto di grassi, cotta in padella" \
+  --matrix-id=salsiccia_di_maiale_ridotto_grassi_cotta --matrix-description-it="Salsiccia di maiale, a ridotto contenuto di grassi, cotta in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171636 --food-id=food_salsiccia_di_maiale_ridotto_grassi_cotta \
+  --name-it="Salsiccia di maiale, a ridotto contenuto di grassi, cotta in padella" \
+  --matrix-id=salsiccia_di_maiale_ridotto_grassi_cotta --matrix-description-it="Salsiccia di maiale, a ridotto contenuto di grassi, cotta in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Caramelle mou (caramel) — preparato 2026-12-12 dal task (328° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle` (nuovo, zero occorrenze). FDC ID 167974 (**SR Legacy**, "Candies, caramels" — pagina `getfoodfacts.com/food/candies-caramels-167974`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 382kcal/100g, proteine 4,60g, grassi 8,10g, carboidrati 77,0g, fibra 0g, calcio 138mg, ferro 0,14mg, zinco 0,44mg, magnesio 17,0mg, rame 0,018mg, selenio 1,80µg, vitamina C 0,40mg, folato 4,00µg, B12 0,30µg, vitamina K 1,80µg, beta-carotene 2,00µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso tipo di dolciume a base di latte/burro, calcio 138mg e B12 0,30µg confermano il latte come ingrediente). **Categoria dieta**: `egg_dairy` (latte/burro — vegetariano sì, vegano no). `matrix-category-calcium=medium_oxalate` (come l'analogia).
+- **Variante non lavorata separatamente**: ⚠ FDC 167566 "Candies, caramels, chocolate-flavor roll" — variante di gusto dello stesso prodotto base, rappresentante FDC 167974.
+
+```
+npm run add-food -- --fdc-id=167974 --food-id=food_caramelle \
+  --name-it="Caramelle mou (caramel)" \
+  --matrix-id=caramelle --matrix-description-it="Caramelle mou (caramel)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167974 --food-id=food_caramelle \
+  --name-it="Caramelle mou (caramel)" \
+  --matrix-id=caramelle --matrix-description-it="Caramelle mou (caramel)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
+### Torta Angel Food, confezionata (prodotta commercialmente) — preparato 2026-12-12 dal task (328° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_angel_food` (nuovo, zero occorrenze). FDC ID 172694 (**SR Legacy**, "Cake, angelfood, commercially prepared" — pagina `nutritionfactlabel.com/nutrition-database/angel-food-cake/`, FDC confermato esplicitamente insieme al dataType SR Legacy). **13/17 nutrienti**: energia 258kcal/100g, proteine 5,9g, grassi 0,8g, carboidrati 57,8g, fibra 1,5g, calcio 140mg, ferro 0,52mg, zinco 0,07mg, magnesio 12mg, rame 0,08mg, selenio 7,3µg, vitamina C 0mg, folato 57µg (DFE), B12 0,06µg. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_albume_uovo_raw` (eseguito; la torta angel food è per definizione a base di albume d'uovo montato, zero tuorlo/grassi aggiunti — grassi 0,8g/100g conferma assenza di burro, B12 0,06µg conferma la presenza di uovo). **Categoria dieta**: `egg_dairy` (uovo — vegetariano sì, vegano no; ingrediente non opzionale, è la definizione stessa del dolce).
+
+```
+npm run add-food -- --fdc-id=172694 --food-id=food_torta_angel_food \
+  --name-it="Torta Angel Food, confezionata (prodotta commercialmente)" \
+  --matrix-id=torta_angel_food --matrix-description-it="Torta Angel Food, confezionata (prodotta commercialmente)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172694 --food-id=food_torta_angel_food \
+  --name-it="Torta Angel Food, confezionata (prodotta commercialmente)" \
+  --matrix-id=torta_angel_food --matrix-description-it="Torta Angel Food, confezionata (prodotta commercialmente)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Pane, di grano — preparato 2026-12-12 dal task (327° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pane_di_grano` (nuovo, zero occorrenze). FDC ID 172686 (**SR Legacy**, "Bread, wheat" — pagina `foodstruct.com/food/bread-wheat`, References con link diretto a `fdc.nal.usda.gov/food-details/172686/nutrients`, FDC confermato). **14/17 nutrienti**: energia 267kcal/100g, proteine 10,7g, grassi 3,20g, carboidrati 48,7g, fibra 4,00g, calcio 133mg, ferro 3,50mg, zinco 1,20mg, magnesio 45,0mg, rame 0,16mg, selenio 29,0µg, vitamina C 0,20mg, folato 85,0µg, B12 0µg, vitamina K 4,90µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
