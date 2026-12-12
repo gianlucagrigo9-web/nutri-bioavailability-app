@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Snack multicereali SUNCHIPS, gusto originale — preparato 2026-12-12 dal task (317° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_snack_sunchips_originale` (nuovo, zero occorrenze). FDC ID 174784 (**SR Legacy**, "Snacks, FRITOLAY, SUNCHIPS, Multigrain Snack, original flavor" — pagina `getfoodfacts.com/food/snacks-fritolay-sunchips-multigrain-snack-original-flavor-174784` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 491kcal/100g, proteine 7,95g, grassi 21,1g, carboidrati 67,3g, fibra 8,80g, calcio 20,0mg, ferro 1,74mg, magnesio 76,0mg, zinco 1,65mg, rame 0,23mg, selenio 12,2µg, folato 25,0µg, B12 0µg (coerente con assenza di latticini), vitamina C 0mg, vitamina K 2,40µg (fillochinone), beta-carotene 29,0µg, alfa-carotene 19,0µg, beta-criptoxantina 0.
+- **Analogia**: `food_pane_azzimo` (eseguito, lotto 12; prodotto da forno a base di cereali integrali, categoria simile in assenza di uno snack multicereali già presente). **Categoria dieta**: `plant_non_fruit` (snack multicereali, nessun ingrediente animale, B12 nullo).
+- **Varianti non riprese singolarmente**: FDC174789 "Harvest Cheddar flavor" e FDC174788 "French onion flavor" → ⚠ variante di `food_snack_sunchips_originale` (stessa base multicereali, solo aromatizzazione diversa).
+
+```
+npm run add-food -- --fdc-id=174784 --food-id=food_snack_sunchips_originale \
+  --name-it="Snack multicereali SUNCHIPS, gusto originale" \
+  --matrix-id=snack_sunchips_originale --matrix-description-it="Snack multicereali (mais/grano/riso), gusto originale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174784 --food-id=food_snack_sunchips_originale \
+  --name-it="Snack multicereali SUNCHIPS, gusto originale" \
+  --matrix-id=snack_sunchips_originale --matrix-description-it="Snack multicereali (mais/grano/riso), gusto originale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Snack di patate disidratate, chips semplici — preparato 2026-12-12 dal task (317° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_patatine_chips_disidratate_semplici` (nuovo, zero occorrenze). FDC ID 168853 (**SR Legacy**, "Snack, potato chips, made from dried potatoes, plain" — pagina `getfoodfacts.com/food/snack-potato-chips-made-from-dried-potatoes-plain-168853` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 545kcal/100g, proteine 4,62g, grassi 35,3g, carboidrati 55,4g, fibra 2,90g, calcio 17,0mg, ferro 0,80mg, magnesio 40,0mg, zinco 0,58mg, rame 0,14mg, selenio 0,40µg, folato 19,0µg, B12 0µg (coerente con assenza di latticini), vitamina C 1,20mg, vitamina K 7,20µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
