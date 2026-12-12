@@ -58,6 +58,28 @@ npm run add-food -- --fdc-id=171632 --food-id=food_salsiccia_maiale_tacchino_pre
 
 ---
 
+### Bevanda nutrizionale BOOST PLUS, NESTLE, pronta al consumo — preparato 2026-12-13 dal task (333° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_nutrizionale_boost_plus` (nuovo, zero occorrenze). FDC ID 173169 (**SR Legacy**, "Beverages, NESTLE, Boost plus, nutritional drink, ready-to-drink" — pagina `getfoodfacts.com/food/beverages-nestle-boost-plus-nutritional-drink-ready-to-drink-173169` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 138kcal/100g, proteine 5,38g, grassi 5,38g, carboidrati 17,3g, fibra 1,20g, calcio 135mg, ferro 1,73mg, zinco 1,73mg, magnesio 38,0mg, rame 0,19mg, selenio 6,70µg, vitamina C 23,1mg, folato 38,0µg (folato DFE 65,0µg — differenza compatibile con acido folico sintetico aggiunto), B12 0,81µg, vitamina K 12,3µg, beta-carotene 144µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_latte_cioccolato_scremato_fortificato` (eseguito; bevanda a base di latte, fortificata con vitamine/minerali, stessa categoria merceologica). **Categoria dieta**: `egg_dairy` (base latte/proteine del latte, non opzionale — B12 0,81µg lo conferma). `is-fortified-folate` (folato DFE>totale, acido folico sintetico aggiunto, prodotto nutrizionale fortificato per definizione).
+
+```
+npm run add-food -- --fdc-id=173169 --food-id=food_bevanda_nutrizionale_boost_plus \
+  --name-it="Bevanda nutrizionale BOOST PLUS, pronta al consumo" \
+  --matrix-id=bevanda_nutrizionale_boost_plus --matrix-description-it="Bevanda nutrizionale completa, pronta al consumo (marca BOOST PLUS, NESTLE)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173169 --food-id=food_bevanda_nutrizionale_boost_plus \
+  --name-it="Bevanda nutrizionale BOOST PLUS, pronta al consumo" \
+  --matrix-id=bevanda_nutrizionale_boost_plus --matrix-description-it="Bevanda nutrizionale completa, pronta al consumo (marca BOOST PLUS, NESTLE)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Torta pan di zenzero, preparata da ricetta (con uovo/burro/latte) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_pan_di_zenzero_da_ricetta` (nuovo, zero occorrenze — distinto da `food_torta_pan_di_zenzero_mix_secco` FDC172701 già pronto, che è il mix secco NON preparato). FDC ID 172702 (**SR Legacy**, "Cake, gingerbread, prepared from recipe" — pagina `getfoodfacts.com/food/cake-gingerbread-prepared-from-recipe-172702`, FDC confermato esplicitamente). **13/17 nutrienti**: energia 356kcal/100g, proteine 3,90g, grassi 16,4g, carboidrati 49,2g, calcio 71,0mg, ferro 2,88mg, zinco 0,39mg, magnesio 70,0mg, rame 0,20mg, selenio 16,3µg, vitamina C 0,10mg, folato 33,0µg, B12 0,060µg. Mancanti: fibra (dato dichiarato inaffidabile dalla fonte stessa, non un numero verificato), vitamina K, beta-carotene, alfa-carotene/beta-criptoxantina (non riportati dalla fonte).
