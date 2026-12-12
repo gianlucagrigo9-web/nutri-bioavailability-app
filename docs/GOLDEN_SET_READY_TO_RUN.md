@@ -14,6 +14,28 @@
 
 ---
 
+### Tè nero NESTEA, pronto al consumo, al limone — preparato 2026-12-13 dal task (333° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_te_nestea_nero_limone` (nuovo, zero occorrenze). FDC ID 174847 (**SR Legacy**, "Beverages, NESTEA, tea, black, ready-to-drink, lemon" — pagina `getfoodfacts.com/food/beverages-nestea-tea-black-ready-to-drink-lemon-174847` dedicata, FDC confermato esplicitamente). **10/17 nutrienti**: energia 36,0kcal/100g, proteine 0g, grassi 0g, carboidrati 9,09g, fibra 0g, calcio 3,00mg, ferro 0mg, zinco 0,060mg, magnesio 1,00mg, rame 0,0080mg. Mancanti: selenio, vitamina C, folato, B12, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione già usata per il tè freddo ARIZONA — bevanda pronta al consumo). **Categoria dieta**: `plant_non_fruit` (bevanda, nessun ingrediente animale). `baseline-cooking-state=raw`. `botanical-family` omesso (NULL — tè diluito/aromatizzato, nessuna matrice vegetale reale dichiarata).
+
+```
+npm run add-food -- --fdc-id=174847 --food-id=food_te_nestea_nero_limone \
+  --name-it="Te nero NESTEA, pronto al consumo, al limone" \
+  --matrix-id=te_nestea_nero_limone --matrix-description-it="Te nero pronto al consumo al limone (marca NESTEA)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174847 --food-id=food_te_nestea_nero_limone \
+  --name-it="Te nero NESTEA, pronto al consumo, al limone" \
+  --matrix-id=te_nestea_nero_limone --matrix-description-it="Te nero pronto al consumo al limone (marca NESTEA)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Torta pan di zenzero, preparata da ricetta (con uovo/burro/latte) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_pan_di_zenzero_da_ricetta` (nuovo, zero occorrenze — distinto da `food_torta_pan_di_zenzero_mix_secco` FDC172701 già pronto, che è il mix secco NON preparato). FDC ID 172702 (**SR Legacy**, "Cake, gingerbread, prepared from recipe" — pagina `getfoodfacts.com/food/cake-gingerbread-prepared-from-recipe-172702`, FDC confermato esplicitamente). **13/17 nutrienti**: energia 356kcal/100g, proteine 3,90g, grassi 16,4g, carboidrati 49,2g, calcio 71,0mg, ferro 2,88mg, zinco 0,39mg, magnesio 70,0mg, rame 0,20mg, selenio 16,3µg, vitamina C 0,10mg, folato 33,0µg, B12 0,060µg. Mancanti: fibra (dato dichiarato inaffidabile dalla fonte stessa, non un numero verificato), vitamina K, beta-carotene, alfa-carotene/beta-criptoxantina (non riportati dalla fonte).
@@ -2009,28 +2031,6 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 ```
 
 ## Pronti
-
-### Tè nero NESTEA, pronto al consumo, al limone — preparato 2026-12-13 dal task (333° lotto, dalla lista USDA checklist, priorità B)
-
-- **food_id**: `food_te_nestea_nero_limone` (nuovo, zero occorrenze). FDC ID 174847 (**SR Legacy**, "Beverages, NESTEA, tea, black, ready-to-drink, lemon" — pagina `getfoodfacts.com/food/beverages-nestea-tea-black-ready-to-drink-lemon-174847` dedicata, FDC confermato esplicitamente). **10/17 nutrienti**: energia 36,0kcal/100g, proteine 0g, grassi 0g, carboidrati 9,09g, fibra 0g, calcio 3,00mg, ferro 0mg, zinco 0,060mg, magnesio 1,00mg, rame 0,0080mg. Mancanti: selenio, vitamina C, folato, B12, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
-- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione già usata per il tè freddo ARIZONA, vedi voce "Eseguiti"/Pronti precedente — bevanda pronta al consumo). **Categoria dieta**: `plant_non_fruit` (bevanda, nessun ingrediente animale). `baseline-cooking-state=raw`. `botanical-family` omesso (NULL — tè diluito/aromatizzato, nessuna matrice vegetale reale dichiarata).
-
-```
-npm run add-food -- --fdc-id=174847 --food-id=food_te_nestea_nero_limone \
-  --name-it="Te nero NESTEA, pronto al consumo, al limone" \
-  --matrix-id=te_nestea_nero_limone --matrix-description-it="Te nero pronto al consumo al limone (marca NESTEA)" \
-  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
-  --diet-category=plant_non_fruit
-```
-```
-npm run add-food -- --fdc-id=174847 --food-id=food_te_nestea_nero_limone \
-  --name-it="Te nero NESTEA, pronto al consumo, al limone" \
-  --matrix-id=te_nestea_nero_limone --matrix-description-it="Te nero pronto al consumo al limone (marca NESTEA)" \
-  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
-  --diet-category=plant_non_fruit --apply
-```
-
----
 
 ### Torta Angel Food, da preparato in polvere, preparata — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
 
