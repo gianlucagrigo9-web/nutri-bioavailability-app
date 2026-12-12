@@ -14,6 +14,26 @@
 
 ---
 
+### Snack di mais estruso, gusto barbecue — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_snack_mais_barbecue` (nuovo, zero occorrenze). FDC ID 167538 (**SR Legacy**, "Snacks, corn-based, extruded, chips, barbecue-flavor" — pagina `getfoodfacts.com/food/snacks-corn-based-extruded-chips-barbecue-flavor-167538` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 523kcal/100g, proteine 7,00g, grassi 32,7g, carboidrati 56,2g, fibra 5,20g, calcio 131mg, ferro 1,54mg, zinco 1,06mg, magnesio 77,0mg, rame 0,17mg, selenio 4,10µg, vitamina C 1,70mg, folato 39,0µg, B12 0µg esplicito. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_tortine_di_mais` (eseguito; stessa materia prima, mais estruso). **Categoria dieta**: `plant_non_fruit` (B12 nullo esplicito, nessun ingrediente animale dichiarato nel nome FDC). **carotenoid-matrix-state**: `cooked_or_disrupted` (matrice estrusa). **botanical-family**: `Poaceae`.
+
+```
+npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
+  --name-it="Snack di mais estruso, gusto barbecue" \
+  --matrix-id=snack_mais_barbecue --matrix-description-it="Snack di mais estruso, gusto barbecue" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tortine_di_mais \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
+  --name-it="Snack di mais estruso, gusto barbecue" \
+  --matrix-id=snack_mais_barbecue --matrix-description-it="Snack di mais estruso, gusto barbecue" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tortine_di_mais \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ## Pronti
 
 ### Proteina di soia in polvere, EAS (ABBOTT) — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
