@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Cioccolatini REESESTICKS, cialde croccanti al burro d'arachidi e cioccolato al latte — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_reesesticks_burro_arachidi` (nuovo, zero occorrenze). FDC ID 169628 (**SR Legacy**, "Candies, HERSHEY, REESESTICKS crispy wafers, peanut butter, milk chocolate" — pagina `getfoodfacts.com/food/candies-hershey-reesesticks-crispy-wafers-peanut-butter-milk-chocolate-169628` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 521kcal, proteine 9,53g, grassi 31,3g, carboidrati 55,4g, fibra 3,30g, calcio 70,0mg, ferro 1,30mg, magnesio 49,0mg, zinco 0,99mg, rame 0,20mg, selenio 0,70µg, vitamina C 0,60mg, folato 40,0µg, B12 0,15µg, vitamina K 5,90µg, beta-carotene 4,00µg, alfa-carotene 0, beta-criptoxantina 0 (espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa categoria, dolce a base di cioccolato al latte). **Categoria dieta**: `egg_dairy` (cioccolato al latte con burro d'arachidi, contiene latticini, vegetariano non vegano, non ambiguo). Nessun flag heme-iron (prodotto dolciario, non a base di carne).
+
+```
+npm run add-food -- --fdc-id=169628 --food-id=food_cioccolato_reesesticks_burro_arachidi \
+  --name-it="Cioccolatini REESESTICKS, cialde croccanti al burro di arachidi e cioccolato al latte" \
+  --matrix-id=cioccolato_reesesticks --matrix-description-it="Barretta di cialde croccanti al burro di arachidi ricoperte di cioccolato al latte, confezionata" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169628 --food-id=food_cioccolato_reesesticks_burro_arachidi \
+  --name-it="Cioccolatini REESESTICKS, cialde croccanti al burro di arachidi e cioccolato al latte" \
+  --matrix-id=cioccolato_reesesticks --matrix-description-it="Barretta di cialde croccanti al burro di arachidi ricoperte di cioccolato al latte, confezionata" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Gravy di manzo, HEINZ Home Style, saporito — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_gravy_manzo_heinz_home_style` (nuovo, zero occorrenze). FDC ID 171599 (**SR Legacy**, "Gravy, HEINZ Home Style, savory beef" — pagina `getfoodfacts.com/food/gravy-heinz-home-style-savory-beef-171599` dedicata, FDC confermato esplicitamente, release 2026-04-30). **14/17 nutrienti**: energia 39,0kcal, proteine 1,09g, grassi 1,13g, carboidrati 6,24g, fibra 0,70g, calcio 6,00mg, ferro 0,13mg, magnesio 3,00mg, zinco 0,15mg, rame 0,019mg, selenio 2,20µg, vitamina C 0mg (esplicito), folato 4,00µg, B12 0,090µg. **Mancano**: vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati nel record).
