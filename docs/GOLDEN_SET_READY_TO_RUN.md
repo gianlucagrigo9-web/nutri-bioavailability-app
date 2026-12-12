@@ -14,6 +14,347 @@
 
 ---
 
+### Bevanda nutrizionale ENSURE (ABBOTT), pronta da bere — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_ensure_nutritional_shake` (nuovo, zero occorrenze). FDC ID 174823 (**SR Legacy**, "Beverages, ABBOTT, ENSURE, Nutritional Shake, Ready-to-Drink" — pagina `getfoodfacts.com/food/beverages-abbott-ensure-nutritional-shake-ready-to-drink-174823` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 105kcal/100g, proteine 3,80g, grassi 2,53g, carboidrati 16,9g, fibra 0g, calcio 127mg, ferro 1,90mg, zinco 1,58mg, magnesio 42,0mg, rame 0,21mg, selenio 7,40µg, vitamina C 12,7mg, folato 42,0µg, B12 0,63µg, vitamina K 8,40µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_latte_cioccolato_scremato_fortificato` (eseguito, lotto 71; bevanda a base di latte fortificata). **Categoria dieta**: `egg_dairy` (proteine del siero di latte/caseina verificate su un prodotto ENSURE reale via openfoodfacts — ingrediente "whey protein isolate"; nessun ingrediente di carne).
+
+```
+npm run add-food -- --fdc-id=174823 --food-id=food_bevanda_ensure_nutritional_shake \
+  --name-it="Bevanda nutrizionale ENSURE, pronta da bere" \
+  --matrix-id=bevanda_ensure_nutritional_shake --matrix-description-it="Bevanda nutrizionale ENSURE a base di latte, pronta da bere" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174823 --food-id=food_bevanda_ensure_nutritional_shake \
+  --name-it="Bevanda nutrizionale ENSURE, pronta da bere" \
+  --matrix-id=bevanda_ensure_nutritional_shake --matrix-description-it="Bevanda nutrizionale ENSURE a base di latte, pronta da bere" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy --apply
+```
+
+### Salsiccia al miele (honey roll), manzo — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_rotolo_miele_manzo` (nuovo, zero occorrenze). FDC ID 172943 (**SR Legacy**, "Honey roll sausage, beef" — pagina `getfoodfacts.com/food/honey-roll-sausage-beef-172943` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 182kcal/100g, proteine 18,6g, grassi 10,5g, carboidrati 2,18g, fibra 0g, calcio 9,00mg, ferro 2,20mg, zinco 3,25mg, magnesio 16,0mg, rame 0,10mg, selenio 15,6µg, folato 4,00µg, B12 2,35µg (non nullo, conferma origine animale); mancano vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_beef_ground_cooked` (eseguito; salume di manzo cotto). **Categoria dieta**: `meat_fish` (manzo, ingrediente animale obbligatorio).
+
+```
+npm run add-food -- --fdc-id=172943 --food-id=food_salsiccia_rotolo_miele_manzo \
+  --name-it="Salsiccia al miele (honey roll), manzo" \
+  --matrix-id=salsiccia_rotolo_miele_manzo --matrix-description-it="Salume di manzo affumicato al miele (honey roll sausage)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172943 --food-id=food_salsiccia_rotolo_miele_manzo \
+  --name-it="Salsiccia al miele (honey roll), manzo" \
+  --matrix-id=salsiccia_rotolo_miele_manzo --matrix-description-it="Salume di manzo affumicato al miele (honey roll sausage)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --diet-category=meat_fish --apply
+```
+
+### Snack di mais estruso, gusto barbecue, con farina di masa arricchita — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_snack_mais_bbq_masa_arricchita` (nuovo, zero occorrenze). FDC ID 170245 (**SR Legacy**, "Snacks, corn-based, extruded, chips, barbecue-flavor, made with enriched masa flour" — pagina `getfoodfacts.com/food/snacks-corn-based-extruded-chips-barbecue-flavor-made-with-enriched-masa-flour-170245` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 523kcal/100g, proteine 7,00g, grassi 32,7g, carboidrati 56,2g, fibra 0g (dato di fonte, possibile sottostima per uno snack di mais), calcio 131mg, ferro 4,90mg, zinco 1,06mg, magnesio 77,0mg, rame 0,17mg, selenio 6,70µg, vitamina C 1,70mg, folato 200µg (arricchimento dichiarato nel nome, "enriched masa flour"), B12 0µg (nullo, conferma assenza di latticini nel condimento barbecue); mancano vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_popcorn_raw` (eseguito, lotto 19; stessa famiglia botanica Poaceae). **Categoria dieta**: `plant_non_fruit` (mais, B12 nullo esplicito che esclude un condimento a base di latticini).
+
+```
+npm run add-food -- --fdc-id=170245 --food-id=food_snack_mais_bbq_masa_arricchita \
+  --name-it="Snack di mais estruso, gusto barbecue, con farina di masa arricchita" \
+  --matrix-id=snack_mais_bbq_masa_arricchita --matrix-description-it="Chips di mais estruso, gusto barbecue" \
+  --baseline-cooking-state=fried --analogy-food-id=food_popcorn_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170245 --food-id=food_snack_mais_bbq_masa_arricchita \
+  --name-it="Snack di mais estruso, gusto barbecue, con farina di masa arricchita" \
+  --matrix-id=snack_mais_bbq_masa_arricchita --matrix-description-it="Chips di mais estruso, gusto barbecue" \
+  --baseline-cooking-state=fried --analogy-food-id=food_popcorn_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Salsa di prugne, pronta — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_prugna_pronta` (nuovo, zero occorrenze). FDC ID 172879 (**SR Legacy**, "Sauce, plum, ready-to-serve" — pagina `getfoodfacts.com/food/sauce-plum-ready-to-serve-172879` dedicata, FDC confermato esplicitamente). **16/17 nutrienti**: energia 184kcal/100g, proteine 0,89g, grassi 1,04g, carboidrati 42,8g, fibra 0,70g, calcio 12,0mg, ferro 1,43mg, zinco 0,19mg, magnesio 12,0mg, rame 0,078mg, selenio 0,40µg, vitamina C 0,50mg, folato 6,00µg, B12 0µg (nullo, conferma assenza di ingredienti animali), beta-carotene 26,0µg, alfa-carotene/beta-criptoxantina 0µg; manca vitamina K.
+- **Analogia**: `food_ketchup` (eseguito, lotto 17; condimento denso a base di frutta/pomodoro). **Categoria dieta**: `plant_non_fruit` (salsa di frutta cotta, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=172879 --food-id=food_salsa_prugna_pronta \
+  --name-it="Salsa di prugne, pronta" \
+  --matrix-id=salsa_prugna_pronta --matrix-description-it="Salsa di prugne cotta, pronta da servire" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172879 --food-id=food_salsa_prugna_pronta \
+  --name-it="Salsa di prugne, pronta" \
+  --matrix-id=salsa_prugna_pronta --matrix-description-it="Salsa di prugne cotta, pronta da servire" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Bevanda di acai, fortificata — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_acai_fortificata` (nuovo, zero occorrenze). FDC ID 173175 (**SR Legacy**, "Beverages, Acai berry drink, fortified" — pagina `getfoodfacts.com/food/beverages-acai-berry-drink-fortified-173175` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 62,0kcal/100g, proteine 0,83g, grassi 0,83g, carboidrati 12,8g, fibra 1,20g, calcio 19,0mg, ferro 0,16mg, zinco 0,11mg, magnesio 11,0mg, rame 0,076mg, selenio 0µg, vitamina C 42,1mg, folato 4,00µg, B12 3,40µg (alto, da fortificazione dichiarata nel nome "fortified", non da latticini), vitamina K 16,7µg, beta-carotene 5784µg, alfa-carotene 46,0µg, beta-criptoxantina 23,0µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito, lotto 11; bevanda di frutta). **Categoria dieta**: `plant_non_fruit` (bevanda di frutta trasformata, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=173175 --food-id=food_bevanda_acai_fortificata \
+  --name-it="Bevanda di acai, fortificata" \
+  --matrix-id=bevanda_acai_fortificata --matrix-description-it="Bevanda a base di succo di acai, fortificata con vitamine" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173175 --food-id=food_bevanda_acai_fortificata \
+  --name-it="Bevanda di acai, fortificata" \
+  --matrix-id=bevanda_acai_fortificata --matrix-description-it="Bevanda a base di succo di acai, fortificata con vitamine" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Tacchino con ripieno, purè di patate al sugo e verdure miste, surgelato, scaldato al microonde — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_tacchino_ripieno_puree_verdure_surgelato` (nuovo, zero occorrenze). FDC ID 173338 (**SR Legacy**, "Turkey, stuffing, mashed potatoes w/gravy, assorted vegetables, frozen, microwaved" — pagina `getfoodfacts.com/food/turkey-stuffing-mashed-potatoes-wgravy-assorted-vegetables-frozen-microwaved-173338` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 128kcal/100g, proteine 6,97g, grassi 3,89g, carboidrati 16,3g, fibra 1,30g, calcio 27,0mg, ferro 0,79mg, zinco 0,48mg, magnesio 18,0mg, rame 0,056mg, selenio 7,90µg, vitamina C 0,80mg, folato 24,0µg, B12 0,33µg, vitamina K 11,5µg, beta-carotene 124µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_petto_di_tacchino_cotto` (eseguito; tacchino cotto come componente dominante del piatto). **Categoria dieta**: `meat_fish` (tacchino ingrediente obbligatorio, non opzionale).
+
+```
+npm run add-food -- --fdc-id=173338 --food-id=food_tacchino_ripieno_puree_verdure_surgelato \
+  --name-it="Tacchino con ripieno, pure di patate al sugo e verdure miste, surgelato, scaldato al microonde" \
+  --matrix-id=tacchino_ripieno_puree_verdure_surgelato --matrix-description-it="Piatto surgelato di tacchino con ripieno, pure di patate e verdure" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_tacchino_cotto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173338 --food-id=food_tacchino_ripieno_puree_verdure_surgelato \
+  --name-it="Tacchino con ripieno, pure di patate al sugo e verdure miste, surgelato, scaldato al microonde" \
+  --matrix-id=tacchino_ripieno_puree_verdure_surgelato --matrix-description-it="Piatto surgelato di tacchino con ripieno, pure di patate e verdure" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_tacchino_cotto \
+  --diet-category=meat_fish --apply
+```
+
+### Snack di mais estruso, chips semplici — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_snack_mais_estruso_chips_semplici` (nuovo, zero occorrenze). FDC ID 167537 (**SR Legacy**, "Snacks, corn-based, extruded, chips, plain" — pagina `getfoodfacts.com/food/snacks-corn-based-extruded-chips-plain-167537` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 539kcal/100g, proteine 6,17g, grassi 33,4g, carboidrati 57,3g, fibra 4,00g, calcio 138mg, ferro 1,20mg, zinco 1,29mg, magnesio 72,0mg, rame 0,10mg, selenio 7,60µg, vitamina C 0mg, folato 8,00µg, B12 0µg (nullo), vitamina K 23,1µg (fillochinone+diidrofillochinone), beta-carotene 20,0µg, alfa-carotene 2,00µg, beta-criptoxantina 41,0µg.
+- **Analogia**: `food_popcorn_raw` (eseguito, lotto 19; stessa famiglia botanica Poaceae). **Categoria dieta**: `plant_non_fruit` (mais, B12 nullo esplicito).
+
+```
+npm run add-food -- --fdc-id=167537 --food-id=food_snack_mais_estruso_chips_semplici \
+  --name-it="Snack di mais estruso, chips semplici" \
+  --matrix-id=snack_mais_estruso_chips_semplici --matrix-description-it="Chips di mais estruso, semplici" \
+  --baseline-cooking-state=fried --analogy-food-id=food_popcorn_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167537 --food-id=food_snack_mais_estruso_chips_semplici \
+  --name-it="Snack di mais estruso, chips semplici" \
+  --matrix-id=snack_mais_estruso_chips_semplici --matrix-description-it="Chips di mais estruso, semplici" \
+  --baseline-cooking-state=fried --analogy-food-id=food_popcorn_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Salsa al peperoncino piccante, pronta — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_peperoncino_piccante_pronta` (nuovo, zero occorrenze). FDC ID 174527 (**SR Legacy**, "Sauce, ready-to-serve, pepper or hot" — pagina `getfoodfacts.com/food/sauce-ready-to-serve-pepper-or-hot-174527` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 11,0kcal/100g, proteine 0,51g, grassi 0,37g, carboidrati 1,75g, fibra 0,30g, calcio 8,00mg, ferro 0,48mg, zinco 0,11mg, magnesio 5,00mg, rame 0,028mg, selenio 0µg, vitamina C 74,8mg, folato 6,00µg, B12 0µg (nullo), vitamina K 2,40µg, beta-carotene 91,0µg, alfa-carotene 6,00µg, beta-criptoxantina 7,00µg.
+- **Analogia**: `food_ketchup` (eseguito, lotto 17; condimento denso di peperoncino). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174527 --food-id=food_salsa_peperoncino_piccante_pronta \
+  --name-it="Salsa al peperoncino piccante, pronta" \
+  --matrix-id=salsa_peperoncino_piccante_pronta --matrix-description-it="Salsa piccante di peperoncino, pronta da servire" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174527 --food-id=food_salsa_peperoncino_piccante_pronta \
+  --name-it="Salsa al peperoncino piccante, pronta" \
+  --matrix-id=salsa_peperoncino_piccante_pronta --matrix-description-it="Salsa piccante di peperoncino, pronta da servire" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Bevanda di mela, light, fortificata con vitamina C — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_mela_light_vitc` (nuovo, zero occorrenze). FDC ID 174112 (**SR Legacy**, "Beverages, Apple juice drink, light, fortified with vitamin C" — pagina `getfoodfacts.com/food/beverages-apple-juice-drink-light-fortified-with-vitamin-c-174112` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 22,0kcal/100g, proteine 0g, grassi 0,10g, carboidrati 5,10g, fibra 0g, calcio 3,00mg, ferro 0,20mg, zinco 0,040mg, magnesio 5,00mg, rame 0,010mg, selenio 0,10µg, vitamina C 24,0mg (fortificazione dichiarata nel nome), folato 0µg, B12 0µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito, lotto 11). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174112 --food-id=food_bevanda_mela_light_vitc \
+  --name-it="Bevanda di mela, light, fortificata con vitamina C" \
+  --matrix-id=bevanda_mela_light_vitc --matrix-description-it="Bevanda a base di succo di mela, light, con vitamina C aggiunta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174112 --food-id=food_bevanda_mela_light_vitc \
+  --name-it="Bevanda di mela, light, fortificata con vitamina C" \
+  --matrix-id=bevanda_mela_light_vitc --matrix-description-it="Bevanda a base di succo di mela, light, con vitamina C aggiunta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Caramelle NESTLE BIT-O-HONEY — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_bitohoney_nestle` (nuovo, zero occorrenze). FDC ID 167564 (**SR Legacy**, "Candies, NESTLE, BIT-O'-HONEY Candy Chews" — pagina `getfoodfacts.com/food/candies-nestle-bit-o-honey-candy-chews-167564` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 388kcal/100g, proteine 2,00g, grassi 7,50g, carboidrati 80,9g, fibra 0,20g, calcio 35,0mg, ferro 0,20mg, zinco 0,49mg, magnesio 7,00mg, rame 0,026mg, selenio 1,30µg, vitamina C 0,80mg, folato 2,00µg, B12 0,060µg (non nullo, conferma presenza di latte/uovo nella ricetta), vitamina K/beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito, lotto 19; stessa convenzione usata per le altre caramelle con tracce di latticini). **Categoria dieta**: `egg_dairy` (B12 non nullo, caramella a base di latte/uovo).
+
+```
+npm run add-food -- --fdc-id=167564 --food-id=food_caramelle_bitohoney_nestle \
+  --name-it="Caramelle NESTLE BIT-O-HONEY" \
+  --matrix-id=caramelle_bitohoney_nestle --matrix-description-it="Caramelle morbide al miele NESTLE BIT-O-HONEY" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167564 --food-id=food_caramelle_bitohoney_nestle \
+  --name-it="Caramelle NESTLE BIT-O-HONEY" \
+  --matrix-id=caramelle_bitohoney_nestle --matrix-description-it="Caramelle morbide al miele NESTLE BIT-O-HONEY" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Bevanda sportiva POWERADE COCA-COLA, gusto limone e lime — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_powerade_limone_lime_cocacola` (nuovo, zero occorrenze). FDC ID 175108 (**SR Legacy**, "Beverages, COCA-COLA, POWERADE, lemon-lime flavored, ready-to-drink" — pagina `getfoodfacts.com/food/beverages-coca-cola-powerade-lemon-lime-flavored-ready-to-drink-175108` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 32,0kcal/100g, proteine 0g, grassi 0,050g, carboidrati 7,84g, fibra 0g, calcio 1,00mg, ferro 0,090mg, zinco 0,010mg, magnesio 0mg, rame 0mg, selenio 0µg, vitamina C 0mg, folato 0µg, B12 0,91µg (anomalo per una bevanda sportiva senza latticini — verosimilmente da vitamine B aggiunte, riportato senza correzione), vitamina K/beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito, lotto 11; bevanda analcolica). **Categoria dieta**: `plant_non_fruit` (bevanda sportiva a base di acqua/zuccheri, nessun ingrediente animale dichiarato).
+
+```
+npm run add-food -- --fdc-id=175108 --food-id=food_powerade_limone_lime_cocacola \
+  --name-it="Bevanda sportiva POWERADE COCA-COLA, gusto limone e lime" \
+  --matrix-id=powerade_limone_lime_cocacola --matrix-description-it="Bevanda sportiva POWERADE, gusto limone e lime, pronta da bere" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175108 --food-id=food_powerade_limone_lime_cocacola \
+  --name-it="Bevanda sportiva POWERADE COCA-COLA, gusto limone e lime" \
+  --matrix-id=powerade_limone_lime_cocacola --matrix-description-it="Bevanda sportiva POWERADE, gusto limone e lime, pronta da bere" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Turnover ripieno di pollo o tacchino e verdure, a ridotto contenuto di grassi, surgelato — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_turnover_pollo_tacchino_verdure_light` (nuovo, zero occorrenze). FDC ID 169780 (**SR Legacy**, "Turnover, chicken- or turkey-, and vegetable-filled, reduced fat, frozen" — pagina `getfoodfacts.com/food/turnover-chicken-or-turkey-and-vegetable-filled-reduced-fat-frozen-169780` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 168kcal/100g, proteine 7,87g, grassi 5,51g, carboidrati 21,7g, fibra 3,10g, calcio 157mg, ferro 2,13mg, zinco 1,04mg, magnesio 31,0mg, rame 0,11mg, selenio 18,9µg, vitamina C 0mg, folato 48,0µg, B12 0,14µg, vitamina K 13,4µg, beta-carotene 61,0µg, alfa-carotene 3,00µg, beta-criptoxantina 1,00µg.
+- **Analogia**: `food_pollo_petto_senza_pelle_cotto_bollito` (eseguito, lotto 62; pollo/tacchino componente dominante). **Categoria dieta**: `meat_fish` (pollo o tacchino, ingrediente obbligatorio).
+
+```
+npm run add-food -- --fdc-id=169780 --food-id=food_turnover_pollo_tacchino_verdure_light \
+  --name-it="Turnover ripieno di pollo o tacchino e verdure, a ridotto contenuto di grassi, surgelato" \
+  --matrix-id=turnover_pollo_tacchino_verdure_light --matrix-description-it="Turnover surgelato ripieno di pollo o tacchino e verdure, light" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169780 --food-id=food_turnover_pollo_tacchino_verdure_light \
+  --name-it="Turnover ripieno di pollo o tacchino e verdure, a ridotto contenuto di grassi, surgelato" \
+  --matrix-id=turnover_pollo_tacchino_verdure_light --matrix-description-it="Turnover surgelato ripieno di pollo o tacchino e verdure, light" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --diet-category=meat_fish --apply
+```
+
+### Kielbasa polacca, cotta, grigliata — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_kielbasa_polacca_cotta_grigliata` (nuovo, zero occorrenze). FDC ID 173877 (**SR Legacy**, "Kielbasa, fully cooked, grilled" — pagina `getfoodfacts.com/food/kielbasa-fully-cooked-grilled-173877` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 337kcal/100g, proteine 12,4g, grassi 29,7g, carboidrati 5,03g, fibra 0g, calcio 42,0mg, ferro 0,99mg, zinco 1,53mg, magnesio 16,0mg, rame 0,056mg, selenio 19,8µg, vitamina C 14,7mg, folato 0µg, B12 0,72µg, vitamina K 20,1µg (menachinone-4, forma tipica della carne), beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguito, lotto 15; salume di maiale/manzo). **Categoria dieta**: `meat_fish`.
+
+```
+npm run add-food -- --fdc-id=173877 --food-id=food_kielbasa_polacca_cotta_grigliata \
+  --name-it="Kielbasa polacca, cotta, grigliata" \
+  --matrix-id=kielbasa_polacca_cotta_grigliata --matrix-description-it="Salsiccia Kielbasa polacca, affumicata, grigliata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173877 --food-id=food_kielbasa_polacca_cotta_grigliata \
+  --name-it="Kielbasa polacca, cotta, grigliata" \
+  --matrix-id=kielbasa_polacca_cotta_grigliata --matrix-description-it="Salsiccia Kielbasa polacca, affumicata, grigliata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --diet-category=meat_fish --apply
+```
+
+### Salsa verde messicana, pronta — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_verde_pronta` (nuovo, zero occorrenze). FDC ID 171824 (**SR Legacy**, "Sauce, salsa, verde, ready-to-serve" — pagina `getfoodfacts.com/food/sauce-salsa-verde-ready-to-serve-171824` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 38,0kcal/100g, proteine 1,13g, grassi 0,89g, carboidrati 6,36g, fibra 1,90g, calcio 9,00mg, ferro 0,65mg, zinco 0,25mg, magnesio 19,0mg, rame 0,081mg, selenio 0,80µg, vitamina C 12,3mg, folato 8,00µg, B12 0µg (nullo), vitamina K 13,6µg, beta-carotene 123µg, alfa-carotene 10,0µg, beta-criptoxantina 5,00µg.
+- **Analogia**: `food_ketchup` (eseguito, lotto 17). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=171824 --food-id=food_salsa_verde_pronta \
+  --name-it="Salsa verde messicana, pronta" \
+  --matrix-id=salsa_verde_pronta --matrix-description-it="Salsa verde messicana a base di pomodorillo/peperoncino verde, pronta da servire" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171824 --food-id=food_salsa_verde_pronta \
+  --name-it="Salsa verde messicana, pronta" \
+  --matrix-id=salsa_verde_pronta --matrix-description-it="Salsa verde messicana a base di pomodorillo/peperoncino verde, pronta da servire" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Cioccolatini NESTLE BUTTERFINGER Bar — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_butterfinger_bar` (nuovo, zero occorrenze). FDC ID 167565 (**SR Legacy**, "Candies, NESTLE, BUTTERFINGER Bar" — pagina `getfoodfacts.com/food/candies-nestle-butterfinger-bar-167565` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 459kcal/100g, proteine 5,40g, grassi 18,9g, carboidrati 72,9g, fibra 2,00g, calcio 36,0mg, ferro 0,79mg, zinco 1,00mg, magnesio 48,0mg, rame 0,19mg, selenio 2,90µg, vitamina C 0mg, folato 28,0µg, B12 0,040µg (non nullo, conferma presenza di latte nella copertura), vitamina K 2,20µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito, lotto 19). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=167565 --food-id=food_cioccolato_butterfinger_bar \
+  --name-it="Cioccolatini NESTLE BUTTERFINGER Bar" \
+  --matrix-id=cioccolato_butterfinger_bar --matrix-description-it="Barretta croccante al burro di arachidi ricoperta di cioccolato, NESTLE BUTTERFINGER" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167565 --food-id=food_cioccolato_butterfinger_bar \
+  --name-it="Cioccolatini NESTLE BUTTERFINGER Bar" \
+  --matrix-id=cioccolato_butterfinger_bar --matrix-description-it="Barretta croccante al burro di arachidi ricoperta di cioccolato, NESTLE BUTTERFINGER" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Bevanda proteica CYTOSPORT Muscle Milk, pronta da bere — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_muscle_milk_cytosport` (nuovo, zero occorrenze). FDC ID 174814 (**SR Legacy**, "Beverages, CYTOSPORT, Muscle Milk, ready-to-drink" — pagina `getfoodfacts.com/food/beverages-cytosport-muscle-milk-ready-to-drink-174814` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 52,0kcal/100g, proteine 5,87g, grassi 2,17g, carboidrati 2,28g, fibra 0,20g, calcio 69,0mg, ferro 1,30mg, zinco 1,05mg, magnesio 20,0mg, rame 0,14mg, selenio 0µg, vitamina C 27,6mg, folato 33,0µg, B12 0,69µg (conferma proteine del latte), vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_latte_cioccolato_scremato_fortificato` (eseguito, lotto 71; bevanda proteica a base di latte fortificata). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=174814 --food-id=food_muscle_milk_cytosport \
+  --name-it="Bevanda proteica CYTOSPORT Muscle Milk, pronta da bere" \
+  --matrix-id=muscle_milk_cytosport --matrix-description-it="Bevanda proteica a base di latte CYTOSPORT Muscle Milk, pronta da bere" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174814 --food-id=food_muscle_milk_cytosport \
+  --name-it="Bevanda proteica CYTOSPORT Muscle Milk, pronta da bere" \
+  --matrix-id=muscle_milk_cytosport --matrix-description-it="Bevanda proteica a base di latte CYTOSPORT Muscle Milk, pronta da bere" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy --apply
+```
+
+### Turnover ripieno di uovo, carne e formaggio, surgelato — preparato 2026-12-12 dal task (322° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_turnover_uovo_carne_formaggio` (nuovo, zero occorrenze). FDC ID 168963 (**SR Legacy**, "Turnover, filled with egg, meat and cheese, frozen" — pagina `getfoodfacts.com/food/turnover-filled-with-egg-meat-and-cheese-frozen-168963` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 228kcal/100g, proteine 7,87g, grassi 12,6g, carboidrati 20,7g, fibra 0,80g, calcio 79,0mg, ferro 2,13mg, zinco 0,99mg, magnesio 16,0mg, rame 0,064mg, selenio 14,0µg, vitamina C 0mg, folato 46,0µg, B12 0,33µg, vitamina K 3,80µg, beta-carotene 20,0µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_beef_ground_cooked` (eseguito; carne generica non specificata nel record). **Categoria dieta**: `meat_fish` (carne ingrediente dichiarato e obbligatorio, prevale su uovo/formaggio).
+
+```
+npm run add-food -- --fdc-id=168963 --food-id=food_turnover_uovo_carne_formaggio \
+  --name-it="Turnover ripieno di uovo, carne e formaggio, surgelato" \
+  --matrix-id=turnover_uovo_carne_formaggio --matrix-description-it="Turnover surgelato ripieno di uovo, carne e formaggio" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168963 --food-id=food_turnover_uovo_carne_formaggio \
+  --name-it="Turnover ripieno di uovo, carne e formaggio, surgelato" \
+  --matrix-id=turnover_uovo_carne_formaggio --matrix-description-it="Turnover surgelato ripieno di uovo, carne e formaggio" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --diet-category=meat_fish --apply
+```
+
+
 ### Taquitos surgelati, pollo e formaggio, scaldati al forno — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_taquitos_pollo_formaggio` (nuovo, zero occorrenze). FDC ID 169771 (**SR Legacy**, "Taquitos, frozen, chicken and cheese, oven-heated" — pagina `getfoodfacts.com/food/taquitos-frozen-chicken-and-cheese-oven-heated-169771` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 284kcal/100g, proteine 9,21g, grassi 12,5g, carboidrati 33,6g, fibra 2,90g, calcio 104mg, ferro 2,47mg, zinco 0,71mg, magnesio 24,0mg, rame 0,10mg, selenio 16,7µg, vitamina C 0mg, folato 68,0µg, B12 0,18µg, vitamina K 16,9µg, beta-carotene 63,0µg, alfa-carotene 1,00µg, beta-criptoxantina 26,0µg.
