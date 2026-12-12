@@ -80,6 +80,28 @@ npm run add-food -- --fdc-id=173169 --food-id=food_bevanda_nutrizionale_boost_pl
 
 ---
 
+### Succo di mirtillo e ciliegia, bevanda OCEAN SPRAY (Cran Cherry) — preparato 2026-12-13 dal task (333° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_mirtillo_ciliegia_ocean_spray` (nuovo, zero occorrenze — voce rappresentativa della linea di succhi/bevande OCEAN SPRAY "Cran-X"; le altre varianti di frutto (Cran Grape, Cran Lemonade, Cran Pomegranate, Cran Raspberry, Cran-Energy) vanno in coda come ⚠, stessa linea prodotto). FDC ID 174147 (**SR Legacy**, "Beverages, OCEAN SPRAY, Cran Cherry" — pagina `foodstruct.com/food/beverages-oceanspray-crancherry`, FDC confermato tramite link di riferimento alla scheda USDA FoodCentral). **14/17 nutrienti**: energia 46,0kcal/100g, proteine 0,19g, grassi 0g, carboidrati 12,8g, fibra 0,60g, calcio 3,00mg, ferro 0,08mg, zinco 0,03mg, magnesio 1,00mg, rame 0,01mg, selenio 0µg, vitamina C 24,0mg, folato 22,0µg, B12 0µg, vitamina K 0,10µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (pagina riporta solo vitamina A totale 2µg, non scomposta).
+- **Analogia**: `food_succo_di_mirtillo_rosso_raw` (eseguito; bevanda a base di succo di mirtillo rosso, stessa categoria). **Categoria dieta**: `plant_non_fruit` (succo di frutta miscelato/zuccherato, nessun ingrediente animale — B12 0 lo conferma, stessa convenzione dei succhi/bevande di frutta già classificati in questo progetto).
+
+```
+npm run add-food -- --fdc-id=174147 --food-id=food_succo_mirtillo_ciliegia_ocean_spray \
+  --name-it="Succo di mirtillo e ciliegia, OCEAN SPRAY (Cran Cherry)" \
+  --matrix-id=succo_mirtillo_ciliegia_ocean_spray --matrix-description-it="Bevanda di succo di mirtillo rosso e ciliegia (marca OCEAN SPRAY, Cran Cherry)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mirtillo_rosso_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174147 --food-id=food_succo_mirtillo_ciliegia_ocean_spray \
+  --name-it="Succo di mirtillo e ciliegia, OCEAN SPRAY (Cran Cherry)" \
+  --matrix-id=succo_mirtillo_ciliegia_ocean_spray --matrix-description-it="Bevanda di succo di mirtillo rosso e ciliegia (marca OCEAN SPRAY, Cran Cherry)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mirtillo_rosso_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Torta pan di zenzero, preparata da ricetta (con uovo/burro/latte) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_pan_di_zenzero_da_ricetta` (nuovo, zero occorrenze — distinto da `food_torta_pan_di_zenzero_mix_secco` FDC172701 già pronto, che è il mix secco NON preparato). FDC ID 172702 (**SR Legacy**, "Cake, gingerbread, prepared from recipe" — pagina `getfoodfacts.com/food/cake-gingerbread-prepared-from-recipe-172702`, FDC confermato esplicitamente). **13/17 nutrienti**: energia 356kcal/100g, proteine 3,90g, grassi 16,4g, carboidrati 49,2g, calcio 71,0mg, ferro 2,88mg, zinco 0,39mg, magnesio 70,0mg, rame 0,20mg, selenio 16,3µg, vitamina C 0,10mg, folato 33,0µg, B12 0,060µg. Mancanti: fibra (dato dichiarato inaffidabile dalla fonte stessa, non un numero verificato), vitamina K, beta-carotene, alfa-carotene/beta-criptoxantina (non riportati dalla fonte).
