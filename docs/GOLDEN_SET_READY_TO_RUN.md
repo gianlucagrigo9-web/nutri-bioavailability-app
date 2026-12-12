@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Premiscela secca per biscotti al latticello — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_premiscela_biscotti_latticello` (nuovo, zero occorrenze). FDC ID 174902 (**SR Legacy**, "Biscuits, plain or buttermilk, dry mix" — pagina `getfoodfacts.com/food/biscuits-plain-or-buttermilk-dry-mix-174902` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 428kcal/100g, proteine 8,00g, grassi 15,4g, carboidrati 63,4g, fibra 2,10g, calcio 179mg, ferro 2,77mg, magnesio 25,0mg, zinco 0,60mg, rame 0,15mg, selenio 7,50µg, folato 125µg, B12 0,39µg (non nullo, conferma presenza di latticello/latte), vitamina C 0,30mg, vitamina K 6,50µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa convenzione già usata in questa pipeline per attribuire calcio/ossalati a un prodotto `egg_dairy` quando non esiste un alimento da forno con latticini più vicino già nel DB — nessun pane/biscotto con latte eseguito al momento, solo `food_pane_azzimo`, senza latticini, non adatto qui). **Categoria dieta**: `egg_dairy` (nome prodotto esplicito "buttermilk", confermato anche da B12 non nullo). **matrix-category-calcium**: `medium_oxalate` (stessa convenzione delle altre voci con latticini).
+
+```
+npm run add-food -- --fdc-id=174902 --food-id=food_premiscela_biscotti_latticello \
+  --name-it="Premiscela secca per biscotti al latticello" \
+  --matrix-id=premiscela_biscotti_latticello --matrix-description-it="Premiscela secca per biscotti, semplice o al latticello" \
+  --baseline-cooking-state=dry_mix --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174902 --food-id=food_premiscela_biscotti_latticello \
+  --name-it="Premiscela secca per biscotti al latticello" \
+  --matrix-id=premiscela_biscotti_latticello --matrix-description-it="Premiscela secca per biscotti, semplice o al latticello" \
+  --baseline-cooking-state=dry_mix --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
 ### Biscotti a cereali misti, impasto refrigerato — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_biscotto_cereali_misti_impasto_refrigerato` (nuovo, zero occorrenze). FDC ID 172671 (**SR Legacy**, "Biscuits, mixed grain, refrigerated dough" — pagina `getfoodfacts.com/food/biscuits-mixed-grain-refrigerated-dough-172671` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 263kcal/100g, proteine 6,10g, grassi 5,60g, carboidrati 47,4g, fibra 0, calcio 17,0mg, ferro 2,75mg, magnesio 30,0mg, zinco 0,60mg, rame 0,12mg, folato 83,0µg, B12 0, vitamina C 0; mancano selenio, vitamina K e i 2 carotenoidi (non riportati sulla pagina).
