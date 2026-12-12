@@ -36,6 +36,28 @@ npm run add-food -- --fdc-id=174847 --food-id=food_te_nestea_nero_limone \
 
 ---
 
+### Salsiccia di maiale e tacchino, precotta — preparato 2026-12-13 dal task (333° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_maiale_tacchino_precotta` (nuovo, zero occorrenze). FDC ID 171632 (**SR Legacy**, "Sausage, pork and turkey, pre-cooked" — pagina `getfoodfacts.com/food/sausage-pork-and-turkey-pre-cooked-171632` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 342kcal/100g, proteine 12,1g, grassi 30,6g, carboidrati 3,63g, fibra 0g, calcio 74,0mg, ferro 1,30mg, zinco 1,34mg, magnesio 25,0mg, rame 0,11mg, selenio 0µg, vitamina C 0,70mg, folato 10,0µg, B12 0,58µg, vitamina K 5,70µg, beta-carotene 11,0µg, alfa-carotene 11,0µg, beta-criptoxantina 11,0µg (nota: i tre carotenoidi riportati identici dalla fonte, dato dichiarato così sulla pagina, non un'estrazione nostra).
+- **Analogia**: `food_salsiccia_polacca_cotta` (eseguita; salsiccia di maiale precotta, stessa categoria merceologica). **Categoria dieta**: `meat_fish` (maiale e tacchino, carne). `is_heme_iron=true`, `baseline-cooking-state=cooked` (pre-cooked).
+
+```
+npm run add-food -- --fdc-id=171632 --food-id=food_salsiccia_maiale_tacchino_precotta \
+  --name-it="Salsiccia di maiale e tacchino, precotta" \
+  --matrix-id=salsiccia_maiale_tacchino_precotta --matrix-description-it="Salsiccia di maiale e tacchino, precotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_polacca_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171632 --food-id=food_salsiccia_maiale_tacchino_precotta \
+  --name-it="Salsiccia di maiale e tacchino, precotta" \
+  --matrix-id=salsiccia_maiale_tacchino_precotta --matrix-description-it="Salsiccia di maiale e tacchino, precotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_polacca_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
 ### Torta pan di zenzero, preparata da ricetta (con uovo/burro/latte) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_pan_di_zenzero_da_ricetta` (nuovo, zero occorrenze — distinto da `food_torta_pan_di_zenzero_mix_secco` FDC172701 già pronto, che è il mix secco NON preparato). FDC ID 172702 (**SR Legacy**, "Cake, gingerbread, prepared from recipe" — pagina `getfoodfacts.com/food/cake-gingerbread-prepared-from-recipe-172702`, FDC confermato esplicitamente). **13/17 nutrienti**: energia 356kcal/100g, proteine 3,90g, grassi 16,4g, carboidrati 49,2g, calcio 71,0mg, ferro 2,88mg, zinco 0,39mg, magnesio 70,0mg, rame 0,20mg, selenio 16,3µg, vitamina C 0,10mg, folato 33,0µg, B12 0,060µg. Mancanti: fibra (dato dichiarato inaffidabile dalla fonte stessa, non un numero verificato), vitamina K, beta-carotene, alfa-carotene/beta-criptoxantina (non riportati dalla fonte).
