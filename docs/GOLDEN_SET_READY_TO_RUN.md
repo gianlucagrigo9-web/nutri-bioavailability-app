@@ -256,6 +256,72 @@ npm run add-food -- --fdc-id=167989 --food-id=food_caramelle_gommose_amido_gelat
 
 ---
 
+### Bevanda a base di succo misto verdura e frutta, con nutrienti aggiunti — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_succo_misto_verdura_frutta_vitaminizzata` (nuovo, zero occorrenze). FDC ID 173197 (**SR Legacy**, "Beverages, Mixed vegetable and fruit juice drink, with added nutrients" — pagina `getfoodfacts.com/food/beverages-mixed-vegetable-and-fruit-juice-drink-with-added-nutrients-173197`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 29,0kcal/100g, proteine 0,040g, grassi 0,010g, carboidrati 7,47g, fibra 0g, calcio 3,00mg, ferro 0,040mg, zinco 0,010mg, magnesio 1,00mg, rame 0,0090mg, selenio 0,10µg, vitamina C 32,5mg, folato 0µg, B12 0µg, vitamina K 0,50µg, beta-carotene 1.178µg, alfa-carotene 144µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_succo_di_pomodoro_raw` (eseguito; succo misto verdura/frutta, stesso precedente dei succhi di verdura vitaminizzati del progetto — ogni succo di frutta/verdura è classificato `plant_non_fruit` per convenzione, vedi `food_succo_di_arancia_raw` ecc.). **Categoria dieta**: `plant_non_fruit` (succo misto vegetale/frutta, nessun ingrediente animale; B12/folato 0 lo confermano). Botanical-family omesso: blend multi-specie, nessuna famiglia unica rappresentativa.
+
+```
+npm run add-food -- --fdc-id=173197 --food-id=food_bevanda_succo_misto_verdura_frutta_vitaminizzata \
+  --name-it="Bevanda a base di succo misto verdura e frutta, con nutrienti aggiunti" \
+  --matrix-id=bevanda_succo_misto_verdura_frutta_vitaminizzata --matrix-description-it="Bevanda a base di succo misto verdura e frutta, con nutrienti aggiunti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_pomodoro_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173197 --food-id=food_bevanda_succo_misto_verdura_frutta_vitaminizzata \
+  --name-it="Bevanda a base di succo misto verdura e frutta, con nutrienti aggiunti" \
+  --matrix-id=bevanda_succo_misto_verdura_frutta_vitaminizzata --matrix-description-it="Bevanda a base di succo misto verdura e frutta, con nutrienti aggiunti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_pomodoro_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Salsiccia di maiale e manzo con formaggio cheddar, affumicata — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_maiale_manzo_cheddar_affumicata` (nuovo, zero occorrenze). FDC ID 172955 (**SR Legacy**, "Sausage, pork and beef, with cheddar cheese, smoked" — pagina `getfoodfacts.com/food/sausage-pork-and-beef-with-cheddar-cheese-smoked-172955`, FDC confermato esplicitamente). **16/17 nutrienti**: energia 296kcal/100g, proteine 12,9g, grassi 25,8g, carboidrati 2,13g, fibra 0g, calcio 57,0mg, ferro 0,73mg, zinco 2,25mg, magnesio 13,0mg, rame 0,070mg, selenio 7,50µg, vitamina C 0mg, folato 3,00µg, B12 1,73µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg. Manca: vitamina K (non riportata dalla fonte).
+- **Analogia**: `food_bistecca_di_manzo_raw` (eseguito; stesso precedente già usato per le altre salsicce di manzo/maiale di questo lotto). **Categoria dieta**: `meat_fish` (carne non opzionale e predominante, il formaggio è un'aggiunta; B12 1,73µg alto lo conferma). `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=172955 --food-id=food_salsiccia_maiale_manzo_cheddar_affumicata \
+  --name-it="Salsiccia di maiale e manzo con formaggio cheddar, affumicata" \
+  --matrix-id=salsiccia_maiale_manzo_cheddar_affumicata --matrix-description-it="Salsiccia di maiale e manzo con formaggio cheddar, affumicata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172955 --food-id=food_salsiccia_maiale_manzo_cheddar_affumicata \
+  --name-it="Salsiccia di maiale e manzo con formaggio cheddar, affumicata" \
+  --matrix-id=salsiccia_maiale_manzo_cheddar_affumicata --matrix-description-it="Salsiccia di maiale e manzo con formaggio cheddar, affumicata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Brodo di pollo in scatola, condensato (non diluito) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_brodo_di_pollo_in_scatola_condensato` (nuovo, zero occorrenze — distinto da `food_brodo_di_pollo_cubetti_disidratato` sopra: forma in scatola condensata, non cubetti disidratati, profilo nutrizionale diverso per via della diversa concentrazione). FDC ID 171542 (**SR Legacy**, "Soup, chicken broth, canned, condensed" — pagina `getfoodfacts.com/food/soup-chicken-broth-canned-condensed-171542`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 31,0kcal/100g, proteine 4,42g, grassi 1,04g, carboidrati 0,75g, fibra 0g, calcio 6,00mg, ferro 0,41mg, zinco 0,20mg, magnesio 2,00mg, rame 0,10mg, selenio 2,30µg, vitamina C 0mg, folato 4,00µg, B12 0,20µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_brodo_di_pollo` (eseguito; stesso alimento base, qui in forma condensata in scatola). **Categoria dieta**: `meat_fish` (brodo di pollo, B12 0,20µg lo conferma).
+
+```
+npm run add-food -- --fdc-id=171542 --food-id=food_brodo_di_pollo_in_scatola_condensato \
+  --name-it="Brodo di pollo in scatola, condensato (non diluito)" \
+  --matrix-id=brodo_di_pollo_in_scatola_condensato --matrix-description-it="Brodo di pollo in scatola, condensato (non diluito)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_brodo_di_pollo \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171542 --food-id=food_brodo_di_pollo_in_scatola_condensato \
+  --name-it="Brodo di pollo in scatola, condensato (non diluito)" \
+  --matrix-id=brodo_di_pollo_in_scatola_condensato --matrix-description-it="Brodo di pollo in scatola, condensato (non diluito)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_brodo_di_pollo \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Fudge al cioccolato con noci, preparato da ricetta — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_fudge_cioccolato_con_noci` (nuovo, zero occorrenze). FDC ID 167988 (**SR Legacy**, "Candies, fudge, chocolate, with nuts, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-fudge-chocolate-with-nuts-prepared-from-recipe-167988`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 460kcal/100g, proteine 4,38g, grassi 18,9g, carboidrati 68,2g, fibra 2,50g, calcio 57,0mg, ferro 1,97mg, zinco 1,43mg, magnesio 55,0mg, rame 0,53mg, selenio 2,90µg, vitamina C 0,20mg, folato 16,0µg, B12 0,070µg, vitamina K 1,60µg, beta-carotene 10,0µg, alfa-carotene/beta-criptoxantina 0µg.
