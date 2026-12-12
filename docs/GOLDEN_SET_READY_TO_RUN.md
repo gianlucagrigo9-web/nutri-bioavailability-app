@@ -190,6 +190,72 @@ npm run add-food -- --fdc-id=169061 --food-id=food_caramelle_gommose_senza_zucch
 
 ---
 
+### Torta pound cake al burro, commerciale (fresca o surgelata) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_pound_cake_burro_commerciale` (nuovo, zero occorrenze — voce rappresentativa delle varianti "pound cake commercially prepared"; le altre varianti (fat-free, other-than-all-butter) vanno in coda come ⚠). FDC ID 172704 (**SR Legacy**, "Cake, pound, commercially prepared, butter (includes fresh and frozen)" — pagina `getfoodfacts.com/food/cake-pound-commercially-prepared-butter-includes-fresh-and-frozen-172704`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 353kcal/100g, proteine 5,00g, grassi 14,0g, carboidrati 53,6g, fibra 0,60g, calcio 47,0mg, ferro 1,48mg, zinco 0,43mg, magnesio 8,00mg, rame 0,042mg, selenio 5,00µg, vitamina C 0mg, folato 42,0µg, B12 0,36µg, vitamina K 1,70µg, beta-carotene 5,00µg, alfa-carotene 0µg, beta-criptoxantina 4,00µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente per i dolci da forno con burro/uova/latte). **Categoria dieta**: `egg_dairy` (burro/uova non opzionali, B12 0,36µg lo conferma).
+
+```
+npm run add-food -- --fdc-id=172704 --food-id=food_torta_pound_cake_burro_commerciale \
+  --name-it="Torta pound cake al burro, commerciale (fresca o surgelata)" \
+  --matrix-id=torta_pound_cake_burro_commerciale --matrix-description-it="Torta pound cake al burro, commerciale (fresca o surgelata)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172704 --food-id=food_torta_pound_cake_burro_commerciale \
+  --name-it="Torta pound cake al burro, commerciale (fresca o surgelata)" \
+  --matrix-id=torta_pound_cake_burro_commerciale --matrix-description-it="Torta pound cake al burro, commerciale (fresca o surgelata)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Salsiccia di maiale e manzo, fresca, cotta — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_maiale_manzo_fresca_cotta` (nuovo, zero occorrenze). FDC ID 174579 (**SR Legacy**, "Sausage, pork and beef, fresh, cooked" — pagina `getfoodfacts.com/food/sausage-pork-and-beef-fresh-cooked-174579`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 396kcal/100g, proteine 13,8g, grassi 36,3g, carboidrati 2,70g, fibra 0g, calcio 10,0mg, ferro 1,13mg, zinco 1,87mg, magnesio 12,0mg, rame 0,040mg, selenio 14,4µg, vitamina C 0mg, folato 2,00µg, B12 0,43µg, vitamina K 1,60µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_bistecca_di_manzo_raw` (eseguito; stesso precedente già usato per la salsiccia di manzo affumicata del 331° lotto). **Categoria dieta**: `meat_fish` (carne non opzionale, B12 0,43µg conferma). `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=174579 --food-id=food_salsiccia_maiale_manzo_fresca_cotta \
+  --name-it="Salsiccia di maiale e manzo, fresca, cotta" \
+  --matrix-id=salsiccia_maiale_manzo_fresca_cotta --matrix-description-it="Salsiccia di maiale e manzo, fresca, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174579 --food-id=food_salsiccia_maiale_manzo_fresca_cotta \
+  --name-it="Salsiccia di maiale e manzo, fresca, cotta" \
+  --matrix-id=salsiccia_maiale_manzo_fresca_cotta --matrix-description-it="Salsiccia di maiale e manzo, fresca, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Caramelle gommose, pezzi di gelatina d'amido — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_gommose_amido_gelatina` (nuovo, zero occorrenze). FDC ID 167989 (**SR Legacy**, "Candies, gumdrops, starch jelly pieces" — pagina `getfoodfacts.com/food/candies-gumdrops-starch-jelly-pieces-167989`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 396kcal/100g, proteine 0g, grassi 0g, carboidrati 98,9g, fibra 0,10g, calcio 3,00mg, ferro 0,40mg, zinco 0mg, magnesio 1,00mg, rame 0,012mg, selenio 0,80µg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_sciroppo_di_mais_raw` (eseguito; stesso precedente delle caramelle a base amido/sciroppo del 331°/332° lotto). **Categoria dieta**: `plant_non_fruit` (proteine 0g esclude gelatina animale — "starch jelly", gelatina d'amido vegetale, non gelatina animale).
+
+```
+npm run add-food -- --fdc-id=167989 --food-id=food_caramelle_gommose_amido_gelatina \
+  --name-it="Caramelle gommose, pezzi di gelatina d'amido" \
+  --matrix-id=caramelle_gommose_amido_gelatina --matrix-description-it="Caramelle gommose, pezzi di gelatina d'amido (gumdrops)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167989 --food-id=food_caramelle_gommose_amido_gelatina \
+  --name-it="Caramelle gommose, pezzi di gelatina d'amido" \
+  --matrix-id=caramelle_gommose_amido_gelatina --matrix-description-it="Caramelle gommose, pezzi di gelatina d'amido (gumdrops)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Fudge al cioccolato con noci, preparato da ricetta — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_fudge_cioccolato_con_noci` (nuovo, zero occorrenze). FDC ID 167988 (**SR Legacy**, "Candies, fudge, chocolate, with nuts, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-fudge-chocolate-with-nuts-prepared-from-recipe-167988`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 460kcal/100g, proteine 4,38g, grassi 18,9g, carboidrati 68,2g, fibra 2,50g, calcio 57,0mg, ferro 1,97mg, zinco 1,43mg, magnesio 55,0mg, rame 0,53mg, selenio 2,90µg, vitamina C 0,20mg, folato 16,0µg, B12 0,070µg, vitamina K 1,60µg, beta-carotene 10,0µg, alfa-carotene/beta-criptoxantina 0µg.
