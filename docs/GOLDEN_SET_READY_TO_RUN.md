@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Caramelle STARBURST Fruit Chews, gusti originali — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_starburst_originali` (nuovo, zero occorrenze). FDC ID 169590 (**SR Legacy**, "Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-starburst-fruit-chews-original-fruits-169590` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 408kcal/100g, proteine 0,41g, grassi 8,21g, carboidrati 82,6g, fibra 0g, calcio 0mg, ferro 0,010mg, zinco 0mg, magnesio 1,00mg, rame 0,012mg, selenio 0,80µg, vitamina C 58,7mg, folato 1,00µg, B12 0µg, vitamina K 2,10µg, beta-carotene/alfa-carotene/beta-criptoxantina tutti 0µg.
+- **Categoria dieta**: `plant_non_fruit` — calcio 0mg e B12 0µg nel record confermano empiricamente l'assenza di latticini in questo specifico prodotto, nonostante le liste ingredienti online siano discordanti su tracce di latte (allergene dichiarato su alcune confezioni ma non negli ingredienti): il dato nutrizionale reale del record FDC è la prova usata qui, non una supposizione. **Analogia**: `food_sciroppo_di_mais_raw` (eseguito; base zuccherina/sciroppo di mais, nessuna categoria botanica applicabile a un prodotto di confetteria raffinato).
+- **Gruppo varianti non riprese singolarmente** (stessa base gommosa, solo gusto frutta diverso): Fruit and Creme FDC169646, Tropical fruits FDC168823, Sour Fruit Chews FDC169647 — tutti ⚠ variante di `food_caramelle_starburst_originali`.
+
+```
+npm run add-food -- --fdc-id=169590 --food-id=food_caramelle_starburst_originali \
+  --name-it="Caramelle STARBURST Fruit Chews, gusti originali" \
+  --matrix-id=caramelle_starburst_originali --matrix-description-it="Caramelle gommose STARBURST, gusti di frutta originali" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169590 --food-id=food_caramelle_starburst_originali \
+  --name-it="Caramelle STARBURST Fruit Chews, gusti originali" \
+  --matrix-id=caramelle_starburst_originali --matrix-description-it="Caramelle gommose STARBURST, gusti di frutta originali" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Bastoncini di manzo, affumicati — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bastoncini_manzo_affumicato` (nuovo, zero occorrenze). FDC ID 168850 (**SR Legacy**, "Snacks, beef sticks, smoked" — pagina `getfoodfacts.com/food/snacks-beef-sticks-smoked-168850` dedicata, FDC confermato esplicitamente). **12/17 nutrienti**: energia 550kcal/100g, proteine 21,5g, grassi 49,6g, carboidrati 5,40g, fibra 0g, calcio 68,0mg, ferro 3,40mg, zinco 2,42mg, magnesio 21,0mg, rame 0,13mg, vitamina C 6,80mg, folato 0µg, B12 1,00µg (non nullo, conferma origine animale), beta-carotene 150µg (anomalo per una carne, verosimilmente da paprika/spezie del condimento — riportato da fonte senza correzione); mancano selenio, vitamina K, alfa-carotene, beta-criptoxantina.
