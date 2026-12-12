@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Bevanda energetica agli agrumi — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_energetica_agrumi` (nuovo, zero occorrenze). FDC ID 174108 (**SR Legacy**, "Beverages, Energy drink, Citrus" — pagina `getfoodfacts.com/food/beverages-energy-drink-citrus-174108` dedicata, FDC confermato esplicitamente, release USDA 2026-04-30). **17/17 nutrienti**: energia 45,0kcal/100g, proteine 0g, grassi 0g, carboidrati 11,3g, fibra 0g, calcio 8,00mg, ferro 0mg, zinco 0mg, magnesio 0mg, rame 0mg, selenio 0µg, vitamina C 25,0mg, folato 0µg, B12 0µg, vitamina K 0µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione "bevanda pronta al consumo" usata per altri succhi/bevande non riconducibili a una matrice vegetale naturale). **Categoria dieta**: `plant_non_fruit` (bevanda, nessun ingrediente animale; non "frutta fresca" nella definizione PRD §4.9). `baseline-cooking-state=raw`. `matrix-category-calcium`, `carotenoid-matrix-state`, `botanical-family` omessi (NULL — non applicabile, micronutrienti quasi tutti nulli, nessuna matrice vegetale reale dichiarata nel nome FDC).
+
+```
+npm run add-food -- --fdc-id=174108 --food-id=food_bevanda_energetica_agrumi \
+  --name-it="Bevanda energetica, agrumi" \
+  --matrix-id=bevanda_energetica_agrumi --matrix-description-it="Bevanda energetica agli agrumi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174108 --food-id=food_bevanda_energetica_agrumi \
+  --name-it="Bevanda energetica, agrumi" \
+  --matrix-id=bevanda_energetica_agrumi --matrix-description-it="Bevanda energetica agli agrumi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Tortine di mais (snack soffiato) — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_tortine_di_mais` (nuovo, zero occorrenze). FDC ID 168857 (**SR Legacy**, "Snacks, corn cakes" — pagina `getfoodfacts.com/food/snacks-corn-cakes-168857` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 387kcal/100g, proteine 8,10g, grassi 2,40g, carboidrati 83,4g, fibra 1,90g, calcio 19,0mg, ferro 1,40mg, zinco 2,00mg, magnesio 114mg, rame 0,42mg, selenio 9,90µg, vitamina C 0mg, folato 19,0µg, B12 0µg, vitamina K 0µg, beta-carotene 5,00µg, alfa-carotene 0µg, beta-criptoxantina 4,00µg.
