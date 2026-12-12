@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Biscotto da colazione con salsiccia, uovo e formaggio — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_salsiccia_uovo_formaggio` (nuovo, zero occorrenze). FDC ID 169781 (**SR Legacy**, "Sausage, egg and cheese breakfast biscuit" — pagina `getfoodfacts.com/food/sausage-egg-and-cheese-breakfast-biscuit-169781` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 324kcal/100g, proteine 9,54g, grassi 22,1g, carboidrati 21,6g, fibra 2,00g, calcio 136mg, ferro 1,85mg, zinco 0,99mg, magnesio 16,0mg, rame 0,070mg, selenio 17,7µg, vitamina C 0,10mg, folato 52,0µg (78,0µg DFE), B12 0,59µg (non nullo, conferma uova/salsiccia/formaggio), vitamina K 1,80µg, beta-carotene 29,0µg, alfa-carotene 0µg, beta-criptoxantina 8,00µg.
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguito; componente di carne dominante di un piatto composito con uovo/formaggio/biscotto). **Categoria dieta**: `meat_fish` (salsiccia ingrediente non opzionale, non ambiguo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=169781 --food-id=food_biscotto_salsiccia_uovo_formaggio \
+  --name-it="Biscotto da colazione con salsiccia, uovo e formaggio" \
+  --matrix-id=biscotto_salsiccia_uovo_formaggio --matrix-description-it="Biscotto da colazione con salsiccia, uovo e formaggio" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169781 --food-id=food_biscotto_salsiccia_uovo_formaggio \
+  --name-it="Biscotto da colazione con salsiccia, uovo e formaggio" \
+  --matrix-id=biscotto_salsiccia_uovo_formaggio --matrix-description-it="Biscotto da colazione con salsiccia, uovo e formaggio" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Salisbury steak con sugo, piatto surgelato — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_salisbury_steak_sugo_surgelato` (nuovo, zero occorrenze). FDC ID 168965 (**SR Legacy**, "Salisbury steak with gravy, frozen" — pagina `getfoodfacts.com/food/salisbury-steak-with-gravy-frozen-168965` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 149kcal/100g, proteine 6,98g, grassi 10,5g, carboidrati 6,78g, fibra 1,00g, calcio 47,0mg, ferro 0,95mg, zinco 0,75mg, magnesio 17,0mg, rame 0,083mg, selenio 7,50µg, vitamina C 0mg, folato 13,0µg, B12 0,41µg (non nullo, conferma manzo), vitamina K 1,70µg, beta-carotene/alfa-carotene/beta-criptoxantina tutti 0µg.
