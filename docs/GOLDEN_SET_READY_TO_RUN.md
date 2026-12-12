@@ -14,6 +14,66 @@
 
 ---
 
+### Divinity (dolce a base di albume montato), preparato da ricetta — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_divinity_dolce_uova_ricetta` (nuovo, zero occorrenze). FDC ID 168846 (**SR Legacy**, "Candies, divinity, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-divinity-prepared-from-recipe-168846`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 364kcal/100g, proteine 1,32g, grassi 0,060g, carboidrati 89,0g, fibra 0g, calcio 5,00mg, ferro 0,020mg, zinco 0,090mg, magnesio 2,00mg, rame 0,0050mg, selenio 3,00µg, vitamina C 0mg, folato 0µg, B12 0,010µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_albume_uovo_raw` (eseguito; albume montato è l'ingrediente strutturale non opzionale della ricetta). **Categoria dieta**: `egg_dairy` (uovo, vegetariano sì vegano no; B12 traccia 0,010µg coerente).
+
+```
+npm run add-food -- --fdc-id=168846 --food-id=food_divinity_dolce_uova_ricetta \
+  --name-it="Divinity (dolce a base di albume montato), preparato da ricetta" \
+  --matrix-id=divinity_dolce_uova --matrix-description-it="Divinity, dolce di zucchero e albume montato, da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168846 --food-id=food_divinity_dolce_uova_ricetta \
+  --name-it="Divinity (dolce a base di albume montato), preparato da ricetta" \
+  --matrix-id=divinity_dolce_uova --matrix-description-it="Divinity, dolce di zucchero e albume montato, da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Torta al caffè (coffeecake) ripiena di crema con glassa al cioccolato — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_cafe_crema_glassa_cioccolato` (nuovo, zero occorrenze). FDC ID 174936 (**SR Legacy**, "Cake, coffeecake, creme-filled with chocolate frosting" — pagina `foodstruct.com/food/coffeecake-creme-filledwithchocolatefrosting`, FDC confermato tramite link FoodCentral). **14/17 nutrienti**: energia 331kcal/100g, proteine 5g, grassi 11g, carboidrati 54g, fibra 2g, calcio 38mg, ferro 0,51mg, zinco 0,44mg, magnesio 15mg, rame 0,07mg, selenio 14µg, vitamina C 0,1mg, folato 41µg, B12 0,2µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente per dolci da forno a base di latticini/uova). **Categoria dieta**: `egg_dairy` (B12 0,2µg conferma crema/latticini non opzionali).
+
+```
+npm run add-food -- --fdc-id=174936 --food-id=food_torta_cafe_crema_glassa_cioccolato \
+  --name-it="Torta al caffè ripiena di crema con glassa al cioccolato" \
+  --matrix-id=torta_cafe_crema_glassa_cioccolato --matrix-description-it="Coffeecake ripiena di crema con glassa al cioccolato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174936 --food-id=food_torta_cafe_crema_glassa_cioccolato \
+  --name-it="Torta al caffè ripiena di crema con glassa al cioccolato" \
+  --matrix-id=torta_cafe_crema_glassa_cioccolato --matrix-description-it="Coffeecake ripiena di crema con glassa al cioccolato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Chips di pita, salate — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_chips_pita_salati` (nuovo, zero occorrenze). FDC ID 173147 (**SR Legacy**, "Snacks, pita chips, salted" — pagina `getfoodfacts.com/food/snacks-pita-chips-salted-173147`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 457kcal/100g, proteine 11,8g, grassi 15,2g, carboidrati 68,3g, fibra 3,80g, calcio 17,0mg, ferro 4,59mg, zinco 0,96mg, magnesio 37,0mg, rame 0,14mg, selenio 33,1µg, vitamina C 0mg, folato 135µg, B12 0µg, vitamina K 1,20µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base di farina di grano, stessa famiglia botanica). **Categoria dieta**: `plant_non_fruit` (farina, olio, sale — B12 0 esclude latticini/uova). `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=173147 --food-id=food_chips_pita_salati \
+  --name-it="Chips di pita, salate" \
+  --matrix-id=chips_pita_salati --matrix-description-it="Chips di pane pita, salate" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173147 --food-id=food_chips_pita_salati \
+  --name-it="Chips di pita, salate" \
+  --matrix-id=chips_pita_salati --matrix-description-it="Chips di pane pita, salate" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Torta al caffè (coffeecake) alla cannella con guarnizione sbriciolata, da mix secco preparata — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_cannella_mix_secco_preparata` (nuovo, zero occorrenze). FDC ID 174938 (**SR Legacy**, "Cake, coffeecake, cinnamon with crumb topping, dry mix, prepared" — pagina `foodstruct.com/food/coffeecake-cinnamonwithcrumbtopping-drymix-prepared`, FDC confermato tramite link FoodCentral). **14/17 nutrienti**: energia 318kcal/100g, proteine 5,5g, grassi 9,6g, carboidrati 53g, fibra 1,2g, calcio 136mg, ferro 1,4mg, zinco 0,45mg, magnesio 18mg, rame 0,15mg, selenio 17µg, vitamina C 0,2mg, folato 48µg, B12 0,14µg, vitamina K 3,6µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
