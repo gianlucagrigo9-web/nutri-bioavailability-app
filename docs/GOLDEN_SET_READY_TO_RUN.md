@@ -16,27 +16,6 @@
 
 ## Pronti
 
-### Liquore al caffè, 53 proof — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
-
-- **food_id**: `food_liquore_al_caffe` (nuovo, zero occorrenze). FDC ID 175097 (**SR Legacy**, "Alcoholic beverage, liqueur, coffee, 53 proof" — pagina `getfoodfacts.com/food/alcoholic-beverage-liqueur-coffee-53-proof-175097` dedicata, FDC confermato esplicitamente in pagina). **17/17 nutrienti**: energia 336kcal/100g, proteine 0,10g, grassi 0,30g, carboidrati 46,8g, fibra 0, calcio 1,00mg, ferro 0,060mg, magnesio 3,00mg, zinco 0,030mg, rame 0,040mg, selenio 0,40µg, folato 0, B12 0, vitamina C 0, vitamina K 0, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (tutti espliciti, bevanda alcolica senza micronutrienti rilevanti).
-- **Analogia**: `food_sciroppo_di_mais_raw` (eseguito; matrice sciroppo/zucchero senza preoccupazioni di calcio/carotenoidi/zinco, coerente con una bevanda alcolica dolcificata). **Categoria dieta**: `plant_non_fruit` (bevanda a base di zucchero/caffè/alcol, nessun ingrediente animale). Nessun `botanical-family` (prodotto manifatturato, non riconducibile a una singola famiglia botanica).
-- **Variante non ripresa singolarmente**: `⚠ FDC 173665` "Alcoholic beverage, liqueur, coffee, 63 proof" — stesso prodotto a gradazione alcolica diversa, variante di `food_liquore_al_caffe` (confermato 17/17 nutrienti simili, FDC 173665, pagina getfoodfacts dedicata).
-
-```
-npm run add-food -- --fdc-id=175097 --food-id=food_liquore_al_caffe \
-  --name-it="Liquore al caffè, 53 proof" \
-  --matrix-id=liquore_al_caffe --matrix-description-it="Liquore al caffè (bevanda alcolica distillata e zuccherata)" \
-  --baseline-cooking-state=prepared --analogy-food-id=food_sciroppo_di_mais_raw \
-  --diet-category=plant_non_fruit
-```
-```
-npm run add-food -- --fdc-id=175097 --food-id=food_liquore_al_caffe \
-  --name-it="Liquore al caffè, 53 proof" \
-  --matrix-id=liquore_al_caffe --matrix-description-it="Liquore al caffè (bevanda alcolica distillata e zuccherata)" \
-  --baseline-cooking-state=prepared --analogy-food-id=food_sciroppo_di_mais_raw \
-  --diet-category=plant_non_fruit --apply
-```
-
 ### Bockwurst, maiale e vitello, crudo — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bockwurst_maiale_vitello_raw` (nuovo, zero occorrenze). FDC ID 171619 (**SR Legacy**, "Bockwurst, pork, veal, raw" — pagina `getfoodfacts.com/food/bockwurst-pork-veal-raw-171619` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 301kcal/100g, proteine 14,0g, grassi 25,9g, carboidrati 2,95g, fibra 1,00g, calcio 41,0mg, ferro 1,15mg, magnesio 26,0mg, zinco 2,07mg, rame 0,10mg, selenio 11,3µg, folato 17,0µg, B12 0,86µg, vitamina C 3,20mg, vitamina K 70,2µg, beta-carotene 148µg, alfa-carotene 0, beta-criptoxantina 2,00µg (valori di K e beta-carotene insolitamente alti per un salume, verosimilmente da spezie/erbe nella ricetta — riportati come da fonte, nessuna correzione).
