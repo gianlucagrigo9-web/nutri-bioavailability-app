@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Dip salsa con queso, TOSTITOS, medium — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_dip_tostitos_salsa_queso_medio` (nuovo, zero occorrenze). FDC ID 174069 (**SR Legacy**, "Dip, TOSTITOS, salsa con queso, medium" — pagina `getfoodfacts.com/food/dip-tostitos-salsa-con-queso-medium-174069` dedicata, FDC confermato esplicitamente, release 2026-04-30). **15/17 nutrienti** (per 100g): energia 133kcal, proteine 2,92g, grassi 8,26g, carboidrati 11,7g, fibra 0,60g, calcio 90,0mg, ferro 0,14mg, magnesio 7,00mg, zinco 0,44mg, rame 0,0040mg, selenio 3,00µg, vitamina C 0,60mg, vitamina K 1,80µg (fillo+menachinone), beta-carotene 95,0µg, beta-criptoxantina 25,0µg (alfa-carotene 0 esplicito). **Mancano**: folato, B12 (non riportati).
+- **Analogia**: `food_salsa_al_formaggio` (eseguito; stessa categoria, salsa/dip a base di formaggio). **Categoria dieta**: `egg_dairy` (dip a base di formaggio/latticini, nessun ingrediente di carne, non ambiguo). Nessun flag heme-iron (prodotto non a base di carne).
+
+```
+npm run add-food -- --fdc-id=174069 --food-id=food_dip_tostitos_salsa_queso_medio \
+  --name-it="Dip salsa con queso, TOSTITOS, medium" \
+  --matrix-id=dip_queso_tostitos --matrix-description-it="Dip di salsa con formaggio tipo queso, confezionato, piccantezza media" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_salsa_al_formaggio \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174069 --food-id=food_dip_tostitos_salsa_queso_medio \
+  --name-it="Dip salsa con queso, TOSTITOS, medium" \
+  --matrix-id=dip_queso_tostitos --matrix-description-it="Dip di salsa con formaggio tipo queso, confezionato, piccantezza media" \
+  --baseline-cooking-state=unheated --analogy-food-id=food_salsa_al_formaggio \
+  --diet-category=egg_dairy --apply
+```
+
 ### Salsiccia da colazione, di manzo, precotta (non preparata) — preparato 2026-12-12 dal task (312° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_salsiccia_colazione_manzo_precotta` (nuovo, zero occorrenze). FDC ID 746779 (**Foundation**, "Sausage, breakfast sausage, beef, pre-cooked, unprepared" — pagina `getfoodfacts.com/food/sausage-breakfast-sausage-beef-pre-cooked-unprepared-746779` dedicata, FDC confermato esplicitamente, release 2026-04-30). **12/17 nutrienti** (per 100g): energia 328kcal, proteine 13,3g, grassi 28,7g, carboidrati 3,37g, calcio 35,0mg, ferro 1,55mg, magnesio 19,7mg, zinco 2,14mg, rame 0,075mg, selenio 11,6µg, vitamina C 19,2mg (verosimile acido ascorbico/eritorbato usato in cura, non anomalia), B12 1,13µg. **Mancano**: fibra, folato, vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati).
