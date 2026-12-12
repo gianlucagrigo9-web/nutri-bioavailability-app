@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Biscotti a cereali misti, impasto refrigerato — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_cereali_misti_impasto_refrigerato` (nuovo, zero occorrenze). FDC ID 172671 (**SR Legacy**, "Biscuits, mixed grain, refrigerated dough" — pagina `getfoodfacts.com/food/biscuits-mixed-grain-refrigerated-dough-172671` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 263kcal/100g, proteine 6,10g, grassi 5,60g, carboidrati 47,4g, fibra 0, calcio 17,0mg, ferro 2,75mg, magnesio 30,0mg, zinco 0,60mg, rame 0,12mg, folato 83,0µg, B12 0, vitamina C 0; mancano selenio, vitamina K e i 2 carotenoidi (non riportati sulla pagina).
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base di cereali). **Categoria dieta**: `plant_non_fruit` — colesterolo 0mg e B12 0µg riportati esplicitamente sulla pagina, entrambi coerenti con un impasto senza latticini/uova (nessuna lista ingredienti disponibile per conferma diretta, ma i due marcatori combinati non lasciano ambiguità sufficiente per un ⚠). **Botanical family**: Poaceae (cereali misti, prevalentemente frumento).
+
+```
+npm run add-food -- --fdc-id=172671 --food-id=food_biscotto_cereali_misti_impasto_refrigerato \
+  --name-it="Biscotti a cereali misti, impasto refrigerato" \
+  --matrix-id=biscotto_cereali_misti_refrigerato --matrix-description-it="Biscotto da forno a cereali misti, da impasto refrigerato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172671 --food-id=food_biscotto_cereali_misti_impasto_refrigerato \
+  --name-it="Biscotti a cereali misti, impasto refrigerato" \
+  --matrix-id=biscotto_cereali_misti_refrigerato --matrix-description-it="Biscotto da forno a cereali misti, da impasto refrigerato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Cracker di riso soffiato (incl. Hain mini rice cakes) — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cracker_riso` (nuovo, zero occorrenze). FDC ID 168107 (**SR Legacy**, "Rice cake, cracker (include hain mini rice cakes)" — pagina `getfoodfacts.com/food/rice-cake-cracker-include-hain-mini-rice-cakes-168107` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 392kcal/100g, proteine 7,10g, grassi 4,30g, carboidrati 81,1g, fibra 4,20g, calcio 11,0mg, ferro 1,49mg, magnesio 131mg, zinco 3,00mg, rame 0,45mg, selenio 24,6µg, folato 21,0µg, B12 0, vitamina C 0, vitamina K 1,90µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
