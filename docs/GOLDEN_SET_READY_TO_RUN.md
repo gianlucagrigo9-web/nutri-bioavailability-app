@@ -14,6 +14,66 @@
 
 ---
 
+### Zuppa di broccoli e formaggio, in scatola, condensata — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_broccoli_formaggio` (nuovo, zero occorrenze). FDC ID 171178 (**SR Legacy**, "Soup, broccoli cheese, canned, condensed, commercial" — pagina `getfoodfacts.com/food/soup-broccoli-cheese-canned-condensed-commercial-171178`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 87,0kcal/100g, proteine 2,10g, grassi 5,30g, carboidrati 7,70g, fibra 1,80g, calcio 41,0mg, ferro 0,30mg, zinco 0,26mg, magnesio 13,0mg, rame 0,030mg, selenio 1,50µg, vitamina C 2,00mg, folato 40,0µg, B12 0,020µg, vitamina K 51,8µg, beta-carotene 435µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_zuppa_di_patate_crema` (eseguito; zuppa in scatola a base di formaggio/latte, stesso criterio — formaggio non opzionale, non rappresenta il solo broccolo). **Categoria dieta**: `egg_dairy` (B12 presente, formaggio ingrediente principale non opzionale).
+
+```
+npm run add-food -- --fdc-id=171178 --food-id=food_zuppa_broccoli_formaggio \
+  --name-it="Zuppa di broccoli e formaggio, in scatola, condensata" \
+  --matrix-id=zuppa_broccoli_formaggio --matrix-description-it="Zuppa di broccoli e formaggio, in scatola condensata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_patate_crema \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171178 --food-id=food_zuppa_broccoli_formaggio \
+  --name-it="Zuppa di broccoli e formaggio, in scatola, condensata" \
+  --matrix-id=zuppa_broccoli_formaggio --matrix-description-it="Zuppa di broccoli e formaggio, in scatola condensata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_patate_crema \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=egg_dairy --apply
+```
+
+### Caramelle di frutta, ad alto contenuto di vitamina C — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_frutta_alta_vitamina_c` (nuovo, zero occorrenze). FDC ID 170279 (**SR Legacy**, "Candies, fruit snacks, with high vitamin C" — pagina `foodstruct.com/food/candies-fruitsnacks-withhighvitaminc`, FDC confermato tramite link FoodCentral). **14/17 nutrienti**: energia 352kcal/100g, proteine 0,08g, grassi 0g, carboidrati 88g, fibra 0g, calcio 0mg, ferro 0mg, zinco 0,19mg, magnesio 1mg, rame 0,02mg, selenio 1,1µg, vitamina C 136mg, folato 1µg, B12 0µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_sciroppo_di_mais_raw` (eseguito; base zuccherina della caramella, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit` (caramella gommosa, non frutta fresca; B12 0 esclude gelatina animale come ingrediente significativo).
+
+```
+npm run add-food -- --fdc-id=170279 --food-id=food_caramelle_frutta_alta_vitamina_c \
+  --name-it="Caramelle di frutta, ad alto contenuto di vitamina C" \
+  --matrix-id=caramelle_frutta_alta_vitc --matrix-description-it="Caramelle gommose alla frutta, arricchite di vitamina C" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170279 --food-id=food_caramelle_frutta_alta_vitamina_c \
+  --name-it="Caramelle di frutta, ad alto contenuto di vitamina C" \
+  --matrix-id=caramelle_frutta_alta_vitc --matrix-description-it="Caramelle gommose alla frutta, arricchite di vitamina C" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Torta al caffè (coffeecake) alla frutta — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_frutta_coffeecake` (nuovo, zero occorrenze). FDC ID 174937 (**SR Legacy**, "Cake, coffeecake, fruit" — pagina `getfoodfacts.com/food/cake-coffeecake-fruit-174937`, FDC confermato esplicitamente). **13/17 nutrienti**: energia 311kcal/100g, proteine 5,20g, grassi 10,2g, carboidrati 51,5g, fibra 2,50g, calcio 45,0mg, ferro 2,43mg, zinco 0,65mg, magnesio 17,0mg, rame 0,030mg, selenio 16,5µg, vitamina C 0,80mg, folato 47,0µg, B12 0,020µg. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente per dolci da forno a base di latticini/uova). **Categoria dieta**: `egg_dairy` (B12 traccia conferma latticini/uova non opzionali).
+
+```
+npm run add-food -- --fdc-id=174937 --food-id=food_torta_frutta_coffeecake \
+  --name-it="Torta al caffè (coffeecake) alla frutta" \
+  --matrix-id=torta_frutta_coffeecake --matrix-description-it="Coffeecake alla frutta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174937 --food-id=food_torta_frutta_coffeecake \
+  --name-it="Torta al caffè (coffeecake) alla frutta" \
+  --matrix-id=torta_frutta_coffeecake --matrix-description-it="Coffeecake alla frutta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Divinity (dolce a base di albume montato), preparato da ricetta — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_divinity_dolce_uova_ricetta` (nuovo, zero occorrenze). FDC ID 168846 (**SR Legacy**, "Candies, divinity, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-divinity-prepared-from-recipe-168846`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 364kcal/100g, proteine 1,32g, grassi 0,060g, carboidrati 89,0g, fibra 0g, calcio 5,00mg, ferro 0,020mg, zinco 0,090mg, magnesio 2,00mg, rame 0,0050mg, selenio 3,00µg, vitamina C 0mg, folato 0µg, B12 0,010µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
