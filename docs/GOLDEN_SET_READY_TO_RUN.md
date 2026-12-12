@@ -14,6 +14,26 @@
 
 ---
 
+### Cioccolatini TWIX chocolate fudge cookie bars — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_twix_fudge` (nuovo, zero occorrenze). FDC ID 168102 (**SR Legacy**, "Candies, MARS SNACKFOOD US, TWIX chocolate fudge cookie bars" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-twix-chocolate-fudge-cookie-bars-168102` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 553kcal/100g, proteine 7,30g, grassi 33,3g, carboidrati 56,0g, fibra 3,00g, calcio 130mg, ferro 1,31mg, zinco 0,92mg, magnesio 46,0mg, rame 0,29mg, selenio 7,00µg, vitamina C 1,00mg, folato 9,00µg, B12 0,33µg (non nullo, conferma latte/cioccolato), vitamina K 18,6µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente usato per le altre barrette TWIX). **Categoria dieta**: `egg_dairy` (cioccolato al latte con fudge, B12 non nullo). **matrix-category-calcium**: `medium_oxalate` (stessa convenzione delle altre voci cioccolato).
+
+```
+npm run add-food -- --fdc-id=168102 --food-id=food_cioccolato_twix_fudge \
+  --name-it="Cioccolatini TWIX chocolate fudge cookie bars" \
+  --matrix-id=cioccolato_twix_fudge --matrix-description-it="Barretta di cioccolato al latte con fudge e biscotto TWIX" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168102 --food-id=food_cioccolato_twix_fudge \
+  --name-it="Cioccolatini TWIX chocolate fudge cookie bars" \
+  --matrix-id=cioccolato_twix_fudge --matrix-description-it="Barretta di cioccolato al latte con fudge e biscotto TWIX" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
 ### Sidro di mele alcolico, ambrato — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_sidro_alcolico_ambrato` (nuovo, zero occorrenze). FDC ID 174146 (**SR Legacy**, "Beverages, AMBER, hard cider" — pagina `getfoodfacts.com/food/beverages-amber-hard-cider-174146` dedicata, FDC confermato esplicitamente in più punti). **17/17 nutrienti**: energia 56,0kcal/100g, proteine 0g, grassi 0g, carboidrati 5,92g, fibra 0g, calcio 4,00mg, ferro 0,060mg, zinco 0,020mg, magnesio 3,00mg, rame 0,018mg, selenio 0µg, vitamina C 2,30mg, folato 1,00µg, B12 0µg, vitamina K 1,10µg, beta-carotene 14,0µg, alfa-carotene 0µg, beta-criptoxantina 5,00µg.
