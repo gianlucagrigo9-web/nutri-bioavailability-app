@@ -14,6 +14,86 @@
 
 ---
 
+### Fudge al cioccolato con marshmallow e noci, preparato da ricetta — preparato 2026-12-12 dal task (330° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_fudge_cioccolato_marshmallow_con_noci` (nuovo, zero occorrenze). FDC ID 168817 (**SR Legacy**, "Candies, fudge, chocolate marshmallow, with nuts, prepared-by-recipe" — pagina `getfoodfacts.com/food/candies-fudge-chocolate-marshmallow-with-nuts-prepared-by-recipe-168817`, FDC confermato esplicitamente). **15/16 nutrienti**: energia 474kcal/100g, proteine 3,24g, grassi 21,1g, carboidrati 67,7g, fibra 2,10g, calcio 49,0mg, ferro 1,11mg, zinco 0,76mg, magnesio 46,0mg, rame 0,32mg, selenio 2,30µg, vitamina C 0,30mg, folato 11,0µg, B12 0,030µg, vitamina K 2,40µg. Mancante: beta-carotene (pagina riporta solo beta-criptoxantina 0µg, non il beta-carotene).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente già usato per dolciumi al cioccolato da forno/confezione nei lotti 313°-317°, matrice cioccolato+latticini comparabile). **Categoria dieta**: `egg_dairy` (cioccolato e burro/latte sono ingredienti non opzionali della ricetta — stessa logica già applicata a torta Angel Food e cioccolatini di marca).
+
+```
+npm run add-food -- --fdc-id=168817 --food-id=food_fudge_cioccolato_marshmallow_con_noci \
+  --name-it="Fudge al cioccolato con marshmallow e noci, preparato da ricetta" \
+  --matrix-id=fudge_cioccolato_marshmallow_con_noci --matrix-description-it="Fudge al cioccolato con marshmallow e noci, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168817 --food-id=food_fudge_cioccolato_marshmallow_con_noci \
+  --name-it="Fudge al cioccolato con marshmallow e noci, preparato da ricetta" \
+  --matrix-id=fudge_cioccolato_marshmallow_con_noci --matrix-description-it="Fudge al cioccolato con marshmallow e noci, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Fudge al cioccolato con marshmallow, preparato da ricetta — preparato 2026-12-12 dal task (330° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_fudge_cioccolato_marshmallow` (nuovo, zero occorrenze). FDC ID 169669 (**SR Legacy**, "Candies, fudge, chocolate marshmallow, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-fudge-chocolate-marshmallow-prepared-from-recipe-169669`, FDC confermato esplicitamente). **16/16 nutrienti**: energia 453kcal/100g, proteine 2,26g, grassi 17,5g, carboidrati 71,3g, fibra 1,70g, calcio 45,0mg, ferro 0,96mg, zinco 0,58mg, magnesio 36,0mg, rame 0,22mg, selenio 2,10µg, vitamina C 0,20mg, folato 5,00µg, B12 0,030µg, vitamina K 2,30µg, beta-carotene 17,0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa logica della voce precedente — variante senza noci dello stesso tipo di dolce). **Categoria dieta**: `egg_dairy` (cioccolato e latte/burro ingredienti non opzionali).
+
+```
+npm run add-food -- --fdc-id=169669 --food-id=food_fudge_cioccolato_marshmallow \
+  --name-it="Fudge al cioccolato con marshmallow, preparato da ricetta" \
+  --matrix-id=fudge_cioccolato_marshmallow --matrix-description-it="Fudge al cioccolato con marshmallow, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169669 --food-id=food_fudge_cioccolato_marshmallow \
+  --name-it="Fudge al cioccolato con marshmallow, preparato da ricetta" \
+  --matrix-id=fudge_cioccolato_marshmallow --matrix-description-it="Fudge al cioccolato con marshmallow, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Salsiccia italiana dolce a link, cruda — preparato 2026-12-12 dal task (330° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_italiana_dolce` (nuovo, zero occorrenze). FDC ID 172952 (**SR Legacy**, "Sausage, Italian, sweet, links" — pagina `tools.myfooddata.com/nutrition-facts/172952/wt1`, FDC confermato esplicitamente nel link sorgente fdc.nal.usda.gov/food-details/172952/nutrients riportato sulla pagina). **~15/16 nutrienti** (valori ricalcolati dalla porzione 84g riportata × 1,19): energia ~149kcal/100g, proteine ~16,1g, grassi ~8,5g, carboidrati ~2,1g, fibra 0g, calcio ~25mg, ferro ~1,2mg, zinco ~1,5mg, magnesio ~12,0mg, rame ~0,04mg, selenio ~10,8µg, vitamina C ~0,2mg, folato ~4,0µg, B12 ~1,0µg, beta-carotene 0µg. Mancante: vitamina K (non riportata dalla fonte).
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguito; stesso tipo di prodotto, salsiccia di maiale a link). **Categoria dieta**: `meat_fish` (B12 ~1,0µg conferma origine animale). `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=172952 --food-id=food_salsiccia_italiana_dolce \
+  --name-it="Salsiccia italiana dolce, a link, cruda" \
+  --matrix-id=salsiccia_italiana_dolce --matrix-description-it="Salsiccia italiana dolce, a link, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172952 --food-id=food_salsiccia_italiana_dolce \
+  --name-it="Salsiccia italiana dolce, a link, cruda" \
+  --matrix-id=salsiccia_italiana_dolce --matrix-description-it="Salsiccia italiana dolce, a link, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Caramelle fondant, preparate da ricetta — preparato 2026-12-12 dal task (330° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_fondant` (nuovo, zero occorrenze). FDC ID 167986 (**SR Legacy**, "Candies, fondant, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-fondant-prepared-from-recipe-167986`, FDC confermato esplicitamente). **16/16 nutrienti**: energia 373kcal/100g, proteine 0g, grassi 0,020g, carboidrati 93,2g, fibra 0g, calcio 3,00mg, ferro 0,010mg, zinco 0,040mg, magnesio 0mg, rame 0,0030mg, selenio 0,60µg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina K 0µg, beta-carotene 0µg.
+- **Analogia**: `food_zucchero_a_velo_raw` (eseguito; matrice quasi identica — zucchero puro, proteine/grassi/B12 a zero confermano assenza di uovo o latticini). **Categoria dieta**: `plant_non_fruit` (zucchero semplice, nessun ingrediente animale — proteine 0g e B12 0µg escludono latte/uovo).
+
+```
+npm run add-food -- --fdc-id=167986 --food-id=food_caramelle_fondant \
+  --name-it="Caramelle fondant, preparate da ricetta" \
+  --matrix-id=caramelle_fondant --matrix-description-it="Caramelle fondant, preparate da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_a_velo_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167986 --food-id=food_caramelle_fondant \
+  --name-it="Caramelle fondant, preparate da ricetta" \
+  --matrix-id=caramelle_fondant --matrix-description-it="Caramelle fondant, preparate da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_a_velo_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Salsiccia di maiale, a ridotto contenuto di grassi, cotta in padella — preparato 2026-12-12 dal task (328° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_salsiccia_di_maiale_ridotto_grassi_cotta` (nuovo, zero occorrenze). FDC ID 171636 (**SR Legacy**, "Pork sausage, link/patty, reduced fat, cooked, pan-fried" — corroborato da due fonti indipendenti che citano lo stesso numero nell'URL, myfooddata.com/171636 e fittestme.ai/.../171636). **17/17 nutrienti**: energia 267kcal/100g, proteine 21,0g, grassi 20,4g, carboidrati 0,15g, fibra 0g, calcio 19,1mg, ferro 1,9mg, zinco 3,2mg, magnesio 22,0mg, rame 0,08mg, selenio 30,0µg, vitamina C 0mg, folato 1,0µg, B12 1,16µg, vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
