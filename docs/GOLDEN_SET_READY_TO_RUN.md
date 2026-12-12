@@ -14,6 +14,26 @@
 
 ---
 
+### Pane, grissini, semplice — preparato 2026-12-12 dal task (326° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_grissini` (nuovo, zero occorrenze). FDC ID 174929 (**SR Legacy**, "Bread, sticks, plain" — pagina `microgramapp.com/foods/bread-sticks-plain-174929`, link diretto a `fdc.nal.usda.gov/food-details/174929/nutrients`, FDC confermato). **14/17 nutrienti**: energia 412kcal/100g, proteine 12,0g, grassi 9,50g, carboidrati 68,4g, fibra 3,00g, calcio 22,0mg, ferro 4,30mg, zinco 0,88mg, magnesio 32,0mg, rame 0,19mg, selenio 37,5µg, vitamina C 0mg, folato DFE 255µg (alto, indica farina arricchita standard USA), B12 0µg, vitamina K 2,20µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte, verosimilmente 0 per un prodotto da forno semplice).
+- **Analogia**: `food_pane_azzimo` (eseguito; pane da forno, stessa famiglia botanica). **Categoria dieta**: `plant_non_fruit` (farina, acqua, lievito, sale — nessun ingrediente animale). `botanical-family=Poaceae`, `is-fortified-folate` (DFE elevato).
+
+```
+npm run add-food -- --fdc-id=174929 --food-id=food_pane_grissini \
+  --name-it="Pane, grissini, semplice" \
+  --matrix-id=pane_grissini --matrix-description-it="Pane, grissini, semplice" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174929 --food-id=food_pane_grissini \
+  --name-it="Pane, grissini, semplice" \
+  --matrix-id=pane_grissini --matrix-description-it="Pane, grissini, semplice" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
 ### Pane, con crusca di riso — preparato 2026-12-12 dal task (325° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pane_crusca_di_riso` (nuovo, zero occorrenze). FDC ID 174923 (**SR Legacy**, "Bread, rice bran" — pagina `getfoodfacts.com/food/bread-rice-bran-174923` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 243kcal/100g, proteine 8,90g, grassi 4,60g, carboidrati 43,5g, fibra 4,90g, calcio 69,0mg, ferro 3,61mg, zinco 1,31mg, magnesio 80,0mg, rame 0,18mg, selenio 28,7µg, vitamina C 0mg, folato 86,0µg (DFE 125µg — DFE>totale indica acido folico aggiunto, farina arricchita standard USA), B12 0µg, vitamina K 1,00µg, beta-carotene/alfa-carotene 0µg, beta-criptoxantina 0µg.
