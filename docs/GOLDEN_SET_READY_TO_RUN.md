@@ -16,6 +16,108 @@
 
 ## Pronti
 
+### Manzo, short loin, top loin (controfiletto), magro e grasso, trim 1/8", all grades, crudo — preparato 2026-12-12 dal task (309° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_top_loin_corto_allgrades_magro_grasso_raw` (nuovo, zero occorrenze; distinto dal taglio "top loin" cotto già pronto `food_manzo_top_loin_lean_fat_allgrades_cotto_griglia` FDC169539 — qui il corrispettivo crudo, stesso trim/grado, FDC diverso). FDC ID 169538 (**SR Legacy**, "Beef, short loin, top loin, steak, separable lean and fat, trimmed to 1/8" fat, all grades, raw" — pagina `getfoodfacts.com/food/beef-short-loin-top-loin-steak-separable-lean-and-fat-trimmed-to-18-fat-all-grad-169538` dedicata e pulita, FDC e dataType espliciti). **16/17 nutrienti**: energia 228kcal, proteine 20,6g, grassi 15,5g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 24,0mg, ferro 1,47mg, magnesio 21,0mg, zinco 3,53mg, rame 0,069mg, selenio 22,8µg, vitamina C 0mg esplicito, folato 11,0µg, B12 1,06µg, vitamina K 1,50µg, beta-carotene 0µg esplicito. **Manca**: altri carotenoidi provitamina A (non riportati in pagina, non assunti zero).
+- **Analogia**: `food_beef_ground_raw` (eseguito, manzo crudo, ferro eme). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì. Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family.
+- **Varianti non moltiplicate (stesso taglio "top loin"/"top loin steak", grado/trim/lean-only/stato di cottura diversi — nessuna ricerca dedicata)**: FDC 171814/169541/168718/168721/171813/173119/173116/171805/174041 (lean-only o altri gradi, crudi e cotti, dello stesso taglio bone-in corto); FDC 173063/173064/173065/174688/174689/174690/174708/174709/174710/173046/173047/173048/174711/173066/173067/173049/174691/174692 (famiglia "top loin filet"/"top loin petite roast", disossata — stesso muscolo, porzionatura diversa).
+
+```
+npm run add-food -- --fdc-id=169538 --food-id=food_manzo_top_loin_corto_allgrades_magro_grasso_raw \
+  --name-it="Manzo, short loin, top loin (controfiletto), magro e grasso, trim 1/8\", all grades, crudo" \
+  --matrix-id=manzo_top_loin_corto_raw --matrix-description-it="Manzo, top loin (controfiletto), magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169538 --food-id=food_manzo_top_loin_corto_allgrades_magro_grasso_raw \
+  --name-it="Manzo, short loin, top loin (controfiletto), magro e grasso, trim 1/8\", all grades, crudo" \
+  --matrix-id=manzo_top_loin_corto_raw --matrix-description-it="Manzo, top loin (controfiletto), magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, top sirloin, bistecca (non cap), magra e grassa, trim 1/8", all grades, cruda — preparato 2026-12-12 dal task (309° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_top_sirloin_steak_allgrades_magro_grasso_raw` (nuovo, zero occorrenze; distinto dal "top sirloin CAP" già eseguito `food_manzo_top_sirloin_cap_magro_crudo`/`_cotto_griglia` FDC172173/172170 — sotto-taglio anatomico diverso, non un doppione, verificato con grep dedicato). FDC ID 168726 (**SR Legacy**, "Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8" fat, all grades, raw" — pagina `getfoodfacts.com/food/beef-top-sirloin-steak-separable-lean-and-fat-trimmed-to-18-fat-all-grades-raw-168726` dedicata e pulita, FDC e dataType "SR Legacy" espliciti, release USDA 2026-04-30). **16/17 nutrienti**: energia 201kcal, proteine 20,3g, grassi 12,7g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 24,0mg, ferro 1,48mg, magnesio 21,0mg, zinco 3,55mg, rame 0,069mg, selenio 22,9µg, vitamina C 0mg esplicito, folato 11,0µg, B12 1,05µg, vitamina K 1,40µg, beta-carotene 0µg esplicito. **Manca**: altri carotenoidi provitamina A.
+- **Analogia**: `food_beef_ground_raw` (eseguito). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì. Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family.
+- **Varianti non moltiplicate (stesso taglio "top sirloin steak", grado/trim/lean-only/stato di cottura diversi — nessuna ricerca dedicata)**: FDC 169457/169458/168633/168727/168729/169550/168728/169552/169551/168635/168636/174054/173118/174763/174044/171804.
+
+```
+npm run add-food -- --fdc-id=168726 --food-id=food_manzo_top_sirloin_steak_allgrades_magro_grasso_raw \
+  --name-it="Manzo, top sirloin, bistecca (non cap), magra e grassa, trim 1/8\", all grades, cruda" \
+  --matrix-id=manzo_top_sirloin_steak_raw --matrix-description-it="Manzo, top sirloin, magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168726 --food-id=food_manzo_top_sirloin_steak_allgrades_magro_grasso_raw \
+  --name-it="Manzo, top sirloin, bistecca (non cap), magra e grassa, trim 1/8\", all grades, cruda" \
+  --matrix-id=manzo_top_sirloin_steak_raw --matrix-description-it="Manzo, top sirloin, magro e grasso, crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, frattaglie, cervello, cotto in padella — preparato 2026-12-12 dal task (309° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_cervello_cotto_padella` (nuovo, zero occorrenze; prima frattaglia-organo "cervello" di manzo nel DB — vitello già coperto con `food_vitello_cervello_cotto_padella`, specie diversa). FDC ID 168623 (**SR Legacy**, "Beef, variety meats and by-products, brain, cooked, pan-fried" — pagina `getfoodfacts.com/food/beef-variety-meats-and-by-products-brain-cooked-pan-fried-168623` dedicata e pulita, FDC e dataType espliciti, release USDA 2026-04-30). **13/17 nutrienti**: energia 196kcal, proteine 12,6g, grassi 15,8g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 9,00mg, ferro 2,22mg, magnesio 15,0mg, zinco 1,35mg, rame 0,22mg, selenio 26,0µg, vitamina C 3,30mg, folato 6,00µg, B12 15,2µg. Colesterolo 1.995mg/100g, atteso e coerente per tessuto cerebrale (stesso ordine di grandezza già visto per il cervello di vitello, non un'anomalia). **Mancano** (non riportati in pagina, non assunti zero): vitamina K, beta-carotene, altri carotenoidi provitamina A — stesso gap tipico già accettato per altre frattaglie in questa pipeline.
+- **Analogia**: `food_beef_liver_cooked` (eseguito, Golden Set originale — stessa categoria "frattaglia/organo cotto"). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì. Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family.
+
+```
+npm run add-food -- --fdc-id=168623 --food-id=food_manzo_cervello_cotto_padella \
+  --name-it="Manzo, frattaglie, cervello, cotto in padella" \
+  --matrix-id=manzo_cervello_cotto_padella --matrix-description-it="Manzo, cervello, cotto in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_beef_liver_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168623 --food-id=food_manzo_cervello_cotto_padella \
+  --name-it="Manzo, frattaglie, cervello, cotto in padella" \
+  --matrix-id=manzo_cervello_cotto_padella --matrix-description-it="Manzo, cervello, cotto in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_beef_liver_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, carne separata meccanicamente, cruda — preparato 2026-12-12 dal task (309° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_carne_separata_meccanicamente_raw` (nuovo, zero occorrenze; distinto dal `food_maiale_carne_separata_meccanicamente_raw` già eseguito, specie diversa). FDC ID 168630 (**SR Legacy**, "Beef, variety meats and by-products, mechanically separated beef, raw" — pagina `getfoodfacts.com/food/beef-variety-meats-and-by-products-mechanically-separated-beef-raw-168630` dedicata e pulita, FDC e dataType espliciti, release USDA 2026-04-30). **15/17 nutrienti**: energia 276kcal, proteine 15,0g, grassi 23,5g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 485mg (molto alto per frammenti ossei residui del processo di separazione meccanica — valore reale della fonte, non un errore, stesso pattern già accettato per l'analogo prodotto di maiale FDC168272/calcio 315mg), ferro 5,67mg, magnesio 17,0mg, zinco 3,58mg, rame 0,056mg, selenio 20,7µg, vitamina C 0mg esplicito, folato 5,00µg, B12 2,56µg. **Mancano** (non riportati in pagina, non assunti zero): vitamina K, beta-carotene, altri carotenoidi provitamina A.
+- **Analogia**: `food_beef_ground_raw` (eseguito, manzo, prodotto composito crudo — stessa convenzione già usata per l'analogo di maiale). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì. Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family.
+
+```
+npm run add-food -- --fdc-id=168630 --food-id=food_manzo_carne_separata_meccanicamente_raw \
+  --name-it="Manzo, carne separata meccanicamente, cruda" \
+  --matrix-id=manzo_carne_separata_meccanicamente_raw --matrix-description-it="Manzo, carne separata meccanicamente, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168630 --food-id=food_manzo_carne_separata_meccanicamente_raw \
+  --name-it="Manzo, carne separata meccanicamente, cruda" \
+  --matrix-id=manzo_carne_separata_meccanicamente_raw --matrix-description-it="Manzo, carne separata meccanicamente, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Manzo, sego (suet), crudo — preparato 2026-12-12 dal task (309° lotto, dalla lista USDA checklist, priorità A)
+
+- **food_id**: `food_manzo_sego_raw` (nuovo, zero occorrenze; distinto dal grasso di manzo FUSO/tallow già eseguito `food_grasso_bovino` FDC171400 — qui il tessuto adiposo grezzo non reso, prodotto diverso con FDC proprio, non un doppione nonostante la nota generica "già presente" in PRD §9 fosse riferita al tallow reso). FDC ID 170193 (**SR Legacy**, "Beef, variety meats and by-products, suet, raw" — pagina `getfoodfacts.com/food/beef-variety-meats-and-by-products-suet-raw-170193` dedicata e pulita, FDC e dataType espliciti, release USDA 2026-04-30). **17/17 nutrienti**, nessun valore mancante: energia 854kcal, proteine 1,50g, grassi 94,0g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 2,00mg, ferro 0,17mg, magnesio 1,00mg, zinco 0,22mg, rame 0,0070mg, selenio 0,20µg, vitamina C 0mg esplicito, folato 1,00µg, B12 0,27µg, vitamina K 3,60µg, beta-carotene 0µg esplicito.
+- **Analogia**: `food_manzo_pancia_raw` (eseguito, manzo, prodotto crudo ad alto contenuto di grasso — stessa convenzione già usata per il grasso omentale/leaf fat di maiale). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì. Nessun matrix-category-calcium/carotenoid-matrix-state/botanical-family.
+
+```
+npm run add-food -- --fdc-id=170193 --food-id=food_manzo_sego_raw \
+  --name-it="Manzo, sego (suet), crudo" \
+  --matrix-id=manzo_sego_raw --matrix-description-it="Manzo, sego (suet), crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_pancia_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170193 --food-id=food_manzo_sego_raw \
+  --name-it="Manzo, sego (suet), crudo" \
+  --matrix-id=manzo_sego_raw --matrix-description-it="Manzo, sego (suet), crudo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_manzo_pancia_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Manzo, taglio round (girello/fesa intera, choice), magro e grasso, crudo — preparato 2026-12-12 dal task (308° lotto, dalla lista USDA checklist, priorità A)
 
 - **food_id**: `food_manzo_round_full_cut_magro_grasso_raw` (nuovo, zero occorrenze). FDC ID 168694 (SR Legacy, "Beef, round, full cut, separable lean and fat, trimmed to 1/8" fat, choice, raw" — pagina getfoodfacts.com conferma esplicitamente FDC ID 168694). **17/17 nutrienti**: energia 195kcal, proteine 20,6g, grassi 11,9g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 4,00mg, ferro 1,99mg, magnesio 22,0mg, zinco 3,24mg, rame 0,075mg, selenio 19,6µg, vitamina C 0mg esplicito, folato 8,00µg, B12 2,82µg, vitamina K 1,50µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg espliciti.
