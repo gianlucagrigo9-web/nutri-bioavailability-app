@@ -14,6 +14,126 @@
 
 ---
 
+### Pane, con crusca di riso — preparato 2026-12-12 dal task (325° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_crusca_di_riso` (nuovo, zero occorrenze). FDC ID 174923 (**SR Legacy**, "Bread, rice bran" — pagina `getfoodfacts.com/food/bread-rice-bran-174923` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 243kcal/100g, proteine 8,90g, grassi 4,60g, carboidrati 43,5g, fibra 4,90g, calcio 69,0mg, ferro 3,61mg, zinco 1,31mg, magnesio 80,0mg, rame 0,18mg, selenio 28,7µg, vitamina C 0mg, folato 86,0µg (DFE 125µg — DFE>totale indica acido folico aggiunto, farina arricchita standard USA), B12 0µg, vitamina K 1,00µg, beta-carotene/alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_pane_azzimo` (eseguito; pane da forno, stessa famiglia botanica). **Categoria dieta**: `plant_non_fruit` (pane a base di farina/crusca di riso, nessun ingrediente animale). `botanical-family=Poaceae`, `is-fortified-folate` (farina arricchita, vedi DFE sopra).
+
+```
+npm run add-food -- --fdc-id=174923 --food-id=food_pane_crusca_di_riso \
+  --name-it="Pane, con crusca di riso" \
+  --matrix-id=pane_crusca_di_riso --matrix-description-it="Pane, con crusca di riso" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174923 --food-id=food_pane_crusca_di_riso \
+  --name-it="Pane, con crusca di riso" \
+  --matrix-id=pane_crusca_di_riso --matrix-description-it="Pane, con crusca di riso" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+### Acqua di cocco, pronta da bere, non zuccherata (confezionata) — preparato 2026-12-12 dal task (325° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_acqua_di_cocco_pronta_da_bere` (nuovo, zero occorrenze; distinto da `food_acqua_di_cocco_raw` già eseguito, FDC diverso 170174). FDC ID 174831 (**SR Legacy**, "Beverages, Coconut water, ready-to-drink, unsweetened" — pagina `getfoodfacts.com/food/beverages-coconut-water-ready-to-drink-unsweetened-174831` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 18,0kcal/100g, proteine 0,22g, grassi 0g, carboidrati 4,24g, fibra 0g, calcio 7,00mg, ferro 0,030mg, zinco 0,020mg, magnesio 6,00mg, rame 0,0080mg, selenio 0µg, vitamina C 9,90mg (più alta della versione cruda ~2,4mg — prodotto confezionato, possibile acido ascorbico come conservante, non incoerente), folato 0µg, B12 0µg, vitamina K 0µg, carotenoidi 0µg.
+- **Analogia**: `food_acqua_di_cocco_raw` (eseguito; stessa famiglia botanica, prodotto affine ma FDC distinto — profilo nutrienti meno concentrato/diverso C). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Arecaceae`.
+
+```
+npm run add-food -- --fdc-id=174831 --food-id=food_acqua_di_cocco_pronta_da_bere \
+  --name-it="Acqua di cocco, pronta da bere, non zuccherata" \
+  --matrix-id=acqua_di_cocco_pronta_da_bere --matrix-description-it="Acqua di cocco, pronta da bere, non zuccherata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw \
+  --botanical-family=Arecaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174831 --food-id=food_acqua_di_cocco_pronta_da_bere \
+  --name-it="Acqua di cocco, pronta da bere, non zuccherata" \
+  --matrix-id=acqua_di_cocco_pronta_da_bere --matrix-description-it="Acqua di cocco, pronta da bere, non zuccherata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw \
+  --botanical-family=Arecaceae --diet-category=plant_non_fruit --apply
+```
+
+### Pane di segale — preparato 2026-12-12 dal task (325° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_di_segale` (nuovo, zero occorrenze). FDC ID 172684 (**SR Legacy**, "Bread, rye" — pagina `getfoodfacts.com/food/bread-rye-172684` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 259kcal/100g, proteine 8,50g, grassi 3,30g, carboidrati 48,3g, fibra 5,80g, calcio 73,0mg, ferro 2,83mg, zinco 1,14mg, magnesio 40,0mg, rame 0,19mg, selenio 30,9µg, vitamina C 0,40mg, folato 110µg (DFE 151µg — farina arricchita), B12 0µg, vitamina K 1,20µg, beta-carotene 4,00µg, alfa-carotene 0µg, beta-criptoxantina 1,00µg.
+- **Analogia**: `food_farina_di_segale_raw` (eseguita; stessa famiglia botanica, farina di segale). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Poaceae`, `is-fortified-folate` (DFE>totale).
+
+```
+npm run add-food -- --fdc-id=172684 --food-id=food_pane_di_segale \
+  --name-it="Pane di segale" \
+  --matrix-id=pane_di_segale --matrix-description-it="Pane di segale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_raw \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172684 --food-id=food_pane_di_segale \
+  --name-it="Pane di segale" \
+  --matrix-id=pane_di_segale --matrix-description-it="Pane di segale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_raw \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+### Pane di segale, tostato — preparato 2026-12-12 dal task (325° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_di_segale_tostato` (nuovo, zero occorrenze; analogia su alimento eseguito, non su `food_pane_di_segale` sopra che è solo "Pronto" e non ancora nel DB). FDC ID 172685 (**SR Legacy**, "Bread, rye, toasted" — pagina `getfoodfacts.com/food/bread-rye-toasted-172685` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 284kcal/100g, proteine 9,40g, grassi 3,60g, carboidrati 53,1g, fibra 6,40g, calcio 80,0mg, ferro 3,10mg, zinco 1,25mg, magnesio 43,0mg, rame 0,20mg, selenio 34,0µg, vitamina C 0,20mg, folato 103µg (DFE 148µg), B12 0µg, vitamina K 1,30µg, beta-carotene 4,00µg, alfa-carotene 0µg, beta-criptoxantina 1,00µg. Valori per 100g più concentrati del pane non tostato (perdita di umidità da tostatura), coerente con un record FDC distinto e legittimo (non un duplicato di marca/taglio).
+- **Analogia**: `food_farina_di_segale_raw` (eseguita). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Poaceae`, `is-fortified-folate` (DFE>totale).
+
+```
+npm run add-food -- --fdc-id=172685 --food-id=food_pane_di_segale_tostato \
+  --name-it="Pane di segale, tostato" \
+  --matrix-id=pane_di_segale_tostato --matrix-description-it="Pane di segale, tostato" \
+  --baseline-cooking-state=toasted --analogy-food-id=food_farina_di_segale_raw \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172685 --food-id=food_pane_di_segale_tostato \
+  --name-it="Pane di segale, tostato" \
+  --matrix-id=pane_di_segale_tostato --matrix-description-it="Pane di segale, tostato" \
+  --baseline-cooking-state=toasted --analogy-food-id=food_farina_di_segale_raw \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+### Candy bar REESE's Fast Break, cioccolato al latte, burro di arachidi e torrone morbido — preparato 2026-12-12 dal task (325° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_reeses_fast_break` (nuovo, zero occorrenze; distinto da FDC 169630 "milk chocolate peanut butter and soft nougats" senza trattino "candy bar" nel nome — stesso prodotto/marca ma record SR Legacy diverso, senza fonte pulita per 169630, vedi ⚠ in coda). FDC ID 170669 (**SR Legacy**, "Candies, REESE's Fast Break, milk chocolate, peanut butter, soft nougats, candy bar" — pagina `getfoodfacts.com/food/candies-reeses-fast-break-milk-chocolate-peanut-butter-soft-nougats-candy-bar-170669` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 495kcal/100g, proteine 8,93g, grassi 23,2g, carboidrati 63,9g, fibra 3,60g, calcio 36,0mg, ferro 0,64mg, zinco 1,45mg, magnesio 60,0mg, rame 0,32mg, selenio 3,70µg, vitamina C 0mg, folato 28,0µg (nessuna DFE riportata, non arricchimento dichiarato), B12 0,18µg, vitamina K 1,80µg, carotenoidi 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; cioccolato al latte, stessa categoria alimentare di base). **Categoria dieta**: `egg_dairy` (cioccolato al latte, vegetariano SÌ/vegano NO).
+
+```
+npm run add-food -- --fdc-id=170669 --food-id=food_reeses_fast_break \
+  --name-it="Candy bar REESE's Fast Break, cioccolato al latte, burro di arachidi e torrone morbido" \
+  --matrix-id=reeses_fast_break --matrix-description-it="Candy bar REESE's Fast Break, cioccolato al latte, burro di arachidi e torrone" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170669 --food-id=food_reeses_fast_break \
+  --name-it="Candy bar REESE's Fast Break, cioccolato al latte, burro di arachidi e torrone morbido" \
+  --matrix-id=reeses_fast_break --matrix-description-it="Candy bar REESE's Fast Break, cioccolato al latte, burro di arachidi e torrone" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Petto di pollo affettato, glassato al miele (affettato tipo salumeria) — preparato 2026-12-12 dal task (325° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pollo_petto_affettato_miele` (nuovo, zero occorrenze). FDC ID 172945 (**SR Legacy**, "Oscar Mayer, Chicken Breast (honey glazed)" — pagina `getfoodfacts.com/food/oscar-mayer-chicken-breast-honey-glazed-172945` dedicata, FDC confermato esplicitamente). **14/17 nutrienti** (mancano selenio, B12, vitamina K — non riportati su pagina): energia 109kcal/100g, proteine 19,9g, grassi 1,50g, carboidrati 4,30g, fibra 0g, calcio 10,0mg, ferro 1,13mg, zinco 0,70mg, magnesio 36,0mg, rame 0,17mg, vitamina C 0mg, folato 4,00µg (basso, non arricchito), beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_prosciutto_cotto` (eseguito; affettato di carne cotta, stessa categoria matrice). **Categoria dieta**: `meat_fish`. `is-heme-iron` (carne di pollo).
+
+```
+npm run add-food -- --fdc-id=172945 --food-id=food_pollo_petto_affettato_miele \
+  --name-it="Petto di pollo affettato, glassato al miele (affettato tipo salumeria)" \
+  --matrix-id=pollo_petto_affettato_miele --matrix-description-it="Petto di pollo affettato, glassato al miele" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172945 --food-id=food_pollo_petto_affettato_miele \
+  --name-it="Petto di pollo affettato, glassato al miele (affettato tipo salumeria)" \
+  --matrix-id=pollo_petto_affettato_miele --matrix-description-it="Petto di pollo affettato, glassato al miele" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Luncheon meat (SPAM), maiale con prosciutto, macinato, in scatola — preparato 2026-12-12 dal task (324° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_luncheon_meat_spam_maiale_prosciutto` (nuovo, zero occorrenze). FDC ID 172951 (**SR Legacy**, "Luncheon meat, pork with ham, minced, canned, includes Spam (Hormel)" — pagina `getfoodfacts.com/food/luncheon-meat-pork-with-ham-minced-canned-includes-spam-hormel-172951` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 315kcal/100g, proteine 13,4g, grassi 26,6g, carboidrati 4,60g, fibra 0g, calcio 0mg, ferro 0,64mg, zinco 1,59mg, magnesio 14,0mg, rame 0,051mg, selenio 22,9µg, vitamina C 0mg, folato 3,00µg, B12 0,45µg (non nullo, conferma origine animale), vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
