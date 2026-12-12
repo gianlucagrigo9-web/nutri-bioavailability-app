@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Cioccolatini TWIX Caramel Cookie Bars — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_twix_caramel` (nuovo, zero occorrenze). FDC ID 168768 (**SR Legacy**, "Candies, MARS SNACKFOOD US, TWIX Caramel Cookie Bars" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-twix-caramel-cookie-bars-168768` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 502kcal/100g, proteine 4,91g, grassi 24,9g, carboidrati 64,8g, fibra 1,10g, calcio 106mg, ferro 0,81mg, zinco 1,06mg, magnesio 27,0mg, rame 0,20mg, selenio 4,30µg, folato 26,0µg, B12 0,33µg (non nullo, conferma latte/cioccolato), vitamina C 0,60mg, vitamina K 5,60µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente usato per MARS Almond Bar/MILKY WAY). **Categoria dieta**: `egg_dairy` (cioccolato al latte con caramello, B12 non nullo). **matrix-category-calcium**: `medium_oxalate` (stessa convenzione delle altre voci cioccolato).
+
+```
+npm run add-food -- --fdc-id=168768 --food-id=food_cioccolato_twix_caramel \
+  --name-it="Cioccolatini TWIX Caramel Cookie Bars" \
+  --matrix-id=cioccolato_twix_caramel --matrix-description-it="Barretta di cioccolato al latte con caramello e biscotto TWIX" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168768 --food-id=food_cioccolato_twix_caramel \
+  --name-it="Cioccolatini TWIX Caramel Cookie Bars" \
+  --matrix-id=cioccolato_twix_caramel --matrix-description-it="Barretta di cioccolato al latte con caramello e biscotto TWIX" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
 ### Biscotto da colazione con salsiccia, uovo e formaggio — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_biscotto_salsiccia_uovo_formaggio` (nuovo, zero occorrenze). FDC ID 169781 (**SR Legacy**, "Sausage, egg and cheese breakfast biscuit" — pagina `getfoodfacts.com/food/sausage-egg-and-cheese-breakfast-biscuit-169781` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 324kcal/100g, proteine 9,54g, grassi 22,1g, carboidrati 21,6g, fibra 2,00g, calcio 136mg, ferro 1,85mg, zinco 0,99mg, magnesio 16,0mg, rame 0,070mg, selenio 17,7µg, vitamina C 0,10mg, folato 52,0µg (78,0µg DFE), B12 0,59µg (non nullo, conferma uova/salsiccia/formaggio), vitamina K 1,80µg, beta-carotene 29,0µg, alfa-carotene 0µg, beta-criptoxantina 8,00µg.
