@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Gravy di manzo, HEINZ Home Style, saporito — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gravy_manzo_heinz_home_style` (nuovo, zero occorrenze). FDC ID 171599 (**SR Legacy**, "Gravy, HEINZ Home Style, savory beef" — pagina `getfoodfacts.com/food/gravy-heinz-home-style-savory-beef-171599` dedicata, FDC confermato esplicitamente, release 2026-04-30). **14/17 nutrienti**: energia 39,0kcal, proteine 1,09g, grassi 1,13g, carboidrati 6,24g, fibra 0,70g, calcio 6,00mg, ferro 0,13mg, magnesio 3,00mg, zinco 0,15mg, rame 0,019mg, selenio 2,20µg, vitamina C 0mg (esplicito), folato 4,00µg, B12 0,090µg. **Mancano**: vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati nel record).
+- **Analogia**: `food_gravy_di_manzo` (eseguito; stessa categoria esatta, gravy di manzo in barattolo). **Categoria dieta**: `meat_fish` (gravy a base di brodo/grasso di manzo, non ambiguo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=171599 --food-id=food_gravy_manzo_heinz_home_style \
+  --name-it="Gravy di manzo, HEINZ Home Style, saporito" \
+  --matrix-id=gravy_manzo_heinz --matrix-description-it="Gravy di manzo in barattolo, marca HEINZ Home Style, gusto saporito" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_gravy_di_manzo \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171599 --food-id=food_gravy_manzo_heinz_home_style \
+  --name-it="Gravy di manzo, HEINZ Home Style, saporito" \
+  --matrix-id=gravy_manzo_heinz --matrix-description-it="Gravy di manzo in barattolo, marca HEINZ Home Style, gusto saporito" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_gravy_di_manzo \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Gravy di pollo, HEINZ Home Style, classico — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_gravy_pollo_heinz_home_style` (nuovo, zero occorrenze). FDC ID 174072 (**SR Legacy**, "Gravy, HEINZ Home Style, classic chicken" — pagina `getfoodfacts.com/food/gravy-heinz-home-style-classic-chicken-174072` dedicata, FDC confermato esplicitamente, release 2026-04-30). **12/17 nutrienti**: energia 46,0kcal, proteine 0,67g, grassi 2,57g, carboidrati 5,01g, calcio 10,0mg, ferro 0,070mg, magnesio 3,00mg, zinco 0,080mg, rame 0,019mg, selenio 0,40µg, B12 0µg (esplicito), vitamina K 0,80µg (fillochinone; +3,10µg menachinone-4). **Mancano**: fibra (dichiarata "non dichiarata" in etichetta), vitamina C, folato, beta-carotene, altri carotenoidi provitamina A (non riportati nel record).
