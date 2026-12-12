@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Cracker di riso soffiato (incl. Hain mini rice cakes) — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_riso` (nuovo, zero occorrenze). FDC ID 168107 (**SR Legacy**, "Rice cake, cracker (include hain mini rice cakes)" — pagina `getfoodfacts.com/food/rice-cake-cracker-include-hain-mini-rice-cakes-168107` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 392kcal/100g, proteine 7,10g, grassi 4,30g, carboidrati 81,1g, fibra 4,20g, calcio 11,0mg, ferro 1,49mg, magnesio 131mg, zinco 3,00mg, rame 0,45mg, selenio 24,6µg, folato 21,0µg, B12 0, vitamina C 0, vitamina K 1,90µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_galette_di_riso` (eseguito; stesso tipo di prodotto — galette/cracker di riso soffiato). **Categoria dieta**: `plant_non_fruit` (riso soffiato, B12=0 conferma nessun ingrediente animale). **Botanical family**: Poaceae (riso).
+
+```
+npm run add-food -- --fdc-id=168107 --food-id=food_cracker_riso \
+  --name-it="Cracker di riso soffiato" \
+  --matrix-id=cracker_riso --matrix-description-it="Cracker/galette di riso soffiato" \
+  --baseline-cooking-state=puffed --analogy-food-id=food_galette_di_riso \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168107 --food-id=food_cracker_riso \
+  --name-it="Cracker di riso soffiato" \
+  --matrix-id=cracker_riso --matrix-description-it="Cracker/galette di riso soffiato" \
+  --baseline-cooking-state=puffed --analogy-food-id=food_galette_di_riso \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Cioccolatini M&M's alla mandorla, MARS SNACKFOOD US — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cioccolato_mm_mandorla` (nuovo, zero occorrenze). FDC ID 168108 (**SR Legacy**, "Candies, MARS SNACKFOOD US, M&M's Almond Chocolate Candies" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-mms-almond-chocolate-candies-168108` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 522kcal/100g, proteine 7,53g, grassi 27,8g, carboidrati 60,5g, fibra 5,60g, calcio 155mg, ferro 1,73mg, magnesio 116mg, zinco 1,86mg, rame 0,55mg, selenio 2,70µg, folato 12,0µg, B12 0,22µg, vitamina C 0,60mg, vitamina K 2,00µg, beta-carotene 1,00µg, alfa-carotene 0, beta-criptoxantina 0.
