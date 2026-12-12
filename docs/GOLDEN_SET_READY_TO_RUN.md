@@ -14,6 +14,26 @@
 
 ---
 
+### Sidro di mele alcolico, ambrato — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sidro_alcolico_ambrato` (nuovo, zero occorrenze). FDC ID 174146 (**SR Legacy**, "Beverages, AMBER, hard cider" — pagina `getfoodfacts.com/food/beverages-amber-hard-cider-174146` dedicata, FDC confermato esplicitamente in più punti). **17/17 nutrienti**: energia 56,0kcal/100g, proteine 0g, grassi 0g, carboidrati 5,92g, fibra 0g, calcio 4,00mg, ferro 0,060mg, zinco 0,020mg, magnesio 3,00mg, rame 0,018mg, selenio 0µg, vitamina C 2,30mg, folato 1,00µg, B12 0µg, vitamina K 1,10µg, beta-carotene 14,0µg, alfa-carotene 0µg, beta-criptoxantina 5,00µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; sidro di mele fermentato, stessa materia prima). **Categoria dieta**: `plant_non_fruit` (bevanda alcolica di origine vegetale, nessun ingrediente animale). `baseline-cooking-state=raw` (bevanda pronta al consumo). **botanical-family**: `Rosaceae` (mela).
+
+```
+npm run add-food -- --fdc-id=174146 --food-id=food_sidro_alcolico_ambrato \
+  --name-it="Sidro di mele alcolico, ambrato" \
+  --matrix-id=sidro_alcolico_ambrato --matrix-description-it="Sidro di mele alcolico, ambrato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174146 --food-id=food_sidro_alcolico_ambrato \
+  --name-it="Sidro di mele alcolico, ambrato" \
+  --matrix-id=sidro_alcolico_ambrato --matrix-description-it="Sidro di mele alcolico, ambrato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Tè freddo al limone, ARIZONA, pronto al consumo — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_te_freddo_arizona_limone` (nuovo, zero occorrenze). FDC ID 175110 (**SR Legacy**, "Beverages, ARIZONA, tea, ready-to-drink, lemon" — pagina `getfoodfacts.com/food/beverages-arizona-tea-ready-to-drink-lemon-175110` dedicata, FDC confermato esplicitamente in più punti). **11/17 nutrienti**: energia 39,0kcal/100g, proteine 0g, grassi 0g, carboidrati 9,77g, fibra 0g, calcio 3,00mg, ferro 0mg, zinco 0,010mg, magnesio 1,00mg, rame 0,0050mg, vitamina C 0mg. Mancanti: selenio, folato, B12, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
