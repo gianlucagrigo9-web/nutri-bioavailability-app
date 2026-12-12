@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Proteina di soia in polvere, EAS (ABBOTT) — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_proteina_soia_polvere_eas` (nuovo, zero occorrenze). FDC ID 174813 (**SR Legacy**, "Beverages, ABBOTT, EAS soy protein powder" — pagina `getfoodfacts.com/food/beverages-abbott-eas-soy-protein-powder-174813` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 405kcal/100g, proteine 47,6g, grassi 3,57g, carboidrati 43,9g, fibra 0g, calcio 95,0mg, ferro 6,43mg, zinco 2,29mg, magnesio 22,0mg, rame 1,00mg, selenio 0,70µg, vitamina C 0mg, folato 100µg (folato totale, acido folico separato 0µg esplicito — nessun segno di arricchimento specifico), B12 0µg, vitamina K 2,70µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_latte_di_soia_raw` (eseguito; stessa materia prima soia, famiglia Fabaceae). **Categoria dieta**: `plant_non_fruit` (proteina isolata di soia, vegana — B12 nullo, nessun ingrediente animale). `matrix-category-calcium`/`carotenoid-matrix-state` omessi (NULL — polvere processata, non matrice vegetale naturale). `is-fortified-folate` omesso (false — acido folico 0µg esplicito). `botanical-family=Fabaceae`.
+
+```
+npm run add-food -- --fdc-id=174813 --food-id=food_proteina_soia_polvere_eas \
+  --name-it="Proteina di soia in polvere, EAS" \
+  --matrix-id=proteina_soia_polvere_eas --matrix-description-it="Proteina di soia in polvere (integratore, marca EAS/ABBOTT)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174813 --food-id=food_proteina_soia_polvere_eas \
+  --name-it="Proteina di soia in polvere, EAS" \
+  --matrix-id=proteina_soia_polvere_eas --matrix-description-it="Proteina di soia in polvere (integratore, marca EAS/ABBOTT)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Cioccolatini TWIX Peanut Butter Cookie Bars — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cioccolato_twix_peanut_butter` (nuovo, zero occorrenze). FDC ID 168769 (**SR Legacy**, "Candies, MARS SNACKFOOD US, TWIX Peanut Butter Cookie Bars" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-twix-peanut-butter-cookie-bars-168769` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 547kcal/100g, proteine 9,18g, grassi 32,7g, carboidrati 54,1g, fibra 3,10g, calcio 75,0mg, ferro 1,32mg, zinco 1,61mg, magnesio 61,0mg, rame 0,29mg, selenio 12,9µg, vitamina C 0,30mg, folato 15,0µg, B12 0,26µg (non nullo, conferma latte/cioccolato), vitamina K 6,00µg, beta-carotene 1,00µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
