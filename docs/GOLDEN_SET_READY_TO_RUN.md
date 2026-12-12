@@ -16,6 +16,27 @@
 
 ## Pronti
 
+### Caramelle rivestite di yogurt, con vitamina C — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_yogurt_vitc` (nuovo, zero occorrenze). FDC ID 174798 (**SR Legacy**, "Snacks, candy bits, yogurt covered with vitamin C" — pagina `getfoodfacts.com/food/snacks-candy-bits-yogurt-covered-with-vitamin-c-174798` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 415kcal/100g, proteine 0g, grassi 7,50g, carboidrati 86,9g, fibra 0,20g, calcio 500mg (alto, prodotto fortificato con vitamina C dichiarata nel nome — riportato come da fonte senza correzione), ferro 0,19mg, zinco 0,86mg, magnesio 23,0mg, rame 0,021mg, selenio 6,00µg, vitamina C 180mg, folato 10,0µg, B12 0,76µg (non nullo, conferma rivestimento di yogurt/latticino), vitamina K 13,5µg, beta-carotene/alfa-carotene/beta-criptoxantina tutti 0µg.
+- **Analogia**: `food_yogurt_bianco_intero` (eseguito; componente di rivestimento dichiarata nel nome del prodotto). **Categoria dieta**: `egg_dairy` (yogurt, B12 non nullo).
+- **Variante non ripresa singolarmente**: candy rolls, yogurt-covered, fruit flavored, high vitamin C FDC174779 — stessa formula/rivestimento, solo formato (bits vs rolls) → ⚠ variante di `food_caramelle_yogurt_vitc`.
+
+```
+npm run add-food -- --fdc-id=174798 --food-id=food_caramelle_yogurt_vitc \
+  --name-it="Caramelle rivestite di yogurt, con vitamina C" \
+  --matrix-id=caramelle_yogurt_vitc --matrix-description-it="Caramelle (bits) rivestite di yogurt, arricchite di vitamina C" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_intero \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174798 --food-id=food_caramelle_yogurt_vitc \
+  --name-it="Caramelle rivestite di yogurt, con vitamina C" \
+  --matrix-id=caramelle_yogurt_vitc --matrix-description-it="Caramelle (bits) rivestite di yogurt, arricchite di vitamina C" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_intero \
+  --diet-category=egg_dairy --apply
+```
+
 ### Cioccolatini TWIX Caramel Cookie Bars — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cioccolato_twix_caramel` (nuovo, zero occorrenze). FDC ID 168768 (**SR Legacy**, "Candies, MARS SNACKFOOD US, TWIX Caramel Cookie Bars" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-twix-caramel-cookie-bars-168768` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 502kcal/100g, proteine 4,91g, grassi 24,9g, carboidrati 64,8g, fibra 1,10g, calcio 106mg, ferro 0,81mg, zinco 1,06mg, magnesio 27,0mg, rame 0,20mg, selenio 4,30µg, folato 26,0µg, B12 0,33µg (non nullo, conferma latte/cioccolato), vitamina C 0,60mg, vitamina K 5,60µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
