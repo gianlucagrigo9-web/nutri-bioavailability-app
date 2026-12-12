@@ -77,33 +77,6 @@ npm run add-food -- --fdc-id=172912 --food-id=food_zuppa_manzo_verdure_vecchio_s
   --is-heme-iron --carotenoid-matrix-state=cooked_or_disrupted --diet-category=meat_fish --apply
 ```
 
-### Vino rosso, Merlot (rappresentativo della famiglia vini rossi da tavola SR Legacy) — preparato 2026-12-12 dal task (312° lotto, dalla lista USDA checklist, priorità B)
-
-- **food_id**: `food_vino_rosso_merlot` (nuovo, zero occorrenze). FDC ID 171925 (**SR Legacy**, "Alcoholic Beverage, wine, table, red, Merlot" — pagina `getfoodfacts.com/food/alcoholic-beverage-wine-table-red-merlot-171925` dedicata, FDC confermato). **14/17 nutrienti** (per 100g): energia 83,0kcal, proteine 0,070g, grassi 0g esplicito, carboidrati 2,51g, fibra 0g esplicito, calcio 8,00mg, ferro 0,46mg, magnesio 12,0mg, zinco 0,14mg, rame 0,011mg, selenio 0,20µg, vitamina C 0mg esplicito, folato 1,00µg, B12 0µg esplicito. **Mancano**: vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati).
-- **Analogia**: `food_grapes_european_raw` (eseguito; stessa fonte botanica — il vino è un prodotto fermentato dell'uva). **Categoria dieta**: `plant_non_fruit` (bevanda alcolica fermentata dall'uva; non rientra nella "frutta fresca" per la definizione restrittiva PRD §4.9; nessun ingrediente animale). Nessun is-heme-iron/matrix-category-calcium/carotenoid-matrix-state assunto (nessun dato carotenoide riportato nella scheda).
-- **Varianti non replicate** (SR Legacy contiene molte varietà di vino rosso da tavola con profilo nutrizionale pressoché identico sui 17 nutrienti tracciati — non una voce completa per ciascuna):
-  - `⚠ FDC 174109 Alcoholic Beverage, wine, table, red, Mouvedre — variante di food_vino_rosso_merlot`
-  - `⚠ FDC 173193 Alcoholic Beverage, wine, table, red, Petite Sirah — variante di food_vino_rosso_merlot`
-  - `⚠ FDC 174835 Alcoholic Beverage, wine, table, red, Pinot Noir — variante di food_vino_rosso_merlot`
-  - `⚠ FDC 174839 Alcoholic Beverage, wine, table, red, Sangiovese — variante di food_vino_rosso_merlot`
-  - `⚠ FDC 174836 Alcoholic Beverage, wine, table, red, Syrah — variante di food_vino_rosso_merlot`
-  - `⚠ FDC 173192 Alcoholic Beverage, wine, table, red, Zinfandel — variante di food_vino_rosso_merlot`
-
-```
-npm run add-food -- --fdc-id=171925 --food-id=food_vino_rosso_merlot \
-  --name-it="Vino rosso, Merlot" \
-  --matrix-id=vino_rosso_merlot --matrix-description-it="Vino rosso da tavola, Merlot" \
-  --baseline-cooking-state=fermented --analogy-food-id=food_grapes_european_raw \
-  --diet-category=plant_non_fruit
-```
-```
-npm run add-food -- --fdc-id=171925 --food-id=food_vino_rosso_merlot \
-  --name-it="Vino rosso, Merlot" \
-  --matrix-id=vino_rosso_merlot --matrix-description-it="Vino rosso da tavola, Merlot" \
-  --baseline-cooking-state=fermented --analogy-food-id=food_grapes_european_raw \
-  --diet-category=plant_non_fruit --apply
-```
-
 ### Zuppa di pollo CAMPBELL'S CHUNKY con pasta (noodle), in scatola, pronta da scaldare — preparato 2026-12-12 dal task (311° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_zuppa_pollo_chunky_campbells_cotta` (nuovo, zero occorrenze; distinto dal generico già eseguito `food_zuppa_di_pollo_con_pasta` FDC171543 — prodotto specifico di marca, FDC diverso). FDC ID 174548 (**SR Legacy**, "CAMPBELL'S CHUNKY, Classic Chicken Noodle Soup" — pagina `getfoodfacts.com/food/campbells-chunky-classic-chicken-noodle-soup-174548` dedicata, FDC confermato esplicitamente in più punti della pagina). **14/17 nutrienti** (per 100g): energia 47kcal, proteine 3,41g, grassi 1,30g, carboidrati 5,41g, fibra 1,00g, calcio 11,0mg, ferro 0,34mg, magnesio 7,00mg, zinco 0,18mg, rame 0,025mg, selenio 5,70µg, beta-carotene 198µg, vitamina C 0mg esplicito, altri carotenoidi provitamina A (alfa-carotene) 20,0µg. **Mancano**: folato, B12, vitamina K.
