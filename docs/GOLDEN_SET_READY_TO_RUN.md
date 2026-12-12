@@ -16,6 +16,68 @@
 
 ## Pronti
 
+### Liquore al caffè, 53 proof — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_liquore_al_caffe` (nuovo, zero occorrenze). FDC ID 175097 (**SR Legacy**, "Alcoholic beverage, liqueur, coffee, 53 proof" — pagina `getfoodfacts.com/food/alcoholic-beverage-liqueur-coffee-53-proof-175097` dedicata, FDC confermato esplicitamente in pagina). **17/17 nutrienti**: energia 336kcal/100g, proteine 0,10g, grassi 0,30g, carboidrati 46,8g, fibra 0, calcio 1,00mg, ferro 0,060mg, magnesio 3,00mg, zinco 0,030mg, rame 0,040mg, selenio 0,40µg, folato 0, B12 0, vitamina C 0, vitamina K 0, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (tutti espliciti, bevanda alcolica senza micronutrienti rilevanti).
+- **Analogia**: `food_sciroppo_di_mais_raw` (eseguito; matrice sciroppo/zucchero senza preoccupazioni di calcio/carotenoidi/zinco, coerente con una bevanda alcolica dolcificata). **Categoria dieta**: `plant_non_fruit` (bevanda a base di zucchero/caffè/alcol, nessun ingrediente animale). Nessun `botanical-family` (prodotto manifatturato, non riconducibile a una singola famiglia botanica).
+- **Variante non ripresa singolarmente**: `⚠ FDC 173665` "Alcoholic beverage, liqueur, coffee, 63 proof" — stesso prodotto a gradazione alcolica diversa, variante di `food_liquore_al_caffe` (confermato 17/17 nutrienti simili, FDC 173665, pagina getfoodfacts dedicata).
+
+```
+npm run add-food -- --fdc-id=175097 --food-id=food_liquore_al_caffe \
+  --name-it="Liquore al caffè, 53 proof" \
+  --matrix-id=liquore_al_caffe --matrix-description-it="Liquore al caffè (bevanda alcolica distillata e zuccherata)" \
+  --baseline-cooking-state=prepared --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175097 --food-id=food_liquore_al_caffe \
+  --name-it="Liquore al caffè, 53 proof" \
+  --matrix-id=liquore_al_caffe --matrix-description-it="Liquore al caffè (bevanda alcolica distillata e zuccherata)" \
+  --baseline-cooking-state=prepared --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+### Bockwurst, maiale e vitello, crudo — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bockwurst_maiale_vitello_raw` (nuovo, zero occorrenze). FDC ID 171619 (**SR Legacy**, "Bockwurst, pork, veal, raw" — pagina `getfoodfacts.com/food/bockwurst-pork-veal-raw-171619` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 301kcal/100g, proteine 14,0g, grassi 25,9g, carboidrati 2,95g, fibra 1,00g, calcio 41,0mg, ferro 1,15mg, magnesio 26,0mg, zinco 2,07mg, rame 0,10mg, selenio 11,3µg, folato 17,0µg, B12 0,86µg, vitamina C 3,20mg, vitamina K 70,2µg, beta-carotene 148µg, alfa-carotene 0, beta-criptoxantina 2,00µg (valori di K e beta-carotene insolitamente alti per un salume, verosimilmente da spezie/erbe nella ricetta — riportati come da fonte, nessuna correzione).
+- **Analogia**: `food_bratwurst_di_vitello_cotto` (eseguito; salume misto maiale/vitello di categoria simile). **Categoria dieta**: `meat_fish` (salume di carne). **is-heme-iron**: sì.
+- **Varianti non riprese singolarmente**: nessuna nel lotto odierno (prodotto specifico, non un gruppo di tagli).
+
+```
+npm run add-food -- --fdc-id=171619 --food-id=food_bockwurst_maiale_vitello_raw \
+  --name-it="Bockwurst, maiale e vitello, crudo" \
+  --matrix-id=bockwurst_maiale_vitello --matrix-description-it="Bockwurst, salume misto di maiale e vitello" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bratwurst_di_vitello_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171619 --food-id=food_bockwurst_maiale_vitello_raw \
+  --name-it="Bockwurst, maiale e vitello, crudo" \
+  --matrix-id=bockwurst_maiale_vitello --matrix-description-it="Bockwurst, salume misto di maiale e vitello" \
+  --baseline-cooking-state=raw --analogy-food-id=food_bratwurst_di_vitello_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Barretta di cereali, riso e frumento — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_barretta_riso_frumento` (nuovo, zero occorrenze). FDC ID 173006 (**SR Legacy**, "Rice and Wheat cereal bar" — pagina `getfoodfacts.com/food/rice-and-wheat-cereal-bar-173006` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 409kcal/100g, proteine 9,09g, grassi 9,09g, carboidrati 72,7g, fibra 1,80g, calcio 31,0mg, ferro 2,56mg, magnesio 46,0mg, zinco 1,78mg, rame 0,18mg, selenio 24,9µg, folato 15,0µg, vitamina K 1,20µg; B12 0, vitamina C 0, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (espliciti, coerenti con un prodotto da forno a base di cereali senza latticini: B12 assente conferma nessun ingrediente di origine animale).
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base di cereali). **Categoria dieta**: `plant_non_fruit` (nessun ingrediente animale, B12=0 lo conferma). **Botanical family**: Poaceae (riso e frumento, stessa famiglia).
+
+```
+npm run add-food -- --fdc-id=173006 --food-id=food_barretta_riso_frumento \
+  --name-it="Barretta di cereali, riso e frumento" \
+  --matrix-id=barretta_riso_frumento --matrix-description-it="Barretta di cereali a base di riso e frumento" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173006 --food-id=food_barretta_riso_frumento \
+  --name-it="Barretta di cereali, riso e frumento" \
+  --matrix-id=barretta_riso_frumento --matrix-description-it="Barretta di cereali a base di riso e frumento" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Bagel, semplice, arricchito (senza calcio propionato) — preparato 2026-12-12 dal task (315° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bagel_semplice_raw` (nuovo, zero occorrenze). FDC ID 175049 (**SR Legacy**, "Bagels, plain, enriched, without calcium propionate (includes onion, poppy, sesame)" — pagina `getfoodfacts.com/food/bagels-plain-enriched-without-calcium-propionate-includes-onion-poppy-sesame-175049` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 275kcal/100g, proteine 10,5g, grassi 1,60g, carboidrati 53,4g, fibra 2,30g, calcio 18,0mg, ferro 3,56mg, magnesio 29,0mg, zinco 0,88mg, rame 0,16mg, folato 88,0µg, B12 0, vitamina C 0 (esplicito); mancano selenio, vitamina K, beta-carotene e provitamina A (alfa-carotene/beta-criptoxantina, non riportati sulla pagina).
