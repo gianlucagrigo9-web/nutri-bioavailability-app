@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Pancetta di tacchino, cotta al microonde — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pancetta_tacchino_microonde` (nuovo, zero occorrenze). FDC ID 171639 (**SR Legacy**, "Bacon, turkey, microwaved" — pagina `getfoodfacts.com/food/bacon-turkey-microwaved-171639` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 368kcal, proteine 29,5g, grassi 25,9g, carboidrati 4,24g, fibra 0g (esplicito), calcio 163mg, ferro 2,63mg, magnesio 30,0mg, zinco 4,71mg, rame 0,12mg, selenio 28,5µg, vitamina C 0mg (esplicito), folato 15,0µg, B12 1,88µg, vitamina K 0µg (esplicito), beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (tutti espliciti).
+- **Analogia**: `food_petto_di_tacchino_cotto` (eseguito; stessa specie, tacchino cotto — stessa analogia già usata per la pancetta di tacchino a basso sodio di questo lotto). **Categoria dieta**: `meat_fish` (pancetta di tacchino, non ambiguo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=171639 --food-id=food_pancetta_tacchino_microonde \
+  --name-it="Pancetta di tacchino, cotta al microonde" \
+  --matrix-id=pancetta_tacchino_microonde --matrix-description-it="Pancetta di tacchino, cotta al microonde" \
+  --baseline-cooking-state=microwaved --analogy-food-id=food_petto_di_tacchino_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171639 --food-id=food_pancetta_tacchino_microonde \
+  --name-it="Pancetta di tacchino, cotta al microonde" \
+  --matrix-id=pancetta_tacchino_microonde --matrix-description-it="Pancetta di tacchino, cotta al microonde" \
+  --baseline-cooking-state=microwaved --analogy-food-id=food_petto_di_tacchino_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Pancetta di tacchino, a basso contenuto di sodio, cruda — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pancetta_tacchino_basso_sodio_raw` (nuovo, zero occorrenze). FDC ID 171640 (**SR Legacy**, "Bacon, turkey, low sodium" — pagina `getfoodfacts.com/food/bacon-turkey-low-sodium-171640` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 253kcal, proteine 13,3g, grassi 20,0g, carboidrati 4,80g, fibra 0g (esplicito), calcio 10,0mg, ferro 0,72mg, magnesio 19,0mg, zinco 1,61mg, rame 0,063mg, selenio 19,4µg, vitamina C 24,0mg, folato 6,00µg, B12 0,66µg, vitamina K 10,8µg (fillochinone), beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (tutti espliciti).
