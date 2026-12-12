@@ -102,6 +102,28 @@ npm run add-food -- --fdc-id=174147 --food-id=food_succo_mirtillo_ciliegia_ocean
 
 ---
 
+### Torta al cioccolato tipo budino, mix secco non preparato — preparato 2026-12-13 dal task (333° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_cioccolato_mix_secco_non_preparato` (nuovo, zero occorrenze). FDC ID 174935 (**SR Legacy**, "Cake, pudding-type, chocolate, dry mix" — pagina `getfoodfacts.com/food/cake-pudding-type-chocolate-dry-mix-174935` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 391kcal/100g, proteine 4,60g, grassi 8,14g, carboidrati 80,2g, fibra 2,30g, calcio 133mg, ferro 2,92mg, zinco 0,78mg, magnesio 41,0mg, rame 0,27mg, selenio 3,30µg, vitamina C 0,10mg, folato 54,0µg (folato DFE 85,0µg, compatibile con farina arricchita), B12 0,50µg, vitamina K 2,20µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente usato per i mix secchi da forno con latte/uova in polvere già nella ricetta, es. coffeecake cannella 331°/332° lotto). **Categoria dieta**: `egg_dairy` (B12 0,50µg presente già nel mix NON preparato — conferma latte/uova in polvere come ingredienti del mix, non opzionali).
+
+```
+npm run add-food -- --fdc-id=174935 --food-id=food_torta_cioccolato_mix_secco_non_preparato \
+  --name-it="Torta al cioccolato tipo budino, mix secco non preparato" \
+  --matrix-id=torta_cioccolato_mix_secco_non_preparato --matrix-description-it="Torta al cioccolato tipo budino, mix secco non preparato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174935 --food-id=food_torta_cioccolato_mix_secco_non_preparato \
+  --name-it="Torta al cioccolato tipo budino, mix secco non preparato" \
+  --matrix-id=torta_cioccolato_mix_secco_non_preparato --matrix-description-it="Torta al cioccolato tipo budino, mix secco non preparato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Torta pan di zenzero, preparata da ricetta (con uovo/burro/latte) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_pan_di_zenzero_da_ricetta` (nuovo, zero occorrenze — distinto da `food_torta_pan_di_zenzero_mix_secco` FDC172701 già pronto, che è il mix secco NON preparato). FDC ID 172702 (**SR Legacy**, "Cake, gingerbread, prepared from recipe" — pagina `getfoodfacts.com/food/cake-gingerbread-prepared-from-recipe-172702`, FDC confermato esplicitamente). **13/17 nutrienti**: energia 356kcal/100g, proteine 3,90g, grassi 16,4g, carboidrati 49,2g, calcio 71,0mg, ferro 2,88mg, zinco 0,39mg, magnesio 70,0mg, rame 0,20mg, selenio 16,3µg, vitamina C 0,10mg, folato 33,0µg, B12 0,060µg. Mancanti: fibra (dato dichiarato inaffidabile dalla fonte stessa, non un numero verificato), vitamina K, beta-carotene, alfa-carotene/beta-criptoxantina (non riportati dalla fonte).
