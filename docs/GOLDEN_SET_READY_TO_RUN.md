@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Cioccolatini M&M's alla mandorla, MARS SNACKFOOD US — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_mm_mandorla` (nuovo, zero occorrenze). FDC ID 168108 (**SR Legacy**, "Candies, MARS SNACKFOOD US, M&M's Almond Chocolate Candies" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-mms-almond-chocolate-candies-168108` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 522kcal/100g, proteine 7,53g, grassi 27,8g, carboidrati 60,5g, fibra 5,60g, calcio 155mg, ferro 1,73mg, magnesio 116mg, zinco 1,86mg, rame 0,55mg, selenio 2,70µg, folato 12,0µg, B12 0,22µg, vitamina C 0,60mg, vitamina K 2,00µg, beta-carotene 1,00µg, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente già usato per KRACKEL/REESESTICKS/COCOAVIA). **Categoria dieta**: `egg_dairy` (cioccolato al latte). **matrix-category-calcium**: `medium_oxalate` (stessa convenzione delle altre voci cioccolato di questo filone).
+
+```
+npm run add-food -- --fdc-id=168108 --food-id=food_cioccolato_mm_mandorla \
+  --name-it="Cioccolatini M&M's alla mandorla" \
+  --matrix-id=cioccolato_mm_mandorla --matrix-description-it="Confetti di cioccolato al latte con mandorla, M&M's" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168108 --food-id=food_cioccolato_mm_mandorla \
+  --name-it="Cioccolatini M&M's alla mandorla" \
+  --matrix-id=cioccolato_mm_mandorla --matrix-description-it="Confetti di cioccolato al latte con mandorla, M&M's" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
 ### Bockwurst, maiale e vitello, crudo — preparato 2026-12-12 dal task (316° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bockwurst_maiale_vitello_raw` (nuovo, zero occorrenze). FDC ID 171619 (**SR Legacy**, "Bockwurst, pork, veal, raw" — pagina `getfoodfacts.com/food/bockwurst-pork-veal-raw-171619` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 301kcal/100g, proteine 14,0g, grassi 25,9g, carboidrati 2,95g, fibra 1,00g, calcio 41,0mg, ferro 1,15mg, magnesio 26,0mg, zinco 2,07mg, rame 0,10mg, selenio 11,3µg, folato 17,0µg, B12 0,86µg, vitamina C 3,20mg, vitamina K 70,2µg, beta-carotene 148µg, alfa-carotene 0, beta-criptoxantina 2,00µg (valori di K e beta-carotene insolitamente alti per un salume, verosimilmente da spezie/erbe nella ricetta — riportati come da fonte, nessuna correzione).
