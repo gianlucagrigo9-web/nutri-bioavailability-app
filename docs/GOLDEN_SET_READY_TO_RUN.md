@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Chorizo di maiale, cotto in padella — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_chorizo_maiale_cotto_padella` (nuovo, zero occorrenze). FDC ID 746781 (**Foundation**, "Sausage, pork, chorizo, link or ground, cooked, pan-fried" — pagina `getfoodfacts.com/food/sausage-pork-chorizo-link-or-ground-cooked-pan-fried-332864` confermata mostrare esplicitamente FDC 746781, release 2026-04-30). **12/17 nutrienti** (per 100g): energia 346kcal, proteine 19,3g, grassi 28,1g, carboidrati 2,63g, calcio 37,0mg, ferro 2,34mg, magnesio 30,1mg, zinco 2,19mg, rame 0,13mg, selenio 25,9µg, folato 10,0µg, B12 1,21µg, vitamina K 6,00µg (fillochinone; +16,8µg menachinone-4). **Mancano**: fibra (dichiarata "non dichiarata" in etichetta, non un valore misurato affidabile), vitamina C, beta-carotene, altri carotenoidi provitamina A (non riportati).
+- **Analogia**: `food_salame_raw` (eseguito; stessa specie suina, salume/insaccato di maiale stagionato/trasformato — stessa convenzione "carne di maiale processata" già usata altrove). **Categoria dieta**: `meat_fish` (chorizo di maiale, non ambiguo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=746781 --food-id=food_chorizo_maiale_cotto_padella \
+  --name-it="Chorizo di maiale, cotto in padella" \
+  --matrix-id=chorizo_maiale_cotto --matrix-description-it="Chorizo di maiale (a link o sfuso), cotto in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=746781 --food-id=food_chorizo_maiale_cotto_padella \
+  --name-it="Chorizo di maiale, cotto in padella" \
+  --matrix-id=chorizo_maiale_cotto --matrix-description-it="Chorizo di maiale (a link o sfuso), cotto in padella" \
+  --baseline-cooking-state=pan_fried --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Chili senza fagioli, in scatola — preparato 2026-12-12 dal task (313° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_chili_senza_fagioli_in_scatola` (nuovo, zero occorrenze). FDC ID 172098 (**SR Legacy**, "Chili, no beans, canned entree" — pagina `getfoodfacts.com/food/chili-no-beans-canned-entree-172098` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 118kcal, proteine 7,53g, grassi 7,10g, carboidrati 6,10g, fibra 0,50g, calcio 30,0mg, ferro 2,01mg, magnesio 20,0mg, zinco 1,12mg, rame 0,19mg, selenio 6,50µg, vitamina C 1,80mg, folato 8,00µg, B12 1,02µg, vitamina K 2,20µg, beta-carotene 138µg, alfa-carotene 19,0µg, beta-criptoxantina 30,0µg.
