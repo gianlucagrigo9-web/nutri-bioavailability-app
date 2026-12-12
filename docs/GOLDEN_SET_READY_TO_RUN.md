@@ -14,6 +14,26 @@
 
 ---
 
+### Tè freddo al limone, ARIZONA, pronto al consumo — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_te_freddo_arizona_limone` (nuovo, zero occorrenze). FDC ID 175110 (**SR Legacy**, "Beverages, ARIZONA, tea, ready-to-drink, lemon" — pagina `getfoodfacts.com/food/beverages-arizona-tea-ready-to-drink-lemon-175110` dedicata, FDC confermato esplicitamente in più punti). **11/17 nutrienti**: energia 39,0kcal/100g, proteine 0g, grassi 0g, carboidrati 9,77g, fibra 0g, calcio 3,00mg, ferro 0mg, zinco 0,010mg, magnesio 1,00mg, rame 0,0050mg, vitamina C 0mg. Mancanti: selenio, folato, B12, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione "bevanda pronta al consumo"). **Categoria dieta**: `plant_non_fruit` (bevanda, nessun ingrediente animale). `baseline-cooking-state=raw`. `botanical-family` omesso (NULL — tè diluito/aromatizzato, nessuna matrice vegetale reale dichiarata).
+
+```
+npm run add-food -- --fdc-id=175110 --food-id=food_te_freddo_arizona_limone \
+  --name-it="Te freddo al limone, ARIZONA, pronto al consumo" \
+  --matrix-id=te_freddo_arizona_limone --matrix-description-it="Te freddo al limone (bevanda pronta al consumo, marca ARIZONA)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175110 --food-id=food_te_freddo_arizona_limone \
+  --name-it="Te freddo al limone, ARIZONA, pronto al consumo" \
+  --matrix-id=te_freddo_arizona_limone --matrix-description-it="Te freddo al limone (bevanda pronta al consumo, marca ARIZONA)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Pane naan integrale, preparato commercialmente, refrigerato — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pane_naan_integrale` (nuovo, zero occorrenze). FDC ID 174077 (**SR Legacy**, "Bread, naan, whole wheat, commercially prepared, refrigerated" — pagina `getfoodfacts.com/food/bread-naan-whole-wheat-commercially-prepared-refrigerated-174077` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 286kcal/100g, proteine 10,2g, grassi 6,70g, carboidrati 46,2g, fibra 4,80g, calcio 59,0mg, ferro 1,73mg, zinco 1,24mg, magnesio 68,0mg, rame 0,16mg, selenio 11,4µg, vitamina C 0mg, folato 16,0µg (basso, nessun segno di arricchimento massivo), B12 0µg, vitamina K 3,30µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
