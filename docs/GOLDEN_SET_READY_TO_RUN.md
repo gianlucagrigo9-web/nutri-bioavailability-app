@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Barretta granola KELLOGG's Low Fat, mandorla/zucchero di canna — preparato 2026-12-12 dal task (318° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_granola_bar_kellogg_mandorla` (nuovo, zero occorrenze). FDC ID 169688 (**SR Legacy**, "Snacks, KELLOGG, KELLOGG'S Low Fat Granola Bar, Crunchy Almond/Brown Sugar" — pagina `getfoodfacts.com/food/snacks-kellogg-kelloggs-low-fat-granola-bar-crunchy-almondbrown-sugar-169688` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 390kcal/100g, proteine 8,00g, grassi 7,40g, carboidrati 78,0g, fibra 6,20g, calcio 35,0mg, ferro 8,60mg (fortificato), magnesio 87,0mg, zinco 2,20mg, rame 0,70mg, folato 0µg, B12 0µg (nullo, esclude latticini/uova come nella voce biscotto cereali misti del 316° lotto), vitamina C 0mg. Mancano: selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_pane_azzimo` (eseguito, vedi `esito_lotto_12_applica.txt`; stesso precedente usato per "noci formulate a base di grano" nel 51° lotto — famiglia cereali/Poaceae, matrix_category_calcium NULL). **Categoria dieta**: `plant_non_fruit` (B12 e folato nulli espliciti confermano assenza di latte/uova, stesso criterio del biscotto cereali misti 316° lotto). **botanical-family**: `Poaceae`.
+
+```
+npm run add-food -- --fdc-id=169688 --food-id=food_granola_bar_kellogg_mandorla \
+  --name-it="Barretta granola KELLOGG's Low Fat, mandorla/zucchero di canna" \
+  --matrix-id=granola_bar_kellogg_mandorla --matrix-description-it="Barretta di granola a basso contenuto di grassi, mandorla e zucchero di canna" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169688 --food-id=food_granola_bar_kellogg_mandorla \
+  --name-it="Barretta granola KELLOGG's Low Fat, mandorla/zucchero di canna" \
+  --matrix-id=granola_bar_kellogg_mandorla --matrix-description-it="Barretta di granola a basso contenuto di grassi, mandorla e zucchero di canna" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Pane chapati/roti, semplice, preparazione commerciale — preparato 2026-12-12 dal task (318° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_chapati_roti_plain` (nuovo, zero occorrenze). FDC ID 171844 (**SR Legacy**, "Bread, chapati or roti, plain, commercially prepared" — pagina `getfoodfacts.com/food/bread-chapati-or-roti-plain-commercially-prepared-171844` dedicata, FDC confermato esplicitamente). **12/17 nutrienti**: energia 297kcal/100g, proteine 11,3g, grassi 7,45g, carboidrati 46,4g, fibra 4,90g, calcio 93,0mg, ferro 3,01mg, magnesio 62,0mg, zinco 1,57mg, rame 0,25mg, selenio 53,7µg, folato 61,0µg. Mancano: B12, vitamina C, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
