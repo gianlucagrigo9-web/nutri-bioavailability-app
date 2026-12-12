@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Salsa enchilada, rossa, delicata, pronta all'uso — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_enchilada_rossa` (nuovo, zero occorrenze). FDC ID 174074 (**SR Legacy**, "Sauce, enchilada, red, mild, ready to serve" — pagina `getfoodfacts.com/food/sauce-enchilada-red-mild-ready-to-serve-174074` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 30,0kcal/100g, proteine 0,62g, grassi 0,91g, carboidrati 4,87g, fibra 0,50g, calcio 7,00mg, ferro 0,67mg, zinco 0,090mg, magnesio 6,00mg, rame 0,031mg, selenio 0,40µg, vitamina C 0,30mg, folato 5,00µg, B12 0µg, vitamina K 2,80µg, beta-carotene 362µg, alfa-carotene 74,0µg, beta-criptoxantina 62,0µg (coerente con peperoncino/pomodoro, nessuna ambiguità).
+- **Analogia**: `food_tomato_raw` (eseguito; stessa convenzione già usata per salsa pizza/marinara — pomodoro e peperoncino sono entrambe Solanaceae). **Categoria dieta**: `plant_non_fruit` (salsa a base di pomodoro/peperoncino, ricetta Old El Paso/Rosarita tipica senza ingredienti animali). **carotenoid-matrix-state**: `cooked_or_disrupted`. **botanical-family**: `Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=174074 --food-id=food_salsa_enchilada_rossa \
+  --name-it="Salsa enchilada, rossa, delicata, pronta all'uso" \
+  --matrix-id=salsa_enchilada_rossa --matrix-description-it="Salsa enchilada rossa, delicata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tomato_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174074 --food-id=food_salsa_enchilada_rossa \
+  --name-it="Salsa enchilada, rossa, delicata, pronta all'uso" \
+  --matrix-id=salsa_enchilada_rossa --matrix-description-it="Salsa enchilada rossa, delicata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tomato_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
 ### Wurstel, carne (manzo e maiale) — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_wurstel_carne` (nuovo, zero occorrenze). FDC ID 172968 (**SR Legacy**, "Frankfurter, meat" — pagina `getfoodfacts.com/food/frankfurter-meat-172968` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 290kcal/100g, proteine 10,3g, grassi 25,8g, carboidrati 4,17g, fibra 0g, calcio 99,0mg (alto per un salume, verosimilmente da additivi/carne meccanicamente separata — riportato come da fonte senza correzione), ferro 1,09mg, zinco 1,20mg, magnesio 15,0mg, rame 0,097mg, selenio 12,5µg, folato 6,00µg, B12 1,57µg (non nullo, conferma origine animale); mancano vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
