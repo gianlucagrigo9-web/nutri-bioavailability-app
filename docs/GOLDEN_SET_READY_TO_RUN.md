@@ -102,6 +102,50 @@ npm run add-food -- --fdc-id=171563 --food-id=food_brodo_di_pollo_cubetti_disidr
 
 ---
 
+### Popcorn caramellato senza arachidi — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_popcorn_caramellato_senza_arachidi` (nuovo, zero occorrenze — distinto da `food_popcorn_caramellato_con_arachidi` sopra: FDC diverso, profilo nutrizionale diverso — fibra 5,20g vs 3,80g, vitamina K 12,5µg vs 3,90µg — prodotto reale distinto, non una variante banale). FDC ID 167552 (**SR Legacy**, "Snacks, popcorn, caramel-coated, without peanuts" — pagina `getfoodfacts.com/food/snacks-popcorn-caramel-coated-without-peanuts-167552`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 431kcal/100g, proteine 3,80g, grassi 12,8g, carboidrati 79,1g, fibra 5,20g, calcio 43,0mg, ferro 1,74mg, zinco 0,58mg, magnesio 35,0mg, rame 0,12mg, selenio 3,60µg, vitamina C 0mg, folato 5,00µg, B12 0,010µg, vitamina K 12,5µg, beta-carotene 1,00µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_popcorn_raw` (eseguito; stesso ingrediente base, qui con copertura di caramello senza arachidi). **Categoria dieta**: `plant_non_fruit` (mais soffiato + zucchero caramellato; B12 0,010µg è traccia, non ingrediente animale non opzionale dichiarato).
+
+```
+npm run add-food -- --fdc-id=167552 --food-id=food_popcorn_caramellato_senza_arachidi \
+  --name-it="Popcorn caramellato, senza arachidi" \
+  --matrix-id=popcorn_caramellato_senza_arachidi --matrix-description-it="Popcorn caramellato, senza arachidi" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_popcorn_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167552 --food-id=food_popcorn_caramellato_senza_arachidi \
+  --name-it="Popcorn caramellato, senza arachidi" \
+  --matrix-id=popcorn_caramellato_senza_arachidi --matrix-description-it="Popcorn caramellato, senza arachidi" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_popcorn_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Fudge alla vaniglia, preparato da ricetta — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_fudge_vaniglia_ricetta` (nuovo, zero occorrenze). FDC ID 167579 (**SR Legacy**, "Candies, fudge, vanilla, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-fudge-vanilla-prepared-from-recipe-167579`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 383kcal/100g, proteine 1,05g, grassi 5,45g, carboidrati 82,2g, fibra 0g, calcio 38,0mg, ferro 0,020mg, zinco 0,15mg, magnesio 3,00mg, rame 0,0040mg, selenio 1,70µg, vitamina C 0mg, folato 1,00µg, B12 0,080µg, vitamina K 0,50µg, beta-carotene 10,0µg, alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente già usato per gli altri fudge del 331° lotto). **Categoria dieta**: `egg_dairy` (burro/latte non opzionali nella ricetta, B12 0,080µg lo conferma).
+
+```
+npm run add-food -- --fdc-id=167579 --food-id=food_fudge_vaniglia_ricetta \
+  --name-it="Fudge alla vaniglia, preparato da ricetta" \
+  --matrix-id=fudge_vaniglia_ricetta --matrix-description-it="Fudge alla vaniglia, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167579 --food-id=food_fudge_vaniglia_ricetta \
+  --name-it="Fudge alla vaniglia, preparato da ricetta" \
+  --matrix-id=fudge_vaniglia_ricetta --matrix-description-it="Fudge alla vaniglia, preparato da ricetta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Fudge al cioccolato con noci, preparato da ricetta — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_fudge_cioccolato_con_noci` (nuovo, zero occorrenze). FDC ID 167988 (**SR Legacy**, "Candies, fudge, chocolate, with nuts, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-fudge-chocolate-with-nuts-prepared-from-recipe-167988`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 460kcal/100g, proteine 4,38g, grassi 18,9g, carboidrati 68,2g, fibra 2,50g, calcio 57,0mg, ferro 1,97mg, zinco 1,43mg, magnesio 55,0mg, rame 0,53mg, selenio 2,90µg, vitamina C 0,20mg, folato 16,0µg, B12 0,070µg, vitamina K 1,60µg, beta-carotene 10,0µg, alfa-carotene/beta-criptoxantina 0µg.
