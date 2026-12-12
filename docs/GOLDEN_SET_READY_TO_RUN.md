@@ -16,6 +16,26 @@
 
 ## Pronti
 
+### Salisbury steak con sugo, piatto surgelato — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salisbury_steak_sugo_surgelato` (nuovo, zero occorrenze). FDC ID 168965 (**SR Legacy**, "Salisbury steak with gravy, frozen" — pagina `getfoodfacts.com/food/salisbury-steak-with-gravy-frozen-168965` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 149kcal/100g, proteine 6,98g, grassi 10,5g, carboidrati 6,78g, fibra 1,00g, calcio 47,0mg, ferro 0,95mg, zinco 0,75mg, magnesio 17,0mg, rame 0,083mg, selenio 7,50µg, vitamina C 0mg, folato 13,0µg, B12 0,41µg (non nullo, conferma manzo), vitamina K 1,70µg, beta-carotene/alfa-carotene/beta-criptoxantina tutti 0µg.
+- **Analogia**: `food_beef_ground_cooked` (eseguito, nel golden set originale; polpetta di manzo macinato, componente dominante del piatto). **Categoria dieta**: `meat_fish` (manzo ingrediente non opzionale, non ambiguo nonostante sia un piatto composito con sugo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=168965 --food-id=food_salisbury_steak_sugo_surgelato \
+  --name-it="Salisbury steak con sugo, piatto surgelato" \
+  --matrix-id=salisbury_steak_sugo_surgelato --matrix-description-it="Salisbury steak (polpetta di manzo) con sugo, piatto surgelato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168965 --food-id=food_salisbury_steak_sugo_surgelato \
+  --name-it="Salisbury steak con sugo, piatto surgelato" \
+  --matrix-id=salisbury_steak_sugo_surgelato --matrix-description-it="Salisbury steak (polpetta di manzo) con sugo, piatto surgelato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
 ### Caramelle STARBURST Fruit Chews, gusti originali — preparato 2026-12-12 dal task (320° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_caramelle_starburst_originali` (nuovo, zero occorrenze). FDC ID 169590 (**SR Legacy**, "Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-starburst-fruit-chews-original-fruits-169590` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 408kcal/100g, proteine 0,41g, grassi 8,21g, carboidrati 82,6g, fibra 0g, calcio 0mg, ferro 0,010mg, zinco 0mg, magnesio 1,00mg, rame 0,012mg, selenio 0,80µg, vitamina C 58,7mg, folato 1,00µg, B12 0µg, vitamina K 2,10µg, beta-carotene/alfa-carotene/beta-criptoxantina tutti 0µg.
