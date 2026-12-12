@@ -124,6 +124,28 @@ npm run add-food -- --fdc-id=174935 --food-id=food_torta_cioccolato_mix_secco_no
 
 ---
 
+### Zuppa gumbo di pollo, in scatola, condensata — preparato 2026-12-13 dal task (333° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_gumbo_pollo_condensata` (nuovo, zero occorrenze). FDC ID 171147 (**SR Legacy**, "Soup, chicken gumbo, canned, condensed" — pagina `getfoodfacts.com/food/soup-chicken-gumbo-canned-condensed-171147` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 45,0kcal/100g, proteine 2,10g, grassi 1,14g, carboidrati 6,67g, fibra 1,60g, calcio 19,0mg, ferro 0,71mg, zinco 0,30mg, magnesio 3,00mg, rame 0,10mg, selenio 6,70µg, vitamina C 4,00mg, folato 5,00µg, B12 0,020µg, vitamina K 5,70µg, beta-carotene 57,0µg, alfa-carotene 0µg, beta-criptoxantina 2,00µg.
+- **Analogia**: `food_brodo_di_pollo` (eseguito; zuppa a base di brodo di pollo in scatola, stessa categoria, pollo ingrediente non opzionale — B12 presente lo conferma). **Categoria dieta**: `meat_fish`. `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=171147 --food-id=food_zuppa_gumbo_pollo_condensata \
+  --name-it="Zuppa gumbo di pollo, in scatola, condensata" \
+  --matrix-id=zuppa_gumbo_pollo_condensata --matrix-description-it="Zuppa gumbo di pollo, in scatola, condensata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_brodo_di_pollo \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171147 --food-id=food_zuppa_gumbo_pollo_condensata \
+  --name-it="Zuppa gumbo di pollo, in scatola, condensata" \
+  --matrix-id=zuppa_gumbo_pollo_condensata --matrix-description-it="Zuppa gumbo di pollo, in scatola, condensata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_brodo_di_pollo \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
 ### Torta pan di zenzero, preparata da ricetta (con uovo/burro/latte) — preparato 2026-12-12 dal task (332° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_pan_di_zenzero_da_ricetta` (nuovo, zero occorrenze — distinto da `food_torta_pan_di_zenzero_mix_secco` FDC172701 già pronto, che è il mix secco NON preparato). FDC ID 172702 (**SR Legacy**, "Cake, gingerbread, prepared from recipe" — pagina `getfoodfacts.com/food/cake-gingerbread-prepared-from-recipe-172702`, FDC confermato esplicitamente). **13/17 nutrienti**: energia 356kcal/100g, proteine 3,90g, grassi 16,4g, carboidrati 49,2g, calcio 71,0mg, ferro 2,88mg, zinco 0,39mg, magnesio 70,0mg, rame 0,20mg, selenio 16,3µg, vitamina C 0,10mg, folato 33,0µg, B12 0,060µg. Mancanti: fibra (dato dichiarato inaffidabile dalla fonte stessa, non un numero verificato), vitamina K, beta-carotene, alfa-carotene/beta-criptoxantina (non riportati dalla fonte).
