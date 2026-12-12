@@ -14,6 +14,26 @@
 
 ---
 
+### Taquitos surgelati, manzo e formaggio, scaldati al forno — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_taquitos_manzo_formaggio` (nuovo, zero occorrenze). FDC ID 169772 (**SR Legacy**, "Taquitos, frozen, beef and cheese, oven-heated" — FDC confermato nella sezione fonti della pagina `foodstruct.com/hy/food/taquitos,-frozen,-beef-and-cheese,-oven-heated` come link diretto al record USDA FoodData Central). **14/17 nutrienti**: energia 287kcal/100g, proteine 9,4g, grassi 13g, carboidrati 33g, fibra 2,8g, calcio 97mg, ferro 2,7mg, zinco 1,1mg, magnesio 24mg, rame 0,1mg, selenio 15µg, vitamina C 0mg, folato 68µg, B12 0,28µg, vitamina K 22µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (solo vitamina A totale 35µg riportata).
+- **Analogia**: `food_beef_ground_cooked` (eseguito; componente di manzo macinato dominante nel piatto). **Categoria dieta**: `meat_fish` (manzo presente, ingrediente animale obbligatorio — non ambiguo nonostante la presenza di formaggio).
+
+```
+npm run add-food -- --fdc-id=169772 --food-id=food_taquitos_manzo_formaggio \
+  --name-it="Taquitos surgelati, manzo e formaggio, scaldati al forno" \
+  --matrix-id=taquitos_manzo_formaggio --matrix-description-it="Taquitos surgelati, manzo e formaggio, scaldati al forno" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169772 --food-id=food_taquitos_manzo_formaggio \
+  --name-it="Taquitos surgelati, manzo e formaggio, scaldati al forno" \
+  --matrix-id=taquitos_manzo_formaggio --matrix-description-it="Taquitos surgelati, manzo e formaggio, scaldati al forno" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --diet-category=meat_fish --apply
+```
+
 ### Cioccolatini TWIX chocolate fudge cookie bars — preparato 2026-12-12 dal task (321° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cioccolato_twix_fudge` (nuovo, zero occorrenze). FDC ID 168102 (**SR Legacy**, "Candies, MARS SNACKFOOD US, TWIX chocolate fudge cookie bars" — pagina `getfoodfacts.com/food/candies-mars-snackfood-us-twix-chocolate-fudge-cookie-bars-168102` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 553kcal/100g, proteine 7,30g, grassi 33,3g, carboidrati 56,0g, fibra 3,00g, calcio 130mg, ferro 1,31mg, zinco 0,92mg, magnesio 46,0mg, rame 0,29mg, selenio 7,00µg, vitamina C 1,00mg, folato 9,00µg, B12 0,33µg (non nullo, conferma latte/cioccolato), vitamina K 18,6µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
