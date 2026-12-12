@@ -14,6 +14,46 @@
 
 ---
 
+### Torta al caffè (coffeecake) alla cannella con guarnizione sbriciolata, da mix secco preparata — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_cannella_mix_secco_preparata` (nuovo, zero occorrenze). FDC ID 174938 (**SR Legacy**, "Cake, coffeecake, cinnamon with crumb topping, dry mix, prepared" — pagina `foodstruct.com/food/coffeecake-cinnamonwithcrumbtopping-drymix-prepared`, FDC confermato tramite link FoodCentral). **14/17 nutrienti**: energia 318kcal/100g, proteine 5,5g, grassi 9,6g, carboidrati 53g, fibra 1,2g, calcio 136mg, ferro 1,4mg, zinco 0,45mg, magnesio 18mg, rame 0,15mg, selenio 17µg, vitamina C 0,2mg, folato 48µg, B12 0,14µg, vitamina K 3,6µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente usato per dolci da forno a base di latticini/uova nei lotti 329°-330°). **Categoria dieta**: `egg_dairy` (B12 presente conferma latte/uova nella ricetta, non opzionali).
+
+```
+npm run add-food -- --fdc-id=174938 --food-id=food_torta_cannella_mix_secco_preparata \
+  --name-it="Torta al caffè alla cannella con guarnizione sbriciolata, da mix secco, preparata" \
+  --matrix-id=torta_cannella_mix_secco_preparata --matrix-description-it="Coffeecake alla cannella con crumb topping, da mix secco preparata" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174938 --food-id=food_torta_cannella_mix_secco_preparata \
+  --name-it="Torta al caffè alla cannella con guarnizione sbriciolata, da mix secco, preparata" \
+  --matrix-id=torta_cannella_mix_secco_preparata --matrix-description-it="Coffeecake alla cannella con crumb topping, da mix secco preparata" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+### Bevanda energetica MONSTER, low carb — preparato 2026-12-12 dal task (331° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_energetica_monster_low_carb` (nuovo, zero occorrenze). FDC ID 173162 (**SR Legacy**, "Beverages, MONSTER energy drink, low carb" — pagina `getfoodfacts.com/food/beverages-monster-energy-drink-low-carb-173162`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 5,00kcal/100g, proteine 0g, grassi 0g, carboidrati 1,38g, fibra 0g, calcio 0mg, ferro 0mg, zinco 0mg, magnesio 0mg, rame 0mg, selenio 0µg, vitamina C 0mg, folato 0µg, B12 2,50µg (sintetica, da fortificazione), vitamina K 0µg, beta-carotene/alfa-carotene/beta-criptoxantina 0µg.
+- **Analogia**: `food_caffe_solubile_raw` (eseguito; bevanda a base di caffeina senza latticini, stessa categoria di assorbimento). **Categoria dieta**: `plant_non_fruit` (nessun ingrediente animale; B12 2,50µg è vitamina sintetica aggiunta, non da fonte animale — tipico di queste bevande energetiche).
+
+```
+npm run add-food -- --fdc-id=173162 --food-id=food_bevanda_energetica_monster_low_carb \
+  --name-it="Bevanda energetica MONSTER, low carb" \
+  --matrix-id=bevanda_energetica_monster_low_carb --matrix-description-it="Bevanda energetica MONSTER, versione low carb" \
+  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173162 --food-id=food_bevanda_energetica_monster_low_carb \
+  --name-it="Bevanda energetica MONSTER, low carb" \
+  --matrix-id=bevanda_energetica_monster_low_carb --matrix-description-it="Bevanda energetica MONSTER, versione low carb" \
+  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Fudge al cioccolato con marshmallow e noci, preparato da ricetta — preparato 2026-12-12 dal task (330° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_fudge_cioccolato_marshmallow_con_noci` (nuovo, zero occorrenze). FDC ID 168817 (**SR Legacy**, "Candies, fudge, chocolate marshmallow, with nuts, prepared-by-recipe" — pagina `getfoodfacts.com/food/candies-fudge-chocolate-marshmallow-with-nuts-prepared-by-recipe-168817`, FDC confermato esplicitamente). **15/16 nutrienti**: energia 474kcal/100g, proteine 3,24g, grassi 21,1g, carboidrati 67,7g, fibra 2,10g, calcio 49,0mg, ferro 1,11mg, zinco 0,76mg, magnesio 46,0mg, rame 0,32mg, selenio 2,30µg, vitamina C 0,30mg, folato 11,0µg, B12 0,030µg, vitamina K 2,40µg. Mancante: beta-carotene (pagina riporta solo beta-criptoxantina 0µg, non il beta-carotene).
