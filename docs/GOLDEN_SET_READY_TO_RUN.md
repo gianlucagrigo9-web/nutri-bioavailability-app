@@ -16,6 +16,149 @@
 
 ## Pronti
 
+### Petto di pollo, rotolo, arrosto in forno — preparato 2026-12-12 dal task (319° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pollo_petto_rotolo_arrosto` (nuovo, zero occorrenze). FDC ID 174608 (**SR Legacy**, "Chicken breast, roll, oven-roasted" — pagina `getfoodfacts.com/food/chicken-breast-roll-oven-roasted-174608` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 134kcal/100g, proteine 14,6g, grassi 7,65g, carboidrati 1,79g, fibra 0g, calcio 6,00mg, ferro 0,32mg, magnesio 17,0mg, zinco 0,65mg, rame 0,069mg, selenio 11,7µg, folato 3,00µg, B12 0,24µg (non nullo, conferma origine animale), vitamina C 0mg, vitamina K 0,50µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_pollo_petto_senza_pelle_cotto_bollito` (eseguito, vedi `esito_lotto_62_applica.txt`; stesso taglio — petto di pollo senza pelle, cotto — adattato a prodotto deli in rotolo arrosto). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì (carne di pollo).
+
+```
+npm run add-food -- --fdc-id=174608 --food-id=food_pollo_petto_rotolo_arrosto \
+  --name-it="Petto di pollo, rotolo, arrosto in forno" \
+  --matrix-id=pollo_petto_rotolo_arrosto --matrix-description-it="Petto di pollo in rotolo, arrosto in forno" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174608 --food-id=food_pollo_petto_rotolo_arrosto \
+  --name-it="Petto di pollo, rotolo, arrosto in forno" \
+  --matrix-id=pollo_petto_rotolo_arrosto --matrix-description-it="Petto di pollo in rotolo, arrosto in forno" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Salsa barbecue, KC MASTERPIECE, originale — preparato 2026-12-12 dal task (319° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_barbecue_kc_masterpiece` (nuovo, zero occorrenze). FDC ID 171829 (**SR Legacy**, "Sauce, barbecue, KC MASTERPIECE, original" — pagina `getfoodfacts.com/food/sauce-barbecue-kc-masterpiece-original-171829` dedicata, FDC confermato esplicitamente). **13/17 nutrienti** (mancano selenio, folato, B12, vitamina K): energia 160kcal/100g, proteine 1,00g, grassi 0,52g, carboidrati 37,9g, fibra 1,40g, calcio 40,0mg, ferro 1,09mg, magnesio 16,0mg, zinco 0,22mg, rame 0,072mg, vitamina C 0,20mg, beta-carotene 164µg, alfa-carotene 0, beta-criptoxantina 5,00µg.
+- **Ingredienti verificati** (openfoodfacts.com, prodotto reale KC Masterpiece Original): purea di pomodoro, sciroppo di mais ad alto fruttosio, melassa, amido modificato, aceto, spezie, aroma naturale di hickory, sale, gomma xantana, cipolla/aglio essiccati, colorante caramello, estratti di paprika — **nessuna traccia di pesce/acciuga/salsa Worcestershire**, a differenza del record SR Legacy generico "Sauce, barbecue" (FDC174523) già scartato ⚠ nel lotto 90 per questa stessa ambiguità: qui la ricetta reale del prodotto nominato è verificabile e pulita.
+- **Analogia**: `food_ketchup` (eseguito, vedi `esito_lotto_17_applica.txt`; stesso tipo di condimento a base di pomodoro concentrato, zucchero e aceto). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**: `cooked_or_disrupted` (stesso criterio di `food_ketchup`). **botanical-family**: `Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=171829 --food-id=food_salsa_barbecue_kc_masterpiece \
+  --name-it="Salsa barbecue, KC MASTERPIECE, originale" \
+  --matrix-id=salsa_barbecue_kc_masterpiece --matrix-description-it="Salsa barbecue KC Masterpiece, originale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171829 --food-id=food_salsa_barbecue_kc_masterpiece \
+  --name-it="Salsa barbecue, KC MASTERPIECE, originale" \
+  --matrix-id=salsa_barbecue_kc_masterpiece --matrix-description-it="Salsa barbecue KC Masterpiece, originale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Salsa barbecue, SWEET BABY RAY'S, originale — preparato 2026-12-12 dal task (319° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_barbecue_sweet_baby_rays` (nuovo, zero occorrenze). FDC ID 171827 (**SR Legacy**, "Sauce, barbecue, SWEET BABY RAY'S, original" — pagina `getfoodfacts.com/food/sauce-barbecue-sweet-baby-rays-original-171827` dedicata, FDC confermato esplicitamente). **13/17 nutrienti** (mancano selenio, folato, B12, vitamina K): energia 192kcal/100g, proteine 0,95g, grassi 0,43g, carboidrati 46,1g, fibra 1,30g, calcio 11,0mg, ferro 0,33mg, magnesio 11,0mg, zinco 0,19mg, rame 0,057mg, beta-carotene 164µg, alfa-carotene 0, beta-criptoxantina 0, vitamina C 1,40mg.
+- **Ingredienti verificati** (openfoodfacts.com, prodotto Sweet Baby Ray's): sciroppo di mais ad alto fruttosio, aceto, concentrato di pomodoro, amido modificato, sale, concentrato di succo d'ananas, aroma naturale di affumicatura, spezie, caramello, benzoato di sodio, melassa, sciroppo di mais, aglio, zucchero, tamarindo, aroma naturale — **nessuna traccia di pesce/acciuga/salsa Worcestershire**, stessa verifica fatta per KC Masterpiece sopra.
+- **Analogia**: `food_ketchup` (eseguito). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**: `cooked_or_disrupted`. **botanical-family**: `Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=171827 --food-id=food_salsa_barbecue_sweet_baby_rays \
+  --name-it="Salsa barbecue, SWEET BABY RAY'S, originale" \
+  --matrix-id=salsa_barbecue_sweet_baby_rays --matrix-description-it="Salsa barbecue Sweet Baby Ray's, originale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171827 --food-id=food_salsa_barbecue_sweet_baby_rays \
+  --name-it="Salsa barbecue, SWEET BABY RAY'S, originale" \
+  --matrix-id=salsa_barbecue_sweet_baby_rays --matrix-description-it="Salsa barbecue Sweet Baby Ray's, originale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Salsa cocktail, pronta all'uso — preparato 2026-12-12 dal task (319° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsa_cocktail_pronta` (nuovo, zero occorrenze). FDC ID 174067 (**SR Legacy**, "Sauce, cocktail, ready-to-serve" — pagina `getfoodfacts.com/food/sauce-cocktail-ready-to-serve-174067` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 128kcal/100g, proteine 1,36g, grassi 1,05g, carboidrati 28,2g, fibra 1,80g, calcio 26,0mg, ferro 0,83mg, magnesio 17,0mg, zinco 0,38mg, rame 0,11mg, selenio 2,20µg, folato 17,0µg, B12 0µg (esplicito, conferma assenza ingredienti animali), vitamina C 11,6mg, vitamina K 4,40µg, beta-carotene 212µg, alfa-carotene 7,00µg, beta-criptoxantina 0.
+- **Ingredienti verificati** (openfoodfacts.com): concentrato di pomodoro, aceto distillato, sciroppo di mais ad alto fruttosio, rafano, sciroppo di mais, sale, olio di soia, cipolla/aglio in polvere, spezie — **nessuna traccia di pesce/acciuga/salsa Worcestershire**, coerente col B12=0 esplicito nel record FDC.
+- **Analogia**: `food_ketchup` (eseguito; stesso condimento a base di pomodoro concentrato). **Categoria dieta**: `plant_non_fruit`. **carotenoid-matrix-state**: `cooked_or_disrupted`. **botanical-family**: `Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=174067 --food-id=food_salsa_cocktail_pronta \
+  --name-it="Salsa cocktail, pronta all'uso" \
+  --matrix-id=salsa_cocktail_pronta --matrix-description-it="Salsa cocktail pronta all'uso (pomodoro e rafano)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174067 --food-id=food_salsa_cocktail_pronta \
+  --name-it="Salsa cocktail, pronta all'uso" \
+  --matrix-id=salsa_cocktail_pronta --matrix-description-it="Salsa cocktail pronta all'uso (pomodoro e rafano)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+### Manzo, jerky (essiccato), tritato e formato — preparato 2026-12-12 dal task (319° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_manzo_jerky_tritato_formato` (nuovo, zero occorrenze). FDC ID 167536 (**SR Legacy**, "Snacks, beef jerky, chopped and formed" — pagina `getfoodfacts.com/food/snacks-beef-jerky-chopped-and-formed-167536` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 410kcal/100g, proteine 33,2g, grassi 25,6g, carboidrati 11,0g, fibra 1,80g, calcio 20,0mg, ferro 5,42mg, magnesio 51,0mg, zinco 8,11mg, rame 0,23mg, selenio 10,7µg, folato 134µg, B12 0,99µg (non nullo, conferma origine animale), vitamina C 0mg, vitamina K 2,30µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_manzo_in_scatola` (eseguito, vedi `esito_lotto_20_applica.txt`; stesso tipo di manzo trasformato/conservato, matrice concentrata per disidratazione/cottura). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì (carne di manzo, ferro 5,42mg coerente).
+
+```
+npm run add-food -- --fdc-id=167536 --food-id=food_manzo_jerky_tritato_formato \
+  --name-it="Manzo, jerky (essiccato), tritato e formato" \
+  --matrix-id=manzo_jerky_tritato_formato --matrix-description-it="Manzo essiccato (jerky), tritato e formato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_manzo_in_scatola \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167536 --food-id=food_manzo_jerky_tritato_formato \
+  --name-it="Manzo, jerky (essiccato), tritato e formato" \
+  --matrix-id=manzo_jerky_tritato_formato --matrix-description-it="Manzo essiccato (jerky), tritato e formato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_manzo_in_scatola \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Ravioli ripieni di formaggio, in scatola — preparato 2026-12-12 dal task (319° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ravioli_al_formaggio_in_scatola` (nuovo, zero occorrenze). FDC ID 173328 (**SR Legacy**, "Ravioli, cheese-filled, canned" — pagina `getfoodfacts.com/food/ravioli-cheese-filled-canned-173328` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 77,0kcal/100g, proteine 2,48g, grassi 1,45g, carboidrati 13,6g, fibra 1,30g, calcio 33,0mg, ferro 0,74mg, magnesio 15,0mg, zinco 0,36mg, rame 0,14mg, selenio 3,50µg, folato totale 20,0µg (folato alimentare 11,0µg + acido folico 9,00µg — firma di farina di pasta arricchita in stile USA, ma qui **rappresentativa del prodotto reale**: la voce del checklist è esplicitamente un prodotto commerciale americano in scatola, non un tentativo di rappresentare un piatto italiano non arricchito, quindi non si applica lo stesso motivo di scarto usato per "pane comune"/"pane integrale" nella coda del lotto 90), B12 0,030µg, vitamina C 0mg, vitamina K 2,30µg, beta-carotene 124µg, alfa-carotene 0, beta-criptoxantina 0.
+- **Analogia**: `food_maccheroni_al_formaggio_in_scatola_microonde` (eseguito, vedi `esito_lotto_72_applica.txt`; stesso tipo di piatto di pasta in scatola con formaggio, nessuna carne). **Categoria dieta**: `egg_dairy` (pasta ripiena di formaggio, nessun ingrediente di carne nel nome del record).
+
+```
+npm run add-food -- --fdc-id=173328 --food-id=food_ravioli_al_formaggio_in_scatola \
+  --name-it="Ravioli ripieni di formaggio, in scatola" \
+  --matrix-id=ravioli_formaggio_in_scatola --matrix-description-it="Ravioli ripieni di formaggio, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maccheroni_al_formaggio_in_scatola_microonde \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173328 --food-id=food_ravioli_al_formaggio_in_scatola \
+  --name-it="Ravioli ripieni di formaggio, in scatola" \
+  --matrix-id=ravioli_formaggio_in_scatola --matrix-description-it="Ravioli ripieni di formaggio, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maccheroni_al_formaggio_in_scatola_microonde \
+  --diet-category=egg_dairy --apply
+```
+
+### Ravioli ripieni di carne, con salsa di pomodoro o di carne, in scatola — preparato 2026-12-12 dal task (319° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ravioli_carne_in_scatola` (nuovo, zero occorrenze). FDC ID 173329 (**SR Legacy**, "Ravioli, meat-filled, with tomato sauce or meat sauce, canned" — pagina `getfoodfacts.com/food/ravioli-meat-filled-with-tomato-sauce-or-meat-sauce-canned-173329` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (folato riportato solo come totale/DFE, senza separazione food/acido folico — non un gap, solo una forma di presentazione diversa, nessun nutriente mancante): energia 97,0kcal/100g, proteine 3,24g, grassi 3,41g, carboidrati 13,3g, fibra 1,50g, calcio 12,0mg, ferro 1,09mg, magnesio 12,0mg, zinco 0,39mg, rame 0,053mg, selenio 9,60µg, folato 21,0µg (DFE 28,0µg), B12 0,15µg (non nullo, conferma ripieno/sugo di carne), vitamina C 0mg, vitamina K 0,80µg (+0,20µg menachinone-4), beta-carotene 121µg, alfa-carotene 1,00µg, beta-criptoxantina 0.
+- **Analogia**: `food_sugo_au_jus_manzo_in_scatola` (eseguito, vedi `esito_lotto_72_applica.txt`; stesso tipo di prodotto di manzo in scatola, riferimento per ferro eme). **Categoria dieta**: `meat_fish` (ripieno/sugo di carne esplicito nel nome del record). **is-heme-iron**: sì. **carotenoid-matrix-state**: `cooked_or_disrupted` (sugo di pomodoro, prodotto in scatola).
+
+```
+npm run add-food -- --fdc-id=173329 --food-id=food_ravioli_carne_in_scatola \
+  --name-it="Ravioli ripieni di carne, con salsa di pomodoro o di carne, in scatola" \
+  --matrix-id=ravioli_carne_in_scatola --matrix-description-it="Ravioli ripieni di carne, con salsa di pomodoro/carne, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sugo_au_jus_manzo_in_scatola \
+  --is-heme-iron --carotenoid-matrix-state=cooked_or_disrupted --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173329 --food-id=food_ravioli_carne_in_scatola \
+  --name-it="Ravioli ripieni di carne, con salsa di pomodoro o di carne, in scatola" \
+  --matrix-id=ravioli_carne_in_scatola --matrix-description-it="Ravioli ripieni di carne, con salsa di pomodoro/carne, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sugo_au_jus_manzo_in_scatola \
+  --is-heme-iron --carotenoid-matrix-state=cooked_or_disrupted --diet-category=meat_fish --apply
+```
+
 ### Petto di pollo affettato da deli, senza grassi, aromatizzato mesquite — preparato 2026-12-12 dal task (318° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pollo_petto_affettato_mesquite_senza_grassi` (nuovo, zero occorrenze). FDC ID 172962 (**SR Legacy**, "Chicken breast, fat-free, mesquite flavor, sliced" — pagina `getfoodfacts.com/food/chicken-breast-fat-free-mesquite-flavor-sliced-172962` dedicata, FDC confermato esplicitamente con release date). **17/17 nutrienti**: energia 80,0kcal/100g, proteine 16,8g, grassi 0,39g, carboidrati 2,25g, fibra 0g, calcio 4,00mg, ferro 0,30mg, magnesio 36,0mg, zinco 0,60mg, rame 0,23mg, selenio 6,10µg, folato 1,00µg, B12 0,070µg (non nullo, conferma origine animale), vitamina C 0mg, vitamina K 0µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0.
