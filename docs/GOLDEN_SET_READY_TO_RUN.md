@@ -16,6 +16,148 @@
 
 ## Pronti
 
+### Bagel, semplice, arricchito (senza calcio propionato) — preparato 2026-12-12 dal task (315° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bagel_semplice_raw` (nuovo, zero occorrenze). FDC ID 175049 (**SR Legacy**, "Bagels, plain, enriched, without calcium propionate (includes onion, poppy, sesame)" — pagina `getfoodfacts.com/food/bagels-plain-enriched-without-calcium-propionate-includes-onion-poppy-sesame-175049` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 275kcal/100g, proteine 10,5g, grassi 1,60g, carboidrati 53,4g, fibra 2,30g, calcio 18,0mg, ferro 3,56mg, magnesio 29,0mg, zinco 0,88mg, rame 0,16mg, folato 88,0µg, B12 0, vitamina C 0 (esplicito); mancano selenio, vitamina K, beta-carotene e provitamina A (alfa-carotene/beta-criptoxantina, non riportati sulla pagina).
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base di farina di frumento arricchita). **Categoria dieta**: `plant_non_fruit` (nessun ingrediente animale dichiarato). **Botanical family**: Poaceae.
+- **Varianti dello stesso prodotto, non riprese singolarmente** (preferita la versione senza conservante, non tostata): `⚠ FDC 174899` "Bagels, plain, enriched, with calcium propionate" — variante di `food_bagel_semplice_raw` (solo conservante aggiunto); `⚠ FDC 174900` stesso prodotto, tostato — variante di stato di cottura della stessa voce.
+
+```
+npm run add-food -- --fdc-id=175049 --food-id=food_bagel_semplice_raw \
+  --name-it="Bagel, semplice, arricchito (senza calcio propionato)" \
+  --matrix-id=bagel_semplice --matrix-description-it="Bagel semplice, farina di frumento arricchita" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175049 --food-id=food_bagel_semplice_raw \
+  --name-it="Bagel, semplice, arricchito (senza calcio propionato)" \
+  --matrix-id=bagel_semplice --matrix-description-it="Bagel semplice, farina di frumento arricchita" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### Bagel, uovo — preparato 2026-12-12 dal task (315° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bagel_uovo_raw` (nuovo, zero occorrenze). FDC ID 174901 (**SR Legacy**, "Bagels, egg" — pagina `getfoodfacts.com/food/bagels-egg-174901` dedicata, FDC confermato esplicitamente). **14/17 nutrienti**: energia 278kcal/100g, proteine 10,6g, grassi 2,10g, carboidrati 53,0g, fibra 2,30g, calcio 13,0mg, ferro 3,98mg, magnesio 25,0mg, zinco 0,77mg, rame 0,090mg, selenio 30,6µg, vitamina C 0,60mg, folato 88,0µg, B12 0,16µg; mancano vitamina K, beta-carotene e provitamina A (non riportati sulla pagina).
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base di farina di frumento arricchita — stessa categoria dei bagel). **Categoria dieta**: `egg_dairy` (contiene uovo nell'impasto, dichiarato nel nome stesso dell'alimento). **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=174901 --food-id=food_bagel_uovo_raw \
+  --name-it="Bagel, uovo" \
+  --matrix-id=bagel_uovo --matrix-description-it="Bagel all'uovo" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174901 --food-id=food_bagel_uovo_raw \
+  --name-it="Bagel, uovo" \
+  --matrix-id=bagel_uovo --matrix-description-it="Bagel all'uovo" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=egg_dairy --apply
+```
+
+### Bagel, multicereali — preparato 2026-12-12 dal task (315° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bagel_multicereali_raw` (nuovo, zero occorrenze). FDC ID 171852 (**SR Legacy**, "Bagels, multigrain" — pagina `getfoodfacts.com/food/bagels-multigrain-171852` dedicata, FDC confermato esplicitamente). **17/17 nutrienti completo**: energia 241kcal/100g, proteine 9,90g, grassi 1,24g, carboidrati 47,5g, fibra 6,20g, calcio 124mg, ferro 2,23mg, magnesio 85,0mg, zinco 1,52mg, rame 0,24mg, selenio 26,9µg, vitamina C 0 (esplicito), folato 81,0µg, B12 0 (esplicito), vitamina K 0,60µg, beta-carotene 1,00µg, alfa-carotene 0, beta-criptoxantina 0 (espliciti).
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base di farina di frumento arricchita). **Categoria dieta**: `plant_non_fruit` (cereali misti, nessun ingrediente animale dichiarato). **Botanical family**: Poaceae.
+
+```
+npm run add-food -- --fdc-id=171852 --food-id=food_bagel_multicereali_raw \
+  --name-it="Bagel, multicereali" \
+  --matrix-id=bagel_multicereali --matrix-description-it="Bagel multicereali" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171852 --food-id=food_bagel_multicereali_raw \
+  --name-it="Bagel, multicereali" \
+  --matrix-id=bagel_multicereali --matrix-description-it="Bagel multicereali" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+### LEAN POCKETS, Ham N Cheddar (surgelato, da scaldare al microonde) — preparato 2026-12-12 dal task (315° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pocket_prosciutto_cheddar_surgelato_microonde` (nuovo, zero occorrenze). FDC ID 172108 (**SR Legacy**, "LEAN POCKETS, Ham N Cheddar" — pagina `getfoodfacts.com/food/lean-pockets-ham-n-cheddar-172108` dedicata, FDC confermato esplicitamente). **17/17 nutrienti completo**: energia 230kcal/100g, proteine 10,3g, grassi 6,53g, carboidrati 32,5g, fibra 1,70g, calcio 196mg, ferro 2,15mg, magnesio 21,0mg, zinco 1,21mg, rame 0,076mg, selenio 11,8µg, vitamina C 0,10mg, folato 54,0µg, B12 0,44µg, vitamina K 1,70µg (fillochinone), beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (espliciti).
+- **Analogia**: `food_sandwich_sub_affettati_fast_food` (eseguito; panino farcito con carne e formaggio, pronto al consumo). **Categoria dieta**: `meat_fish` (contiene prosciutto, non ambiguo). **is-heme-iron**: sì.
+
+```
+npm run add-food -- --fdc-id=172108 --food-id=food_pocket_prosciutto_cheddar_surgelato_microonde \
+  --name-it="Panino pocket surgelato, prosciutto e cheddar" \
+  --matrix-id=pocket_prosciutto_cheddar_surgelato --matrix-description-it="Panino pocket surgelato farcito con prosciutto e formaggio cheddar, scaldato al microonde" \
+  --baseline-cooking-state=microwaved --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172108 --food-id=food_pocket_prosciutto_cheddar_surgelato_microonde \
+  --name-it="Panino pocket surgelato, prosciutto e cheddar" \
+  --matrix-id=pocket_prosciutto_cheddar_surgelato --matrix-description-it="Panino pocket surgelato farcito con prosciutto e formaggio cheddar, scaldato al microonde" \
+  --baseline-cooking-state=microwaved --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Candies, MARS SNACKFOOD US, COCOAVIA Blueberry and Almond Chocolate Bar — preparato 2026-12-12 dal task (315° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_cocoavia_mirtillo_mandorla` (nuovo, zero occorrenze). FDC ID 169652 (**SR Legacy**, pagina `getfoodfacts.com/food/candies-mars-snackfood-us-cocoavia-blueberry-and-almond-chocolate-bar-169652` dedicata, FDC confermato esplicitamente in pagina: "FoodData Central 169652, SR Legacy"). **10/17 nutrienti** (sotto la media ma sopra soglia minima ~10): energia 525kcal/100g, proteine 6,35g, grassi 28,7g, carboidrati 60,4g, fibra 9,10g, calcio 985mg, ferro 3,18mg, vitamina C 34,2mg, folato 182µg, B12 2,73µg; mancano magnesio, zinco, rame, selenio, vitamina K e provitamina A (non riportati sulla pagina).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso precedente già usato per cioccolato al latte). **Categoria dieta**: `egg_dairy` (cioccolato al latte). **matrix-category-calcium**: `medium_oxalate` (stesso valore usato per `food_cioccolato_al_latte_raw`).
+
+```
+npm run add-food -- --fdc-id=169652 --food-id=food_cioccolato_cocoavia_mirtillo_mandorla \
+  --name-it="Cioccolato COCOAVIA, mirtillo e mandorla" \
+  --matrix-id=cioccolato_cocoavia_mirtillo_mandorla --matrix-description-it="Barretta di cioccolato COCOAVIA con mirtilli e mandorle" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169652 --food-id=food_cioccolato_cocoavia_mirtillo_mandorla \
+  --name-it="Cioccolato COCOAVIA, mirtillo e mandorla" \
+  --matrix-id=cioccolato_cocoavia_mirtillo_mandorla --matrix-description-it="Barretta di cioccolato COCOAVIA con mirtilli e mandorle" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+```
+
+### Beerwurst, salame alla birra, maiale e manzo — preparato 2026-12-12 dal task (315° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_wurstel_birra_maiale_manzo` (nuovo, zero occorrenze). FDC ID 172011 (**SR Legacy**, "Beerwurst, beer salami, pork and beef" — pagina `getfoodfacts.com/food/beerwurst-beer-salami-pork-and-beef-172011` dedicata, FDC confermato esplicitamente). **17/17 nutrienti completo**: energia 277kcal/100g, proteine 14,0g, grassi 22,5g, carboidrati 3,76g, fibra 0,90g, calcio 27,0mg, ferro 1,73mg, magnesio 19,0mg, zinco 2,21mg, rame 0,10mg, selenio 17,4µg, vitamina C 0,60mg, folato 5,00µg, B12 1,16µg, vitamina K 1,30µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (espliciti).
+- **Analogia**: `food_salame_raw` (eseguito; stessa categoria, salume di carne stagionato/affettato pronto al consumo). **Categoria dieta**: `meat_fish`. **is-heme-iron**: sì.
+- **Variante non ripresa singolarmente**: `⚠ FDC 172961` "Beerwurst, pork and beef" — descrizione quasi identica (stesso tipo di salume, stessa composizione carne), trattata come variante di questa voce.
+
+```
+npm run add-food -- --fdc-id=172011 --food-id=food_wurstel_birra_maiale_manzo \
+  --name-it="Beerwurst, salame alla birra, maiale e manzo" \
+  --matrix-id=wurstel_birra_maiale_manzo --matrix-description-it="Beerwurst (salame alla birra), maiale e manzo, affettato, pronto al consumo" \
+  --baseline-cooking-state=cured_unheated --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172011 --food-id=food_wurstel_birra_maiale_manzo \
+  --name-it="Beerwurst, salame alla birra, maiale e manzo" \
+  --matrix-id=wurstel_birra_maiale_manzo --matrix-description-it="Beerwurst (salame alla birra), maiale e manzo, affettato, pronto al consumo" \
+  --baseline-cooking-state=cured_unheated --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+### Patatine chips, a grassi ridotti, senza sale — preparato 2026-12-12 dal task (315° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_grassi_ridotti_senza_sale` (nuovo, zero occorrenze). FDC ID 170253 (**SR Legacy**, "Potato chips, without salt, reduced fat" — pagina `getfoodfacts.com/food/potato-chips-without-salt-reduced-fat-170253` dedicata, FDC confermato esplicitamente). **17/17 nutrienti completo**: energia 487kcal/100g, proteine 7,10g, grassi 20,8g, carboidrati 67,8g, fibra 6,10g, calcio 21,0mg, ferro 1,35mg, magnesio 89,0mg, zinco 1,01mg, rame 0,35mg, selenio 8,10µg, vitamina C 25,7mg, folato 10,0µg, B12 0 (esplicito), vitamina K 13,3µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (espliciti).
+- **Analogia**: `food_patatine_fritte_fast_food` (eseguito; stessa categoria, prodotto di patata fritto). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=170253 --food-id=food_patatine_chips_grassi_ridotti_senza_sale \
+  --name-it="Patatine chips, a grassi ridotti, senza sale" \
+  --matrix-id=patatine_chips_grassi_ridotti_senza_sale --matrix-description-it="Patatine chips di patata, a grassi ridotti, senza sale aggiunto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170253 --food-id=food_patatine_chips_grassi_ridotti_senza_sale \
+  --name-it="Patatine chips, a grassi ridotti, senza sale" \
+  --matrix-id=patatine_chips_grassi_ridotti_senza_sale --matrix-description-it="Patatine chips di patata, a grassi ridotti, senza sale aggiunto" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food \
+  --diet-category=plant_non_fruit --apply
+```
+
 ### Bologna di manzo a ridotto contenuto di sodio — preparato 2026-12-12 dal task (314° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bologna_manzo_sodio_ridotto` (nuovo, zero occorrenze). FDC ID 168118 (**SR Legacy**, "Beef, bologna, reduced sodium" — pagina `getfoodfacts.com/food/beef-bologna-reduced-sodium-168118` dedicata, FDC confermato esplicitamente, release 2026-04-30). **17/17 nutrienti completo**: energia 310kcal, proteine 11,7g, grassi 28,4g, carboidrati 2,00g, fibra 0, calcio 12,0mg, ferro 1,40mg, magnesio 10,0mg, zinco 2,00mg, rame 0,030mg, selenio 11,7µg, vitamina C 0mg (esplicito), folato 5,00µg, B12 1,41µg, vitamina K 0,30µg, beta-carotene 0, alfa-carotene 0, beta-criptoxantina 0 (espliciti).
