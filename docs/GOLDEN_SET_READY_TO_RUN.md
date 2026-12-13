@@ -14,6 +14,28 @@
 
 ---
 
+### Patatine fritte in sacchetto, leggermente salate — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_leggermente_salate` (nuovo, zero occorrenze). FDC ID 174805 (**SR Legacy**, "Snacks, potato chips, lightly salted" — pagina `foodstruct.com/food/snacks-potatochips-lightlysalted` con FDC 174805 esplicito). **14/17 nutrienti**: energia 560kcal/100g, proteine 6,7g, grassi 35g, carboidrati 54g, fibra 4,2g, calcio 24mg, ferro 1,4mg, zinco 1,5mg, magnesio 62mg, rame 0,3mg, selenio 7,8µg, vitamina C 27mg, folato 58µg, B12 0µg, vitamina K 22µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale, pari a 0).
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `baseline-cooking-state=fried`. `botanical-family=Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=174805 --food-id=food_patatine_chips_leggermente_salate \
+  --name-it="Patatine fritte in sacchetto, leggermente salate" \
+  --matrix-id=patatine_chips_leggermente_salate --matrix-description-it="Patatine fritte in sacchetto (chips), leggermente salate" \
+  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae
+```
+```
+npm run add-food -- --fdc-id=174805 --food-id=food_patatine_chips_leggermente_salate \
+  --name-it="Patatine fritte in sacchetto, leggermente salate" \
+  --matrix-id=patatine_chips_leggermente_salate --matrix-description-it="Patatine fritte in sacchetto (chips), leggermente salate" \
+  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply
+```
+
+---
+
 ### Bevanda OCEAN SPRAY, Diet Cran Cherry — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_succo_diet_cran_cherry_ocean_spray` (nuovo, zero occorrenze). FDC ID 171901 (**SR Legacy**, "Beverages, OCEAN SPRAY, Diet Cran Cherry" — pagina `getfoodfacts.com/food/beverages-ocean-spray-diet-cran-cherry-171901` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 4,00kcal/100g, proteine 0,21g, grassi 0g, carboidrati 0,70g, fibra 0,60g, calcio 1,00mg, ferro 0,040mg, zinco 0,010mg, magnesio 1,00mg, rame 0,0090mg, selenio 0µg, vitamina C 32,8mg, folato 4,00µg, B12 0µg, vitamina K 0,10µg, beta-carotene 15,0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
