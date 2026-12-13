@@ -14,6 +14,28 @@
 
 ---
 
+### Bevanda OCEAN SPRAY, Cran-Energy, Cranberry Energy Juice Drink — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_cran_energy_ocean_spray` (nuovo, zero occorrenze). FDC ID 174816 (**SR Legacy**, "Beverages, OCEAN SPRAY, Cran-Energy, Cranberry Energy Juice Drink" — pagina `getfoodfacts.com/food/beverages-ocean-spray-cran-energy-cranberry-energy-juice-drink-174816` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 15,0kcal/100g, proteine 0g, grassi 0g, carboidrati 3,75g, fibra 0g, calcio 0mg, ferro 0mg, zinco 0,010mg, magnesio 2,00mg, rame 0,010mg, selenio 0µg, vitamina C 25,0mg, folato 0µg, B12 1,25µg (fortificazione tipica delle bevande "energy"), vitamina K 0,10µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle bevande a base di succo, es. Cran Pomegranate/Cran Raspberry appena preparati). **Categoria dieta**: `plant_non_fruit` (bevanda a base di succo e vitamine aggiunte, non frutta fresca per def. PRD §4.9; B12 sintetica aggiunta, non da ingrediente animale). `baseline-cooking-state=raw`. `botanical-family` omesso (NULL — blend di succhi).
+
+```
+npm run add-food -- --fdc-id=174816 --food-id=food_succo_cran_energy_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Cran-Energy, bevanda energetica al mirtillo rosso" \
+  --matrix-id=succo_cran_energy_ocean_spray --matrix-description-it="Bevanda energetica a base di succo di mirtillo rosso, con vitamine aggiunte (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174816 --food-id=food_succo_cran_energy_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Cran-Energy, bevanda energetica al mirtillo rosso" \
+  --matrix-id=succo_cran_energy_ocean_spray --matrix-description-it="Bevanda energetica a base di succo di mirtillo rosso, con vitamine aggiunte (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Torta shortcake tipo biscotto, preparata da ricetta — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_shortcake_biscotto_da_ricetta` (nuovo, zero occorrenze). FDC ID 174941 (**SR Legacy**, "Cake, shortcake, biscuit-type, prepared from recipe" — pagina `foodstruct.com/food/shortcake` con link FDC 174941 esplicito). **14/17 nutrienti**: energia 346kcal/100g, proteine 6,1g, grassi 14,2g, carboidrati 48,5g, fibra 0g, calcio 205mg, ferro 2,5mg, zinco 0,48mg, magnesio 16mg, rame 0,08mg, selenio 17µg, vitamina C 0,2mg, folato 53µg, B12 0,07µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale).
