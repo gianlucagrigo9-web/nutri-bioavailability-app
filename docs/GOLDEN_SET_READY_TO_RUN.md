@@ -14,6 +14,247 @@
 
 ---
 
+### Proteine in Polvere a Base di Siero di Latte — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_proteine_siero_latte_polvere` (nuovo, zero occorrenze). FDC ID 173180 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 352kcal/100g (la pagina riporta anche 350kcal nel riepilogo arrotondato, uso il valore di tabella), proteine 78,1g, grassi 1,56g, carboidrati 6,25g, fibra 3,10g, calcio 469mg, ferro 1,13mg, zinco 6,18mg, magnesio 195mg, rame 0,049mg, selenio 26,7µg, folato 33,0µg, B12 2,45µg, vitamina C 0mg esplicito, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_siero_di_latte_dolce_raw` (esistente nel DB; stessa matrice, siero di latte in forma concentrata/essiccata). **Categoria dieta**: `egg_dairy` (derivato del latte). `baseline-cooking-state=raw` (polvere non ricostituita).
+
+```
+npm run add-food -- --fdc-id=173180 --food-id=food_proteine_siero_latte_polvere \
+  --name-it="Proteine in Polvere a Base di Siero di Latte" \
+  --matrix-id=proteine_siero_latte_polvere --matrix-description-it="Proteine in polvere a base di siero di latte, non ricostituite" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_siero_di_latte_dolce_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173180 --food-id=food_proteine_siero_latte_polvere \
+  --name-it="Proteine in Polvere a Base di Siero di Latte" \
+  --matrix-id=proteine_siero_latte_polvere --matrix-description-it="Proteine in polvere a base di siero di latte, non ricostituite" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_siero_di_latte_dolce_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Zuppa di Vongole alla New England, in Scatola, Pronta — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_vongole_new_england` (nuovo, zero occorrenze). FDC ID 174062 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 79,0kcal/100g, proteine 2,61g, grassi 3,94g, carboidrati 8,28g, fibra 1,00g, calcio 15,0mg, ferro 0,48mg, zinco 0,23mg, magnesio 10,0mg, rame 0,033mg, selenio 3,00µg, beta-carotene 5,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Mancanti: vitamina C, folato, B12, vitamina K (non riportati dalla fonte).
+- **Analogia**: `food_vongole_in_scatola` (eseguito; stessa matrice vongole in scatola, con `is-heme-iron`). **Categoria dieta**: `meat_fish` (molluschi). `baseline-cooking-state=canned`.
+
+```
+npm run add-food -- --fdc-id=174062 --food-id=food_zuppa_vongole_new_england \
+  --name-it="Zuppa di Vongole alla New England, in Scatola, Pronta" \
+  --matrix-id=zuppa_vongole_new_england --matrix-description-it="Zuppa di vongole stile New England (con latte/panna, patate), pronta al consumo" \
+  --baseline-cooking-state=canned \
+  --analogy-food-id=food_vongole_in_scatola --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174062 --food-id=food_zuppa_vongole_new_england \
+  --name-it="Zuppa di Vongole alla New England, in Scatola, Pronta" \
+  --matrix-id=zuppa_vongole_new_england --matrix-description-it="Zuppa di vongole stile New England (con latte/panna, patate), pronta al consumo" \
+  --baseline-cooking-state=canned \
+  --analogy-food-id=food_vongole_in_scatola --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Brownies, Mix Secco Standard (non preparato) — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_brownie_dry_mix_regular` (nuovo, zero occorrenze). FDC ID 174948 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **12/17 nutrienti**: energia 434kcal/100g, proteine 4,00g, grassi 14,9g, carboidrati 76,6g, calcio 19,0mg, ferro 1,99mg, zinco 0,64mg, magnesio 40,0mg, rame 0,28mg, selenio 2,60µg, vitamina C 0,30mg, folato 35,0µg, B12 0µg esplicito. Mancanti: fibra (pagina ambigua — riepilogo dice 0g ma tabella/etichetta la segnano "non dichiarata", non considerato uno zero affidabile), vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; mix secco per dolci al cioccolato, stessa logica già usata per altri mix/torte dry mix di questa pipeline). **Categoria dieta**: `egg_dairy` (contiene latte/uovo in polvere). `baseline-cooking-state=raw` (mix non preparato).
+
+```
+npm run add-food -- --fdc-id=174948 --food-id=food_brownie_dry_mix_regular \
+  --name-it="Brownies, Mix Secco Standard (non preparato)" \
+  --matrix-id=brownie_dry_mix_regular --matrix-description-it="Mix secco per brownies, formulazione standard, non preparato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174948 --food-id=food_brownie_dry_mix_regular \
+  --name-it="Brownies, Mix Secco Standard (non preparato)" \
+  --matrix-id=brownie_dry_mix_regular --matrix-description-it="Mix secco per brownies, formulazione standard, non preparato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Brownies, da Ricetta — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_brownie_da_ricetta` (nuovo, zero occorrenze — distinto da `food_brownie_dry_mix_regular` sopra, FDC diverso). FDC ID 174949 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 466kcal/100g, proteine 6,20g, grassi 29,1g, carboidrati 50,2g, calcio 57,0mg, ferro 1,84mg, zinco 0,97mg, magnesio 53,0mg, rame 0,39mg, selenio 11,5µg, vitamina C 0,30mg, folato 29,0µg, B12 0,16µg, beta-carotene 174µg. Mancanti: fibra (stessa ambiguità della pagina del mix secco sopra, non considerato zero affidabile), vitamina K, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; brownie da ricetta con uova/burro, B12 0,16µg non nullo conferma ingredienti latticini/uovo). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174949 --food-id=food_brownie_da_ricetta \
+  --name-it="Brownies, da Ricetta" \
+  --matrix-id=brownie_da_ricetta --matrix-description-it="Brownies al cioccolato preparati da ricetta casalinga" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174949 --food-id=food_brownie_da_ricetta \
+  --name-it="Brownies, da Ricetta" \
+  --matrix-id=brownie_da_ricetta --matrix-description-it="Brownies al cioccolato preparati da ricetta casalinga" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Galette di Riso Integrale al Sesamo — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_galette_riso_integrale_sesamo` (nuovo, zero occorrenze). FDC ID 167557 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 392kcal/100g, proteine 7,60g, grassi 3,80g, carboidrati 81,5g, fibra 5,40g, calcio 12,0mg, ferro 1,58mg, zinco 3,00mg, magnesio 136mg, rame 0,39mg, selenio 24,1µg, vitamina C 3,00mg, folato 18,0µg, B12 0µg esplicito. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (la pagina riporta vitamina A RAE=0µg ma non è equivalente a beta-carotene, non dedotto).
+- **Analogia**: `food_rice_brown_raw` (esistente nel DB; stessa analogia già usata per le altre galette di riso soffiato di questa pipeline). **Categoria dieta**: `plant_non_fruit` (nessun ingrediente animale, B12=0 esplicito). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167557 --food-id=food_galette_riso_integrale_sesamo \
+  --name-it="Galette di Riso Integrale al Sesamo" \
+  --matrix-id=galette_riso_integrale_sesamo --matrix-description-it="Galette di riso integrale soffiato con semi di sesamo" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_rice_brown_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167557 --food-id=food_galette_riso_integrale_sesamo \
+  --name-it="Galette di Riso Integrale al Sesamo" \
+  --matrix-id=galette_riso_integrale_sesamo --matrix-description-it="Galette di riso integrale soffiato con semi di sesamo" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_rice_brown_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Budino di Uovo, Cotto al Forno, da Ricetta — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_uovo_al_forno` (nuovo, zero occorrenze). FDC ID 169595 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 104kcal/100g (etichetta arrotonda a 100kcal, uso il valore di tabella), proteine 5,02g, grassi 4,58g, carboidrati 11,0g, fibra 0g esplicito, calcio 107mg, ferro 0,35mg, zinco 0,54mg, magnesio 11,0mg, rame 0,028mg, selenio 8,80µg, vitamina C 0mg esplicito, folato 10,0µg, B12 0,39µg, vitamina K 0,20µg, beta-carotene 6,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 2,00µg. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_uovo_intero_grado_a_raw` (esistente nel DB; budino all'uovo cotto, ingrediente dominante per struttura è l'uovo intero). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=169595 --food-id=food_budino_uovo_al_forno \
+  --name-it="Budino di Uovo, Cotto al Forno, da Ricetta" \
+  --matrix-id=budino_uovo_al_forno --matrix-description-it="Budino all uovo (egg custard) cotto al forno, da ricetta" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169595 --food-id=food_budino_uovo_al_forno \
+  --name-it="Budino di Uovo, Cotto al Forno, da Ricetta" \
+  --matrix-id=budino_uovo_al_forno --matrix-description-it="Budino all uovo (egg custard) cotto al forno, da ricetta" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda in Polvere Gusto Fragola, Preparata con Latte Intero — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_fragola_polvere_con_latte` (nuovo, zero occorrenze). FDC ID 174870 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 88,0kcal/100g, proteine 3,00g, grassi 3,10g, carboidrati 12,3g, fibra 0g esplicito, calcio 110mg, ferro 0,080mg, zinco 0,35mg, magnesio 12,0mg, rame 0,0090mg, selenio 1,80µg, vitamina C 0,90mg, folato 5,00µg, B12 0,33µg. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (eseguito; bevanda a base di latte, stessa logica delle altre bevande con latte di questa pipeline). **Categoria dieta**: `egg_dairy` (latte). `baseline-cooking-state=raw` (bevanda preparata, non cotta).
+
+```
+npm run add-food -- --fdc-id=174870 --food-id=food_bevanda_fragola_polvere_con_latte \
+  --name-it="Bevanda in Polvere Gusto Fragola, Preparata con Latte Intero" \
+  --matrix-id=bevanda_fragola_polvere_con_latte --matrix-description-it="Bevanda aromatizzata alla fragola da polvere, preparata con latte intero" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174870 --food-id=food_bevanda_fragola_polvere_con_latte \
+  --name-it="Bevanda in Polvere Gusto Fragola, Preparata con Latte Intero" \
+  --matrix-id=bevanda_fragola_polvere_con_latte --matrix-description-it="Bevanda aromatizzata alla fragola da polvere, preparata con latte intero" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Flan, Crema Caramello, da Ricetta — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_flan_caramello` (nuovo, zero occorrenze). FDC ID 167574 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 145kcal/100g, proteine 4,53g, grassi 4,03g, carboidrati 22,8g, fibra 0g esplicito, calcio 83,0mg, ferro 0,38mg, zinco 0,47mg, magnesio 9,00mg, rame 0,028mg, selenio 8,70µg, vitamina C 0mg esplicito, folato 9,00µg, B12 0,36µg, vitamina K 0,20µg, beta-carotene 5,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 2,00µg. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_uovo_intero_grado_a_raw` (esistente nel DB; stessa logica del budino all'uovo sopra, composizione molto simile uovo+latte+zucchero caramellato). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=167574 --food-id=food_flan_caramello \
+  --name-it="Flan, Crema Caramello, da Ricetta" \
+  --matrix-id=flan_caramello --matrix-description-it="Flan (crema caramello) preparato da ricetta" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167574 --food-id=food_flan_caramello \
+  --name-it="Flan, Crema Caramello, da Ricetta" \
+  --matrix-id=flan_caramello --matrix-description-it="Flan (crema caramello) preparato da ricetta" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotti al Burro, Preparazione Commerciale, Arricchiti — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_burro_commerciale_arricchito` (nuovo, zero occorrenze — distinto dalla variante "unenriched" FDC172819, non valutata in questo lotto). FDC ID 174950 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 467kcal/100g, proteine 6,10g, grassi 18,8g, carboidrati 68,9g, fibra 0,80g, calcio 29,0mg, ferro 2,22mg, zinco 0,38mg, magnesio 12,0mg, rame 0,20mg, selenio 8,40µg, vitamina C 0mg esplicito, folato 76,0µg, B12 0,36µg, vitamina K 1,70µg, beta-carotene 35,0µg, alfa-carotene 0µg esplicito, beta-criptoxantina 1,00µg. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto commerciale con burro/uovo, stessa logica già usata per gli altri biscotti di questa pipeline). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174950 --food-id=food_biscotto_burro_commerciale_arricchito \
+  --name-it="Biscotti al Burro, Preparazione Commerciale, Arricchiti" \
+  --matrix-id=biscotto_burro_commerciale_arricchito --matrix-description-it="Biscotti al burro di produzione commerciale, farina arricchita" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174950 --food-id=food_biscotto_burro_commerciale_arricchito \
+  --name-it="Biscotti al Burro, Preparazione Commerciale, Arricchiti" \
+  --matrix-id=biscotto_burro_commerciale_arricchito --matrix-description-it="Biscotti al burro di produzione commerciale, farina arricchita" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### NOS Zero, Bevanda Energetica Senza Zucchero con Guaranà, Fortificata — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_nos_zero_energy_drink` (nuovo, zero occorrenze). FDC ID 174809 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 4,00kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 1,03g, fibra 0g esplicito, calcio 0mg esplicito, ferro 0mg esplicito, zinco 0mg esplicito, magnesio 0mg esplicito, rame 0mg esplicito, selenio 0µg esplicito, vitamina C 0mg esplicito, folato 0µg esplicito, B12 2,50µg, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda energetica, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+- B12 2,50µg anomalo per una bevanda energetica (fortificazione sintetica dichiarata nel nome del prodotto, "fortified with vitamins B6 and B12"), riportato senza correzione come da fonte — stesso trattamento già riservato a GATORADE/POWERADE nei lotti precedenti.
+
+```
+npm run add-food -- --fdc-id=174809 --food-id=food_nos_zero_energy_drink \
+  --name-it="NOS Zero, Bevanda Energetica Senza Zucchero con Guaranà, Fortificata" \
+  --matrix-id=nos_zero_energy_drink --matrix-description-it="Bevanda energetica senza zucchero con guaranà, fortificata con vitamine B6/B12" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174809 --food-id=food_nos_zero_energy_drink \
+  --name-it="NOS Zero, Bevanda Energetica Senza Zucchero con Guaranà, Fortificata" \
+  --matrix-id=nos_zero_energy_drink --matrix-description-it="Bevanda energetica senza zucchero con guaranà, fortificata con vitamine B6/B12" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Cinnamon Bun Frosted (Honey Bun) — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cinnamon_bun_frosted` (nuovo, zero occorrenze). FDC ID 167940 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 452kcal/100g, proteine 4,45g, grassi 26,6g, carboidrati 48,6g, fibra 1,20g, calcio 183mg, ferro 1,37mg, zinco 0,53mg, magnesio 14,0mg, rame 0,062mg, selenio 13,0µg, vitamina C 0,30mg, folato 72,0µg, B12 0,16µg, vitamina K 15,2µg (fillochinone), beta-carotene 1,00µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
