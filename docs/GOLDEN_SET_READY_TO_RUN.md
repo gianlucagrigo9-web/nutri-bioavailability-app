@@ -14,6 +14,28 @@
 
 ---
 
+### Torta shortcake tipo biscotto, preparata da ricetta — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_shortcake_biscotto_da_ricetta` (nuovo, zero occorrenze). FDC ID 174941 (**SR Legacy**, "Cake, shortcake, biscuit-type, prepared from recipe" — pagina `foodstruct.com/food/shortcake` con link FDC 174941 esplicito). **14/17 nutrienti**: energia 346kcal/100g, proteine 6,1g, grassi 14,2g, carboidrati 48,5g, fibra 0g, calcio 205mg, ferro 2,5mg, zinco 0,48mg, magnesio 16mg, rame 0,08mg, selenio 17µg, vitamina C 0,2mg, folato 53µg, B12 0,07µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa convenzione già usata per torte da ricetta con latticini/uova, es. pound cake al burro). **Categoria dieta**: `egg_dairy` (impasto tipo biscotto con latte/burro e uova, calcio 205mg/100g coerente con presenza di latticini). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174941 --food-id=food_torta_shortcake_biscotto_da_ricetta \
+  --name-it="Torta shortcake tipo biscotto, preparata da ricetta" \
+  --matrix-id=torta_shortcake_biscotto_da_ricetta --matrix-description-it="Torta shortcake tipo biscotto, preparata da ricetta casalinga" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174941 --food-id=food_torta_shortcake_biscotto_da_ricetta \
+  --name-it="Torta shortcake tipo biscotto, preparata da ricetta" \
+  --matrix-id=torta_shortcake_biscotto_da_ricetta --matrix-description-it="Torta shortcake tipo biscotto, preparata da ricetta casalinga" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Bevanda OCEAN SPRAY, Cran Raspberry Juice Drink — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_succo_cran_raspberry_ocean_spray` (nuovo, zero occorrenze). FDC ID 171899 (**SR Legacy**, "Beverages, OCEAN SPRAY, Cran Raspberry Juice Drink" — pagina `foodstruct.com/food/beverages-oceanspray-cranraspberryjuicedrink` con FDC 171899 esplicito). **14/17 nutrienti**: energia 49kcal/100g, proteine 0,28g, grassi 0g, carboidrati 12g, fibra 0,6g, calcio 2mg, ferro 0,04mg, zinco 0,02mg, magnesio 1mg, rame 0,01mg, selenio 0,1µg, vitamina C 27mg, folato 4µg, B12 0µg, vitamina K 0,1µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale, non scomposta).
