@@ -14,6 +14,28 @@
 
 ---
 
+### Torta snack, ripiena di crema, cioccolato con glassa, grassi ridotti, con fibra aggiunta — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_snack_crema_cioccolato_lowfat_fibra` (nuovo, zero occorrenze). FDC ID 174082 (**SR Legacy**, "Cake, snack cakes, creme-filled, chocolate with frosting, low-fat, with added fiber" — pagina `foodstruct.com/food/cake-snackcakes-creme-filled-chocolatewithfrosting-low-fat-withaddedfiber` con FDC 174082 esplicito). **14/17 nutrienti**: energia 409kcal/100g, proteine 3,7g, grassi 13g, carboidrati 69g, fibra 15g, calcio 149mg, ferro 4mg, zinco 0,73mg, magnesio 34mg, rame 0,24mg, selenio 21µg, vitamina C 0mg, folato 69µg, B12 0,18µg, vitamina K 7,5µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa convenzione già usata per la variante standard "creme-filled, chocolate with frosting" appena preparata). **Categoria dieta**: `egg_dairy` (snack cake con crema, latte/uova, glassa al cioccolato). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174082 --food-id=food_torta_snack_crema_cioccolato_lowfat_fibra \
+  --name-it="Torta snack, ripiena di crema, cioccolato con glassa, grassi ridotti, con fibra aggiunta" \
+  --matrix-id=torta_snack_crema_cioccolato_lowfat_fibra --matrix-description-it="Torta snack confezionata, ripiena di crema, al cioccolato con glassa, a ridotto contenuto di grassi, con fibra aggiunta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174082 --food-id=food_torta_snack_crema_cioccolato_lowfat_fibra \
+  --name-it="Torta snack, ripiena di crema, cioccolato con glassa, grassi ridotti, con fibra aggiunta" \
+  --matrix-id=torta_snack_crema_cioccolato_lowfat_fibra --matrix-description-it="Torta snack confezionata, ripiena di crema, al cioccolato con glassa, a ridotto contenuto di grassi, con fibra aggiunta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Patatine fritte in sacchetto, senza grassi, con olestra — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_patatine_chips_senza_grassi_olestra` (nuovo, zero occorrenze). FDC ID 169684 (**SR Legacy**, "Snacks, potato chips, fat-free, made with olestra" — pagina `getfoodfacts.com/food/snacks-potato-chips-fat-free-made-with-olestra-169684` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 274kcal/100g, proteine 7,74g, grassi 0,70g, carboidrati 65,0g, fibra 6,80g, calcio 35,0mg, ferro 2,40mg, zinco 3,50mg, magnesio 69,0mg, rame 0,44mg, selenio 0,90µg, vitamina C 28,3mg, folato 83,0µg, B12 0µg, vitamina K 0µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
