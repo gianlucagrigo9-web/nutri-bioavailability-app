@@ -14,6 +14,408 @@
 
 ---
 
+### Biscotti all'Avena con Uvetta — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_avena_uvetta` (nuovo, zero occorrenze). FDC ID 174963 "Cookies, oatmeal, with raisins" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **12/17 nutrienti**: energia 441kcal/100g, proteine 5,86g, grassi 15,8g, carboidrati 69,0g, fibra 3,30g, calcio 28,0mg, ferro 2,30mg, zinco 0,65mg, magnesio 34,0mg, rame 0,14mg, selenio 5,90µg, folato 35,0µg. **Mancanti**: B12, vitamina C, vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; convenzione già in uso per dolci/biscotti da forno con latticini/burro). **Categoria dieta**: `egg_dairy` (biscotto da ricetta con burro, non vegano). `baseline-cooking-state=baked`.
+- **Varianti non riprese** (stesso gruppo prodotto, vedi coda del turno): FDC174960 dry mix, FDC172807 senza uvetta da ricetta, FDC171865 reduced fat, FDC174961/174962 impasto refrigerato (crudo/cotto).
+
+```
+npm run add-food -- --fdc-id=174963 --food-id=food_biscotto_avena_uvetta \
+  --name-it="Biscotti all'Avena con Uvetta" \
+  --matrix-id=biscotto_avena_uvetta --matrix-description-it="Biscotti all'avena con uvetta" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174963 --food-id=food_biscotto_avena_uvetta \
+  --name-it="Biscotti all'Avena con Uvetta" \
+  --matrix-id=biscotto_avena_uvetta --matrix-description-it="Biscotti all'avena con uvetta" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Zuppa Ramen Istantanea, Gusto Manzo (Secca) — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_ramen_manzo_secca` (nuovo, zero occorrenze). FDC ID 171614 "Soup, ramen noodle, beef flavor, dry" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **14/17 nutrienti**: energia 441kcal/100g, proteine 10,1g, grassi 17,7g, carboidrati 60,3g, fibra 3,00g, calcio 21,0mg, ferro 3,93mg, zinco 0,61mg, magnesio 25,0mg, rame 0,12mg, selenio 19,6µg, folato 111µg, vitamina C 0,60mg, vitamina K 9,00µg. **Mancanti**: B12, beta-carotene, altri carotenoidi provitamina A.
+- **Analogia**: `food_zuppa_di_pollo_crema` (eseguita; stessa categoria merceologica, zuppa/mix secco con aroma di carne). **Categoria dieta**: `meat_fish` (aroma "beef flavor" da grasso/estratto di manzo nel condimento). `is-heme-iron`. `baseline-cooking-state=raw` (mix secco, non preparato).
+
+```
+npm run add-food -- --fdc-id=171614 --food-id=food_zuppa_ramen_manzo_secca \
+  --name-it="Zuppa Ramen Istantanea, Gusto Manzo (Secca)" \
+  --matrix-id=zuppa_ramen_manzo_secca --matrix-description-it="Zuppa ramen istantanea, gusto manzo, secca" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_zuppa_di_pollo_crema \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171614 --food-id=food_zuppa_ramen_manzo_secca \
+  --name-it="Zuppa Ramen Istantanea, Gusto Manzo (Secca)" \
+  --matrix-id=zuppa_ramen_manzo_secca --matrix-description-it="Zuppa ramen istantanea, gusto manzo, secca" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_zuppa_di_pollo_crema \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Zuppa Ramen Istantanea, Gusto Pollo (Secca) — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_ramen_pollo_secca` (nuovo, zero occorrenze). FDC ID 171615 "Soup, ramen noodle, chicken flavor, dry" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 439kcal/100g, proteine 10,2g, grassi 17,5g, carboidrati 60,2g, fibra 2,90g, calcio 22,0mg, ferro 4,21mg, zinco 0,59mg, magnesio 25,0mg, rame 0,13mg, selenio 24,7µg, folato 118µg, vitamina C 0mg esplicito. **Mancanti**: B12, vitamina K, beta-carotene, altri carotenoidi provitamina A.
+- **Analogia**: `food_zuppa_di_pollo_crema` (eseguita; stessa logica del gusto manzo sopra). **Categoria dieta**: `meat_fish` (aroma "chicken flavor" da grasso/estratto di pollo). `is-heme-iron`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171615 --food-id=food_zuppa_ramen_pollo_secca \
+  --name-it="Zuppa Ramen Istantanea, Gusto Pollo (Secca)" \
+  --matrix-id=zuppa_ramen_pollo_secca --matrix-description-it="Zuppa ramen istantanea, gusto pollo, secca" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_zuppa_di_pollo_crema \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171615 --food-id=food_zuppa_ramen_pollo_secca \
+  --name-it="Zuppa Ramen Istantanea, Gusto Pollo (Secca)" \
+  --matrix-id=zuppa_ramen_pollo_secca --matrix-description-it="Zuppa ramen istantanea, gusto pollo, secca" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_zuppa_di_pollo_crema \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Ghiacciolo alla Frutta, Senza Zucchero Aggiunto — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ghiacciolo_frutta_senza_zucchero` (nuovo, zero occorrenze). FDC ID 169613 "Frozen novelties, ice type, fruit, no sugar added" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **14/17 nutrienti**: energia 24,0kcal/100g, proteine 0,50g, grassi 0,10g, carboidrati 6,20g, fibra 0g esplicito, calcio 2,00mg, ferro 0,13mg, zinco 0,040mg, magnesio 2,00mg, rame 0,017mg, selenio 0,20µg, folato 0µg esplicito, B12 0µg esplicito, vitamina C 0mg esplicito. **Mancanti**: vitamina K, beta-carotene, altri carotenoidi provitamina A.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; prodotto a base di succo di frutta congelato, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit` (ghiacciolo trasformato, non frutta fresca per la definizione §4.9; B12/folato 0 espliciti coerenti con assenza di latticini). `baseline-cooking-state=frozen`.
+
+```
+npm run add-food -- --fdc-id=169613 --food-id=food_ghiacciolo_frutta_senza_zucchero \
+  --name-it="Ghiacciolo alla Frutta, Senza Zucchero Aggiunto" \
+  --matrix-id=ghiacciolo_frutta_no_zucchero --matrix-description-it="Ghiacciolo alla frutta, senza zucchero aggiunto" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169613 --food-id=food_ghiacciolo_frutta_senza_zucchero \
+  --name-it="Ghiacciolo alla Frutta, Senza Zucchero Aggiunto" \
+  --matrix-id=ghiacciolo_frutta_no_zucchero --matrix-description-it="Ghiacciolo alla frutta, senza zucchero aggiunto" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Tè Freddo WENDY'S, Pronto da Bere, Non Zuccherato — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_te_wendys_non_zuccherato` (nuovo, zero occorrenze). FDC ID 171924 "Beverages, WENDY'S, tea, ready-to-drink, unsweetened" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **10/17 nutrienti**: energia 1,00kcal/100g, proteine 0,22g, grassi 0g esplicito, carboidrati 0g esplicito, calcio 2,00mg, ferro 0mg esplicito, zinco 0,010mg, magnesio 1,00mg, rame 0,0080mg, selenio 0µg esplicito. **Mancanti**: fibra (dato ambiguo sulla pagina, trattato come assente), folato, B12, vitamina C, vitamina K, beta-carotene, altri carotenoidi provitamina A.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda vegetale pronta da bere, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit` (tè in bottiglia, nessun latticino/carne). `baseline-cooking-state=brewed`.
+
+```
+npm run add-food -- --fdc-id=171924 --food-id=food_te_wendys_non_zuccherato \
+  --name-it="Tè Freddo WENDY'S, Pronto da Bere, Non Zuccherato" \
+  --matrix-id=te_wendys_non_zuccherato --matrix-description-it="Tè freddo, pronto da bere, non zuccherato" \
+  --baseline-cooking-state=brewed \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171924 --food-id=food_te_wendys_non_zuccherato \
+  --name-it="Tè Freddo WENDY'S, Pronto da Bere, Non Zuccherato" \
+  --matrix-id=te_wendys_non_zuccherato --matrix-description-it="Tè freddo, pronto da bere, non zuccherato" \
+  --baseline-cooking-state=brewed \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Acqua con Vitamine e Minerali Aggiunti, Zuccherata, Gusto Frutta — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_acqua_vitaminizzata_zuccherata_frutta` (nuovo, zero occorrenze). FDC ID 174161 "Beverages, Water with added vitamins and minerals, bottles, sweetened, assorted fruit flavors" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 22,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 5,49g, fibra 0g esplicito, calcio 17,0mg, ferro 0mg esplicito, zinco 0,32mg, magnesio 3,00mg, rame 0,0070mg, selenio 0µg esplicito, folato 8,00µg, B12 0,25µg, vitamina C 12,7mg, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda vegetale fortificata, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. **Fortificazione dichiarata**: B12 e folato presenti nonostante l'assenza di ingredienti animali → `--is-fortified-folate` (vitamine aggiunte per etichetta, coerente con il nome del prodotto). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174161 --food-id=food_acqua_vitaminizzata_zuccherata_frutta \
+  --name-it="Acqua con Vitamine e Minerali Aggiunti, Zuccherata, Gusto Frutta" \
+  --matrix-id=acqua_vitaminizzata_frutta --matrix-description-it="Acqua vitaminizzata, zuccherata, gusto frutta" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174161 --food-id=food_acqua_vitaminizzata_zuccherata_frutta \
+  --name-it="Acqua con Vitamine e Minerali Aggiunti, Zuccherata, Gusto Frutta" \
+  --matrix-id=acqua_vitaminizzata_frutta --matrix-description-it="Acqua vitaminizzata, zuccherata, gusto frutta" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Proteine Isolate del Siero del Latte, in Polvere — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_proteine_siero_latte_isolate_polvere` (nuovo, zero occorrenze — distinto da `food_proteine_siero_latte_polvere`, solo "Pronto" dal 338° lotto e non ancora eseguito, FDC diverso 173180). FDC ID 173177 "Beverages, Whey protein powder isolate" (**SR Legacy**, endpoint ufficiale fdc.nal.usda.gov/portal-data/external/173177 con FDC confermato esplicitamente, NDB 14058). **17/17 nutrienti**: energia 359kcal/100g, proteine 58,1g, grassi 1,16g, carboidrati 29,1g, fibra 0g, calcio 698mg, ferro 1,26mg, zinco 8,72mg, magnesio 233mg, rame 1,16mg, selenio 40,7µg, folato 233µg, B12 3,49µg, vitamina C 34,9mg, vitamina K 46,5µg, beta-carotene 1µg, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_siero_di_latte_dolce_raw` (eseguito; stessa materia prima, proteina isolata del siero del latte). **Categoria dieta**: `egg_dairy` (derivato del latte). `baseline-cooking-state=raw` (polvere essiccata).
+
+```
+npm run add-food -- --fdc-id=173177 --food-id=food_proteine_siero_latte_isolate_polvere \
+  --name-it="Proteine Isolate del Siero del Latte, in Polvere" \
+  --matrix-id=proteine_siero_latte_isolate --matrix-description-it="Proteine isolate del siero del latte, in polvere" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_siero_di_latte_dolce_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173177 --food-id=food_proteine_siero_latte_isolate_polvere \
+  --name-it="Proteine Isolate del Siero del Latte, in Polvere" \
+  --matrix-id=proteine_siero_latte_isolate --matrix-description-it="Proteine isolate del siero del latte, in polvere" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_siero_di_latte_dolce_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda ZEVIA, Cola — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_zevia_cola` (nuovo, zero occorrenze). FDC ID 174825 "Beverages, ZEVIA, cola" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**, quasi tutti espliciti a 0 tranne carboidrati 1,13g/100g (energia 0kcal esplicito — bevanda dolcificata con stevia, nessun valore energetico).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda analcolica, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174825 --food-id=food_bevanda_zevia_cola \
+  --name-it="Bevanda ZEVIA, Cola" \
+  --matrix-id=bevanda_zevia_cola --matrix-description-it="Bevanda cola ZEVIA (dolcificata con stevia)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174825 --food-id=food_bevanda_zevia_cola \
+  --name-it="Bevanda ZEVIA, Cola" \
+  --matrix-id=bevanda_zevia_cola --matrix-description-it="Bevanda cola ZEVIA (dolcificata con stevia)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Latte di Mandorla al Cioccolato, Pronto da Bere — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_latte_mandorla_cioccolato` (nuovo, zero occorrenze). FDC ID 174820 "Beverages, almond milk, chocolate, ready-to-drink" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 50,0kcal/100g, proteine 0,63g, grassi 1,25g, carboidrati 9,38g, fibra 0,40g, calcio 188mg, ferro 0,53mg, zinco 0,63mg, magnesio 12,0mg, rame 0,067mg, selenio 0,20µg, folato 1,00µg, B12 1,25µg (fortificato), vitamina C 4,40mg, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_latte_di_soia_raw` (eseguito; stessa categoria, bevanda vegetale sostitutiva del latte). **Categoria dieta**: `plant_non_fruit` (bevanda di mandorla, vegana — stessa convenzione già usata per il latte di soia, non `egg_dairy`). `botanical-family=Rosaceae` (mandorlo). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174820 --food-id=food_latte_mandorla_cioccolato \
+  --name-it="Latte di Mandorla al Cioccolato, Pronto da Bere" \
+  --matrix-id=latte_mandorla_cioccolato --matrix-description-it="Latte di mandorla al cioccolato, pronto da bere" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_latte_di_soia_raw \
+  --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174820 --food-id=food_latte_mandorla_cioccolato \
+  --name-it="Latte di Mandorla al Cioccolato, Pronto da Bere" \
+  --matrix-id=latte_mandorla_cioccolato --matrix-description-it="Latte di mandorla al cioccolato, pronto da bere" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_latte_di_soia_raw \
+  --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Latte di Mandorla Non Zuccherato, a Lunga Conservazione — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_latte_mandorla_non_zuccherato` (nuovo, zero occorrenze). FDC ID 174832 "Beverages, almond milk, unsweetened, shelf stable" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 15,0kcal/100g, proteine 0,40g, grassi 0,96g, carboidrati 1,31g, fibra 0,20g, calcio 184mg, ferro 0,28mg, zinco 0,060mg, magnesio 6,00mg, rame 0,020mg, selenio 0,10µg, folato 1,00µg, B12 0µg esplicito, vitamina C 0mg esplicito, vitamina K 0µg (fonti secondarie minime), beta-carotene 0µg esplicito, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_latte_di_soia_raw` (eseguito; stessa logica della versione al cioccolato sopra). **Categoria dieta**: `plant_non_fruit`. `botanical-family=Rosaceae`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174832 --food-id=food_latte_mandorla_non_zuccherato \
+  --name-it="Latte di Mandorla Non Zuccherato, a Lunga Conservazione" \
+  --matrix-id=latte_mandorla_non_zuccherato --matrix-description-it="Latte di mandorla non zuccherato, a lunga conservazione" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_latte_di_soia_raw \
+  --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174832 --food-id=food_latte_mandorla_non_zuccherato \
+  --name-it="Latte di Mandorla Non Zuccherato, a Lunga Conservazione" \
+  --matrix-id=latte_mandorla_non_zuccherato --matrix-description-it="Latte di mandorla non zuccherato, a lunga conservazione" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_latte_di_soia_raw \
+  --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Succo di Aloe Vera, Fortificato con Vitamina C — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_aloe_vera_vitc` (nuovo, zero occorrenze). FDC ID 174131 "Beverages, aloe vera juice drink, fortified with Vitamin C" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 15,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 3,75g, fibra 0g esplicito, calcio 8,00mg, ferro 0,15mg, zinco 0mg esplicito, magnesio 0mg esplicito, rame 0mg esplicito, selenio 0µg esplicito, folato 0µg esplicito, B12 0µg esplicito, vitamina C 3,80mg (fortificata), vitamina K 0µg esplicito, beta-carotene 0µg esplicito, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; succo/bevanda vegetale, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174131 --food-id=food_succo_aloe_vera_vitc \
+  --name-it="Succo di Aloe Vera, Fortificato con Vitamina C" \
+  --matrix-id=succo_aloe_vera_vitc --matrix-description-it="Succo di aloe vera, fortificato con vitamina C" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174131 --food-id=food_succo_aloe_vera_vitc \
+  --name-it="Succo di Aloe Vera, Fortificato con Vitamina C" \
+  --matrix-id=succo_aloe_vera_vitc --matrix-description-it="Succo di aloe vera, fortificato con vitamina C" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Brodo di Pesce, Fatto in Casa — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_brodo_di_pesce` (nuovo, zero occorrenze). FDC ID 172885 "Soup, stock, fish, home-prepared" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 16,0kcal/100g, proteine 2,26g, grassi 0,81g, carboidrati 0g esplicito, fibra 0g esplicito, calcio 3,00mg, ferro 0,010mg, zinco 0,060mg, magnesio 7,00mg, rame 0,058mg, selenio 1,00µg, folato 2,00µg, B12 0,69µg, vitamina C 0,10mg, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_brodo_di_pollo` (eseguito; stessa categoria merceologica, brodo fatto in casa). **Categoria dieta**: `meat_fish` (brodo di pesce). `is-heme-iron`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172885 --food-id=food_brodo_di_pesce \
+  --name-it="Brodo di Pesce, Fatto in Casa" \
+  --matrix-id=brodo_di_pesce --matrix-description-it="Brodo di pesce, fatto in casa" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_brodo_di_pollo \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172885 --food-id=food_brodo_di_pesce \
+  --name-it="Brodo di Pesce, Fatto in Casa" \
+  --matrix-id=brodo_di_pesce --matrix-description-it="Brodo di pesce, fatto in casa" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_brodo_di_pollo \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Zuppa di Pomodoro e Manzo con Pasta, in Scatola (Condensata) — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_pomodoro_manzo_pasta` (nuovo, zero occorrenze). FDC ID 171160 "Soup, tomato beef with noodle, canned, condensed" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **14/17 nutrienti**: energia 112kcal/100g, proteine 3,55g, grassi 3,42g, carboidrati 16,9g, fibra 1,20g, calcio 14,0mg, ferro 0,89mg, zinco 0,60mg, magnesio 6,00mg, rame 0,10mg, selenio 4,00µg, folato 15,0µg, B12 0,15µg, vitamina C 0mg esplicito. **Mancanti**: vitamina K, beta-carotene, altri carotenoidi provitamina A.
+- **Analogia**: `food_brodo_di_manzo` (eseguito; componente di manzo nella zuppa). **Categoria dieta**: `meat_fish`. `is-heme-iron`. `baseline-cooking-state=cooked`.
+- **Variante non ripresa**: FDC172919 "prepared with equal volume water" → ⚠ diluizione dello stesso prodotto, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=171160 --food-id=food_zuppa_pomodoro_manzo_pasta \
+  --name-it="Zuppa di Pomodoro e Manzo con Pasta, in Scatola (Condensata)" \
+  --matrix-id=zuppa_pomodoro_manzo_pasta --matrix-description-it="Zuppa di pomodoro e manzo con pasta, condensata" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_brodo_di_manzo \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171160 --food-id=food_zuppa_pomodoro_manzo_pasta \
+  --name-it="Zuppa di Pomodoro e Manzo con Pasta, in Scatola (Condensata)" \
+  --matrix-id=zuppa_pomodoro_manzo_pasta --matrix-description-it="Zuppa di pomodoro e manzo con pasta, condensata" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_brodo_di_manzo \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Vellutata di Pomodoro, in Scatola (Condensata) — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_vellutata_pomodoro` (nuovo, zero occorrenze). FDC ID 172881 "Soup, tomato bisque, canned, condensed" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 96,0kcal/100g, proteine 1,76g, grassi 1,95g, carboidrati 18,5g, fibra 0,80g, calcio 31,0mg, ferro 0,64mg, zinco 0,46mg, magnesio 7,00mg, rame 0,10mg, folato 12,0µg, B12 0µg esplicito, vitamina C 4,60mg. **Mancanti**: selenio, vitamina K, beta-carotene, altri carotenoidi provitamina A.
+- **Analogia**: `food_zuppa_di_pomodoro` (eseguita; stessa base di pomodoro). **Categoria dieta**: `plant_non_fruit` (nonostante il nome "bisque" il record non mostra panna/latte: B12 0µg esplicito, stessa evidenza già usata per altre zuppe senza carne/latticini in questa pipeline — non `egg_dairy`). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172881 --food-id=food_zuppa_vellutata_pomodoro \
+  --name-it="Vellutata di Pomodoro, in Scatola (Condensata)" \
+  --matrix-id=zuppa_vellutata_pomodoro --matrix-description-it="Vellutata di pomodoro, condensata" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_zuppa_di_pomodoro \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172881 --food-id=food_zuppa_vellutata_pomodoro \
+  --name-it="Vellutata di Pomodoro, in Scatola (Condensata)" \
+  --matrix-id=zuppa_vellutata_pomodoro --matrix-description-it="Vellutata di pomodoro, condensata" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_zuppa_di_pomodoro \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Gelato allo Yogurt al Cioccolato — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gelato_yogurt_cioccolato` (nuovo, zero occorrenze). FDC ID 168104 "Frozen yogurts, chocolate" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 131kcal/100g, proteine 3,00g, grassi 3,60g, carboidrati 21,6g, fibra 2,30g, calcio 100mg, ferro 0,46mg, zinco 0,28mg, magnesio 25,0mg, rame 0,054mg, selenio 1,90µg, folato 12,0µg, B12 0,070µg, vitamina C 0mg esplicito, vitamina K 0,30µg, beta-carotene 9,00µg, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; dessert a base di yogurt/latte con cioccolato). **Categoria dieta**: `egg_dairy` (yogurt, latticino). `baseline-cooking-state=frozen`.
+- **Variante non ripresa**: FDC168103 "chocolate, nonfat milk, sweetened without sugar" → ⚠ variante di questo food_id, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=168104 --food-id=food_gelato_yogurt_cioccolato \
+  --name-it="Gelato allo Yogurt al Cioccolato" \
+  --matrix-id=gelato_yogurt_cioccolato --matrix-description-it="Gelato allo yogurt al cioccolato" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168104 --food-id=food_gelato_yogurt_cioccolato \
+  --name-it="Gelato allo Yogurt al Cioccolato" \
+  --matrix-id=gelato_yogurt_cioccolato --matrix-description-it="Gelato allo yogurt al cioccolato" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotti al Burro di Arachidi, Commerciali — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_burro_arachidi_commerciale` (nuovo, zero occorrenze). FDC ID 172727 "Cookies, peanut butter, commercially prepared, regular" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 473kcal/100g, proteine 8,92g, grassi 23,8g, carboidrati 58,1g, fibra 2,10g, calcio 41,0mg, ferro 2,11mg, zinco 0,86mg, magnesio 44,0mg, rame 0,15mg, selenio 6,30µg, folato 57,0µg, B12 0,040µg, vitamina C 0mg esplicito, vitamina K 4,40µg, beta-carotene 1,00µg, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; convenzione già in uso per dolci/biscotti da forno con latticini/burro). **Categoria dieta**: `egg_dairy` (biscotto con burro, non vegano). `baseline-cooking-state=baked`.
+- **Variante non ripresa**: FDC174965 "peanut butter sandwich, regular" → ⚠ fonte insufficiente, vedi coda del turno (non un fold-variant: valutato a sé e scartato per mancanza di FDC confermato).
+
+```
+npm run add-food -- --fdc-id=172727 --food-id=food_biscotto_burro_arachidi_commerciale \
+  --name-it="Biscotti al Burro di Arachidi, Commerciali" \
+  --matrix-id=biscotto_burro_arachidi_commerciale --matrix-description-it="Biscotti al burro di arachidi, commerciali" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172727 --food-id=food_biscotto_burro_arachidi_commerciale \
+  --name-it="Biscotti al Burro di Arachidi, Commerciali" \
+  --matrix-id=biscotto_burro_arachidi_commerciale --matrix-description-it="Biscotti al burro di arachidi, commerciali" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Zuppa di Funghi e Orzo, in Scatola (Condensata) — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_zuppa_funghi_orzo` (nuovo, zero occorrenze). FDC ID 171154 "Soup, mushroom barley, canned, condensed" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **12/17 nutrienti**: energia 61,0kcal/100g, proteine 1,50g, grassi 1,80g, carboidrati 9,60g, calcio 10,0mg, ferro 0,40mg, zinco 0,40mg, magnesio 7,00mg, rame 0,16mg, folato 5,00µg, B12 0µg esplicito, vitamina C 0mg esplicito. **Mancanti**: fibra, selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati sulla pagina).
