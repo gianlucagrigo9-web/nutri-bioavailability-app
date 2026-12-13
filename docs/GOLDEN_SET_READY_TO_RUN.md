@@ -14,6 +14,28 @@
 
 ---
 
+### Caramelle dure, dietetiche o ipocaloriche (sorbitolo) — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_dure_dietetiche_sorbitolo` (nuovo, zero occorrenze). FDC ID 169880 (**SR Legacy**, "Candies, hard, dietetic or low calorie (sorbitol)" — pagina `getfoodfacts.com/food/candies-hard-dietetic-or-low-calorie-sorbitol-169880` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 394kcal/100g, proteine 0g, grassi 0g, carboidrati 98,6g, fibra 0g, calcio 0mg, ferro 0mg, zinco 0mg, magnesio 0mg, rame 0mg, selenio 0,60µg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina K 0µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg (candito dolcificato a sorbitolo, nessun micronutriente rilevante).
+- **Analogia**: `food_zucchero_bianco` (eseguito — zucchero/dolcificante puro, stesso profilo di micronutrienti pressoché assenti). **Categoria dieta**: `plant_non_fruit` (zucchero/dolcificante, nessun ingrediente animale). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169880 --food-id=food_caramelle_dure_dietetiche_sorbitolo \
+  --name-it="Caramelle dure, dietetiche o ipocaloriche (sorbitolo)" \
+  --matrix-id=caramelle_dure_dietetiche_sorbitolo --matrix-description-it="Caramelle dure dietetiche/ipocaloriche dolcificate con sorbitolo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169880 --food-id=food_caramelle_dure_dietetiche_sorbitolo \
+  --name-it="Caramelle dure, dietetiche o ipocaloriche (sorbitolo)" \
+  --matrix-id=caramelle_dure_dietetiche_sorbitolo --matrix-description-it="Caramelle dure dietetiche/ipocaloriche dolcificate con sorbitolo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Salsiccia affumicata a link, maiale e manzo (con latte scremato in polvere) — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_salsiccia_affumicata_link_maiale_manzo` (nuovo, zero occorrenze). FDC ID 172939 (**SR Legacy**, "Sausage, smoked link sausage, pork and beef (nonfat dry milk added)" — pagina `getfoodfacts.com/food/sausage-smoked-link-sausage-pork-and-beef-nonfat-dry-milk-added-172939` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 313kcal/100g, proteine 13,3g, grassi 27,6g, carboidrati 1,92g, fibra 0g, calcio 41,0mg, ferro 1,47mg, zinco 1,96mg, magnesio 16,0mg, rame 0,090mg, selenio 13,9µg, vitamina C 0mg, folato 2,00µg, B12 1,57µg. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
