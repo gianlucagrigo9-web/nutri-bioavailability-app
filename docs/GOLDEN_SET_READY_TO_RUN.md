@@ -14,6 +14,393 @@
 
 ---
 
+### Cinnamon Bun Frosted (Honey Bun) — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cinnamon_bun_frosted` (nuovo, zero occorrenze). FDC ID 167940 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 452kcal/100g, proteine 4,45g, grassi 26,6g, carboidrati 48,6g, fibra 1,20g, calcio 183mg, ferro 1,37mg, zinco 0,53mg, magnesio 14,0mg, rame 0,062mg, selenio 13,0µg, vitamina C 0,30mg, folato 72,0µg, B12 0,16µg, vitamina K 15,2µg (fillochinone), beta-carotene 1,00µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; dolce da forno con glassa, B12 0,16µg non nullo conferma ingredienti latticini/uovo). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=167940 --food-id=food_cinnamon_bun_frosted \
+  --name-it="Cinnamon Bun Frosted (Honey Bun)" \
+  --matrix-id=cinnamon_bun_frosted --matrix-description-it="Girella dolce alla cannella con glassa (include honey buns)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167940 --food-id=food_cinnamon_bun_frosted \
+  --name-it="Cinnamon Bun Frosted (Honey Bun)" \
+  --matrix-id=cinnamon_bun_frosted --matrix-description-it="Girella dolce alla cannella con glassa (include honey buns)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda in Polvere Arancia, Tipo Colazione, Light — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_arancia_light_powder` (nuovo, zero occorrenze). FDC ID 173237 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **14/17 nutrienti**: energia 217kcal/100g (polvere), proteine 3,6g, grassi 0g esplicito, carboidrati 86g, fibra 3,8g, calcio 1378mg, ferro 0,07mg, zinco 0mg esplicito, magnesio 275mg, rame 0mg esplicito, selenio 0µg esplicito, vitamina C 2400mg, folato 0µg esplicito, B12 0µg esplicito, vitamina K 0µg esplicito. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale 6006µg, non scomposta nei singoli carotenoidi).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda in polvere, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+- Valori di calcio (1378mg/100g di polvere) e vitamina C (2400mg/100g) estremi ma coerenti con una bevanda “diet” fortificata per design (non un sostituto di un alimento naturale, Regola 1 rispettata: riportati come da fonte, nessuna correzione).
+
+```
+npm run add-food -- --fdc-id=173237 --food-id=food_bevanda_arancia_light_powder \
+  --name-it="Bevanda in Polvere Arancia, Tipo Colazione, Light" \
+  --matrix-id=bevanda_arancia_light_powder --matrix-description-it="Bevanda in polvere al gusto di arancia, tipo colazione, a basso contenuto calorico (fortificata)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173237 --food-id=food_bevanda_arancia_light_powder \
+  --name-it="Bevanda in Polvere Arancia, Tipo Colazione, Light" \
+  --matrix-id=bevanda_arancia_light_powder --matrix-description-it="Bevanda in polvere al gusto di arancia, tipo colazione, a basso contenuto calorico (fortificata)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Caramelle Toffee, da Ricetta — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_toffee` (nuovo, zero occorrenze). FDC ID 169671 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 560kcal/100g, proteine 1,07g, grassi 32,8g, carboidrati 64,7g, fibra 0g esplicito, calcio 34,0mg, ferro 0,030mg, zinco 0,12mg, magnesio 4,00mg, rame 0,0030mg, selenio 0,80µg, vitamina C 0,20mg, folato 2,00µg, B12 0,11µg, vitamina K 2,80µg, beta-carotene 64,0µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; candy al burro, B12 0,11µg non nullo conferma latticini). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169671 --food-id=food_caramelle_toffee \
+  --name-it="Caramelle Toffee, da Ricetta" \
+  --matrix-id=caramelle_toffee --matrix-description-it="Caramelle toffee al burro, preparate da ricetta casalinga" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169671 --food-id=food_caramelle_toffee \
+  --name-it="Caramelle Toffee, da Ricetta" \
+  --matrix-id=caramelle_toffee --matrix-description-it="Caramelle toffee al burro, preparate da ricetta casalinga" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Zuppa di Verdure a Pezzi (Chunky), in Scatola, Pronta — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_verdure_chunky_pronta` (nuovo, zero occorrenze). FDC ID 171559 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 39,0kcal/100g, proteine 1,14g, grassi 0,36g, carboidrati 7,90g, fibra 1,10g, calcio 18,0mg, ferro 0,51mg, zinco 0,23mg, magnesio 10,0mg, rame 0,040mg, selenio 2,90µg, vitamina C 0,70mg, folato 7,00µg, B12 0µg esplicito, vitamina K 8,10µg, beta-carotene 512µg, alfa-carotene 236µg, beta-criptoxantina 0µg. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_zuppa_vegetariana_di_verdure` (eseguito; B12 0µg esplicito conferma assenza di ingredienti animali, coerente con zuppa vegetariana già eseguita). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cotto`.
+- Variante non ripresa separatamente: ⚠ FDC 174071 “chunky vegetable, reduced sodium” — variante di food_zuppa_verdure_chunky_pronta (solo sodio ridotto).
+
+```
+npm run add-food -- --fdc-id=171559 --food-id=food_zuppa_verdure_chunky_pronta \
+  --name-it="Zuppa di Verdure a Pezzi (Chunky), in Scatola, Pronta" \
+  --matrix-id=zuppa_verdure_chunky --matrix-description-it="Zuppa di verdure a pezzi, in scatola, pronta da scaldare" \
+  --baseline-cooking-state=cotto \
+  --analogy-food-id=food_zuppa_vegetariana_di_verdure \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171559 --food-id=food_zuppa_verdure_chunky_pronta \
+  --name-it="Zuppa di Verdure a Pezzi (Chunky), in Scatola, Pronta" \
+  --matrix-id=zuppa_verdure_chunky --matrix-description-it="Zuppa di verdure a pezzi, in scatola, pronta da scaldare" \
+  --baseline-cooking-state=cotto \
+  --analogy-food-id=food_zuppa_vegetariana_di_verdure \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Tartufini di Cioccolato, da Ricetta — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_tartufo_cioccolato` (nuovo, zero occorrenze). FDC ID 169580 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 510kcal/100g, proteine 6,21g, grassi 33,8g, carboidrati 44,9g, fibra 2,50g, calcio 157mg, ferro 1,75mg, zinco 1,55mg, magnesio 48,0mg, rame 0,37mg, selenio 3,40µg, vitamina C 0,10mg, folato 9,00µg, B12 0,49µg, vitamina K 6,00µg, beta-carotene 19,0µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; tartufo con panna/burro, B12 0,49µg conferma latticini). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169580 --food-id=food_caramelle_tartufo_cioccolato \
+  --name-it="Tartufini di Cioccolato, da Ricetta" \
+  --matrix-id=caramelle_tartufo_cioccolato --matrix-description-it="Tartufini di cioccolato, preparati da ricetta casalinga" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169580 --food-id=food_caramelle_tartufo_cioccolato \
+  --name-it="Tartufini di Cioccolato, da Ricetta" \
+  --matrix-id=caramelle_tartufo_cioccolato --matrix-description-it="Tartufini di cioccolato, preparati da ricetta casalinga" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotto al Burro o Zucchero con Glassa al Cioccolato — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_burro_zucchero_glassa_cioccolato` (nuovo, zero occorrenze). FDC ID 174079 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **16/17 nutrienti**: energia 503kcal/100g, proteine 4,10g, grassi 23,5g, carboidrati 68,8g, fibra 1,90g, calcio 19,0mg, ferro 2,44mg, zinco 0,20mg, magnesio 13,0mg, rame 0,36mg, vitamina C 0mg esplicito, folato 71,0µg, B12 0,030µg, vitamina K 6,60µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Mancante: selenio (non riportato dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto al burro, B12 0,030µg tracce di latticini/uovo). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174079 --food-id=food_biscotto_burro_zucchero_glassa_cioccolato \
+  --name-it="Biscotto al Burro o Zucchero con Glassa al Cioccolato" \
+  --matrix-id=biscotto_burro_zucchero_glassa_cioccolato --matrix-description-it="Biscotto al burro o zucchero con glassa o ripieno al cioccolato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174079 --food-id=food_biscotto_burro_zucchero_glassa_cioccolato \
+  --name-it="Biscotto al Burro o Zucchero con Glassa al Cioccolato" \
+  --matrix-id=biscotto_burro_zucchero_glassa_cioccolato --matrix-description-it="Biscotto al burro o zucchero con glassa o ripieno al cioccolato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotto al Cioccolato con Glassa — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_cioccolato_glassato` (nuovo, zero occorrenze). FDC ID 174080 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 507kcal/100g, proteine 4,50g, grassi 24,2g, carboidrati 67,9g, fibra 2,30g, calcio 15,0mg, ferro 3,00mg, zinco 0,30mg, magnesio 25,0mg, rame 0,27mg, selenio 11,8µg, vitamina C 0mg esplicito, folato 58,0µg (DFE 92,0µg), B12 0,020µg, vitamina K 6,90µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto da forno, B12 0,020µg tracce di latticini/uovo). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174080 --food-id=food_biscotto_cioccolato_glassato \
+  --name-it="Biscotto al Cioccolato con Glassa" \
+  --matrix-id=biscotto_cioccolato_glassato --matrix-description-it="Biscotto al cioccolato con glassa o copertura" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174080 --food-id=food_biscotto_cioccolato_glassato \
+  --name-it="Biscotto al Cioccolato con Glassa" \
+  --matrix-id=biscotto_cioccolato_glassato --matrix-description-it="Biscotto al cioccolato con glassa o copertura" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda Sportiva GATORADE G2, a Basso Contenuto Calorico — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gatorade_g2_low_calorie` (nuovo, zero occorrenze). FDC ID 174178 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 8,00kcal/100g, proteine 0,050g, grassi 0,010g, carboidrati 1,94g, fibra 0g esplicito, calcio 0mg esplicito, ferro 0mg esplicito, zinco 0mg esplicito, magnesio 0mg esplicito, rame 0mg esplicito, selenio 0µg esplicito, vitamina C 0mg esplicito, folato 0µg esplicito, B12 3,38µg, vitamina K 0,20µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda sportiva, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+- B12 3,38µg anomalo per una bevanda sportiva, riportato senza correzione come da fonte — stesso trattamento già riservato a POWERADE limone-lime FDC175108 nel 322° lotto.
+
+```
+npm run add-food -- --fdc-id=174178 --food-id=food_gatorade_g2_low_calorie \
+  --name-it="Bevanda Sportiva GATORADE G2, a Basso Contenuto Calorico" \
+  --matrix-id=gatorade_g2_low_calorie --matrix-description-it="Bevanda sportiva GATORADE G2, a basso contenuto calorico" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174178 --food-id=food_gatorade_g2_low_calorie \
+  --name-it="Bevanda Sportiva GATORADE G2, a Basso Contenuto Calorico" \
+  --matrix-id=gatorade_g2_low_calorie --matrix-description-it="Bevanda sportiva GATORADE G2, a basso contenuto calorico" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Biscotto alla Vaniglia con Caramello, Cocco e Cioccolato — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_vaniglia_caramello_cocco_cioccolato` (nuovo, zero occorrenze). FDC ID 171835 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 489kcal/100g, proteine 3,50g, grassi 25,8g, carboidrati 64,1g, fibra 4,40g, calcio 40,0mg, ferro 3,20mg, zinco 0,50mg, magnesio 30,0mg, rame 0,38mg, selenio 9,40µg, vitamina C 0,20mg, folato 28,0µg, B12 0,040µg, vitamina K 5,00µg, beta-carotene 1,00µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; caramello e copertura al cioccolato, B12 0,040µg tracce di latticini). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=171835 --food-id=food_biscotto_vaniglia_caramello_cocco_cioccolato \
+  --name-it="Biscotto alla Vaniglia con Caramello, Cocco e Cioccolato" \
+  --matrix-id=biscotto_vaniglia_caramello_cocco_cioccolato --matrix-description-it="Biscotto alla vaniglia con caramello, cocco e copertura di cioccolato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171835 --food-id=food_biscotto_vaniglia_caramello_cocco_cioccolato \
+  --name-it="Biscotto alla Vaniglia con Caramello, Cocco e Cioccolato" \
+  --matrix-id=biscotto_vaniglia_caramello_cocco_cioccolato --matrix-description-it="Biscotto alla vaniglia con caramello, cocco e copertura di cioccolato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda Sportiva GATORADE G Performance O2 — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gatorade_performance_o2` (nuovo, zero occorrenze). FDC ID 173660 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 26,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 6,43g, fibra 0g esplicito, calcio 1,00mg, ferro 0,050mg, zinco 0,010mg, magnesio 0mg esplicito, rame 0,0060mg, selenio 0µg esplicito, vitamina C 0,40mg, folato 0µg esplicito, B12 0µg esplicito, vitamina K 0,20µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda sportiva, nessun ingrediente animale, profilo coerente (quasi tutti zero)). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173660 --food-id=food_gatorade_performance_o2 \
+  --name-it="Bevanda Sportiva GATORADE G Performance O2" \
+  --matrix-id=gatorade_performance_o2 --matrix-description-it="Bevanda sportiva GATORADE G Performance O2, pronta da bere" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173660 --food-id=food_gatorade_performance_o2 \
+  --name-it="Bevanda Sportiva GATORADE G Performance O2" \
+  --matrix-id=gatorade_performance_o2 --matrix-description-it="Bevanda sportiva GATORADE G Performance O2, pronta da bere" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Biscotto con Ripieno di Burro di Arachidi, Ricoperto di Cioccolato — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_burro_arachidi_cioccolato` (nuovo, zero occorrenze). FDC ID 171836 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 562kcal/100g, proteine 8,10g, grassi 35,3g, carboidrati 52,9g, fibra 3,50g, calcio 35,0mg, ferro 2,10mg, zinco 0,20mg, magnesio 17,0mg, rame 0,58mg, selenio 7,30µg, vitamina C 0mg esplicito, folato 63,0µg, B12 0,010µg, vitamina K 4,70µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; copertura di cioccolato, B12 0,010µg traccia minima di latticini). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=171836 --food-id=food_biscotto_burro_arachidi_cioccolato \
+  --name-it="Biscotto con Ripieno di Burro di Arachidi, Ricoperto di Cioccolato" \
+  --matrix-id=biscotto_burro_arachidi_cioccolato --matrix-description-it="Biscotto con ripieno di burro di arachidi, ricoperto di cioccolato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171836 --food-id=food_biscotto_burro_arachidi_cioccolato \
+  --name-it="Biscotto con Ripieno di Burro di Arachidi, Ricoperto di Cioccolato" \
+  --matrix-id=biscotto_burro_arachidi_cioccolato --matrix-description-it="Biscotto con ripieno di burro di arachidi, ricoperto di cioccolato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Pretzel Duro Integrale (Salato e Non Salato) — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pretzel_integrale_duro` (nuovo, zero occorrenze). FDC ID 167965 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **12/17 nutrienti**: energia 362kcal/100g, proteine 11,1g, grassi 2,60g, carboidrati 81,3g, fibra 7,70g, calcio 28,0mg, ferro 2,69mg, zinco 0,62mg, magnesio 30,0mg, rame 0,28mg, vitamina C 1,00mg, folato 54,0µg, B12 0µg esplicito. Mancanti: selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte; vitamina A RAE 0µg esplicita).
+- **Analogia**: `food_pane_azzimo` (eseguito; snack da forno a base di farina integrale, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=167965 --food-id=food_pretzel_integrale_duro \
+  --name-it="Pretzel Duro Integrale (Salato e Non Salato)" \
+  --matrix-id=pretzel_integrale_duro --matrix-description-it="Pretzel duro integrale (include sia salato che non salato)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167965 --food-id=food_pretzel_integrale_duro \
+  --name-it="Pretzel Duro Integrale (Salato e Non Salato)" \
+  --matrix-id=pretzel_integrale_duro --matrix-description-it="Pretzel duro integrale (include sia salato che non salato)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Biscotto Marie, Semplice — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_marie` (nuovo, zero occorrenze). FDC ID 171867 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 406kcal/100g, proteine 7,05g, grassi 10,6g, carboidrati 70,5g, fibra 3,50g, calcio 0mg esplicito, ferro 0mg esplicito, zinco 0,61mg, magnesio 28,0mg, rame 0,10mg, selenio 23,9µg, vitamina C 0mg esplicito, folato 118µg (DFE 186µg), B12 0,19µg, vitamina K 3,80µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto secco con burro/latte, B12 0,19µg conferma latticini). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=171867 --food-id=food_biscotto_marie \
+  --name-it="Biscotto Marie, Semplice" \
+  --matrix-id=biscotto_marie --matrix-description-it="Biscotto Marie, semplice" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171867 --food-id=food_biscotto_marie \
+  --name-it="Biscotto Marie, Semplice" \
+  --matrix-id=biscotto_marie --matrix-description-it="Biscotto Marie, semplice" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotti Animaletti (Arrowroot/Tea Biscuits) — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_animaletti` (nuovo, zero occorrenze). FDC ID 168014 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 446kcal/100g, proteine 6,90g, grassi 13,8g, carboidrati 74,1g, fibra 1,10g, calcio 43,0mg, ferro 2,75mg, zinco 0,64mg, magnesio 18,0mg, rame 0,16mg, selenio 7,00µg, vitamina C 0mg esplicito, folato 103µg, B12 0,050µg, vitamina K 5,90µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto da forno con burro/latte, B12 0,050µg conferma latticini). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+- Variante non ripresa separatamente: ⚠ FDC 171837 “Cookies, animal, with frosting or icing” — variante di food_biscotto_animaletti (stessa base, solo glassa aggiunta).
+
+```
+npm run add-food -- --fdc-id=168014 --food-id=food_biscotto_animaletti \
+  --name-it="Biscotti Animaletti (Arrowroot/Tea Biscuits)" \
+  --matrix-id=biscotto_animaletti --matrix-description-it="Biscotti a forma di animaletti (include tipo arrowroot/tea biscuits)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168014 --food-id=food_biscotto_animaletti \
+  --name-it="Biscotti Animaletti (Arrowroot/Tea Biscuits)" \
+  --matrix-id=biscotto_animaletti --matrix-description-it="Biscotti a forma di animaletti (include tipo arrowroot/tea biscuits)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Acqua Aromatizzata PROPEL ZERO alla Frutta, Non Gassata — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_propel_zero_fruit_flavored` (nuovo, zero occorrenze). FDC ID 175109 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 5,00kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 1,14g, fibra 0g esplicito, calcio 1,00mg, ferro 0,030mg, zinco 0mg esplicito, magnesio 0mg esplicito, rame 0mg esplicito, selenio 0µg esplicito, vitamina C 8,80mg, folato 0µg esplicito, B12 0µg esplicito, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; acqua aromatizzata, nessun ingrediente animale, vitamina C aggiunta per fortificazione dichiarata). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=175109 --food-id=food_propel_zero_fruit_flavored \
+  --name-it="Acqua Aromatizzata PROPEL ZERO alla Frutta, Non Gassata" \
+  --matrix-id=propel_zero_fruit_flavored --matrix-description-it="Acqua aromatizzata alla frutta PROPEL ZERO, non gassata, senza zucchero" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175109 --food-id=food_propel_zero_fruit_flavored \
+  --name-it="Acqua Aromatizzata PROPEL ZERO alla Frutta, Non Gassata" \
+  --matrix-id=propel_zero_fruit_flavored --matrix-description-it="Acqua aromatizzata alla frutta PROPEL ZERO, non gassata, senza zucchero" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Crema Spalmabile al Cacao e Nocciole — preparato 2026-12-13 dal task (337° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_crema_spalmabile_nocciola_cacao` (nuovo, zero occorrenze). FDC ID 168000 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 539kcal/100g, proteine 5,41g, grassi 29,7g, carboidrati 62,4g, fibra 5,40g, calcio 108mg, ferro 4,38mg, zinco 1,06mg, magnesio 64,0mg, rame 0,47mg, selenio 3,60µg, vitamina C 0mg esplicito, folato 14,0µg, B12 0,27µg, vitamina K 1,90µg, beta-carotene 1,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; crema tipo Nutella, B12 0,27µg conferma presenza di latte). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168000 --food-id=food_crema_spalmabile_nocciola_cacao \
+  --name-it="Crema Spalmabile al Cacao e Nocciole" \
+  --matrix-id=crema_spalmabile_nocciola_cacao --matrix-description-it="Crema spalmabile al cacao e nocciole" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168000 --food-id=food_crema_spalmabile_nocciola_cacao \
+  --name-it="Crema Spalmabile al Cacao e Nocciole" \
+  --matrix-id=crema_spalmabile_nocciola_cacao --matrix-description-it="Crema spalmabile al cacao e nocciole" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
 ### Succo OCEAN SPRAY, Ruby Red Cranberry — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_succo_ruby_red_cranberry_ocean_spray` (nuovo, zero occorrenze). FDC ID 174856 (**SR Legacy**, "Beverages, OCEAN SPRAY, Ruby Red cranberry" — pagina `getfoodfacts.com/food/beverages-ocean-spray-ruby-red-cranberry-174856` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 45kcal/100g, proteine 0,07g, grassi 0,01g, carboidrati 11,6g, fibra 0,6g, calcio 5mg, ferro 0,04mg, zinco 0,02mg, magnesio 2mg, rame 0,009mg, selenio 0µg, vitamina C 27,1mg, folato 4µg, B12 0µg, vitamina K 0,1µg, beta-carotene 290µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
