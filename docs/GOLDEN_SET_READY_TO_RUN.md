@@ -14,6 +14,28 @@
 
 ---
 
+### Bevanda OCEAN SPRAY, Diet Cran Cherry — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_diet_cran_cherry_ocean_spray` (nuovo, zero occorrenze). FDC ID 171901 (**SR Legacy**, "Beverages, OCEAN SPRAY, Diet Cran Cherry" — pagina `getfoodfacts.com/food/beverages-ocean-spray-diet-cran-cherry-171901` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 4,00kcal/100g, proteine 0,21g, grassi 0g, carboidrati 0,70g, fibra 0,60g, calcio 1,00mg, ferro 0,040mg, zinco 0,010mg, magnesio 1,00mg, rame 0,0090mg, selenio 0µg, vitamina C 32,8mg, folato 4,00µg, B12 0µg, vitamina K 0,10µg, beta-carotene 15,0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle bevande a base di succo, es. le altre varianti OCEAN SPRAY appena preparate). **Categoria dieta**: `plant_non_fruit` (bevanda dietetica a base di succo, non frutta fresca per def. PRD §4.9). `baseline-cooking-state=raw`. `botanical-family` omesso (NULL — blend di succhi).
+
+```
+npm run add-food -- --fdc-id=171901 --food-id=food_succo_diet_cran_cherry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Diet Cran Cherry" \
+  --matrix-id=succo_diet_cran_cherry_ocean_spray --matrix-description-it="Bevanda dietetica a base di succo di mirtillo rosso e ciliegia (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171901 --food-id=food_succo_diet_cran_cherry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Diet Cran Cherry" \
+  --matrix-id=succo_diet_cran_cherry_ocean_spray --matrix-description-it="Bevanda dietetica a base di succo di mirtillo rosso e ciliegia (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Torta snack, ripiena di crema, cioccolato con glassa, grassi ridotti, con fibra aggiunta — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_snack_crema_cioccolato_lowfat_fibra` (nuovo, zero occorrenze). FDC ID 174082 (**SR Legacy**, "Cake, snack cakes, creme-filled, chocolate with frosting, low-fat, with added fiber" — pagina `foodstruct.com/food/cake-snackcakes-creme-filled-chocolatewithfrosting-low-fat-withaddedfiber` con FDC 174082 esplicito). **14/17 nutrienti**: energia 409kcal/100g, proteine 3,7g, grassi 13g, carboidrati 69g, fibra 15g, calcio 149mg, ferro 4mg, zinco 0,73mg, magnesio 34mg, rame 0,24mg, selenio 21µg, vitamina C 0mg, folato 69µg, B12 0,18µg, vitamina K 7,5µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale).
