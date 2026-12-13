@@ -14,6 +14,270 @@
 
 ---
 
+### Bevanda Cola Light con Caffeina — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cola_light_caffeina` (nuovo, zero occorrenze). FDC ID 175099 "Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, contains caffeine" (**SR Legacy**, pagina foodstruct.com con FDC confermato esplicitamente nel link FoodCentral). **17/17 nutrienti**, quasi tutti espliciti a 0: energia 2kcal/100g, carboidrati 0,29g, calcio 3mg, ferro 0,11mg, fosforo 9mg, zinco 0,01mg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda analcolica, nessun ingrediente animale, stessa convenzione del 344° lotto). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=175099 --food-id=food_bevanda_cola_light_caffeina \
+  --name-it="Bevanda Cola Light, con Caffeina" \
+  --matrix-id=bevanda_cola_light_caffeina --matrix-description-it="Bevanda cola, light, con aspartame e caffeina, gassata" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175099 --food-id=food_bevanda_cola_light_caffeina \
+  --name-it="Bevanda Cola Light, con Caffeina" \
+  --matrix-id=bevanda_cola_light_caffeina --matrix-description-it="Bevanda cola, light, con aspartame e caffeina, gassata" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Sciroppo di Frutta — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sciroppo_di_frutta` (nuovo, zero occorrenze). FDC ID 167953 "Fruit syrup" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 341kcal/100g, carboidrati 85,1g, calcio 8,00mg, ferro 0,040mg, zinco 0,26mg, vitamina C 1,60mg, resto quasi tutto esplicito a 0.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; prodotto di frutta trasformato/concentrato, nessun ingrediente animale — stessa logica già usata per `food_burro_di_mele` nel 344° lotto, non `fresh_fruit` perché sciroppo cotto/concentrato non frutta fresca). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167953 --food-id=food_sciroppo_di_frutta \
+  --name-it="Sciroppo di Frutta" \
+  --matrix-id=sciroppo_di_frutta --matrix-description-it="Sciroppo di frutta, zuccherato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167953 --food-id=food_sciroppo_di_frutta \
+  --name-it="Sciroppo di Frutta" \
+  --matrix-id=sciroppo_di_frutta --matrix-description-it="Sciroppo di frutta, zuccherato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda Cola Light, senza Caffeina — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cola_light_senza_caffeina` (nuovo, zero occorrenze). FDC ID 174850 "Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, without caffeine" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 1,00kcal/100g, calcio 3,00mg, fosforo 10,0mg, resto quasi tutto esplicito a 0.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174850 --food-id=food_bevanda_cola_light_senza_caffeina \
+  --name-it="Bevanda Cola Light, senza Caffeina" \
+  --matrix-id=bevanda_cola_light_senza_caffeina --matrix-description-it="Bevanda cola, light, con aspartame, senza caffeina, gassata" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174850 --food-id=food_bevanda_cola_light_senza_caffeina \
+  --name-it="Bevanda Cola Light, senza Caffeina" \
+  --matrix-id=bevanda_cola_light_senza_caffeina --matrix-description-it="Bevanda cola, light, con aspartame, senza caffeina, gassata" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Zuppa di Verdura e Manzo, in Scatola — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_verdura_manzo` (nuovo, zero occorrenze). FDC ID 174565 "Soup, vegetable beef, canned, prepared with equal volume water" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 31,0kcal/100g, proteine 2,23g, zinco 0,62mg, B12 0,13µg (conferma contenuto reale di manzo), vitamina A 78,0µg.
+- **Analogia**: `food_zuppa_di_manzo_e_verdure` (eseguito; stessa combinazione manzo+verdure in brodo). **Categoria dieta**: `meat_fish` (contiene manzo). `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=174565 --food-id=food_zuppa_verdura_manzo \
+  --name-it="Zuppa di Verdura e Manzo, in Scatola" \
+  --matrix-id=zuppa_verdura_manzo --matrix-description-it="Zuppa di verdura e manzo, in scatola, preparata con acqua" \
+  --baseline-cooking-state=boiled \
+  --analogy-food-id=food_zuppa_di_manzo_e_verdure \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=174565 --food-id=food_zuppa_verdura_manzo \
+  --name-it="Zuppa di Verdura e Manzo, in Scatola" \
+  --matrix-id=zuppa_verdura_manzo --matrix-description-it="Zuppa di verdura e manzo, in scatola, preparata con acqua" \
+  --baseline-cooking-state=boiled \
+  --analogy-food-id=food_zuppa_di_manzo_e_verdure \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Bevanda Cola, con Saccarina e Caffeina — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cola_saccarina_caffeina` (nuovo, zero occorrenze). FDC ID 171876 "Beverages, carbonated, low calorie, cola or pepper-types, with sodium saccharin, contains caffeine" (**SR Legacy**, pagina foodstruct.com con FDC confermato esplicitamente). **17/17 nutrienti**, quasi tutti espliciti a 0: calcio 4mg, fosforo 11mg, sodio 16mg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171876 --food-id=food_bevanda_cola_saccarina_caffeina \
+  --name-it="Bevanda Cola, con Saccarina e Caffeina" \
+  --matrix-id=bevanda_cola_saccarina_caffeina --matrix-description-it="Bevanda cola, con saccarina sodica e caffeina, gassata" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171876 --food-id=food_bevanda_cola_saccarina_caffeina \
+  --name-it="Bevanda Cola, con Saccarina e Caffeina" \
+  --matrix-id=bevanda_cola_saccarina_caffeina --matrix-description-it="Bevanda cola, con saccarina sodica e caffeina, gassata" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda Gassata Light (altro gusto), con Caffeina — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_gassata_altro_light_caffeina` (nuovo, zero occorrenze). FDC ID 173207 "Beverages, carbonated, low calorie, other than cola or pepper, with aspartame, contains caffeine" (**SR Legacy**, pagina foodstruct.com con FDC confermato esplicitamente). **17/17 nutrienti**, quasi tutti espliciti a 0: calcio 4mg, fosforo 0mg, sodio 6mg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173207 --food-id=food_bevanda_gassata_altro_light_caffeina \
+  --name-it="Bevanda Gassata Light (altro gusto), con Caffeina" \
+  --matrix-id=bevanda_gassata_altro_light_caffeina --matrix-description-it="Bevanda gassata light, gusto diverso da cola/pepper, con aspartame e caffeina" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173207 --food-id=food_bevanda_gassata_altro_light_caffeina \
+  --name-it="Bevanda Gassata Light (altro gusto), con Caffeina" \
+  --matrix-id=bevanda_gassata_altro_light_caffeina --matrix-description-it="Bevanda gassata light, gusto diverso da cola/pepper, con aspartame e caffeina" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Aranciata Gassata — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_aranciata_gassata` (nuovo, zero occorrenze). FDC ID 174854 "Beverages, carbonated, orange" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 48,0kcal/100g, carboidrati 12,3g, calcio 5,00mg, zinco 0,10mg, resto quasi tutto esplicito a 0.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174854 --food-id=food_aranciata_gassata \
+  --name-it="Aranciata Gassata" \
+  --matrix-id=aranciata_gassata --matrix-description-it="Bevanda gassata all'arancia" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174854 --food-id=food_aranciata_gassata \
+  --name-it="Aranciata Gassata" \
+  --matrix-id=aranciata_gassata --matrix-description-it="Bevanda gassata all'arancia" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda Gassata Tipo Pepper, con Caffeina — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_pepper_caffeina` (nuovo, zero occorrenze). FDC ID 173209 "Beverages, carbonated, pepper-type, contains caffeine" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **16/17 nutrienti** espliciti (vitamina A non riportata come RAE ma solo come retinolo 0µg, trattata come esplicita a 0): energia 41,0kcal/100g, carboidrati 10,4g, calcio 3,00mg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173209 --food-id=food_bevanda_pepper_caffeina \
+  --name-it="Bevanda Gassata Tipo Pepper, con Caffeina" \
+  --matrix-id=bevanda_pepper_caffeina --matrix-description-it="Bevanda gassata tipo pepper, con caffeina" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173209 --food-id=food_bevanda_pepper_caffeina \
+  --name-it="Bevanda Gassata Tipo Pepper, con Caffeina" \
+  --matrix-id=bevanda_pepper_caffeina --matrix-description-it="Bevanda gassata tipo pepper, con caffeina" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Pangrattato di Cracker — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pangrattato_di_cracker` (nuovo, zero occorrenze). FDC ID 172750 "Cracker, meal" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti** (18 con acido folico separato): energia 383kcal/100g, proteine 9,30g, grassi 1,70g (basso, coerente con impasto magro senza burro), folato totale 136µg di cui acido folico 114µg (firma di arricchimento farina USA).
+- **Analogia**: `food_farina_bianca_arricchita_raw` (eseguito; stessa firma di arricchimento con acido folico, prodotto di farina di frumento). **Categoria dieta**: `plant_non_fruit` (nessun indizio di latticini/uova: grassi bassi, nessuna voce nel nome). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=172750 --food-id=food_pangrattato_di_cracker \
+  --name-it="Pangrattato di Cracker" \
+  --matrix-id=pangrattato_di_cracker --matrix-description-it="Cracker sbriciolato/macinato, tipo pangrattato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_farina_bianca_arricchita_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172750 --food-id=food_pangrattato_di_cracker \
+  --name-it="Pangrattato di Cracker" \
+  --matrix-id=pangrattato_di_cracker --matrix-description-it="Cracker sbriciolato/macinato, tipo pangrattato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_farina_bianca_arricchita_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda Cola, a Zucchero Ridotto — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cola_zucchero_ridotto` (nuovo, zero occorrenze). FDC ID 174853 "Beverages, carbonated, reduced sugar, cola, contains caffeine and sweeteners" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 20,0kcal/100g, carboidrati 5,16g, calcio 2,00mg, resto quasi tutto esplicito a 0.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174853 --food-id=food_bevanda_cola_zucchero_ridotto \
+  --name-it="Bevanda Cola, a Zucchero Ridotto" \
+  --matrix-id=bevanda_cola_zucchero_ridotto --matrix-description-it="Bevanda cola a zucchero ridotto, con caffeina e dolcificanti" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174853 --food-id=food_bevanda_cola_zucchero_ridotto \
+  --name-it="Bevanda Cola, a Zucchero Ridotto" \
+  --matrix-id=bevanda_cola_zucchero_ridotto --matrix-description-it="Bevanda cola a zucchero ridotto, con caffeina e dolcificanti" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Zuppa Vegetariana di Verdure, in Scatola — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_vegetariana_verdure_scatola` (nuovo, zero occorrenze — distinto da `food_zuppa_vegetariana_di_verdure` già eseguito, FDC diverso). FDC ID 174564 "Soup, vegetarian vegetable, canned, prepared with equal volume water" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 28,0kcal/100g, proteine 0,86g, B12 0µg esplicito (conferma assenza di ingredienti animali), vitamina A 71,0µg.
+- **Analogia**: `food_zuppa_vegetariana_di_verdure` (eseguito; stesso concetto, record FDC diverso). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=boiled`.
+
+```
+npm run add-food -- --fdc-id=174564 --food-id=food_zuppa_vegetariana_verdure_scatola \
+  --name-it="Zuppa Vegetariana di Verdure, in Scatola" \
+  --matrix-id=zuppa_vegetariana_verdure_scatola --matrix-description-it="Zuppa vegetariana di verdure, in scatola, preparata con acqua" \
+  --baseline-cooking-state=boiled \
+  --analogy-food-id=food_zuppa_vegetariana_di_verdure \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174564 --food-id=food_zuppa_vegetariana_verdure_scatola \
+  --name-it="Zuppa Vegetariana di Verdure, in Scatola" \
+  --matrix-id=zuppa_vegetariana_verdure_scatola --matrix-description-it="Zuppa vegetariana di verdure, in scatola, preparata con acqua" \
+  --baseline-cooking-state=boiled \
+  --analogy-food-id=food_zuppa_vegetariana_di_verdure \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bevanda Cola, Classica — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_cola_classica` (nuovo, zero occorrenze). FDC ID 174852 "Beverages, carbonated, cola, regular" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**, quasi tutti espliciti a 0: energia 42,0kcal/100g, carboidrati 10,4g, calcio 1,00mg, ferro 0,020mg, zinco 0,090mg, rame 0,0070mg, selenio 0,10µg.
