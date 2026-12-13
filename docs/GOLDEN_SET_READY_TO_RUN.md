@@ -14,6 +14,28 @@
 
 ---
 
+### Patatine fritte in sacchetto, senza grassi, salate — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_senza_grassi_salate` (nuovo, zero occorrenze). FDC ID 169686 (**SR Legacy**, "Snacks, potato chips, fat free, salted" — pagina `foodstruct.com/food/snacks-potatochips-fatfree-salted` con FDC 169686 esplicito). **14/17 nutrienti**: energia 379kcal/100g, proteine 9,6g, grassi 0,6g, carboidrati 84g, fibra 7,5g, calcio 35mg, ferro 3,6mg, zinco 0,74mg, magnesio 70mg, rame 0,17mg, selenio 8,1µg, vitamina C 9,3mg, folato 45µg, B12 0µg, vitamina K 9,1µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale).
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `baseline-cooking-state=fried` (chips, patata fritta disidratata). `botanical-family=Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=169686 --food-id=food_patatine_chips_senza_grassi_salate \
+  --name-it="Patatine fritte in sacchetto, senza grassi, salate" \
+  --matrix-id=patatine_chips_senza_grassi_salate --matrix-description-it="Patatine fritte in sacchetto (chips), senza grassi, salate" \
+  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae
+```
+```
+npm run add-food -- --fdc-id=169686 --food-id=food_patatine_chips_senza_grassi_salate \
+  --name-it="Patatine fritte in sacchetto, senza grassi, salate" \
+  --matrix-id=patatine_chips_senza_grassi_salate --matrix-description-it="Patatine fritte in sacchetto (chips), senza grassi, salate" \
+  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply
+```
+
+---
+
 ### Salsiccia di tacchino e maiale, fresca, sfusa, a patty o link, cotta — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_salsiccia_tacchino_maiale_fresca_cotta` (nuovo, zero occorrenze). FDC ID 167694 (**SR Legacy**, "Sausage, turkey and pork, fresh, bulk, patty or link, cooked" — pagina `foodstruct.com/food/turkeyandporksausage-fresh-bulk-pattyorlink-cooked` con FDC 167694 esplicito). **14/17 nutrienti**: energia 307kcal/100g, proteine 23g, grassi 23g, carboidrati 0,7g, fibra 0g, calcio 32mg, ferro 1,6mg, zinco 3,2mg, magnesio 19mg, rame 0,15mg, selenio 21µg, vitamina C 1,1mg, folato 4µg, B12 1,3µg, vitamina K 5,7µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
