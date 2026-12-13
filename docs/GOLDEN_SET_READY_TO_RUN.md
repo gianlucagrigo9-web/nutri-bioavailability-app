@@ -14,6 +14,28 @@
 
 ---
 
+### Zuppa di pollo e funghi, in scatola, preparata con pari volume d'acqua — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_pollo_funghi_in_scatola_acqua` (nuovo, zero occorrenze). FDC ID 171573 (**SR Legacy**, "Soup, chicken mushroom, canned, prepared with equal volume water" — pagina `getfoodfacts.com/food/soup-chicken-mushroom-canned-prepared-with-equal-volume-water-171573` dedicata, FDC confermato esplicitamente). **12/17 nutrienti**: energia 54,0kcal/100g, proteine 1,80g, grassi 3,75g, carboidrati 3,80g, fibra 0,10g, calcio 12,0mg, ferro 0,36mg, zinco 0,40mg, magnesio 4,00mg, rame 0,10mg, vitamina C 0mg, folato 0µg, B12 0,020µg. Mancanti: selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte). (Nota: la variante "condensed" FDC 174522 di questa stessa zuppa non ha una fonte con FDC confermato — vedi coda di questo turno — quindi questa voce diluita resta l'unica preparata del gruppo.)
+- **Analogia**: `food_zuppa_di_pollo_crema` (eseguita, lotto 34 — zuppa di pollo in scatola già nel database). **Categoria dieta**: `meat_fish` (zuppa a base di pollo). `is-heme-iron`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=171573 --food-id=food_zuppa_pollo_funghi_in_scatola_acqua \
+  --name-it="Zuppa di pollo e funghi, in scatola, preparata con pari volume d'acqua" \
+  --matrix-id=zuppa_pollo_funghi_in_scatola_acqua --matrix-description-it="Zuppa di pollo e funghi, in scatola, preparata con pari volume d'acqua" \
+  --baseline-cooking-state=cooked --is-heme-iron --analogy-food-id=food_zuppa_di_pollo_crema \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=171573 --food-id=food_zuppa_pollo_funghi_in_scatola_acqua \
+  --name-it="Zuppa di pollo e funghi, in scatola, preparata con pari volume d'acqua" \
+  --matrix-id=zuppa_pollo_funghi_in_scatola_acqua --matrix-description-it="Zuppa di pollo e funghi, in scatola, preparata con pari volume d'acqua" \
+  --baseline-cooking-state=cooked --is-heme-iron --analogy-food-id=food_zuppa_di_pollo_crema \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Patatine fritte in sacchetto, senza grassi, salate — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_patatine_chips_senza_grassi_salate` (nuovo, zero occorrenze). FDC ID 169686 (**SR Legacy**, "Snacks, potato chips, fat free, salted" — pagina `foodstruct.com/food/snacks-potatochips-fatfree-salted` con FDC 169686 esplicito). **14/17 nutrienti**: energia 379kcal/100g, proteine 9,6g, grassi 0,6g, carboidrati 84g, fibra 7,5g, calcio 35mg, ferro 3,6mg, zinco 0,74mg, magnesio 70mg, rame 0,17mg, selenio 8,1µg, vitamina C 9,3mg, folato 45µg, B12 0µg, vitamina K 9,1µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale).
