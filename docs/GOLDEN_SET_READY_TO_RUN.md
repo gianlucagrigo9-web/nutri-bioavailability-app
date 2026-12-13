@@ -14,6 +14,294 @@
 
 ---
 
+### Biscotto Sandwich al Cioccolato con Crema — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_sandwich_cioccolato_crema` (nuovo, zero occorrenze). FDC ID 174095 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 425kcal/100g, proteine 2,94g, grassi 17,6g, carboidrati 63,5g, fibra 0g esplicito, calcio 0mg esplicito, ferro 1,06mg, zinco 0,69mg, magnesio 25,0mg, rame 0,21mg, selenio 11,8µg, folato 56,0µg, B12 0,020µg, vitamina C 0mg esplicito, vitamina K 4,20µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto da forno con crema, tracce di latticini/uovo come già per gli altri biscotti di questa pipeline). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174095 --food-id=food_biscotto_sandwich_cioccolato_crema \
+  --name-it="Biscotto Sandwich al Cioccolato con Crema" \
+  --matrix-id=biscotto_sandwich_cioccolato_crema --matrix-description-it="Biscotto sandwich al cioccolato con ripieno di crema" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174095 --food-id=food_biscotto_sandwich_cioccolato_crema \
+  --name-it="Biscotto Sandwich al Cioccolato con Crema" \
+  --matrix-id=biscotto_sandwich_cioccolato_crema --matrix-description-it="Biscotto sandwich al cioccolato con ripieno di crema" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotto con Gocce di Cioccolato, Commerciale — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_gocce_cioccolato_commerciale` (nuovo, zero occorrenze). FDC ID 172716 "Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 492kcal/100g, proteine 5,10g, grassi 24,7g, carboidrati 65,4g, fibra 2,00g, calcio 21,0mg, ferro 5,58mg, zinco 0,72mg, magnesio 41,0mg, rame 0,32mg, selenio 3,90µg, folato 72,0µg, B12 0,030µg, vitamina C 0mg esplicito, vitamina K 33,7µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto da forno commerciale, stessa logica degli altri biscotti). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`. **Rappresentativo del gruppo varianti** (vedi coda del turno: FDC172820 unenriched, FDC172715 lower fat, FDC172717 soft-type, FDC172732 special dietary — stesso prodotto base, non riprese separatamente).
+
+```
+npm run add-food -- --fdc-id=172716 --food-id=food_biscotto_gocce_cioccolato_commerciale \
+  --name-it="Biscotto con Gocce di Cioccolato, Commerciale" \
+  --matrix-id=biscotto_gocce_cioccolato_commerciale --matrix-description-it="Biscotto con gocce di cioccolato, preparazione commerciale standard" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172716 --food-id=food_biscotto_gocce_cioccolato_commerciale \
+  --name-it="Biscotto con Gocce di Cioccolato, Commerciale" \
+  --matrix-id=biscotto_gocce_cioccolato_commerciale --matrix-description-it="Biscotto con gocce di cioccolato, preparazione commerciale standard" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotto con Gocce di Cioccolato, Mix Secco — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_gocce_cioccolato_mix_secco` (nuovo, zero occorrenze). FDC ID 174952 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **12/17 nutrienti**: energia 497kcal/100g, proteine 4,6g, grassi 25,2g, carboidrati 66,1g, calcio 43,0mg, ferro 2,07mg, zinco 0,60mg, magnesio 36,0mg, rame 0,30mg, selenio 2,40µg, folato 51,0µg (DFE 83,0µg), B12 0µg esplicito, vitamina C 0mg esplicito. Mancanti: fibra (dato incoerente fra riepilogo e tabella — trattata come non riportata), vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; mix secco per dolci al cioccolato, stessa logica già usata per altri mix dry di questa pipeline). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=raw` (mix non preparato).
+
+```
+npm run add-food -- --fdc-id=174952 --food-id=food_biscotto_gocce_cioccolato_mix_secco \
+  --name-it="Biscotto con Gocce di Cioccolato, Mix Secco" \
+  --matrix-id=biscotto_gocce_cioccolato_mix_secco --matrix-description-it="Mix secco per biscotti con gocce di cioccolato, non preparato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174952 --food-id=food_biscotto_gocce_cioccolato_mix_secco \
+  --name-it="Biscotto con Gocce di Cioccolato, Mix Secco" \
+  --matrix-id=biscotto_gocce_cioccolato_mix_secco --matrix-description-it="Mix secco per biscotti con gocce di cioccolato, non preparato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotto con Gocce di Cioccolato, da Ricetta con Burro — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_gocce_cioccolato_ricetta_burro` (nuovo, zero occorrenze). FDC ID 172808 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **12/17 nutrienti**: energia 488kcal/100g, proteine 5,70g, grassi 28,4g, carboidrati 58,2g, calcio 38,0mg, ferro 2,48mg, zinco 0,94mg, magnesio 55,0mg, rame 0,39mg, selenio 11,2µg, folato 33,0µg (DFE 47,0µg), B12 0,080µg, vitamina C 0,20mg. Mancanti: fibra (riepilogo e tabella in conflitto — trattata come non riportata), vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto da ricetta con burro/uova). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`. **Rappresentativo del gruppo varianti** (FDC174955 "made with margarine" — stessa ricetta, non ripresa separatamente).
+
+```
+npm run add-food -- --fdc-id=172808 --food-id=food_biscotto_gocce_cioccolato_ricetta_burro \
+  --name-it="Biscotto con Gocce di Cioccolato, da Ricetta con Burro" \
+  --matrix-id=biscotto_gocce_cioccolato_ricetta_burro --matrix-description-it="Biscotto con gocce di cioccolato preparato da ricetta casalinga con burro" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172808 --food-id=food_biscotto_gocce_cioccolato_ricetta_burro \
+  --name-it="Biscotto con Gocce di Cioccolato, da Ricetta con Burro" \
+  --matrix-id=biscotto_gocce_cioccolato_ricetta_burro --matrix-description-it="Biscotto con gocce di cioccolato preparato da ricetta casalinga con burro" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### NOS Energy Drink (gusti misti: originale/uva/ciliegia/agrumi) — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_nos_energy_drink_gusti_misti` (nuovo, zero occorrenze; distinto da `food_nos_zero_energy_drink` del 338° lotto, versione zuccherata non "zero"). FDC ID 173165 "Beverages, The Coca-Cola Company, NOS energy drink, Original, grape, loaded cherry, charged citrus, fortified with vitamins B6 and B12" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 44,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 11,3g, fibra 0g esplicito, calcio 0mg esplicito, ferro 0mg esplicito, zinco 0mg esplicito, magnesio 0mg esplicito, rame 0mg esplicito, selenio 0µg esplicito, folato 0µg esplicito, B12 2,50µg, vitamina C 0mg esplicito, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda energetica, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`. B12 2,50µg da fortificazione dichiarata, non corretto (stesso trattamento già adottato per GATORADE/POWERADE/NOS Zero nei lotti precedenti).
+
+```
+npm run add-food -- --fdc-id=173165 --food-id=food_nos_energy_drink_gusti_misti \
+  --name-it="NOS Energy Drink (gusti misti)" \
+  --matrix-id=nos_energy_drink_gusti_misti --matrix-description-it="Bevanda energetica gassata, gusti misti originale/uva/ciliegia/agrumi, fortificata con vitamine B6 e B12" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173165 --food-id=food_nos_energy_drink_gusti_misti \
+  --name-it="NOS Energy Drink (gusti misti)" \
+  --matrix-id=nos_energy_drink_gusti_misti --matrix-description-it="Bevanda energetica gassata, gusti misti originale/uva/ciliegia/agrumi, fortificata con vitamine B6 e B12" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Minute Maid Limonata — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_minute_maid_limonata` (nuovo, zero occorrenze). FDC ID 171884 "Beverages, The COCA-COLA company, Minute Maid, Lemonade" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 46,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 12,1g, fibra 0g esplicito, calcio 2,00mg, ferro 0mg esplicito, zinco 0,010mg, magnesio 2,00mg, rame 0,016mg, selenio 0,10µg, folato 1,00µg, B12 0µg esplicito, vitamina C 3,10mg, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda a base di succo, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit` (bevanda commerciale, non frutta fresca per la definizione restrittiva PRD §4.9). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171884 --food-id=food_minute_maid_limonata \
+  --name-it="Minute Maid Limonata" \
+  --matrix-id=minute_maid_limonata --matrix-description-it="Bevanda alla limonata, pronta da bere, marca commerciale" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171884 --food-id=food_minute_maid_limonata \
+  --name-it="Minute Maid Limonata" \
+  --matrix-id=minute_maid_limonata --matrix-description-it="Bevanda alla limonata, pronta da bere, marca commerciale" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda Tropical Punch, Pronta da Bere — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_tropical_punch_bevanda` (nuovo, zero occorrenze). FDC ID 171915 "Beverages, Tropical Punch, ready-to-drink" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 10,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 2,50g, fibra 0g esplicito, calcio 0mg esplicito, ferro 0mg esplicito, zinco 0mg esplicito, magnesio 0mg esplicito, rame 0mg esplicito, selenio 0µg esplicito, folato 0µg esplicito, B12 0µg esplicito, vitamina C 0mg esplicito, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda generica non di marca, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171915 --food-id=food_tropical_punch_bevanda \
+  --name-it="Bevanda Tropical Punch, Pronta da Bere" \
+  --matrix-id=tropical_punch_bevanda --matrix-description-it="Bevanda analcolica aromatizzata tropical punch, pronta da bere" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171915 --food-id=food_tropical_punch_bevanda \
+  --name-it="Bevanda Tropical Punch, Pronta da Bere" \
+  --matrix-id=tropical_punch_bevanda --matrix-description-it="Bevanda analcolica aromatizzata tropical punch, pronta da bere" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### SlimFast Shake Mix, Proteico (Siero di Latte) — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_slimfast_shake_mix_proteico` (nuovo, zero occorrenze). FDC ID 173174 "Beverages, UNILEVER, SLIMFAST Shake Mix, high protein, whey powder, 3-2-1 Plan" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 433kcal/100g, proteine 27,9g, grassi 13,5g, carboidrati 50,0g, fibra 18,2g, calcio 1039mg, ferro 24,8mg, zinco 17,3mg, magnesio 473mg, rame 0,77mg, selenio 67,5µg, folato 385µg (DFE 653µg), B12 8,07µg, vitamina C 104mg, vitamina K 0,10µg, beta-carotene 1,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_siero_di_latte_dolce_raw` (eseguito; stessa matrice del preparato proteico in polvere a base di siero di latte già pronto in questa pipeline, FDC173180 del 338° lotto — non ancora eseguito quindi non usabile come analogia diretta, uso la stessa fonte dairy raw già verificata). **Categoria dieta**: `egg_dairy` (polvere a base di siero di latte, pesantemente fortificata con vitamine/minerali per sostituto pasto — valori anomali non corretti, riportati come da fonte). `baseline-cooking-state=raw` (polvere non ricostituita). **Rappresentativo del gruppo varianti SlimFast 3-2-1 Plan** (FDC173172 "powder" e FDC173171 "meal replacement ready-to-drink" — stessa linea di prodotto, non riprese separatamente).
+
+```
+npm run add-food -- --fdc-id=173174 --food-id=food_slimfast_shake_mix_proteico \
+  --name-it="SlimFast Shake Mix, Proteico (Siero di Latte)" \
+  --matrix-id=slimfast_shake_mix_proteico --matrix-description-it="Preparato in polvere per frullato sostitutivo del pasto, a base di proteine del siero di latte, fortificato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_siero_di_latte_dolce_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173174 --food-id=food_slimfast_shake_mix_proteico \
+  --name-it="SlimFast Shake Mix, Proteico (Siero di Latte)" \
+  --matrix-id=slimfast_shake_mix_proteico --matrix-description-it="Preparato in polvere per frullato sostitutivo del pasto, a base di proteine del siero di latte, fortificato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_siero_di_latte_dolce_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Patatine Tortilla, Light (Cotte al Forno con Meno Olio) — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_tortilla_chips_light` (nuovo, zero occorrenze). FDC ID 168137 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 465kcal/100g, proteine 8,70g, grassi 15,2g, carboidrati 73,4g, fibra 5,70g, calcio 159mg, ferro 1,63mg, zinco 1,15mg, magnesio 97,0mg, rame 0,12mg, selenio 15,7µg, folato 16,0µg, B12 0,060µg, vitamina C 0,20mg, vitamina K 0,70µg, beta-carotene 37,0µg, alfa-carotene 24,0µg, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_tortilla_mais_blu` (eseguito; matrice di mais cotto/fritto in sfoglia sottile, stessa famiglia di prodotto). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=baked`. **Rappresentativo del gruppo varianti tortilla chips** (FDC168863 "low fat, made with olestra, nacho cheese" e FDC170254 "low fat, unsalted" — non riprese separatamente).
+
+```
+npm run add-food -- --fdc-id=168137 --food-id=food_tortilla_chips_light \
+  --name-it="Patatine Tortilla, Light (Cotte al Forno con Meno Olio)" \
+  --matrix-id=tortilla_chips_light --matrix-description-it="Patatine di mais tipo tortilla, versione light cotta al forno con meno olio" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_tortilla_mais_blu \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168137 --food-id=food_tortilla_chips_light \
+  --name-it="Patatine Tortilla, Light (Cotte al Forno con Meno Olio)" \
+  --matrix-id=tortilla_chips_light --matrix-description-it="Patatine di mais tipo tortilla, versione light cotta al forno con meno olio" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_tortilla_mais_blu \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Dessert alla Rennina, Vaniglia, Mix Secco — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_dessert_rennina_vaniglia_mix_secco` (nuovo, zero occorrenze). FDC ID 168792 "Desserts, rennin, vanilla, dry mix" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 383kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 99,0g, fibra 0g esplicito, calcio 117mg, ferro 0,070mg, zinco 0,040mg, magnesio 1,00mg, rame 0,058mg, selenio 0,70µg, folato 0µg esplicito, B12 0µg esplicito, vitamina C 0mg esplicito. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_formaggio_cottage_raw` (eseguito; prodotto a base di latte coagulato con rennina/caglio, stesso meccanismo di coagulazione del formaggio fresco — nessun uovo nella ricetta, a differenza dei budini all'uovo già fatti in questa pipeline). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=raw` (mix secco non preparato). **Rappresentativo del gruppo dessert alla rennina** (FDC169616 "chocolate, dry mix" e FDC168794 "tablets, unsweetened" — stessa famiglia di prodotto, non riprese separatamente).
+
+```
+npm run add-food -- --fdc-id=168792 --food-id=food_dessert_rennina_vaniglia_mix_secco \
+  --name-it="Dessert alla Rennina, Vaniglia, Mix Secco" \
+  --matrix-id=dessert_rennina_vaniglia_mix_secco --matrix-description-it="Mix secco per dessert alla rennina (caglio) gusto vaniglia, non preparato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cottage_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168792 --food-id=food_dessert_rennina_vaniglia_mix_secco \
+  --name-it="Dessert alla Rennina, Vaniglia, Mix Secco" \
+  --matrix-id=dessert_rennina_vaniglia_mix_secco --matrix-description-it="Mix secco per dessert alla rennina (caglio) gusto vaniglia, non preparato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_formaggio_cottage_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Budino all'Uovo da Mix, Preparato con Latte Intero — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_uovo_mix_preparato_latte_intero` (nuovo, zero occorrenze). FDC ID 168773 "Egg custards, dry mix, prepared with whole milk" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 122kcal/100g, proteine 3,99g, grassi 4,00g, carboidrati 17,6g, fibra 0g esplicito, calcio 139mg, ferro 0,34mg, zinco 0,51mg, magnesio 16,0mg, rame 0,030mg, selenio 6,00µg, folato 9,00µg, B12 0,52µg, vitamina C 0,10mg, vitamina K 0,20µg (fillochinone), beta-carotene 6,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_uovo_intero_grado_a_raw` (eseguito; stessa analogia già usata per il budino di uovo al forno e il flan al caramello del 338° lotto). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=cooked` (mix secco preparato con latte, non da ricetta al forno). **Rappresentativo del gruppo varianti egg custard** (FDC168772 "dry mix" non preparato e FDC168787 "prepared with 2% milk" — stessa base, non riprese separatamente).
+
+```
+npm run add-food -- --fdc-id=168773 --food-id=food_budino_uovo_mix_preparato_latte_intero \
+  --name-it="Budino all'Uovo da Mix, Preparato con Latte Intero" \
+  --matrix-id=budino_uovo_mix_preparato_latte_intero --matrix-description-it="Budino all'uovo da preparato in polvere, preparato con latte intero" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168773 --food-id=food_budino_uovo_mix_preparato_latte_intero \
+  --name-it="Budino all'Uovo da Mix, Preparato con Latte Intero" \
+  --matrix-id=budino_uovo_mix_preparato_latte_intero --matrix-description-it="Budino all'uovo da preparato in polvere, preparato con latte intero" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Flan al Caramello, Mix Secco (non preparato) — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_flan_caramello_mix_secco` (nuovo, zero occorrenze; distinto da `food_flan_caramello` del 338° lotto, che è il flan da ricetta già preparato). FDC ID 169602 "Flan, caramel custard, dry mix" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 348kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 91,6g, fibra 0g esplicito, calcio 24,0mg, ferro 0,080mg, zinco 0,040mg, magnesio 0mg esplicito, rame 0,015mg, selenio 21,3µg, folato 0µg esplicito, B12 0µg esplicito, vitamina C 0mg esplicito. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_uovo_intero_grado_a_raw` (eseguito; stessa analogia del budino all'uovo e del flan da ricetta già fatti in questa pipeline). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=raw` (mix secco non preparato). **Rappresentativo del gruppo varianti flan** (FDC169621 "prepared with 2% milk" e FDC168796 "prepared with whole milk" — non riprese separatamente).
+
+```
+npm run add-food -- --fdc-id=169602 --food-id=food_flan_caramello_mix_secco \
+  --name-it="Flan al Caramello, Mix Secco" \
+  --matrix-id=flan_caramello_mix_secco --matrix-description-it="Mix secco per flan al caramello, non preparato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169602 --food-id=food_flan_caramello_mix_secco \
+  --name-it="Flan al Caramello, Mix Secco" \
+  --matrix-id=flan_caramello_mix_secco --matrix-description-it="Mix secco per flan al caramello, non preparato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Proteine in Polvere a Base di Siero di Latte — preparato 2026-12-13 dal task (338° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_proteine_siero_latte_polvere` (nuovo, zero occorrenze). FDC ID 173180 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 352kcal/100g (la pagina riporta anche 350kcal nel riepilogo arrotondato, uso il valore di tabella), proteine 78,1g, grassi 1,56g, carboidrati 6,25g, fibra 3,10g, calcio 469mg, ferro 1,13mg, zinco 6,18mg, magnesio 195mg, rame 0,049mg, selenio 26,7µg, folato 33,0µg, B12 2,45µg, vitamina C 0mg esplicito, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. Tutti i nutrienti trovati riportati (compresi gli zeri espliciti).
