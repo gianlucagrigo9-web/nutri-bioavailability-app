@@ -14,6 +14,28 @@
 
 ---
 
+### Bevanda OCEAN SPRAY, Cran Pomegranate — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_cran_pomegranate_ocean_spray` (nuovo, zero occorrenze). FDC ID 171909 (**SR Legacy**, "Beverages, OCEAN SPRAY, Cran Pomegranate" — pagina `getfoodfacts.com/food/beverages-ocean-spray-cran-pomegranate-171909` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 47,0kcal/100g, proteine 0,070g, grassi 0,010g, carboidrati 12,6g, fibra 0,60g, calcio 2,00mg, ferro 0,12mg, zinco 0,020mg, magnesio 1,00mg, rame 0,0090mg, selenio 0µg, vitamina C 27,1mg, folato 4,00µg, B12 0µg, vitamina K 0,10µg, beta-carotene 14,0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle bevande pronte al consumo, es. NESTEA). **Categoria dieta**: `plant_non_fruit` (succo/bevanda a base di frutta, non frutta fresca per def. PRD §4.9; nessun ingrediente animale). `baseline-cooking-state=raw`. `botanical-family` omesso (NULL — blend di succhi, nessuna matrice vegetale singola dichiarata).
+
+```
+npm run add-food -- --fdc-id=171909 --food-id=food_succo_cran_pomegranate_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Cran Pomegranate" \
+  --matrix-id=succo_cran_pomegranate_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e melograno (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171909 --food-id=food_succo_cran_pomegranate_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Cran Pomegranate" \
+  --matrix-id=succo_cran_pomegranate_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e melograno (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Tè nero NESTEA, pronto al consumo, al limone — preparato 2026-12-13 dal task (333° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_te_nestea_nero_limone` (nuovo, zero occorrenze). FDC ID 174847 (**SR Legacy**, "Beverages, NESTEA, tea, black, ready-to-drink, lemon" — pagina `getfoodfacts.com/food/beverages-nestea-tea-black-ready-to-drink-lemon-174847` dedicata, FDC confermato esplicitamente). **10/17 nutrienti**: energia 36,0kcal/100g, proteine 0g, grassi 0g, carboidrati 9,09g, fibra 0g, calcio 3,00mg, ferro 0mg, zinco 0,060mg, magnesio 1,00mg, rame 0,0080mg. Mancanti: selenio, vitamina C, folato, B12, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
