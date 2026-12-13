@@ -14,6 +14,28 @@
 
 ---
 
+### Patatine fritte in sacchetto, senza grassi, con olestra — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_senza_grassi_olestra` (nuovo, zero occorrenze). FDC ID 169684 (**SR Legacy**, "Snacks, potato chips, fat-free, made with olestra" — pagina `getfoodfacts.com/food/snacks-potato-chips-fat-free-made-with-olestra-169684` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 274kcal/100g, proteine 7,74g, grassi 0,70g, carboidrati 65,0g, fibra 6,80g, calcio 35,0mg, ferro 2,40mg, zinco 3,50mg, magnesio 69,0mg, rame 0,44mg, selenio 0,90µg, vitamina C 28,3mg, folato 83,0µg, B12 0µg, vitamina K 0µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `baseline-cooking-state=fried`. `botanical-family=Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=169684 --food-id=food_patatine_chips_senza_grassi_olestra \
+  --name-it="Patatine fritte in sacchetto, senza grassi, con olestra" \
+  --matrix-id=patatine_chips_senza_grassi_olestra --matrix-description-it="Patatine fritte in sacchetto (chips), senza grassi, prodotte con olestra" \
+  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae
+```
+```
+npm run add-food -- --fdc-id=169684 --food-id=food_patatine_chips_senza_grassi_olestra \
+  --name-it="Patatine fritte in sacchetto, senza grassi, con olestra" \
+  --matrix-id=patatine_chips_senza_grassi_olestra --matrix-description-it="Patatine fritte in sacchetto (chips), senza grassi, prodotte con olestra" \
+  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply
+```
+
+---
+
 ### Bevanda OCEAN SPRAY, Cranberry-Apple Juice Drink, in bottiglia — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_succo_cran_apple_ocean_spray_bottiglia` (nuovo, zero occorrenze). FDC ID 171895 (**SR Legacy**, "Beverages, OCEAN SPRAY, Cranberry-Apple Juice Drink, bottled" — pagina `foodstruct.com/food/beverages-oceanspray-cranberry-applejuicedrink-bottled` con FDC 171895 esplicito). **14/17 nutrienti**: energia 56kcal/100g, proteine 0,29g, grassi 0g, carboidrati 14g, fibra 0,6g, calcio 2mg, ferro 0,04mg, zinco 0,02mg, magnesio 1mg, rame 0,01mg, selenio 0,1µg, vitamina C 30mg, folato 4µg, B12 0µg, vitamina K 1,1µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale).
