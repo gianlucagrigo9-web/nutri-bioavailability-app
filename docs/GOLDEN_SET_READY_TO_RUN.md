@@ -14,6 +14,28 @@
 
 ---
 
+### Torta snack, ripiena di crema, cioccolato con glassa — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_snack_ripiena_crema_cioccolato_glassa` (nuovo, zero occorrenze). FDC ID 174942 (**SR Legacy**, "Cake, snack cakes, creme-filled, chocolate with frosting" — pagina `foodstruct.com/food/cake-snackcakes-creme-filled-chocolatewithfrosting` con FDC 174942 esplicito). **14/17 nutrienti**: energia 399kcal/100g, proteine 3,6g, grassi 16g, carboidrati 60g, fibra 3,2g, calcio 116mg, ferro 3,6mg, zinco 1mg, magnesio 36mg, rame 0,31mg, selenio 3,4µg, vitamina C 1,9mg, folato 26µg, B12 0,06µg, vitamina K 11µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa convenzione già usata per torte/dolci con cioccolato e latticini/uova). **Categoria dieta**: `egg_dairy` (snack cake con crema, latte/uova, glassa al cioccolato). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174942 --food-id=food_torta_snack_ripiena_crema_cioccolato_glassa \
+  --name-it="Torta snack, ripiena di crema, cioccolato con glassa" \
+  --matrix-id=torta_snack_ripiena_crema_cioccolato_glassa --matrix-description-it="Torta snack confezionata, ripiena di crema, al cioccolato con glassa" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174942 --food-id=food_torta_snack_ripiena_crema_cioccolato_glassa \
+  --name-it="Torta snack, ripiena di crema, cioccolato con glassa" \
+  --matrix-id=torta_snack_ripiena_crema_cioccolato_glassa --matrix-description-it="Torta snack confezionata, ripiena di crema, al cioccolato con glassa" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Zuppa di pollo e funghi, in scatola, preparata con pari volume d'acqua — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_zuppa_pollo_funghi_in_scatola_acqua` (nuovo, zero occorrenze). FDC ID 171573 (**SR Legacy**, "Soup, chicken mushroom, canned, prepared with equal volume water" — pagina `getfoodfacts.com/food/soup-chicken-mushroom-canned-prepared-with-equal-volume-water-171573` dedicata, FDC confermato esplicitamente). **12/17 nutrienti**: energia 54,0kcal/100g, proteine 1,80g, grassi 3,75g, carboidrati 3,80g, fibra 0,10g, calcio 12,0mg, ferro 0,36mg, zinco 0,40mg, magnesio 4,00mg, rame 0,10mg, vitamina C 0mg, folato 0µg, B12 0,020µg. Mancanti: selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte). (Nota: la variante "condensed" FDC 174522 di questa stessa zuppa non ha una fonte con FDC confermato — vedi coda di questo turno — quindi questa voce diluita resta l'unica preparata del gruppo.)
