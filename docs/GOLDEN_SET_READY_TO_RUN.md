@@ -14,6 +14,28 @@
 
 ---
 
+### Salsiccia affumicata a link, maiale e manzo (con latte scremato in polvere) — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_affumicata_link_maiale_manzo` (nuovo, zero occorrenze). FDC ID 172939 (**SR Legacy**, "Sausage, smoked link sausage, pork and beef (nonfat dry milk added)" — pagina `getfoodfacts.com/food/sausage-smoked-link-sausage-pork-and-beef-nonfat-dry-milk-added-172939` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 313kcal/100g, proteine 13,3g, grassi 27,6g, carboidrati 1,92g, fibra 0g, calcio 41,0mg, ferro 1,47mg, zinco 1,96mg, magnesio 16,0mg, rame 0,090mg, selenio 13,9µg, vitamina C 0mg, folato 2,00µg, B12 1,57µg. Mancanti: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguito, lotto 15 — stessa famiglia carne suina/mista in salsiccia). **Categoria dieta**: `meat_fish` (salsiccia di carne). `is-heme-iron` (carne rossa). `baseline-cooking-state=raw` (prodotto crudo affumicato, non cotto in padella).
+
+```
+npm run add-food -- --fdc-id=172939 --food-id=food_salsiccia_affumicata_link_maiale_manzo \
+  --name-it="Salsiccia affumicata a link, maiale e manzo (con latte scremato in polvere)" \
+  --matrix-id=salsiccia_affumicata_link_maiale_manzo --matrix-description-it="Salsiccia affumicata a link di maiale e manzo con latte scremato in polvere aggiunto" \
+  --baseline-cooking-state=raw --is-heme-iron --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172939 --food-id=food_salsiccia_affumicata_link_maiale_manzo \
+  --name-it="Salsiccia affumicata a link, maiale e manzo (con latte scremato in polvere)" \
+  --matrix-id=salsiccia_affumicata_link_maiale_manzo --matrix-description-it="Salsiccia affumicata a link di maiale e manzo con latte scremato in polvere aggiunto" \
+  --baseline-cooking-state=raw --is-heme-iron --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Bevanda OCEAN SPRAY, Cran Pomegranate — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_succo_cran_pomegranate_ocean_spray` (nuovo, zero occorrenze). FDC ID 171909 (**SR Legacy**, "Beverages, OCEAN SPRAY, Cran Pomegranate" — pagina `getfoodfacts.com/food/beverages-ocean-spray-cran-pomegranate-171909` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 47,0kcal/100g, proteine 0,070g, grassi 0,010g, carboidrati 12,6g, fibra 0,60g, calcio 2,00mg, ferro 0,12mg, zinco 0,020mg, magnesio 1,00mg, rame 0,0090mg, selenio 0µg, vitamina C 27,1mg, folato 4,00µg, B12 0µg, vitamina K 0,10µg, beta-carotene 14,0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
