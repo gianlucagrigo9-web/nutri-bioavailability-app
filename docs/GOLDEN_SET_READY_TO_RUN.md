@@ -14,6 +14,204 @@
 
 ---
 
+### Biscotto con Impasto Refrigerato e Gocce di Cioccolato, Cotto — preparato 2026-12-13 dal task (340° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_impasto_refrigerato_gocce_cioccolato_cotto` (nuovo, zero occorrenze). FDC ID 174954 "Cookies, chocolate chip, refrigerated dough, baked" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 492kcal/100g, proteine 4,90g, grassi 22,6g, carboidrati 68,2g, fibra 1,70g, calcio 28,0mg, ferro 2,50mg, zinco 0,56mg, magnesio 27,0mg, rame 0,20mg, selenio 5,60µg, folato 44,0µg, B12 0,070µg, vitamina C 0mg esplicito. **Mancanti**: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati sulla pagina).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto da forno con gocce di cioccolato, stessa logica già usata per gli altri biscotti di questa pipeline). **Categoria dieta**: `egg_dairy` (impasto con burro/uova). `baseline-cooking-state=baked`.
+- **Variante non ripresa**: FDC 174953 "Cookies, chocolate chip, refrigerated dough" (impasto crudo, non cotto) → ⚠ variante di questo food_id, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=174954 --food-id=food_biscotto_impasto_refrigerato_gocce_cioccolato_cotto \
+  --name-it="Biscotto con Impasto Refrigerato e Gocce di Cioccolato, Cotto" \
+  --matrix-id=biscotto_impasto_cioccolato_cotto --matrix-description-it="Biscotto da impasto refrigerato con gocce di cioccolato, cotto" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174954 --food-id=food_biscotto_impasto_refrigerato_gocce_cioccolato_cotto \
+  --name-it="Biscotto con Impasto Refrigerato e Gocce di Cioccolato, Cotto" \
+  --matrix-id=biscotto_impasto_cioccolato_cotto --matrix-description-it="Biscotto da impasto refrigerato con gocce di cioccolato, cotto" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Stick di Biscotto Ricoperti di Crema al Cioccolato — preparato 2026-12-13 dal task (340° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_stick_biscotto_cioccolato` (nuovo, zero occorrenze). FDC ID 171866 "Cookies, chocolate cream covered biscuit sticks" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 447kcal/100g, proteine 10,0g, grassi 22,5g, carboidrati 51,1g, fibra 5,00g, calcio 50,0mg, ferro 0,90mg, zinco 0,90mg, magnesio 36,0mg, rame 0,23mg, selenio 14,7µg, folato 17,0µg, B12 0,40µg, vitamina C 0mg esplicito, vitamina K 1,70µg, beta-carotene 1,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto ricoperto di crema al cioccolato, stessa logica degli altri biscotti). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=171866 --food-id=food_stick_biscotto_cioccolato \
+  --name-it="Stick di Biscotto Ricoperti di Crema al Cioccolato" \
+  --matrix-id=stick_biscotto_cioccolato --matrix-description-it="Stick di biscotto ricoperti di crema al cioccolato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171866 --food-id=food_stick_biscotto_cioccolato \
+  --name-it="Stick di Biscotto Ricoperti di Crema al Cioccolato" \
+  --matrix-id=stick_biscotto_cioccolato --matrix-description-it="Stick di biscotto ricoperti di crema al cioccolato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotto Sandwich al Cioccolato, Standard — preparato 2026-12-13 dal task (340° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_sandwich_cioccolato_cremoso_standard` (nuovo, zero occorrenze; distinto da `food_biscotto_sandwich_cioccolato_crema` già eseguito, FDC diverso 174095 vs 172718, entrambi record SR Legacy separati). FDC ID 172718 "Cookies, chocolate sandwich, with creme filling, regular" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 464kcal/100g, proteine 5,21g, grassi 19,1g, carboidrati 71,0g, fibra 2,90g, calcio 21,0mg, ferro 12,1mg, zinco 0,74mg, magnesio 47,0mg, rame 0,33mg, selenio 5,20µg, folato 61,0µg, B12 0µg esplicito, vitamina C 0mg esplicito, vitamina K 27,4µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=baked`.
+- **Rappresentativo del gruppo varianti**: FDC171841 (reduced fat), FDC172719 (regular, chocolate-coated), FDC172733 (special dietary), FDC172720 (extra creme filling) → ⚠ varianti di questo food_id, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=172718 --food-id=food_biscotto_sandwich_cioccolato_cremoso_standard \
+  --name-it="Biscotto Sandwich al Cioccolato, Standard" \
+  --matrix-id=biscotto_sandwich_cioccolato_cremoso_standard --matrix-description-it="Biscotto sandwich al cioccolato con ripieno di crema, tipo standard" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172718 --food-id=food_biscotto_sandwich_cioccolato_cremoso_standard \
+  --name-it="Biscotto Sandwich al Cioccolato, Standard" \
+  --matrix-id=biscotto_sandwich_cioccolato_cremoso_standard --matrix-description-it="Biscotto sandwich al cioccolato con ripieno di crema, tipo standard" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Tortilla Chips al Formaggio Nacho — preparato 2026-12-13 dal task (340° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_tortilla_chips_nacho_formaggio` (nuovo, zero occorrenze). FDC ID 167559 "Snacks, tortilla chips, nacho cheese" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 519kcal/100g, proteine 7,36g, grassi 27,4g, carboidrati 60,8g, fibra 5,10g, calcio 137mg, ferro 1,16mg, zinco 1,38mg, magnesio 75,0mg, rame 0,10mg, selenio 7,40µg, folato 13,0µg, B12 0µg esplicito, vitamina C 0,40mg, vitamina K 1,30µg (fillochinone), beta-carotene 35,0µg, alfa-carotene 8,00µg, beta-criptoxantina 55,0µg.
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguito; componente formaggio nacho è il tratto distintivo rispetto a una tortilla chip semplice). **Categoria dieta**: `egg_dairy` (contiene formaggio: vegetariano sì, vegano no). `baseline-cooking-state=fried`.
+- **Variante non ripresa**: gruppo di 6 varianti di gusto/formulazione (FDC170256 enriched masa, FDC168858 reduced fat, FDC167558 plain salted, FDC167560 ranch, FDC167970 taco, FDC168116 unsalted) → ⚠ varianti di questo food_id, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=167559 --food-id=food_tortilla_chips_nacho_formaggio \
+  --name-it="Tortilla Chips al Formaggio Nacho" \
+  --matrix-id=tortilla_chips_nacho_formaggio --matrix-description-it="Tortilla chips di mais al formaggio tipo nacho" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167559 --food-id=food_tortilla_chips_nacho_formaggio \
+  --name-it="Tortilla Chips al Formaggio Nacho" \
+  --matrix-id=tortilla_chips_nacho_formaggio --matrix-description-it="Tortilla chips di mais al formaggio tipo nacho" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Trail Mix Standard — preparato 2026-12-13 dal task (340° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_trail_mix_standard` (nuovo, zero occorrenze). FDC ID 167561 "Snacks, trail mix, regular" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **12/17 nutrienti**: energia 462kcal/100g, proteine 13,8g, grassi 29,4g, carboidrati 44,9g, calcio 78,0mg, ferro 3,05mg, zinco 3,22mg, magnesio 158mg, rame 0,98mg, folato 71,0µg, B12 0µg esplicito, vitamina C 1,40mg. **Mancanti**: fibra (dato inaffidabile sulla pagina), selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati).
+- **Analogia**: `food_arachidi_raw` (eseguito; "trail mix, regular" = noci/arachidi, semi e frutta secca, senza cioccolato — variante distinta esiste nella checklist come "with chocolate chips"). **Categoria dieta**: `plant_non_fruit` (noci, semi, frutta disidratata, nessun ingrediente animale). `baseline-cooking-state=raw`.
+- **Variante non ripresa**: FDC170654 "trail mix, regular, unsalted" → ⚠ variante di questo food_id, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=167561 --food-id=food_trail_mix_standard \
+  --name-it="Trail Mix Standard" \
+  --matrix-id=trail_mix_standard --matrix-description-it="Mix di noci, semi e frutta secca essiccata (trail mix standard)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_arachidi_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167561 --food-id=food_trail_mix_standard \
+  --name-it="Trail Mix Standard" \
+  --matrix-id=trail_mix_standard --matrix-description-it="Mix di noci, semi e frutta secca essiccata (trail mix standard)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_arachidi_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Zuppa Crema di Cipolle con Latte — preparato 2026-12-13 dal task (340° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_crema_cipolla_con_latte` (nuovo, zero occorrenze). FDC ID 174541 "Soup, cream of onion, canned, prepared with equal volume milk" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 75,0kcal/100g, proteine 2,74g, grassi 3,78g, carboidrati 7,40g, fibra 0,30g, calcio 72,0mg, ferro 0,28mg, zinco 0,25mg, magnesio 9,00mg, rame 0,060mg, folato 9,00µg, B12 0,20µg, vitamina C 1,00mg. **Mancanti**: selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati sulla pagina).
+- **Analogia**: `food_cipolla_gialla_raw` (eseguito). **Categoria dieta**: `egg_dairy` (preparata con latte). `baseline-cooking-state=cooked`.
+- **Variante non ripresa**: FDC174559 (stessa zuppa preparata con acqua invece di latte) → ⚠ variante di questo food_id, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=174541 --food-id=food_zuppa_crema_cipolla_con_latte \
+  --name-it="Zuppa Crema di Cipolle con Latte" \
+  --matrix-id=zuppa_crema_cipolla_latte --matrix-description-it="Zuppa crema di cipolle in scatola, preparata con latte" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_cipolla_gialla_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174541 --food-id=food_zuppa_crema_cipolla_con_latte \
+  --name-it="Zuppa Crema di Cipolle con Latte" \
+  --matrix-id=zuppa_crema_cipolla_latte --matrix-description-it="Zuppa crema di cipolle in scatola, preparata con latte" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_cipolla_gialla_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Zuppa Crema di Gamberi con Latte Parzialmente Scremato — preparato 2026-12-13 dal task (340° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_crema_gamberi_con_latte` (nuovo, zero occorrenze). FDC ID 172898 "Soup, cream of shrimp, canned, prepared with equal volume low fat (2%) milk" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 61,0kcal/100g, proteine 2,78g, grassi 3,23g, carboidrati 5,64g, fibra 0,10g, calcio 69,0mg, ferro 0,22mg, zinco 0,54mg, magnesio 9,00mg, rame 0,051mg, selenio 3,50µg, folato 4,00µg, B12 0,50µg, vitamina C 0,10mg, vitamina K 0,10µg, beta-carotene 2,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_gamberi_raw` (eseguito). **Categoria dieta**: `meat_fish` (contiene gamberi, non vegetariana nonostante il latte). `is-heme-iron`. `baseline-cooking-state=cooked`.
+- **Rappresentativo del gruppo varianti**: FDC171159 (condensed, non diluita) e FDC172918 (preparata con acqua) → ⚠ varianti di questo food_id, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=172898 --food-id=food_zuppa_crema_gamberi_con_latte \
+  --name-it="Zuppa Crema di Gamberi con Latte Parzialmente Scremato" \
+  --matrix-id=zuppa_crema_gamberi_latte --matrix-description-it="Zuppa crema di gamberi in scatola, preparata con latte parzialmente scremato (2%)" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_gamberi_raw --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172898 --food-id=food_zuppa_crema_gamberi_con_latte \
+  --name-it="Zuppa Crema di Gamberi con Latte Parzialmente Scremato" \
+  --matrix-id=zuppa_crema_gamberi_latte --matrix-description-it="Zuppa crema di gamberi in scatola, preparata con latte parzialmente scremato (2%)" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_gamberi_raw --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Glassa alla Vaniglia, Mix Secco da Preparare — preparato 2026-12-13 dal task (340° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_glassa_vaniglia_mix_secco` (nuovo, zero occorrenze). FDC ID 168802 "Frostings, vanilla, creamy, dry mix" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 410kcal/100g, proteine 0,30g, grassi 4,90g, carboidrati 93,8g, fibra 0,10g, calcio 3,00mg, ferro 0mg esplicito, zinco 0,010mg, magnesio 2,00mg, rame 0,035mg, selenio 0,80µg, folato 0µg esplicito, B12 0µg esplicito, vitamina C 0mg esplicito. **Mancanti**: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati sulla pagina).
+- **Analogia**: `food_zucchero_a_velo_raw` (eseguito; composizione dominata da zucchero in polvere/amido, nessun segnale di ingrediente lattiero-caseario nel pannello: calcio/proteine trascurabili). **Categoria dieta**: `plant_non_fruit` (mix secco non preparato, formulazione tipica a base di zucchero e grassi vegetali, senza latticini). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168802 --food-id=food_glassa_vaniglia_mix_secco \
+  --name-it="Glassa alla Vaniglia, Mix Secco da Preparare" \
+  --matrix-id=glassa_vaniglia_mix_secco --matrix-description-it="Glassa/copertura alla vaniglia, mix secco non preparato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_zucchero_a_velo_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168802 --food-id=food_glassa_vaniglia_mix_secco \
+  --name-it="Glassa alla Vaniglia, Mix Secco da Preparare" \
+  --matrix-id=glassa_vaniglia_mix_secco --matrix-description-it="Glassa/copertura alla vaniglia, mix secco non preparato" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_zucchero_a_velo_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Biscotto Sandwich al Cioccolato con Crema — preparato 2026-12-13 dal task (339° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_biscotto_sandwich_cioccolato_crema` (nuovo, zero occorrenze). FDC ID 174095 (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 425kcal/100g, proteine 2,94g, grassi 17,6g, carboidrati 63,5g, fibra 0g esplicito, calcio 0mg esplicito, ferro 1,06mg, zinco 0,69mg, magnesio 25,0mg, rame 0,21mg, selenio 11,8µg, folato 56,0µg, B12 0,020µg, vitamina C 0mg esplicito, vitamina K 4,20µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
