@@ -4798,6 +4798,30 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Ghiacciolo al Fudge Senza Zuccheri Aggiunti (FUDGSICLE) — preparato 2026-12-13 dal task (342° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_fudgsicle_senza_zucchero` (nuovo, zero occorrenze). FDC ID 170258 "Frozen novelties, No Sugar Added, FUDGSICLE pops" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 124kcal/100g, proteine 3,67g, grassi 1,87g, carboidrati 23,1g, fibra 1,50g, calcio 231mg, ferro 1,58mg, zinco 0,55mg, magnesio 27,0mg, rame 0,11mg, selenio 1,70µg, folato 6,00µg, B12 0,070µg, vitamina C 0mg esplicito, vitamina K 0,10µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; ghiacciolo a base di latte e cioccolato fondente, stessa logica già usata per i biscotti a base di cioccolato al latte già eseguiti in questa pipeline). **Categoria dieta**: `egg_dairy` (prodotto a base di latte, nessun ingrediente di carne). `baseline-cooking-state=frozen`.
+
+```
+npm run add-food -- --fdc-id=170258 --food-id=food_fudgsicle_senza_zucchero \
+  --name-it="Ghiacciolo al Fudge Senza Zuccheri Aggiunti (FUDGSICLE)" \
+  --matrix-id=fudgsicle_senza_zucchero --matrix-description-it="Ghiacciolo al fudge senza zuccheri aggiunti, tipo FUDGSICLE" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170258 --food-id=food_fudgsicle_senza_zucchero \
+  --name-it="Ghiacciolo al Fudge Senza Zuccheri Aggiunti (FUDGSICLE)" \
+  --matrix-id=fudgsicle_senza_zucchero --matrix-description-it="Ghiacciolo al fudge senza zuccheri aggiunti, tipo FUDGSICLE" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Torta Angel Food, da preparato in polvere, preparata — preparato 2026-12-12 dal task (329° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_angel_food_mix_secco_preparata` (nuovo, zero occorrenze — distinto da `food_torta_angel_food` già pronto/FDC172694, che è "commercially prepared": questo è "dry mix, prepared", FDC diverso). FDC ID 172695 (**SR Legacy**, "Cake, angelfood, dry mix, prepared" — pagina `foodstruct.com/food/cake-angelfood-drymix-prepared`, FDC confermato esplicitamente tramite link di riferimento USDA). **14/17 nutrienti**: energia 257kcal/100g, proteine 6,1g, grassi 0,3g, carboidrati 58,7g, fibra 0,2g, calcio 84mg, ferro 0,23mg, zinco 0,13mg, magnesio 8mg, rame 0,07mg, selenio 15µg, vitamina C 0mg, folato 19µg, B12 0,03µg, vitamina K 0,1µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
