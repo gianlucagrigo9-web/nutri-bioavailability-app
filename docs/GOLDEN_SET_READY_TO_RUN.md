@@ -14,6 +14,466 @@
 
 ---
 
+### Succo OCEAN SPRAY, Ruby Red Cranberry — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_ruby_red_cranberry_ocean_spray` (nuovo, zero occorrenze). FDC ID 174856 (**SR Legacy**, "Beverages, OCEAN SPRAY, Ruby Red cranberry" — pagina `getfoodfacts.com/food/beverages-ocean-spray-ruby-red-cranberry-174856` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 45kcal/100g, proteine 0,07g, grassi 0,01g, carboidrati 11,6g, fibra 0,6g, calcio 5mg, ferro 0,04mg, zinco 0,02mg, magnesio 2mg, rame 0,009mg, selenio 0µg, vitamina C 27,1mg, folato 4µg, B12 0µg, vitamina K 0,1µg, beta-carotene 290µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle altre bevande OCEAN SPRAY già preparate). **Categoria dieta**: `plant_non_fruit` (bevanda a base di succo, non frutta fresca per def. PRD §4.9). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174856 --food-id=food_succo_ruby_red_cranberry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Ruby Red Cranberry" \
+  --matrix-id=succo_ruby_red_cranberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e pompelmo rosa (Ruby Red), marca OCEAN SPRAY" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174856 --food-id=food_succo_ruby_red_cranberry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Ruby Red Cranberry" \
+  --matrix-id=succo_ruby_red_cranberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e pompelmo rosa (Ruby Red), marca OCEAN SPRAY" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Patatine chips, classiche, salate — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_classiche_salate` (nuovo, zero occorrenze). FDC ID 169677 (**SR Legacy**, "Snacks, potato chips, plain, salted" — pagina `foodstruct.com/food/snacks-potatochips-plain-salted` con FDC 169677 esplicito nel riferimento). **14/17 nutrienti**: energia 532kcal/100g, proteine 6,4g, grassi 34g, carboidrati 53,8g, fibra 3,1g, calcio 21mg, ferro 1,3mg, zinco 1,1mg, magnesio 63mg, rame 0,23mg, selenio 2,5µg, vitamina C 22mg, folato 29µg, B12 0µg, vitamina K 22µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata). **Categoria dieta**: `plant_non_fruit` (patata fritta, nessun ingrediente animale). `baseline-cooking-state=fried`.
+- **Varianti non preparate separatamente** (quasi identiche, stessa ricetta base): ⚠ FDC 170248 "Snacks, potato chips, plain, made with partially hydrogenated soybean oil, salted" — variante di `food_patatine_chips_classiche_salate`. ⚠ FDC 170648 "...unsalted" (con olio parzialmente idrogenato) — variante. ⚠ FDC 170649 "Snacks, potato chips, plain, unsalted" — variante (solo senza sale).
+
+```
+npm run add-food -- --fdc-id=169677 --food-id=food_patatine_chips_classiche_salate \
+  --name-it="Patatine chips, classiche, salate" \
+  --matrix-id=patatine_chips_classiche_salate --matrix-description-it="Patatine fritte in olio, affettate sottili, salate" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169677 --food-id=food_patatine_chips_classiche_salate \
+  --name-it="Patatine chips, classiche, salate" \
+  --matrix-id=patatine_chips_classiche_salate --matrix-description-it="Patatine fritte in olio, affettate sottili, salate" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cioccolato fondente semidolce (semisweet) — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_fondente_semisweet` (nuovo, zero occorrenze). FDC ID 167976 (**SR Legacy**, "Candies, semisweet chocolate" — pagina `foodstruct.com/food/candies-semisweetchocolate` con FDC 167976 esplicito nel riferimento). **14/17 nutrienti**: energia 480kcal/100g, proteine 4,2g, grassi 30g, carboidrati 63,9g, fibra 5,9g, calcio 32mg, ferro 3,1mg, zinco 1,6mg, magnesio 115mg, rame 0,7mg, selenio 4,2µg, vitamina C 0mg, folato 13µg, B12 0µg, vitamina K 5,6µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stesso gruppo cioccolato, attributi di matrice più vicini disponibili). **Categoria dieta**: `plant_non_fruit` (ricetta standard semisweet senza solidi di latte: B12 0µg e calcio 32mg, non compatibili con una matrice lattiero-casearia). `baseline-cooking-state=raw`.
+- **Variante non preparata separatamente**: ⚠ FDC 169690 "Candies, semisweet chocolate, made with butter" — variante di `food_cioccolato_fondente_semisweet` (stessa ricetta base, aggiunta di burro).
+
+```
+npm run add-food -- --fdc-id=167976 --food-id=food_cioccolato_fondente_semisweet \
+  --name-it="Cioccolato fondente semidolce (semisweet)" \
+  --matrix-id=cioccolato_fondente_semisweet --matrix-description-it="Cioccolato da confezione tipo gocce/chips, semidolce (semisweet), senza latte" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167976 --food-id=food_cioccolato_fondente_semisweet \
+  --name-it="Cioccolato fondente semidolce (semisweet)" \
+  --matrix-id=cioccolato_fondente_semisweet --matrix-description-it="Cioccolato da confezione tipo gocce/chips, semidolce (semisweet), senza latte" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta bianca, preparata da ricetta, senza glassa — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_bianca_senza_glassa_da_ricetta` (nuovo, zero occorrenze). FDC ID 172709 (**SR Legacy**, "Cake, white, prepared from recipe, without frosting" — pagina `getfoodfacts.com/food/cake-white-prepared-from-recipe-without-frosting-172709` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 357kcal/100g, proteine 5,4g, grassi 12,4g, carboidrati 57,2g, fibra 0,8g, calcio 130mg, ferro 1,52mg, zinco 0,32mg, magnesio 12mg, rame 0,059mg, selenio 13µg, vitamina C 0,2mg, folato 38µg (60µg DFE), B12 0,08µg, vitamina K 5,1µg, beta-carotene 1µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; convenzione torte egg_dairy già usata per le altre voci di questa categoria). **Categoria dieta**: `egg_dairy` (calcio 130mg e B12 0,08µg confermano latte/uova nella ricetta; grassi 12,4g troppo alti per essere solo albume, a differenza della torta Angel Food già pronta). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=172709 --food-id=food_torta_bianca_senza_glassa_da_ricetta \
+  --name-it="Torta bianca, preparata da ricetta, senza glassa" \
+  --matrix-id=torta_bianca_senza_glassa_da_ricetta --matrix-description-it="Torta a base di albume e tuorlo (pan di spagna bianco), preparata in casa, senza glassa" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172709 --food-id=food_torta_bianca_senza_glassa_da_ricetta \
+  --name-it="Torta bianca, preparata da ricetta, senza glassa" \
+  --matrix-id=torta_bianca_senza_glassa_da_ricetta --matrix-description-it="Torta a base di albume e tuorlo (pan di spagna bianco), preparata in casa, senza glassa" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Succo OCEAN SPRAY, White Cran-Strawberry — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_cran_strawberry_ocean_spray` (nuovo, zero occorrenze). FDC ID 174137 (**SR Legacy**, "Beverages, OCEAN SPRAY, White Cranberry Strawberry Flavored Juice Drink" — pagina `foodstruct.com/food/beverages-oceanspray-whitecranberrystrawberryflavoredjuicedrink` con FDC 174137 esplicito nel riferimento). **14/17 nutrienti**: energia 49kcal/100g, proteine 0,22g, grassi 0,01g, carboidrati 12g, fibra 0,6g, calcio 4mg, ferro 0,04mg, zinco 0,04mg, magnesio 2mg, rame 0,01mg, selenio 0,1µg, vitamina C 27mg, folato 4µg, B12 0µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle altre bevande OCEAN SPRAY già preparate). **Categoria dieta**: `plant_non_fruit` (bevanda a base di succo). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174137 --food-id=food_succo_cran_strawberry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, White Cran-Strawberry" \
+  --matrix-id=succo_cran_strawberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso bianco e fragola, marca OCEAN SPRAY" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174137 --food-id=food_succo_cran_strawberry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, White Cran-Strawberry" \
+  --matrix-id=succo_cran_strawberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso bianco e fragola, marca OCEAN SPRAY" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta gialla, confezionata, con glassa al cioccolato — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_gialla_glassa_cioccolato_commerciale` (nuovo, zero occorrenze). FDC ID 174944 (**SR Legacy**, "Cake, yellow, commercially prepared, with chocolate frosting, in-store bakery" — pagina `getfoodfacts.com/food/cake-yellow-commercially-prepared-with-chocolate-frosting-in-store-bakery-174944` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 379kcal/100g, proteine 3,16g, grassi 17,8g, carboidrati 55,4g, fibra 1,5g, calcio 32mg, ferro 2,03mg, zinco 0,42mg, magnesio 20mg, rame 0,16mg, selenio 5,9µg, vitamina C 0mg, folato 22µg, B12 0µg, vitamina K 25,1µg (fillochinone), beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; convenzione torte con cioccolato/glassa egg_dairy). **Categoria dieta**: `egg_dairy` (torta con glassa al cioccolato, latte/uova tipici). `baseline-cooking-state=baked`.
+- **Variante non preparata separatamente**: ⚠ FDC 174945 "Cake, yellow, commercially prepared, with vanilla frosting" — variante di `food_torta_gialla_glassa_cioccolato_commerciale` (stessa base, solo gusto glassa diverso).
+
+```
+npm run add-food -- --fdc-id=174944 --food-id=food_torta_gialla_glassa_cioccolato_commerciale \
+  --name-it="Torta gialla, confezionata, con glassa al cioccolato" \
+  --matrix-id=torta_gialla_glassa_cioccolato_commerciale --matrix-description-it="Torta gialla da pasticceria/confezionata, con glassa al cioccolato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174944 --food-id=food_torta_gialla_glassa_cioccolato_commerciale \
+  --name-it="Torta gialla, confezionata, con glassa al cioccolato" \
+  --matrix-id=torta_gialla_glassa_cioccolato_commerciale --matrix-description-it="Torta gialla da pasticceria/confezionata, con glassa al cioccolato" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### OVALTINE, Malto Classico, in polvere — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ovaltine_malto_classico_polvere` (nuovo, zero occorrenze). FDC ID 174864 (**SR Legacy**, "Beverages, OVALTINE, Classic Malt powder" — pagina `foodstruct.com/food/beverages-ovaltine-classicmaltpowder` con FDC 174864 esplicito nel riferimento, nonostante lo slug URL errato "gatorade"). **14/17 nutrienti**: energia 372kcal/100g, proteine 0g, grassi 0g, carboidrati 93,3g, fibra 0g, calcio 909mg, ferro 16mg, zinco 14mg, magnesio 218mg, rame 1,8mg, selenio 0µg, vitamina C 55mg, folato 0µg, B12 0µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina. Nota: prodotto fortificato (calcio/ferro/zinco a livelli da arricchimento dichiarato in etichetta, coerente con la formulazione reale del prodotto — non un artefatto di arricchimento USDA non rappresentativo, vedi regola §2.6).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; prodotto a base di cacao/malto più vicino disponibile — nessun'altra polvere di cacao/malto già in DB). **Categoria dieta**: `plant_non_fruit` (proteine e grassi espliciti a 0g/100g: formulazione in polvere senza solidi di latte, da sciogliere in latte/acqua a cura del consumatore). `baseline-cooking-state=raw`.
+- **Variante non preparata separatamente**: ⚠ FDC 173222 "Beverages, OVALTINE, chocolate malt powder" — variante di `food_ovaltine_malto_classico_polvere` (stessa linea prodotto, gusto cacao anziché malto classico).
+
+```
+npm run add-food -- --fdc-id=174864 --food-id=food_ovaltine_malto_classico_polvere \
+  --name-it="OVALTINE, Malto Classico, in polvere" \
+  --matrix-id=ovaltine_malto_classico_polvere --matrix-description-it="Polvere solubile a base di malto e cacao, marca OVALTINE, da sciogliere in latte/acqua, fortificata con vitamine e minerali" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174864 --food-id=food_ovaltine_malto_classico_polvere \
+  --name-it="OVALTINE, Malto Classico, in polvere" \
+  --matrix-id=ovaltine_malto_classico_polvere --matrix-description-it="Polvere solubile a base di malto e cacao, marca OVALTINE, da sciogliere in latte/acqua, fortificata con vitamine e minerali" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Caramelle croccanti ai semi di sesamo (sesame crunch) — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_crunch_sesamo` (nuovo, zero occorrenze). FDC ID 169588 (**SR Legacy**, "Candies, sesame crunch" — pagina `foodstruct.com/food/candies-sesamecrunch` con FDC 169588 esplicito nel riferimento). **14/17 nutrienti**: energia 516kcal/100g, proteine 11,6g, grassi 33,3g, carboidrati 50,3g, fibra 7,7g, calcio 639mg, ferro 4,3mg, zinco 3,8mg, magnesio 251mg, rame 0,95mg, selenio 4µg, vitamina C 0mg, folato 51µg, B12 0µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_semi_di_sesamo_raw` (eseguito; stessa matrice, semi di sesamo). **Categoria dieta**: `plant_non_fruit` (semi di sesamo e zucchero/miele, nessun ingrediente animale). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169588 --food-id=food_caramelle_crunch_sesamo \
+  --name-it="Caramelle croccanti ai semi di sesamo (sesame crunch)" \
+  --matrix-id=caramelle_crunch_sesamo --matrix-description-it="Barretta/caramella croccante a base di semi di sesamo e zucchero/miele" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_semi_di_sesamo_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169588 --food-id=food_caramelle_crunch_sesamo \
+  --name-it="Caramelle croccanti ai semi di sesamo (sesame crunch)" \
+  --matrix-id=caramelle_crunch_sesamo --matrix-description-it="Barretta/caramella croccante a base di semi di sesamo e zucchero/miele" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_semi_di_sesamo_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Caramelle morbide a quadrotti, frutta e noci — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_quadrotti_frutta_noci` (nuovo, zero occorrenze). FDC ID 170658 (**SR Legacy**, "Candies, soft fruit and nut squares" — pagina `foodstruct.com/food/candies-softfruitandnutsquares` con FDC 170658 esplicito nel riferimento). **14/17 nutrienti**: energia 390kcal/100g, proteine 2,3g, grassi 9,5g, carboidrati 73,8g, fibra 2,4g, calcio 17mg, ferro 0,93mg, zinco 0,53mg, magnesio 25mg, rame 0,3mg, selenio 1,4µg, vitamina C 0,2mg, folato 12µg, B12 0µg, vitamina K 0,4µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_datteri_medjool_raw` (eseguito; frutta secca disidratata, matrice più vicina disponibile). **Categoria dieta**: `plant_non_fruit` (frutta secca e noci, nessun ingrediente animale). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170658 --food-id=food_caramelle_quadrotti_frutta_noci \
+  --name-it="Caramelle morbide a quadrotti, frutta e noci" \
+  --matrix-id=caramelle_quadrotti_frutta_noci --matrix-description-it="Caramella morbida a base di frutta secca disidratata e noci" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_datteri_medjool_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170658 --food-id=food_caramelle_quadrotti_frutta_noci \
+  --name-it="Caramelle morbide a quadrotti, frutta e noci" \
+  --matrix-id=caramelle_quadrotti_frutta_noci --matrix-description-it="Caramella morbida a base di frutta secca disidratata e noci" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_datteri_medjool_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta gialla, preparato in polvere arricchito (dry mix) — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_gialla_arricchita_dry_mix` (nuovo, zero occorrenze). FDC ID 174947 (**SR Legacy**, "Cake, yellow, enriched, dry mix" — pagina `getfoodfacts.com/food/cake-yellow-enriched-dry-mix-174947` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 374kcal/100g, proteine 3,7g, grassi 3,5g, carboidrati 81,9g, fibra 1,2g, calcio 211mg, ferro 2,08mg, zinco 0,27mg, magnesio 10mg, rame 0,072mg, selenio 3µg, vitamina C 0mg, folato 68µg (108µg DFE), B12 0,1µg, vitamina K 2,9µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; convenzione egg_dairy per preparati con solidi di latte in polvere). **Categoria dieta**: `egg_dairy` (preparato tipico con solidi di latte in polvere, calcio 211mg coerente). `baseline-cooking-state=raw` (preparato in polvere, non ancora cotto).
+- **Varianti non preparate separatamente** (stesso preparato, differiscono per arricchimento/contenuto calorico): ⚠ FDC 173244 "Cake, yellow, light, dry mix" — variante di `food_torta_gialla_arricchita_dry_mix`. ⚠ FDC 175055 "Cake, yellow, unenriched, dry mix" — variante (solo farina non arricchita).
+
+```
+npm run add-food -- --fdc-id=174947 --food-id=food_torta_gialla_arricchita_dry_mix \
+  --name-it="Torta gialla, preparato in polvere arricchito (dry mix)" \
+  --matrix-id=torta_gialla_arricchita_dry_mix --matrix-description-it="Preparato in polvere per torta gialla, farina arricchita, non ancora cotto" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174947 --food-id=food_torta_gialla_arricchita_dry_mix \
+  --name-it="Torta gialla, preparato in polvere arricchito (dry mix)" \
+  --matrix-id=torta_gialla_arricchita_dry_mix --matrix-description-it="Preparato in polvere per torta gialla, farina arricchita, non ancora cotto" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Patatine chips, a ridotto contenuto di grassi, salate — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_grassi_ridotti_salate` (nuovo, zero occorrenze — distinto da `food_patatine_chips_grassi_ridotti_senza_sale` già pronto/FDC170253, che è "without salt": questo è salato, FDC diverso). FDC ID 169683 (**SR Legacy**, "Snacks, potato chips, reduced fat" — pagina `getfoodfacts.com/food/snacks-potato-chips-reduced-fat-169683` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 471kcal/100g, proteine 7,1g, grassi 20,8g, carboidrati 66,9g, fibra 5,9g, calcio 21mg, ferro 1,35mg, zinco 0,07mg, magnesio 89mg, rame 0,6mg, selenio 8,1µg, vitamina C 25,7mg, folato 27µg, B12 0µg, vitamina K 13,3µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata, convenzione delle chips già preparate). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=169683 --food-id=food_patatine_chips_grassi_ridotti_salate \
+  --name-it="Patatine chips, a ridotto contenuto di grassi, salate" \
+  --matrix-id=patatine_chips_grassi_ridotti_salate --matrix-description-it="Patatine fritte a contenuto di grassi ridotto, salate" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169683 --food-id=food_patatine_chips_grassi_ridotti_salate \
+  --name-it="Patatine chips, a ridotto contenuto di grassi, salate" \
+  --matrix-id=patatine_chips_grassi_ridotti_salate --matrix-description-it="Patatine fritte a contenuto di grassi ridotto, salate" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Mandorle ricoperte di zucchero (confetti) — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_mandorle_zuccherate` (nuovo, zero occorrenze). FDC ID 170656 (**SR Legacy**, "Candies, sugar-coated almonds" — pagina `getfoodfacts.com/food/candies-sugar-coated-almonds-170656` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 465kcal/100g, proteine 10g, grassi 17,9g, carboidrati 68,3g, fibra 2,5g, calcio 100mg, ferro 1,9mg, zinco 1,56mg, magnesio 137mg, rame 0,59mg, selenio 1,7µg, vitamina C 0mg, folato 15µg, B12 0µg, vitamina K 0µg, beta-carotene 2µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_mandorle_raw` (eseguito; stessa matrice, mandorle). **Categoria dieta**: `plant_non_fruit` (mandorle e zucchero, nessun ingrediente animale). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170656 --food-id=food_caramelle_mandorle_zuccherate \
+  --name-it="Mandorle ricoperte di zucchero (confetti)" \
+  --matrix-id=caramelle_mandorle_zuccherate --matrix-description-it="Mandorle ricoperte da una glassa di zucchero croccante, tipo confetti" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_mandorle_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170656 --food-id=food_caramelle_mandorle_zuccherate \
+  --name-it="Mandorle ricoperte di zucchero (confetti)" \
+  --matrix-id=caramelle_mandorle_zuccherate --matrix-description-it="Mandorle ricoperte da una glassa di zucchero croccante, tipo confetti" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_mandorle_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cioccolato fondente dolce (sweet chocolate) — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_fondente_sweet` (nuovo, zero occorrenze — distinto da `food_cioccolato_fondente_semisweet`/FDC167976 preparato in questo stesso lotto, che è la versione "semisweet": questo è "sweet", più zuccherato, FDC diverso). FDC ID 167977 (**SR Legacy**, "Candies, sweet chocolate" — pagina `foodstruct.com/food/candies-sweetchocolate` con FDC 167977 esplicito nel riferimento). **14/17 nutrienti**: energia 507kcal/100g, proteine 3,9g, grassi 34,2g, carboidrati 60,4g, fibra 5,5g, calcio 24mg, ferro 2,8mg, zinco 1,5mg, magnesio 113mg, rame 0,57mg, selenio 2,8µg, vitamina C 0mg, folato 3µg, B12 0µg, vitamina K 6,3µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; prodotto più vicino disponibile). **Categoria dieta**: `plant_non_fruit` (B12 0µg e calcio 24mg basso, non compatibili con solidi di latte). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167977 --food-id=food_cioccolato_fondente_sweet \
+  --name-it="Cioccolato fondente dolce (sweet chocolate)" \
+  --matrix-id=cioccolato_fondente_sweet --matrix-description-it="Cioccolato da confezione tipo tavoletta/gocce, dolce (sweet), senza latte" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167977 --food-id=food_cioccolato_fondente_sweet \
+  --name-it="Cioccolato fondente dolce (sweet chocolate)" \
+  --matrix-id=cioccolato_fondente_sweet --matrix-description-it="Cioccolato da confezione tipo tavoletta/gocce, dolce (sweet), senza latte" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta gialla, preparata da ricetta, senza glassa — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_gialla_senza_glassa_da_ricetta` (nuovo, zero occorrenze). FDC ID 172710 (**SR Legacy**, "Cake, yellow, prepared from recipe, without frosting" — pagina `foodstruct.com/food/cake-yellow-preparedfromrecipewithoutfrosting` con FDC 172710 esplicito nel riferimento). **14/17 nutrienti**: energia 361kcal/100g, proteine 5,3g, grassi 15g, carboidrati 53g, fibra 0,7g, calcio 146mg, ferro 1,6mg, zinco 0,45mg, magnesio 12mg, rame 0,06mg, selenio 14µg, vitamina C 0,2mg, folato 34µg, B12 0,16µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; convenzione torte egg_dairy). **Categoria dieta**: `egg_dairy` (calcio 146mg e B12 0,16µg confermano latte/uova). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=172710 --food-id=food_torta_gialla_senza_glassa_da_ricetta \
+  --name-it="Torta gialla, preparata da ricetta, senza glassa" \
+  --matrix-id=torta_gialla_senza_glassa_da_ricetta --matrix-description-it="Torta gialla (con tuorlo d'uovo), preparata in casa, senza glassa" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172710 --food-id=food_torta_gialla_senza_glassa_da_ricetta \
+  --name-it="Torta gialla, preparata da ricetta, senza glassa" \
+  --matrix-id=torta_gialla_senza_glassa_da_ricetta --matrix-description-it="Torta gialla (con tuorlo d'uovo), preparata in casa, senza glassa" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda a base di succo d'arancia — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_arancia_bevanda` (nuovo, zero occorrenze — distinto dalle voci `food_succo_arancia_*` già pronte/eseguite, che sono tutte succo al 100% o concentrati; questa è una "bevanda" non al 100% succo, FDC diverso). FDC ID 169044 (**SR Legacy**, "Beverages, Orange juice drink" — pagina `getfoodfacts.com/food/beverages-orange-juice-drink-169044` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 54kcal/100g, proteine 0,2g, grassi 0g, carboidrati 13,4g, fibra 0,2g, calcio 2mg, ferro 0,11mg, zinco 0,02mg, magnesio 3mg, rame 0,018mg, selenio 0µg, vitamina C 15mg, folato 4µg, B12 0µg, vitamina K 0µg, beta-carotene 7µg, alfa-carotene 1µg, beta-criptoxantina 37µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; convenzione bevande a base di succo). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca per def. PRD §4.9). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169044 --food-id=food_succo_arancia_bevanda \
+  --name-it="Bevanda a base di succo d'arancia" \
+  --matrix-id=succo_arancia_bevanda --matrix-description-it="Bevanda a base di succo d'arancia (non succo al 100%)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169044 --food-id=food_succo_arancia_bevanda \
+  --name-it="Bevanda a base di succo d'arancia" \
+  --matrix-id=succo_arancia_bevanda --matrix-description-it="Bevanda a base di succo d'arancia (non succo al 100%)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Patatine chips bianche ristrutturate, cotte al forno — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_bianche_ristrutturate_forno` (nuovo, zero occorrenze). FDC ID 169046 (**SR Legacy**, "Snacks, potato chips, white, restructured, baked" — pagina `getfoodfacts.com/food/snacks-potato-chips-white-restructured-baked-169046` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 469kcal/100g, proteine 5g, grassi 18,2g, carboidrati 71,4g, fibra 4,8g, calcio 125mg, ferro 0,8mg, zinco 0,45mg, magnesio 43mg, rame 0,1mg, selenio 8,1µg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina K 7,2µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata, da purea ricostituita). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `baseline-cooking-state=baked` (esplicitamente "baked", non fritte).
+
+```
+npm run add-food -- --fdc-id=169046 --food-id=food_patatine_chips_bianche_ristrutturate_forno \
+  --name-it="Patatine chips bianche ristrutturate, cotte al forno" \
+  --matrix-id=patatine_chips_bianche_ristrutturate_forno --matrix-description-it="Patatine chips preformate da purea di patate disidratata, cotte al forno (non fritte)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169046 --food-id=food_patatine_chips_bianche_ristrutturate_forno \
+  --name-it="Patatine chips bianche ristrutturate, cotte al forno" \
+  --matrix-id=patatine_chips_bianche_ristrutturate_forno --matrix-description-it="Patatine chips preformate da purea di patate disidratata, cotte al forno (non fritte)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Fondant ricoperto di cioccolato dolce — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_fondente_fondant_ricoperto` (nuovo, zero occorrenze). FDC ID 167978 (**SR Legacy**, "Candies, sweet chocolate coated fondant" — pagina `foodstruct.com/food/candies-sweetchocolatecoatedfondant` con FDC 167978 esplicito nel riferimento). **14/17 nutrienti**: energia 366kcal/100g, proteine 2,2g, grassi 9,3g, carboidrati 80,4g, fibra 2,1g, calcio 17mg, ferro 1,6mg, zinco 0,45mg, magnesio 63mg, rame 0,43mg, selenio 1,6µg, vitamina C 0mg, folato 3µg, B12 0µg, vitamina K 2,1µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; prodotto più vicino disponibile). **Categoria dieta**: `plant_non_fruit` (B12 0µg e calcio 17mg basso, coerenti con cioccolato senza latte). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=167978 --food-id=food_cioccolato_fondente_fondant_ricoperto \
+  --name-it="Fondant ricoperto di cioccolato dolce" \
+  --matrix-id=cioccolato_fondente_fondant_ricoperto --matrix-description-it="Ripieno di fondant (zucchero) ricoperto di cioccolato dolce" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167978 --food-id=food_cioccolato_fondente_fondant_ricoperto \
+  --name-it="Fondant ricoperto di cioccolato dolce" \
+  --matrix-id=cioccolato_fondente_fondant_ricoperto --matrix-description-it="Ripieno di fondant (zucchero) ricoperto di cioccolato dolce" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Succo d'arancia, light, senza polpa — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_arancia_light_senza_polpa` (nuovo, zero occorrenze). FDC ID 173178 (**SR Legacy**, "Beverages, Orange juice, light, No pulp" — pagina `foodstruct.com/food/beverages-orangejuice-light-nopulp` con FDC 173178 esplicito nel riferimento). **14/17 nutrienti**: energia 21kcal/100g, proteine 0,21g, grassi 0g, carboidrati 5,4g, fibra 0g, calcio 0mg, ferro 0mg, zinco 0,02mg, magnesio 10mg, rame 0,02mg, selenio 0µg, vitamina C 30mg, folato 10µg, B12 0µg, vitamina K 0µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; convenzione bevande a base di succo). **Categoria dieta**: `plant_non_fruit` (bevanda a ridotto contenuto calorico, non frutta fresca). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173178 --food-id=food_succo_arancia_light_senza_polpa \
+  --name-it="Succo d'arancia, light, senza polpa" \
+  --matrix-id=succo_arancia_light_senza_polpa --matrix-description-it="Bevanda a base di succo d'arancia a ridotto contenuto calorico (light), senza polpa" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173178 --food-id=food_succo_arancia_light_senza_polpa \
+  --name-it="Succo d'arancia, light, senza polpa" \
+  --matrix-id=succo_arancia_light_senza_polpa --matrix-description-it="Bevanda a base di succo d'arancia a ridotto contenuto calorico (light), senza polpa" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Patatine stick (julienne), fritte — preparato 2026-12-13 dal task (336° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_stick_fritte` (nuovo, zero occorrenze). FDC ID 168854 (**SR Legacy**, "Snacks, potato sticks" — pagina `getfoodfacts.com/food/snacks-potato-sticks-168854` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 522kcal/100g, proteine 6,7g, grassi 34,4g, carboidrati 53,3g, fibra 3,4g, calcio 18mg, ferro 2,27mg, zinco 0,99mg, magnesio 64mg, rame 0,32mg, selenio 8,1µg, vitamina C 47,3mg, folato 40µg, B12 0µg, vitamina K 22,1µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=168854 --food-id=food_patatine_stick_fritte \
+  --name-it="Patatine stick (julienne), fritte" \
+  --matrix-id=patatine_stick_fritte --matrix-description-it="Snack di patata tagliata a fiammifero/stick, fritta" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168854 --food-id=food_patatine_stick_fritte \
+  --name-it="Patatine stick (julienne), fritte" \
+  --matrix-id=patatine_stick_fritte --matrix-description-it="Snack di patata tagliata a fiammifero/stick, fritta" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Torta snack, ripiena di crema, pan di spagna — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_snack_crema_sponge` (nuovo, zero occorrenze). FDC ID 174943 (**SR Legacy**, "Cake, snack cakes, creme-filled, sponge" — pagina `foodstruct.com/food/cake-snackcakes-creme-filled-sponge` con riferimento esplicito a `fdc.nal.usda.gov/food-details/174943`). **14/17 nutrienti**: energia 374kcal/100g, proteine 3,5g, grassi 12g, carboidrati 64g, fibra 1g, calcio 24mg, ferro 1,4mg, zinco 0,6mg, magnesio 8mg, rame 0,15mg, selenio 3,5µg, vitamina C 0,1mg, folato 38µg, B12 0,19µg, vitamina K 9,7µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
