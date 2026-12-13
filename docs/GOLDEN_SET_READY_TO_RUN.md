@@ -14,6 +14,510 @@
 
 ---
 
+### Torta snack, ripiena di crema, pan di spagna — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_snack_crema_sponge` (nuovo, zero occorrenze). FDC ID 174943 (**SR Legacy**, "Cake, snack cakes, creme-filled, sponge" — pagina `foodstruct.com/food/cake-snackcakes-creme-filled-sponge` con riferimento esplicito a `fdc.nal.usda.gov/food-details/174943`). **14/17 nutrienti**: energia 374kcal/100g, proteine 3,5g, grassi 12g, carboidrati 64g, fibra 1g, calcio 24mg, ferro 1,4mg, zinco 0,6mg, magnesio 8mg, rame 0,15mg, selenio 3,5µg, vitamina C 0,1mg, folato 38µg, B12 0,19µg, vitamina K 9,7µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa convenzione delle altre torte snack con crema/glassa già preparate). **Categoria dieta**: `egg_dairy` (torta snack con crema, latte/uova tipici). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174943 --food-id=food_torta_snack_crema_sponge \
+  --name-it="Torta snack, ripiena di crema, pan di spagna" \
+  --matrix-id=torta_snack_crema_sponge --matrix-description-it="Torta snack confezionata, tipo pan di spagna, ripiena di crema" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174943 --food-id=food_torta_snack_crema_sponge \
+  --name-it="Torta snack, ripiena di crema, pan di spagna" \
+  --matrix-id=torta_snack_crema_sponge --matrix-description-it="Torta snack confezionata, tipo pan di spagna, ripiena di crema" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Succo OCEAN SPRAY, Diet Cranberry Juice — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_diet_cranberry_ocean_spray` (nuovo, zero occorrenze). FDC ID 171896 (**SR Legacy**, "Beverages, OCEAN SPRAY, Diet Cranberry Juice" — pagina `getfoodfacts.com/food/beverages-ocean-spray-diet-cranberry-juice-171896` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 4kcal/100g, proteine 0,07g, grassi 0g, carboidrati 0,8g, fibra 0,6g, calcio 3mg, ferro 0,04mg, zinco 0,03mg, magnesio 1mg, rame 0,009mg, selenio 0µg, vitamina C 39,1mg, folato 4µg (DFE 8µg), B12 0µg, vitamina K 0µg, beta-carotene 15µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle bevande OCEAN SPRAY già preparate). **Categoria dieta**: `plant_non_fruit` (bevanda a base di succo, non frutta fresca per def. PRD §4.9). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171896 --food-id=food_succo_diet_cranberry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Diet Cranberry Juice" \
+  --matrix-id=succo_diet_cranberry_ocean_spray --matrix-description-it="Bevanda dietetica a base di succo di mirtillo rosso, a ridotto contenuto calorico (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171896 --food-id=food_succo_diet_cranberry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Diet Cranberry Juice" \
+  --matrix-id=succo_diet_cranberry_ocean_spray --matrix-description-it="Bevanda dietetica a base di succo di mirtillo rosso, a ridotto contenuto calorico (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Patatine chips multicereali, da patate disidratate — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_multigrano` (nuovo, zero occorrenze). FDC ID 174804 (**SR Legacy**, "Snacks, potato chips, made from dried potatoes (preformed), multigrain" — pagina `getfoodfacts.com/food/snacks-potato-chips-made-from-dried-potatoes-preformed-multigrain-174804` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 505kcal/100g, proteine 5,3g, grassi 24,7g, carboidrati 65,3g, fibra 2,7g, calcio 26mg, ferro 0,85mg, zinco 0,91mg, magnesio 40mg, rame 0,14mg, selenio 8,4µg, vitamina C 0,7mg, folato 16µg, B12 0µg, vitamina K 7,3µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata, convenzione delle chips preformate già preparate). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=174804 --food-id=food_patatine_chips_multigrano \
+  --name-it="Patatine chips multicereali, da patate disidratate" \
+  --matrix-id=patatine_chips_multigrano --matrix-description-it="Patatine chips preformate da patate disidratate, multicereali" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae
+```
+```
+npm run add-food -- --fdc-id=174804 --food-id=food_patatine_chips_multigrano \
+  --name-it="Patatine chips multicereali, da patate disidratate" \
+  --matrix-id=patatine_chips_multigrano --matrix-description-it="Patatine chips preformate da patate disidratate, multicereali" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply
+```
+
+---
+
+### Zuppa di pollo con pasta, da mix secco, preparata con acqua — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_pollo_noodle_mix_secco_acqua` (nuovo, zero occorrenze). FDC ID 172925 (**SR Legacy**, "Soup, chicken noodle, dry, mix, prepared with water" — pagina `getfoodfacts.com/food/soup-chicken-noodle-dry-mix-prepared-with-water-172925` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 23kcal/100g, proteine 0,84g, grassi 0,55g, carboidrati 3,67g, fibra 0,1g, calcio 2mg, ferro 0,2mg, zinco 0,08mg, magnesio 3mg, rame 0,014mg, selenio 3,8µg, vitamina C 0mg, folato 7µg, B12 0,02µg, vitamina K 1,4µg, beta-carotene 5µg, alfa-carotene 1µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_zuppa_di_pollo_crema` (eseguita; stessa categoria merceologica, zuppa di pollo in scatola/mix). **Categoria dieta**: `meat_fish` (zuppa a base di pollo, mix da preparare con pasta). **is-heme-iron**. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172925 --food-id=food_zuppa_pollo_noodle_mix_secco_acqua \
+  --name-it="Zuppa di pollo con pasta, da mix secco, preparata con acqua" \
+  --matrix-id=zuppa_pollo_noodle_mix_secco_acqua --matrix-description-it="Zuppa di pollo con pasta (noodle), da mix secco, preparata con acqua" \
+  --baseline-cooking-state=cooked \
+  --is-heme-iron --analogy-food-id=food_zuppa_di_pollo_crema \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172925 --food-id=food_zuppa_pollo_noodle_mix_secco_acqua \
+  --name-it="Zuppa di pollo con pasta, da mix secco, preparata con acqua" \
+  --matrix-id=zuppa_pollo_noodle_mix_secco_acqua --matrix-description-it="Zuppa di pollo con pasta (noodle), da mix secco, preparata con acqua" \
+  --baseline-cooking-state=cooked \
+  --is-heme-iron --analogy-food-id=food_zuppa_di_pollo_crema \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Cioccolato al latte con cereali soffiati — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cioccolato_al_latte_riso_soffiato` (nuovo, zero occorrenze). FDC ID 168755 (**SR Legacy**, "Candies, milk chocolate, with rice cereal" — pagina `getfoodfacts.com/food/candies-milk-chocolate-with-rice-cereal-168755` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 511kcal/100g, proteine 7,64g, grassi 29,4g, carboidrati 59,7g, fibra 3,3g, calcio 187mg, ferro 2,65mg, zinco 2,29mg, magnesio 62mg, rame 0,49mg, selenio 4,6µg, vitamina C 0,6mg, folato 18µg, B12 0,8µg, vitamina K 5,7µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa matrice, cioccolato al latte). **Categoria dieta**: `egg_dairy` (cioccolato al latte, calcio 187mg e B12 0,8µg confermano la matrice lattiero-casearia). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168755 --food-id=food_cioccolato_al_latte_riso_soffiato \
+  --name-it="Cioccolato al latte con cereali soffiati" \
+  --matrix-id=cioccolato_al_latte_riso_soffiato --matrix-description-it="Cioccolato al latte con cereali soffiati (riso), tipo candy bar" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168755 --food-id=food_cioccolato_al_latte_riso_soffiato \
+  --name-it="Cioccolato al latte con cereali soffiati" \
+  --matrix-id=cioccolato_al_latte_riso_soffiato --matrix-description-it="Cioccolato al latte con cereali soffiati (riso), tipo candy bar" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta snack, non al cioccolato, con glassa o ripieno, grassi ridotti, con fibra aggiunta — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_snack_glassa_lowfat_fibra` (nuovo, zero occorrenze). FDC ID 171839 (**SR Legacy**, "Cake, snack cakes, not chocolate, with icing or filling, low-fat, with added fiber" — pagina `foodstruct.com/food/cake-snackcakes-notchocolate-withicingorfilling-low-fat-withaddedfiber` con riferimento esplicito a `fdc.nal.usda.gov/food-details/171839`). **14/17 nutrienti**: energia 412kcal/100g, proteine 3,7g, grassi 11g, carboidrati 74g, fibra 15g, calcio 223mg, ferro 1,3mg, zinco 0,49mg, magnesio 11mg, rame 0,07mg, selenio 22µg, vitamina C 0mg, folato 75µg, B12 0,22µg, vitamina K 6,3µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa convenzione delle torte snack con crema/glassa già preparate). **Categoria dieta**: `egg_dairy` (torta snack con glassa/ripieno, latte/uova tipici). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=171839 --food-id=food_torta_snack_glassa_lowfat_fibra \
+  --name-it="Torta snack, non al cioccolato, con glassa o ripieno, grassi ridotti, con fibra aggiunta" \
+  --matrix-id=torta_snack_glassa_lowfat_fibra --matrix-description-it="Torta snack confezionata, non al cioccolato, con glassa o ripieno, a ridotto contenuto di grassi, con fibra aggiunta" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171839 --food-id=food_torta_snack_glassa_lowfat_fibra \
+  --name-it="Torta snack, non al cioccolato, con glassa o ripieno, grassi ridotti, con fibra aggiunta" \
+  --matrix-id=torta_snack_glassa_lowfat_fibra --matrix-description-it="Torta snack confezionata, non al cioccolato, con glassa o ripieno, a ridotto contenuto di grassi, con fibra aggiunta" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Succo OCEAN SPRAY, Light Cranberry — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_light_cranberry_ocean_spray` (nuovo, zero occorrenze). FDC ID 174148 (**SR Legacy**, "Beverages, OCEAN SPRAY, Light Cranberry" — pagina `getfoodfacts.com/food/beverages-ocean-spray-light-cranberry-174148` dedicata, FDC confermato esplicitamente). **16/17 nutrienti**: energia 19kcal/100g, proteine 0,22g, grassi 0,01g, carboidrati 4,72g, fibra 0,7g, calcio 3mg, ferro 0,07mg, zinco 0,02mg, magnesio 1mg, rame 0,015mg, selenio 0µg, vitamina C 0,8mg, B12 0µg, vitamina K 0,1µg, beta-carotene 15µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Mancante: folato (non riportato dalla fonte).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle bevande OCEAN SPRAY già preparate). **Categoria dieta**: `plant_non_fruit` (bevanda a base di succo). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174148 --food-id=food_succo_light_cranberry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Light Cranberry" \
+  --matrix-id=succo_light_cranberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso, light (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174148 --food-id=food_succo_light_cranberry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Light Cranberry" \
+  --matrix-id=succo_light_cranberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso, light (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torrone con mandorle — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torrone_mandorle` (nuovo, zero occorrenze). FDC ID 169060 (**SR Legacy**, "Candies, nougat, with almonds" — pagina `getfoodfacts.com/food/candies-nougat-with-almonds-169060` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 398kcal/100g, proteine 3,33g, grassi 1,67g, carboidrati 92,4g, fibra 3,3g, calcio 32mg, ferro 0,59mg, zinco 0,42mg, magnesio 32mg, rame 0,13mg, selenio 2,6µg, vitamina C 0,3mg, folato 5µg, B12 0,01µg, vitamina K 0µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 1,0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_albume_uovo_raw` (eseguito; torrone tradizionale a base di albume d'uovo montato e zucchero, stesso schema già usato per `food_divinity_dolce_uova_ricetta`). **Categoria dieta**: `egg_dairy` (albume d'uovo nella meringa di base). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169060 --food-id=food_torrone_mandorle \
+  --name-it="Torrone con mandorle" \
+  --matrix-id=torrone_mandorle --matrix-description-it="Torrone (nougat) con mandorle" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169060 --food-id=food_torrone_mandorle \
+  --name-it="Torrone con mandorle" \
+  --matrix-id=torrone_mandorle --matrix-description-it="Torrone (nougat) con mandorle" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta pan di spagna, prodotta commercialmente — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_pan_di_spagna_commerciale` (nuovo, zero occorrenze). FDC ID 172706 (**SR Legacy**, "Cake, sponge, commercially prepared" — pagina `foodstruct.com/food/cake-sponge-commerciallyprepared` con riferimento esplicito a `fdc.nal.usda.gov/food-details/172706`). **14/17 nutrienti**: energia 290kcal/100g, proteine 5,4g, grassi 2,7g, carboidrati 61g, fibra 0,5g, calcio 70mg, ferro 2,7mg, zinco 0,51mg, magnesio 11mg, rame 0,06mg, selenio 9,1µg, vitamina C 0mg, folato 47µg, B12 0,24µg, vitamina K 0,2µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa convenzione delle torte a base di uova/latte già preparate). **Categoria dieta**: `egg_dairy` (pan di spagna, uova/latte tipici). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=172706 --food-id=food_torta_pan_di_spagna_commerciale \
+  --name-it="Torta pan di spagna, prodotta commercialmente" \
+  --matrix-id=torta_pan_di_spagna_commerciale --matrix-description-it="Torta tipo pan di spagna, prodotta commercialmente" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172706 --food-id=food_torta_pan_di_spagna_commerciale \
+  --name-it="Torta pan di spagna, prodotta commercialmente" \
+  --matrix-id=torta_pan_di_spagna_commerciale --matrix-description-it="Torta tipo pan di spagna, prodotta commercialmente" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Succo OCEAN SPRAY, Light Cranberry Raspberry — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_light_cranberry_raspberry_ocean_spray` (nuovo, zero occorrenze). FDC ID 174136 (**SR Legacy**, "Beverages, OCEAN SPRAY, Light Cranberry and Raspberry Flavored Juice" — pagina `getfoodfacts.com/food/beverages-ocean-spray-light-cranberry-and-raspberry-flavored-juice-174136` dedicata, FDC confermato esplicitamente). **16/17 nutrienti**: energia 26kcal/100g, proteine 0,73g, grassi 0g, carboidrati 5,77g, fibra 0,7g, calcio 4mg, ferro 0,04mg, zinco 0,02mg, magnesio 3mg, rame 0,009mg, selenio 0µg, vitamina C 32,9mg, B12 0µg, vitamina K 0,1µg, beta-carotene 0µg, alfa-carotene 31µg, beta-criptoxantina 0µg. Mancante: folato (non riportato dalla fonte).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle bevande OCEAN SPRAY già preparate). **Categoria dieta**: `plant_non_fruit` (bevanda a base di succo). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174136 --food-id=food_succo_light_cranberry_raspberry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Light Cranberry Raspberry" \
+  --matrix-id=succo_light_cranberry_raspberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e lampone, light (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174136 --food-id=food_succo_light_cranberry_raspberry_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Light Cranberry Raspberry" \
+  --matrix-id=succo_light_cranberry_raspberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e lampone, light (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Patatine chips senza grassi con olestra, da patate disidratate — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_disidratate_senza_grassi_olestra` (nuovo, zero occorrenze). FDC ID 168864 (**SR Legacy**, "Snacks, potato chips, made from dried potatoes, fat-free, made with olestra" — pagina `getfoodfacts.com/food/snacks-potato-chips-made-from-dried-potatoes-fat-free-made-with-olestra-168864` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 253kcal/100g, proteine 5,06g, grassi 0,93g, carboidrati 56g, fibra 7,3g, calcio 20mg, ferro 1,14mg, zinco 0,78mg, magnesio 48mg, rame 0,17mg, selenio 2,9µg, vitamina C 109mg, folato 67µg, B12 0µg, vitamina K 329µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti; vitamina K 329µg molto elevata, coerente con olestra che trattiene vitamine liposolubili aggiunte dal produttore).
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata, già usata per la variante non disidratata con olestra del 334° lotto). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=168864 --food-id=food_patatine_chips_disidratate_senza_grassi_olestra \
+  --name-it="Patatine chips senza grassi con olestra, da patate disidratate" \
+  --matrix-id=patatine_chips_disidratate_senza_grassi_olestra --matrix-description-it="Patatine chips preformate da patate disidratate, senza grassi, prodotte con olestra" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae
+```
+```
+npm run add-food -- --fdc-id=168864 --food-id=food_patatine_chips_disidratate_senza_grassi_olestra \
+  --name-it="Patatine chips senza grassi con olestra, da patate disidratate" \
+  --matrix-id=patatine_chips_disidratate_senza_grassi_olestra --matrix-description-it="Patatine chips preformate da patate disidratate, senza grassi, prodotte con olestra" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply
+```
+
+---
+
+### Caramella barretta alle arachidi — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_barretta_arachidi` (nuovo, zero occorrenze). FDC ID 169585 (**SR Legacy**, "Candies, peanut bar" — pagina `getfoodfacts.com/food/candies-peanut-bar-169585` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 522kcal/100g, proteine 15,5g, grassi 33,7g, carboidrati 47,4g, fibra 4,1g, calcio 78mg, ferro 0,97mg, zinco 3,94mg, magnesio 110mg, rame 0,77mg, selenio 4,7µg, vitamina C 0mg, folato 75µg, B12 0µg, vitamina K 0µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti; B12 0µg conferma assenza di ingredienti lattiero-caseari significativi).
+- **Analogia**: `food_arachidi_raw` (eseguito; profilo minerale coerente con una barretta ad alto contenuto di arachidi, zinco 3,94mg e magnesio 110mg). **Categoria dieta**: `plant_non_fruit` (arachidi/sciroppo, B12 0µg esclude latticini/uova). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169585 --food-id=food_caramelle_barretta_arachidi \
+  --name-it="Caramella barretta alle arachidi" \
+  --matrix-id=caramelle_barretta_arachidi --matrix-description-it="Barretta di caramella alle arachidi" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_arachidi_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169585 --food-id=food_caramelle_barretta_arachidi \
+  --name-it="Caramella barretta alle arachidi" \
+  --matrix-id=caramelle_barretta_arachidi --matrix-description-it="Barretta di caramella alle arachidi" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_arachidi_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta pan di spagna, preparata da ricetta — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_pan_di_spagna_da_ricetta` (nuovo, zero occorrenze). FDC ID 172707 (**SR Legacy**, "Cake, sponge, prepared from recipe" — pagina `getfoodfacts.com/food/cake-sponge-prepared-from-recipe-172707` dedicata, FDC confermato esplicitamente). **13/17 nutrienti**: energia 297kcal/100g, proteine 7,3g, grassi 4,3g, carboidrati 57,7g, calcio 42mg, ferro 1,58mg, zinco 0,59mg, magnesio 9mg, rame 0,056mg, selenio 18,5µg, vitamina C 0mg, folato 39µg (DFE 53µg), B12 0,37µg. Mancanti: fibra (non dichiarata in etichetta), vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa convenzione delle torte a base di uova/latte già preparate, distinta dalla variante commerciale FDC172706 preparata in questo stesso lotto). **Categoria dieta**: `egg_dairy` (pan di spagna da ricetta, proteine 7,3g e B12 0,37µg confermano uova/latte in quantità rilevante). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=172707 --food-id=food_torta_pan_di_spagna_da_ricetta \
+  --name-it="Torta pan di spagna, preparata da ricetta" \
+  --matrix-id=torta_pan_di_spagna_da_ricetta --matrix-description-it="Torta tipo pan di spagna, preparata da ricetta" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172707 --food-id=food_torta_pan_di_spagna_da_ricetta \
+  --name-it="Torta pan di spagna, preparata da ricetta" \
+  --matrix-id=torta_pan_di_spagna_da_ricetta --matrix-description-it="Torta tipo pan di spagna, preparata da ricetta" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Succo OCEAN SPRAY, Light Cranberry Concord Grape — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_light_cranberry_concord_grape_ocean_spray` (nuovo, zero occorrenze). FDC ID 174150 (**SR Legacy**, "Beverages, OCEAN SPRAY, Light Cranberry, Concord Grape" — pagina `getfoodfacts.com/food/beverages-ocean-spray-light-cranberry-concord-grape-174150` dedicata, FDC confermato esplicitamente). **16/17 nutrienti**: energia 23kcal/100g, proteine 0,36g, grassi 0,02g, carboidrati 5,78g, fibra 0,7g, calcio 4mg, ferro 0,06mg, zinco 0,02mg, magnesio 1mg, rame 0,015mg, selenio 0µg, vitamina C 34,1mg, B12 0µg, vitamina K 0,1µg, beta-carotene 15µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Mancante: folato (non riportato dalla fonte).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle bevande OCEAN SPRAY già preparate). **Categoria dieta**: `plant_non_fruit` (bevanda a base di succo). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174150 --food-id=food_succo_light_cranberry_concord_grape_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Light Cranberry Concord Grape" \
+  --matrix-id=succo_light_cranberry_concord_grape_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e uva Concord, light (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174150 --food-id=food_succo_light_cranberry_concord_grape_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, Light Cranberry Concord Grape" \
+  --matrix-id=succo_light_cranberry_concord_grape_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e uva Concord, light (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Patatine chips a ridotto contenuto di grassi, da patate disidratate — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_patatine_chips_disidratate_grassi_ridotti` (nuovo, zero occorrenze). FDC ID 167553 (**SR Legacy**, "Snacks, potato chips, made from dried potatoes, reduced fat" — pagina `getfoodfacts.com/food/snacks-potato-chips-made-from-dried-potatoes-reduced-fat-167553` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 502kcal/100g, proteine 4,56g, grassi 26,1g, carboidrati 64,8g, fibra 3,2g, calcio 29mg, ferro 1,11mg, zinco 0,70mg, magnesio 45mg, rame 0,15mg, selenio 2,9µg, vitamina C 12mg, folato 27µg, B12 0µg, vitamina K 7,2µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata, convenzione delle chips preformate già preparate). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=167553 --food-id=food_patatine_chips_disidratate_grassi_ridotti \
+  --name-it="Patatine chips a ridotto contenuto di grassi, da patate disidratate" \
+  --matrix-id=patatine_chips_disidratate_grassi_ridotti --matrix-description-it="Patatine chips preformate da patate disidratate, a ridotto contenuto di grassi" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae
+```
+```
+npm run add-food -- --fdc-id=167553 --food-id=food_patatine_chips_disidratate_grassi_ridotti \
+  --name-it="Patatine chips a ridotto contenuto di grassi, da patate disidratate" \
+  --matrix-id=patatine_chips_disidratate_grassi_ridotti --matrix-description-it="Patatine chips preformate da patate disidratate, a ridotto contenuto di grassi" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply
+```
+
+---
+
+### Croccante di arachidi (peanut brittle), da ricetta — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caramelle_peanut_brittle_da_ricetta` (nuovo, zero occorrenze). FDC ID 169586 (**SR Legacy**, "Candies, peanut brittle, prepared-from-recipe" — pagina `getfoodfacts.com/food/candies-peanut-brittle-prepared-from-recipe-169586` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 486kcal/100g, proteine 7,57g, grassi 19g, carboidrati 71,2g, fibra 2,5g, calcio 27mg, ferro 1,22mg, zinco 0,87mg, magnesio 42mg, rame 0,25mg, selenio 2,6µg, vitamina C 0mg, folato 46µg, B12 0,01µg, vitamina K 0,4µg, beta-carotene 9µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti; B12 0,01µg traccia indica presenza di burro nella ricetta tradizionale).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa convenzione usata per i dolci a base di burro/zucchero con tracce di B12, es. fudge al burro di arachidi). **Categoria dieta**: `egg_dairy` (traccia di B12 attribuibile al burro della ricetta tradizionale). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=169586 --food-id=food_caramelle_peanut_brittle_da_ricetta \
+  --name-it="Croccante di arachidi (peanut brittle), da ricetta" \
+  --matrix-id=caramelle_peanut_brittle_da_ricetta --matrix-description-it="Croccante di arachidi (peanut brittle), preparato da ricetta" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169586 --food-id=food_caramelle_peanut_brittle_da_ricetta \
+  --name-it="Croccante di arachidi (peanut brittle), da ricetta" \
+  --matrix-id=caramelle_peanut_brittle_da_ricetta --matrix-description-it="Croccante di arachidi (peanut brittle), preparato da ricetta" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Scrapple di maiale — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_scrapple_di_maiale` (nuovo, zero occorrenze). FDC ID 172969 (**SR Legacy**, "Scrapple, pork" — pagina `foodstruct.com/food/scrapple` con riferimento esplicito a `fdc.nal.usda.gov/food-details/172969`). **13/17 nutrienti**: energia 213kcal/100g, proteine 8,1g, grassi 14g, carboidrati 14g, fibra 0,3g, calcio 7mg, ferro 1,9mg, zinco 1,1mg, magnesio 13mg, rame 0,21mg, selenio 17µg, vitamina C 2,5mg, folato 5µg, B12 0,31µg, vitamina K 3,4µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguito; stesso gruppo merceologico, prodotto di maiale trasformato). **Categoria dieta**: `meat_fish` (maiale, carne). **is-heme-iron**. `baseline-cooking-state=cooked` (prodotto venduto pronto da affettare/friggere, valori riferiti al prodotto come tipicamente consumato).
+
+```
+npm run add-food -- --fdc-id=172969 --food-id=food_scrapple_di_maiale \
+  --name-it="Scrapple di maiale" \
+  --matrix-id=scrapple_di_maiale --matrix-description-it="Scrapple (pasticcio di maiale e farina di mais), tipico della cucina Pennsylvania Dutch" \
+  --baseline-cooking-state=cooked \
+  --is-heme-iron --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172969 --food-id=food_scrapple_di_maiale \
+  --name-it="Scrapple di maiale" \
+  --matrix-id=scrapple_di_maiale --matrix-description-it="Scrapple (pasticcio di maiale e farina di mais), tipico della cucina Pennsylvania Dutch" \
+  --baseline-cooking-state=cooked \
+  --is-heme-iron --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Zuppa di pollo con verdure, patate e formaggio — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_pollo_verdura_patata_formaggio` (nuovo, zero occorrenze). FDC ID 172892 (**SR Legacy**, "Soup, chicken vegetable with potato and cheese, chunky, ready-to-serve" — pagina `getfoodfacts.com/food/soup-chicken-vegetable-with-potato-and-cheese-chunky-ready-to-serve-172892` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 65kcal/100g, proteine 1,16g, grassi 4,46g, carboidrati 5,2g, fibra 0,3g, calcio 15mg, ferro 0,16mg, zinco 0,16mg, magnesio 5mg, rame 0,04mg, selenio 3,7µg, vitamina C 4mg, folato 9µg, B12 0,02µg, vitamina K 2,3µg, beta-carotene 186µg, alfa-carotene 77µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_zuppa_di_pollo_crema` (eseguita; stessa categoria merceologica, zuppa di pollo pronta in scatola). **Categoria dieta**: `meat_fish` (contiene pollo: non vegetariana nonostante il formaggio, coerente con lo schema a 4 categorie). **is-heme-iron**. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172892 --food-id=food_zuppa_pollo_verdura_patata_formaggio \
+  --name-it="Zuppa di pollo con verdure, patate e formaggio" \
+  --matrix-id=zuppa_pollo_verdura_patata_formaggio --matrix-description-it="Zuppa di pollo con verdure, patate e formaggio, pronta da consumare" \
+  --baseline-cooking-state=cooked \
+  --is-heme-iron --analogy-food-id=food_zuppa_di_pollo_crema \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172892 --food-id=food_zuppa_pollo_verdura_patata_formaggio \
+  --name-it="Zuppa di pollo con verdure, patate e formaggio" \
+  --matrix-id=zuppa_pollo_verdura_patata_formaggio --matrix-description-it="Zuppa di pollo con verdure, patate e formaggio, pronta da consumare" \
+  --baseline-cooking-state=cooked \
+  --is-heme-iron --analogy-food-id=food_zuppa_di_pollo_crema \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Praline di noci pecan, da ricetta — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_praline_pecan_da_ricetta` (nuovo, zero occorrenze). FDC ID 168791 (**SR Legacy**, "Candies, praline, prepared-from-recipe" — pagina `foodstruct.com/food/praline` con riferimento esplicito a `fdc.nal.usda.gov/food-details/168791`). **14/17 nutrienti**: energia 485kcal/100g, proteine 3,3g, grassi 26g, carboidrati 60g, fibra 3,5g, calcio 43mg, ferro 1,3mg, zinco 1,7mg, magnesio 49mg, rame 0,49mg, selenio 1,8µg, vitamina C 0,3mg, folato 6µg, B12 0µg, vitamina K 1,3µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_noci_pecan_raw` (eseguito; ingrediente caratterizzante, zinco 1,7mg e magnesio 49mg coerenti con alto contenuto di pecan). **Categoria dieta**: `plant_non_fruit` (noci pecan/zucchero, B12 0µg esclude latticini/uova in quantità rilevante). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168791 --food-id=food_praline_pecan_da_ricetta \
+  --name-it="Praline di noci pecan, da ricetta" \
+  --matrix-id=praline_pecan_da_ricetta --matrix-description-it="Praline (dolce a base di noci pecan e zucchero), preparate da ricetta" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_noci_pecan_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168791 --food-id=food_praline_pecan_da_ricetta \
+  --name-it="Praline di noci pecan, da ricetta" \
+  --matrix-id=praline_pecan_da_ricetta --matrix-description-it="Praline (dolce a base di noci pecan e zucchero), preparate da ricetta" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_noci_pecan_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta bianca da ricetta con glassa al cocco — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_bianca_glassa_cocco_da_ricetta` (nuovo, zero occorrenze). FDC ID 172698 (**SR Legacy**, "Cake, white, prepared from recipe with coconut frosting" — pagina `getfoodfacts.com/food/cake-white-prepared-from-recipe-with-coconut-frosting-172698` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 356kcal/100g, proteine 4,4g, grassi 10,3g, carboidrati 63,2g, fibra 1g, calcio 90mg, ferro 1,16mg, zinco 0,33mg, magnesio 12mg, rame 0,067mg, selenio 10,7µg, vitamina C 0,1mg, folato 31µg (DFE 51µg), B12 0,06µg, vitamina K 4,1µg, beta-carotene 1µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; stessa convenzione delle torte a base di uova/latte già preparate). **Categoria dieta**: `egg_dairy` (torta da ricetta con glassa, uova/latte tipici). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=172698 --food-id=food_torta_bianca_glassa_cocco_da_ricetta \
+  --name-it="Torta bianca da ricetta con glassa al cocco" \
+  --matrix-id=torta_bianca_glassa_cocco_da_ricetta --matrix-description-it="Torta bianca, preparata da ricetta, con glassa al cocco" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172698 --food-id=food_torta_bianca_glassa_cocco_da_ricetta \
+  --name-it="Torta bianca da ricetta con glassa al cocco" \
+  --matrix-id=torta_bianca_glassa_cocco_da_ricetta --matrix-description-it="Torta bianca, preparata da ricetta, con glassa al cocco" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Succo OCEAN SPRAY, White Cranberry Peach — preparato 2026-12-13 dal task (335° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_white_cranberry_peach_ocean_spray` (nuovo, zero occorrenze). FDC ID 174149 (**SR Legacy**, "Beverages, OCEAN SPRAY, White Cranberry Peach" — pagina `getfoodfacts.com/food/beverages-ocean-spray-white-cranberry-peach-174149` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 45kcal/100g, proteine 0,13g, grassi 0,01g, carboidrati 11,9g, fibra 0,6g, calcio 3mg, ferro 0,05mg, zinco 0,03mg, magnesio 2mg, rame 0,009mg, selenio 0µg, vitamina C 27,1mg, folato 4µg (DFE 8µg), B12 0µg, vitamina K 0,1µg, beta-carotene 20µg, alfa-carotene 0µg, beta-criptoxantina 0µg. Tutti e 17 i nutrienti riportati (compresi gli zeri espliciti).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle bevande OCEAN SPRAY già preparate). **Categoria dieta**: `plant_non_fruit` (bevanda a base di succo). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174149 --food-id=food_succo_white_cranberry_peach_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, White Cranberry Peach" \
+  --matrix-id=succo_white_cranberry_peach_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso bianco e pesca (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174149 --food-id=food_succo_white_cranberry_peach_ocean_spray \
+  --name-it="Succo OCEAN SPRAY, White Cranberry Peach" \
+  --matrix-id=succo_white_cranberry_peach_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso bianco e pesca (marca OCEAN SPRAY)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Patatine fritte in sacchetto, leggermente salate — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_patatine_chips_leggermente_salate` (nuovo, zero occorrenze). FDC ID 174805 (**SR Legacy**, "Snacks, potato chips, lightly salted" — pagina `foodstruct.com/food/snacks-potatochips-lightlysalted` con FDC 174805 esplicito). **14/17 nutrienti**: energia 560kcal/100g, proteine 6,7g, grassi 35g, carboidrati 54g, fibra 4,2g, calcio 24mg, ferro 1,4mg, zinco 1,5mg, magnesio 62mg, rame 0,3mg, selenio 7,8µg, vitamina C 27mg, folato 58µg, B12 0µg, vitamina K 22µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (fonte riporta solo vitamina A totale, pari a 0).
