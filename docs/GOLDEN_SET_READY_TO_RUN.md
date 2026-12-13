@@ -14,6 +14,353 @@
 
 ---
 
+### Bevanda Cola, Classica — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cola_classica` (nuovo, zero occorrenze). FDC ID 174852 "Beverages, carbonated, cola, regular" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**, quasi tutti espliciti a 0: energia 42,0kcal/100g, carboidrati 10,4g, calcio 1,00mg, ferro 0,020mg, zinco 0,090mg, rame 0,0070mg, selenio 0,10µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda analcolica, nessun ingrediente animale, stessa convenzione già usata per ZEVIA cola). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+- **Varianti non riprese**: FDC175093 "fast-food cola" e FDC174851 "cola, without caffeine" → stesso prodotto base, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=174852 --food-id=food_bevanda_cola_classica \
+  --name-it="Bevanda Cola, Classica" \
+  --matrix-id=bevanda_cola_classica --matrix-description-it="Bevanda cola, analcolica, gassata" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174852 --food-id=food_bevanda_cola_classica \
+  --name-it="Bevanda Cola, Classica" \
+  --matrix-id=bevanda_cola_classica --matrix-description-it="Bevanda cola, analcolica, gassata" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda Ginger Ale — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_ginger_ale` (nuovo, zero occorrenze). FDC ID 174846 "Beverages, carbonated, ginger ale" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 34,0kcal/100g, carboidrati 8,76g, calcio 3,00mg, ferro 0,18mg, zinco 0,050mg, magnesio 1,00mg, rame 0,018mg, selenio 0,10µg, resto esplicito a 0.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda analcolica gassata, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174846 --food-id=food_bevanda_ginger_ale \
+  --name-it="Bevanda Ginger Ale" \
+  --matrix-id=bevanda_ginger_ale --matrix-description-it="Bevanda gassata allo zenzero" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174846 --food-id=food_bevanda_ginger_ale \
+  --name-it="Bevanda Ginger Ale" \
+  --matrix-id=bevanda_ginger_ale --matrix-description-it="Bevanda gassata allo zenzero" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda Gassata all'Uva (Grape Soda) — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_soda_uva` (nuovo, zero occorrenze). FDC ID 173203 "Beverages, carbonated, grape soda" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **14/17 nutrienti**: energia 43,0kcal/100g, carboidrati 11,2g, calcio 3,00mg, ferro 0,080mg, zinco 0,070mg, magnesio 1,00mg, rame 0,022mg, resto esplicito a 0. **Mancanti**: vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati sulla pagina).
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda analcolica gassata al gusto d'uva, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173203 --food-id=food_bevanda_soda_uva \
+  --name-it="Bevanda Gassata all'Uva (Grape Soda)" \
+  --matrix-id=bevanda_soda_uva --matrix-description-it="Bevanda gassata al gusto d'uva" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173203 --food-id=food_bevanda_soda_uva \
+  --name-it="Bevanda Gassata all'Uva (Grape Soda)" \
+  --matrix-id=bevanda_soda_uva --matrix-description-it="Bevanda gassata al gusto d'uva" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda Gassata Limeade, Alta Caffeina — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_limeade_alta_caffeina` (nuovo, zero occorrenze). FDC ID 171875 "Beverages, carbonated, limeade, high caffeine" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 17,0kcal/100g, carboidrati 4,11g, grassi 0,11g, calcio 2,00mg, ferro 0,030mg, zinco 0,010mg, rame 0,0060mg, resto esplicito a 0.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; bevanda analcolica gassata, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=171875 --food-id=food_bevanda_limeade_alta_caffeina \
+  --name-it="Bevanda Gassata Limeade, Alta Caffeina" \
+  --matrix-id=bevanda_limeade_alta_caffeina --matrix-description-it="Bevanda gassata al lime, alta caffeina (tipo soft drink energizzante)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171875 --food-id=food_bevanda_limeade_alta_caffeina \
+  --name-it="Bevanda Gassata Limeade, Alta Caffeina" \
+  --matrix-id=bevanda_limeade_alta_caffeina --matrix-description-it="Bevanda gassata al lime, alta caffeina (tipo soft drink energizzante)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Latte di Mandorla, Dolcificato, Gusto Vaniglia, Pronto da Bere — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_latte_mandorla_vaniglia_zuccherato` (nuovo, zero occorrenze). FDC ID 168751 "Beverages, almond milk, sweetened, vanilla flavor, ready-to-drink" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 38,0kcal/100g, proteine 0,42g, grassi 1,04g, carboidrati 6,59g, fibra 0,40g, calcio 188mg, ferro 0,30mg, zinco 0,63mg, magnesio 7,00mg, rame 0,017mg, selenio 0,10µg, folato 1,00µg, B12 1,25µg (fortificato, non da fonte animale), vitamina C 0mg esplicito, vitamina K 0µg, beta-carotene 0µg, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_latte_di_soia_raw` (eseguito; stessa logica già usata per le altre bevande di mandorla di questo lotto). **Categoria dieta**: `plant_non_fruit` (bevanda vegetale, vegana — B12 è fortificazione, non ingrediente animale). `botanical-family=Rosaceae`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=168751 --food-id=food_latte_mandorla_vaniglia_zuccherato \
+  --name-it="Latte di Mandorla, Dolcificato, Gusto Vaniglia, Pronto da Bere" \
+  --matrix-id=latte_mandorla_vaniglia_zuccherato --matrix-description-it="Latte di mandorla dolcificato, gusto vaniglia, pronto da bere" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_latte_di_soia_raw \
+  --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168751 --food-id=food_latte_mandorla_vaniglia_zuccherato \
+  --name-it="Latte di Mandorla, Dolcificato, Gusto Vaniglia, Pronto da Bere" \
+  --matrix-id=latte_mandorla_vaniglia_zuccherato --matrix-description-it="Latte di mandorla dolcificato, gusto vaniglia, pronto da bere" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_latte_di_soia_raw \
+  --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Biscotti di Pasta Frolla al Burro, con Pecan, Commerciali — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_frolla_pecan` (nuovo, zero occorrenze). FDC ID 174968 "Cookies, shortbread, commercially prepared, pecan" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **14/17 nutrienti**: energia 542kcal/100g, proteine 4,90g, grassi 32,5g, carboidrati 58,3g, fibra 1,80g, calcio 30,0mg, ferro 2,43mg, zinco 0,58mg, magnesio 18,0mg, rame 0,15mg, selenio 3,20µg, folato 63,0µg, B12 0,010µg, vitamina C 0mg esplicito. **Mancanti**: vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; convenzione già in uso per dolci/biscotti da forno con latticini/burro). **Categoria dieta**: `egg_dairy` (biscotto di pasta frolla al burro, non vegano). `baseline-cooking-state=baked`.
+- **Variante non ripresa**: FDC174087 "shortbread, reduced fat" → variante a grassi ridotti dello stesso prodotto, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=174968 --food-id=food_biscotto_frolla_pecan \
+  --name-it="Biscotti di Pasta Frolla al Burro, con Pecan, Commerciali" \
+  --matrix-id=biscotto_frolla_pecan --matrix-description-it="Biscotti di pasta frolla al burro con pecan, commerciali" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174968 --food-id=food_biscotto_frolla_pecan \
+  --name-it="Biscotti di Pasta Frolla al Burro, con Pecan, Commerciali" \
+  --matrix-id=biscotto_frolla_pecan --matrix-description-it="Biscotti di pasta frolla al burro con pecan, commerciali" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotti Cialda allo Zucchero con Crema, Classici — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_cialda_zucchero_crema` (nuovo, zero occorrenze). FDC ID 172736 "Cookies, sugar wafers with creme filling, regular" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 502kcal/100g, proteine 3,84g, grassi 23,2g, carboidrati 70,6g, fibra 1,60g, calcio 27,0mg, ferro 3,73mg, zinco 0,43mg, magnesio 16,0mg, rame 0,066mg, selenio 3,70µg, folato 77,0µg, B12 0µg esplicito, vitamina C 0mg esplicito, vitamina K 2,10µg, beta-carotene 0µg esplicito, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; convenzione già in uso per dolci/biscotti da forno con latticini/burro). **Categoria dieta**: `egg_dairy` (crema con ingredienti lattiero-caseari, non vegano). `baseline-cooking-state=baked`.
+- **Varianti non riprese**: FDC174088 "sugar wafer, chocolate-covered" e FDC174970 "sugar wafer, with creme filling, sugar free" → stesso prodotto base, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=172736 --food-id=food_biscotto_cialda_zucchero_crema \
+  --name-it="Biscotti Cialda allo Zucchero con Crema, Classici" \
+  --matrix-id=biscotto_cialda_zucchero_crema --matrix-description-it="Biscotti cialda allo zucchero con crema, classici" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172736 --food-id=food_biscotto_cialda_zucchero_crema \
+  --name-it="Biscotti Cialda allo Zucchero con Crema, Classici" \
+  --matrix-id=biscotto_cialda_zucchero_crema --matrix-description-it="Biscotti cialda allo zucchero con crema, classici" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Zuppa di Pomodoro e Riso, in Scatola (Condensata) — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_pomodoro_riso` (nuovo, zero occorrenze). FDC ID 171557 "Soup, tomato rice, canned, condensed" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 93,0kcal/100g, proteine 1,64g, grassi 2,12g, carboidrati 17,1g, fibra 1,30g, calcio 18,0mg, ferro 0,62mg, zinco 0,40mg, magnesio 4,00mg, rame 0,10mg, selenio 1,80µg, folato 11,0µg, B12 0µg esplicito, vitamina C 11,5mg, vitamina K 3,00µg, beta-carotene 248µg, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_zuppa_di_pomodoro` (eseguita; stessa base di pomodoro). **Categoria dieta**: `plant_non_fruit` (B12 0µg esplicito, nessuna evidenza di latticini, stessa logica già usata per la vellutata di pomodoro in questo lotto). `baseline-cooking-state=cooked`.
+- **Variante non ripresa**: FDC172920 "tomato rice, prepared with equal volume water" → diluizione dello stesso prodotto condensato, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=171557 --food-id=food_zuppa_pomodoro_riso \
+  --name-it="Zuppa di Pomodoro e Riso, in Scatola (Condensata)" \
+  --matrix-id=zuppa_pomodoro_riso --matrix-description-it="Zuppa di pomodoro e riso, condensata" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_zuppa_di_pomodoro \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171557 --food-id=food_zuppa_pomodoro_riso \
+  --name-it="Zuppa di Pomodoro e Riso, in Scatola (Condensata)" \
+  --matrix-id=zuppa_pomodoro_riso --matrix-description-it="Zuppa di pomodoro e riso, condensata" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_zuppa_di_pomodoro \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Zuppa di Pomodoro, Pronta (Preparata con Acqua), Commerciale — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_pomodoro_commerciale` (nuovo, zero occorrenze). FDC ID 171176 "Soup, tomato, canned, prepared with equal volume water, commercial" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 32,0kcal/100g, proteine 0,71g, grassi 0,21g, carboidrati 7,45g, fibra 0,50g, calcio 8,00mg, ferro 0,29mg, zinco 0,090mg, magnesio 7,00mg, rame 0,029mg, selenio 1,50µg, folato 0µg esplicito, B12 0µg esplicito, vitamina C 6,30mg, vitamina K 1,50µg, beta-carotene 115µg, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_zuppa_di_pomodoro` (eseguita; stessa base di pomodoro). **Categoria dieta**: `plant_non_fruit` (B12 0µg esplicito, nessuna evidenza di latticini). `baseline-cooking-state=cooked`.
+- **Varianti non riprese**: FDC171587 "condensed, reduced sodium", FDC174546 "prepared with equal volume low fat (2%) milk", FDC174569 "dry mix, prepared with water", FDC171591 "low sodium, with water" → stesso prodotto base (diluizione/riformulazione sale/grassi), vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=171176 --food-id=food_zuppa_pomodoro_commerciale \
+  --name-it="Zuppa di Pomodoro, Pronta (Preparata con Acqua), Commerciale" \
+  --matrix-id=zuppa_pomodoro_commerciale --matrix-description-it="Zuppa di pomodoro commerciale, pronta, preparata con acqua" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_zuppa_di_pomodoro \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171176 --food-id=food_zuppa_pomodoro_commerciale \
+  --name-it="Zuppa di Pomodoro, Pronta (Preparata con Acqua), Commerciale" \
+  --matrix-id=zuppa_pomodoro_commerciale --matrix-description-it="Zuppa di pomodoro commerciale, pronta, preparata con acqua" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_zuppa_di_pomodoro \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Ghiacciolo al Gusto Arancia (Juice Type) — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ghiacciolo_arancia` (nuovo, zero occorrenze). FDC ID 168113 "Frozen novelties, juice type, orange" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 95,0kcal/100g, proteine 0,50g, grassi 0g esplicito, carboidrati 23,2g, fibra 0,10g, calcio 9,00mg, ferro 0,47mg, zinco 0,020mg, magnesio 8,00mg, rame 0,022mg, selenio 0,10µg, folato 18,0µg, B12 0µg esplicito, vitamina C 25,7mg, vitamina K 0,10µg, beta-carotene 12,0µg, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; ghiacciolo a base di succo di frutta, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit` (ghiacciolo surgelato, non frutta fresca). `baseline-cooking-state=frozen`.
+- **Varianti non riprese**: FDC169638 "ice type, lime", FDC168132 "pop, with low calorie sweetener", FDC170259 "sugar free, orange/cherry/grape POPSICLE", FDC170255 "juice type, POPSICLE SCRIBBLERS" → stesso prodotto base (ghiacciolo succo di frutta, altri gusti/marche/riformulazioni), vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=168113 --food-id=food_ghiacciolo_arancia \
+  --name-it="Ghiacciolo al Gusto Arancia (Juice Type)" \
+  --matrix-id=ghiacciolo_arancia --matrix-description-it="Ghiacciolo a base di succo di frutta, gusto arancia" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168113 --food-id=food_ghiacciolo_arancia \
+  --name-it="Ghiacciolo al Gusto Arancia (Juice Type)" \
+  --matrix-id=ghiacciolo_arancia --matrix-description-it="Ghiacciolo a base di succo di frutta, gusto arancia" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Gelato allo Yogurt alla Vaniglia, Soft-Serve — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gelato_yogurt_vaniglia` (nuovo, zero occorrenze). FDC ID 168815 "Frozen yogurts, vanilla, soft-serve" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 159kcal/100g, proteine 4,00g, grassi 5,60g, carboidrati 24,2g, fibra 0g esplicito, calcio 143mg, ferro 0,30mg, zinco 0,42mg, magnesio 14,0mg, rame 0,040mg, selenio 3,30µg, folato 6,00µg, B12 0,29µg, vitamina C 0,80mg, vitamina K 0,30µg, beta-carotene 11,0µg, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; dessert a base di latte/yogurt). **Categoria dieta**: `egg_dairy` (yogurt, latticino — B12 e calcio significativi confermano). `baseline-cooking-state=frozen`.
+- **Variante non ripresa**: FDC168848 "frozen yogurts, chocolate, soft-serve" → variante di forma (soft-serve) del gusto cioccolato già eseguito come `food_gelato_yogurt_cioccolato` (FDC168104, non soft-serve), vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=168815 --food-id=food_gelato_yogurt_vaniglia \
+  --name-it="Gelato allo Yogurt alla Vaniglia, Soft-Serve" \
+  --matrix-id=gelato_yogurt_vaniglia --matrix-description-it="Gelato allo yogurt alla vaniglia, soft-serve" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168815 --food-id=food_gelato_yogurt_vaniglia \
+  --name-it="Gelato allo Yogurt alla Vaniglia, Soft-Serve" \
+  --matrix-id=gelato_yogurt_vaniglia --matrix-description-it="Gelato allo yogurt alla vaniglia, soft-serve" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Burro di Mele (Apple Butter) — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_burro_di_mele` (nuovo, zero occorrenze). FDC ID 168816 "Fruit butters, apple" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 173kcal/100g, proteine 0,39g, grassi 0,30g, carboidrati 42,5g, fibra 1,50g, calcio 14,0mg, ferro 0,31mg, zinco 0,060mg, magnesio 4,00mg, rame 0,080mg, selenio 0,40µg, folato 1,00µg, B12 0µg esplicito, vitamina C 0,60mg, vitamina K 0,90µg, beta-carotene 9,00µg, altri carotenoidi provitamina A: beta-criptoxantina 9,00µg, alfa-carotene 0µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa frutta, stesso botanical-family). **Categoria dieta**: `plant_non_fruit` (spalmabile di mela cotta/concentrata, non frutta fresca — rientra nella definizione restrittiva fresh_fruit solo per frutta fresca). `botanical-family=Rosaceae`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=168816 --food-id=food_burro_di_mele \
+  --name-it="Burro di Mele (Apple Butter)" \
+  --matrix-id=burro_di_mele --matrix-description-it="Burro di mele, spalmabile di mele cotte e concentrate" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168816 --food-id=food_burro_di_mele \
+  --name-it="Burro di Mele (Apple Butter)" \
+  --matrix-id=burro_di_mele --matrix-description-it="Burro di mele, spalmabile di mele cotte e concentrate" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_succo_di_mela_raw \
+  --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Ghiacciolo all'Ananas e Cocco — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ghiacciolo_ananas_cocco` (nuovo, zero occorrenze). FDC ID 168847 "Frozen novelties, ice type, pineapple-coconut" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **14/17 nutrienti**: energia 113kcal/100g, grassi 2,60g, carboidrati 23,9g, fibra 0,70g, calcio 0mg esplicito, ferro 3,53mg, zinco 0,11mg, magnesio 5,00mg, rame 0,044mg, selenio 0,90µg, folato 1,00µg, B12 0µg esplicito, vitamina C 13,2mg, proteine 0g esplicito. **Mancanti**: vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati).
+- **Analogia**: `food_latte_di_cocco_raw` (eseguito; componente di cocco nel prodotto). **Categoria dieta**: `plant_non_fruit` (ghiacciolo ananas-cocco, B12 0µg esplicito, nessun latticino — non frutta fresca). `baseline-cooking-state=frozen`.
+
+```
+npm run add-food -- --fdc-id=168847 --food-id=food_ghiacciolo_ananas_cocco \
+  --name-it="Ghiacciolo all'Ananas e Cocco" \
+  --matrix-id=ghiacciolo_ananas_cocco --matrix-description-it="Ghiacciolo surgelato all'ananas e cocco" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_latte_di_cocco_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168847 --food-id=food_ghiacciolo_ananas_cocco \
+  --name-it="Ghiacciolo all'Ananas e Cocco" \
+  --matrix-id=ghiacciolo_ananas_cocco --matrix-description-it="Ghiacciolo surgelato all'ananas e cocco" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_latte_di_cocco_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Ghiacciolo alla Frutta con Crema (Juice with Cream) — preparato 2026-12-13 dal task (344° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ghiacciolo_crema_succo` (nuovo, zero occorrenze). FDC ID 167721 "Frozen novelties, juice type, juice with cream" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 115kcal/100g, proteine 1,41g, grassi 1,41g, carboidrati 24,1g, fibra 0,10g, calcio 141mg, ferro 0,28mg, zinco 0,27mg, magnesio 9,00mg, rame 0,013mg, selenio 0,80µg, folato 11,0µg, B12 0,14µg, vitamina C 21,2mg, vitamina K 0,20µg, beta-carotene 59,0µg, altri carotenoidi provitamina A 0µg espliciti.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; componente lattiero-caseario — calcio 141mg e B12 0,14µg confermano presenza di crema/latte). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=frozen`.
+
+```
+npm run add-food -- --fdc-id=167721 --food-id=food_ghiacciolo_crema_succo \
+  --name-it="Ghiacciolo alla Frutta con Crema (Juice with Cream)" \
+  --matrix-id=ghiacciolo_crema_succo --matrix-description-it="Ghiacciolo surgelato alla frutta con crema" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167721 --food-id=food_ghiacciolo_crema_succo \
+  --name-it="Ghiacciolo alla Frutta con Crema (Juice with Cream)" \
+  --matrix-id=ghiacciolo_crema_succo --matrix-description-it="Ghiacciolo surgelato alla frutta con crema" \
+  --baseline-cooking-state=frozen \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Biscotti all'Avena con Uvetta — preparato 2026-12-13 dal task (343° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_biscotto_avena_uvetta` (nuovo, zero occorrenze). FDC ID 174963 "Cookies, oatmeal, with raisins" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **12/17 nutrienti**: energia 441kcal/100g, proteine 5,86g, grassi 15,8g, carboidrati 69,0g, fibra 3,30g, calcio 28,0mg, ferro 2,30mg, zinco 0,65mg, magnesio 34,0mg, rame 0,14mg, selenio 5,90µg, folato 35,0µg. **Mancanti**: B12, vitamina C, vitamina K, beta-carotene, altri carotenoidi provitamina A (non riportati).
