@@ -14,6 +14,28 @@
 
 ---
 
+### Salsiccia di tacchino e maiale, fresca, sfusa, a patty o link, cotta — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_salsiccia_tacchino_maiale_fresca_cotta` (nuovo, zero occorrenze). FDC ID 167694 (**SR Legacy**, "Sausage, turkey and pork, fresh, bulk, patty or link, cooked" — pagina `foodstruct.com/food/turkeyandporksausage-fresh-bulk-pattyorlink-cooked` con FDC 167694 esplicito). **14/17 nutrienti**: energia 307kcal/100g, proteine 23g, grassi 23g, carboidrati 0,7g, fibra 0g, calcio 32mg, ferro 1,6mg, zinco 3,2mg, magnesio 19mg, rame 0,15mg, selenio 21µg, vitamina C 1,1mg, folato 4µg, B12 1,3µg, vitamina K 5,7µg. Mancanti: beta-carotene, alfa-carotene, beta-criptoxantina (non riportati dalla fonte).
+- **Analogia**: `food_salsiccia_polacca_cotta` (eseguita, lotto 45 — salsiccia mista cotta, stessa categoria merceologica). **Categoria dieta**: `meat_fish` (tacchino e maiale, carne). `is-heme-iron` (carne). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167694 --food-id=food_salsiccia_tacchino_maiale_fresca_cotta \
+  --name-it="Salsiccia di tacchino e maiale, fresca, sfusa, a patty o link, cotta" \
+  --matrix-id=salsiccia_tacchino_maiale_fresca_cotta --matrix-description-it="Salsiccia fresca di tacchino e maiale, sfusa, a patty o link, cotta" \
+  --baseline-cooking-state=cooked --is-heme-iron --analogy-food-id=food_salsiccia_polacca_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167694 --food-id=food_salsiccia_tacchino_maiale_fresca_cotta \
+  --name-it="Salsiccia di tacchino e maiale, fresca, sfusa, a patty o link, cotta" \
+  --matrix-id=salsiccia_tacchino_maiale_fresca_cotta --matrix-description-it="Salsiccia fresca di tacchino e maiale, sfusa, a patty o link, cotta" \
+  --baseline-cooking-state=cooked --is-heme-iron --analogy-food-id=food_salsiccia_polacca_cotta \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Bevanda OCEAN SPRAY, Cran-Energy, Cranberry Energy Juice Drink — preparato 2026-12-13 dal task (334° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_succo_cran_energy_ocean_spray` (nuovo, zero occorrenze). FDC ID 174816 (**SR Legacy**, "Beverages, OCEAN SPRAY, Cran-Energy, Cranberry Energy Juice Drink" — pagina `getfoodfacts.com/food/beverages-ocean-spray-cran-energy-cranberry-energy-juice-drink-174816` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 15,0kcal/100g, proteine 0g, grassi 0g, carboidrati 3,75g, fibra 0g, calcio 0mg, ferro 0mg, zinco 0,010mg, magnesio 2,00mg, rame 0,010mg, selenio 0µg, vitamina C 25,0mg, folato 0µg, B12 1,25µg (fortificazione tipica delle bevande "energy"), vitamina K 0,10µg, beta-carotene 0µg, alfa-carotene 0µg, beta-criptoxantina 0µg.
