@@ -14,6 +14,254 @@
 
 ---
 
+### Zuppa di Funghi e Orzo, in Scatola (Condensata) — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_funghi_orzo` (nuovo, zero occorrenze). FDC ID 171154 "Soup, mushroom barley, canned, condensed" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **12/17 nutrienti**: energia 61,0kcal/100g, proteine 1,50g, grassi 1,80g, carboidrati 9,60g, calcio 10,0mg, ferro 0,40mg, zinco 0,40mg, magnesio 7,00mg, rame 0,16mg, folato 5,00µg, B12 0µg esplicito, vitamina C 0mg esplicito. **Mancanti**: fibra, selenio, vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati sulla pagina).
+- **Analogia**: `food_zuppa_vegetariana_di_verdure` (eseguito; zuppa a base vegetale/cereali). **Categoria dieta**: `plant_non_fruit` (B12 esplicito 0 — indizio coerente con assenza di carne/brodo animale —, nessuna carne nel nome/descrizione, ricetta tradizionale è vegetariana). `baseline-cooking-state=cooked`.
+- **Variante non ripresa**: FDC 172914 "mushroom barley, prepared with equal volume water" → ⚠ variante di questo food_id, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=171154 --food-id=food_zuppa_funghi_orzo \
+  --name-it="Zuppa di Funghi e Orzo, in Scatola (Condensata)" \
+  --matrix-id=zuppa_funghi_orzo --matrix-description-it="Zuppa di funghi e orzo, in scatola (condensata)" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_zuppa_vegetariana_di_verdure \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171154 --food-id=food_zuppa_funghi_orzo \
+  --name-it="Zuppa di Funghi e Orzo, in Scatola (Condensata)" \
+  --matrix-id=zuppa_funghi_orzo --matrix-description-it="Zuppa di funghi e orzo, in scatola (condensata)" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_zuppa_vegetariana_di_verdure \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Biscotto Senza Glutine, Sandwich al Cioccolato con Crema — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_senza_glutine_cioccolato_crema` (nuovo, zero occorrenze). FDC ID 171857 "Cookies, gluten-free, chocolate sandwich, with creme filling" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti** (molti espliciti a 0): energia 474kcal/100g, proteine 2,19g, grassi 17,9g, carboidrati 76,0g, fibra 2,50g, calcio 19,0mg, ferro 2,81mg, zinco 0,66mg, magnesio 40,0mg, rame 0,26mg, selenio 0µg esplicito, folato 0µg esplicito, B12 0µg esplicito, vitamina C 0mg esplicito, vitamina K 25,6µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto a base di cialde al cioccolato con crema, stessa logica già usata per `food_stick_biscotto_cioccolato` e per il biscotto sandwich standard già eseguiti in questa pipeline). **Categoria dieta**: `egg_dairy` (per coerenza con lo stesso tipo di prodotto già classificato in precedenza). `baseline-cooking-state=baked`.
+- **Varianti non riprese**: FDC 171858 "chocolate wafer", FDC 171859 "lemon wafer", FDC 171860 "vanilla sandwich, with creme filling" → ⚠ varianti della stessa linea senza glutine, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=171857 --food-id=food_biscotto_senza_glutine_cioccolato_crema \
+  --name-it="Biscotto Senza Glutine, Sandwich al Cioccolato con Crema" \
+  --matrix-id=biscotto_senza_glutine_cioccolato_crema --matrix-description-it="Biscotto sandwich senza glutine, cialde al cioccolato con ripieno di crema" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171857 --food-id=food_biscotto_senza_glutine_cioccolato_crema \
+  --name-it="Biscotto Senza Glutine, Sandwich al Cioccolato con Crema" \
+  --matrix-id=biscotto_senza_glutine_cioccolato_crema --matrix-description-it="Biscotto sandwich senza glutine, cialde al cioccolato con ripieno di crema" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotto allo Zenzero (Gingersnap) — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_zenzero` (nuovo, zero occorrenze). FDC ID 174956 "Cookies, gingersnaps" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 416kcal/100g, proteine 5,60g, grassi 9,80g, carboidrati 76,9g, fibra 2,20g, calcio 77,0mg, ferro 6,40mg, zinco 0,55mg, magnesio 49,0mg, rame 0,30mg, selenio 5,10µg, folato 87,0µg (145µg DFE), B12 0µg esplicito, vitamina C 0mg esplicito, vitamina K 2,50µg, beta-carotene 1,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_melassa` (eseguito; la melassa è l'ingrediente caratterizzante del gingersnap, oltre allo zenzero). **Categoria dieta**: `egg_dairy` (impasto da forno, tipicamente con burro/uovo). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174956 --food-id=food_biscotto_zenzero \
+  --name-it="Biscotto allo Zenzero (Gingersnap)" \
+  --matrix-id=biscotto_zenzero --matrix-description-it="Biscotto croccante allo zenzero e melassa" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_melassa \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174956 --food-id=food_biscotto_zenzero \
+  --name-it="Biscotto allo Zenzero (Gingersnap)" \
+  --matrix-id=biscotto_zenzero --matrix-description-it="Biscotto croccante allo zenzero e melassa" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_melassa \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Chips di Yucca (Manioca), Salate — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_chips_yucca_salati` (nuovo, zero occorrenze). FDC ID 173152 "Snacks, yucca (cassava) chips, salted" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **11/17 nutrienti**: energia 515kcal/100g, proteine 1,34g, grassi 25,9g, carboidrati 69,2g, fibra 3,70g, calcio 52,0mg, ferro 0,72mg, zinco 0,85mg, magnesio 46,0mg, rame 0,12mg, selenio 4,90µg, vitamina K 5,30µg. **Mancanti**: folato, B12, vitamina C, beta-carotene, alfa-carotene, beta-criptoxantina (la pagina elenca 85 nutrienti ma questi sei non compaiono).
+- **Analogia**: `food_manioca_cruda_raw` (eseguito; stessa radice, qui fritta e salata). **Categoria dieta**: `plant_non_fruit` (chips di radice, nessun ingrediente animale). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=173152 --food-id=food_chips_yucca_salati \
+  --name-it="Chips di Yucca (Manioca), Salate" \
+  --matrix-id=chips_yucca_salati --matrix-description-it="Chips fritte di yucca/manioca, salate" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_manioca_cruda_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173152 --food-id=food_chips_yucca_salati \
+  --name-it="Chips di Yucca (Manioca), Salate" \
+  --matrix-id=chips_yucca_salati --matrix-description-it="Chips fritte di yucca/manioca, salate" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_manioca_cruda_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Chips di Verdure Miste, Fritte — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_chips_verdure_miste` (nuovo, zero occorrenze). FDC ID 174791 "Snacks, vegetable chips, HAIN CELESTIAL GROUP, TERRA CHIPS" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 517kcal/100g, proteine 4,13g, grassi 29,8g, carboidrati 58,0g, fibra 10,9g, calcio 79,0mg, ferro 1,64mg, zinco 1,15mg, magnesio 86,0mg, rame 0,43mg, selenio 3,20µg, folato 87,0µg, B12 0µg esplicito, vitamina C 12,1mg, vitamina K 44,5µg, beta-carotene 1138µg, alfa-carotene 1,00µg, beta-criptoxantina 41,0µg.
+- **Analogia**: `food_patatine_fritte_fast_food` (eseguito; chips di radici/tuberi fritte, stessa logica di frittura). **Categoria dieta**: `plant_non_fruit` (chips di verdure/radici, nessun ingrediente animale). `baseline-cooking-state=fried`, `carotenoid-matrix-state=cooked_or_disrupted` (fritto, carotenoidi elevati da radici colorate tipo patata dolce/barbabietola).
+
+```
+npm run add-food -- --fdc-id=174791 --food-id=food_chips_verdure_miste \
+  --name-it="Chips di Verdure Miste, Fritte" \
+  --matrix-id=chips_verdure_miste --matrix-description-it="Chips fritte di radici/tuberi misti (patata dolce, taro, barbabietola ecc.)" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_patatine_fritte_fast_food \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174791 --food-id=food_chips_verdure_miste \
+  --name-it="Chips di Verdure Miste, Fritte" \
+  --matrix-id=chips_verdure_miste --matrix-description-it="Chips fritte di radici/tuberi misti (patata dolce, taro, barbabietola ecc.)" \
+  --baseline-cooking-state=fried \
+  --analogy-food-id=food_patatine_fritte_fast_food \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Biscotto della Fortuna — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_della_fortuna` (nuovo, zero occorrenze). FDC ID 172722 "Cookies, fortune" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 378kcal/100g, proteine 4,20g, grassi 2,70g, carboidrati 84,0g, fibra 1,60g, calcio 12,0mg, ferro 1,44mg, zinco 0,17mg, magnesio 7,00mg, rame 0,060mg, selenio 2,90µg, folato 66,0µg, B12 0,010µg, vitamina C 0mg esplicito, vitamina K 1,10µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_albume_uovo_raw` (eseguito; impasto a base di albume d'uovo, zucchero e farina, senza burro — tipico del fortune cookie, grasso totale molto basso 2,70g/100g coerente). **Categoria dieta**: `egg_dairy` (contiene albume d'uovo). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=172722 --food-id=food_biscotto_della_fortuna \
+  --name-it="Biscotto della Fortuna" \
+  --matrix-id=biscotto_della_fortuna --matrix-description-it="Biscotto croccante a base di albume d'uovo, zucchero e farina (fortune cookie)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172722 --food-id=food_biscotto_della_fortuna \
+  --name-it="Biscotto della Fortuna" \
+  --matrix-id=biscotto_della_fortuna --matrix-description-it="Biscotto croccante a base di albume d'uovo, zucchero e farina (fortune cookie)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_albume_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotto Ripieno di Fichi — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_fichi` (nuovo, zero occorrenze). FDC ID 172721 "Cookies, fig bars" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 348kcal/100g, proteine 3,70g, grassi 7,30g, carboidrati 70,9g, fibra 4,60g, calcio 64,0mg, ferro 2,90mg, zinco 0,39mg, magnesio 27,0mg, rame 0,15mg, selenio 3,30µg, folato 35,0µg, B12 0,090µg, vitamina C 0,30mg, vitamina K 5,80µg, beta-carotene 1,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_fichi_secchi_raw` (eseguito; ripieno di fichi essiccati, stessa base botanica). **Categoria dieta**: `egg_dairy` (impasto da forno, tipicamente con burro). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=172721 --food-id=food_biscotto_fichi \
+  --name-it="Biscotto Ripieno di Fichi" \
+  --matrix-id=biscotto_fichi --matrix-description-it="Biscotto da forno con ripieno di fichi (tipo Fig Newton)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_fichi_secchi_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172721 --food-id=food_biscotto_fichi \
+  --name-it="Biscotto Ripieno di Fichi" \
+  --matrix-id=biscotto_fichi --matrix-description-it="Biscotto da forno con ripieno di fichi (tipo Fig Newton)" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_fichi_secchi_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Zuppa Minestrone, in Scatola (Chunky, Pronta al Consumo) — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_minestrone` (nuovo, zero occorrenze). FDC ID 171550 "Soup, minestrone, canned, chunky, ready-to-serve" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 53,0kcal/100g, proteine 2,13g, grassi 1,17g, carboidrati 8,64g, fibra 2,40g, calcio 25,0mg, ferro 0,74mg, zinco 0,60mg, magnesio 6,00mg, rame 0,10mg, selenio 2,20µg, folato 22,0µg (28,0µg DFE), B12 0µg esplicito, vitamina C 2,00mg, vitamina K 3,20µg, beta-carotene 885µg, alfa-carotene 370µg, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_zuppa_vegetariana_di_verdure` (eseguito; zuppa di verdure miste, stessa logica). **Categoria dieta**: `plant_non_fruit` (minestrone = zuppa di verdure/legumi/pasta, nessun ingrediente animale indicato sulla pagina). `baseline-cooking-state=cooked`, `carotenoid-matrix-state=cooked_or_disrupted` (coerente con i valori di beta/alfa-carotene elevati da pomodoro/carote).
+- **Varianti non riprese**: FDC 171153 "condensed", FDC 172913 "prepared with equal volume water", FDC 174530 "reduced sodium, ready-to-serve" → ⚠ varianti di questo food_id, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=171550 --food-id=food_zuppa_minestrone \
+  --name-it="Zuppa Minestrone, in Scatola (Chunky, Pronta al Consumo)" \
+  --matrix-id=zuppa_minestrone --matrix-description-it="Zuppa minestrone di verdure, pasta e legumi, in scatola" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_zuppa_vegetariana_di_verdure \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171550 --food-id=food_zuppa_minestrone \
+  --name-it="Zuppa Minestrone, in Scatola (Chunky, Pronta al Consumo)" \
+  --matrix-id=zuppa_minestrone --matrix-description-it="Zuppa minestrone di verdure, pasta e legumi, in scatola" \
+  --baseline-cooking-state=cooked \
+  --analogy-food-id=food_zuppa_vegetariana_di_verdure \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Trail Mix con Gocce di Cioccolato, Noci e Semi Salati — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_trail_mix_cioccolato_salato` (nuovo, zero occorrenze). FDC ID 167969 "Snacks, trail mix, regular, with chocolate chips, salted nuts and seeds" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 484kcal/100g, proteine 14,2g, grassi 31,9g, carboidrati 44,9g, fibra 5,00g, calcio 109mg, ferro 3,39mg, zinco 3,14mg, magnesio 161mg, rame 0,84mg, selenio 15,4µg, folato 52,0µg, B12 0µg esplicito, vitamina C 1,30mg, vitamina K 6,50µg, beta-carotene 6,00µg, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito. La pagina non riporta un elenco ingredienti dettagliato (tipi di noci/semi non specificati).
+- **Analogia**: `food_noci_miste_tostate_salate` (eseguito; stesso mix di noci/semi salati, qui con l'aggiunta di gocce di cioccolato). **Categoria dieta**: `egg_dairy` (le gocce di cioccolato contengono tipicamente latte; nessun ingrediente di carne/pesce). `baseline-cooking-state=raw` (snack pronto al consumo, non ulteriormente cotto).
+- **Variante non ripresa**: FDC 170655 "with chocolate chips, unsalted nuts and seeds" → ⚠ variante di questo food_id, vedi coda del turno.
+
+```
+npm run add-food -- --fdc-id=167969 --food-id=food_trail_mix_cioccolato_salato \
+  --name-it="Trail Mix con Gocce di Cioccolato, Noci e Semi Salati" \
+  --matrix-id=trail_mix_cioccolato_salato --matrix-description-it="Mix di noci, semi salati e gocce di cioccolato (trail mix)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_noci_miste_tostate_salate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167969 --food-id=food_trail_mix_cioccolato_salato \
+  --name-it="Trail Mix con Gocce di Cioccolato, Noci e Semi Salati" \
+  --matrix-id=trail_mix_cioccolato_salato --matrix-description-it="Mix di noci, semi salati e gocce di cioccolato (trail mix)" \
+  --baseline-cooking-state=raw \
+  --analogy-food-id=food_noci_miste_tostate_salate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Biscotto con Cereali di Riso e Cioccolato, Cotto — preparato 2026-12-13 dal task (341° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscotto_cioccolato_cereali_riso_cotto` (nuovo, zero occorrenze). FDC ID 174096 "Cookies, chocolate, made with rice cereal" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 440kcal/100g, proteine 3,23g, grassi 19,4g, carboidrati 63,3g, fibra 1,60g, calcio 32,0mg, ferro 2,49mg, zinco 0,67mg, magnesio 38,0mg, rame 0,18mg, selenio 9,30µg, folato 24,0µg, B12 0,070µg, vitamina C 0mg esplicito, vitamina K 4,00µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguito; biscotto al cioccolato, stessa logica già usata per gli altri biscotti di questa pipeline). **Categoria dieta**: `egg_dairy` (impasto da forno con probabile burro/uova, cioccolato con latte). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=174096 --food-id=food_biscotto_cioccolato_cereali_riso_cotto \
+  --name-it="Biscotto con Cereali di Riso e Cioccolato, Cotto" \
+  --matrix-id=biscotto_cioccolato_cereali_riso --matrix-description-it="Biscotto da forno con cereali di riso soffiato e cioccolato, cotto" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174096 --food-id=food_biscotto_cioccolato_cereali_riso_cotto \
+  --name-it="Biscotto con Cereali di Riso e Cioccolato, Cotto" \
+  --matrix-id=biscotto_cioccolato_cereali_riso --matrix-description-it="Biscotto da forno con cereali di riso soffiato e cioccolato, cotto" \
+  --baseline-cooking-state=baked \
+  --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Biscotto con Impasto Refrigerato e Gocce di Cioccolato, Cotto — preparato 2026-12-13 dal task (340° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_biscotto_impasto_refrigerato_gocce_cioccolato_cotto` (nuovo, zero occorrenze). FDC ID 174954 "Cookies, chocolate chip, refrigerated dough, baked" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **13/17 nutrienti**: energia 492kcal/100g, proteine 4,90g, grassi 22,6g, carboidrati 68,2g, fibra 1,70g, calcio 28,0mg, ferro 2,50mg, zinco 0,56mg, magnesio 27,0mg, rame 0,20mg, selenio 5,60µg, folato 44,0µg, B12 0,070µg, vitamina C 0mg esplicito. **Mancanti**: vitamina K, beta-carotene, alfa-carotene, beta-criptoxantina (non riportati sulla pagina).
