@@ -14,6 +14,30 @@
 
 ---
 
+### Cereals ready-to-eat, POST, FRUITY PEBBLES — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_fruity_pebbles_post` (nuovo, zero occorrenze). FDC ID 171645 "Cereals ready-to-eat, POST, FRUITY PEBBLES" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/171645/100g/1` — FDC nel path URL, nome "POST, FRUITY PEBBLES" corrispondente esatto). **11/17 nutrienti**: energia 402kcal/100g, proteine 4,60g, grassi 4,00g, carboidrati 86,1g, fibra 0,80g, zuccheri 34,3g, calcio 19,0mg, ferro 6,70mg, potassio 72,0mg, vitamina C 22,2mg, sodio 531mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Vitamina C presente e ferro moderato coerenti con cereale da colazione a base di riso soffiato, zuccherato e colorato.
+- **Analogia**: `food_riso_bianco_arricchito_raw` (eseguito; stessa famiglia botanica Poaceae, riso arricchito). **Categoria dieta**: `plant_non_fruit` (cereale di riso soffiato, nessun latticino/uovo/miele nella ricetta). `baseline-cooking-state=raw` (pronto al consumo, non richiede cottura).
+
+```
+npm run add-food -- --fdc-id=171645 --food-id=food_cereale_fruity_pebbles_post \
+  --name-it="Cereale da Colazione Riso Soffiato Zuccherato, Fruity Pebbles (Post)" \
+  --matrix-id=cereale_fruity_pebbles_post --matrix-description-it="Cereale da colazione a base di riso soffiato zuccherato e colorato, Fruity Pebbles" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_arricchito_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171645 --food-id=food_cereale_fruity_pebbles_post \
+  --name-it="Cereale da Colazione Riso Soffiato Zuccherato, Fruity Pebbles (Post)" \
+  --matrix-id=cereale_fruity_pebbles_post --matrix-description-it="Cereale da colazione a base di riso soffiato zuccherato e colorato, Fruity Pebbles" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_arricchito_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, cereal, oatmeal, with honey, dry — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_avena_miele_babyfood` (nuovo, zero occorrenze). FDC ID 170968 "Babyfood, cereal, oatmeal, with honey, dry" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-oatmeal-with-honey-dry-170968` dedicata, FDC confermato). **~15/17 nutrienti**: energia 391kcal/100g, proteine 13,5g, grassi 7,00g, carboidrati 69,3g, calcio 1154mg, ferro 67,2mg, potassio 259mg, magnesio 146mg, zinco 3,70mg, folato 35,0µg, B12 0µg, vitamina C 0mg, vitamina A 1,00µg RAE, selenio 36,4µg, sodio 47,0mg. Mancano fibra (pagina incoerente fra 0 e n/d) e zuccheri (non dichiarati). Ferro e calcio estremamente alti coerenti con fortificazione tipica dei cereali per l'infanzia.
