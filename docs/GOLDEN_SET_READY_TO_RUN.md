@@ -14,6 +14,52 @@
 
 ---
 
+### DENNY'S, chicken strips — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pollo_strisce_impanate_dennys` (nuovo, zero occorrenze). FDC ID 169022 "DENNY'S, chicken strips" (**SR Legacy**, confermato incrociando due fonti indipendenti con valori identici — `nutosa.com/food/dennys-chicken-strips` e `tools.myfooddata.com/nutrition-facts/169022/wt1` con il numero FDC nel path URL). **15/17 nutrienti**: energia 295kcal/100g, proteine 19,2g, grassi 14,5g, carboidrati 22,0g, fibra 1,10g, zuccheri 0,30g, calcio 11,0mg, ferro 0,70mg, potassio 334mg, magnesio 30,0mg, zinco 0,70mg, folato 14,0µg, B12 ~0,10-0,14µg, vitamina A 14,0µg RAE, selenio 17,0µg, sodio 798mg. Manca vitamina C (non dichiarata, coerente con prodotto di carne impanata e fritta).
+- **Analogia**: `food_coscia_di_pollo_cotta` (eseguita; pollo come ingrediente principale, panatura secondaria — stessa convenzione già usata per prodotti di pollo impanato). **Categoria dieta**: `meat_fish` (carne di pollo, proteine 19g/100g coerenti con carne dominante). `is-heme-iron`. `baseline-cooking-state=fried` (impanato e fritto).
+
+```
+npm run add-food -- --fdc-id=169022 --food-id=food_pollo_strisce_impanate_dennys \
+  --name-it="Striscioline di Pollo Impanate, Denny's" \
+  --matrix-id=pollo_strisce_impanate_dennys --matrix-description-it="Striscioline di pollo impanate e fritte, marchio Denny's" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169022 --food-id=food_pollo_strisce_impanate_dennys \
+  --name-it="Striscioline di Pollo Impanate, Denny's" \
+  --matrix-id=pollo_strisce_impanate_dennys --matrix-description-it="Striscioline di pollo impanate e fritte, marchio Denny's" \
+  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, with almonds — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_post_honey_bunches_oats_mandorle` (nuovo, zero occorrenze). FDC ID 169859 "Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, with almonds" (**SR Legacy**, pagina `foodstruct.com/food/cerealsready-to-eat-post-honeybunchesofoats-withalmonds` dedicata, FDC confermato). **17/17 nutrienti**: energia 409kcal/100g, proteine 7,70g, grassi 7,30g, carboidrati 80,0g, fibra 5,50g, zuccheri 20,0g (pagina con lieve incoerenza interna, sezione etichetta mostra 0g), calcio 35,0mg, ferro 34,0mg, potassio 211mg, magnesio 61,0mg, zinco 0,90mg, folato 625µg, B12 4,70µg, vitamina C 0mg, vitamina A 680µg RAE, selenio 12,0µg, sodio 417mg. Stessa fortificazione sintetica delle altre varianti Honey Bunches of Oats; contiene miele.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito, stessa famiglia di prodotto delle altre varianti sopra). **Categoria dieta**: `egg_dairy` (contiene miele — PRD §4.9). `baseline-cooking-state=raw` (pronto al consumo, secco). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=169859 --food-id=food_cereale_post_honey_bunches_oats_mandorle \
+  --name-it="Cereali POST Honey Bunches of Oats, con Mandorle" \
+  --matrix-id=cereale_post_honey_bunches_oats_mandorle --matrix-description-it="Cereali da colazione pronti, POST Honey Bunches of Oats con mandorle" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169859 --food-id=food_cereale_post_honey_bunches_oats_mandorle \
+  --name-it="Cereali POST Honey Bunches of Oats, con Mandorle" \
+  --matrix-id=cereale_post_honey_bunches_oats_mandorle --matrix-description-it="Cereali da colazione pronti, POST Honey Bunches of Oats con mandorle" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, pecan bunches — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_post_honey_bunches_oats_pecan` (nuovo, zero occorrenze). FDC ID 174663 "Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, pecan bunches" (**SR Legacy**, pagina `whatyoueat.io/foods/174663` dedicata, FDC confermato). **17/17 nutrienti**: energia 399kcal/100g, proteine 7,00g, grassi 5,40g, carboidrati 82,0g, fibra 5,20g, zuccheri 21,9g, calcio 19,0mg, ferro 15,5mg, potassio 177mg, magnesio 36,0mg, zinco 1,00mg, folato 1159µg DFE, B12 5,20µg, vitamina C 0,20mg, vitamina A 748µg RAE, selenio 17,3µg, sodio 483mg. Ferro/B12/folato/vitamina A a dosi tipiche di fortificazione sintetica dei cereali da colazione USA; contiene miele come ingrediente (da nome prodotto, marchio Post).
