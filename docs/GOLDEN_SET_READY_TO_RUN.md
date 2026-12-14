@@ -36,28 +36,6 @@ npm run add-food -- --fdc-id=169665 --food-id=food_topping_ananas \
 
 ---
 
-### Torta di Mirtilli, Commerciale — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
-
-- **food_id**: `food_torta_mirtilli_commerciale` (nuovo, zero occorrenze). FDC ID 172778 "Pie, blueberry, commercially prepared" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-blueberry-commercially-prepared-172778` dedicata, FDC confermato). **17/17 nutrienti**: energia 232kcal/100g, proteine 1,80g, grassi 10,0g, carboidrati 34,9g, fibra 1,00g, zuccheri 9,89g, calcio 8,00mg, ferro 0,30mg, potassio 50,0mg, magnesio 5,00mg, zinco 0,16mg, vitamina C 2,70mg, folato 27,0µg, B12 0,010µg, vitamina A 44,0µg, sodio 287mg, selenio 1,40µg.
-- **Analogia**: `food_mirtilli_raw` (eseguita, `esito_lotto_02_applica.txt`; ripieno di mirtilli, tratto distintivo del dolce). **Categoria dieta**: `plant_non_fruit` (torta con crosta di farina e ripieno di frutta, B12/vitA tracce da crosta, nessun custard a uovo/latte).
-
-```
-npm run add-food -- --fdc-id=172778 --food-id=food_torta_mirtilli_commerciale \
-  --name-it="Torta di Mirtilli, Commerciale" \
-  --matrix-id=torta_mirtilli_commerciale --matrix-description-it="Torta di mirtilli, commerciale" \
-  --baseline-cooking-state=baked --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae \
-  --diet-category=plant_non_fruit
-```
-```
-npm run add-food -- --fdc-id=172778 --food-id=food_torta_mirtilli_commerciale \
-  --name-it="Torta di Mirtilli, Commerciale" \
-  --matrix-id=torta_mirtilli_commerciale --matrix-description-it="Torta di mirtilli, commerciale" \
-  --baseline-cooking-state=baked --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae \
-  --diet-category=plant_non_fruit --apply
-```
-
----
-
 ### Torta di Ciliegie, da Ricetta — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_ciliegie_da_ricetta` (nuovo, zero occorrenze). FDC ID 172781 "Pie, cherry, prepared from recipe" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-cherry-prepared-from-recipe-172781` dedicata, FDC confermato). **15/17 nutrienti** (fibra e zuccheri non dichiarati nella scheda): energia 270kcal/100g, proteine 2,80g, grassi 12,2g, calcio 10,0mg, ferro 1,85mg, potassio 77,0mg, magnesio 9,00mg, zinco 0,20mg, vitamina C 1,00mg, folato 27,0µg, B12 0µg, vitamina A 29,0µg, sodio 191mg, selenio 7,80µg, carboidrati 38,5g.
@@ -124,50 +102,6 @@ npm run add-food -- --fdc-id=172786 --food-id=food_torta_pecan_da_ricetta \
 
 ---
 
-### Torta Fritta, Ripieno di Frutta — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
-
-- **food_id**: `food_torta_fritta_frutta` (nuovo, zero occorrenze). FDC ID 172784 "Pie, fried pies, fruit" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-fried-pies-fruit-172784` dedicata, FDC confermato). **17/17 nutrienti**: energia 316kcal/100g, proteine 3,00g, grassi 16,1g, carboidrati 42,6g, fibra 2,60g, zuccheri 21,4g, calcio 22,0mg, ferro 1,22mg, potassio 65,0mg, magnesio 10,0mg, zinco 0,23mg, vitamina C 1,30mg, folato 18,0µg, B12 0,080µg, vitamina A 5,00µg, sodio 333mg, selenio 2,40µg.
-- **Analogia**: `food_farina_pane_raw` (eseguita, `esito_lotto_48_applica.txt`; frutta non specificata nel nome FDC, matrice dominante è la pasta fritta di farina di frumento). **Categoria dieta**: `plant_non_fruit` (pasta fritta ripiena di frutta, tracce B12/vitA da impasto).
-
-```
-npm run add-food -- --fdc-id=172784 --food-id=food_torta_fritta_frutta \
-  --name-it="Torta Fritta, Ripieno di Frutta" \
-  --matrix-id=torta_fritta_frutta --matrix-description-it="Torta fritta, ripieno di frutta" \
-  --baseline-cooking-state=fried --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
-  --diet-category=plant_non_fruit
-```
-```
-npm run add-food -- --fdc-id=172784 --food-id=food_torta_fritta_frutta \
-  --name-it="Torta Fritta, Ripieno di Frutta" \
-  --matrix-id=torta_fritta_frutta --matrix-description-it="Torta fritta, ripieno di frutta" \
-  --baseline-cooking-state=fried --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
-  --diet-category=plant_non_fruit --apply
-```
-
----
-
-### Torta Fritta, Ripieno di Limone — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
-
-- **food_id**: `food_torta_fritta_limone` (nuovo, zero occorrenze). FDC ID 175064 "Pie, fried pies, lemon" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-fried-pies-lemon-175064` dedicata, FDC confermato). **16/17 nutrienti** (zuccheri non dichiarati): energia 316kcal/100g, proteine 3,00g, grassi 16,1g, carboidrati 42,6g, fibra 2,60g, calcio 22,0mg, ferro 1,22mg, potassio 65,0mg, magnesio 10,0mg, zinco 0,23mg, vitamina C 0mg, folato 18,0µg, B12 0,080µg, vitamina A 2,00µg, sodio 374mg, selenio 2,40µg.
-- **Analogia**: `food_succo_di_limone_raw` (eseguita, `esito_lotto_10_applica.txt`; ripieno al limone, ingrediente distintivo). **Categoria dieta**: `plant_non_fruit` (pasta fritta ripiena di limone, tracce B12/vitA da impasto).
-
-```
-npm run add-food -- --fdc-id=175064 --food-id=food_torta_fritta_limone \
-  --name-it="Torta Fritta, Ripieno di Limone" \
-  --matrix-id=torta_fritta_limone --matrix-description-it="Torta fritta, ripieno di limone" \
-  --baseline-cooking-state=fried --analogy-food-id=food_succo_di_limone_raw --botanical-family=Rutaceae \
-  --diet-category=plant_non_fruit
-```
-```
-npm run add-food -- --fdc-id=175064 --food-id=food_torta_fritta_limone \
-  --name-it="Torta Fritta, Ripieno di Limone" \
-  --matrix-id=torta_fritta_limone --matrix-description-it="Torta fritta, ripieno di limone" \
-  --baseline-cooking-state=fried --analogy-food-id=food_succo_di_limone_raw --botanical-family=Rutaceae \
-  --diet-category=plant_non_fruit --apply
-```
-
----
-
 ### Torta di Pesche — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_torta_pesca` (nuovo, zero occorrenze). FDC ID 175020 "Pie, peach" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-peach-175020` dedicata, FDC confermato). **17/17 nutrienti**: energia 224kcal/100g, proteine 1,90g, grassi 10,0g, carboidrati 32,9g, fibra 0,80g, zuccheri 16,2g, calcio 8,00mg, ferro 0,50mg, potassio 125mg, magnesio 6,00mg, zinco 0,090mg, vitamina C 0,90mg, folato 29,0µg, B12 0µg, vitamina A 10,0µg, sodio 217mg, selenio 1,30µg.
@@ -185,28 +119,6 @@ npm run add-food -- --fdc-id=175020 --food-id=food_torta_pesca \
   --name-it="Torta di Pesche" \
   --matrix-id=torta_pesca --matrix-description-it="Torta di pesche" \
   --baseline-cooking-state=baked --analogy-food-id=food_pesche_in_scatola --botanical-family=Rosaceae \
-  --diet-category=plant_non_fruit --apply
-```
-
----
-
-### Torta di Mele, Commerciale, Farina Non Arricchita — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
-
-- **food_id**: `food_torta_mele_commerciale_farina_non_arricchita` (nuovo, zero occorrenze). FDC ID 173239 "Pie, apple, commercially prepared, unenriched flour" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-apple-commercially-prepared-unenriched-flour-173239` dedicata, FDC confermato — distinta dalla versione enriched FDC 175011, non usata qui). **15/17 nutrienti** (zuccheri e selenio non presenti in pagina): energia 237kcal/100g, proteine 1,9g, grassi 11,0g, carboidrati 34,0g, fibra 1,6g, calcio 11,0mg, ferro 1,21mg, potassio 65,0mg, magnesio 7,00mg, zinco 0,16mg, vitamina C 3,20mg, folato 4,00µg, B12 0,010µg, vitamina A 29,0µg, sodio 266mg.
-- **Analogia**: `food_mela_granny_smith_raw` (eseguita, `esito_lotto_23_applica.txt`; mela, ripieno distintivo). **Categoria dieta**: `plant_non_fruit` (crosta+ripieno di mele, farina esplicitamente non arricchita quindi niente folato sintetico — coerente col valore basso 4µg).
-
-```
-npm run add-food -- --fdc-id=173239 --food-id=food_torta_mele_commerciale_farina_non_arricchita \
-  --name-it="Torta di Mele, Commerciale, Farina Non Arricchita" \
-  --matrix-id=torta_mele_commerciale_non_arricchita --matrix-description-it="Torta di mele, commerciale, farina non arricchita" \
-  --baseline-cooking-state=baked --analogy-food-id=food_mela_granny_smith_raw --botanical-family=Rosaceae \
-  --diet-category=plant_non_fruit
-```
-```
-npm run add-food -- --fdc-id=173239 --food-id=food_torta_mele_commerciale_farina_non_arricchita \
-  --name-it="Torta di Mele, Commerciale, Farina Non Arricchita" \
-  --matrix-id=torta_mele_commerciale_non_arricchita --matrix-description-it="Torta di mele, commerciale, farina non arricchita" \
-  --baseline-cooking-state=baked --analogy-food-id=food_mela_granny_smith_raw --botanical-family=Rosaceae \
   --diet-category=plant_non_fruit --apply
 ```
 
