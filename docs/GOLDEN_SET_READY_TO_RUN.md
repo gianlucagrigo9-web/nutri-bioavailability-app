@@ -14,6 +14,30 @@
 
 ---
 
+### Babyfood, cereal, whole wheat, with apples, dry fortified — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_grano_integrale_mela_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171359 "Babyfood, cereal, whole wheat, with apples, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-whole-wheat-with-apples-dry-fortified-171359` dedicata, FDC confermato). **17/17 nutrienti**: energia 402kcal/100g, proteine 6,60g, grassi 4,80g, carboidrati 83,2g, fibra 6,70g, zuccheri 26,7g, calcio 600mg, ferro 45,0mg, potassio 500mg, magnesio 140mg, zinco 2,60mg, folato 166µg (265µg DFE), B12 3,33µg, vitamina C 58,3mg, vitamina A 0µg, selenio 64,7µg, sodio 66,0mg. Ferro/calcio/B12/folato a dosi di fortificazione industriale tipiche dei cereali per l'infanzia, non da ingredienti animali (grano integrale e mela, nessun latticino/uovo).
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale per l'infanzia arricchito, già usato per il cereale multigrain babyfood). **Categoria dieta**: `plant_non_fruit` (cereale di grano integrale con mela, nessun latticino/uovo/miele). `baseline-cooking-state=raw` (secco, non preparato), `botanical-family=Poaceae`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=171359 --food-id=food_cereale_grano_integrale_mela_babyfood_fortificato \
+  --name-it="Cereale per Bambini al Grano Integrale con Mela, Secco, Fortificato" \
+  --matrix-id=cereale_grano_integrale_mela_babyfood_fortificato --matrix-description-it="Cereale per bambini al grano integrale con mela, secco, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171359 --food-id=food_cereale_grano_integrale_mela_babyfood_fortificato \
+  --name-it="Cereale per Bambini al Grano Integrale con Mela, Secco, Fortificato" \
+  --matrix-id=cereale_grano_integrale_mela_babyfood_fortificato --matrix-description-it="Cereale per bambini al grano integrale con mela, secco, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, cereal, with egg yolks, strained — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_tuorlo_uovo_babyfood_strained` (nuovo, zero occorrenze). FDC ID 170971 "Babyfood, cereal, with egg yolks, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-with-egg-yolks-strained-170971` dedicata, FDC confermato). **15/17 nutrienti**: energia 51,0kcal/100g, proteine 1,90g, grassi 1,80g, carboidrati 7,00g, fibra 0,90g, calcio 24,0mg, ferro 0,47mg, potassio 39,0mg, magnesio 3,00mg, zinco 0,29mg, folato 3,00µg, B12 0,070µg, vitamina C 0,70mg, vitamina A 40,0µg RAE, sodio 33,0mg. Mancano zuccheri e selenio (non dichiarati dalla fonte). Profilo quasi identico alla versione "junior" (FDC 171364), coerente con la sola differenza di consistenza (strained = più omogeneizzato).
