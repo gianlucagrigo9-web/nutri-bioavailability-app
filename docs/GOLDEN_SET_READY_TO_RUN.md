@@ -14,6 +14,28 @@
 
 ---
 
+### DOMINO'S 14" Pepperoni Pizza, Ultimate Deep Dish Crust — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_dominos_pepperoni_deep_dish` (nuovo, zero occorrenze). FDC ID 172045 "DOMINO'S 14\" Pepperoni Pizza, Ultimate Deep Dish Crust" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/172045/100g` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 283kcal/100g, proteine 11,5g, grassi 12,1g, carboidrati 31,9g, fibra 2,40g, zuccheri 3,90g, calcio 149mg, ferro 2,50mg, potassio 190mg, vitamina C 0,40mg, sodio 693mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Profilo intermedio fra hand-tossed (FDC 172044) e thin crust (FDC 170370), coerente con crosta più spessa/diluita rispetto al sottile ma meno grassa per 100g della thin crust.
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso criterio già usato per le altre varianti di crosta dello stesso prodotto). **Categoria dieta**: `meat_fish` (pepperoni = carne, non ambiguo). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172045 --food-id=food_pizza_dominos_pepperoni_deep_dish \
+  --name-it="Pizza al Pepperoni Domino's 14 pollici, Crosta Deep Dish" \
+  --matrix-id=pizza_dominos_pepperoni_deep_dish --matrix-description-it="Pizza al pepperoni Domino's 14 pollici, crosta deep dish, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172045 --food-id=food_pizza_dominos_pepperoni_deep_dish \
+  --name-it="Pizza al Pepperoni Domino's 14 pollici, Crosta Deep Dish" \
+  --matrix-id=pizza_dominos_pepperoni_deep_dish --matrix-description-it="Pizza al pepperoni Domino's 14 pollici, crosta deep dish, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Cereals ready-to-eat, POST, GOLDEN CRISP — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_golden_crisp_post` (nuovo, zero occorrenze). FDC ID 171652 "Cereals ready-to-eat, POST, GOLDEN CRISP" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/171652/wt1` — FDC nel path URL, nome "POST, GOLDEN CRISP" corrispondente esatto; prodotto noto come "puffed wheat cereal"). **~11/17 nutrienti** (ricalcolati da porzione 27g a 100g): energia ~381kcal, proteine ~5,6g, grassi ~1,7g, carboidrati ~90,0g, fibra ~5,2g, zuccheri ~53,7g, calcio ~15,2mg, ferro ~6,70mg, potassio ~176mg, vitamina C 0mg, sodio ~95,2mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Ferro moderatamente elevato coerente con cereale da colazione a base di grano soffiato e zuccherato.
