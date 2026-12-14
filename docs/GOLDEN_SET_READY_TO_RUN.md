@@ -14,6 +14,28 @@
 
 ---
 
+### DOMINO'S 14" Sausage Pizza, Ultimate Deep Dish Crust — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_dominos_salsiccia_deep_dish` (nuovo, zero occorrenze). FDC ID 170767 "DOMINO'S 14\" Sausage Pizza, Ultimate Deep Dish Crust" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170767/wt1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 277kcal/100g, proteine 11,0g, grassi 12,0g, carboidrati 31,2g, fibra 2,60g, zuccheri 3,80g, calcio 154mg, ferro 2,50mg, potassio 188mg, vitamina C 0,40mg, sodio 677mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Profilo intermedio fra hand-tossed (FDC 170766) e thin crust (FDC 170371), coerente con le altre varianti di crosta dello stesso prodotto.
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso criterio già usato per le altre varianti di crosta dello stesso prodotto). **Categoria dieta**: `meat_fish` (salsiccia = carne, non ambiguo). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170767 --food-id=food_pizza_dominos_salsiccia_deep_dish \
+  --name-it="Pizza alla Salsiccia Domino's 14 pollici, Crosta Deep Dish" \
+  --matrix-id=pizza_dominos_salsiccia_deep_dish --matrix-description-it="Pizza alla salsiccia Domino's 14 pollici, crosta deep dish, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170767 --food-id=food_pizza_dominos_salsiccia_deep_dish \
+  --name-it="Pizza alla Salsiccia Domino's 14 pollici, Crosta Deep Dish" \
+  --matrix-id=pizza_dominos_salsiccia_deep_dish --matrix-description-it="Pizza alla salsiccia Domino's 14 pollici, crosta deep dish, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Cereals ready-to-eat, POST, GREAT GRAINS Crunchy Pecan Cereal — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_great_grains_pecan_post` (nuovo, zero occorrenze). FDC ID 169862 "Cereals ready-to-eat, POST, GREAT GRAINS Crunchy Pecan Cereal" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-post-great-grains-crunchy-pecan-cereal-169862` dedicata, FDC confermato). **17/17 nutrienti**: energia 403kcal/100g, proteine 9,00g, grassi 10,5g, carboidrati 73,0g, fibra 9,70g, zuccheri 15,4g, calcio 39,0mg, ferro 17,3mg, potassio 337mg, magnesio 98,0mg, zinco 2,30mg, folato 192µg (314µg DFE), B12 2,90µg, vitamina C 0,20mg, vitamina A 430µg RAE, selenio 41,8µg, sodio 287mg. Ferro/B12/folato/vitamina A a dosi di fortificazione industriale tipiche dei cereali da colazione arricchiti, non da ingredienti animali (nessun latticino/uovo in ricetta — solo cereali integrali e pecan).
