@@ -14,6 +14,270 @@
 
 ---
 
+### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito, fortificazione sintetica non implica categoria animale). **Categoria dieta**: `plant_non_fruit` (cereale, nessun latticino/uovo). `baseline-cooking-state=raw` (secco, non cotto).
+
+```
+npm run add-food -- --fdc-id=171000 --food-id=food_cereale_multigrain_babyfood_fortificato \
+  --name-it="Cereale Multicereali per Bambini, Secco, Fortificato" \
+  --matrix-id=cereale_multigrain_babyfood_fortificato --matrix-description-it="Cereale multicereali secco per bambini, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171000 --food-id=food_cereale_multigrain_babyfood_fortificato \
+  --name-it="Cereale Multicereali per Bambini, Secco, Fortificato" \
+  --matrix-id=cereale_multigrain_babyfood_fortificato --matrix-description-it="Cereale multicereali secco per bambini, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, baked product, finger snacks cereal fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_finger_snack_cereale_fortificato_babyfood` (nuovo, zero occorrenze). FDC ID 169047 "Babyfood, baked product, finger snacks cereal fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-baked-product-finger-snacks-cereal-fortified-169047` dedicata, FDC confermato). **17/17 nutrienti**: energia 421kcal/100g, proteine 6,40g, grassi 9,90g, carboidrati 76,7g, fibra 2,30g, zuccheri 28,0g, calcio 400mg, ferro 22,5mg, potassio 114mg, magnesio 27,0mg, zinco 4,00mg, vitamina C 10,0mg, folato 114µg (180µg DFE), B12 0µg, vitamina A 0µg, sodio 0mg, selenio 37,5µg.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito). **Categoria dieta**: `plant_non_fruit` (snack a base di cereali, B12 0 e vitA 0 coerenti con nessun ingrediente animale). `baseline-cooking-state=raw` (prodotto da forno pronto al consumo, non cotto in questa fase).
+
+```
+npm run add-food -- --fdc-id=169047 --food-id=food_finger_snack_cereale_fortificato_babyfood \
+  --name-it="Snack da Sgranocchiare per Bambini, Cereali, Fortificato" \
+  --matrix-id=finger_snack_cereale_fortificato_babyfood --matrix-description-it="Snack da sgranocchiare per bambini a base di cereali, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169047 --food-id=food_finger_snack_cereale_fortificato_babyfood \
+  --name-it="Snack da Sgranocchiare per Bambini, Cereali, Fortificato" \
+  --matrix-id=finger_snack_cereale_fortificato_babyfood --matrix-description-it="Snack da sgranocchiare per bambini a base di cereali, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, apples with ham, strained — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_mela_prosciutto_babyfood` (nuovo, zero occorrenze). FDC ID 173517 "Babyfood, apples with ham, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-apples-with-ham-strained-173517` dedicata, FDC confermato). **17/17 nutrienti**: energia 62,0kcal/100g, proteine 2,60g, grassi 0,90g, carboidrati 10,9g, fibra 1,80g, zuccheri 7,98g, calcio 4,00mg, ferro 0,30mg, potassio 120mg, magnesio 7,00mg, zinco 0,40mg, vitamina C 0,10mg, folato 2,00µg, B12 0,020µg, vitamina A 0µg, sodio 9,00mg, selenio 4,60µg. B12 in tracce coerente con piccola quota di prosciutto (carne) nella ricetta.
+- **Analogia**: `food_maiale_macinato_cotto` (eseguita; componente di carne suina presente, pur in piccola quota). **Categoria dieta**: `meat_fish` (il prosciutto è carne — vegetariano NO, indipendentemente dalla frutta presente, stesso criterio già usato per piatti compositi carne+altro, es. ravioli di carne). `baseline-cooking-state=cooked`, `--is-heme-iron` (ferro eme da tracce di carne).
+
+```
+npm run add-food -- --fdc-id=173517 --food-id=food_mela_prosciutto_babyfood \
+  --name-it="Omogeneizzato Mela e Prosciutto (Baby Food)" \
+  --matrix-id=mela_prosciutto_babyfood --matrix-description-it="Omogeneizzato per bambini, mela e prosciutto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173517 --food-id=food_mela_prosciutto_babyfood \
+  --name-it="Omogeneizzato Mela e Prosciutto (Baby Food)" \
+  --matrix-id=mela_prosciutto_babyfood --matrix-description-it="Omogeneizzato per bambini, mela e prosciutto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Babyfood, banana apple dessert, strained — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_banana_mela_dessert_babyfood` (nuovo, zero occorrenze). FDC ID 167733 "Babyfood, banana apple dessert, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-banana-apple-dessert-strained-167733` dedicata, FDC confermato). **17/17 nutrienti**: energia 68,0kcal/100g, proteine 0,30g, grassi 0,20g, carboidrati 16,3g, fibra 1,00g, zuccheri 14,7g, calcio 3,00mg, ferro 0,10mg, potassio 71,0mg, magnesio 8,00mg, zinco 0,050mg, vitamina C 12,3mg, folato 4,00µg, B12 0µg, vitamina A 2,00µg, sodio 7,00mg, selenio 0,60µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; purea di frutta processata, stessa categoria d'uso). **Categoria dieta**: `plant_non_fruit` (dessert di frutta lavorato in barattolo, non frutta fresca secondo la definizione restrittiva PRD §4.9, stesso criterio già usato per le altre puree babyfood; B12 0 esatto, nessun indizio di latticini/uova). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167733 --food-id=food_banana_mela_dessert_babyfood \
+  --name-it="Omogeneizzato Dessert Banana e Mela (Baby Food)" \
+  --matrix-id=banana_mela_dessert_babyfood --matrix-description-it="Omogeneizzato dessert per bambini, banana e mela" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167733 --food-id=food_banana_mela_dessert_babyfood \
+  --name-it="Omogeneizzato Dessert Banana e Mela (Baby Food)" \
+  --matrix-id=banana_mela_dessert_babyfood --matrix-description-it="Omogeneizzato dessert per bambini, banana e mela" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, banana juice with low fat yogurt — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_succo_banana_yogurt_babyfood` (nuovo, zero occorrenze). FDC ID 168090 "Babyfood, banana juice with low fat yogurt" (**SR Legacy**, pagina myfooddata.com `print/168090/100g` a base 100g dedicata, nome corrispondente esatto — nessuna pagina getfoodfacts.com indicizzata per questo FDC, FDC confermato dalla corrispondenza esatta URL/nome). **11/17 nutrienti**: energia 86kcal/100g, proteine 2,5g, grassi 0,8g, carboidrati 17,5g, fibra 0,4g, zuccheri 13,3g, calcio 79mg, ferro 0,2mg, potassio 160mg, vitamina C 33,9mg, sodio 37mg. Mancano magnesio/zinco/folato/B12/vitamina A/selenio (non dichiarati dalla fonte).
+- **Analogia**: `food_latte_condensato_raw` (eseguita; stesso criterio già usato per il dessert yogurt/mela babyfood — yogurt esplicito nel nome). **Categoria dieta**: `egg_dairy` (yogurt magro esplicito nel nome — vegetariano SÌ, vegano NO — nessuna carne). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=168090 --food-id=food_succo_banana_yogurt_babyfood \
+  --name-it="Succo di Banana con Yogurt Magro (Baby Food)" \
+  --matrix-id=succo_banana_yogurt_babyfood --matrix-description-it="Succo di banana con yogurt magro per bambini" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168090 --food-id=food_succo_banana_yogurt_babyfood \
+  --name-it="Succo di Banana con Yogurt Magro (Baby Food)" \
+  --matrix-id=succo_banana_yogurt_babyfood --matrix-description-it="Succo di banana con yogurt magro per bambini" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Babyfood, beverage, GERBER, GRADUATES, FRUIT SPLASHERS — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_fruit_splashers_babyfood` (nuovo, zero occorrenze). FDC ID 173519 "Babyfood, beverage, GERBER, GRADUATES, FRUIT SPLASHERS" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-beverage-gerber-graduates-fruit-splashers-173519` dedicata, FDC confermato). **17/17 nutrienti**: energia 29,0kcal/100g, proteine 0g, grassi 0g, carboidrati 7,35g, fibra 0g, zuccheri 6,12g, calcio 71,0mg, ferro 0mg, potassio 22,0mg, magnesio 3,00mg, zinco 0,71mg, vitamina C 35,3mg, folato 1,00µg, B12 0µg, vitamina A 0µg, sodio 11,0mg, selenio 0,10µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; bevanda diluita a base di succo di frutta, stessa categoria d'uso di un succo già classificato). **Categoria dieta**: `plant_non_fruit` (bevanda/succo diluito, non frutta fresca secondo PRD §4.9, stessa logica dei succhi già eseguiti; B12 0 e vitA 0 coerenti con nessun ingrediente animale). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=173519 --food-id=food_fruit_splashers_babyfood \
+  --name-it="Bevanda alla Frutta Fruit Splashers, Gerber Graduates (Baby Food)" \
+  --matrix-id=fruit_splashers_babyfood --matrix-description-it="Bevanda diluita alla frutta per bambini, Gerber Graduates Fruit Splashers" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173519 --food-id=food_fruit_splashers_babyfood \
+  --name-it="Bevanda alla Frutta Fruit Splashers, Gerber Graduates (Baby Food)" \
+  --matrix-id=fruit_splashers_babyfood --matrix-description-it="Bevanda diluita alla frutta per bambini, Gerber Graduates Fruit Splashers" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### BURGER KING, CROISSAN'WICH with Sausage, Egg and Cheese — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_croissanwich_salsiccia_uovo_formaggio_bk_fast_food` (nuovo, zero occorrenze). FDC ID 173315 "BURGER KING, CROISSAN'WICH with Sausage, Egg and Cheese" (**SR Legacy**, pagina myfooddata.com `print/173315/100g` dedicata, nome corrispondente esatto — nessuna pagina getfoodfacts.com indicizzata per questo FDC, FDC confermato dalla corrispondenza esatta URL/nome, stesso criterio già usato per il Croissan'Wich uovo e formaggio nel 361° lotto). **11/17 nutrienti**: energia 308kcal/100g, proteine 12,1g, grassi 21,8g, carboidrati 15,9g, fibra 1,8g, zuccheri 3,1g, calcio 90mg, ferro 1,7mg, potassio 158mg, vitamina C 0mg, sodio 577mg. Mancano magnesio/zinco/folato/B12/vitamina A/selenio (non dichiarati dalla fonte).
+- **Analogia**: `food_sandwich_roast_beef_fast_food` (eseguita; stesso tipo di analogia già usato per i sandwich compositi BK — Double Whopper con formaggio, Croissan'Wich uovo e formaggio). **Categoria dieta**: `meat_fish` (salsiccia = carne — vegetariano NO, indipendentemente da uovo/formaggio presenti, stesso criterio consolidato nei lotti precedenti, es. Double Whopper con formaggio). `baseline-cooking-state=cooked`, `--is-heme-iron` (salsiccia), `--is-fortified-folate` (pane/croissant USA arricchito).
+
+```
+npm run add-food -- --fdc-id=173315 --food-id=food_croissanwich_salsiccia_uovo_formaggio_bk_fast_food \
+  --name-it="Croissan'Wich con Salsiccia, Uovo e Formaggio, Burger King" \
+  --matrix-id=croissanwich_salsiccia_uovo_formaggio_bk_fast_food --matrix-description-it="Croissan'Wich con salsiccia, uovo e formaggio, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_roast_beef_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173315 --food-id=food_croissanwich_salsiccia_uovo_formaggio_bk_fast_food \
+  --name-it="Croissan'Wich con Salsiccia, Uovo e Formaggio, Burger King" \
+  --matrix-id=croissanwich_salsiccia_uovo_formaggio_bk_fast_food --matrix-description-it="Croissan'Wich con salsiccia, uovo e formaggio, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_roast_beef_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+
+### BURGER KING, french toast sticks — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_french_toast_sticks_bk_fast_food` (nuovo, zero occorrenze). FDC ID 172077 "BURGER KING, french toast sticks" (**SR Legacy**, pagina `getfoodfacts.com/food/burger-king-french-toast-sticks-172077` dedicata, FDC confermato). **15/17 nutrienti**: energia 349kcal/100g, proteine 6,00g, grassi 17,7g, carboidrati 41,2g, fibra 1,40g, zuccheri 9,89g, calcio 53,0mg, ferro 1,92mg, potassio 111mg, magnesio 19,0mg, zinco 0,51mg, vitamina C 0mg, B12 0µg, sodio 428mg, selenio 12,2µg. Mancano folato e vitamina A (non dichiarati dalla fonte).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguita; stesso criterio già usato per i waffle da ricetta — pastella di pane+uovo+latte, nessuna carne). **Categoria dieta**: `egg_dairy` (pastella con uovo e latte, nessuna carne). `baseline-cooking-state=cooked`, `--is-fortified-folate` (pane USA arricchito).
+
+```
+npm run add-food -- --fdc-id=172077 --food-id=food_french_toast_sticks_bk_fast_food \
+  --name-it="French Toast Sticks, Burger King" \
+  --matrix-id=french_toast_sticks_bk_fast_food --matrix-description-it="French toast sticks fritti, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172077 --food-id=food_french_toast_sticks_bk_fast_food \
+  --name-it="French Toast Sticks, Burger King" \
+  --matrix-id=french_toast_sticks_bk_fast_food --matrix-description-it="French toast sticks fritti, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+
+### Restaurant, Chinese, fried rice, without meat — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_riso_fritto_cinese_senza_carne` (nuovo, zero occorrenze). FDC ID 334536/167668 "Restaurant, Chinese, fried rice, without meat" — checklist Foundation FDC 334536, stesso alimento in SR Legacy FDC 167668 (colonna dedicata del checklist), pagina `getfoodfacts.com/food/restaurant-chinese-fried-rice-without-meat-167668` dedicata, FDC 167668 confermato esplicitamente sulla pagina. **17/17 nutrienti**: energia 174kcal/100g, proteine 4,05g, grassi 2,96g, carboidrati 32,8g, fibra 1,10g, zuccheri 0,56g, calcio 12,0mg, ferro 0,66mg, potassio 76,0mg, magnesio 10,0mg, zinco 0,72mg, vitamina C 3,80mg, folato 6,00µg, B12 0µg, vitamina A 22,0µg, sodio 387mg, selenio 8,30µg. B12 0 esplicito coerente col nome "without meat/senza carne", nessun indizio di uovo/latticini.
+- **Analogia**: `food_riso_integrale_cotto` (eseguita; piatto a base di riso). **Categoria dieta**: `plant_non_fruit` (riso+verdure, nome esplicito "without meat", B12 0 esatto). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=334536 --food-id=food_riso_fritto_cinese_senza_carne \
+  --name-it="Riso Fritto alla Cinese, Senza Carne (Ristorante)" \
+  --matrix-id=riso_fritto_cinese_senza_carne --matrix-description-it="Riso fritto alla cinese senza carne, piatto da ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_riso_integrale_cotto \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=334536 --food-id=food_riso_fritto_cinese_senza_carne \
+  --name-it="Riso Fritto alla Cinese, Senza Carne (Ristorante)" \
+  --matrix-id=riso_fritto_cinese_senza_carne --matrix-description-it="Riso fritto alla cinese senza carne, piatto da ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_riso_integrale_cotto \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Restaurant, Chinese, sweet and sour pork — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_maiale_agrodolce_cinese_ristorante` (nuovo, zero occorrenze). FDC ID 746774 "Restaurant, Chinese, sweet and sour pork" (**USDA Foundation Foods**, pagina `getfoodfacts.com/food/restaurant-chinese-sweet-and-sour-pork-746774` dedicata, FDC confermato esplicitamente — checklist riporta anche il gemello SR Legacy FDC 168082, non necessario qui perché la pagina trovata cita già l'FDC Foundation della checklist). **15/17 nutrienti**: energia 260kcal/100g, proteine 8,88g, grassi 13,6g, carboidrati 25,5g, fibra 1,00g, calcio 46,0mg, ferro 3,07mg, potassio 152mg, magnesio 13,0mg, zinco 1,07mg, vitamina C 2,30mg, B12 0,19µg, vitamina A 29,0µg, sodio 304mg, selenio 9,70µg. Mancano zuccheri totali (solo sucrosio/glucosio/fruttosio separati, non dichiarati come totale) e folato (non dichiarato dalla fonte).
+- **Analogia**: `food_maiale_macinato_cotto` (eseguita; componente di carne suina principale del piatto). **Categoria dieta**: `meat_fish` (maiale = carne — vegetariano NO). `baseline-cooking-state=cooked`, `--is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=746774 --food-id=food_maiale_agrodolce_cinese_ristorante \
+  --name-it="Maiale in Agrodolce alla Cinese (Ristorante)" \
+  --matrix-id=maiale_agrodolce_cinese_ristorante --matrix-description-it="Maiale in agrodolce alla cinese, piatto da ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=746774 --food-id=food_maiale_agrodolce_cinese_ristorante \
+  --name-it="Maiale in Agrodolce alla Cinese (Ristorante)" \
+  --matrix-id=maiale_agrodolce_cinese_ristorante --matrix-description-it="Maiale in agrodolce alla cinese, piatto da ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Latino, pupusas con frijoles (pupusas, bean) — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pupusas_fagioli_ristorante` (nuovo, zero occorrenze). FDC ID 334720 "Restaurant, Latino, pupusas con frijoles (pupusas, bean)" (**USDA Foundation Foods**, pagina `getfoodfacts.com/food/restaurant-latino-pupusas-con-frijoles-pupusas-bean-334720` dedicata, FDC confermato esplicitamente — checklist riporta il gemello SR Legacy FDC 167661, non necessario qui perché la pagina trovata cita già l'FDC Foundation). **12/17 nutrienti**: energia 229kcal/100g, proteine 5,59g, grassi 9,01g, carboidrati 31,5g, fibra 5,80g, calcio 51,0mg, ferro 1,46mg, potassio 305mg, magnesio 53,6mg, zinco 0,94mg, sodio 305mg, selenio 7,00µg. Mancano zuccheri totali, vitamina C, folato, B12, vitamina A (non dichiarati dalla fonte). Nessun formaggio/queso menzionato nella descrizione (variante "con frijoles", distinta dalla variante "con queso" non in checklist).
+- **Analogia**: `food_tortilla_mais_blu` (eseguita; impasto a base di masa di mais). **Categoria dieta**: `plant_non_fruit` (masa di mais + fagioli, nessuna carne né formaggio nella descrizione). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=334720 --food-id=food_pupusas_fagioli_ristorante \
+  --name-it="Pupusas con Fagioli, alla Latino-Americana (Ristorante)" \
+  --matrix-id=pupusas_fagioli_ristorante --matrix-description-it="Pupusas con fagioli, piatto da ristorante latino-americano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tortilla_mais_blu \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=334720 --food-id=food_pupusas_fagioli_ristorante \
+  --name-it="Pupusas con Fagioli, alla Latino-Americana (Ristorante)" \
+  --matrix-id=pupusas_fagioli_ristorante --matrix-description-it="Pupusas con fagioli, piatto da ristorante latino-americano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tortilla_mais_blu \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Restaurant, Latino, tamale, pork — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_tamale_maiale_ristorante` (nuovo, zero occorrenze). FDC ID 334628 "Restaurant, Latino, tamale, pork" (**USDA Foundation Foods**, pagina `getfoodfacts.com/food/restaurant-latino-tamale-pork-334628` dedicata, FDC confermato esplicitamente — checklist riporta il gemello SR Legacy FDC 168067, non necessario qui perché la pagina trovata cita già l'FDC Foundation). **14/17 nutrienti**: energia 174kcal/100g, proteine 7,38g, grassi 9,04g, carboidrati 15,8g, fibra 2,40g, calcio 75,0mg, ferro 0,87mg, potassio 152mg, magnesio 26,2mg, zinco 1,20mg, B12 0,12µg, vitamina A 12,0µg, sodio 473mg, selenio 9,80µg. Mancano zuccheri totali, vitamina C e folato (non dichiarati dalla fonte).
+- **Analogia**: `food_maiale_macinato_cotto` (eseguita; componente di carne suina principale del piatto). **Categoria dieta**: `meat_fish` (maiale = carne — vegetariano NO). `baseline-cooking-state=cooked`, `--is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=334628 --food-id=food_tamale_maiale_ristorante \
+  --name-it="Tamale di Maiale, alla Latino-Americana (Ristorante)" \
+  --matrix-id=tamale_maiale_ristorante --matrix-description-it="Tamale di maiale, piatto da ristorante latino-americano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=334628 --food-id=food_tamale_maiale_ristorante \
+  --name-it="Tamale di Maiale, alla Latino-Americana (Ristorante)" \
+  --matrix-id=tamale_maiale_ristorante --matrix-description-it="Tamale di maiale, piatto da ristorante latino-americano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
 ### Waffles, Plain, Prepared from Recipe — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_waffle_semplice_da_ricetta` (nuovo, zero occorrenze). FDC ID 175039 "Waffles, plain, prepared from recipe" (**SR Legacy**, pagina `getfoodfacts.com/food/waffles-plain-prepared-from-recipe-175039` dedicata, FDC confermato). **15/17 nutrienti**: energia 291kcal/100g, proteine 7,90g, grassi 14,1g, carboidrati 32,9g, calcio 255mg, ferro 2,31mg, potassio 159mg, magnesio 19,0mg, zinco 0,68mg, vitamina C 0,40mg, folato 46,0µg, B12 0,25µg, vitamina A 65,0µg, sodio 511mg, selenio 46,2µg. Fibra e zuccheri non dichiarati dalla fonte (etichetta: "not declared", restano `null`).
