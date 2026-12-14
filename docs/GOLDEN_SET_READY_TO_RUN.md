@@ -14,6 +14,446 @@
 
 ---
 
+### Bevanda di Succo d'Uva, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_succo_uva` (nuovo, zero occorrenze). FDC ID 173213 "Beverages, grape juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 57,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 14,6g, fibra 0,10g, calcio 7,00mg, ferro 0,13mg, sodio 9,00mg, zinco 0,030mg, folato 1,00µg, B12 0µg esplicito, vitC 26,5mg.**
+- **Analogia**: `food_succo_di_uva_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (bevanda a succo, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=173213 --food-id=food_bevanda_succo_uva \
+  --name-it="Bevanda di Succo d'Uva, in Scatola" \
+  --matrix-id=bevanda_succo_uva --matrix-description-it="Bevanda a base di succo d'uva (non 100% succo), in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_uva_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173213 --food-id=food_bevanda_succo_uva \
+  --name-it="Bevanda di Succo d'Uva, in Scatola" \
+  --matrix-id=bevanda_succo_uva --matrix-description-it="Bevanda a base di succo d'uva (non 100% succo), in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_uva_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Ripieno per Torta ai Mirtilli, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ripieno_torta_mirtillo_in_scatola` (nuovo, zero occorrenze). FDC ID 167738 "Pie fillings, blueberry, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 181kcal/100g, proteine 0,41g, grassi 0,20g, carboidrati 44,4g, fibra 2,60g, calcio 27,0mg, ferro 0,80mg, sodio 12,0mg, zinco 0,10mg, folato 1,00µg, B12 0µg esplicito, vitC 0,70mg.**
+- **Analogia**: `food_mirtilli_selvatici_sciroppo` (verificata in `lotti_alimenti/*_applica.txt`; mirtilli cotti in sciroppo, stessa logica di frutta in scatola zuccherata). **Categoria dieta**: `plant_non_fruit` (ripieno di frutta cotta in scatola, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=167738 --food-id=food_ripieno_torta_mirtillo_in_scatola \
+  --name-it="Ripieno per Torta ai Mirtilli, in Scatola" \
+  --matrix-id=ripieno_torta_mirtillo_in_scatola --matrix-description-it="Ripieno per torta ai mirtilli, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mirtilli_selvatici_sciroppo \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167738 --food-id=food_ripieno_torta_mirtillo_in_scatola \
+  --name-it="Ripieno per Torta ai Mirtilli, in Scatola" \
+  --matrix-id=ripieno_torta_mirtillo_in_scatola --matrix-description-it="Ripieno per torta ai mirtilli, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mirtilli_selvatici_sciroppo \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Limonata Rosa da Concentrato Surgelato, Preparata con Acqua — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_limonata_concentrato_surgelato_rosa` (nuovo, zero occorrenze). FDC ID 173667 "Beverages, lemonade, frozen concentrate, pink, prepared with water" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 43,0kcal/100g, proteine 0,050g, grassi 0,15g, carboidrati 10,8g, fibra 0,10g, calcio 4,00mg, ferro 0,020mg, sodio 4,00mg, zinco 0,010mg, folato 2,00µg, B12 0µg esplicito, vitC 3,10mg.**
+- **Analogia**: `food_succo_di_limone_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (bevanda a base di limone diluita, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=173667 --food-id=food_bevanda_limonata_concentrato_surgelato_rosa \
+  --name-it="Limonata Rosa da Concentrato Surgelato, Preparata con Acqua" \
+  --matrix-id=bevanda_limonata_concentrato_surgelato_rosa --matrix-description-it="Limonata rosa da concentrato surgelato, diluita con acqua" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173667 --food-id=food_bevanda_limonata_concentrato_surgelato_rosa \
+  --name-it="Limonata Rosa da Concentrato Surgelato, Preparata con Acqua" \
+  --matrix-id=bevanda_limonata_concentrato_surgelato_rosa --matrix-description-it="Limonata rosa da concentrato surgelato, diluita con acqua" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Ripieno per Torta alle Ciliegie, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ripieno_torta_ciliegia_in_scatola` (nuovo, zero occorrenze). FDC ID 168824 "Pie fillings, canned, cherry" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 115kcal/100g, proteine 0,37g, grassi 0,070g, carboidrati 28,0g, fibra 0,60g, calcio 11,0mg, ferro 0,24mg, sodio 18,0mg, zinco 0,050mg, folato 4,00µg, B12 0µg esplicito, vitC 3,60mg.**
+- **Analogia**: `food_ciliegie_dolci_sciroppo_pesante_scatola` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (ripieno di frutta cotta in scatola, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=168824 --food-id=food_ripieno_torta_ciliegia_in_scatola \
+  --name-it="Ripieno per Torta alle Ciliegie, in Scatola" \
+  --matrix-id=ripieno_torta_ciliegia_in_scatola --matrix-description-it="Ripieno per torta alle ciliegie, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ciliegie_dolci_sciroppo_pesante_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168824 --food-id=food_ripieno_torta_ciliegia_in_scatola \
+  --name-it="Ripieno per Torta alle Ciliegie, in Scatola" \
+  --matrix-id=ripieno_torta_ciliegia_in_scatola --matrix-description-it="Ripieno per torta alle ciliegie, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ciliegie_dolci_sciroppo_pesante_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda in Polvere Sapore Limonata — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_limonata_sapore_polvere` (nuovo, zero occorrenze). FDC ID 174860 "Beverages, lemonade-flavor drink, powder" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 380kcal/100g, proteine 0g esplicito, grassi 1,01g, carboidrati 97,9g, fibra 0g esplicito, calcio 11,0mg, ferro 0,17mg, sodio 130mg, zinco 0,030mg, folato 0µg esplicito, B12 0µg esplicito, vitC 40,6mg.**
+- **Analogia**: `food_succo_di_limone_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (bevanda sapore limonata in polvere, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=174860 --food-id=food_bevanda_limonata_sapore_polvere \
+  --name-it="Bevanda in Polvere Sapore Limonata" \
+  --matrix-id=bevanda_limonata_sapore_polvere --matrix-description-it="Bevanda in polvere sapore limonata, non ancora diluita" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174860 --food-id=food_bevanda_limonata_sapore_polvere \
+  --name-it="Bevanda in Polvere Sapore Limonata" \
+  --matrix-id=bevanda_limonata_sapore_polvere --matrix-description-it="Bevanda in polvere sapore limonata, non ancora diluita" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Ripieno per Torta alle Ciliegie, Ipocalorico — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ripieno_torta_ciliegia_ipocalorico` (nuovo, zero occorrenze). FDC ID 169062 "Pie fillings, cherry, low calorie" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 53,0kcal/100g, proteine 0,82g, grassi 0,16g, carboidrati 12,0g, fibra 1,20g, calcio 11,0mg, ferro 0,33mg, sodio 12,0mg, zinco 0,070mg, folato 4,00µg, B12 0µg esplicito, vitC 2,80mg.**
+- **Analogia**: `food_ciliegie_dolci_sciroppo_pesante_scatola` (verificata in `lotti_alimenti/*_applica.txt`; variante ipocalorica dello stesso tipo di ripieno). **Categoria dieta**: `plant_non_fruit` (ripieno di frutta cotta in scatola, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=169062 --food-id=food_ripieno_torta_ciliegia_ipocalorico \
+  --name-it="Ripieno per Torta alle Ciliegie, Ipocalorico" \
+  --matrix-id=ripieno_torta_ciliegia_ipocalorico --matrix-description-it="Ripieno per torta alle ciliegie, versione ipocalorica, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ciliegie_dolci_sciroppo_pesante_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169062 --food-id=food_ripieno_torta_ciliegia_ipocalorico \
+  --name-it="Ripieno per Torta alle Ciliegie, Ipocalorico" \
+  --matrix-id=ripieno_torta_ciliegia_ipocalorico --matrix-description-it="Ripieno per torta alle ciliegie, versione ipocalorica, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ciliegie_dolci_sciroppo_pesante_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Pasta Danese alla Frutta, Farina Arricchita (mela, cannella, uvetta, limone, lampone, fragola) — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pasta_danese_frutta` (nuovo, zero occorrenze). FDC ID 172755 "Danish pastry, fruit, enriched (includes apple, cinnamon, raisin, lemon, raspberry, strawberry)" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 371kcal/100g, proteine 5,40g, grassi 18,5g, carboidrati 47,8g, fibra 1,90g, calcio 46,0mg, ferro 1,77mg, sodio 445mg, zinco 0,54mg, folato totale 47,0µg (folato DFE 68,0µg → farina arricchita), B12 0,090µg, vitC 3,90mg.**
+- **Analogia**: `food_croissant_prosciutto_fast_food` (verificata in `lotti_alimenti/*_applica.txt`; unico prodotto da forno a pasta arricchita con burro/uovo già nel DB, usato solo per gli attributi categorici di matrice, non per il contenuto). **Categoria dieta**: `egg_dairy` (pasta sfoglia/lievitata con burro e uovo, vegetariano, non vegano).
+
+```
+npm run add-food -- --fdc-id=172755 --food-id=food_pasta_danese_frutta \
+  --name-it="Pasta Danese alla Frutta, Farina Arricchita" \
+  --matrix-id=pasta_danese_frutta --matrix-description-it="Pasta danese alla frutta (mela, cannella, uvetta, limone, lampone, fragola), farina arricchita" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172755 --food-id=food_pasta_danese_frutta \
+  --name-it="Pasta Danese alla Frutta, Farina Arricchita" \
+  --matrix-id=pasta_danese_frutta --matrix-description-it="Pasta danese alla frutta (mela, cannella, uvetta, limone, lampone, fragola), farina arricchita" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda in Polvere al Malto e Cioccolato — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_malto_cioccolato_polvere_secca` (nuovo, zero occorrenze). FDC ID 174866 "Beverages, malted drink mix, chocolate, powder" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 411kcal/100g, proteine 5,10g, grassi 4,76g, carboidrati 86,9g, fibra 4,80g, calcio 60,0mg, ferro 2,28mg, sodio 190mg, zinco 0,80mg, folato totale 37,0µg (folato DFE 50,0µg), B12 0,42µg, vitC 1,50mg.**
+- **Analogia**: `food_latte_scremato_polvere_raw` (verificata in `lotti_alimenti/*_applica.txt`; preparato in polvere contenente solidi del latte, stesso stato fisico). **Categoria dieta**: `egg_dairy` (preparato al malto/cioccolato con solidi del latte, vegetariano, non vegano).
+
+```
+npm run add-food -- --fdc-id=174866 --food-id=food_bevanda_malto_cioccolato_polvere_secca \
+  --name-it="Bevanda in Polvere al Malto e Cioccolato" \
+  --matrix-id=bevanda_malto_cioccolato_polvere_secca --matrix-description-it="Preparato in polvere per bevanda al malto e cioccolato, non ancora diluito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_polvere_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174866 --food-id=food_bevanda_malto_cioccolato_polvere_secca \
+  --name-it="Bevanda in Polvere al Malto e Cioccolato" \
+  --matrix-id=bevanda_malto_cioccolato_polvere_secca --matrix-description-it="Preparato in polvere per bevanda al malto e cioccolato, non ancora diluito" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_polvere_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Budino al Limone, Preparato in Polvere con Zucchero, Tuorlo d'Uovo e Acqua — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_limone_mix_uovo_preparato` (nuovo, zero occorrenze). FDC ID 168832 "Pudding, lemon, dry mix, regular, prepared with sugar, egg yolk and water" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 109kcal/100g, proteine 0,65g, grassi 1,12g, carboidrati 24,2g, fibra 0g esplicito, calcio 8,00mg, ferro 0,13mg, sodio 63,0mg, zinco 0,10mg, folato 4,00µg, B12 0,060µg, vitC 0g esplicito.**
+- **Analogia**: `food_tuorlo_uovo_raw` (verificata in `lotti_alimenti/*_applica.txt`; ingrediente esplicito della preparazione). **Categoria dieta**: `egg_dairy` (budino preparato con tuorlo d'uovo, vegetariano, non vegano).
+
+```
+npm run add-food -- --fdc-id=168832 --food-id=food_budino_limone_mix_uovo_preparato \
+  --name-it="Budino al Limone, Preparato con Zucchero, Tuorlo d'Uovo e Acqua" \
+  --matrix-id=budino_limone_mix_uovo_preparato --matrix-description-it="Budino al limone da mix in polvere, preparato con zucchero, tuorlo d'uovo e acqua" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168832 --food-id=food_budino_limone_mix_uovo_preparato \
+  --name-it="Budino al Limone, Preparato con Zucchero, Tuorlo d'Uovo e Acqua" \
+  --matrix-id=budino_limone_mix_uovo_preparato --matrix-description-it="Budino al limone da mix in polvere, preparato con zucchero, tuorlo d'uovo e acqua" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Pasta Danese al Limone, Farina non Arricchita — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pasta_danese_limone` (nuovo, zero occorrenze). FDC ID 172827 "Danish pastry, lemon, unenriched" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 371kcal/100g, proteine 5,40g, grassi 18,5g, carboidrati 47,8g, fibra 1,90g, calcio 46,0mg, ferro 0,75mg, sodio 354mg, zinco 0,54mg, folato totale 16,0µg (nessun acido folico separato → farina non arricchita), B12 0,090µg, vitC 3,90mg.**
+- **Analogia**: `food_croissant_prosciutto_fast_food` (verificata in `lotti_alimenti/*_applica.txt`; stessa logica della pasta danese alla frutta sopra). **Categoria dieta**: `egg_dairy` (pasta sfoglia/lievitata con burro e uovo, vegetariano, non vegano).
+
+```
+npm run add-food -- --fdc-id=172827 --food-id=food_pasta_danese_limone \
+  --name-it="Pasta Danese al Limone, Farina non Arricchita" \
+  --matrix-id=pasta_danese_limone --matrix-description-it="Pasta danese al limone, farina non arricchita" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172827 --food-id=food_pasta_danese_limone \
+  --name-it="Pasta Danese al Limone, Farina non Arricchita" \
+  --matrix-id=pasta_danese_limone --matrix-description-it="Pasta danese al limone, farina non arricchita" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda a Base di Latte Scremato Parziale, Aromatizzata e Zuccherata, Pronta da Bere, con Calcio Aggiunto — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_latte_aromatizzato_ridotto_grassi_pronto` (nuovo, zero occorrenze). FDC ID 174174 "Beverages, milk beverage, reduced fat, flavored and sweetened, Ready-to-drink, added calcium, vitamin A and vitamin D" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 77,0kcal/100g, proteine 3,05g, grassi 1,83g, carboidrati 12,1g, fibra 0,40g, calcio 164mg, ferro 0,030mg, sodio 49,0mg, zinco 0,45mg, folato DFE 4,00µg, B12 0,49µg, vitC 0,20mg.**
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `egg_dairy` (bevanda a base di latte).
+
+```
+npm run add-food -- --fdc-id=174174 --food-id=food_latte_aromatizzato_ridotto_grassi_pronto \
+  --name-it="Bevanda a Base di Latte Scremato Parziale, Aromatizzata e Zuccherata, Pronta da Bere, con Calcio Aggiunto" \
+  --matrix-id=latte_aromatizzato_ridotto_grassi_pronto --matrix-description-it="Bevanda a base di latte a ridotto contenuto di grassi, aromatizzata e zuccherata, pronta da bere, con calcio, vitamina A e vitamina D aggiunti" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174174 --food-id=food_latte_aromatizzato_ridotto_grassi_pronto \
+  --name-it="Bevanda a Base di Latte Scremato Parziale, Aromatizzata e Zuccherata, Pronta da Bere, con Calcio Aggiunto" \
+  --matrix-id=latte_aromatizzato_ridotto_grassi_pronto --matrix-description-it="Bevanda a base di latte a ridotto contenuto di grassi, aromatizzata e zuccherata, pronta da bere, con calcio, vitamina A e vitamina D aggiunti" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Budino alla Banana, Preparato in Polvere (non preparato) — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_banana_mix_secco` (nuovo, zero occorrenze). FDC ID 169650 "Puddings, banana, dry mix, regular" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **11/17 nutrienti: energia 366kcal/100g, proteine 0g esplicito, grassi 0,40g, carboidrati 93,0g, fibra 0,30g, calcio 20,0mg, ferro 0,050mg, sodio 788mg, zinco 0,090mg, folato 0µg esplicito, B12 0µg esplicito, vitC 0g esplicito.** Rappresentante del gruppo di 7 varianti preparate/con olio (vedi coda).
+- **Analogia**: `food_amido_di_mais_raw` (verificata in `lotti_alimenti/*_applica.txt`; mix in polvere a base di amido/zucchero/aromi, nessun ingrediente lattiero-caseario o uovo dichiarato nel record non preparato). **Categoria dieta**: `plant_non_fruit` (mix in polvere senza latte/uovo nella forma non preparata).
+
+```
+npm run add-food -- --fdc-id=169650 --food-id=food_budino_banana_mix_secco \
+  --name-it="Budino alla Banana, Preparato in Polvere (non preparato)" \
+  --matrix-id=budino_banana_mix_secco --matrix-description-it="Preparato in polvere per budino alla banana, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169650 --food-id=food_budino_banana_mix_secco \
+  --name-it="Budino alla Banana, Preparato in Polvere (non preparato)" \
+  --matrix-id=budino_banana_mix_secco --matrix-description-it="Preparato in polvere per budino alla banana, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Ciambella (Donut) Semplice, Tipo Torta — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ciambella_semplice` (nuovo, zero occorrenze). FDC ID 174990 "Doughnuts, cake-type, plain (includes unsugared, old-fashioned)" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 434kcal/100g, proteine 5,31g, grassi 24,9g, carboidrati 47,1g, fibra 1,70g, calcio 40,0mg, ferro 2,53mg, sodio 477mg, zinco 0,50mg, folato totale 92,0µg, B12 0,060µg, vitC 0g esplicito.** Rappresentante del gruppo (vedi varianti glassata/ricoperta di cioccolato in coda).
+- **Analogia**: `food_croissant_prosciutto_fast_food` (verificata in `lotti_alimenti/*_applica.txt`; unico prodotto da forno arricchito già nel DB, solo per attributi di matrice). **Categoria dieta**: `egg_dairy` (impasto dolce con uovo/burro/latte, vegetariano, non vegano).
+
+```
+npm run add-food -- --fdc-id=174990 --food-id=food_ciambella_semplice \
+  --name-it="Ciambella (Donut) Semplice, Tipo Torta" \
+  --matrix-id=ciambella_semplice --matrix-description-it="Ciambella (donut) semplice, tipo torta, non zuccherata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174990 --food-id=food_ciambella_semplice \
+  --name-it="Ciambella (Donut) Semplice, Tipo Torta" \
+  --matrix-id=ciambella_semplice --matrix-description-it="Ciambella (donut) semplice, tipo torta, non zuccherata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda di Succo di Arancia e Albicocca, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_succo_arancia_albicocca_in_scatola` (nuovo, zero occorrenze). FDC ID 173223 "Beverages, orange and apricot juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 51,0kcal/100g, proteine 0,30g, grassi 0,10g, carboidrati 12,7g, fibra 0,10g, calcio 5,00mg, ferro 0,10mg, sodio 2,00mg, zinco 0,040mg, folato 7,00µg, B12 0µg esplicito, vitC 20,0mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (verificata in `lotti_alimenti/*_applica.txt`; stessa logica già consolidata per le bevande a succo/punch di questo progetto). **Categoria dieta**: `plant_non_fruit` (bevanda a succo, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=173223 --food-id=food_bevanda_succo_arancia_albicocca_in_scatola \
+  --name-it="Bevanda di Succo di Arancia e Albicocca, in Scatola" \
+  --matrix-id=bevanda_succo_arancia_albicocca_in_scatola --matrix-description-it="Bevanda a base di succo di arancia e albicocca, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173223 --food-id=food_bevanda_succo_arancia_albicocca_in_scatola \
+  --name-it="Bevanda di Succo di Arancia e Albicocca, in Scatola" \
+  --matrix-id=bevanda_succo_arancia_albicocca_in_scatola --matrix-description-it="Bevanda a base di succo di arancia e albicocca, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Ciambella (Donut) al Cioccolato, Zuccherata o Glassata — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ciambella_cioccolato_glassata` (nuovo, zero occorrenze). FDC ID 174993 "Doughnuts, cake-type, chocolate, sugared or glazed" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 417kcal/100g, proteine 4,50g, grassi 19,9g, carboidrati 57,4g, fibra 2,20g, calcio 213mg, ferro 2,27mg, sodio 215mg, zinco 0,57mg, folato totale 45,0µg (folato DFE 64,0µg), B12 0,10µg, vitC 0,10mg.**
+- **Analogia**: `food_croissant_prosciutto_fast_food` (verificata in `lotti_alimenti/*_applica.txt`; stessa logica della ciambella semplice sopra). **Categoria dieta**: `egg_dairy` (impasto dolce al cioccolato con uovo/burro/latte, vegetariano, non vegano).
+
+```
+npm run add-food -- --fdc-id=174993 --food-id=food_ciambella_cioccolato_glassata \
+  --name-it="Ciambella (Donut) al Cioccolato, Zuccherata o Glassata" \
+  --matrix-id=ciambella_cioccolato_glassata --matrix-description-it="Ciambella (donut) tipo torta al cioccolato, zuccherata o glassata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174993 --food-id=food_ciambella_cioccolato_glassata \
+  --name-it="Ciambella (Donut) al Cioccolato, Zuccherata o Glassata" \
+  --matrix-id=ciambella_cioccolato_glassata --matrix-description-it="Ciambella (donut) tipo torta al cioccolato, zuccherata o glassata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Ciambella (Donut) Cruller alla Francese, Glassata — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ciambella_cruller_francese_glassata` (nuovo, zero occorrenze). FDC ID 172756 "Doughnuts, french crullers, glazed" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 412kcal/100g, proteine 3,10g, grassi 18,3g, carboidrati 59,5g, fibra 1,20g, calcio 26,0mg, ferro 2,42mg, sodio 345mg, zinco 0,26mg, folato 42,0µg, B12 0,050µg, vitC 0g esplicito.**
+- **Analogia**: `food_croissant_prosciutto_fast_food` (verificata in `lotti_alimenti/*_applica.txt`; stessa logica delle altre ciambelle del lotto). **Categoria dieta**: `egg_dairy` (impasto choux glassato con uovo/burro, vegetariano, non vegano).
+
+```
+npm run add-food -- --fdc-id=172756 --food-id=food_ciambella_cruller_francese_glassata \
+  --name-it="Ciambella (Donut) Cruller alla Francese, Glassata" \
+  --matrix-id=ciambella_cruller_francese_glassata --matrix-description-it="Ciambella (donut) cruller alla francese, glassata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172756 --food-id=food_ciambella_cruller_francese_glassata \
+  --name-it="Ciambella (Donut) Cruller alla Francese, Glassata" \
+  --matrix-id=ciambella_cruller_francese_glassata --matrix-description-it="Ciambella (donut) cruller alla francese, glassata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda di Succo di Ananas e Pompelmo, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_succo_ananas_pompelmo_in_scatola` (nuovo, zero occorrenze). FDC ID 173224 "Beverages, pineapple and grapefruit juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 47,0kcal/100g, proteine 0,20g, grassi 0,10g, carboidrati 11,6g, fibra 0,10g, calcio 7,00mg, ferro 0,31mg, sodio 14,0mg, zinco 0,060mg, folato 9,00µg, B12 0µg esplicito, vitC 46,0mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (verificata in `lotti_alimenti/*_applica.txt`; stessa logica consolidata per le bevande a succo/punch). **Categoria dieta**: `plant_non_fruit` (bevanda a succo, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=173224 --food-id=food_bevanda_succo_ananas_pompelmo_in_scatola \
+  --name-it="Bevanda di Succo di Ananas e Pompelmo, in Scatola" \
+  --matrix-id=bevanda_succo_ananas_pompelmo_in_scatola --matrix-description-it="Bevanda a base di succo di ananas e pompelmo, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173224 --food-id=food_bevanda_succo_ananas_pompelmo_in_scatola \
+  --name-it="Bevanda di Succo di Ananas e Pompelmo, in Scatola" \
+  --matrix-id=bevanda_succo_ananas_pompelmo_in_scatola --matrix-description-it="Bevanda a base di succo di ananas e pompelmo, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda di Succo di Ananas e Arancia, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_succo_ananas_arancia_in_scatola` (nuovo, zero occorrenze). FDC ID 173225 "Beverages, pineapple and orange juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 50,0kcal/100g, proteine 1,30g, grassi 0g esplicito, carboidrati 11,8g, fibra 0,10g, calcio 5,00mg, ferro 0,27mg, sodio 3,00mg, zinco 0,060mg, folato 9,00µg, B12 0µg esplicito, vitC 22,5mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (bevanda a succo, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=173225 --food-id=food_bevanda_succo_ananas_arancia_in_scatola \
+  --name-it="Bevanda di Succo di Ananas e Arancia, in Scatola" \
+  --matrix-id=bevanda_succo_ananas_arancia_in_scatola --matrix-description-it="Bevanda a base di succo di ananas e arancia, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173225 --food-id=food_bevanda_succo_ananas_arancia_in_scatola \
+  --name-it="Bevanda di Succo di Ananas e Arancia, in Scatola" \
+  --matrix-id=bevanda_succo_ananas_arancia_in_scatola --matrix-description-it="Bevanda a base di succo di ananas e arancia, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda da Colazione all'Arancia, Pronta da Bere, con Nutrienti Aggiunti — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_colazione_arancia_fortificata` (nuovo, zero occorrenze). FDC ID 175105 "Beverages, orange breakfast drink, ready-to-drink, with added nutrients" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 53,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 13,2g, fibra 0,10g, calcio 100mg, ferro 0,050mg, sodio 54,0mg, zinco 0,050mg, folato 5,00µg, B12 0µg esplicito, vitC 24,0mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (bevanda a succo fortificata, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=175105 --food-id=food_bevanda_colazione_arancia_fortificata \
+  --name-it="Bevanda da Colazione all'Arancia, Pronta da Bere, con Nutrienti Aggiunti" \
+  --matrix-id=bevanda_colazione_arancia_fortificata --matrix-description-it="Bevanda da colazione all'arancia, pronta da bere, con nutrienti aggiunti (calcio e altri)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175105 --food-id=food_bevanda_colazione_arancia_fortificata \
+  --name-it="Bevanda da Colazione all'Arancia, Pronta da Bere, con Nutrienti Aggiunti" \
+  --matrix-id=bevanda_colazione_arancia_fortificata --matrix-description-it="Bevanda da colazione all'arancia, pronta da bere, con nutrienti aggiunti (calcio e altri)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Budino al Cioccolato, Preparato in Polvere Istantaneo, Ipocalorico (non preparato) — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_cioccolato_mix_secco_ipocalorico` (nuovo, zero occorrenze). FDC ID 168143 "Puddings, chocolate flavor, low calorie, instant, dry mix" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 356kcal/100g, proteine 5,30g, grassi 2,40g, carboidrati 78,2g, fibra 6,10g, calcio 126mg, ferro 3,11mg, sodio 2838mg, zinco 0,41mg, folato 6,00µg, B12 0,010µg, vitC 0g esplicito.**
+- **Analogia**: `food_amido_di_mais_raw` (verificata in `lotti_alimenti/*_applica.txt`; mix in polvere a base di amido/cacao/zucchero/dolcificante, nessun ingrediente lattiero-caseario o uovo dichiarato nel record non preparato). **Categoria dieta**: `plant_non_fruit` (mix in polvere senza latte/uovo nella forma non preparata).
+
+```
+npm run add-food -- --fdc-id=168143 --food-id=food_budino_cioccolato_mix_secco_ipocalorico \
+  --name-it="Budino al Cioccolato, Preparato in Polvere Istantaneo, Ipocalorico (non preparato)" \
+  --matrix-id=budino_cioccolato_mix_secco_ipocalorico --matrix-description-it="Preparato in polvere istantaneo per budino al cioccolato, ipocalorico, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168143 --food-id=food_budino_cioccolato_mix_secco_ipocalorico \
+  --name-it="Budino al Cioccolato, Preparato in Polvere Istantaneo, Ipocalorico (non preparato)" \
+  --matrix-id=budino_cioccolato_mix_secco_ipocalorico --matrix-description-it="Preparato in polvere istantaneo per budino al cioccolato, ipocalorico, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bevanda di Succo di Frutta, >3%, Alta Vitamina C e Tiamina Aggiunta — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_succo_frutta_vitc_tiamina` (nuovo, zero occorrenze). FDC ID 171945 "Beverages, fruit juice drink, greater than 3% fruit juice, high vitamin C and added thiamin" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/171945/nutrients). **11/17 nutrienti: energia 54,0kcal/100g, proteine 0,13g, grassi 0g esplicito, carboidrati 13,2g, fibra 0,1g, calcio 3,00mg, ferro 0,25mg, sodio 61,0mg, zinco 0,040mg, folato 0µg esplicito, B12 0µg, vitC 25,0mg.**
