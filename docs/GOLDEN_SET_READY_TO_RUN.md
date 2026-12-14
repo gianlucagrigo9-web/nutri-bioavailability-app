@@ -9998,6 +9998,182 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Hash Brown Rounds, Burger King (fast food) — preparato 2026-12-14 dal task (361° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_hash_brown_rounds_bk_fast_food` (nuovo, zero occorrenze). FDC ID 172078 "BURGER KING, Hash Brown Rounds" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **16/17 nutrienti**: energia 302kcal/100g, proteine 2,80g, grassi 19,3g, carboidrati 29,4g, fibra 2,30g, zuccheri 0,63g, calcio 15,0mg, ferro 0,71mg, potassio 364mg, magnesio 20,0mg, zinco 0,37mg, vitamina C 4,30mg, folato 13,0µg, vitamina A 0µg esplicito, sodio 568mg, selenio 0,40µg. Manca solo B12 (coerente con prodotto senza ingredienti animali).
+- **Analogia**: `food_potato_raw` (base patata, nessun latticino/uovo nella ricetta tipica hash brown — olio vegetale, cipolla disidratata, sale). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cooked` (fritto).
+
+```
+npm run add-food -- --fdc-id=172078 --food-id=food_hash_brown_rounds_bk_fast_food \
+  --name-it="Hash Brown Rounds, Burger King (fast food)" \
+  --matrix-id=hash_brown_rounds_bk_fast_food --matrix-description-it="Hash brown rounds fritte, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172078 --food-id=food_hash_brown_rounds_bk_fast_food \
+  --name-it="Hash Brown Rounds, Burger King (fast food)" \
+  --matrix-id=hash_brown_rounds_bk_fast_food --matrix-description-it="Hash brown rounds fritte, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Panino di Pollo Originale, Burger King (fast food) — preparato 2026-12-14 dal task (361° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_panino_pollo_originale_bk_fast_food` (nuovo, zero occorrenze). FDC ID 170331 "BURGER KING, Original Chicken Sandwich" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **15/17 nutrienti**: energia 286kcal/100g, proteine 12,1g, grassi 14,7g, carboidrati 26,2g, fibra 2,40g, zuccheri 3,02g, calcio 46,0mg, ferro 1,79mg, potassio 196mg, magnesio 23,0mg, zinco 0,62mg, vitamina C 0,20mg, folato 33,0µg (totale), sodio 638mg, selenio 23,4µg. Mancano B12 e vitamina A.
+- **Analogia**: `food_panino_pollo_crispy_lattuga_fast_food` (già eseguito; stesso precedente di sandwich di pollo fast food con pane arricchito). **Categoria dieta**: `meat_fish` (filetto di pollo, nessun formaggio/uovo dichiarato nel nome). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170331 --food-id=food_panino_pollo_originale_bk_fast_food \
+  --name-it="Panino di Pollo Originale, Burger King (fast food)" \
+  --matrix-id=panino_pollo_originale_bk_fast_food --matrix-description-it="Panino di pollo originale, filetto impanato, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170331 --food-id=food_panino_pollo_originale_bk_fast_food \
+  --name-it="Panino di Pollo Originale, Burger King (fast food)" \
+  --matrix-id=panino_pollo_originale_bk_fast_food --matrix-description-it="Panino di pollo originale, filetto impanato, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+
+### Frappè alla Vaniglia, Burger King (fast food) — preparato 2026-12-14 dal task (361° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_frappe_vaniglia_bk_fast_food` (nuovo, zero occorrenze). FDC ID 170700 "BURGER KING, Vanilla Shake" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **15/17 nutrienti**: energia 168kcal/100g, proteine 3,19g, grassi 8,74g, carboidrati 19,0g, fibra 0g esplicito, zuccheri 11,7g, calcio 104mg, ferro 0,42mg, potassio 153mg, magnesio 12,0mg, zinco 0,67mg, vitamina C 0mg esplicito, B12 0,36µg, sodio 100mg, selenio 3,20µg. Mancano folato e vitamina A.
+- **Analogia**: `food_latte_scremato_raw` (base latte/panna, B12 e calcio coerenti). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=raw` (bevanda pronta, non cotta).
+
+```
+npm run add-food -- --fdc-id=170700 --food-id=food_frappe_vaniglia_bk_fast_food \
+  --name-it="Frappè alla Vaniglia, Burger King (fast food)" \
+  --matrix-id=frappe_vaniglia_bk_fast_food --matrix-description-it="Frappè (milkshake) alla vaniglia, fast food (Burger King)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170700 --food-id=food_frappe_vaniglia_bk_fast_food \
+  --name-it="Frappè alla Vaniglia, Burger King (fast food)" \
+  --matrix-id=frappe_vaniglia_bk_fast_food --matrix-description-it="Frappè (milkshake) alla vaniglia, fast food (Burger King)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Croissan'Wich con Uovo e Formaggio, Burger King (fast food) — preparato 2026-12-14 dal task (361° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_croissanwich_uovo_formaggio_bk_fast_food` (nuovo, zero occorrenze). FDC ID 172076 "BURGER KING, CROISSAN'WICH with Egg and Cheese" (**SR Legacy**, nome e FDC corrispondono esattamente nell'URL della fonte `tools.myfooddata.com/print/172076/100g`; nessuna pagina getfoodfacts trovata nei risultati). **11/17 nutrienti**: energia 283kcal/100g, proteine 10,4g, grassi 15,8g, carboidrati 24,8g, fibra 0,70g, zuccheri 4,00g, calcio 231mg, ferro 1,90mg, potassio 168mg, vitamina C 0mg esplicito, sodio 650mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_sandwich_roast_beef_fast_food` (giustifica solo `--is-fortified-folate`, pane del croissant presumibilmente di farina arricchita, prassi standard fast food USA; **nessun** `--is-heme-iron`, niente carne nell'ingrediente). **Categoria dieta**: `egg_dairy` (uovo e formaggio espliciti nel nome, nessuna carne). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172076 --food-id=food_croissanwich_uovo_formaggio_bk_fast_food \
+  --name-it="Croissan'Wich con Uovo e Formaggio, Burger King (fast food)" \
+  --matrix-id=croissanwich_uovo_formaggio_bk_fast_food --matrix-description-it="Panino croissant con uovo e formaggio, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_roast_beef_fast_food \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172076 --food-id=food_croissanwich_uovo_formaggio_bk_fast_food \
+  --name-it="Croissan'Wich con Uovo e Formaggio, Burger King (fast food)" \
+  --matrix-id=croissanwich_uovo_formaggio_bk_fast_food --matrix-description-it="Panino croissant con uovo e formaggio, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_roast_beef_fast_food \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+
+### Double Whopper con Formaggio, Burger King (fast food) — preparato 2026-12-14 dal task (361° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_double_whopper_formaggio_bk_fast_food` (nuovo, zero occorrenze). FDC ID 170730 "BURGER KING, DOUBLE WHOPPER, with cheese" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **15/17 nutrienti**: energia 266kcal/100g, proteine 14,5g, grassi 17,1g, carboidrati 13,5g, fibra 1,60g, zuccheri 3,61g, calcio 78,0mg, ferro 5,30mg, potassio 189mg, magnesio 19,0mg, zinco 3,50mg, vitamina C 0,20mg, folato 27,0µg (totale), sodio 387mg, selenio 17,0µg. Mancano B12 e vitamina A.
+- **Analogia**: `food_sandwich_roast_beef_fast_food` (stesso precedente già usato per sandwich di manzo fast food con pane arricchito). **Categoria dieta**: `meat_fish` (doppio hamburger di manzo; la presenza di formaggio non cambia la categoria, la carne ha priorità). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170730 --food-id=food_double_whopper_formaggio_bk_fast_food \
+  --name-it="Double Whopper con Formaggio, Burger King (fast food)" \
+  --matrix-id=double_whopper_formaggio_bk_fast_food --matrix-description-it="Panino con doppio hamburger di manzo e formaggio, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_roast_beef_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170730 --food-id=food_double_whopper_formaggio_bk_fast_food \
+  --name-it="Double Whopper con Formaggio, Burger King (fast food)" \
+  --matrix-id=double_whopper_formaggio_bk_fast_food --matrix-description-it="Panino con doppio hamburger di manzo e formaggio, fast food (Burger King)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_roast_beef_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereali da Colazione Berry Colossal Crunch, Malt-O-Meal — preparato 2026-12-14 dal task (361° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_berry_colossal_crunch_malt_o_meal` (nuovo, zero occorrenze). FDC ID 172982 "Cereals ready-to-eat, MALT-O-MEAL, BERRY COLOSSAL CRUNCH" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 396kcal/100g, proteine 4,19g, grassi 4,17g, carboidrati 86,5g, fibra 1,80g, zuccheri 41,7g, calcio 33,0mg, ferro 30,0mg, potassio 109mg, magnesio 11,0mg, zinco 12,5mg, vitamina C 20,0mg, folato 667µg (totale), B12 5,00µg, vitamina A 83,0µg, sodio 633mg, selenio 8,00µg. Valori di ferro/zinco/B12/folato chiaramente da fortificazione industriale (dosi molto superiori al naturale per un cereale mais/avena), non da ingredienti animali.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (già eseguito; stesso principio — cereale arricchito a base di cereali, fortificazione sintetica non implica categoria animale). **Categoria dieta**: `plant_non_fruit` (cereale mais/avena, nessun latticino/uovo nell'impasto; il B12 è cianocobalamina sintetica, prassi standard nei cereali USA da colazione fortificati). `baseline-cooking-state=raw` (pronto al consumo, non cotto).
+
+```
+npm run add-food -- --fdc-id=172982 --food-id=food_cereale_berry_colossal_crunch_malt_o_meal \
+  --name-it="Cereali da Colazione Berry Colossal Crunch, Malt-O-Meal" \
+  --matrix-id=cereale_berry_colossal_crunch_malt_o_meal --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, gusto frutti di bosco (Malt-O-Meal)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172982 --food-id=food_cereale_berry_colossal_crunch_malt_o_meal \
+  --name-it="Cereali da Colazione Berry Colossal Crunch, Malt-O-Meal" \
+  --matrix-id=cereale_berry_colossal_crunch_malt_o_meal --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, gusto frutti di bosco (Malt-O-Meal)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereali da Colazione Cinnamon Toasters, Malt-O-Meal — preparato 2026-12-14 dal task (361° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_cinnamon_toasters_malt_o_meal` (nuovo, zero occorrenze). FDC ID 174646 "Cereals ready-to-eat, MALT-O-MEAL, CINNAMON TOASTERS" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 425kcal/100g, proteine 3,32g, grassi 12,1g, carboidrati 78,3g, fibra 5,00g, zuccheri 32,9g, calcio 333mg, ferro 30,0mg, potassio 157mg, magnesio 27,0mg, zinco 12,5mg, vitamina C 20,0mg, folato 667µg (totale), B12 5,00µg, vitamina A 498µg, sodio 473mg, selenio 25,3µg. Stesso schema di fortificazione della voce Berry Colossal Crunch sopra (stesso produttore/linea).
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (stesso ragionamento della voce precedente). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=174646 --food-id=food_cereale_cinnamon_toasters_malt_o_meal \
+  --name-it="Cereali da Colazione Cinnamon Toasters, Malt-O-Meal" \
+  --matrix-id=cereale_cinnamon_toasters_malt_o_meal --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, gusto cannella (Malt-O-Meal)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174646 --food-id=food_cereale_cinnamon_toasters_malt_o_meal \
+  --name-it="Cereali da Colazione Cinnamon Toasters, Malt-O-Meal" \
+  --matrix-id=cereale_cinnamon_toasters_malt_o_meal --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, gusto cannella (Malt-O-Meal)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereali da Colazione Blueberry Muffin Tops, Malt-O-Meal — preparato 2026-12-14 dal task (361° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_blueberry_muffin_tops_malt_o_meal` (nuovo, zero occorrenze). FDC ID 172997 "Cereals ready-to-eat, MALT-O-MEAL, Blueberry MUFFIN TOPS Cereal" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **16/17 nutrienti**: energia 443kcal/100g, proteine 4,90g, grassi 11,5g, carboidrati 79,9g, fibra 4,70g, zuccheri 35,4g, calcio 338mg, ferro 34,3mg, potassio 179mg, magnesio 38,0mg, zinco 14,7mg, vitamina C 25,0mg, folato 667µg (totale), B12 5,00µg, vitamina A 500µg, sodio 462mg. Manca solo selenio. Stesso schema di fortificazione delle due voci sopra.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (stesso ragionamento). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=172997 --food-id=food_cereale_blueberry_muffin_tops_malt_o_meal \
+  --name-it="Cereali da Colazione Blueberry Muffin Tops, Malt-O-Meal" \
+  --matrix-id=cereale_blueberry_muffin_tops_malt_o_meal --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, gusto mirtillo (Malt-O-Meal)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172997 --food-id=food_cereale_blueberry_muffin_tops_malt_o_meal \
+  --name-it="Cereali da Colazione Blueberry Muffin Tops, Malt-O-Meal" \
+  --matrix-id=cereale_blueberry_muffin_tops_malt_o_meal --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, gusto mirtillo (Malt-O-Meal)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Ghiacciolo al Fudge Senza Zuccheri Aggiunti (FUDGSICLE) — preparato 2026-12-13 dal task (342° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_fudgsicle_senza_zucchero` (nuovo, zero occorrenze). FDC ID 170258 "Frozen novelties, No Sugar Added, FUDGSICLE pops" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **17/17 nutrienti**: energia 124kcal/100g, proteine 3,67g, grassi 1,87g, carboidrati 23,1g, fibra 1,50g, calcio 231mg, ferro 1,58mg, zinco 0,55mg, magnesio 27,0mg, rame 0,11mg, selenio 1,70µg, folato 6,00µg, B12 0,070µg, vitamina C 0mg esplicito, vitamina K 0,10µg, beta-carotene 0µg esplicito, alfa-carotene 0µg esplicito, beta-criptoxantina 0µg esplicito.
