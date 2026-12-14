@@ -300,6 +300,28 @@ npm run add-food -- --fdc-id=171921 --food-id=food_bevanda_gassata_cioccolato \
 
 ---
 
+### Bevanda Gassata, Ipocalorica, Gusto non Cola, con Saccarina Sodica — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_gassata_ipocalorica_saccarina` (nuovo, zero occorrenze). FDC ID 175113 "Carbonated beverage, low calorie, other than cola or pepper, with sodium saccharin, without caffeine" (**SR Legacy**, pagina `getfoodfacts.com/food/carbonated-beverage-low-calorie-other-than-cola-or-pepper-with-sodium-saccharin--175113` dedicata, FDC confermato esplicitamente). **15/17 nutrienti** (mancano zuccheri non dichiarati e selenio): energia 0kcal/100g esplicito, proteine 0g esplicito, grassi 0g esplicito, carboidrati 0,10g, fibra 0g esplicito, calcio 4,00mg, ferro 0,040mg, potassio 2,00mg, magnesio 1,00mg, zinco 0,050mg, vitamina C 0mg esplicito, folato 0µg esplicito, B12 0µg esplicito, vitamina A 0µg esplicito, sodio 16,0mg.
+- **Analogia**: `food_zucchero_di_canna_raw` (verificata in `lotti_alimenti/lotto_7[0-3]_applica.txt`; bevanda gassata a base di acqua e dolcificante, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit` (bevanda gassata ipocalorica, tutti i marcatori animali esplicitamente nulli).
+
+```
+npm run add-food -- --fdc-id=175113 --food-id=food_bevanda_gassata_ipocalorica_saccarina \
+  --name-it="Bevanda Gassata, Ipocalorica, Gusto non Cola, con Saccarina Sodica" \
+  --matrix-id=bevanda_gassata_ipocalorica_saccarina --matrix-description-it="Bevanda gassata ipocalorica (gusto diverso da cola/pepper), con saccarina sodica, senza caffeina" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175113 --food-id=food_bevanda_gassata_ipocalorica_saccarina \
+  --name-it="Bevanda Gassata, Ipocalorica, Gusto non Cola, con Saccarina Sodica" \
+  --matrix-id=bevanda_gassata_ipocalorica_saccarina --matrix-description-it="Bevanda gassata ipocalorica (gusto diverso da cola/pepper), con saccarina sodica, senza caffeina" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
