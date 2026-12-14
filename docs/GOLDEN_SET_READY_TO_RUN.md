@@ -14,6 +14,28 @@
 
 ---
 
+### Udi's, Gluten Free, Soft & Hearty Whole Grain Bread — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_integrale_senza_glutine` (nuovo, zero occorrenze). FDC ID 167599 "Udi's, Gluten Free, Soft & Hearty Whole Grain Bread" (**SR Legacy**, pagina `getfoodfacts.com/food/udis-gluten-free-soft-hearty-whole-grain-bread-167599` dedicata, FDC confermato). **12/17 nutrienti**: energia 309kcal/100g, proteine 7,25g, grassi 9,34g, carboidrati 49,1g, fibra 4,90g, zuccheri 9,81g, calcio 60,0mg, ferro 0,76mg, potassio 123mg, magnesio 31,0mg, zinco 0,58mg, sodio 510mg. Vitamina C, folato, B12, vitamina A e selenio non riportati dalla fonte (restano `null`).
+- **Analogia**: `food_farina_di_riso_integrale_raw` (eseguita, `lotto_63_applica.txt`/`lotto_64_applica.txt`; stesso precedente già usato per pasta senza glutine a base di riso). **Categoria dieta**: `plant_non_fruit` (B12 e vitamina A assenti esplicitamente — nessun indizio di latticini/uova).
+
+```
+npm run add-food -- --fdc-id=167599 --food-id=food_pane_integrale_senza_glutine \
+  --name-it="Pane Integrale, Senza Glutine (Udi's)" \
+  --matrix-id=pane_integrale_senza_glutine --matrix-description-it="Pane integrale, senza glutine" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167599 --food-id=food_pane_integrale_senza_glutine \
+  --name-it="Pane Integrale, Senza Glutine (Udi's)" \
+  --matrix-id=pane_integrale_senza_glutine --matrix-description-it="Pane integrale, senza glutine" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Udi's, Gluten Free, Soft & Delicious White Sandwich Bread — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pane_sandwich_bianco_senza_glutine` (nuovo, zero occorrenze). FDC ID 167598 "Udi's, Gluten Free, Soft & Delicious White Sandwich Bread" (**SR Legacy**, pagina `getfoodfacts.com/food/udis-gluten-free-soft-delicious-white-sandwich-bread-167598` dedicata, FDC confermato). **14/17 nutrienti**: energia 298kcal/100g, proteine 5,40g, grassi 8,02g, carboidrati 51,1g, fibra 5,50g, zuccheri 11,3g, calcio 59,0mg, ferro 0,53mg, potassio 107mg, magnesio 25,0mg, zinco 0,51mg, folato 19,0µg, sodio 515mg, selenio 11,0µg. Vitamina C, B12 e vitamina A non riportate dalla fonte (restano `null`).
