@@ -322,6 +322,28 @@ npm run add-food -- --fdc-id=175113 --food-id=food_bevanda_gassata_ipocalorica_s
 
 ---
 
+### Pancake Semplice, Surgelato, Pronto da Scaldare (con Latticello) — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pancake_surgelato_pronto_scaldare` (nuovo, zero occorrenze). FDC ID 172771 "Pancakes plain, frozen, ready-to-heat (includes buttermilk)" (**SR Legacy**, pagina `getfoodfacts.com/food/pancakes-plain-frozen-ready-to-heat-includes-buttermilk-172771` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 233kcal/100g, proteine 5,23g, grassi 6,83g, carboidrati 37,8g, fibra 1,00g, zuccheri 8,32g, calcio 78,0mg, ferro 5,67mg, potassio 90,0mg, magnesio 14,0mg, zinco 0,40mg, vitamina C 0,30mg, folato 71,0µg, B12 2,80µg, vitamina A 453µg, sodio 461mg.
+- **Analogia**: `food_uovo_intero_surgelato_salato_pastorizzato_raw` (verificata in `lotti_alimenti/lotto_72_applica.txt`; B12 2,80µg e vitamina A 453µg/100g molto elevati indicano un contenuto significativo di uovo oltre al latticello, coerente con una ricetta commerciale di pancake surgelato). **Categoria dieta**: `egg_dairy` (marcatori di uovo/latte fortemente presenti, non vegano).
+
+```
+npm run add-food -- --fdc-id=172771 --food-id=food_pancake_surgelato_pronto_scaldare \
+  --name-it="Pancake Semplice, Surgelato, Pronto da Scaldare (con Latticello)" \
+  --matrix-id=pancake_surgelato_pronto_scaldare --matrix-description-it="Pancake semplice surgelato, pronto da scaldare, con latticello" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_uovo_intero_surgelato_salato_pastorizzato_raw --botanical-family=Poaceae \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172771 --food-id=food_pancake_surgelato_pronto_scaldare \
+  --name-it="Pancake Semplice, Surgelato, Pronto da Scaldare (con Latticello)" \
+  --matrix-id=pancake_surgelato_pronto_scaldare --matrix-description-it="Pancake semplice surgelato, pronto da scaldare, con latticello" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_uovo_intero_surgelato_salato_pastorizzato_raw --botanical-family=Poaceae \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
