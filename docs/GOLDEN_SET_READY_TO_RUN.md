@@ -412,6 +412,28 @@ npm run add-food -- --fdc-id=169843 --food-id=food_coleslaw_cracker_barrel \
 
 ---
 
+### Cereals ready-to-eat, POST, COCOA PEBBLES — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_cocoa_pebbles_post` (nuovo, zero occorrenze). FDC ID 173885 "Cereals ready-to-eat, POST, COCOA PEBBLES" (**SR Legacy**; nessuna pagina getfoodfacts.com/myfooddata indicizzata, confermato via foodstruct.com che cita esplicitamente il link `fdc.nal.usda.gov/food-details/173885/nutrients` come fonte). **16/17 nutrienti**: energia 397kcal/100g, proteine 4,80g, grassi 4,10g, carboidrati 86,0g, fibra 1,60g, calcio 22,0mg, ferro 6,20mg, potassio 193mg, magnesio 31,0mg, zinco 5,20mg, vitamina C 0mg (esplicito), folato 345µg, B12 5,20µg, vitamina A 776µg, sodio 594mg, selenio 14,0µg. Zuccheri NON riportati: la pagina mostra due valori in conflitto (36g nel grafico macro vs 0g nell'etichetta nutrizionale), scartato per rigore anziché scegliere arbitrariamente. Ferro/folato/B12/vitamina A a dosi di fortificazione molto alte.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito). **Categoria dieta**: `plant_non_fruit` (cereale da colazione a base di riso, nessun latticino/uovo). `baseline-cooking-state=raw` (secco, pronto al consumo).
+
+```
+npm run add-food -- --fdc-id=173885 --food-id=food_cereale_cocoa_pebbles_post \
+  --name-it="Cereale da Colazione Fortificato, Cocoa Pebbles (Post)" \
+  --matrix-id=cereale_cocoa_pebbles_post --matrix-description-it="Cereale da colazione a base di riso soffiato al cacao, fortificato, Cocoa Pebbles Post" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173885 --food-id=food_cereale_cocoa_pebbles_post \
+  --name-it="Cereale da Colazione Fortificato, Cocoa Pebbles (Post)" \
+  --matrix-id=cereale_cocoa_pebbles_post --matrix-description-it="Cereale da colazione a base di riso soffiato al cacao, fortificato, Cocoa Pebbles Post" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
