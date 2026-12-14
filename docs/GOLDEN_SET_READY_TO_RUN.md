@@ -80,6 +80,28 @@ npm run add-food -- --fdc-id=168778 --food-id=food_budino_cioccolato_pronto \
 
 ---
 
+### Budino al Cocco, Mix Secco, Istantaneo (non preparato) — preparato 2026-12-14 dal task (353° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_cocco_mix_secco_istantaneo` (nuovo, zero occorrenze). FDC ID 168826 "Puddings, coconut cream, dry mix, instant" (**SR Legacy**, pagina foodstruct.com con link esplicito a `fdc.nal.usda.gov/food-details/168826/nutrients`, FDC confermato). **16/17 nutrienti** (manca il beta-carotene singolarmente, riportata solo vitamina A=0µg): energia 415kcal/100g, proteine 0,9g, grassi 10g, carboidrati 84g, fibra 4g, calcio 8mg, ferro 0,72mg, magnesio 17mg, zinco 0,3mg, rame 0,15mg, selenio 4µg, folato 2µg, B12 0µg esplicito, vitamina C 0,3mg, vitamina K 0,1µg, sodio 1040mg.
+- **Analogia**: `food_amido_di_mais_raw` (verificata in `lotti_alimenti/*_applica.txt`; stessa natura di polvere amidacea/zuccherina non preparata). **Categoria dieta**: `plant_non_fruit` (il mix secco NON preparato non contiene latte: B12 0µg esplicito e calcio solo 8mg/100g — coerente con l'assenza di latticini nella polvere; il latte viene aggiunto dal consumatore solo in fase di preparazione, non fa parte di questo record FDC specifico).
+
+```
+npm run add-food -- --fdc-id=168826 --food-id=food_budino_cocco_mix_secco_istantaneo \
+  --name-it="Budino al Cocco, Mix Secco, Istantaneo (non preparato)" \
+  --matrix-id=budino_cocco_mix_secco_istantaneo --matrix-description-it="Mix secco in polvere per budino al cocco, istantaneo, non preparato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168826 --food-id=food_budino_cocco_mix_secco_istantaneo \
+  --name-it="Budino al Cocco, Mix Secco, Istantaneo (non preparato)" \
+  --matrix-id=budino_cocco_mix_secco_istantaneo --matrix-description-it="Mix secco in polvere per budino al cocco, istantaneo, non preparato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bevanda di Succo d'Uva, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_succo_uva` (nuovo, zero occorrenze). FDC ID 173213 "Beverages, grape juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 57,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 14,6g, fibra 0,10g, calcio 7,00mg, ferro 0,13mg, sodio 9,00mg, zinco 0,030mg, folato 1,00µg, B12 0µg esplicito, vitC 26,5mg.**
