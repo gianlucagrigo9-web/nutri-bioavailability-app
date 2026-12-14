@@ -14,6 +14,30 @@
 
 ---
 
+### Babyfood, cereal, rice, with applesauce and bananas, strained — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_riso_mela_banana_babyfood` (nuovo, zero occorrenze). FDC ID 170970 "Babyfood, cereal, rice, with applesauce and bananas, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-rice-with-applesauce-and-bananas-strained-170970` dedicata, FDC confermato). **17/17 nutrienti**: energia 80,0kcal/100g, proteine 1,20g, grassi 0,40g, carboidrati 17,1g, fibra 1,00g, zuccheri 2,24g, calcio 17,0mg, ferro 6,73mg, potassio 28,0mg, magnesio 3,00mg, zinco 0,080mg, folato 3,00µg, B12 0µg, vitamina C 31,6mg, vitamina A 1,00µg RAE, selenio 2,10µg, sodio 4,00mg. B12 assente, nessun indizio di latticino/uovo/miele; ferro e vitamina C elevati coerenti con fortificazione tipica dei cereali per l'infanzia e con la frutta aggiunta.
+- **Analogia**: `food_riso_bianco_arricchito_raw` (eseguito; stessa famiglia botanica Poaceae, base cerealicola prevalente del prodotto). **Categoria dieta**: `plant_non_fruit` (cereale di riso con mela e banana, nessun latticino/uovo/miele). `baseline-cooking-state=raw` (pronto al consumo, consistenza omogeneizzata per lattanti, non richiede cottura).
+
+```
+npm run add-food -- --fdc-id=170970 --food-id=food_cereale_riso_mela_banana_babyfood \
+  --name-it="Cereale per Bambini al Riso con Mela e Banana, Omogeneizzato" \
+  --matrix-id=cereale_riso_mela_banana_babyfood --matrix-description-it="Cereale per bambini al riso con composta di mela e banana, omogeneizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_arricchito_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170970 --food-id=food_cereale_riso_mela_banana_babyfood \
+  --name-it="Cereale per Bambini al Riso con Mela e Banana, Omogeneizzato" \
+  --matrix-id=cereale_riso_mela_banana_babyfood --matrix-description-it="Cereale per bambini al riso con composta di mela e banana, omogeneizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_arricchito_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Cereals ready-to-eat, POST, GREAT GRAINS, Raisin, Date & Pecan — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_great_grains_raisin_date_pecan_post` (nuovo, zero occorrenze). FDC ID 169041 "Cereals ready-to-eat, POST, GREAT GRAINS, Raisin, Date & Pecan" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-post-great-grains-raisin-date-pecan-169041` dedicata, FDC confermato). **17/17 nutrienti**: energia 378kcal/100g, proteine 7,90g, grassi 7,10g, carboidrati 74,3g, fibra 9,30g, zuccheri 24,1g, calcio 39,0mg, ferro 16,4mg, potassio 378mg, magnesio 87,0mg, zinco 2,20mg, folato 182µg (296µg DFE), B12 2,70µg, vitamina C 0,50mg, vitamina A 407µg RAE, selenio 30,4µg, sodio 247mg. Ferro/B12/folato/vitamina A a dosi di fortificazione industriale tipiche dei cereali da colazione arricchiti, non da ingredienti animali (cereali integrali, uvetta, datteri e pecan, nessun latticino/uovo).
