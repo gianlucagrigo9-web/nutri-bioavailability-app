@@ -14,6 +14,30 @@
 
 ---
 
+### Babyfood, cereal, rice with pears and apple, dry, instant fortified — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_riso_pere_mela_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 167731 "Babyfood, cereal, rice with pears and apple, dry, instant fortified" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/167731/100g/1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 389kcal/100g, proteine 6,60g, grassi 0,90g, carboidrati 88,5g, fibra 2,60g, zuccheri 1,40g, calcio 38,0mg, ferro 9,00mg, potassio 414mg, vitamina C 250mg, sodio 2,00mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Vitamina C molto alta e ferro elevato coerenti con fortificazione sintetica tipica dei cereali per l'infanzia; nessun indizio di latticino/uovo/miele.
+- **Analogia**: `food_riso_bianco_arricchito_raw` (eseguito; stessa famiglia botanica Poaceae, riso arricchito, stesso principio di cereale fortificato). **Categoria dieta**: `plant_non_fruit` (cereale di riso con frutta, nessun latticino/uovo/miele nella ricetta). `baseline-cooking-state=raw` (secco, non preparato).
+
+```
+npm run add-food -- --fdc-id=167731 --food-id=food_cereale_riso_pere_mela_babyfood_fortificato \
+  --name-it="Cereale per Bambini al Riso con Pere e Mela, Secco, Istantaneo Fortificato" \
+  --matrix-id=cereale_riso_pere_mela_babyfood_fortificato --matrix-description-it="Cereale per bambini al riso con pere e mela, secco, istantaneo fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_arricchito_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167731 --food-id=food_cereale_riso_pere_mela_babyfood_fortificato \
+  --name-it="Cereale per Bambini al Riso con Pere e Mela, Secco, Istantaneo Fortificato" \
+  --matrix-id=cereale_riso_pere_mela_babyfood_fortificato --matrix-description-it="Cereale per bambini al riso con pere e mela, secco, istantaneo fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_arricchito_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### DOMINO'S 14" Sausage Pizza, Classic Hand-Tossed Crust — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_pizza_dominos_salsiccia_hand_tossed` (nuovo, zero occorrenze). FDC ID 170766 "DOMINO'S 14\" Sausage Pizza, Classic Hand-Tossed Crust" (**SR Legacy**, pagina `getfoodfacts.com/food/dominos-14-sausage-pizza-classic-hand-tossed-crust-170766` dedicata, FDC confermato). **15/17 nutrienti**: energia 273kcal/100g, proteine 11,1g, grassi 11,2g, carboidrati 31,8g, fibra 2,40g, zuccheri 3,92g, calcio 137mg, ferro 2,36mg, potassio 183mg, magnesio 25,0mg, zinco 1,24mg, B12 0,48µg, vitamina C 0,60mg, selenio 22,0µg, sodio 594mg. Mancano folato e vitamina A. Profilo molto simile alla versione pepperoni hand-tossed (FDC 172044), coerente con salsiccia al posto del pepperoni come unica differenza di topping carneo.
