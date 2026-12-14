@@ -102,6 +102,29 @@ npm run add-food -- --fdc-id=169036 --food-id=food_ravioli_formaggio_marinara_ca
 
 ---
 
+### Babyfood, cereal, mixed, prepared with whole milk — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_misto_latte_babyfood` (nuovo, zero occorrenze). FDC ID 173529 "Babyfood, cereal, mixed, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-mixed-prepared-with-whole-milk-173529` dedicata, FDC confermato). **17/17 nutrienti**: energia 96,0kcal/100g, proteine 4,14g, grassi 3,38g, carboidrati 12,3g, fibra 0,80g, zuccheri 4,78g, calcio 220mg, ferro 10,4mg, potassio 166mg, magnesio 20,0mg, zinco 0,59mg, vitamina C 0,30mg, folato 9,00µg (9,00µg DFE), B12 0,40µg, vitamina A 41,0µg, sodio 42,0mg, selenio 6,10µg. Ferro alto coerente con fortificazione tipica dei cereali per l'infanzia; B12/vitamina A presenti coerenti con il latte intero aggiunto.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguita; stesso criterio già usato per ricette con latte intero — B12/vitamina A non nulli). **Categoria dieta**: `egg_dairy` (latte intero nella preparazione). `baseline-cooking-state=cooked` (preparato/pronto al consumo).
+- **Rappresentante del gruppo "cereale misto babyfood"**: per le varianti quasi identiche della stessa famiglia (stesso cereale misto, solo variazioni di frutta aggiunta/stato junior-strained-prepared) vedi blocco ⚠ di coda di questo lotto — non replicate singolarmente per evitare duplicati quasi identici (convenzione PRD "varianti da non moltiplicare", categoria esplicita "baby food equivalenti").
+
+```
+npm run add-food -- --fdc-id=173529 --food-id=food_cereale_misto_latte_babyfood \
+  --name-it="Cereale Misto per Bambini, Preparato con Latte Intero" \
+  --matrix-id=cereale_misto_latte_babyfood --matrix-description-it="Cereale misto per bambini, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173529 --food-id=food_cereale_misto_latte_babyfood \
+  --name-it="Cereale Misto per Bambini, Preparato con Latte Intero" \
+  --matrix-id=cereale_misto_latte_babyfood --matrix-description-it="Cereale misto per bambini, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
