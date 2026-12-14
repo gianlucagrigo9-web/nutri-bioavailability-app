@@ -14,6 +14,117 @@
 
 ---
 
+### Cracker al Formaggio, tipo regular — preparato 2026-12-14 dal task (346° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_al_formaggio` (nuovo, zero occorrenze — voce rappresentativa del gruppo "crackers, cheese"; le varianti di trim/sale/farcitura vanno in coda come ⚠). FDC ID 174975 "Crackers, cheese, regular" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-cheese-regular-174975`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 489kcal/100g, proteine 10,9g, grassi 22,7g, carboidrati 59,4g, fibra 2,30g, calcio 136mg, ferro 4,88mg, sodio 973mg, zinco 1,19mg, folato 152µg, B12 0,34µg (conferma presenza di formaggio/latticini).
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguito; stesso precedente già usato per snack al formaggio come il popcorn gusto formaggio). **Categoria dieta**: `egg_dairy` (formaggio non opzionale, B12 0,34µg lo conferma).
+
+```
+npm run add-food -- --fdc-id=174975 --food-id=food_cracker_al_formaggio \
+  --name-it="Cracker al Formaggio, tipo regular" \
+  --matrix-id=cracker_al_formaggio --matrix-description-it="Cracker al formaggio, tipo regular" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174975 --food-id=food_cracker_al_formaggio \
+  --name-it="Cracker al Formaggio, tipo regular" \
+  --matrix-id=cracker_al_formaggio --matrix-description-it="Cracker al formaggio, tipo regular" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Crispbread di Segale — preparato 2026-12-14 dal task (346° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_crispbread_segale` (nuovo, zero occorrenze). FDC ID 172739 "Crackers, crispbread, rye" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-crispbread-rye-172739`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 366kcal/100g, proteine 7,90g, grassi 1,30g, carboidrati 82,2g, fibra 16,5g, calcio 31,0mg, ferro 2,43mg, zinco 2,39mg, folato 47,0µg, B12 0µg (nessun ingrediente animale).
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno essiccato a base di cereali, stesso schema già usato per il matzo semplice). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=172739 --food-id=food_crispbread_segale \
+  --name-it="Crispbread di Segale" \
+  --matrix-id=crispbread_segale --matrix-description-it="Crispbread (pane croccante) di segale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172739 --food-id=food_crispbread_segale \
+  --name-it="Crispbread di Segale" \
+  --matrix-id=crispbread_segale --matrix-description-it="Crispbread (pane croccante) di segale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cracker senza Glutine, Multicereali e Semi — preparato 2026-12-14 dal task (346° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_senza_glutine_multicereali` (nuovo, zero occorrenze — voce rappresentativa; variante di ricetta in coda come ⚠). FDC ID 174104 "Crackers, gluten-free, multi-seeded and multigrain" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-gluten-free-multi-seeded-and-multigrain-174104`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 453kcal/100g, proteine 11,3g, grassi 15,8g, carboidrati 66,3g, fibra 10,2g, calcio 238mg, ferro 2,83mg, zinco 2,64mg, folato 35,0µg, B12 0µg (nessun ingrediente animale dichiarato).
+- **Analogia**: `food_pane_azzimo` (eseguito; prodotto da forno a base cereali, stesso schema del crispbread di segale sopra). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174104 --food-id=food_cracker_senza_glutine_multicereali \
+  --name-it="Cracker senza Glutine, Multicereali e Semi" \
+  --matrix-id=cracker_senza_glutine_multicereali --matrix-description-it="Cracker senza glutine, multicereali e multi-semi" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174104 --food-id=food_cracker_senza_glutine_multicereali \
+  --name-it="Cracker senza Glutine, Multicereali e Semi" \
+  --matrix-id=cracker_senza_glutine_multicereali --matrix-description-it="Cracker senza glutine, multicereali e multi-semi" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cracker al Burro, Gamesa Sabrosas — preparato 2026-12-14 dal task (346° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_al_burro_gamesa` (nuovo, zero occorrenze — voce rappresentativa del gruppo "crackers, cream"; variante di marca in coda come ⚠). FDC ID 167530 "Crackers, cream, Gamesa Sabrosas" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-cream-gamesa-sabrosas-167530`, FDC confermato esplicitamente). **16/17 nutrienti** (manca vitamina C, non dichiarata sulla fonte): energia 484kcal/100g, proteine 7,01g, grassi 20,4g, carboidrati 64,5g, fibra 2,40g, calcio 26,0mg, ferro 7,38mg, sodio 1148mg, zinco 0,66mg, folato 149µg, B12 0,46µg (conferma burro/latticini).
+- **Analogia**: `food_burro` (eseguito). **Categoria dieta**: `egg_dairy` (burro non opzionale, B12 0,46µg lo conferma).
+
+```
+npm run add-food -- --fdc-id=167530 --food-id=food_cracker_al_burro_gamesa \
+  --name-it="Cracker al Burro, Gamesa Sabrosas" \
+  --matrix-id=cracker_al_burro_gamesa --matrix-description-it="Cracker al burro, tipo cream cracker (Gamesa Sabrosas)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_burro \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167530 --food-id=food_cracker_al_burro_gamesa \
+  --name-it="Cracker al Burro, Gamesa Sabrosas" \
+  --matrix-id=cracker_al_burro_gamesa --matrix-description-it="Cracker al burro, tipo cream cracker (Gamesa Sabrosas)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_burro \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Matzo con Uovo — preparato 2026-12-14 dal task (346° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_matzo_uovo` (nuovo, zero occorrenze — voce rappresentativa del gruppo "crackers, matzo"; variante con cipolla in coda come ⚠). FDC ID 172741 "Crackers, matzo, egg" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-matzo-egg-172741`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 391kcal/100g, proteine 12,3g, grassi 2,10g, carboidrati 78,6g, fibra 2,80g, calcio 40,0mg, ferro 2,70mg, zinco 0,73mg, folato 24,0µg, B12 0,19µg (conferma presenza di uovo, a differenza del matzo semplice `food_pane_azzimo` già eseguito).
+- **Analogia**: `food_egg_raw` (eseguito). **Categoria dieta**: `egg_dairy` (uovo non opzionale, B12 0,19µg lo conferma).
+
+```
+npm run add-food -- --fdc-id=172741 --food-id=food_matzo_uovo \
+  --name-it="Matzo con Uovo" \
+  --matrix-id=matzo_uovo --matrix-description-it="Matzo (pane azzimo) all'uovo" \
+  --baseline-cooking-state=baked --analogy-food-id=food_egg_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172741 --food-id=food_matzo_uovo \
+  --name-it="Matzo con Uovo" \
+  --matrix-id=matzo_uovo --matrix-description-it="Matzo (pane azzimo) all'uovo" \
+  --baseline-cooking-state=baked --analogy-food-id=food_egg_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+
 ### Bevanda Cola Light con Caffeina — preparato 2026-12-14 dal task (345° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_cola_light_caffeina` (nuovo, zero occorrenze). FDC ID 175099 "Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, contains caffeine" (**SR Legacy**, pagina foodstruct.com con FDC confermato esplicitamente nel link FoodCentral). **17/17 nutrienti**, quasi tutti espliciti a 0: energia 2kcal/100g, carboidrati 0,29g, calcio 3mg, ferro 0,11mg, fosforo 9mg, zinco 0,01mg.
