@@ -14,6 +14,446 @@
 
 ---
 
+### Cracker Matzo, Integrale — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_matzo_integrale` (nuovo, zero occorrenze). FDC ID 172742 "Crackers, matzo, whole-wheat" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-matzo-whole-wheat-172742`, FDC confermato esplicitamente, tabella completa 72 nutrienti). **17/17 nutrienti**: energia 351kcal/100g, proteine 13,1g, grassi 1,50g, carboidrati 78,9g, fibra 11,8g, calcio 23,0mg, ferro 4,65mg, sodio 2,00mg, zinco 2,61mg, folato 35,0µg, B12 0µg, vitC 0mg (nessun ingrediente animale).
+- **Analogia**: `food_farina_di_frumento_integrale_raw` (eseguita; stesso schema già usato per il matzo semplice `food_pane_azzimo`). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=172742 --food-id=food_matzo_integrale \
+  --name-it="Cracker Matzo, Integrale" \
+  --matrix-id=matzo_integrale --matrix-description-it="Cracker matzo, integrale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172742 --food-id=food_matzo_integrale \
+  --name-it="Cracker Matzo, Integrale" \
+  --matrix-id=matzo_integrale --matrix-description-it="Cracker matzo, integrale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda di Agrumi, Concentrato Congelato (da diluire) — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_agrumi_concentrata_congelata` (nuovo, zero occorrenze). FDC ID 171912 "Beverages, citrus fruit juice drink, frozen concentrate" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-citrus-fruit-juice-drink-frozen-concentrate-171912`, FDC confermato esplicitamente). **11/17 nutrienti chiave verificati** (tabella completa non ispezionata): energia 162kcal/100g, proteine 1,20g, grassi 0,10g, carboidrati 40,2g, calcio 25,0mg, ferro 3,94mg, sodio 3,00mg, zinco 0,12mg, vitC 95,3mg, folato 26,0µg, B12 0µg.
+- **Analogia**: `food_succo_di_arancia_raw` (eseguito; bevanda a base di succo di agrumi, stessa famiglia botanica). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=171912 --food-id=food_bevanda_agrumi_concentrata_congelata \
+  --name-it="Bevanda di Agrumi, Concentrato Congelato (da diluire)" \
+  --matrix-id=bevanda_agrumi_concentrata_congelata --matrix-description-it="Bevanda di agrumi, concentrato congelato, da diluire con acqua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --botanical-family=Rutaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171912 --food-id=food_bevanda_agrumi_concentrata_congelata \
+  --name-it="Bevanda di Agrumi, Concentrato Congelato (da diluire)" \
+  --matrix-id=bevanda_agrumi_concentrata_congelata --matrix-description-it="Bevanda di agrumi, concentrato congelato, da diluire con acqua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --botanical-family=Rutaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda di Agrumi, Pronta da Bere (diluita con acqua) — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_agrumi_diluita_pronta` (nuovo, zero occorrenze; stessa famiglia prodotto di `food_bevanda_agrumi_concentrata_congelata` sopra ma FDC distinto con nutrienti propri, non trattata come semplice variante). FDC ID 171913 "Beverages, citrus fruit juice drink, frozen concentrate, prepared with water" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-citrus-fruit-juice-drink-frozen-concentrate-prepared-with-water-171913`, FDC confermato esplicitamente). **11/17 nutrienti chiave**: energia 46,0kcal/100g, proteine 0,34g, grassi 0,030g, carboidrati 11,4g, calcio 9,00mg, ferro 1,12mg, sodio 4,00mg, zinco 0,040mg, vitC 27,1mg, folato 7,00µg, B12 0µg.
+- **Analogia**: `food_succo_di_arancia_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=171913 --food-id=food_bevanda_agrumi_diluita_pronta \
+  --name-it="Bevanda di Agrumi, Pronta da Bere (diluita con acqua)" \
+  --matrix-id=bevanda_agrumi_diluita_pronta --matrix-description-it="Bevanda di agrumi, concentrato congelato diluito con acqua, pronto da bere" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --botanical-family=Rutaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171913 --food-id=food_bevanda_agrumi_diluita_pronta \
+  --name-it="Bevanda di Agrumi, Pronta da Bere (diluita con acqua)" \
+  --matrix-id=bevanda_agrumi_diluita_pronta --matrix-description-it="Bevanda di agrumi, concentrato congelato diluito con acqua, pronto da bere" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --botanical-family=Rutaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Melba Toast, Segale (incl. Pumpernickel) — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_melba_toast_segale` (nuovo, zero occorrenze). FDC ID 174978 "Crackers, melba toast, rye (includes pumpernickel)" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-melba-toast-rye-includes-pumpernickel-174978`, FDC confermato esplicitamente, tabella completa 72 nutrienti). **17/17 nutrienti**: energia 389kcal/100g, proteine 11,6g, grassi 3,40g, carboidrati 77,3g, calcio 78,0mg, ferro 3,68mg, sodio 899mg, zinco 1,36mg, folato 85,0µg, B12 0µg, vitC 0mg.
+- **Analogia**: `food_farina_di_segale_integrale_raw` (eseguita). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174978 --food-id=food_melba_toast_segale \
+  --name-it="Melba Toast, Segale (incl. Pumpernickel)" \
+  --matrix-id=melba_toast_segale --matrix-description-it="Melba toast, segale (incl. pumpernickel)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174978 --food-id=food_melba_toast_segale \
+  --name-it="Melba Toast, Segale (incl. Pumpernickel)" \
+  --matrix-id=melba_toast_segale --matrix-description-it="Melba toast, segale (incl. pumpernickel)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Melba Toast, Grano — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_melba_toast_grano` (nuovo, zero occorrenze). FDC ID 174979 "Crackers, melba toast, wheat" (**SR Legacy**, fonte `foodstruct.com/food/crackers-melbatoast-wheat` con link esplicito a FoodCentral FDC 174979). **11/17 nutrienti chiave**: energia 374kcal/100g, proteine 12,9g, grassi 2,3g, carboidrati 76,4g, calcio 43mg, ferro 4,5mg, sodio 837mg, zinco 1,5mg, folato 132µg, B12 0µg, vitC 0mg.
+- **Analogia**: `food_farina_di_frumento_integrale_raw` (eseguita). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174979 --food-id=food_melba_toast_grano \
+  --name-it="Melba Toast, Grano" \
+  --matrix-id=melba_toast_grano --matrix-description-it="Melba toast, grano" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174979 --food-id=food_melba_toast_grano \
+  --name-it="Melba Toast, Grano" \
+  --matrix-id=melba_toast_grano --matrix-description-it="Melba toast, grano" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cacao in Polvere con Aspartame, Senza Zucchero, Bevanda Pronta — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cacao_aspartame_senza_zucchero_bevanda` (nuovo, zero occorrenze). FDC ID 175092 "Beverages, cocoa mix, with aspartame, powder, prepared with water" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-cocoa-mix-with-aspartame-powder-prepared-with-water-175092`, FDC confermato esplicitamente, tabella completa ~66 nutrienti). **17/17 nutrienti**: energia 29,0kcal/100g, proteine 1,21g, grassi 0,23g, carboidrati 5,61g, calcio 48,0mg, ferro 0,39mg, sodio 72,0mg, zinco 0,27mg, folato 1,00µg, B12 0,090µg, vitC 0mg (B12 non nullo conferma tracce di latte in polvere nel mix).
+- **Analogia**: `food_latte_scremato_polvere_raw` (eseguito; componente lattiero-casearia del mix). **Categoria dieta**: `egg_dairy` (per il B12 non nullo).
+
+```
+npm run add-food -- --fdc-id=175092 --food-id=food_cacao_aspartame_senza_zucchero_bevanda \
+  --name-it="Cacao in Polvere con Aspartame, Senza Zucchero, Bevanda Pronta" \
+  --matrix-id=cacao_aspartame_senza_zucchero_bevanda --matrix-description-it="Cacao in polvere con aspartame, senza zucchero, bevanda pronta preparata con acqua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_polvere_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175092 --food-id=food_cacao_aspartame_senza_zucchero_bevanda \
+  --name-it="Cacao in Polvere con Aspartame, Senza Zucchero, Bevanda Pronta" \
+  --matrix-id=cacao_aspartame_senza_zucchero_bevanda --matrix-description-it="Cacao in polvere con aspartame, senza zucchero, bevanda pronta preparata con acqua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_polvere_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda di Cocco, Zuccherata, Fortificata con Calcio e Vitamine A/B12/D2 — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cocco_zuccherata_fortificata` (nuovo, zero occorrenze). FDC ID 174116 "Beverages, coconut milk, sweetened, fortified with calcium, vitamins A, B12, D2" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-coconut-milk-sweetened-fortified-with-calcium-vitamins-a-b12-d2-174116`, FDC confermato esplicitamente, tabella completa ~66 nutrienti). **17/17 nutrienti**: energia 31,0kcal/100g, proteine 0,21g, grassi 2,08g, carboidrati 2,92g, calcio 188mg, ferro 0,30mg, sodio 19,0mg, zinco 0mg, folato 0µg, B12 1,25µg (da fortificazione, non da latticini — prodotto vegano), vitC 0mg.
+- **Analogia**: `food_latte_di_cocco_raw` (eseguito). **Categoria dieta**: `plant_non_fruit` (bevanda vegetale fortificata).
+
+```
+npm run add-food -- --fdc-id=174116 --food-id=food_bevanda_cocco_zuccherata_fortificata \
+  --name-it="Bevanda di Cocco, Zuccherata, Fortificata con Calcio e Vitamine A/B12/D2" \
+  --matrix-id=bevanda_cocco_zuccherata_fortificata --matrix-description-it="Bevanda di cocco, zuccherata, fortificata con calcio e vitamine A, B12, D2" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_cocco_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174116 --food-id=food_bevanda_cocco_zuccherata_fortificata \
+  --name-it="Bevanda di Cocco, Zuccherata, Fortificata con Calcio e Vitamine A/B12/D2" \
+  --matrix-id=bevanda_cocco_zuccherata_fortificata --matrix-description-it="Bevanda di cocco, zuccherata, fortificata con calcio e vitamine A, B12, D2" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_cocco_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cracker al Latte — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_al_latte` (nuovo, zero occorrenze). FDC ID 174980 "Crackers, milk" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-milk-174980`, FDC confermato esplicitamente, tabella completa 84 nutrienti). **17/17 nutrienti**: energia 446kcal/100g, proteine 7,60g, grassi 13,8g, carboidrati 71,7g, calcio 172mg, ferro 3,58mg, sodio 687mg, zinco 0,67mg, folato 90,0µg, B12 0,080µg (conferma presenza di latte), vitC 0,20mg.
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguito; stesso precedente già usato per `food_cracker_al_formaggio`). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=174980 --food-id=food_cracker_al_latte \
+  --name-it="Cracker al Latte" \
+  --matrix-id=cracker_al_latte --matrix-description-it="Cracker al latte" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174980 --food-id=food_cracker_al_latte \
+  --name-it="Cracker al Latte" \
+  --matrix-id=cracker_al_latte --matrix-description-it="Cracker al latte" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Surrogato di Caffè, Bevanda di Cereali, in Polvere — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cereali_orzo_polvere` (nuovo, zero occorrenze). FDC ID 174138 "Beverages, coffee substitute, cereal grain beverage, powder" (**SR Legacy**, fonte `foodstruct.com/food/beverages-coffeesubstitute-cerealgrainbeverage-powder` con link esplicito a FoodCentral FDC 174138). **11/17 nutrienti chiave**: energia 360kcal/100g, proteine 6g, grassi 2,5g, carboidrati 78,4g, calcio 58mg, ferro 4,6mg, sodio 83mg, zinco 0,51mg, folato 52µg, B12 0µg, vitC 0mg.
+- **Analogia**: `food_caffe_solubile_raw` (eseguito; stessa categoria funzionale "bevanda calda in polvere non lattiera"). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174138 --food-id=food_bevanda_cereali_orzo_polvere \
+  --name-it="Surrogato di Caffè, Bevanda di Cereali, in Polvere" \
+  --matrix-id=bevanda_cereali_orzo_polvere --matrix-description-it="Surrogato di caffè, bevanda di cereali tostati, in polvere" \
+  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174138 --food-id=food_bevanda_cereali_orzo_polvere \
+  --name-it="Surrogato di Caffè, Bevanda di Cereali, in Polvere" \
+  --matrix-id=bevanda_cereali_orzo_polvere --matrix-description-it="Surrogato di caffè, bevanda di cereali tostati, in polvere" \
+  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cracker Multicereali, Classico — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_multicereali_classico` (nuovo, zero occorrenze — distinto da `food_cracker_senza_glutine_multicereali` già pronto, che è la versione senza glutine). FDC ID 171838 "Crackers, multigrain" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-multigrain-171838`, FDC confermato esplicitamente). **11/17 nutrienti chiave**: energia 482kcal/100g, proteine 7,10g, grassi 20,4g, carboidrati 67,6g, calcio 14,0mg, ferro 2,59mg, sodio 883mg, zinco 0,98mg, folato 103µg, B12 0µg, vitC 0mg.
+- **Analogia**: `food_farina_di_frumento_integrale_raw` (eseguita). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=171838 --food-id=food_cracker_multicereali_classico \
+  --name-it="Cracker Multicereali, Classico" \
+  --matrix-id=cracker_multicereali_classico --matrix-description-it="Cracker multicereali, classico (con glutine)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171838 --food-id=food_cracker_multicereali_classico \
+  --name-it="Cracker Multicereali, Classico" \
+  --matrix-id=cracker_multicereali_classico --matrix-description-it="Cracker multicereali, classico (con glutine)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Fetta Biscottata (Rusk Toast) — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_fetta_biscottata` (nuovo, zero occorrenze). FDC ID 174981 "Crackers, rusk toast" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-rusk-toast-174981`, FDC confermato esplicitamente). **11/17 nutrienti chiave**: energia 407kcal/100g, proteine 13,5g, grassi 7,20g, carboidrati 72,3g, calcio 27,0mg, ferro 2,72mg, sodio 253mg, zinco 1,10mg, folato 87,0µg, B12 0,18µg (proteine alte e B12 non nullo coerenti con presenza di uovo/latte nella ricetta tradizionale), vitC 0mg.
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguito; stesso precedente per prodotto da forno con tracce di latticini/uovo). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=174981 --food-id=food_fetta_biscottata \
+  --name-it="Fetta Biscottata (Rusk Toast)" \
+  --matrix-id=fetta_biscottata --matrix-description-it="Fetta biscottata (rusk toast)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174981 --food-id=food_fetta_biscottata \
+  --name-it="Fetta Biscottata (Rusk Toast)" \
+  --matrix-id=fetta_biscottata --matrix-description-it="Fetta biscottata (rusk toast)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Cracker Sandwich al Formaggio, tipo Segale — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_segale_farcito_formaggio` (nuovo, zero occorrenze). FDC ID 172743 "Crackers, rye, sandwich-type with cheese filling" (**SR Legacy**, fonte `foodstruct.com/food/crackers-rye-sandwich-typewithcheesefilling` con link esplicito a FoodCentral FDC 172743). **11/17 nutrienti chiave**: energia 481kcal/100g, proteine 9,2g, grassi 22,3g, carboidrati 60,8g, calcio 222mg, ferro 2,5mg, sodio 1044mg, zinco 0,7mg, folato 81µg, B12 0,12µg (calcio e B12 confermano farcitura al formaggio), vitC 0,4mg.
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguito). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=172743 --food-id=food_cracker_segale_farcito_formaggio \
+  --name-it="Cracker Sandwich al Formaggio, tipo Segale" \
+  --matrix-id=cracker_segale_farcito_formaggio --matrix-description-it="Cracker sandwich con farcitura al formaggio, tipo segale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172743 --food-id=food_cracker_segale_farcito_formaggio \
+  --name-it="Cracker Sandwich al Formaggio, tipo Segale" \
+  --matrix-id=cracker_segale_farcito_formaggio --matrix-description-it="Cracker sandwich con farcitura al formaggio, tipo segale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Caffè Filtro, Tostatura "Breakfast Blend" — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caffe_filtro_breakfast_blend_raw` (nuovo, zero occorrenze). FDC ID 171881 "Beverages, coffee, brewed, breakfast blend" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-coffee-brewed-breakfast-blend-171881`, FDC confermato esplicitamente). **11/17 nutrienti chiave**: energia 2,00kcal/100g, proteine 0,30g, grassi 0g, carboidrati 0,17g, calcio 2,00mg, ferro 0,020mg, sodio 1,00mg, zinco 0,020mg, folato 0µg, B12 0µg, vitC 0mg.
+- **Analogia**: `food_caffe_solubile_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=171881 --food-id=food_caffe_filtro_breakfast_blend_raw \
+  --name-it="Caffè Filtro, Tostatura Breakfast Blend" \
+  --matrix-id=caffe_filtro_breakfast_blend --matrix-description-it="Caffè filtro, tostatura breakfast blend" \
+  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw \
+  --botanical-family=Rubiaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171881 --food-id=food_caffe_filtro_breakfast_blend_raw \
+  --name-it="Caffè Filtro, Tostatura Breakfast Blend" \
+  --matrix-id=caffe_filtro_breakfast_blend --matrix-description-it="Caffè filtro, tostatura breakfast blend" \
+  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw \
+  --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cracker Wafer di Segale, Semplice — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_segale_wafer` (nuovo, zero occorrenze — distinto da `food_crispbread_segale` già pronto, prodotto simile ma voce FDC separata). FDC ID 172744 "Crackers, rye, wafers, plain" (**SR Legacy**, fonte `foodstruct.com/food/crackers-rye-wafers-plain` con link esplicito a FoodCentral FDC 172744). **11/17 nutrienti chiave**: energia 334kcal/100g, proteine 9,6g, grassi 0,9g, carboidrati 80g, calcio 40mg, ferro 5,9mg, sodio 557mg, zinco 2,8mg, folato 45µg, B12 0µg, vitC 0,1mg.
+- **Analogia**: `food_farina_di_segale_integrale_raw` (eseguita). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=172744 --food-id=food_cracker_segale_wafer \
+  --name-it="Cracker Wafer di Segale, Semplice" \
+  --matrix-id=cracker_segale_wafer --matrix-description-it="Cracker wafer di segale, semplice" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172744 --food-id=food_cracker_segale_wafer \
+  --name-it="Cracker Wafer di Segale, Semplice" \
+  --matrix-id=cracker_segale_wafer --matrix-description-it="Cracker wafer di segale, semplice" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Caffè Espresso (preparazione da bar) — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caffe_espresso_raw` (nuovo, zero occorrenze). FDC ID 171891 "Beverages, coffee, brewed, espresso, restaurant-prepared" (**SR Legacy**, fonte `foodstruct.com/food/espresso` con link esplicito a FoodCentral FDC 171891). **11/17 nutrienti chiave**: energia 9kcal/100g, proteine 0,12g, grassi 0,18g, carboidrati 1,7g, calcio 2mg, ferro 0,13mg, sodio 14mg, zinco 0,05mg, folato 1µg, B12 0µg, vitC 0,2mg.
+- **Analogia**: `food_caffe_solubile_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=171891 --food-id=food_caffe_espresso_raw \
+  --name-it="Caffè Espresso (preparazione da bar)" \
+  --matrix-id=caffe_espresso --matrix-description-it="Caffè espresso, preparazione da bar" \
+  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw \
+  --botanical-family=Rubiaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171891 --food-id=food_caffe_espresso_raw \
+  --name-it="Caffè Espresso (preparazione da bar)" \
+  --matrix-id=caffe_espresso --matrix-description-it="Caffè espresso, preparazione da bar" \
+  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw \
+  --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cracker Salati tipo Saltine (incl. Oyster/Soda) — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_salino_saltine` (nuovo, zero occorrenze — voce rappresentativa del gruppo "saltines", le varianti fat-free/low-salt/unsalted-tops vanno in coda come ⚠). FDC ID 172746 "Crackers, saltines (includes oyster, soda, soup)" (**SR Legacy**, confermato via `foodstruct.com/compare/saltine-cracker-nutrition-vs-chicken-soup` con riferimento esplicito a FDC 172746). **11/17 nutrienti chiave**: energia 418kcal/100g, proteine 9,46g, grassi 8,64g, carboidrati 74,05g, calcio 19mg, ferro 5,57mg, sodio 941mg, zinco 0,69mg, folato 134µg, B12 0,09µg (traccia, coerente con grasso/latte nella ricetta), vitC 0mg.
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguito; stesso precedente per prodotto da forno con traccia di latticini). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=172746 --food-id=food_cracker_salino_saltine \
+  --name-it="Cracker Salati tipo Saltine (incl. Oyster/Soda)" \
+  --matrix-id=cracker_salino_saltine --matrix-description-it="Cracker salati tipo saltine (incl. oyster, soda, soup)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172746 --food-id=food_cracker_salino_saltine \
+  --name-it="Cracker Salati tipo Saltine (incl. Oyster/Soda)" \
+  --matrix-id=cracker_salino_saltine --matrix-description-it="Cracker salati tipo saltine (incl. oyster, soda, soup)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Caffè Istantaneo con Cicoria — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caffe_cicoria_istantaneo` (nuovo, zero occorrenze). FDC ID 174134 "Beverages, coffee, instant, chicory" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-coffee-instant-chicory-174134`, FDC confermato esplicitamente). **11/17 nutrienti chiave**: energia 3,00kcal/100g, proteine 0,090g, grassi 0g, carboidrati 0,75g, calcio 4,00mg, ferro 0,050mg, sodio 7,00mg, zinco 0,010mg, folato 0µg, B12 0µg, vitC 0mg.
+- **Analogia**: `food_caffe_solubile_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174134 --food-id=food_caffe_cicoria_istantaneo \
+  --name-it="Caffè Istantaneo con Cicoria" \
+  --matrix-id=caffe_cicoria_istantaneo --matrix-description-it="Caffè istantaneo con cicoria" \
+  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174134 --food-id=food_caffe_cicoria_istantaneo \
+  --name-it="Caffè Istantaneo con Cicoria" \
+  --matrix-id=caffe_cicoria_istantaneo --matrix-description-it="Caffè istantaneo con cicoria" \
+  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Caffè Istantaneo Decaffeinato, in Polvere — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caffe_decaffeinato_istantaneo_polvere` (nuovo, zero occorrenze). FDC ID 174133 "Beverages, coffee, instant, decaffeinated, powder" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-coffee-instant-decaffeinated-powder-174133`, FDC confermato esplicitamente). **11/17 nutrienti chiave**: energia 351kcal/100g, proteine 11,6g, grassi 0,20g, carboidrati 76,0g, calcio 140mg, ferro 3,80mg, sodio 23,0mg, zinco 0,11mg, folato 0µg, B12 0µg, vitC 0mg.
+- **Analogia**: `food_caffe_solubile_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174133 --food-id=food_caffe_decaffeinato_istantaneo_polvere \
+  --name-it="Caffè Istantaneo Decaffeinato, in Polvere" \
+  --matrix-id=caffe_decaffeinato_istantaneo_polvere --matrix-description-it="Caffè istantaneo decaffeinato, in polvere" \
+  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174133 --food-id=food_caffe_decaffeinato_istantaneo_polvere \
+  --name-it="Caffè Istantaneo Decaffeinato, in Polvere" \
+  --matrix-id=caffe_decaffeinato_istantaneo_polvere --matrix-description-it="Caffè istantaneo decaffeinato, in polvere" \
+  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Caffè Filtro Decaffeinato — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caffe_filtro_decaffeinato_raw` (nuovo, zero occorrenze). FDC ID 171889 "Beverages, coffee, brewed, prepared with tap water, decaffeinated" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-coffee-brewed-prepared-with-tap-water-decaffeinated-171889`, FDC confermato esplicitamente). **11/17 nutrienti chiave**: energia 0kcal/100g, proteine 0,10g, grassi 0g, carboidrati 0g, calcio 2,00mg, ferro 0,050mg, sodio 2,00mg, zinco 0,020mg, folato 0µg, B12 0µg, vitC 0mg.
+- **Analogia**: `food_caffe_solubile_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=171889 --food-id=food_caffe_filtro_decaffeinato_raw \
+  --name-it="Caffè Filtro Decaffeinato" \
+  --matrix-id=caffe_filtro_decaffeinato --matrix-description-it="Caffè filtro, preparato con acqua di rubinetto, decaffeinato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw \
+  --botanical-family=Rubiaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171889 --food-id=food_caffe_filtro_decaffeinato_raw \
+  --name-it="Caffè Filtro Decaffeinato" \
+  --matrix-id=caffe_filtro_decaffeinato --matrix-description-it="Caffè filtro, preparato con acqua di rubinetto, decaffeinato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw \
+  --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Gelato al Cioccolato, Light — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gelato_cioccolato_light` (nuovo, zero occorrenze — primo gelato in assoluto nel DB, prodotto generico non di marca). FDC ID 167585 "Ice creams, chocolate, light" (**SR Legacy**, pagina `getfoodfacts.com/food/ice-creams-chocolate-light-167585`, FDC confermato esplicitamente, tabella completa 74 nutrienti). **17/17 nutrienti**: energia 187kcal/100g, proteine 5,00g, grassi 7,19g, carboidrati 25,7g, calcio 159mg, ferro 0,69mg, sodio 71,0mg, zinco 0,43mg, folato 4,00µg, B12 0,14µg (conferma base lattiero-casearia), vitC 1,20mg.
+- **Analogia**: `food_panna_da_montare_raw` (eseguita; base cremosa lattiero-casearia ad alto contenuto di grassi, stessa famiglia funzionale di un gelato alla crema). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=167585 --food-id=food_gelato_cioccolato_light \
+  --name-it="Gelato al Cioccolato, Light" \
+  --matrix-id=gelato_cioccolato_light --matrix-description-it="Gelato al cioccolato, versione light" \
+  --baseline-cooking-state=raw --analogy-food-id=food_panna_da_montare_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167585 --food-id=food_gelato_cioccolato_light \
+  --name-it="Gelato al Cioccolato, Light" \
+  --matrix-id=gelato_cioccolato_light --matrix-description-it="Gelato al cioccolato, versione light" \
+  --baseline-cooking-state=raw --analogy-food-id=food_panna_da_montare_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Bevanda di Mandorla al Cioccolato, non Zuccherata, Fortificata — preparato 2026-12-14 dal task (348° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_mandorla_cioccolato_non_zuccherata` (nuovo, zero occorrenze). FDC ID 173187 "Beverages, chocolate almond milk, unsweetened, shelf-stable, fortified with vitamin D2 and E" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-chocolate-almond-milk-unsweetened-shelf-stable-fortified-with-vitamin--173187`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 21,0kcal/100g, proteine 0,83g, grassi 1,46g, carboidrati 1,25g, calcio 188mg, ferro 0,45mg, sodio 75,0mg, zinco 0,070mg, folato 1,00µg, B12 0µg (nessun latticino — vitamina D2 è di origine vegetale/fungina, coerente con bevanda vegana).
