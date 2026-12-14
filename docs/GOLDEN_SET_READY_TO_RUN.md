@@ -14,6 +14,28 @@
 
 ---
 
+### Waffles, Plain, Frozen, Ready-to-Heat — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_waffle_semplice_surgelato` (nuovo, zero occorrenze). FDC ID 175038 "Waffles, plain, frozen, ready-to-heat" (**SR Legacy**, pagina `getfoodfacts.com/food/waffles-plain-frozen-ready-to-heat-175038` dedicata, FDC confermato). **17/17 nutrienti**: energia 285kcal/100g, proteine 6,47g, grassi 9,70g, carboidrati 43,0g, fibra 2,20g, zuccheri 4,91g, calcio 308mg, ferro 5,61mg, potassio 125mg, magnesio 23,0mg, zinco 0,59mg, vitamina C 0mg, folato 68,0µg, B12 2,93µg, vitamina A 381µg, sodio 638mg, selenio 12,2µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguita; stesso precedente già usato per pancake da ricetta — B12 e vitamina A ben presenti e non in tracce, marcatore netto di latte/uovo nell'impasto). **Categoria dieta**: `egg_dairy` (B12 2,93µg e vitamina A 381µg chiaramente non nulli — latte/uovo nell'impasto, non carne/pesce). **Rappresentante del gruppo** waffle "buttermilk" di cottura (FDC167516/167517/167518, fonte insufficiente — vedi coda ⚠) e del gruppo waffle "plain" di cottura (FDC167519 microwave, FDC175048 toasted — stesso prodotto, stato di cottura diverso, non ripresi separatamente).
+
+```
+npm run add-food -- --fdc-id=175038 --food-id=food_waffle_semplice_surgelato \
+  --name-it="Waffle Surgelato, Semplice" \
+  --matrix-id=waffle_semplice_surgelato --matrix-description-it="Waffle surgelato, semplice, pronto da scaldare" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175038 --food-id=food_waffle_semplice_surgelato \
+  --name-it="Waffle Surgelato, Semplice" \
+  --matrix-id=waffle_semplice_surgelato --matrix-description-it="Waffle surgelato, semplice, pronto da scaldare" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Van's, Gluten Free, Totally Original Pancakes — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pancake_senza_glutine_surgelato` (nuovo, zero occorrenze). FDC ID 167601 "Van's, Gluten Free, Totally Original Pancakes" (**SR Legacy**, pagina `getfoodfacts.com/food/vans-gluten-free-totally-original-pancakes-167601` dedicata, FDC confermato). **13/17 nutrienti**: energia 215kcal/100g, proteine 3,31g, grassi 4,55g, carboidrati 40,3g, fibra 1,50g, zuccheri 4,06g, calcio 39,0mg, ferro 0,70mg, potassio 127mg, magnesio 34,0mg, zinco 0,55mg, folato 9,00µg, sodio 331mg. Vitamina C, B12, vitamina A e selenio non riportati dalla fonte (restano `null`).
