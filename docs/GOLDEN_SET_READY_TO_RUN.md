@@ -14,6 +14,28 @@
 
 ---
 
+### Fast Food, Pizza Chain, 14" pizza, meat and vegetable topping, regular crust — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_carne_verdure_crosta_regolare_fastfood` (nuovo, zero occorrenze). FDC ID 172055 "Fast Food, Pizza Chain, 14\" pizza, meat and vegetable topping, regular crust" (**SR Legacy**, pagina `foodstruct.com/food/fastfood-pizzachain-14pizza-meatandvegetabletopping-regularcrust` dedicata, FDC confermato). **17/17 nutrienti**: energia 244kcal/100g, proteine 11,0g, grassi 11,0g, carboidrati 25,0g, fibra 2,20g, zuccheri 3,70g (pagina con lieve incoerenza interna, etichetta mostra 0g), calcio 120mg, ferro 1,90mg, potassio 184mg, magnesio 23,0mg, zinco 1,20mg, folato 62,0µg, B12 0,68µg, vitamina C 0,10mg, vitamina A 61,0µg RAE, selenio 23,0µg, sodio 589mg.
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso criterio già usato per le altre pizze composite con crosta e topping di carne — carboidrati da impasto non cambiano la categoria quando è presente carne). **Categoria dieta**: `meat_fish` (topping carne e verdure, componente carne non opzionale nel nome del prodotto). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172055 --food-id=food_pizza_carne_verdure_crosta_regolare_fastfood \
+  --name-it="Pizza Fast Food, Carne e Verdure, Crosta Regolare (14 pollici)" \
+  --matrix-id=pizza_carne_verdure_crosta_regolare_fastfood --matrix-description-it="Pizza da catena fast food, topping carne e verdure, crosta regolare, 14 pollici" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172055 --food-id=food_pizza_carne_verdure_crosta_regolare_fastfood \
+  --name-it="Pizza Fast Food, Carne e Verdure, Crosta Regolare (14 pollici)" \
+  --matrix-id=pizza_carne_verdure_crosta_regolare_fastfood --matrix-description-it="Pizza da catena fast food, topping carne e verdure, crosta regolare, 14 pollici" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### DENNY'S, chicken strips — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_pollo_strisce_impanate_dennys` (nuovo, zero occorrenze). FDC ID 169022 "DENNY'S, chicken strips" (**SR Legacy**, confermato incrociando due fonti indipendenti con valori identici — `nutosa.com/food/dennys-chicken-strips` e `tools.myfooddata.com/nutrition-facts/169022/wt1` con il numero FDC nel path URL). **15/17 nutrienti**: energia 295kcal/100g, proteine 19,2g, grassi 14,5g, carboidrati 22,0g, fibra 1,10g, zuccheri 0,30g, calcio 11,0mg, ferro 0,70mg, potassio 334mg, magnesio 30,0mg, zinco 0,70mg, folato 14,0µg, B12 ~0,10-0,14µg, vitamina A 14,0µg RAE, selenio 17,0µg, sodio 798mg. Manca vitamina C (non dichiarata, coerente con prodotto di carne impanata e fritta).
