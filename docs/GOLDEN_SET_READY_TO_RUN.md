@@ -434,6 +434,28 @@ npm run add-food -- --fdc-id=173885 --food-id=food_cereale_cocoa_pebbles_post \
 
 ---
 
+### DOMINO'S 14" Pepperoni Pizza, Classic Hand-Tossed Crust — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_dominos_pepperoni_hand_tossed` (nuovo, zero occorrenze). FDC ID 172044 "DOMINO'S 14\" Pepperoni Pizza, Classic Hand-Tossed Crust" (**SR Legacy**, pagina `getfoodfacts.com/food/dominos-14-pepperoni-pizza-classic-hand-tossed-crust-172044` dedicata, FDC confermato). **15/17 nutrienti**: energia 273kcal/100g, proteine 11,3g, grassi 11,2g, carboidrati 31,9g, fibra 2,10g, zuccheri 3,69g, calcio 141mg, ferro 2,33mg, potassio 183mg, magnesio 24,0mg, zinco 1,31mg, vitamina C 0,80mg, B12 0,49µg, sodio 611mg, selenio 28,3µg. Mancano folato e vitamina A. B12 più alto della versione al solo formaggio (0,36µg) coerente con l'aggiunta di pepperoni (carne).
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso criterio di prodotto composito surgelato/da forno con crosta, presenza di carne). **Categoria dieta**: `meat_fish` (pepperoni = carne, non ambiguo). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172044 --food-id=food_pizza_dominos_pepperoni_hand_tossed \
+  --name-it="Pizza al Pepperoni Domino's 14 pollici, Crosta Classica Hand-Tossed" \
+  --matrix-id=pizza_dominos_pepperoni_hand_tossed --matrix-description-it="Pizza al pepperoni Domino's 14 pollici, crosta classica hand-tossed, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172044 --food-id=food_pizza_dominos_pepperoni_hand_tossed \
+  --name-it="Pizza al Pepperoni Domino's 14 pollici, Crosta Classica Hand-Tossed" \
+  --matrix-id=pizza_dominos_pepperoni_hand_tossed --matrix-description-it="Pizza al pepperoni Domino's 14 pollici, crosta classica hand-tossed, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
