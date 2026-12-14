@@ -14,6 +14,30 @@
 
 ---
 
+### Babyfood, cereal, rice, dry fortified — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_riso_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 170969 "Babyfood, cereal, rice, dry fortified" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170969/100g/1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 390kcal/100g, proteine 6,70g, grassi 2,20g, carboidrati 83,1g, fibra 1,30g, zuccheri 4,90g, calcio 860mg, ferro 53,0mg, potassio 281mg, vitamina C 2,40mg, sodio 32,0mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Calcio e ferro estremamente alti coerenti con fortificazione industriale tipica dei cereali per l'infanzia al riso.
+- **Analogia**: `food_riso_bianco_arricchito_raw` (eseguito; stessa famiglia botanica Poaceae, riso arricchito). **Categoria dieta**: `plant_non_fruit` (cereale di riso secco, nessun latticino/uovo/miele nella ricetta). `baseline-cooking-state=raw` (secco, non preparato).
+
+```
+npm run add-food -- --fdc-id=170969 --food-id=food_cereale_riso_babyfood_fortificato \
+  --name-it="Cereale per Bambini al Riso, Secco, Fortificato" \
+  --matrix-id=cereale_riso_babyfood_fortificato --matrix-description-it="Cereale per bambini al riso, secco, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_arricchito_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170969 --food-id=food_cereale_riso_babyfood_fortificato \
+  --name-it="Cereale per Bambini al Riso, Secco, Fortificato" \
+  --matrix-id=cereale_riso_babyfood_fortificato --matrix-description-it="Cereale per bambini al riso, secco, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_arricchito_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### DOMINO'S 14" Sausage Pizza, Crunchy Thin Crust — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_pizza_dominos_salsiccia_thin_crust` (nuovo, zero occorrenze). FDC ID 170371 "DOMINO'S 14\" Sausage Pizza, Crunchy Thin Crust" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170371/wt1/1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 319kcal/100g, proteine 12,8g, grassi 18,5g, carboidrati 25,3g, fibra 2,60g, zuccheri 3,50g, calcio 234mg, ferro 1,06mg, potassio 231mg, vitamina C 1,10mg, sodio 725mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Profilo coerente con crosta sottile (meno carboidrati, più grassi per 100g) rispetto alla versione hand-tossed (FDC 170766).
