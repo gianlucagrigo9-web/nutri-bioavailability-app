@@ -190,6 +190,28 @@ npm run add-food -- --fdc-id=174997 --food-id=food_muffin_inglese_uvetta_cannell
 
 ---
 
+### Sorbetto (Sherbet) all'Arancia — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sorbetto_arancia` (nuovo, zero occorrenze). FDC ID 167577 "Sherbet, orange" (**SR Legacy**, pagina `getfoodfacts.com/food/sherbet-orange-167577` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 144kcal/100g, proteine 1,10g, grassi 2,00g, carboidrati 30,4g, fibra 1,30g, zuccheri 24,3g, calcio 54,0mg, ferro 0,14mg, potassio 96,0mg, magnesio 8,00mg, zinco 0,48mg, vitamina C 2,30mg, folato 4,00µg, B12 0,13µg, vitamina A 12,0µg, sodio 46,0mg.
+- **Analogia**: `food_latte_condensato_raw` (verificata in `lotti_alimenti/lotto_72_applica.txt`; stesso tipo di dessert congelato a base di latte e frutta, basso tenore di grassi lattiero-caseari come il sorbetto). **Categoria dieta**: `egg_dairy` (B12 0,13µg/100g conferma presenza di latte nella ricetta).
+
+```
+npm run add-food -- --fdc-id=167577 --food-id=food_sorbetto_arancia \
+  --name-it="Sorbetto (Sherbet) all'Arancia" \
+  --matrix-id=sorbetto_arancia --matrix-description-it="Sorbetto all'arancia, dessert congelato a base di latte e succo d'arancia" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167577 --food-id=food_sorbetto_arancia \
+  --name-it="Sorbetto (Sherbet) all'Arancia" \
+  --matrix-id=sorbetto_arancia --matrix-description-it="Sorbetto all'arancia, dessert congelato a base di latte e succo d'arancia" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
