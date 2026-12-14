@@ -14,6 +14,28 @@
 
 ---
 
+### DOMINO'S 14" Sausage Pizza, Crunchy Thin Crust — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_dominos_salsiccia_thin_crust` (nuovo, zero occorrenze). FDC ID 170371 "DOMINO'S 14\" Sausage Pizza, Crunchy Thin Crust" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170371/wt1/1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 319kcal/100g, proteine 12,8g, grassi 18,5g, carboidrati 25,3g, fibra 2,60g, zuccheri 3,50g, calcio 234mg, ferro 1,06mg, potassio 231mg, vitamina C 1,10mg, sodio 725mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Profilo coerente con crosta sottile (meno carboidrati, più grassi per 100g) rispetto alla versione hand-tossed (FDC 170766).
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso criterio già usato per le altre varianti di crosta dello stesso prodotto). **Categoria dieta**: `meat_fish` (salsiccia = carne, non ambiguo). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170371 --food-id=food_pizza_dominos_salsiccia_thin_crust \
+  --name-it="Pizza alla Salsiccia Domino's 14 pollici, Crosta Sottile Croccante" \
+  --matrix-id=pizza_dominos_salsiccia_thin_crust --matrix-description-it="Pizza alla salsiccia Domino's 14 pollici, crosta sottile croccante, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170371 --food-id=food_pizza_dominos_salsiccia_thin_crust \
+  --name-it="Pizza alla Salsiccia Domino's 14 pollici, Crosta Sottile Croccante" \
+  --matrix-id=pizza_dominos_salsiccia_thin_crust --matrix-description-it="Pizza alla salsiccia Domino's 14 pollici, crosta sottile croccante, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Babyfood, cereal, rice with pears and apple, dry, instant fortified — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_riso_pere_mela_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 167731 "Babyfood, cereal, rice with pears and apple, dry, instant fortified" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/167731/100g/1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 389kcal/100g, proteine 6,60g, grassi 0,90g, carboidrati 88,5g, fibra 2,60g, zuccheri 1,40g, calcio 38,0mg, ferro 9,00mg, potassio 414mg, vitamina C 250mg, sodio 2,00mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Vitamina C molto alta e ferro elevato coerenti con fortificazione sintetica tipica dei cereali per l'infanzia; nessun indizio di latticino/uovo/miele.
