@@ -36,6 +36,28 @@ npm run add-food -- --fdc-id=174868 --food-id=food_bevanda_arancia_vitc \
 
 ---
 
+### Tè Verde, in Infusione, Regolare — preparato 2026-12-14 dal task (353° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_te_verde_infusione` (nuovo, zero occorrenze). FDC ID 171917 "Beverages, tea, green, brewed, regular" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-tea-green-brewed-regular-171917` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 1kcal/100g, proteine 0,22g, grassi 0g esplicito, carboidrati 0g esplicito, fibra 0g esplicito, calcio 0mg esplicito, ferro 0,020mg, magnesio 1,00mg, zinco 0,010mg, rame 0,0040mg, selenio 0µg esplicito, folato 0µg esplicito, B12 0µg esplicito, vitamina C 0mg esplicito, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, sodio 1,00mg.
+- **Analogia**: `food_caffe_solubile_raw` (verificata in `lotti_alimenti/*_applica.txt`; stessa categoria di bevanda infusa/disciolta in acqua calda, profilo nutrizionale minimo). **Categoria dieta**: `plant_non_fruit` (infuso vegetale, nessun ingrediente animale — proteine quasi nulle, B12 nullo).
+
+```
+npm run add-food -- --fdc-id=171917 --food-id=food_te_verde_infusione \
+  --name-it="Tè Verde, in Infusione, Regolare" \
+  --matrix-id=te_verde_infusione --matrix-description-it="Tè verde in infusione (non decaffeinato)" \
+  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171917 --food-id=food_te_verde_infusione \
+  --name-it="Tè Verde, in Infusione, Regolare" \
+  --matrix-id=te_verde_infusione --matrix-description-it="Tè verde in infusione (non decaffeinato)" \
+  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bevanda di Succo d'Uva, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_succo_uva` (nuovo, zero occorrenze). FDC ID 173213 "Beverages, grape juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 57,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 14,6g, fibra 0,10g, calcio 7,00mg, ferro 0,13mg, sodio 9,00mg, zinco 0,030mg, folato 1,00µg, B12 0µg esplicito, vitC 26,5mg.**
