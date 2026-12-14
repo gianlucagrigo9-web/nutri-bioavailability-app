@@ -80,6 +80,116 @@ npm run add-food -- --fdc-id=167524 --food-id=food_waffle_gocce_cioccolato_surge
 
 ---
 
+### Babyfood, GERBER, 3rd Foods, apple, mango and kiwi — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_puree_mela_mango_kiwi_babyfood` (nuovo, zero occorrenze). FDC ID 172254 "Babyfood, GERBER, 3rd Foods, apple, mango and kiwi" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-gerber-3rd-foods-apple-mango-and-kiwi-172254` dedicata, FDC confermato). **17/17 nutrienti**: energia 48,0kcal/100g, proteine 0,47g, grassi 0g, carboidrati 12,9g, fibra 2,00g, zuccheri 10,2g, calcio 9,00mg, ferro 0,17mg, potassio 123mg, magnesio 6,00mg, zinco 0,060mg, vitamina C 23,3mg, folato 14,0µg, B12 0µg, vitamina A 15,0µg, sodio 2,00mg, selenio 0,30µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita, `lotto_11_applica.txt`; purea di frutta processata, stessa categoria d'uso di un succo/derivato di frutta già classificato). **Categoria dieta**: `plant_non_fruit` (purea di frutta lavorata, non frutta fresca secondo la definizione restrittiva PRD §4.9; B12 0 esatto, vitA 15µg coerente coi caroteni naturali del mango — nessun indizio di latticini/uova).
+
+```
+npm run add-food -- --fdc-id=172254 --food-id=food_puree_mela_mango_kiwi_babyfood \
+  --name-it="Omogeneizzato Mela, Mango e Kiwi (Baby Food)" \
+  --matrix-id=puree_mela_mango_kiwi_babyfood --matrix-description-it="Omogeneizzato per bambini, mela mango e kiwi" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172254 --food-id=food_puree_mela_mango_kiwi_babyfood \
+  --name-it="Omogeneizzato Mela, Mango e Kiwi (Baby Food)" \
+  --matrix-id=puree_mela_mango_kiwi_babyfood --matrix-description-it="Omogeneizzato per bambini, mela mango e kiwi" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, GERBER, Banana with orange medley — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_puree_banana_arancia_babyfood` (nuovo, zero occorrenze). FDC ID 169792 "Babyfood, GERBER, Banana with orange medley" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-gerber-banana-with-orange-medley-169792` dedicata, FDC confermato). **17/17 nutrienti**: energia 69,0kcal/100g, proteine 1,06g, grassi 0g, carboidrati 20,4g, fibra 2,10g, zuccheri 14,3g, calcio 0mg, ferro 0,23mg, potassio 265mg, magnesio 18,0mg, zinco 0,12mg, vitamina C 24,5mg, folato 31,0µg, B12 0µg, vitamina A 28,0µg, sodio 10,0mg, selenio 0,70µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita, `lotto_11_applica.txt`; purea di frutta processata, stessa categoria d'uso). **Categoria dieta**: `plant_non_fruit` (purea di frutta lavorata; B12 0 esatto, vitA 28µg coerente coi caroteni naturali dell'arancia — nessun indizio di latticini/uova).
+
+```
+npm run add-food -- --fdc-id=169792 --food-id=food_puree_banana_arancia_babyfood \
+  --name-it="Omogeneizzato Banana e Arancia (Baby Food)" \
+  --matrix-id=puree_banana_arancia_babyfood --matrix-description-it="Omogeneizzato per bambini, banana e arancia" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169792 --food-id=food_puree_banana_arancia_babyfood \
+  --name-it="Omogeneizzato Banana e Arancia (Baby Food)" \
+  --matrix-id=puree_banana_arancia_babyfood --matrix-description-it="Omogeneizzato per bambini, banana e arancia" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, apple-banana juice — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_succo_mela_banana_babyfood` (nuovo, zero occorrenze). FDC ID 171351 "Babyfood, apple-banana juice" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-apple-banana-juice-171351` dedicata, FDC confermato). **17/17 nutrienti**: energia 51,0kcal/100g, proteine 0,20g, grassi 0,10g, carboidrati 12,3g, fibra 0,20g, zuccheri 11,0g, calcio 7,00mg, ferro 0,20mg, potassio 123mg, magnesio 6,00mg, zinco 0,040mg, vitamina C 27,9mg, folato 1,00µg, B12 0µg, vitamina A 0µg, sodio 4,00mg, selenio 0,30µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita, `lotto_11_applica.txt`; succo di frutta, stessa categoria d'uso). **Categoria dieta**: `plant_non_fruit` (succo di frutta lavorato, non frutta fresca secondo PRD §4.9; B12 e vitA entrambi 0 esatti).
+
+```
+npm run add-food -- --fdc-id=171351 --food-id=food_succo_mela_banana_babyfood \
+  --name-it="Succo di Mela e Banana (Baby Food)" \
+  --matrix-id=succo_mela_banana_babyfood --matrix-description-it="Succo per bambini, mela e banana" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171351 --food-id=food_succo_mela_banana_babyfood \
+  --name-it="Succo di Mela e Banana (Baby Food)" \
+  --matrix-id=succo_mela_banana_babyfood --matrix-description-it="Succo per bambini, mela e banana" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, apples, dices, toddler — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_mela_a_dadini_babyfood` (nuovo, zero occorrenze). FDC ID 173511 "Babyfood, apples, dices, toddler" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-apples-dices-toddler-173511` dedicata, FDC confermato). **17/17 nutrienti**: energia 50,0kcal/100g, proteine 0,19g, grassi 0,36g, carboidrati 11,6g, fibra 1,90g, zuccheri 10,5g, calcio 4,00mg, ferro 0,080mg, potassio 86,0mg, magnesio 4,00mg, zinco 0,020mg, vitamina C 64,5mg, folato 0µg, B12 0µg, vitamina A 1,00µg, sodio 2,00mg, selenio 0,30µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita, `lotto_11_applica.txt`; derivato di mela processato, stessa categoria d'uso). **Categoria dieta**: `plant_non_fruit` (vitamina C 64,5mg molto superiore al valore naturale della mela — fortificazione tipica dei baby food in barattolo, confermando che non è frutta fresca secondo PRD §4.9; B12 0 esatto).
+
+```
+npm run add-food -- --fdc-id=173511 --food-id=food_mela_a_dadini_babyfood \
+  --name-it="Mela a Dadini per Bambini (Baby Food)" \
+  --matrix-id=mela_a_dadini_babyfood --matrix-description-it="Mela a dadini, in barattolo, per bambini" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173511 --food-id=food_mela_a_dadini_babyfood \
+  --name-it="Mela a Dadini per Bambini (Baby Food)" \
+  --matrix-id=mela_a_dadini_babyfood --matrix-description-it="Mela a dadini, in barattolo, per bambini" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, apple yogurt dessert, strained — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_dessert_yogurt_mela_babyfood` (nuovo, zero occorrenze). FDC ID 167690 "Babyfood, apple yogurt dessert, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-apple-yogurt-dessert-strained-167690` dedicata, FDC confermato). **17/17 nutrienti**: energia 93,0kcal/100g, proteine 0,80g, grassi 1,60g, carboidrati 19,5g, fibra 0,50g, zuccheri 12,0g, calcio 6,00mg, ferro 0mg, potassio 70,0mg, magnesio 15,0mg, zinco 0,28mg, vitamina C 35,1mg, folato 9,00µg, B12 0,50µg, vitamina A 3,00µg, sodio 20,0mg, selenio 0,70µg.
+- **Analogia**: `food_latte_condensato_raw` (eseguita; B12 0,50µg conferma il contenuto di yogurt/latticino esplicito nel nome del prodotto). **Categoria dieta**: `egg_dairy` (yogurt esplicito nel nome, B12 0,50µg a conferma — nessun indizio di carne/pesce).
+
+```
+npm run add-food -- --fdc-id=167690 --food-id=food_dessert_yogurt_mela_babyfood \
+  --name-it="Dessert allo Yogurt e Mela, Omogeneizzato (Baby Food)" \
+  --matrix-id=dessert_yogurt_mela_babyfood --matrix-description-it="Dessert allo yogurt e mela, omogeneizzato per bambini" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167690 --food-id=food_dessert_yogurt_mela_babyfood \
+  --name-it="Dessert allo Yogurt e Mela, Omogeneizzato (Baby Food)" \
+  --matrix-id=dessert_yogurt_mela_babyfood --matrix-description-it="Dessert allo yogurt e mela, omogeneizzato per bambini" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Waffles, Plain, Frozen, Ready-to-Heat — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_waffle_semplice_surgelato` (nuovo, zero occorrenze). FDC ID 175038 "Waffles, plain, frozen, ready-to-heat" (**SR Legacy**, pagina `getfoodfacts.com/food/waffles-plain-frozen-ready-to-heat-175038` dedicata, FDC confermato). **17/17 nutrienti**: energia 285kcal/100g, proteine 6,47g, grassi 9,70g, carboidrati 43,0g, fibra 2,20g, zuccheri 4,91g, calcio 308mg, ferro 5,61mg, potassio 125mg, magnesio 23,0mg, zinco 0,59mg, vitamina C 0mg, folato 68,0µg, B12 2,93µg, vitamina A 381µg, sodio 638mg, selenio 12,2µg.
