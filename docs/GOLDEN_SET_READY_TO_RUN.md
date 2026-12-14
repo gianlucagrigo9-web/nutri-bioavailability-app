@@ -36,6 +36,28 @@ npm run add-food -- --fdc-id=173533 --food-id=food_cereale_alta_proteina_mela_ar
 
 ---
 
+### Cereals ready-to-eat, MALT-O-MEAL, TOOTIE FRUITIES — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_tootie_fruities_fortificato` (nuovo, zero occorrenze). FDC ID 172984 "Cereals ready-to-eat, MALT-O-MEAL, TOOTIE FRUITIES" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/172984/wt1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 400kcal/100g, proteine 4,70g, grassi 3,10g, carboidrati 85,9g, fibra 2,20g, zuccheri 45,3g, calcio 313mg, ferro 28,1mg, potassio 104mg, vitamina C 18,8mg, sodio 453mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Ferro molto alto e vitamina C presente coerenti con cereale da colazione fortificato industrialmente.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito, fortificazione sintetica non implica categoria animale). **Categoria dieta**: `plant_non_fruit` (cereale da colazione, nessun latticino/uovo nella ricetta). `baseline-cooking-state=raw` (secco, pronto al consumo senza cottura).
+
+```
+npm run add-food -- --fdc-id=172984 --food-id=food_cereale_tootie_fruities_fortificato \
+  --name-it="Cereale da Colazione Fortificato, Tootie Fruities (Malt-O-Meal)" \
+  --matrix-id=cereale_tootie_fruities_fortificato --matrix-description-it="Cereale da colazione soffiato fortificato, Tootie Fruities" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172984 --food-id=food_cereale_tootie_fruities_fortificato \
+  --name-it="Cereale da Colazione Fortificato, Tootie Fruities (Malt-O-Meal)" \
+  --matrix-id=cereale_tootie_fruities_fortificato --matrix-description-it="Cereale da colazione soffiato fortificato, Tootie Fruities" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
