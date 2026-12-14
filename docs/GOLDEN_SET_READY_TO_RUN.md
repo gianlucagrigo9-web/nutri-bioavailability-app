@@ -14,6 +14,96 @@
 
 ---
 
+### DENNY'S, fish fillet, battered or breaded, fried — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pesce_filetto_impanato_dennys` (nuovo, zero occorrenze). FDC ID 169024 "DENNY'S, fish fillet, battered or breaded, fried" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/169024/100g` dedicata, FDC confermato). **16/17 nutrienti**: energia 234kcal/100g, proteine 13,8g, grassi 12,2g, carboidrati 17,4g, fibra 1,00g, zuccheri 0,40g, calcio 14,0mg, ferro 0,41mg, potassio 261mg, magnesio 25,0mg, zinco 0,44mg, folato 17,0µg, B12 1,10µg, vitamina A 2,00µg RAE, selenio 17,2µg, sodio 516mg. Manca vitamina C (non dichiarata, coerente con prodotto di pesce impanato).
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso principio di prodotto ittico impanato/cotto, is-heme-iron già usato per questa analogia). **Categoria dieta**: `meat_fish` (filetto di pesce, non ambiguo). `is-heme-iron`. `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=169024 --food-id=food_pesce_filetto_impanato_dennys \
+  --name-it="Filetto di Pesce Impanato e Fritto, Denny's" \
+  --matrix-id=pesce_filetto_impanato_dennys --matrix-description-it="Filetto di pesce impanato, fritto, marchio Denny's" \
+  --baseline-cooking-state=fried --analogy-food-id=food_nuggets_salmone_cotti \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169024 --food-id=food_pesce_filetto_impanato_dennys \
+  --name-it="Filetto di Pesce Impanato e Fritto, Denny's" \
+  --matrix-id=pesce_filetto_impanato_dennys --matrix-description-it="Filetto di pesce impanato, fritto, marchio Denny's" \
+  --baseline-cooking-state=fried --analogy-food-id=food_nuggets_salmone_cotti \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast Food, Pizza Chain, 14" pizza, pepperoni topping, regular crust — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_pepperoni_crosta_regolare_fastfood` (nuovo, zero occorrenze). FDC ID 173295 "Fast Food, Pizza Chain, 14\" pizza, pepperoni topping, regular crust" (**SR Legacy**, pagina `foodstruct.com/food/fastfood-pizzachain-14pizza-pepperonitopping-regularcrust` dedicata, FDC confermato). **17/17 nutrienti**: energia 282kcal/100g, proteine 12,0g, grassi 12,0g, carboidrati 32,0g, fibra 2,30g, zuccheri 3,30g (pagina con lieve incoerenza interna, etichetta mostra 0g), calcio 153mg, ferro 2,50mg, potassio 195mg, magnesio 24,0mg, zinco 1,40mg, folato 92,0µg, B12 0,50µg, vitamina C 0,90mg, vitamina A 70,0µg RAE, selenio 24,0µg, sodio 685mg.
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso criterio già usato per le varianti pepperoni dello stesso prodotto — pepperoni = carne, non ambiguo). **Categoria dieta**: `meat_fish`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173295 --food-id=food_pizza_pepperoni_crosta_regolare_fastfood \
+  --name-it="Pizza Fast Food, Pepperoni, Crosta Regolare (14 pollici)" \
+  --matrix-id=pizza_pepperoni_crosta_regolare_fastfood --matrix-description-it="Pizza da catena fast food, topping pepperoni, crosta regolare, 14 pollici" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173295 --food-id=food_pizza_pepperoni_crosta_regolare_fastfood \
+  --name-it="Pizza Fast Food, Pepperoni, Crosta Regolare (14 pollici)" \
+  --matrix-id=pizza_pepperoni_crosta_regolare_fastfood --matrix-description-it="Pizza da catena fast food, topping pepperoni, crosta regolare, 14 pollici" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereals ready-to-eat, Post, Honeycomb Cereal — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_post_honeycomb` (nuovo, zero occorrenze). FDC ID 173889 "Cereals ready-to-eat, Post, Honeycomb Cereal" (**SR Legacy**, pagina `foodstruct.com/food/honeycomb-cereal` dedicata, FDC confermato). **17/17 nutrienti**: energia 394kcal/100g, proteine 6,00g, grassi 2,90g, carboidrati 87,0g, fibra 3,20g, zuccheri 32,0g, calcio 11,0mg, ferro 8,40mg, potassio 142mg, magnesio 45,0mg, zinco 4,70mg, folato 313µg, B12 4,70µg, vitamina C 0mg, vitamina A 678µg RAE, selenio 10,0µg, sodio 553mg. Fortificazione sintetica tipica dei cereali da colazione USA; "Honeycomb" è un cereale aromatizzato al miele (nome prodotto storico Post).
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito usato per le altre varianti Honey Bunches of Oats). **Categoria dieta**: `egg_dairy` (contiene miele — PRD §4.9). `baseline-cooking-state=raw` (pronto al consumo, secco). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173889 --food-id=food_cereale_post_honeycomb \
+  --name-it="Cereali POST Honeycomb" \
+  --matrix-id=cereale_post_honeycomb --matrix-description-it="Cereali da colazione pronti, marchio Post Honeycomb, al miele" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173889 --food-id=food_cereale_post_honeycomb \
+  --name-it="Cereali POST Honeycomb" \
+  --matrix-id=cereale_post_honeycomb --matrix-description-it="Cereali da colazione pronti, marchio Post Honeycomb, al miele" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Babyfood, cookies — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_babyfood_biscotti` (nuovo, zero occorrenze). FDC ID 170975 "Babyfood, cookies" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cookies-170975` dedicata, FDC confermato). **17/17 nutrienti**: energia 433kcal/100g, proteine 11,8g, grassi 13,2g, carboidrati 67,1g, fibra 0,20g, zuccheri 24,2g, calcio 101mg, ferro 4,18mg, potassio 501mg, magnesio 49,0mg, zinco 1,10mg, folato 93,0µg (145µg DFE), B12 0,46µg, vitamina C 7,00mg, vitamina A 6,00µg RAE, selenio 17,2µg, sodio 300mg. B12 e vitamina A non nulli (per quanto bassi) coerenti con tracce di latte/uovo tipiche nella ricetta dei biscotti per l'infanzia.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguita; stesso criterio già usato per prodotti con B12 non nullo indicativo di latticino/uovo). **Categoria dieta**: `egg_dairy` (B12 e vitamina A presenti, coerenti con latte/uovo nella ricetta — vegetariano SÌ, vegano NO). `baseline-cooking-state=cooked` (biscotto da forno, pronto al consumo).
+
+```
+npm run add-food -- --fdc-id=170975 --food-id=food_babyfood_biscotti \
+  --name-it="Biscotti per Bambini" \
+  --matrix-id=babyfood_biscotti --matrix-description-it="Biscotti per l'infanzia, pronti al consumo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170975 --food-id=food_babyfood_biscotti \
+  --name-it="Biscotti per Bambini" \
+  --matrix-id=babyfood_biscotti --matrix-description-it="Biscotti per l'infanzia, pronti al consumo" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Fast Food, Pizza Chain, 14" pizza, meat and vegetable topping, regular crust — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_pizza_carne_verdure_crosta_regolare_fastfood` (nuovo, zero occorrenze). FDC ID 172055 "Fast Food, Pizza Chain, 14\" pizza, meat and vegetable topping, regular crust" (**SR Legacy**, pagina `foodstruct.com/food/fastfood-pizzachain-14pizza-meatandvegetabletopping-regularcrust` dedicata, FDC confermato). **17/17 nutrienti**: energia 244kcal/100g, proteine 11,0g, grassi 11,0g, carboidrati 25,0g, fibra 2,20g, zuccheri 3,70g (pagina con lieve incoerenza interna, etichetta mostra 0g), calcio 120mg, ferro 1,90mg, potassio 184mg, magnesio 23,0mg, zinco 1,20mg, folato 62,0µg, B12 0,68µg, vitamina C 0,10mg, vitamina A 61,0µg RAE, selenio 23,0µg, sodio 589mg.
