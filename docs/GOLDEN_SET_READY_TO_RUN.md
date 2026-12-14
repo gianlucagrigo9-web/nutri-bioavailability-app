@@ -146,6 +146,28 @@ npm run add-food -- --fdc-id=168004 --food-id=food_cracker_marys_gone_original \
 
 ---
 
+### Mix per Biscotti al Latticello Martha White, Secco (non preparato) — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_biscuit_mix_martha_white_buttermilk` (nuovo, zero occorrenze). FDC ID 175081 "Martha White Foods, Martha White's Buttermilk Biscuit Mix, dry" (**SR Legacy**, pagina `getfoodfacts.com/food/martha-white-foods-martha-whites-buttermilk-biscuit-mix-dry-175081` dedicata, FDC confermato esplicitamente). **14/17 nutrienti** (mancano magnesio, folato, selenio): energia 388kcal/100g, proteine 7,81g, grassi 13,2g, carboidrati 59,4g, fibra 1,50g, zuccheri 4,46g, calcio 168mg, ferro 4,06mg, potassio 212mg, zinco 0,90mg, vitamina C 0,20mg, B12 0,16µg, vitamina A 0µg esplicito, sodio 1.295mg.
+- **Analogia**: `food_pane_azzimo` (verificata in `lotti_alimenti/lotto_12_applica.txt`; mix secco a base di farina di grano, stessa famiglia botanica). **Categoria dieta**: `egg_dairy` (B12 0,16µg/100g conferma latticello/latte in polvere nella ricetta, non vegano).
+
+```
+npm run add-food -- --fdc-id=175081 --food-id=food_biscuit_mix_martha_white_buttermilk \
+  --name-it="Mix per Biscotti al Latticello Martha White, Secco (non preparato)" \
+  --matrix-id=biscuit_mix_martha_white --matrix-description-it="Mix secco per biscotti al latticello, marca Martha White, non preparato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175081 --food-id=food_biscuit_mix_martha_white_buttermilk \
+  --name-it="Mix per Biscotti al Latticello Martha White, Secco (non preparato)" \
+  --matrix-id=biscuit_mix_martha_white --matrix-description-it="Mix secco per biscotti al latticello, marca Martha White, non preparato" \
+  --baseline-cooking-state=dried --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
