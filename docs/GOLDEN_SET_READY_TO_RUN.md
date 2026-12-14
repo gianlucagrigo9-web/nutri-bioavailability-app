@@ -14,6 +14,30 @@
 
 ---
 
+### Cereals ready-to-eat, POST, GREAT GRAINS, Raisin, Date & Pecan — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_great_grains_raisin_date_pecan_post` (nuovo, zero occorrenze). FDC ID 169041 "Cereals ready-to-eat, POST, GREAT GRAINS, Raisin, Date & Pecan" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-post-great-grains-raisin-date-pecan-169041` dedicata, FDC confermato). **17/17 nutrienti**: energia 378kcal/100g, proteine 7,90g, grassi 7,10g, carboidrati 74,3g, fibra 9,30g, zuccheri 24,1g, calcio 39,0mg, ferro 16,4mg, potassio 378mg, magnesio 87,0mg, zinco 2,20mg, folato 182µg (296µg DFE), B12 2,70µg, vitamina C 0,50mg, vitamina A 407µg RAE, selenio 30,4µg, sodio 247mg. Ferro/B12/folato/vitamina A a dosi di fortificazione industriale tipiche dei cereali da colazione arricchiti, non da ingredienti animali (cereali integrali, uvetta, datteri e pecan, nessun latticino/uovo).
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito, come la variante Crunchy Pecan dello stesso marchio). **Categoria dieta**: `plant_non_fruit` (cereali integrali, frutta secca/disidratata e noci pecan, nessun latticino/uovo/miele). `baseline-cooking-state=raw` (pronto al consumo), `botanical-family=Poaceae`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=169041 --food-id=food_cereale_great_grains_raisin_date_pecan_post \
+  --name-it="Cereale da Colazione Integrale con Uvetta, Datteri e Pecan, Great Grains (Post)" \
+  --matrix-id=cereale_great_grains_raisin_date_pecan_post --matrix-description-it="Cereale da colazione integrale croccante con uvetta, datteri e noci pecan, Great Grains" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169041 --food-id=food_cereale_great_grains_raisin_date_pecan_post \
+  --name-it="Cereale da Colazione Integrale con Uvetta, Datteri e Pecan, Great Grains (Post)" \
+  --matrix-id=cereale_great_grains_raisin_date_pecan_post --matrix-description-it="Cereale da colazione integrale croccante con uvetta, datteri e noci pecan, Great Grains" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, cereal, rice, with bananas, dry — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_riso_banana_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 170974 "Babyfood, cereal, rice, with bananas, dry" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170974/100g/1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 404kcal/100g, proteine 8,70g, grassi 4,20g, carboidrati 79,9g, fibra 1,00g, zuccheri 16,7g, calcio 691mg, ferro 47,5mg, potassio 769mg, vitamina C 2,00mg, sodio 0mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Calcio e ferro estremamente alti coerenti con fortificazione industriale tipica dei cereali per l'infanzia.
