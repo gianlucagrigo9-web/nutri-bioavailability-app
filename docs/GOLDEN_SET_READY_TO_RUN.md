@@ -212,6 +212,28 @@ npm run add-food -- --fdc-id=167577 --food-id=food_sorbetto_arancia \
 
 ---
 
+### Snack di Frutta Essiccata a Strisce (Fruit Leather), Pezzi — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_snack_fruit_leather_pezzi` (nuovo, zero occorrenze). FDC ID 167540 "Snacks, fruit leather, pieces" (**SR Legacy**, pagina `getfoodfacts.com/food/snacks-fruit-leather-pieces-167540` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 359kcal/100g, proteine 1,00g, grassi 2,68g, carboidrati 82,8g, fibra 0g esplicito, zuccheri 57,6g, calcio 18,0mg, ferro 0,75mg, potassio 164mg, magnesio 14,0mg, zinco 0,19mg, vitamina C 56,0mg, folato 4,00µg, B12 0µg esplicito, vitamina A 3,00µg, sodio 199mg.
+- **Analogia**: `food_albicocche_secche_stufate_senza_zucchero` (verificata in `lotti_alimenti/lotto_7[0-3]_applica.txt`; stesso tipo di snack a base di purea di frutta essiccata/concentrata). **Categoria dieta**: `plant_non_fruit` (snack trasformato a base di purea di frutta e zucchero, B12 assente esplicitamente — classificato come prodotto trasformato, non frutta fresca, coerente con PRD §4.9).
+
+```
+npm run add-food -- --fdc-id=167540 --food-id=food_snack_fruit_leather_pezzi \
+  --name-it="Snack di Frutta Essiccata a Strisce (Fruit Leather), Pezzi" \
+  --matrix-id=snack_fruit_leather --matrix-description-it="Snack di frutta essiccata a strisce (fruit leather), a pezzi" \
+  --baseline-cooking-state=dried --analogy-food-id=food_albicocche_secche_stufate_senza_zucchero \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167540 --food-id=food_snack_fruit_leather_pezzi \
+  --name-it="Snack di Frutta Essiccata a Strisce (Fruit Leather), Pezzi" \
+  --matrix-id=snack_fruit_leather --matrix-description-it="Snack di frutta essiccata a strisce (fruit leather), a pezzi" \
+  --baseline-cooking-state=dried --analogy-food-id=food_albicocche_secche_stufate_senza_zucchero \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
