@@ -14,6 +14,72 @@
 
 ---
 
+### Budino alla Vaniglia, Pronto da Mangiare, Senza Grassi — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_vaniglia_pronto_fatfree` (nuovo, zero occorrenze). FDC ID 168797 "Puddings, vanilla, ready-to-eat, fat free" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-vanilla-ready-to-eat-fat-free-168797` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 89kcal/100g, proteine 2,02g, grassi 0g, carboidrati 20,2g, fibra 0g, zuccheri 15,1g, calcio 40,0mg, ferro 0,36mg, potassio 108mg, magnesio 7,00mg, zinco 0,23mg, vitamina C 1,20mg, folato 3,00µg, B12 0,21µg, vitamina A 1,00µg, sodio 191mg.
+- **Analogia**: `food_latte_condensato_raw` (verificata in `lotti_alimenti/lotto_72_applica.txt`; stesso tipo di dessert denso a base di latte zuccherato). **Categoria dieta**: `egg_dairy` (budino pronto a base di latte — B12 0,21µg/100g conferma latticini).
+
+```
+npm run add-food -- --fdc-id=168797 --food-id=food_budino_vaniglia_pronto_fatfree \
+  --name-it="Budino alla Vaniglia, Pronto da Mangiare, Senza Grassi" \
+  --matrix-id=budino_vaniglia_pronto_fatfree --matrix-description-it="Budino alla vaniglia pronto da mangiare, senza grassi (confezionato)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168797 --food-id=food_budino_vaniglia_pronto_fatfree \
+  --name-it="Budino alla Vaniglia, Pronto da Mangiare, Senza Grassi" \
+  --matrix-id=budino_vaniglia_pronto_fatfree --matrix-description-it="Budino alla vaniglia pronto da mangiare, senza grassi (confezionato)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Budino al Riso, Pronto da Mangiare — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_al_riso_pronto` (nuovo, zero occorrenze). FDC ID 168782 "Puddings, rice, ready-to-eat" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-rice-ready-to-eat-168782` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 108kcal/100g, proteine 3,23g, grassi 2,15g, carboidrati 18,4g, fibra 0,30g, zuccheri 11,6g, calcio 95,0mg, ferro 0,11mg, potassio 125mg, magnesio 8,00mg, zinco 0,43mg, vitamina C 1,30mg, folato 4,00µg, B12 0,15µg, vitamina A 19,0µg, sodio 97,0mg.
+- **Analogia**: `food_latte_condensato_raw` (verificata in `lotti_alimenti/lotto_72_applica.txt`; stesso tipo di dessert denso a base di latte zuccherato — contiene anche riso cotto). **Categoria dieta**: `egg_dairy` (budino a base di latte — B12 0,15µg/100g conferma latticini).
+
+```
+npm run add-food -- --fdc-id=168782 --food-id=food_budino_al_riso_pronto \
+  --name-it="Budino al Riso, Pronto da Mangiare" \
+  --matrix-id=budino_al_riso_pronto --matrix-description-it="Budino al riso a base di latte, pronto da mangiare (confezionato)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168782 --food-id=food_budino_al_riso_pronto \
+  --name-it="Budino al Riso, Pronto da Mangiare" \
+  --matrix-id=budino_al_riso_pronto --matrix-description-it="Budino al riso a base di latte, pronto da mangiare (confezionato)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Muffin Inglese, di Grano (Wheat) — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_muffin_inglese_grano` (nuovo, zero occorrenze). FDC ID 172761 "Muffins, English, wheat" (**SR Legacy**, pagina `getfoodfacts.com/food/muffins-english-wheat-172761` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 223kcal/100g, proteine 8,70g, grassi 2,00g, carboidrati 44,8g, fibra 4,60g, zuccheri 1,56g, calcio 178mg, ferro 2,87mg, potassio 186mg, magnesio 37,0mg, zinco 1,07mg, vitamina C 0mg esplicito, folato 64,0µg, B12 0µg esplicito, vitamina A 0µg esplicito, sodio 353mg.
+- **Analogia**: `food_pane_azzimo` (verificata in `lotti_alimenti/lotto_12_applica.txt`; stesso prodotto da forno a base di farina di grano, stessa famiglia botanica). **Categoria dieta**: `plant_non_fruit` (prodotto da forno a base di cereali — B12 e vitamina A assenti esplicitamente, nessun indizio di latticini/uova).
+
+```
+npm run add-food -- --fdc-id=172761 --food-id=food_muffin_inglese_grano \
+  --name-it="Muffin Inglese, di Grano (Wheat)" \
+  --matrix-id=muffin_inglese_grano --matrix-description-it="Muffin inglese a base di farina di grano" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172761 --food-id=food_muffin_inglese_grano \
+  --name-it="Muffin Inglese, di Grano (Wheat)" \
+  --matrix-id=muffin_inglese_grano --matrix-description-it="Muffin inglese a base di farina di grano" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
