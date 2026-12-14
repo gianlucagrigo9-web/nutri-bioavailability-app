@@ -14,6 +14,28 @@
 
 ---
 
+### Waffles, Chocolate Chip, Frozen, Ready-to-Heat — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_waffle_gocce_cioccolato_surgelato` (nuovo, zero occorrenze). FDC ID 167524 "Waffles, chocolate chip, frozen, ready-to-heat" (**SR Legacy**, pagina `getfoodfacts.com/food/waffles-chocolate-chip-frozen-ready-to-heat-167524` dedicata, FDC confermato). **17/17 nutrienti**: energia 297kcal/100g, proteine 5,80g, grassi 10,1g, carboidrati 45,7g, fibra 1,50g, zuccheri 13,1g, calcio 357mg, ferro 6,40mg, potassio 74,0mg, magnesio 16,0mg, zinco 0,40mg, vitamina C 0mg, folato 75,0µg, B12 1,70µg, vitamina A 429µg, sodio 529mg, selenio 13,1µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguita; B12 e vitamina A ben presenti e non in tracce — marcatore netto di latte/uovo nell'impasto, coerente anche con le gocce di cioccolato). **Categoria dieta**: `egg_dairy` (B12 1,70µg e vitamina A 429µg chiaramente non nulli).
+
+```
+npm run add-food -- --fdc-id=167524 --food-id=food_waffle_gocce_cioccolato_surgelato \
+  --name-it="Waffle Surgelato, Gocce di Cioccolato" \
+  --matrix-id=waffle_gocce_cioccolato_surgelato --matrix-description-it="Waffle surgelato con gocce di cioccolato, pronto da scaldare" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167524 --food-id=food_waffle_gocce_cioccolato_surgelato \
+  --name-it="Waffle Surgelato, Gocce di Cioccolato" \
+  --matrix-id=waffle_gocce_cioccolato_surgelato --matrix-description-it="Waffle surgelato con gocce di cioccolato, pronto da scaldare" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Waffles, Plain, Frozen, Ready-to-Heat — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_waffle_semplice_surgelato` (nuovo, zero occorrenze). FDC ID 175038 "Waffles, plain, frozen, ready-to-heat" (**SR Legacy**, pagina `getfoodfacts.com/food/waffles-plain-frozen-ready-to-heat-175038` dedicata, FDC confermato). **17/17 nutrienti**: energia 285kcal/100g, proteine 6,47g, grassi 9,70g, carboidrati 43,0g, fibra 2,20g, zuccheri 4,91g, calcio 308mg, ferro 5,61mg, potassio 125mg, magnesio 23,0mg, zinco 0,59mg, vitamina C 0mg, folato 68,0µg, B12 2,93µg, vitamina A 381µg, sodio 638mg, selenio 12,2µg.
