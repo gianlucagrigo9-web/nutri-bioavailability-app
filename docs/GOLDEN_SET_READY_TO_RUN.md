@@ -14,6 +14,380 @@
 
 ---
 
+### Fast Foods, cheeseburger doppio, patty grande, condimenti/verdure/maionese — preparato 2026-12-14 dal task (368° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cheeseburger_doppio_condimenti_mayo_fastfood` (nuovo, zero occorrenze). FDC ID 172083 "Fast Foods, cheeseburger; double, large patty; with condiments, vegetables and mayonnaise" (**SR Legacy**, pagina `tools.myfooddata.com/print/172083/100g` — FDC confermato per corrispondenza URL/query, non da un numero esplicito in pagina). **11/17 nutrienti**: energia 253kcal/100g, proteine 15,5g, grassi 15,6g, carboidrati 12,6g, fibra 1,3g, zuccheri 3,6g, calcio 68mg, ferro 4,1mg, potassio 202mg, vitamina C 0,5mg, sodio 405mg. **Mancanti**: magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa categoria, hamburger fast food con condimenti). **Categoria dieta**: `meat_fish` (manzo, formaggio). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172083 --food-id=food_cheeseburger_doppio_condimenti_mayo_fastfood \
+  --name-it="Cheeseburger Doppio Fast Food, Condimenti e Maionese" \
+  --matrix-id=cheeseburger_doppio_condimenti_mayo_fastfood --matrix-description-it="Cheeseburger fast food, doppia patty grande, con condimenti, verdure e maionese" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172083 --food-id=food_cheeseburger_doppio_condimenti_mayo_fastfood \
+  --name-it="Cheeseburger Doppio Fast Food, Condimenti e Maionese" \
+  --matrix-id=cheeseburger_doppio_condimenti_mayo_fastfood --matrix-description-it="Cheeseburger fast food, doppia patty grande, con condimenti, verdure e maionese" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast Foods, grilled chicken filet sandwich, con lattuga pomodoro e salsa — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_panino_pollo_grigliato_lattuga_pomodoro_fastfood` (nuovo). FDC ID 170368 "Fast Foods, grilled chicken filet sandwich, with lettuce, tomato and spread" (**SR Legacy**, pagina `tools.myfooddata.com/print/170368/100g/1`, FDC confermato per corrispondenza URL). **11/17 nutrienti**: energia 182kcal/100g, proteine 17,3g, grassi 4,6g, carboidrati 16,8g, fibra 0,9g, zuccheri 3,1g, calcio 62mg, ferro 1,6mg, potassio 197mg, vitamina C 2,4mg, sodio 427mg. **Mancanti**: magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_panino_pollo_crispy_lattuga_fast_food` (eseguita; stessa categoria, panino pollo fast food con lattuga). **Categoria dieta**: `meat_fish`. `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170368 --food-id=food_panino_pollo_grigliato_lattuga_pomodoro_fastfood \
+  --name-it="Panino Pollo Grigliato Fast Food, Lattuga e Pomodoro" \
+  --matrix-id=panino_pollo_grigliato_lattuga_pomodoro_fastfood --matrix-description-it="Panino con filetto di pollo grigliato, lattuga, pomodoro e salsa, stile fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170368 --food-id=food_panino_pollo_grigliato_lattuga_pomodoro_fastfood \
+  --name-it="Panino Pollo Grigliato Fast Food, Lattuga e Pomodoro" \
+  --matrix-id=panino_pollo_grigliato_lattuga_pomodoro_fastfood --matrix-description-it="Panino con filetto di pollo grigliato, lattuga, pomodoro e salsa, stile fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Chinese, chicken and vegetables — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_pollo_verdure_ristorante_cinese` (nuovo). FDC ID 167678 "Restaurant, Chinese, chicken and vegetables" (**SR Legacy**, pagina `foodstruct.com/food/restaurant-chinese-chickenandvegetables`, link esplicito a `fdc.nal.usda.gov/food-details/167678/nutrients`). **17/17 nutrienti**: energia 95kcal/100g, proteine 8,2g, grassi 4,6g, carboidrati 5,4g, fibra 0,9g, zuccheri 2,9g (lieve incoerenza interna pagina, label mostra 0g), calcio 20mg, ferro 0,56mg, potassio 185mg, magnesio 15mg, zinco 0,43mg, folato 40µg, B12 0,07µg, vitamina C 8,1mg, vitamina A 56µg, selenio 8,1µg, sodio 413mg.
+- **Analogia**: `food_pollo_tipo_stewing_carne_cotta` (eseguita; pollo cotto in umido con verdure, categoria compatibile). **Categoria dieta**: `meat_fish`. `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167678 --food-id=food_pollo_verdure_ristorante_cinese \
+  --name-it="Pollo e Verdure, Ristorante Cinese" \
+  --matrix-id=pollo_verdure_ristorante_cinese --matrix-description-it="Pollo saltato con verdure miste, stile ristorante cinese" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_tipo_stewing_carne_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167678 --food-id=food_pollo_verdure_ristorante_cinese \
+  --name-it="Pollo e Verdure, Ristorante Cinese" \
+  --matrix-id=pollo_verdure_ristorante_cinese --matrix-description-it="Pollo saltato con verdure miste, stile ristorante cinese" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_tipo_stewing_carne_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast Foods, biscuit con uovo e salsiccia — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_biscuit_uovo_salsiccia_fastfood` (nuovo). FDC ID 172028 "Fast Foods, biscuit, with egg and sausage" (**SR Legacy**, pagina `tools.myfooddata.com/print/172028/100g`, FDC confermato per corrispondenza URL). **11/17 nutrienti**: energia 343kcal/100g, proteine 12,2g, grassi 12,9g, carboidrati 44,5g, fibra 2,4g, zuccheri 1,1g, calcio 87mg, ferro 4,7mg, potassio 132mg, vitamina C 0mg, sodio 539mg. **Mancanti**: magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_biscuit_pollo_fast_food` (eseguita; stessa categoria, biscuit fast food da colazione). **Categoria dieta**: `meat_fish` (salsiccia, uovo). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172028 --food-id=food_biscuit_uovo_salsiccia_fastfood \
+  --name-it="Biscuit Fast Food con Uovo e Salsiccia" \
+  --matrix-id=biscuit_uovo_salsiccia_fastfood --matrix-description-it="Biscuit da colazione fast food con uovo e salsiccia" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172028 --food-id=food_biscuit_uovo_salsiccia_fastfood \
+  --name-it="Biscuit Fast Food con Uovo e Salsiccia" \
+  --matrix-id=biscuit_uovo_salsiccia_fastfood --matrix-description-it="Biscuit da colazione fast food con uovo e salsiccia" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Chinese, chicken chow mein — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_pollo_chow_mein_ristorante_cinese` (nuovo). FDC ID 168083 "Restaurant, Chinese, chicken chow mein" (**SR Legacy**, pagina `tools.myfooddata.com/print/168083/wt1/1`, FDC confermato per corrispondenza URL). **11/17 nutrienti**: energia 85kcal/100g, proteine 6,8g, grassi 2,8g, carboidrati 8,3g, fibra 1,0g, zuccheri 1,7g, calcio 21mg, ferro 0,66mg, potassio 124mg, vitamina C 2,0mg, sodio 311mg. **Mancanti**: magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_pollo_tipo_stewing_carne_cotta` (eseguita; pollo cotto con verdure/noodles, categoria compatibile). **Categoria dieta**: `meat_fish`. `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=168083 --food-id=food_pollo_chow_mein_ristorante_cinese \
+  --name-it="Pollo Chow Mein, Ristorante Cinese" \
+  --matrix-id=pollo_chow_mein_ristorante_cinese --matrix-description-it="Pollo con noodles e verdure saltati, stile ristorante cinese (chow mein)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_tipo_stewing_carne_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168083 --food-id=food_pollo_chow_mein_ristorante_cinese \
+  --name-it="Pollo Chow Mein, Ristorante Cinese" \
+  --matrix-id=pollo_chow_mein_ristorante_cinese --matrix-description-it="Pollo con noodles e verdure saltati, stile ristorante cinese (chow mein)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_tipo_stewing_carne_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast foods, breadstick morbido, aglio e parmigiano — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_grissino_morbido_aglio_parmigiano_fastfood` (nuovo). FDC ID 170788 "Fast foods, breadstick, soft, prepared with garlic and parmesan cheese" (**SR Legacy**, pagina `tools.myfooddata.com/print/170788/100g`, FDC confermato per corrispondenza URL). **11/17 nutrienti**: energia 312kcal/100g, proteine 11,1g, grassi 20,8g, carboidrati 21,1g, fibra 0,2g, zuccheri 0,95g, calcio 51mg, ferro 1,9mg, potassio 149mg, vitamina C 0mg, sodio 672mg. **Mancanti**: magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_formaggio_parmesan_grattugiato_raw` (eseguita; ingrediente caratterizzante, parmigiano grattugiato). **Categoria dieta**: `egg_dairy` (pane, aglio, parmigiano — nessuna carne, vegetariano non vegano). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170788 --food-id=food_grissino_morbido_aglio_parmigiano_fastfood \
+  --name-it="Grissino Morbido Fast Food, Aglio e Parmigiano" \
+  --matrix-id=grissino_morbido_aglio_parmigiano_fastfood --matrix-description-it="Grissino morbido da fast food, preparato con aglio e formaggio parmigiano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_parmesan_grattugiato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170788 --food-id=food_grissino_morbido_aglio_parmigiano_fastfood \
+  --name-it="Grissino Morbido Fast Food, Aglio e Parmigiano" \
+  --matrix-id=grissino_morbido_aglio_parmigiano_fastfood --matrix-description-it="Grissino morbido da fast food, preparato con aglio e formaggio parmigiano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_parmesan_grattugiato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### ON THE BORDER, cheese quesadilla — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_quesadilla_formaggio_ontheborder` (nuovo). FDC ID 169034 "ON THE BORDER, cheese quesadilla" (**SR Legacy**, pagina `tools.myfooddata.com/print/169034/wt1`, FDC confermato per corrispondenza URL). **10/17 nutrienti**: energia 394kcal/100g, proteine 16,9g, grassi 25,5g, carboidrati 24,2g, fibra 2,2g, zuccheri 2,0g, calcio 432mg, ferro 1,5mg, potassio 95mg, sodio 677mg. **Mancanti**: magnesio, zinco, folato, B12, vitamina A, selenio, vitamina C (non riportata, "--").
+- **Analogia**: `food_formaggio_messicano_misto` (eseguita; formaggio messicano misto, stesso tipo di formaggio della quesadilla). **Categoria dieta**: `egg_dairy` (solo tortilla e formaggio, vegetariano non vegano). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169034 --food-id=food_quesadilla_formaggio_ontheborder \
+  --name-it="Quesadilla al Formaggio, ON THE BORDER" \
+  --matrix-id=quesadilla_formaggio_ontheborder --matrix-description-it="Quesadilla di formaggio, catena ristorante ON THE BORDER" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_messicano_misto \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169034 --food-id=food_quesadilla_formaggio_ontheborder \
+  --name-it="Quesadilla al Formaggio, ON THE BORDER" \
+  --matrix-id=quesadilla_formaggio_ontheborder --matrix-description-it="Quesadilla di formaggio, catena ristorante ON THE BORDER" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_messicano_misto \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, MOTHER'S Cinnamon Oat Crunch — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_cereali_cinnamon_oat_crunch_quaker` (nuovo). FDC ID 174632 (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-quaker-mothers-cinnamon-oat-crunch-174632`, FDC confermato esplicitamente in pagina). **16/17 nutrienti**: energia 382kcal/100g, proteine 10,6g, grassi 4,56g, carboidrati 79,8g, fibra 8,10g, zuccheri 25,4g, calcio 50,0mg, ferro 3,24mg, potassio 325mg, magnesio 106mg, zinco 2,63mg, folato 37,0µg, B12 0µg, vitamina C 0,80mg, vitamina A 1,00µg, sodio 275mg. **Mancante**: selenio.
+- **Analogia**: `food_fiocchi_di_avena_raw` (eseguita; base avena, cereale da colazione). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cooked` (prodotto pronto al consumo/trasformato).
+
+```
+npm run add-food -- --fdc-id=174632 --food-id=food_cereali_cinnamon_oat_crunch_quaker \
+  --name-it="Cereali QUAKER MOTHER'S Cinnamon Oat Crunch" \
+  --matrix-id=cereali_cinnamon_oat_crunch_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER MOTHER'S Cinnamon Oat Crunch" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174632 --food-id=food_cereali_cinnamon_oat_crunch_quaker \
+  --name-it="Cereali QUAKER MOTHER'S Cinnamon Oat Crunch" \
+  --matrix-id=cereali_cinnamon_oat_crunch_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER MOTHER'S Cinnamon Oat Crunch" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, MOTHER'S Graham Bumpers — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_cereali_graham_bumpers_quaker` (nuovo). FDC ID 174633 (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-quaker-mothers-graham-bumpers-174633`, FDC confermato esplicitamente in pagina). **16/17 nutrienti**: energia 379kcal/100g, proteine 4,55g, grassi 1,45g, carboidrati 88,9g, fibra 2,60g, zuccheri 44,3g, calcio 18,0mg, ferro 1,87mg, potassio 199mg, magnesio 57,0mg, zinco 1,04mg, folato 15,0µg, B12 0µg, vitamina C 0,30mg, vitamina A 8,00µg, sodio 758mg. **Mancante**: selenio.
+- **Analogia**: `food_fiocchi_di_avena_raw` (eseguita; base cereale da colazione). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=174633 --food-id=food_cereali_graham_bumpers_quaker \
+  --name-it="Cereali QUAKER MOTHER'S Graham Bumpers" \
+  --matrix-id=cereali_graham_bumpers_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER MOTHER'S Graham Bumpers" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174633 --food-id=food_cereali_graham_bumpers_quaker \
+  --name-it="Cereali QUAKER MOTHER'S Graham Bumpers" \
+  --matrix-id=cereali_graham_bumpers_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER MOTHER'S Graham Bumpers" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, MOTHER'S Toasted Oat Bran cereal — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_cereali_toasted_oat_bran_quaker` (nuovo). FDC ID 172986 (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-quaker-mothers-toasted-oat-bran-cereal-172986`, FDC confermato esplicitamente in pagina). **16/17 nutrienti**: energia 372kcal/100g, proteine 11,4g, grassi 5,04g, carboidrati 75,4g, fibra 8,60g, zuccheri 15,6g, calcio 58,0mg, ferro 4,07mg, potassio 489mg, magnesio 136mg, zinco 2,89mg, folato 36,0µg, B12 0µg, vitamina C 0mg, vitamina A 3,00µg, sodio 653mg. **Mancante**: selenio.
+- **Analogia**: `food_fiocchi_di_avena_raw` (eseguita; base avena/crusca d'avena). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172986 --food-id=food_cereali_toasted_oat_bran_quaker \
+  --name-it="Cereali QUAKER MOTHER'S Toasted Oat Bran" \
+  --matrix-id=cereali_toasted_oat_bran_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER MOTHER'S Toasted Oat Bran" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172986 --food-id=food_cereali_toasted_oat_bran_quaker \
+  --name-it="Cereali QUAKER MOTHER'S Toasted Oat Bran" \
+  --matrix-id=cereali_toasted_oat_bran_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER MOTHER'S Toasted Oat Bran" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, Maple Brown Sugar LIFE Cereal — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_cereali_life_maple_brown_sugar_quaker` (nuovo). FDC ID 174659 (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-quaker-maple-brown-sugar-life-cereal-174659`, FDC confermato esplicitamente in pagina). **15/17 nutrienti**: energia 373kcal/100g, proteine 9,17g, grassi 4,06g, carboidrati 78,9g, fibra 6,30g, zuccheri 24,9g, calcio 349mg, ferro 28,7mg, potassio 262mg, magnesio 91,0mg, zinco 13,5mg, folato 1436µg, B12 0µg, vitamina C 0mg, sodio 477mg. **Mancanti**: vitamina A, selenio. Nota: ferro/zinco/folato molto elevati — cereale LIFE fortificato in modo massiccio, valore reale di prodotto (non un errore di pagina).
+- **Analogia**: `food_fiocchi_di_avena_raw` (eseguita; base cereale multigrano da colazione). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cooked`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=174659 --food-id=food_cereali_life_maple_brown_sugar_quaker \
+  --name-it="Cereali QUAKER LIFE, Acero e Zucchero di Canna" \
+  --matrix-id=cereali_life_maple_brown_sugar_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER LIFE gusto Maple Brown Sugar, fortificati" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174659 --food-id=food_cereali_life_maple_brown_sugar_quaker \
+  --name-it="Cereali QUAKER LIFE, Acero e Zucchero di Canna" \
+  --matrix-id=cereali_life_maple_brown_sugar_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER LIFE gusto Maple Brown Sugar, fortificati" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, MOTHER'S PEANUT BUTTER BUMPERS Cereal — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_cereali_peanut_butter_bumpers_quaker` (nuovo). FDC ID 172985 (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-quaker-mothers-peanut-butter-bumpers-cereal-172985`, FDC confermato esplicitamente in pagina). **16/17 nutrienti**: energia 407kcal/100g, proteine 7,62g, grassi 7,33g, carboidrati 79,7g, fibra 2,50g, zuccheri 29,3g, calcio 23,0mg, ferro 1,97mg, potassio 296mg, magnesio 74,0mg, zinco 1,42mg, folato 24,0µg, B12 0µg, vitamina C 0mg, vitamina A 8,00µg, sodio 774mg. **Mancante**: selenio.
+- **Analogia**: `food_fiocchi_di_avena_raw` (eseguita; base cereale da colazione). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172985 --food-id=food_cereali_peanut_butter_bumpers_quaker \
+  --name-it="Cereali QUAKER MOTHER'S Peanut Butter Bumpers" \
+  --matrix-id=cereali_peanut_butter_bumpers_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER MOTHER'S Peanut Butter Bumpers" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172985 --food-id=food_cereali_peanut_butter_bumpers_quaker \
+  --name-it="Cereali QUAKER MOTHER'S Peanut Butter Bumpers" \
+  --matrix-id=cereali_peanut_butter_bumpers_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER MOTHER'S Peanut Butter Bumpers" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, MOTHER'S COCOA BUMPERS — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_cereali_cocoa_bumpers_quaker` (nuovo). FDC ID 174634 (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-quaker-mothers-cocoa-bumpers-174634`, FDC confermato esplicitamente in pagina). **16/17 nutrienti**: energia 382kcal/100g, proteine 4,21g, grassi 1,61g, carboidrati 89,9g, fibra 2,70g, zuccheri 43,1g, calcio 16,0mg, ferro 2,06mg, potassio 226mg, magnesio 61,0mg, zinco 1,11mg, folato 15,0µg, B12 0µg, vitamina C 0,20mg, vitamina A 9,00µg, sodio 452mg. **Mancante**: selenio.
+- **Analogia**: `food_fiocchi_di_avena_raw` (eseguita; base cereale da colazione). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=174634 --food-id=food_cereali_cocoa_bumpers_quaker \
+  --name-it="Cereali QUAKER MOTHER'S Cocoa Bumpers" \
+  --matrix-id=cereali_cocoa_bumpers_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER MOTHER'S Cocoa Bumpers" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174634 --food-id=food_cereali_cocoa_bumpers_quaker \
+  --name-it="Cereali QUAKER MOTHER'S Cocoa Bumpers" \
+  --matrix-id=cereali_cocoa_bumpers_quaker --matrix-description-it="Cereali da colazione pronti, QUAKER MOTHER'S Cocoa Bumpers" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Restaurant, Chinese, orange chicken — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_pollo_arancia_ristorante_cinese` (nuovo). FDC ID 167679 "Restaurant, Chinese, orange chicken" (**SR Legacy**, pagina `tools.myfooddata.com/print/167679/wt1/1`, FDC confermato per corrispondenza URL). **17/17 nutrienti**: energia 262kcal/100g, proteine 14,5g, grassi 12,7g, carboidrati 22,5g, fibra 0,8g, zuccheri 13,6g, calcio 14,0mg, ferro 0,94mg, potassio 209mg, magnesio 20,0mg, zinco 1,13mg, folato 10,0µg, B12 0,20µg, vitamina C 0,9mg, vitamina A 75,0µg, selenio 17,1µg, sodio 553mg.
+- **Analogia**: `food_pollo_carne_chiara_pelle_pastellata_fritta` (eseguita; pollo impanato/pastellato fritto, stessa preparazione del piatto). **Categoria dieta**: `meat_fish`. `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=167679 --food-id=food_pollo_arancia_ristorante_cinese \
+  --name-it="Pollo all'Arancia, Ristorante Cinese" \
+  --matrix-id=pollo_arancia_ristorante_cinese --matrix-description-it="Pollo pastellato fritto in salsa all'arancia, stile ristorante cinese" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167679 --food-id=food_pollo_arancia_ristorante_cinese \
+  --name-it="Pollo all'Arancia, Ristorante Cinese" \
+  --matrix-id=pollo_arancia_ristorante_cinese --matrix-description-it="Pollo pastellato fritto in salsa all'arancia, stile ristorante cinese" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Chinese, kung pao chicken — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_pollo_kung_pao_ristorante_cinese` (nuovo). FDC ID 167676 "Restaurant, Chinese, kung pao chicken" (**SR Legacy**, pagina `tools.myfooddata.com/print/167676/100g/1`, FDC confermato per corrispondenza URL). **11/17 nutrienti**: energia 129kcal/100g, proteine 9,8g, grassi 7,0g, carboidrati 6,9g, fibra 1,5g, zuccheri 3,0g, calcio 20mg, ferro 0,76mg, potassio 218mg, vitamina C 7,1mg, sodio 402mg. **Mancanti**: magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_pollo_carne_chiara_senza_pelle_fritta` (eseguita; pollo fritto senza pelle, non impanato — coerente con preparazione a wok). **Categoria dieta**: `meat_fish`. `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=167676 --food-id=food_pollo_kung_pao_ristorante_cinese \
+  --name-it="Pollo Kung Pao, Ristorante Cinese" \
+  --matrix-id=pollo_kung_pao_ristorante_cinese --matrix-description-it="Pollo saltato in wok con arachidi e peperoncino, stile ristorante cinese (kung pao)" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_senza_pelle_fritta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167676 --food-id=food_pollo_kung_pao_ristorante_cinese \
+  --name-it="Pollo Kung Pao, Ristorante Cinese" \
+  --matrix-id=pollo_kung_pao_ristorante_cinese --matrix-description-it="Pollo saltato in wok con arachidi e peperoncino, stile ristorante cinese (kung pao)" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_senza_pelle_fritta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast foods, bagel con uovo, salsiccia e formaggio — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_bagel_uovo_salsiccia_formaggio_fastfood` (nuovo). FDC ID 173322 "Fast foods, bagel, with egg, sausage patty, cheese, and condiments" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-comparison/173322/wt1`, FDC confermato per corrispondenza URL). **17/17 nutrienti**: energia 295kcal/100g, proteine 13,0g, grassi 17,0g, carboidrati 22,6g, fibra 0,20g, zuccheri 2,9g, calcio 94,0mg, ferro 1,78mg, potassio 123,0mg, magnesio 20,0mg, zinco 1,05mg, folato 53,0µg, B12 0,96µg, vitamina C 0,50mg, vitamina A 64,0µg, selenio 23,8µg, sodio 550,0mg.
+- **Analogia**: `food_biscuit_pollo_fast_food` (eseguita; categoria fast food da colazione con uovo/formaggio). **Categoria dieta**: `meat_fish` (salsiccia, uovo, formaggio). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173322 --food-id=food_bagel_uovo_salsiccia_formaggio_fastfood \
+  --name-it="Bagel Fast Food con Uovo, Salsiccia e Formaggio" \
+  --matrix-id=bagel_uovo_salsiccia_formaggio_fastfood --matrix-description-it="Bagel da colazione fast food con uovo, salsiccia e formaggio" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173322 --food-id=food_bagel_uovo_salsiccia_formaggio_fastfood \
+  --name-it="Bagel Fast Food con Uovo, Salsiccia e Formaggio" \
+  --matrix-id=bagel_uovo_salsiccia_formaggio_fastfood --matrix-description-it="Bagel da colazione fast food con uovo, salsiccia e formaggio" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Chinese, lemon chicken — preparato 2026-12-14 dal task (368° lotto, priorità C)
+
+- **food_id**: `food_pollo_limone_ristorante_cinese` (nuovo). FDC ID 167674 "Restaurant, Chinese, lemon chicken" (**SR Legacy**, pagina `tools.myfooddata.com/print/167674/wt9`, FDC confermato per corrispondenza URL). **11/17 nutrienti**: energia 252kcal/100g, proteine 11,9g, grassi 13,6g, carboidrati 20,6g, fibra 1,0g, zuccheri 8,2g, calcio 40mg, ferro 1,2mg, potassio 161mg, vitamina C 2,3mg, sodio 252mg. **Mancanti**: magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_pollo_carne_chiara_pelle_pastellata_fritta` (eseguita; pollo pastellato fritto in salsa, stessa preparazione del "lemon chicken"). **Categoria dieta**: `meat_fish`. `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=167674 --food-id=food_pollo_limone_ristorante_cinese \
+  --name-it="Pollo al Limone, Ristorante Cinese" \
+  --matrix-id=pollo_limone_ristorante_cinese --matrix-description-it="Pollo pastellato fritto in salsa al limone, stile ristorante cinese" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167674 --food-id=food_pollo_limone_ristorante_cinese \
+  --name-it="Pollo al Limone, Ristorante Cinese" \
+  --matrix-id=pollo_limone_ristorante_cinese --matrix-description-it="Pollo pastellato fritto in salsa al limone, stile ristorante cinese" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
 ### Fast Food, Pizza Chain, 14" pizza, sausage topping, regular crust — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_pizza_salsiccia_crosta_regolare_fastfood` (nuovo, zero occorrenze). FDC ID 170367 "Fast Food, Pizza Chain, 14\" pizza, sausage topping, regular crust" (**SR Legacy**, pagina `foodstruct.com/food/fastfood-pizzachain-14pizza-sausagetopping-regularcrust`, link a FoodCentral conferma FDC 170367). **17/17 nutrienti**: energia 280kcal/100g, proteine 12,0g, grassi 12,0g, carboidrati 31,0g, fibra 2,30g, zuccheri 3,30g (lieve incoerenza interna pagina, label-box mostra 0g), calcio 144mg, ferro 2,40mg, potassio 197mg, magnesio 24,0mg, zinco 1,30mg, folato 88,0µg, B12 0,48µg, vitamina C 1,70mg, vitamina A 68,0µg, selenio 20,0µg, sodio 633mg.
