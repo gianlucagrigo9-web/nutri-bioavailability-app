@@ -345,6 +345,29 @@ npm run add-food -- --fdc-id=172046 --food-id=food_pizza_dominos_extravaganzza_h
 
 ---
 
+### Babyfood, cereal, oatmeal, prepared with whole milk — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_avena_latte_babyfood` (nuovo, zero occorrenze). FDC ID 173531 "Babyfood, cereal, oatmeal, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-oatmeal-prepared-with-whole-milk-173531` dedicata, FDC confermato). **15/17 nutrienti**: energia 116kcal/100g, proteine 5,00g, grassi 4,10g, carboidrati 15,3g, fibra 1,10g, calcio 220mg, ferro 12,1mg, potassio 204mg, magnesio 35,0mg, zinco 0,92mg, vitamina C 1,30mg, folato 10,0µg (10,0µg DFE), B12 0,30µg, vitamina A 22,0µg, sodio 46,0mg. Mancano zuccheri e selenio. Valori coerenti (non sospetti) con l'altro cereale babyfood preparato con latte già in questo lotto (FDC173529, calcio/ferro simili) — a differenza della versione secca fortificata (FDC171360, scartata ⚠ per calcio/ferro implausibili, vedi coda).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguita; stesso criterio già usato per ricette con latte intero — B12/vitamina A non nulli). **Categoria dieta**: `egg_dairy` (latte intero nella preparazione). `baseline-cooking-state=cooked`.
+- **Rappresentante del gruppo "cereale avena babyfood"**: per le varianti quasi identiche (stesso cereale d'avena, solo variazioni di frutta/miele aggiunti o stato junior-strained-dry) vedi blocco ⚠ di coda di questo lotto — non replicate singolarmente (convenzione PRD "baby food equivalenti").
+
+```
+npm run add-food -- --fdc-id=173531 --food-id=food_cereale_avena_latte_babyfood \
+  --name-it="Cereale all'Avena per Bambini, Preparato con Latte Intero" \
+  --matrix-id=cereale_avena_latte_babyfood --matrix-description-it="Cereale all'avena per bambini, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173531 --food-id=food_cereale_avena_latte_babyfood \
+  --name-it="Cereale all'Avena per Bambini, Preparato con Latte Intero" \
+  --matrix-id=cereale_avena_latte_babyfood --matrix-description-it="Cereale all'avena per bambini, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
