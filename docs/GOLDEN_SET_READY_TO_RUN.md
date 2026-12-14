@@ -14,6 +14,28 @@
 
 ---
 
+### DOMINO'S 14" Pepperoni Pizza, Crunchy Thin Crust — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_dominos_pepperoni_thin_crust` (nuovo, zero occorrenze). FDC ID 170370 "DOMINO'S 14\" Pepperoni Pizza, Crunchy Thin Crust" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170370/100g/1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 328kcal/100g, proteine 13,9g, grassi 19,1g, carboidrati 25,4g, fibra 2,60g, zuccheri 3,70g, calcio 236mg, ferro 1,10mg, potassio 224mg, vitamina C 1,20mg, sodio 783mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Profilo coerente con crosta sottile (meno carboidrati, più grassi per 100g rispetto alla versione hand-tossed FDC 172044).
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso criterio già usato per la variante hand-tossed dello stesso prodotto — prodotto composito da forno con crosta, presenza di carne). **Categoria dieta**: `meat_fish` (pepperoni = carne, non ambiguo). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170370 --food-id=food_pizza_dominos_pepperoni_thin_crust \
+  --name-it="Pizza al Pepperoni Domino's 14 pollici, Crosta Sottile Croccante" \
+  --matrix-id=pizza_dominos_pepperoni_thin_crust --matrix-description-it="Pizza al pepperoni Domino's 14 pollici, crosta sottile croccante, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170370 --food-id=food_pizza_dominos_pepperoni_thin_crust \
+  --name-it="Pizza al Pepperoni Domino's 14 pollici, Crosta Sottile Croccante" \
+  --matrix-id=pizza_dominos_pepperoni_thin_crust --matrix-description-it="Pizza al pepperoni Domino's 14 pollici, crosta sottile croccante, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Cereals ready-to-eat, POST, FRUITY PEBBLES — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_fruity_pebbles_post` (nuovo, zero occorrenze). FDC ID 171645 "Cereals ready-to-eat, POST, FRUITY PEBBLES" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/171645/100g/1` — FDC nel path URL, nome "POST, FRUITY PEBBLES" corrispondente esatto). **11/17 nutrienti**: energia 402kcal/100g, proteine 4,60g, grassi 4,00g, carboidrati 86,1g, fibra 0,80g, zuccheri 34,3g, calcio 19,0mg, ferro 6,70mg, potassio 72,0mg, vitamina C 22,2mg, sodio 531mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Vitamina C presente e ferro moderato coerenti con cereale da colazione a base di riso soffiato, zuccherato e colorato.
