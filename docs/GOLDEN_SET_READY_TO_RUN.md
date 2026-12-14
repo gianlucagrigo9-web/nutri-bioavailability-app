@@ -124,6 +124,28 @@ npm run add-food -- --fdc-id=171888 --food-id=food_te_nero_rtd_limone_zuccherato
 
 ---
 
+### Acqua Minerale in Bottiglia, PERRIER — preparato 2026-12-14 dal task (353° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_acqua_minerale_perrier` (nuovo, zero occorrenze). FDC ID 173233 "Beverages, water, bottled, PERRIER" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-water-bottled-perrier-173233` dedicata, FDC confermato esplicitamente). **15/17 nutrienti** (mancano vitamina K e beta-carotene singolarmente, riportata solo vitamina A=0µg): energia 0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 0g esplicito, fibra 0g esplicito, calcio 14,0mg, ferro 0mg esplicito, zinco 0mg esplicito, rame 0mg esplicito, selenio 0µg esplicito, folato 0µg esplicito, B12 0µg esplicito, vitamina C 0mg esplicito, sodio 1,00mg.
+- **Analogia**: `food_acqua_di_cocco_raw` (verificata in `lotti_alimenti/*_applica.txt`; stessa natura di bevanda a base d'acqua, già presente nel DB). **Categoria dieta**: `plant_non_fruit` (acqua minerale naturale gassata, nessun nutriente di origine animale).
+
+```
+npm run add-food -- --fdc-id=173233 --food-id=food_acqua_minerale_perrier \
+  --name-it="Acqua Minerale in Bottiglia, PERRIER" \
+  --matrix-id=acqua_minerale_perrier --matrix-description-it="Acqua minerale naturale gassata in bottiglia, marca PERRIER" \
+  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173233 --food-id=food_acqua_minerale_perrier \
+  --name-it="Acqua Minerale in Bottiglia, PERRIER" \
+  --matrix-id=acqua_minerale_perrier --matrix-description-it="Acqua minerale naturale gassata in bottiglia, marca PERRIER" \
+  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bevanda di Succo d'Uva, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_succo_uva` (nuovo, zero occorrenze). FDC ID 173213 "Beverages, grape juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 57,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 14,6g, fibra 0,10g, calcio 7,00mg, ferro 0,13mg, sodio 9,00mg, zinco 0,030mg, folato 1,00µg, B12 0µg esplicito, vitC 26,5mg.**
