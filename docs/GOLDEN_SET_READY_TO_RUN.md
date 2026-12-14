@@ -58,6 +58,28 @@ npm run add-food -- --fdc-id=171917 --food-id=food_te_verde_infusione \
 
 ---
 
+### Budino al Cioccolato, Pronto da Mangiare — preparato 2026-12-14 dal task (353° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_cioccolato_pronto` (nuovo, zero occorrenze). FDC ID 168778 "Puddings, chocolate, ready-to-eat" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-chocolate-ready-to-eat-168778` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 142kcal/100g, proteine 2,09g, grassi 4,60g, carboidrati 23,0g, fibra 0g esplicito, calcio 51,0mg, ferro 1,27mg, magnesio 18,0mg, zinco 0,34mg, rame 0,092mg, selenio 0µg esplicito, folato 3,00µg, B12 0,090µg, vitamina C 0,30mg, vitamina K 0,60µg, beta-carotene 0µg esplicito, sodio 152mg.
+- **Analogia**: `food_latte_cioccolato_scremato_fortificato` (verificata in `lotti_alimenti/*_applica.txt`; stesso tipo di dessert a base di latte aromatizzato al cioccolato). **Categoria dieta**: `egg_dairy` (budino pronto a base di latte — B12 0,090µg/100g, non nullo, conferma la presenza di latticini).
+
+```
+npm run add-food -- --fdc-id=168778 --food-id=food_budino_cioccolato_pronto \
+  --name-it="Budino al Cioccolato, Pronto da Mangiare" \
+  --matrix-id=budino_cioccolato_pronto --matrix-description-it="Budino al cioccolato a base di latte, pronto da mangiare (confezionato)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168778 --food-id=food_budino_cioccolato_pronto \
+  --name-it="Budino al Cioccolato, Pronto da Mangiare" \
+  --matrix-id=budino_cioccolato_pronto --matrix-description-it="Budino al cioccolato a base di latte, pronto da mangiare (confezionato)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Bevanda di Succo d'Uva, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_succo_uva` (nuovo, zero occorrenze). FDC ID 173213 "Beverages, grape juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 57,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 14,6g, fibra 0,10g, calcio 7,00mg, ferro 0,13mg, sodio 9,00mg, zinco 0,030mg, folato 1,00µg, B12 0µg esplicito, vitC 26,5mg.**
