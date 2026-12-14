@@ -36,6 +36,50 @@ npm run add-food -- --fdc-id=170367 --food-id=food_pizza_salsiccia_crosta_regola
 
 ---
 
+### Babyfood, dessert, cherry vanilla pudding, junior — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_babyfood_budino_ciliegia_vaniglia_junior` (nuovo, zero occorrenze). FDC ID 171373 "Babyfood, dessert, cherry vanilla pudding, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dessert-cherry-vanilla-pudding-junior-171373`, FDC confermato nel titolo e nel link a FoodCentral). **17/17 nutrienti**: energia 69,0kcal/100g, proteine 0,20g, grassi 0,20g, carboidrati 18,4g, fibra 0,30g, zuccheri 17,0g, calcio 5,00mg, ferro 0,17mg, potassio 33,0mg, magnesio 2,00mg, zinco 0,030mg, folato 0µg DFE, B12 0,010µg, vitamina C 1,10mg, vitamina A 18,0µg RAE, selenio 0,60µg, sodio 0mg. Nota: la pagina mostra una lieve incoerenza interna fra la tabella "Every nutrient" e il riepilogo (energia 69 vs 70kcal, calcio 5 vs 10mg, potassio 33 vs 30mg) — usati i valori della tabella dettagliata, stesso trattamento già adottato per altre voci con incoerenza simile (es. pizza salsiccia sopra).
+- **Analogia**: `food_latte_condensato_raw` (eseguita; budino a base di latte/vaniglia, stessa matrice lattiero-casearia dolce). **Categoria dieta**: `egg_dairy` (budino a base di latte, vegetariano non vegano). `baseline-cooking-state=cooked` (prodotto pastorizzato pronto al consumo).
+
+```
+npm run add-food -- --fdc-id=171373 --food-id=food_babyfood_budino_ciliegia_vaniglia_junior \
+  --name-it="Omogeneizzato Dessert, Budino Ciliegia e Vaniglia, Junior" \
+  --matrix-id=babyfood_budino_ciliegia_vaniglia_junior --matrix-description-it="Dessert per l'infanzia, budino ciliegia e vaniglia, stadio junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171373 --food-id=food_babyfood_budino_ciliegia_vaniglia_junior \
+  --name-it="Omogeneizzato Dessert, Budino Ciliegia e Vaniglia, Junior" \
+  --matrix-id=babyfood_budino_ciliegia_vaniglia_junior --matrix-description-it="Dessert per l'infanzia, budino ciliegia e vaniglia, stadio junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER WHOLE HEARTS oat cereal — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_quaker_whole_hearts` (nuovo, zero occorrenze). FDC ID 173921 "Cereals ready-to-eat, QUAKER WHOLE HEARTS oat cereal" (**SR Legacy**, pagina `getfoodfacts.com` con citazione esplicita "USDA FoodData Central, SR Legacy, FDC 173921" e link a fdc.nal.usda.gov/food-details/173921/nutrients). **14/17 nutrienti**: energia 376kcal/100g, proteine 7,63g, grassi 5,61g, carboidrati 80,1g, fibra 9,10g, zuccheri 21,5g, calcio 0mg, ferro 32,1mg (fortificazione tipica cereale USA, coerente con altri cereali già in Golden Set), potassio 568mg, magnesio 77,0mg, zinco 11,9mg, B12 4,75µg, vitamina C 71,3mg, sodio 554mg. **Mancanti**: folato DFE (pagina riporta solo "Folate, total"=1427µg, NON l'equivalente DFE richiesto — non convertito, lasciato null), vitamina A, selenio.
+- **Analogia**: `food_farina_frumento_00_arricchita_raw` (eseguita; stesso principio di cereale di cereale arricchito/Poaceae già usato per altre varianti di cereali da colazione, es. Shredded Wheat). **Categoria dieta**: `plant_non_fruit` (cereale d'avena arricchito, nessun miele/latticino/uovo nel nome o nella ricetta). `baseline-cooking-state=raw` (pronto al consumo, secco). `botanical-family=Poaceae`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173921 --food-id=food_cereale_quaker_whole_hearts \
+  --name-it="Cereali QUAKER WHOLE HEARTS, Avena" \
+  --matrix-id=cereale_quaker_whole_hearts --matrix-description-it="Cereali da colazione pronti, avena, marchio Quaker Whole Hearts" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --is-fortified-folate
+```
+```
+npm run add-food -- --fdc-id=173921 --food-id=food_cereale_quaker_whole_hearts \
+  --name-it="Cereali QUAKER WHOLE HEARTS, Avena" \
+  --matrix-id=cereale_quaker_whole_hearts --matrix-description-it="Cereali da colazione pronti, avena, marchio Quaker Whole Hearts" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --is-fortified-folate --apply
+```
+
+---
+
 ### Cereals ready-to-eat, POST, Shredded Wheat, original big biscuit — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_post_shredded_wheat_big_biscuit` (nuovo, zero occorrenze). FDC ID 173910 "Cereals ready-to-eat, POST, Shredded Wheat, original big biscuit" (**SR Legacy**, pagina `whatyoueat.io/foods/173910` dedicata, FDC confermato). **17/17 nutrienti**: energia 337kcal/100g, proteine 11,4g, grassi 2,01g, carboidrati 79,0g, fibra 12,4g, zuccheri 0,94g, calcio 56,0mg, ferro 2,63mg, potassio 381mg, magnesio 130mg, zinco 2,89mg, folato 43,0µg DFE, B12 0µg, vitamina C 0mg, vitamina A 0µg, selenio 2,80µg, sodio 2,00mg. B12/vitamina A assenti e folato a livello naturale (non da fortificazione sintetica, come la variante "n' Bran" sopra): cereale di grano integrale puro, nessun latticino/uovo/miele.
