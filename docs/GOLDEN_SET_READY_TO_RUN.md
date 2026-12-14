@@ -125,6 +125,28 @@ npm run add-food -- --fdc-id=173529 --food-id=food_cereale_misto_latte_babyfood 
 
 ---
 
+### DIGIORNO Pizza, supreme topping, thin crispy crust, frozen, baked — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_digiorno_supreme_crosta_sottile` (nuovo, zero occorrenze). FDC ID 170364 "DIGIORNO Pizza, supreme topping, thin crispy crust, frozen, baked" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170364/100g/1` — FDC nel path URL, nome corrispondente esatto). **10/17 nutrienti**: energia 255kcal/100g, proteine 11,4g, grassi 10,8g, carboidrati 28,1g, fibra 2,80g, calcio 161mg, ferro 0,92mg, potassio 278mg, vitamina C 0,80mg, sodio 555mg. Mancano zuccheri, magnesio, zinco, folato, B12, vitamina A, selenio. Distinto da `food_pizza_digiorno_supreme_crosta_alta` (FDC170363, già in questo lotto): stesso topping, crosta diversa, energia/carboidrati simili ma sodio e composizione crosta diversi — prodotto realmente distinto, non variante da collassare.
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso criterio di prodotto composito surgelato con crosta/impanatura — carboidrati da impasto non cambiano la categoria quando è presente carne). **Categoria dieta**: `meat_fish` (topping "supreme" = pepperoni/salsiccia/verdure). `baseline-cooking-state=cooked` (frozen, baked).
+
+```
+npm run add-food -- --fdc-id=170364 --food-id=food_pizza_digiorno_supreme_crosta_sottile \
+  --name-it="Pizza Surgelata DIGIORNO, Supreme, Crosta Sottile e Croccante, Cotta" \
+  --matrix-id=pizza_digiorno_supreme_crosta_sottile --matrix-description-it="Pizza surgelata DiGiorno topping supreme, crosta sottile croccante, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170364 --food-id=food_pizza_digiorno_supreme_crosta_sottile \
+  --name-it="Pizza Surgelata DIGIORNO, Supreme, Crosta Sottile e Croccante, Cotta" \
+  --matrix-id=pizza_digiorno_supreme_crosta_sottile --matrix-description-it="Pizza surgelata DiGiorno topping supreme, crosta sottile croccante, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
