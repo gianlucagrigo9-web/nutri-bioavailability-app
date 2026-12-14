@@ -14,6 +14,28 @@
 
 ---
 
+### Babyfood, cereal, with egg yolks, junior — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_tuorlo_uovo_babyfood_junior` (nuovo, zero occorrenze). FDC ID 171364 "Babyfood, cereal, with egg yolks, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-with-egg-yolks-junior-171364` dedicata, FDC confermato). **15/17 nutrienti**: energia 52,0kcal/100g, proteine 1,90g, grassi 1,80g, carboidrati 7,10g, fibra 0,90g, calcio 24,0mg, ferro 0,51mg, potassio 35,0mg, magnesio 3,00mg, zinco 0,29mg, folato 3,00µg, B12 0,060µg, vitamina C 0,70mg, vitamina A 41,0µg RAE, sodio 33,0mg. Mancano zuccheri e selenio (non dichiarati dalla fonte). B12 e vitamina A presenti coerenti con i tuorli d'uovo in ricetta.
+- **Analogia**: `food_tuorlo_uovo_raw` (eseguito; corrispondenza diretta — ingrediente principale dichiarato in etichetta). **Categoria dieta**: `egg_dairy` (tuorli d'uovo — vegetariano SÌ, vegano NO). `baseline-cooking-state=cooked` (preparato/pronto al consumo per lattanti).
+
+```
+npm run add-food -- --fdc-id=171364 --food-id=food_cereale_tuorlo_uovo_babyfood_junior \
+  --name-it="Cereale per Bambini con Tuorli d'Uovo, Junior" \
+  --matrix-id=cereale_tuorlo_uovo_babyfood_junior --matrix-description-it="Cereale per bambini con tuorli d'uovo, consistenza junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171364 --food-id=food_cereale_tuorlo_uovo_babyfood_junior \
+  --name-it="Cereale per Bambini con Tuorli d'Uovo, Junior" \
+  --matrix-id=cereale_tuorlo_uovo_babyfood_junior --matrix-description-it="Cereale per bambini con tuorli d'uovo, consistenza junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Babyfood, cereal, rice, with applesauce and bananas, strained — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_riso_mela_banana_babyfood` (nuovo, zero occorrenze). FDC ID 170970 "Babyfood, cereal, rice, with applesauce and bananas, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-rice-with-applesauce-and-bananas-strained-170970` dedicata, FDC confermato). **17/17 nutrienti**: energia 80,0kcal/100g, proteine 1,20g, grassi 0,40g, carboidrati 17,1g, fibra 1,00g, zuccheri 2,24g, calcio 17,0mg, ferro 6,73mg, potassio 28,0mg, magnesio 3,00mg, zinco 0,080mg, folato 3,00µg, B12 0µg, vitamina C 31,6mg, vitamina A 1,00µg RAE, selenio 2,10µg, sodio 4,00mg. B12 assente, nessun indizio di latticino/uovo/miele; ferro e vitamina C elevati coerenti con fortificazione tipica dei cereali per l'infanzia e con la frutta aggiunta.
