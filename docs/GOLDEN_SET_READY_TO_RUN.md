@@ -14,6 +14,224 @@
 
 ---
 
+### Pasta Sfoglia per Torta, Tipo Standard, da Ricetta, Cotta — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pasta_sfoglia_pie_standard` (nuovo, zero occorrenze). FDC ID 175026 "Pie crust, standard-type, prepared from recipe, baked" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-crust-standard-type-prepared-from-recipe-baked-175026` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 527kcal/100g, proteine 6,40g, grassi 34,6g, carboidrati 47,5g, fibra 1,70g, zuccheri 0,17g, calcio 10,0mg, ferro 2,89mg, potassio 67,0mg, magnesio 14,0mg, zinco 0,44mg, vitamina C 0mg, folato 67,0µg, B12 0µg, vitamina A 0µg, sodio 542mg, selenio 21,1µg.
+- **Analogia**: `food_farina_pane_raw` (verificata in `lotti_alimenti/lotto_48_applica.txt`, eseguito; stessa matrice di impasto a base di farina di frumento). **Categoria dieta**: `plant_non_fruit` (crosta standard a base di farina/grasso vegetale/acqua, B12 0µg e vitamina A 0µg escludono burro/uovo).
+
+```
+npm run add-food -- --fdc-id=175026 --food-id=food_pasta_sfoglia_pie_standard \
+  --name-it="Pasta Sfoglia per Torta, Tipo Standard, da Ricetta, Cotta" \
+  --matrix-id=pasta_sfoglia_pie_standard --matrix-description-it="Pasta sfoglia per torta, tipo standard, da ricetta, cotta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175026 --food-id=food_pasta_sfoglia_pie_standard \
+  --name-it="Pasta Sfoglia per Torta, Tipo Standard, da Ricetta, Cotta" \
+  --matrix-id=pasta_sfoglia_pie_standard --matrix-description-it="Pasta sfoglia per torta, tipo standard, da ricetta, cotta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta di Zucca, Commerciale — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_zucca_commerciale` (nuovo, zero occorrenze). FDC ID 172787 "Pie, pumpkin, commercially prepared" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-pumpkin-commercially-prepared-172787` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 243kcal/100g, proteine 3,90g, grassi 9,75g, carboidrati 34,8g, fibra 1,80g, zuccheri 18,9g, calcio 64,0mg, ferro 0,90mg, potassio 167mg, magnesio 14,0mg, zinco 0,39mg, vitamina C 0mg, folato 26,0µg, B12 0,35µg, vitamina A 448µg, sodio 239mg, selenio 5,40µg.
+- **Analogia**: `food_tuorlo_uovo_raw` (verificata in `lotti_alimenti/lotto_13_applica.txt`, eseguito; ripieno custard a base di uovo e latte evaporato, B12 0,35µg e vitamina A 448µg confermano entrambi). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=172787 --food-id=food_torta_zucca_commerciale \
+  --name-it="Torta di Zucca, Commerciale" \
+  --matrix-id=torta_zucca_commerciale --matrix-description-it="Torta di zucca, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172787 --food-id=food_torta_zucca_commerciale \
+  --name-it="Torta di Zucca, Commerciale" \
+  --matrix-id=torta_zucca_commerciale --matrix-description-it="Torta di zucca, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta di Cocco con Custard, Commerciale — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_cocco_custard_commerciale` (nuovo, zero occorrenze). FDC ID 172782 "Pie, coconut custard, commercially prepared" (**SR Legacy**, pagina `fdc.nal.usda.gov/food-details/172782/nutrients` linkata da foodstruct.com, FDC confermato esplicitamente in References). **17/17 nutrienti**: energia 260kcal/100g, proteine 5,90g, grassi 13,0g, carboidrati 30,0g, fibra 1,80g, zuccheri 0g, calcio 81,0mg, ferro 0,80mg, potassio 175mg, magnesio 18,0mg, zinco 0,68mg, vitamina C 0,60mg, folato 13,0µg, B12 0,090µg, vitamina A 26,0µg, sodio 335mg, selenio 6,40µg.
+- **Analogia**: `food_tuorlo_uovo_raw` (verificata in `lotti_alimenti/lotto_13_applica.txt`, eseguito; custard a base di uovo e latte, B12 0,090µg conferma). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=172782 --food-id=food_torta_cocco_custard_commerciale \
+  --name-it="Torta di Cocco con Custard, Commerciale" \
+  --matrix-id=torta_cocco_custard_commerciale --matrix-description-it="Torta di cocco con custard, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172782 --food-id=food_torta_cocco_custard_commerciale \
+  --name-it="Torta di Cocco con Custard, Commerciale" \
+  --matrix-id=torta_cocco_custard_commerciale --matrix-description-it="Torta di cocco con custard, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta Custard all'Uovo, Commerciale — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_custard_uovo_commerciale` (nuovo, zero occorrenze). FDC ID 172783 "Pie, egg custard, commercially prepared" (**SR Legacy**, pagina `fdc.nal.usda.gov/food-details/172783/nutrients` linkata da foodstruct.com, FDC confermato esplicitamente). **17/17 nutrienti**: energia 210kcal/100g, proteine 5,50g, grassi 12,0g, carboidrati 21,0g, fibra 1,60g, zuccheri 12,0g, calcio 80,0mg, ferro 0,58mg, potassio 106mg, magnesio 11,0mg, zinco 0,52mg, vitamina C 0,60mg, folato 20,0µg, B12 0,43µg, vitamina A 57,0µg, sodio 275mg, selenio 7,10µg.
+- **Analogia**: `food_tuorlo_uovo_raw` (verificata in `lotti_alimenti/lotto_13_applica.txt`, eseguito; custard all'uovo puro, B12 0,43µg il più alto fra le torte custard valutate). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=172783 --food-id=food_torta_custard_uovo_commerciale \
+  --name-it="Torta Custard all'Uovo, Commerciale" \
+  --matrix-id=torta_custard_uovo_commerciale --matrix-description-it="Torta custard all'uovo, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172783 --food-id=food_torta_custard_uovo_commerciale \
+  --name-it="Torta Custard all'Uovo, Commerciale" \
+  --matrix-id=torta_custard_uovo_commerciale --matrix-description-it="Torta custard all'uovo, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta al Limone Meringata, Commerciale — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_limone_meringata_commerciale` (nuovo, zero occorrenze). FDC ID 172785 "Pie, lemon meringue, commercially prepared" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-lemon-meringue-commercially-prepared-172785` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 268kcal/100g, proteine 1,50g, grassi 8,70g, carboidrati 47,2g, fibra 1,20g, zuccheri 23,9g, calcio 56,0mg, ferro 0,61mg, potassio 89,0mg, magnesio 15,0mg, zinco 0,49mg, vitamina C 3,20mg, folato 24,0µg, B12 0,17µg, vitamina A 51,0µg, sodio 172mg, selenio 3,00µg.
+- **Analogia**: `food_tuorlo_uovo_raw` (verificata in `lotti_alimenti/lotto_13_applica.txt`, eseguito; meringa di albume + ripieno al tuorlo/latte condensato, B12 0,17µg conferma). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=172785 --food-id=food_torta_limone_meringata_commerciale \
+  --name-it="Torta al Limone Meringata, Commerciale" \
+  --matrix-id=torta_limone_meringata_commerciale --matrix-description-it="Torta al limone meringata, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172785 --food-id=food_torta_limone_meringata_commerciale \
+  --name-it="Torta al Limone Meringata, Commerciale" \
+  --matrix-id=torta_limone_meringata_commerciale --matrix-description-it="Torta al limone meringata, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta al Cioccolato con Crema, Commerciale — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_cioccolato_crema_commerciale` (nuovo, zero occorrenze). FDC ID 175014 "Pie, chocolate creme, commercially prepared" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-chocolate-creme-commercially-prepared-175014` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 353kcal/100g, proteine 4,15g, grassi 22,4g, carboidrati 38,4g, fibra 0,80g, zuccheri 27,4g, calcio 66,0mg, ferro 1,49mg, potassio 161mg, magnesio 19,0mg, zinco 0,44mg, vitamina C 0mg, folato 19,0µg, B12 0,12µg, vitamina A 46,0µg, sodio 266mg, selenio 6,00µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (verificata in `lotti_alimenti/lotto_19_applica.txt`, eseguito; crema al cioccolato e latte, B12 0,12µg conferma). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=175014 --food-id=food_torta_cioccolato_crema_commerciale \
+  --name-it="Torta al Cioccolato con Crema, Commerciale" \
+  --matrix-id=torta_cioccolato_crema_commerciale --matrix-description-it="Torta al cioccolato con crema, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175014 --food-id=food_torta_cioccolato_crema_commerciale \
+  --name-it="Torta al Cioccolato con Crema, Commerciale" \
+  --matrix-id=torta_cioccolato_crema_commerciale --matrix-description-it="Torta al cioccolato con crema, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta di Banana con Crema, da Ricetta — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_banana_crema_ricetta` (nuovo, zero occorrenze). FDC ID 172777 "Pie, banana cream, prepared from recipe" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-banana-cream-prepared-from-recipe-172777` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 269kcal/100g, proteine 4,40g, grassi 13,6g, carboidrati 32,9g, fibra 0,70g, zuccheri 12,1g, calcio 75,0mg, ferro 1,04mg, potassio 165mg, magnesio 16,0mg, zinco 0,48mg, vitamina C 1,60mg, folato 27,0µg, B12 0,25µg, vitamina A 61,0µg, sodio 240mg, selenio 9,10µg.
+- **Analogia**: `food_tuorlo_uovo_raw` (verificata in `lotti_alimenti/lotto_13_applica.txt`, eseguito; crema pasticcera a base di tuorlo e latte, B12 0,25µg conferma). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=172777 --food-id=food_torta_banana_crema_ricetta \
+  --name-it="Torta di Banana con Crema, da Ricetta" \
+  --matrix-id=torta_banana_crema_ricetta --matrix-description-it="Torta di banana con crema, da ricetta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172777 --food-id=food_torta_banana_crema_ricetta \
+  --name-it="Torta di Banana con Crema, da Ricetta" \
+  --matrix-id=torta_banana_crema_ricetta --matrix-description-it="Torta di banana con crema, da ricetta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta alla Vaniglia con Crema, da Ricetta — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_vaniglia_crema_ricetta` (nuovo, zero occorrenze). FDC ID 172789 "Pie, vanilla cream, prepared from recipe" (**SR Legacy**, pagina `fdc.nal.usda.gov/food-details/172789/nutrients` linkata da foodstruct.com, FDC confermato esplicitamente). **17/17 nutrienti**: energia 278kcal/100g, proteine 4,80g, grassi 14,0g, carboidrati 33,0g, fibra 0,60g, zuccheri 13,0g, calcio 90,0mg, ferro 1,00mg, potassio 126mg, magnesio 13,0mg, zinco 0,53mg, vitamina C 0,50mg, folato 26,0µg, B12 0,30µg, vitamina A 83,0µg, sodio 260mg, selenio 9,50µg.
+- **Analogia**: `food_tuorlo_uovo_raw` (verificata in `lotti_alimenti/lotto_13_applica.txt`, eseguito; crema pasticcera a base di tuorlo e latte, B12 0,30µg conferma). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=172789 --food-id=food_torta_vaniglia_crema_ricetta \
+  --name-it="Torta alla Vaniglia con Crema, da Ricetta" \
+  --matrix-id=torta_vaniglia_crema_ricetta --matrix-description-it="Torta alla vaniglia con crema, da ricetta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172789 --food-id=food_torta_vaniglia_crema_ricetta \
+  --name-it="Torta alla Vaniglia con Crema, da Ricetta" \
+  --matrix-id=torta_vaniglia_crema_ricetta --matrix-description-it="Torta alla vaniglia con crema, da ricetta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta Mousse al Cioccolato, da Mix (Senza Cottura) — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_mousse_cioccolato_mix` (nuovo, zero occorrenze). FDC ID 175015 "Pie, chocolate mousse, prepared from mix, no-bake type" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-chocolate-mousse-prepared-from-mix-no-bake-type-175015` dedicata, FDC confermato esplicitamente). **15/17 nutrienti** (mancano fibra e zuccheri, non dichiarati in modo affidabile sulla fonte): energia 260kcal/100g, proteine 3,50g, grassi 15,4g, carboidrati 29,6g, calcio 77,0mg, ferro 1,08mg, potassio 285mg, magnesio 32,0mg, zinco 0,60mg, vitamina C 0,50mg, folato 26,0µg, B12 0,21µg, vitamina A 124µg, sodio 460mg, selenio 6,10µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (verificata in `lotti_alimenti/lotto_19_applica.txt`, eseguito; mousse a base di mix in polvere montato con latte/panna, B12 0,21µg conferma). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=175015 --food-id=food_torta_mousse_cioccolato_mix \
+  --name-it="Torta Mousse al Cioccolato, da Mix (Senza Cottura)" \
+  --matrix-id=torta_mousse_cioccolato_mix --matrix-description-it="Torta mousse al cioccolato, da mix, senza cottura" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175015 --food-id=food_torta_mousse_cioccolato_mix \
+  --name-it="Torta Mousse al Cioccolato, da Mix (Senza Cottura)" \
+  --matrix-id=torta_mousse_cioccolato_mix --matrix-description-it="Torta mousse al cioccolato, da mix, senza cottura" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta di Cocco con Crema, da Mix (Senza Cottura) — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_cocco_crema_mix` (nuovo, zero occorrenze). FDC ID 175017 "Pie, coconut cream, prepared from mix, no-bake type" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-coconut-cream-prepared-from-mix-no-bake-type-175017` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (mancano zuccheri, non dichiarati sulla fonte): energia 276kcal/100g, proteine 2,80g, grassi 17,6g, carboidrati 28,5g, fibra 0,50g, calcio 72,0mg, ferro 0,40mg, potassio 141mg, magnesio 17,0mg, zinco 0,38mg, vitamina C 0,60mg, folato 15,0µg, B12 0,21µg, vitamina A 95,0µg, sodio 329mg, selenio 5,00µg.
+- **Analogia**: `food_tuorlo_uovo_raw` (verificata in `lotti_alimenti/lotto_13_applica.txt`, eseguito; mix da crema pasticcera montata con latte, B12 0,21µg conferma). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=175017 --food-id=food_torta_cocco_crema_mix \
+  --name-it="Torta di Cocco con Crema, da Mix (Senza Cottura)" \
+  --matrix-id=torta_cocco_crema_mix --matrix-description-it="Torta di cocco con crema, da mix, senza cottura" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175017 --food-id=food_torta_cocco_crema_mix \
+  --name-it="Torta di Cocco con Crema, da Mix (Senza Cottura)" \
+  --matrix-id=torta_cocco_crema_mix --matrix-description-it="Torta di cocco con crema, da mix, senza cottura" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
 ### Muffin al Mais, Dry Mix, Preparato — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_muffin_mais_dry_mix_prepared` (nuovo, zero occorrenze). FDC ID 175003 "Muffins, corn, dry mix, prepared" (**SR Legacy**, pagina `getfoodfacts.com/food/muffins-corn-dry-mix-prepared-175003` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (mancano zuccheri, non dichiarati sulla fonte): energia 321kcal/100g, proteine 7,40g, grassi 10,2g, carboidrati 49,1g, fibra 2,40g, calcio 75,0mg, ferro 1,94mg, potassio 131mg, magnesio 21,0mg, zinco 0,64mg, vitamina C 0,10mg, folato 57,0µg, B12 0,16µg, vitamina A 41,0µg, sodio 795mg, selenio 15,2µg.
