@@ -366,6 +366,28 @@ npm run add-food -- --fdc-id=171904 --food-id=food_succo_mirtillo_rosso_ipocalor
 
 ---
 
+### Limeade da Concentrato Surgelato, Preparata con Acqua — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_limeade_concentrato_surgelato_preparata` (nuovo, zero occorrenze). FDC ID 174862 "Limeade, frozen concentrate, prepared with water" (**SR Legacy**, pagina `getfoodfacts.com/food/limeade-frozen-concentrate-prepared-with-water-174862` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 52,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 13,8g, fibra 0g esplicito, zuccheri 13,3g, calcio 2,00mg, ferro 0mg esplicito, potassio 10,0mg, magnesio 2,00mg, zinco 0,010mg, vitamina C 3,10mg, folato 1,00µg, B12 0µg esplicito, vitamina A 0µg esplicito, sodio 3,00mg.
+- **Analogia**: `food_succo_di_lime_raw` (verificata in `lotti_alimenti/lotto_7[0-3]_applica.txt`; stessa bevanda di base, succo di lime diluito e zuccherato). **Categoria dieta**: `plant_non_fruit` (bevanda a base di succo di frutta da concentrato diluito, non frutta fresca — tutti i marcatori animali esplicitamente nulli).
+
+```
+npm run add-food -- --fdc-id=174862 --food-id=food_limeade_concentrato_surgelato_preparata \
+  --name-it="Limeade da Concentrato Surgelato, Preparata con Acqua" \
+  --matrix-id=limeade_concentrato_surgelato_preparata --matrix-description-it="Limeade da concentrato surgelato, preparata con acqua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_lime_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174862 --food-id=food_limeade_concentrato_surgelato_preparata \
+  --name-it="Limeade da Concentrato Surgelato, Preparata con Acqua" \
+  --matrix-id=limeade_concentrato_surgelato_preparata --matrix-description-it="Limeade da concentrato surgelato, preparata con acqua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_lime_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
