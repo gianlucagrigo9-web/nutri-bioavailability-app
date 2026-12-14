@@ -14,6 +14,28 @@
 
 ---
 
+### Babyfood, cereal, with egg yolks, strained — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_tuorlo_uovo_babyfood_strained` (nuovo, zero occorrenze). FDC ID 170971 "Babyfood, cereal, with egg yolks, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-with-egg-yolks-strained-170971` dedicata, FDC confermato). **15/17 nutrienti**: energia 51,0kcal/100g, proteine 1,90g, grassi 1,80g, carboidrati 7,00g, fibra 0,90g, calcio 24,0mg, ferro 0,47mg, potassio 39,0mg, magnesio 3,00mg, zinco 0,29mg, folato 3,00µg, B12 0,070µg, vitamina C 0,70mg, vitamina A 40,0µg RAE, sodio 33,0mg. Mancano zuccheri e selenio (non dichiarati dalla fonte). Profilo quasi identico alla versione "junior" (FDC 171364), coerente con la sola differenza di consistenza (strained = più omogeneizzato).
+- **Analogia**: `food_tuorlo_uovo_raw` (eseguito; corrispondenza diretta — ingrediente principale dichiarato in etichetta, stesso criterio della versione junior). **Categoria dieta**: `egg_dairy` (tuorli d'uovo — vegetariano SÌ, vegano NO). `baseline-cooking-state=cooked` (preparato/pronto al consumo per lattanti).
+
+```
+npm run add-food -- --fdc-id=170971 --food-id=food_cereale_tuorlo_uovo_babyfood_strained \
+  --name-it="Cereale per Bambini con Tuorli d'Uovo, Omogeneizzato" \
+  --matrix-id=cereale_tuorlo_uovo_babyfood_strained --matrix-description-it="Cereale per bambini con tuorli d'uovo, consistenza omogeneizzata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170971 --food-id=food_cereale_tuorlo_uovo_babyfood_strained \
+  --name-it="Cereale per Bambini con Tuorli d'Uovo, Omogeneizzato" \
+  --matrix-id=cereale_tuorlo_uovo_babyfood_strained --matrix-description-it="Cereale per bambini con tuorli d'uovo, consistenza omogeneizzata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Babyfood, cereal, with egg yolks, junior — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_tuorlo_uovo_babyfood_junior` (nuovo, zero occorrenze). FDC ID 171364 "Babyfood, cereal, with egg yolks, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-with-egg-yolks-junior-171364` dedicata, FDC confermato). **15/17 nutrienti**: energia 52,0kcal/100g, proteine 1,90g, grassi 1,80g, carboidrati 7,10g, fibra 0,90g, calcio 24,0mg, ferro 0,51mg, potassio 35,0mg, magnesio 3,00mg, zinco 0,29mg, folato 3,00µg, B12 0,060µg, vitamina C 0,70mg, vitamina A 41,0µg RAE, sodio 33,0mg. Mancano zuccheri e selenio (non dichiarati dalla fonte). B12 e vitamina A presenti coerenti con i tuorli d'uovo in ricetta.
