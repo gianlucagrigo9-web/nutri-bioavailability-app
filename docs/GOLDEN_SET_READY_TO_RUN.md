@@ -14,6 +14,28 @@
 
 ---
 
+### Babyfood, cereal, rice, prepared with whole milk — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_riso_babyfood_latte_intero` (nuovo, zero occorrenze). FDC ID 172299 "Babyfood, cereal, rice, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-rice-prepared-with-whole-milk-172299` dedicata, FDC confermato). **17/17 nutrienti**: energia 85,0kcal/100g, proteine 3,45g, grassi 3,38g, carboidrati 10,3g, fibra 0g, zuccheri 4,87g, calcio 168mg, ferro 3,63mg, potassio 151mg, magnesio 25,0mg, zinco 0,49mg, folato 6,00µg, B12 0,41µg, vitamina C 0,20mg, vitamina A 42,0µg RAE, selenio 4,30µg, sodio 42,0mg. B12 e vitamina A presenti coerenti con il latte intero aggiunto nella preparazione.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguita; stesso criterio già usato per ricette con latte — B12 non nullo indica latticino). **Categoria dieta**: `egg_dairy` (latte intero nella preparazione — vegetariano SÌ, vegano NO). `baseline-cooking-state=cooked` (preparato/pronto al consumo).
+
+```
+npm run add-food -- --fdc-id=172299 --food-id=food_cereale_riso_babyfood_latte_intero \
+  --name-it="Cereale per Bambini al Riso, Preparato con Latte Intero" \
+  --matrix-id=cereale_riso_babyfood_latte_intero --matrix-description-it="Cereale per bambini al riso, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172299 --food-id=food_cereale_riso_babyfood_latte_intero \
+  --name-it="Cereale per Bambini al Riso, Preparato con Latte Intero" \
+  --matrix-id=cereale_riso_babyfood_latte_intero --matrix-description-it="Cereale per bambini al riso, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Cereals ready-to-eat, POST, GRAPE-NUTS Flakes — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_grape_nuts_flakes_post` (nuovo, zero occorrenze). FDC ID 171648 "Cereals ready-to-eat, POST, GRAPE-NUTS Flakes" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/171648/wt1` — FDC nel path URL, nome "POST, GRAPE-NUTS Flakes" corrispondente esatto). **~11/17 nutrienti** (ricalcolati da porzione 29g a 100g): energia ~376kcal, proteine ~9,3g, grassi ~3,8g, carboidrati ~82,1g, fibra ~10,3g, zuccheri ~15,2g, calcio ~35,9mg, ferro ~27,9mg, potassio ~336mg, vitamina C 0mg, sodio ~470mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Ferro molto alto coerente con cereale da colazione fortificato a base di grano/orzo in fiocchi.
