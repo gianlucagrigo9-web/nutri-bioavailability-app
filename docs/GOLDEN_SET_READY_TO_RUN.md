@@ -14,6 +14,30 @@
 
 ---
 
+### Cereals ready-to-eat, POST, GOLDEN CRISP — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_golden_crisp_post` (nuovo, zero occorrenze). FDC ID 171652 "Cereals ready-to-eat, POST, GOLDEN CRISP" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/171652/wt1` — FDC nel path URL, nome "POST, GOLDEN CRISP" corrispondente esatto; prodotto noto come "puffed wheat cereal"). **~11/17 nutrienti** (ricalcolati da porzione 27g a 100g): energia ~381kcal, proteine ~5,6g, grassi ~1,7g, carboidrati ~90,0g, fibra ~5,2g, zuccheri ~53,7g, calcio ~15,2mg, ferro ~6,70mg, potassio ~176mg, vitamina C 0mg, sodio ~95,2mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Ferro moderatamente elevato coerente con cereale da colazione a base di grano soffiato e zuccherato.
+- **Analogia**: `food_farina_frumento_00_arricchita_raw` (eseguita; stessa famiglia botanica Poaceae, grano arricchito). **Categoria dieta**: `plant_non_fruit` (cereale di grano soffiato zuccherato, nessun miele/latticino/uovo nella ricetta nonostante il nome "Golden"). `baseline-cooking-state=raw` (pronto al consumo, non richiede cottura).
+
+```
+npm run add-food -- --fdc-id=171652 --food-id=food_cereale_golden_crisp_post \
+  --name-it="Cereale da Colazione Grano Soffiato Zuccherato, Golden Crisp (Post)" \
+  --matrix-id=cereale_golden_crisp_post --matrix-description-it="Cereale da colazione a base di grano soffiato zuccherato, Golden Crisp" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171652 --food-id=food_cereale_golden_crisp_post \
+  --name-it="Cereale da Colazione Grano Soffiato Zuccherato, Golden Crisp (Post)" \
+  --matrix-id=cereale_golden_crisp_post --matrix-description-it="Cereale da colazione a base di grano soffiato zuccherato, Golden Crisp" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### DOMINO'S 14" Pepperoni Pizza, Crunchy Thin Crust — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_pizza_dominos_pepperoni_thin_crust` (nuovo, zero occorrenze). FDC ID 170370 "DOMINO'S 14\" Pepperoni Pizza, Crunchy Thin Crust" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170370/100g/1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 328kcal/100g, proteine 13,9g, grassi 19,1g, carboidrati 25,4g, fibra 2,60g, zuccheri 3,70g, calcio 236mg, ferro 1,10mg, potassio 224mg, vitamina C 1,20mg, sodio 783mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Profilo coerente con crosta sottile (meno carboidrati, più grassi per 100g rispetto alla versione hand-tossed FDC 172044).
