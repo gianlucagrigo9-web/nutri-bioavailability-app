@@ -14,6 +14,28 @@
 
 ---
 
+### Bevanda all'Arancia, in Scatola, con Vitamina C Aggiunta — preparato 2026-12-14 dal task (353° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_arancia_vitc` (nuovo, zero occorrenze). FDC ID 174868 "Beverages, orange drink, canned, with added vitamin C" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-orange-drink-canned-with-added-vitamin-c-174868` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 49,0kcal/100g, proteine 0g esplicito, grassi 0,070g, carboidrati 12,3g, fibra 0g esplicito, calcio 5,00mg, ferro 0,040mg, magnesio 2,00mg, zinco 0,020mg, rame 0g esplicito, selenio 0µg esplicito, folato 2,00µg, B12 0µg esplicito, vitamina C 57,3mg, vitamina K 0µg esplicito, beta-carotene 1,00µg, sodio 3,00mg.
+- **Analogia**: `food_succo_di_arancia_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (bevanda zuccherata al gusto arancia, non succo 100% né frutta fresca; proteine e B12 nulli escludono ingredienti animali).
+
+```
+npm run add-food -- --fdc-id=174868 --food-id=food_bevanda_arancia_vitc \
+  --name-it="Bevanda all'Arancia, in Scatola, con Vitamina C Aggiunta" \
+  --matrix-id=bevanda_arancia_vitc --matrix-description-it="Bevanda a base di succo d'arancia (non 100% succo), in scatola, con vitamina C aggiunta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174868 --food-id=food_bevanda_arancia_vitc \
+  --name-it="Bevanda all'Arancia, in Scatola, con Vitamina C Aggiunta" \
+  --matrix-id=bevanda_arancia_vitc --matrix-description-it="Bevanda a base di succo d'arancia (non 100% succo), in scatola, con vitamina C aggiunta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bevanda di Succo d'Uva, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_succo_uva` (nuovo, zero occorrenze). FDC ID 173213 "Beverages, grape juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 57,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 14,6g, fibra 0,10g, calcio 7,00mg, ferro 0,13mg, sodio 9,00mg, zinco 0,030mg, folato 1,00µg, B12 0µg esplicito, vitC 26,5mg.**
