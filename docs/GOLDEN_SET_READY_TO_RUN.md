@@ -14,6 +14,314 @@
 
 ---
 
+### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
+- **Analogia**: `food_sale_da_cucina` (verificata in `lotti_alimenti/*_applica.txt`; stesso precedente già usato per ingredienti minerali/chimici puri, stessa analogia dichiarata nel lotto che ha eseguito il sale). **Categoria dieta**: `plant_non_fruit` (composto chimico puro, non di origine animale).
+
+```
+npm run add-food -- --fdc-id=175040 --food-id=food_bicarbonato_di_sodio \
+  --name-it="Bicarbonato di Sodio (Agente Lievitante)" \
+  --matrix-id=bicarbonato_di_sodio --matrix-description-it="Bicarbonato di sodio, agente lievitante puro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sale_da_cucina \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175040 --food-id=food_bicarbonato_di_sodio \
+  --name-it="Bicarbonato di Sodio (Agente Lievitante)" \
+  --matrix-id=bicarbonato_di_sodio --matrix-description-it="Bicarbonato di sodio, agente lievitante puro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sale_da_cucina \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Budino alla Vaniglia, Pronto da Mangiare — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_vaniglia_pronto` (nuovo, zero occorrenze). FDC ID 169608 "Puddings, vanilla, ready-to-eat" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-vanilla-ready-to-eat-169608` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia (vedi tabella 100g), proteine, grassi, carboidrati presenti; calcio 49,0mg, ferro 0,090mg, zinco 0,16mg, vitamina C 0,20mg, folato 2,00µg, B12 0,15µg (conferma il latte), carotenoidi tutti 0µg esplicito, vitamina D 0µg esplicito.
+- **Analogia**: `food_latte_cioccolato_scremato_fortificato` (verificata in `lotti_alimenti/*_applica.txt`; stesso schema già usato per il budino al cioccolato pronto del 353° lotto). **Categoria dieta**: `egg_dairy` (budino pronto a base di latte, B12 non nullo).
+
+```
+npm run add-food -- --fdc-id=169608 --food-id=food_budino_vaniglia_pronto \
+  --name-it="Budino alla Vaniglia, Pronto da Mangiare" \
+  --matrix-id=budino_vaniglia_pronto --matrix-description-it="Budino alla vaniglia a base di latte, pronto da mangiare (confezionato)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169608 --food-id=food_budino_vaniglia_pronto \
+  --name-it="Budino alla Vaniglia, Pronto da Mangiare" \
+  --matrix-id=budino_vaniglia_pronto --matrix-description-it="Budino alla vaniglia a base di latte, pronto da mangiare (confezionato)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Budino alla Vaniglia, Mix Secco Istantaneo (non preparato) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_vaniglia_mix_secco_istantaneo` (nuovo, zero occorrenze). FDC ID 168784 "Puddings, vanilla, dry mix, instant" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-vanilla-dry-mix-instant-168784` dedicata, FDC confermato esplicitamente). **15/17 nutrienti**: calcio 12,0mg/100g, ferro 0,010mg, zinco 0,060mg, fosforo 704mg, sodio 1.400mg, vitamina A 1,00µg (traccia), vitamina C 0mg esplicito, folato 0µg esplicito, B12 0,020µg/100g (traccia minima, non comparabile ai budini preparati col latte), carotenoidi tutti 0µg.
+- **Analogia**: `food_amido_di_mais_raw` (verificata in `lotti_alimenti/*_applica.txt`; stesso schema già usato per i mix secchi di cocco/banana/cioccolato). **Categoria dieta**: `plant_non_fruit` (mix in polvere non preparato; la traccia di B12 è ordini di grandezza inferiore a quella dei budini preparati con latte, coerente con nessun ingrediente lattiero-caseario nella polvere).
+
+```
+npm run add-food -- --fdc-id=168784 --food-id=food_budino_vaniglia_mix_secco_istantaneo \
+  --name-it="Budino alla Vaniglia, Mix Secco Istantaneo (non preparato)" \
+  --matrix-id=budino_vaniglia_mix_secco_istantaneo --matrix-description-it="Mix secco in polvere istantaneo per budino alla vaniglia, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168784 --food-id=food_budino_vaniglia_mix_secco_istantaneo \
+  --name-it="Budino alla Vaniglia, Mix Secco Istantaneo (non preparato)" \
+  --matrix-id=budino_vaniglia_mix_secco_istantaneo --matrix-description-it="Mix secco in polvere istantaneo per budino alla vaniglia, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Tè Verde, Pronto da Bere, Zuccherato — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_te_verde_rtd_zuccherato` (nuovo, zero occorrenze). FDC ID 174128 "Beverages, tea, green, ready-to-drink, sweetened" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-tea-green-ready-to-drink-sweetened-174128` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 27,0kcal/100g, proteine 0g esplicito, grassi 0,22g, carboidrati 6,20g, fibra 0g esplicito, zuccheri 5,32g, calcio 1,00mg, ferro 0mg esplicito, fosforo 31,0mg, potassio 12,0mg, sodio 21,0mg, zinco 0,010mg, vitamina C 0mg esplicito, folato 0µg esplicito, B12 0µg esplicito, vitamina A 0µg esplicito, carotenoidi tutti 0µg esplicito.
+- **Analogia**: `food_caffe_solubile_raw` (verificata in `lotti_alimenti/*_applica.txt`; stesso schema già usato per il tè nero RTD del 353° lotto). **Categoria dieta**: `plant_non_fruit` (tè zuccherato con zucchero, non miele; proteine e B12 nulli escludono ingredienti animali).
+
+```
+npm run add-food -- --fdc-id=174128 --food-id=food_te_verde_rtd_zuccherato \
+  --name-it="Tè Verde, Pronto da Bere, Zuccherato" \
+  --matrix-id=te_verde_rtd_zuccherato --matrix-description-it="Tè verde pronto da bere, zuccherato" \
+  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174128 --food-id=food_te_verde_rtd_zuccherato \
+  --name-it="Tè Verde, Pronto da Bere, Zuccherato" \
+  --matrix-id=te_verde_rtd_zuccherato --matrix-description-it="Tè verde pronto da bere, zuccherato" \
+  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Tè Verde, Pronto da Bere, Tipo Diet — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_te_verde_rtd_diet` (nuovo, zero occorrenze). FDC ID 171885 "Beverages, tea, green, ready-to-drink, diet" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-tea-green-ready-to-drink-diet-171885` dedicata, FDC confermato esplicitamente, link a fdc.nal.usda.gov/food-details/171885). **17/17 nutrienti**: energia 4,00kcal/100g, proteine 0g esplicito, grassi 0g, carboidrati 0,93g, fibra 0g esplicito, zuccheri 0,93g, calcio 1,00mg, ferro 0mg esplicito, magnesio 1,00mg, potassio 5,00mg, sodio 6,00mg, zinco 0,010mg, vitamina C 9,50mg, folato 0µg esplicito, B12 0µg esplicito, vitamina A 0µg esplicito, carotenoidi tutti 0µg esplicito.
+- **Analogia**: `food_caffe_solubile_raw` (verificata in `lotti_alimenti/*_applica.txt`; stesso schema del tè nero RTD già eseguito). **Categoria dieta**: `plant_non_fruit` (tè diet, dolcificante non zuccherino; proteine e B12 nulli escludono ingredienti animali).
+
+```
+npm run add-food -- --fdc-id=171885 --food-id=food_te_verde_rtd_diet \
+  --name-it="Tè Verde, Pronto da Bere, Tipo Diet" \
+  --matrix-id=te_verde_rtd_diet --matrix-description-it="Tè verde pronto da bere, versione diet (dolcificante a basso apporto calorico)" \
+  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171885 --food-id=food_te_verde_rtd_diet \
+  --name-it="Tè Verde, Pronto da Bere, Tipo Diet" \
+  --matrix-id=te_verde_rtd_diet --matrix-description-it="Tè verde pronto da bere, versione diet (dolcificante a basso apporto calorico)" \
+  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Budino al Limone, Mix Secco Istantaneo (non preparato) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_limone_mix_secco_istantaneo` (nuovo, zero occorrenze). FDC ID 169654 "Puddings, lemon, dry mix, instant" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-lemon-dry-mix-instant-169654` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca zucchero dichiarato): calcio 0,50mg/25g, ferro 0,020mg, fosforo 188mg, potassio 2,00mg, sodio 333mg, zinco 0,013mg, vitamina A 0µg esplicito, vitamina C 0mg esplicito, folato 0µg esplicito, B12 0,0025µg (traccia minima). Rappresentante del gruppo di 4 varianti (vedi coda).
+- **Analogia**: `food_amido_di_mais_raw` (verificata in `lotti_alimenti/*_applica.txt`; stesso schema dei mix secchi già eseguiti). **Categoria dieta**: `plant_non_fruit` (mix in polvere non preparato, traccia di B12 trascurabile e non comparabile a un prodotto lattiero).
+
+```
+npm run add-food -- --fdc-id=169654 --food-id=food_budino_limone_mix_secco_istantaneo \
+  --name-it="Budino al Limone, Mix Secco Istantaneo (non preparato)" \
+  --matrix-id=budino_limone_mix_secco_istantaneo --matrix-description-it="Mix secco in polvere istantaneo per budino al limone, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169654 --food-id=food_budino_limone_mix_secco_istantaneo \
+  --name-it="Budino al Limone, Mix Secco Istantaneo (non preparato)" \
+  --matrix-id=budino_limone_mix_secco_istantaneo --matrix-description-it="Mix secco in polvere istantaneo per budino al limone, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Budino alla Tapioca, Mix Secco (non preparato) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_tapioca_mix_secco` (nuovo, zero occorrenze). FDC ID 169606 "Puddings, tapioca, dry mix" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-tapioca-dry-mix-169606` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (5 espliciti a zero): energia, proteine, grassi, carboidrati, fibra, zuccheri, sodio presenti; calcio 4,00mg/100g, ferro 0,12mg, zinco 0,080mg, magnesio 2,00mg, fosforo 4,00mg, potassio 5,00mg, vitamina A 0µg esplicito, vitamina C 0mg esplicito, vitamina D 0µg esplicito, folato 0µg esplicito, B12 0µg esplicito.
+- **Analogia**: `food_amido_di_mais_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (mix in polvere non preparato, B12 esplicitamente nullo).
+
+```
+npm run add-food -- --fdc-id=169606 --food-id=food_budino_tapioca_mix_secco \
+  --name-it="Budino alla Tapioca, Mix Secco (non preparato)" \
+  --matrix-id=budino_tapioca_mix_secco --matrix-description-it="Mix secco in polvere per budino alla tapioca, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169606 --food-id=food_budino_tapioca_mix_secco \
+  --name-it="Budino alla Tapioca, Mix Secco (non preparato)" \
+  --matrix-id=budino_tapioca_mix_secco --matrix-description-it="Mix secco in polvere per budino alla tapioca, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Budino al Riso, Mix Secco (non preparato) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_riso_mix_secco` (nuovo, zero occorrenze). FDC ID 168783 "Puddings, rice, dry mix" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-rice-dry-mix-168783` dedicata, FDC confermato esplicitamente). **16/18 nutrienti** (manca zucchero totale e vitamina D dichiarati): calcio 14,0mg/100g, ferro 1,79mg, zinco 0,31mg, magnesio 8,00mg, vitamina A 0µg esplicito, vitamina C 0mg esplicito, B12 0µg esplicito, folato 1,00µg. Carotenoidi non riportati.
+- **Analogia**: `food_amido_di_mais_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (mix in polvere non preparato, B12 esplicitamente nullo).
+
+```
+npm run add-food -- --fdc-id=168783 --food-id=food_budino_riso_mix_secco \
+  --name-it="Budino al Riso, Mix Secco (non preparato)" \
+  --matrix-id=budino_riso_mix_secco --matrix-description-it="Mix secco in polvere per budino al riso, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168783 --food-id=food_budino_riso_mix_secco \
+  --name-it="Budino al Riso, Mix Secco (non preparato)" \
+  --matrix-id=budino_riso_mix_secco --matrix-description-it="Mix secco in polvere per budino al riso, non ancora preparato con latte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cono per Gelato, Tipo Cialda o Cono-Torta — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cono_gelato_cialda` (nuovo, zero occorrenze). FDC ID 175000 "Ice cream cones, cake or wafer-type" (**SR Legacy**, pagina `getfoodfacts.com/food/ice-cream-cones-cake-or-wafer-type-175000` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: calcio 25,0mg/100g (stimato da porzione), ferro 3,59mg, zinco 0,66mg, potassio 112mg, magnesio 26,0mg, fosforo 96,9mg, sodio 256mg, vitamina C 0mg esplicito, vitamina D 0µg esplicito, vitamina E 0,79mg, vitamina K 1,79µg, folato (DFE) 291µg (farina arricchita), B12 0µg esplicito, vitamina A 0µg esplicito; carotenoidi: lutein+zeaxantina presente, beta/alfa-carotene e licopene 0µg.
+- **Analogia**: `food_pane_azzimo` (verificata in `lotti_alimenti/*_applica.txt`; stesso tipo di prodotto da forno semplice a base di farina, senza latte/uovo — B12 e vitamina A esplicitamente nulli escludono ingredienti lattiero-caseari). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=175000 --food-id=food_cono_gelato_cialda \
+  --name-it="Cono per Gelato, Tipo Cialda o Cono-Torta" \
+  --matrix-id=cono_gelato_cialda --matrix-description-it="Cono per gelato, impasto di cialda sottile o tipo cono-torta, cotto" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175000 --food-id=food_cono_gelato_cialda \
+  --name-it="Cono per Gelato, Tipo Cialda o Cono-Torta" \
+  --matrix-id=cono_gelato_cialda --matrix-description-it="Cono per gelato, impasto di cialda sottile o tipo cono-torta, cotto" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Keikitos (Muffin), Prodotto da Forno Tipo Panetteria Latina — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_keikitos_muffin_latino` (nuovo, zero occorrenze). FDC ID 167936 "Keikitos (muffins), Latino bakery item" (**SR Legacy**, pagina `getfoodfacts.com/food/keikitos-muffins-latino-bakery-item-167936` dedicata, FDC confermato esplicitamente). **12/17 nutrienti**: calcio 63,0mg/100g, ferro 2,53mg, magnesio 12,0mg, fosforo 255mg, potassio 90,0mg, sodio 515mg, zinco 0,52mg, rame 0,072mg, manganese 0,21mg, selenio 15,3µg. Mancano vitamina C, folato, B12, vitamina A/carotenoidi, vitamina D (non dichiarati).
+- **Analogia**: `food_croissant_prosciutto_fast_food` (verificata in `lotti_alimenti/*_applica.txt`; stesso precedente già usato per prodotti da forno compositi senza lista ingredienti dettagliata). **Categoria dieta**: `egg_dairy` (muffin da forno, impasto dolce tipicamente con uovo/latte/burro, vegetariano non vegano — stessa logica già applicata a ciambelle e paste danesi di questo progetto).
+
+```
+npm run add-food -- --fdc-id=167936 --food-id=food_keikitos_muffin_latino \
+  --name-it="Keikitos (Muffin), Prodotto da Forno Tipo Panetteria Latina" \
+  --matrix-id=keikitos_muffin_latino --matrix-description-it="Muffin tipo keikito, prodotto da forno di panetteria latino-americana" \
+  --baseline-cooking-state=baked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167936 --food-id=food_keikitos_muffin_latino \
+  --name-it="Keikitos (Muffin), Prodotto da Forno Tipo Panetteria Latina" \
+  --matrix-id=keikitos_muffin_latino --matrix-description-it="Muffin tipo keikito, prodotto da forno di panetteria latino-americana" \
+  --baseline-cooking-state=baked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Éclair al Cioccolato, Surgelato (Weight Watchers) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_eclair_cioccolato_surgelato_weight_watcher` (nuovo, zero occorrenze). FDC ID 167922 "Heinz, Weight Watcher, Chocolate Eclair, frozen" (**SR Legacy**, pagina `getfoodfacts.com/food/heinz-weight-watcher-chocolate-eclair-frozen-167922` dedicata, FDC confermato esplicitamente). **~10/17 nutrienti**: energia 142kcal/1 pezzo (59g), proteine 2,60g, grassi 4,07g (saturi 0,83g), carboidrati 23,8g, fibra 1,24g, zuccheri 9,91g, colesterolo 27,7mg, sodio 177mg, calcio 28,3mg, ferro 0,41mg, vitamina C 0mg esplicito. Mancano zinco, folato, B12, carotenoidi, potassio (non dichiarato).
+- **Analogia**: `food_croissant_prosciutto_fast_food` (verificata in `lotti_alimenti/*_applica.txt`; stesso precedente già usato per dolci da forno/pasticceria compositi con uovo/crema). **Categoria dieta**: `egg_dairy` (éclair con farcitura a base di crema/colesterolo 27,7mg, vegetariano non vegano).
+
+```
+npm run add-food -- --fdc-id=167922 --food-id=food_eclair_cioccolato_surgelato_weight_watcher \
+  --name-it="Eclair al Cioccolato, Surgelato (Weight Watchers)" \
+  --matrix-id=eclair_cioccolato_surgelato --matrix-description-it="Eclair farcito e glassato al cioccolato, prodotto surgelato a marchio (Weight Watchers)" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167922 --food-id=food_eclair_cioccolato_surgelato_weight_watcher \
+  --name-it="Eclair al Cioccolato, Surgelato (Weight Watchers)" \
+  --matrix-id=eclair_cioccolato_surgelato --matrix-description-it="Eclair farcito e glassato al cioccolato, prodotto surgelato a marchio (Weight Watchers)" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Tè Verde, Pronto da Bere, al Ginseng e Miele, Zuccherato — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_te_verde_rtd_ginseng_miele` (nuovo, zero occorrenze). FDC ID 171883 "Beverages, tea, green, ready to drink, ginseng and honey, sweetened" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-tea-green-ready-to-drink-ginseng-and-honey-sweetened-171883` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 30,0kcal/100g, proteine 0g esplicito, grassi 0,18g, carboidrati 7,15g, fibra 0g esplicito, zuccheri 6,88g, calcio 3,00mg, ferro 0,020mg, magnesio 1,00mg, potassio 5,00mg, sodio 2,00mg, zinco 0,010mg, vitamina C 7,69mg, folato 0µg esplicito, B12 0µg esplicito, vitamina A 0µg esplicito, carotenoidi tutti 0µg esplicito.
+- **Analogia**: `food_caffe_solubile_raw` (verificata in `lotti_alimenti/*_applica.txt`; stesso schema delle altre bevande a infuso pronte da bere). **Categoria dieta**: `egg_dairy` — per convenzione del progetto (PRD §: il miele rientra nella categoria egg_dairy insieme a uova/latte/latticini/burro: vegetariano sì, vegano no), anche se nutrizionalmente il prodotto non contiene altri ingredienti di origine animale (proteine e B12 nulli).
+
+```
+npm run add-food -- --fdc-id=171883 --food-id=food_te_verde_rtd_ginseng_miele \
+  --name-it="Te Verde, Pronto da Bere, al Ginseng e Miele, Zuccherato" \
+  --matrix-id=te_verde_rtd_ginseng_miele --matrix-description-it="Te verde pronto da bere, aromatizzato al ginseng e miele, zuccherato" \
+  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171883 --food-id=food_te_verde_rtd_ginseng_miele \
+  --name-it="Te Verde, Pronto da Bere, al Ginseng e Miele, Zuccherato" \
+  --matrix-id=te_verde_rtd_ginseng_miele --matrix-description-it="Te verde pronto da bere, aromatizzato al ginseng e miele, zuccherato" \
+  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Budino al Cocco, Mix Secco Regolare, Preparato con Latte Intero — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_cocco_mix_secco_regolare_latte_intero` (nuovo, zero occorrenze). FDC ID 168829 "Puddings, coconut cream, dry mix, regular, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-coconut-cream-dry-mix-regular-prepared-with-whole-milk-168829` dedicata, FDC confermato esplicitamente). **15/17 nutrienti** (mancano zuccheri totali e vitamina D dichiarati): calcio 111mg/100g, ferro 0,20mg, zinco 0,36mg, vitamina C 0,70mg, folato 4,00µg, B12 0,25µg (conferma il latte intero aggiunto in preparazione), beta-carotene 16,0µg, vitamina A (RAE) 26,0µg.
+- **Analogia**: `food_latte_cioccolato_scremato_fortificato` (verificata in `lotti_alimenti/*_applica.txt`; stesso schema già usato per il budino al cioccolato pronto del 353° lotto — budino preparato con latte, non mix secco non preparato). **Categoria dieta**: `egg_dairy` (preparato con latte intero, B12 e calcio non nulli lo confermano).
+
+```
+npm run add-food -- --fdc-id=168829 --food-id=food_budino_cocco_mix_secco_regolare_latte_intero \
+  --name-it="Budino al Cocco, Mix Secco Regolare, Preparato con Latte Intero" \
+  --matrix-id=budino_cocco_mix_secco_regolare_latte_intero --matrix-description-it="Budino al cocco da mix in polvere regolare (non istantaneo), preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168829 --food-id=food_budino_cocco_mix_secco_regolare_latte_intero \
+  --name-it="Budino al Cocco, Mix Secco Regolare, Preparato con Latte Intero" \
+  --matrix-id=budino_cocco_mix_secco_regolare_latte_intero --matrix-description-it="Budino al cocco da mix in polvere regolare (non istantaneo), preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_cioccolato_scremato_fortificato \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Pane Dorato (French Toast), Preparato con Latte Scremato al 2% — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_french_toast_ricetta_latte_scremato` (nuovo, zero occorrenze). FDC ID 174998 "French toast, prepared from recipe, made with low fat (2%) milk" (**SR Legacy**, pagina `getfoodfacts.com/food/french-toast-prepared-from-recipe-made-with-low-fat-2-milk-174998` dedicata, FDC confermato esplicitamente). **14/17 nutrienti**: energia 229kcal/100g, proteine 7,70g, grassi 10,8g, carboidrati 25,0g, sodio 479mg, colesterolo 116mg, calcio 100mg, ferro 1,67mg, zinco 0,67mg, potassio 134mg, selenio 20,1µg, vitamina A (RAE) 124µg, beta-carotene 66,0µg, vitamina C 0,30mg, tiamina 0,20mg, riboflavina 0,32mg, B12 0,31µg, folato 57,0µg. Manca fibra/zuccheri totali dichiarati chiaramente.
+- **Analogia**: `food_croissant_prosciutto_fast_food` (verificata in `lotti_alimenti/*_applica.txt`; stesso precedente già usato per prodotti da forno/ricetta compositi con uovo e latte — ciambelle, paste danesi). **Categoria dieta**: `egg_dairy` (ricetta con uova e latte, nessun ingrediente di carne/pesce).
+
+```
+npm run add-food -- --fdc-id=174998 --food-id=food_french_toast_ricetta_latte_scremato \
+  --name-it="Pane Dorato (French Toast), Preparato con Latte Scremato al 2%" \
+  --matrix-id=french_toast_latte_scremato --matrix-description-it="Pane dorato (french toast), preparato da ricetta con uova, latte scremato al 2% e pane, cotto in padella" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174998 --food-id=food_french_toast_ricetta_latte_scremato \
+  --name-it="Pane Dorato (French Toast), Preparato con Latte Scremato al 2%" \
+  --matrix-id=french_toast_latte_scremato --matrix-description-it="Pane dorato (french toast), preparato da ricetta con uova, latte scremato al 2% e pane, cotto in padella" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Bevanda all'Arancia, in Scatola, con Vitamina C Aggiunta — preparato 2026-12-14 dal task (353° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_arancia_vitc` (nuovo, zero occorrenze). FDC ID 174868 "Beverages, orange drink, canned, with added vitamin C" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-orange-drink-canned-with-added-vitamin-c-174868` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 49,0kcal/100g, proteine 0g esplicito, grassi 0,070g, carboidrati 12,3g, fibra 0g esplicito, calcio 5,00mg, ferro 0,040mg, magnesio 2,00mg, zinco 0,020mg, rame 0g esplicito, selenio 0µg esplicito, folato 2,00µg, B12 0µg esplicito, vitamina C 57,3mg, vitamina K 0µg esplicito, beta-carotene 1,00µg, sodio 3,00mg.
