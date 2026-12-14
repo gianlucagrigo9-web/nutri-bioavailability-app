@@ -168,6 +168,28 @@ npm run add-food -- --fdc-id=175081 --food-id=food_biscuit_mix_martha_white_butt
 
 ---
 
+### Muffin Inglese, Uvetta e Cannella (incl. Mela-Cannella) — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_muffin_inglese_uvetta_cannella` (nuovo, zero occorrenze). FDC ID 174997 "Muffins, English, raisin-cinnamon (includes apple-cinnamon)" (**SR Legacy**, pagina `getfoodfacts.com/food/muffins-english-raisin-cinnamon-includes-apple-cinnamon-174997` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 240kcal/100g, proteine 7,91g, grassi 1,80g, carboidrati 48,1g, fibra 2,60g, zuccheri 14,8g, calcio 114mg, ferro 4,50mg, potassio 173mg, magnesio 23,0mg, zinco 0,97mg, vitamina C 1,30mg, folato 74,0µg, B12 0µg esplicito, vitamina A 0µg esplicito, sodio 299mg.
+- **Analogia**: `food_pane_azzimo` (verificata in `lotti_alimenti/lotto_12_applica.txt`; stesso tipo di prodotto da forno a base di farina di grano). **Categoria dieta**: `plant_non_fruit` (prodotto da forno a base di cereali con uvetta — B12 e vitamina A assenti esplicitamente, nessun indizio di latticini/uova).
+
+```
+npm run add-food -- --fdc-id=174997 --food-id=food_muffin_inglese_uvetta_cannella \
+  --name-it="Muffin Inglese, Uvetta e Cannella (incl. Mela-Cannella)" \
+  --matrix-id=muffin_inglese_uvetta_cannella --matrix-description-it="Muffin inglese con uvetta e cannella (include varianti mela-cannella)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174997 --food-id=food_muffin_inglese_uvetta_cannella \
+  --name-it="Muffin Inglese, Uvetta e Cannella (incl. Mela-Cannella)" \
+  --matrix-id=muffin_inglese_uvetta_cannella --matrix-description-it="Muffin inglese con uvetta e cannella (include varianti mela-cannella)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
