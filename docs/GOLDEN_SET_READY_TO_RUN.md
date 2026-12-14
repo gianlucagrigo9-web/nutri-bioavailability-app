@@ -14,6 +14,30 @@
 
 ---
 
+### Babyfood, cereal, oatmeal, with honey, dry — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_avena_miele_babyfood` (nuovo, zero occorrenze). FDC ID 170968 "Babyfood, cereal, oatmeal, with honey, dry" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-oatmeal-with-honey-dry-170968` dedicata, FDC confermato). **~15/17 nutrienti**: energia 391kcal/100g, proteine 13,5g, grassi 7,00g, carboidrati 69,3g, calcio 1154mg, ferro 67,2mg, potassio 259mg, magnesio 146mg, zinco 3,70mg, folato 35,0µg, B12 0µg, vitamina C 0mg, vitamina A 1,00µg RAE, selenio 36,4µg, sodio 47,0mg. Mancano fibra (pagina incoerente fra 0 e n/d) e zuccheri (non dichiarati). Ferro e calcio estremamente alti coerenti con fortificazione tipica dei cereali per l'infanzia.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita, lotto 59; stesso principio di cereale arricchito, stessa famiglia botanica Poaceae). **Categoria dieta**: `egg_dairy` (contiene miele come ingrediente — per CLAUDE.md/PRD §4.9 "miele → vegetariano SÌ, vegano NO", non `plant_non_fruit`). `baseline-cooking-state=raw` (secco, non preparato). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (farina/fiocchi secchi, struttura già disgregata), `is-fortified-folate` (folato presente coerente con fortificazione sintetica tipica del prodotto).
+
+```
+npm run add-food -- --fdc-id=170968 --food-id=food_cereale_avena_miele_babyfood \
+  --name-it="Cereale per Bambini all'Avena con Miele, Secco" \
+  --matrix-id=cereale_avena_miele_babyfood --matrix-description-it="Cereale per bambini all'avena con miele, secco" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170968 --food-id=food_cereale_avena_miele_babyfood \
+  --name-it="Cereale per Bambini all'Avena con Miele, Secco" \
+  --matrix-id=cereale_avena_miele_babyfood --matrix-description-it="Cereale per bambini all'avena con miele, secco" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Babyfood, cereal, high protein, with apple and orange, prepared with whole milk — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_alta_proteina_mela_arancia_babyfood` (nuovo, zero occorrenze). FDC ID 173533 "Babyfood, cereal, high protein, with apple and orange, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-high-protein-with-apple-and-orange-prepared-with-whole-milk-173533` dedicata, FDC confermato). **12/17 nutrienti**: energia 112kcal/100g, proteine 6,90g, grassi 3,90g, carboidrati 13,4g, calcio 223mg, ferro 14,4mg, potassio 346mg, magnesio 37,0mg, zinco 0,76mg, folato 28,0µg (28,0µg DFE), B12 0,35µg, sodio 58,0mg. Mancano fibra, zuccheri, vitamina C, vitamina A, selenio (non dichiarati dalla fonte). Ferro alto coerente con fortificazione tipica dei cereali per l'infanzia; B12 presente coerente con il latte intero aggiunto nella preparazione.
