@@ -388,6 +388,28 @@ npm run add-food -- --fdc-id=174862 --food-id=food_limeade_concentrato_surgelato
 
 ---
 
+### Dolcificante da Forno, Zucchero di Canna Bruno e Sucralosio — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_dolcificante_zucchero_bruno_sucralosio` (nuovo, zero occorrenze). FDC ID 170672 "Sweeteners, for baking, brown, contains sugar and sucralose" (**SR Legacy**, pagina `getfoodfacts.com/food/sweeteners-for-baking-brown-contains-sugar-and-sucralose-170672` dedicata, FDC confermato esplicitamente). **11/17 nutrienti** (mancano vitamina C, folato, B12, vitamina A, selenio — il record non li riporta affatto, non zero): energia 388kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 97,1g, zuccheri 45,7g, calcio 63,0mg, ferro 1,64mg, potassio 130mg, magnesio 10,0mg, zinco 0,080mg, sodio 11,0mg.
+- **Analogia**: `food_zucchero_di_canna_raw` (verificata in `lotti_alimenti/lotto_7[0-3]_applica.txt`; stesso tipo di prodotto, miscela di zucchero di canna bruno e dolcificante sucralosio, nessun ingrediente animale nella ricetta commerciale nota). **Categoria dieta**: `plant_non_fruit` (dolcificante da forno a base di zucchero e sucralosio, prodotto noto senza ingredienti animali).
+
+```
+npm run add-food -- --fdc-id=170672 --food-id=food_dolcificante_zucchero_bruno_sucralosio \
+  --name-it="Dolcificante da Forno, Zucchero di Canna Bruno e Sucralosio" \
+  --matrix-id=dolcificante_zucchero_bruno_sucralosio --matrix-description-it="Dolcificante da forno a base di zucchero di canna bruno e sucralosio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170672 --food-id=food_dolcificante_zucchero_bruno_sucralosio \
+  --name-it="Dolcificante da Forno, Zucchero di Canna Bruno e Sucralosio" \
+  --matrix-id=dolcificante_zucchero_bruno_sucralosio --matrix-description-it="Dolcificante da forno a base di zucchero di canna bruno e sucralosio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
