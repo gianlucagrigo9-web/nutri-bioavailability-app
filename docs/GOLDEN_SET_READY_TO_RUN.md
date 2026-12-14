@@ -14,6 +14,52 @@
 
 ---
 
+### Cereals ready-to-eat, POST, Shredded Wheat, original big biscuit — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_post_shredded_wheat_big_biscuit` (nuovo, zero occorrenze). FDC ID 173910 "Cereals ready-to-eat, POST, Shredded Wheat, original big biscuit" (**SR Legacy**, pagina `whatyoueat.io/foods/173910` dedicata, FDC confermato). **17/17 nutrienti**: energia 337kcal/100g, proteine 11,4g, grassi 2,01g, carboidrati 79,0g, fibra 12,4g, zuccheri 0,94g, calcio 56,0mg, ferro 2,63mg, potassio 381mg, magnesio 130mg, zinco 2,89mg, folato 43,0µg DFE, B12 0µg, vitamina C 0mg, vitamina A 0µg, selenio 2,80µg, sodio 2,00mg. B12/vitamina A assenti e folato a livello naturale (non da fortificazione sintetica, come la variante "n' Bran" sopra): cereale di grano integrale puro, nessun latticino/uovo/miele.
+- **Analogia**: `food_farina_frumento_00_arricchita_raw` (eseguita; stessa famiglia botanica Poaceae, grano, stessa analogia già usata per la variante "n' Bran" senza fortificazione evidente). **Categoria dieta**: `plant_non_fruit` (cereale di grano integrale puro, nessun latticino/uovo/miele). `baseline-cooking-state=raw` (pronto al consumo, secco). `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=173910 --food-id=food_cereale_post_shredded_wheat_big_biscuit \
+  --name-it="Cereali POST Shredded Wheat, Original Big Biscuit" \
+  --matrix-id=cereale_post_shredded_wheat_big_biscuit --matrix-description-it="Cereali da colazione pronti, grano integrale, marchio Post, formato big biscuit" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173910 --food-id=food_cereale_post_shredded_wheat_big_biscuit \
+  --name-it="Cereali POST Shredded Wheat, Original Big Biscuit" \
+  --matrix-id=cereale_post_shredded_wheat_big_biscuit --matrix-description-it="Cereali da colazione pronti, grano integrale, marchio Post, formato big biscuit" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals ready-to-eat, POST, Shredded Wheat, lightly frosted, spoon-size — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_post_shredded_wheat_frosted_spoon` (nuovo, zero occorrenze). FDC ID 173918 "Cereals ready-to-eat, POST, Shredded Wheat, lightly frosted, spoon-size" (**SR Legacy**, pagina `whatyoueat.io/foods/173918` dedicata, FDC confermato). **17/17 nutrienti**: energia 352kcal/100g, proteine 7,80g, grassi 1,90g, carboidrati 83,8g, fibra 9,60g, zuccheri 22,3g, calcio 13,0mg, ferro 3,46mg, potassio 327mg, magnesio 93,0mg, zinco 2,88mg, folato 313µg DFE, B12 2,88µg, vitamina C 0mg, vitamina A 0µg, selenio 4,10µg, sodio 19,0mg. Folato/B12 a livello di fortificazione sintetica tipica dei cereali da colazione USA; "lightly frosted" indica rivestimento zuccherino, non miele né latticino nella ricetta.
+- **Analogia**: `food_farina_frumento_00_arricchita_raw` (eseguita; stessa famiglia botanica Poaceae, grano arricchito, stesso principio già usato per cereali di grano soffiato/zuccherato senza miele né latticino — es. Golden Grahams). **Categoria dieta**: `plant_non_fruit` (cereale di grano zuccherato, nessun miele/latticino/uovo nella ricetta nonostante il rivestimento). `baseline-cooking-state=raw` (pronto al consumo, secco). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173918 --food-id=food_cereale_post_shredded_wheat_frosted_spoon \
+  --name-it="Cereali POST Shredded Wheat, Leggermente Zuccherati, Formato Cucchiaio" \
+  --matrix-id=cereale_post_shredded_wheat_frosted_spoon --matrix-description-it="Cereali da colazione pronti, grano con leggera glassatura zuccherina, marchio Post, formato cucchiaio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173918 --food-id=food_cereale_post_shredded_wheat_frosted_spoon \
+  --name-it="Cereali POST Shredded Wheat, Leggermente Zuccherati, Formato Cucchiaio" \
+  --matrix-id=cereale_post_shredded_wheat_frosted_spoon --matrix-description-it="Cereali da colazione pronti, grano con leggera glassatura zuccherina, marchio Post, formato cucchiaio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Cereals ready-to-eat, POST, Shredded Wheat n' Bran, spoon-size — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_post_shredded_wheat_bran_spoon` (nuovo, zero occorrenze). FDC ID 167715 "Cereals ready-to-eat, POST, Shredded Wheat n' Bran, spoon-size" (**SR Legacy**, pagina `foodstruct.com/food/cerealsready-to-eat-post-shreddedwheatnbran-spoon-size` dedicata, FDC confermato). **17/17 nutrienti**: energia 339kcal/100g, proteine 11,0g, grassi 2,10g, carboidrati 81,0g, fibra 15,0g, zuccheri 0,75g (pagina con lieve incoerenza interna, etichetta mostra 0g), calcio 44,0mg, ferro 3,90mg, potassio 391mg, magnesio 174mg, zinco 3,10mg, folato 30,0µg, B12 0µg, vitamina C 0mg, vitamina A 0µg, selenio 8,20µg, sodio 0mg. A differenza delle varianti Honey Bunches of Oats/Honeycomb, B12/vitamina A assenti e folato modesto: nessun indizio di fortificazione sintetica né di latticino/uovo/miele — cereale di grano integrale/crusca non zuccherato.
