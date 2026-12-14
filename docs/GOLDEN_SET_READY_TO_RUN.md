@@ -14,6 +14,30 @@
 
 ---
 
+### Cereals ready-to-eat, POST, GRAPE-NUTS Flakes — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_grape_nuts_flakes_post` (nuovo, zero occorrenze). FDC ID 171648 "Cereals ready-to-eat, POST, GRAPE-NUTS Flakes" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/171648/wt1` — FDC nel path URL, nome "POST, GRAPE-NUTS Flakes" corrispondente esatto). **~11/17 nutrienti** (ricalcolati da porzione 29g a 100g): energia ~376kcal, proteine ~9,3g, grassi ~3,8g, carboidrati ~82,1g, fibra ~10,3g, zuccheri ~15,2g, calcio ~35,9mg, ferro ~27,9mg, potassio ~336mg, vitamina C 0mg, sodio ~470mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Ferro molto alto coerente con cereale da colazione fortificato a base di grano/orzo in fiocchi.
+- **Analogia**: `food_farina_frumento_00_arricchita_raw` (eseguita; stessa famiglia botanica Poaceae, grano arricchito). **Categoria dieta**: `plant_non_fruit` (cereale a base di grano e orzo, nessun latticino/uovo/miele nella ricetta). `baseline-cooking-state=raw` (pronto al consumo, non richiede cottura).
+
+```
+npm run add-food -- --fdc-id=171648 --food-id=food_cereale_grape_nuts_flakes_post \
+  --name-it="Cereale da Colazione in Fiocchi, Grape-Nuts Flakes (Post)" \
+  --matrix-id=cereale_grape_nuts_flakes_post --matrix-description-it="Cereale da colazione in fiocchi a base di grano e orzo, Grape-Nuts Flakes" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171648 --food-id=food_cereale_grape_nuts_flakes_post \
+  --name-it="Cereale da Colazione in Fiocchi, Grape-Nuts Flakes (Post)" \
+  --matrix-id=cereale_grape_nuts_flakes_post --matrix-description-it="Cereale da colazione in fiocchi a base di grano e orzo, Grape-Nuts Flakes" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, cereal, rice, dry fortified — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_riso_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 170969 "Babyfood, cereal, rice, dry fortified" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170969/100g/1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 390kcal/100g, proteine 6,70g, grassi 2,20g, carboidrati 83,1g, fibra 1,30g, zuccheri 4,90g, calcio 860mg, ferro 53,0mg, potassio 281mg, vitamina C 2,40mg, sodio 32,0mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Calcio e ferro estremamente alti coerenti con fortificazione industriale tipica dei cereali per l'infanzia al riso.
