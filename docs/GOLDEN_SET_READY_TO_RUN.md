@@ -14,6 +14,72 @@
 
 ---
 
+### Muffin alla Crusca di Frumento, Tipo da Tostapane, con Uvetta, Tostato — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_muffin_crusca_frumento_toast_uvetta` (nuovo, zero occorrenze). FDC ID 175046 "Muffins, wheat bran, toaster-type with raisins, toasted" (**SR Legacy**, pagina `getfoodfacts.com/food/muffins-wheat-bran-toaster-type-with-raisins-toasted-175046` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 313kcal/100g, proteine 5,50g, grassi 9,40g, carboidrati 55,5g, fibra 8,20g, zuccheri 23,1g, calcio 39,0mg, ferro 2,83mg, potassio 177mg, magnesio 21,0mg, zinco 0,44mg, vitamina C 0mg, folato 30,0µg (46,0µg DFE — rapporto DFE/totale conferma folato sintetico aggiunto), B12 0,020µg, vitamina A 56,0µg, sodio 527mg, selenio 20,3µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (verificata in `lotti_alimenti/lotto_19_applica.txt`; stesso criterio già usato per dolci da forno con latticini nel 337° lotto). **Categoria dieta**: `egg_dairy` (muffin da ricetta con latte/uovo — B12 0,020µg/100g e vitamina A 56µg confermano tracce di latticini/uovo). **Folato fortificato**: sì (DFE 46µg > totale 30µg, farina arricchita standard USA).
+
+```
+npm run add-food -- --fdc-id=175046 --food-id=food_muffin_crusca_frumento_toast_uvetta \
+  --name-it="Muffin alla Crusca di Frumento, Tipo da Tostapane, con Uvetta, Tostato" \
+  --matrix-id=muffin_crusca_frumento_toast_uvetta --matrix-description-it="Muffin alla crusca di frumento, tipo da tostapane, con uvetta, tostato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175046 --food-id=food_muffin_crusca_frumento_toast_uvetta \
+  --name-it="Muffin alla Crusca di Frumento, Tipo da Tostapane, con Uvetta, Tostato" \
+  --matrix-id=muffin_crusca_frumento_toast_uvetta --matrix-description-it="Muffin alla crusca di frumento, tipo da tostapane, con uvetta, tostato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Muffin Semplice, Ricetta Casalinga, con Latte Parzialmente Scremato (2%) — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_muffin_semplice_latte_magro_2pc` (nuovo, zero occorrenze). FDC ID 172764 "Muffins, plain, prepared from recipe, made with low fat (2%) milk" (**SR Legacy**, pagina `getfoodfacts.com/food/muffins-plain-prepared-from-recipe-made-with-low-fat-2-milk-172764` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo zuccheri, non dichiarati sulla fonte): energia 296kcal/100g, proteine 6,90g, grassi 11,4g, carboidrati 41,4g, fibra 2,70g, calcio 200mg, ferro 2,39mg, potassio 121mg, magnesio 17,0mg, zinco 0,56mg, vitamina C 0,30mg, folato 51,0µg (78,0µg DFE — folato sintetico), B12 0,15µg, vitamina A 40,0µg, sodio 467mg, selenio 18,0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (verificata in `lotti_alimenti/lotto_19_applica.txt`, stesso criterio del 337° lotto per dolci da forno con latticini). **Categoria dieta**: `egg_dairy` (muffin da ricetta con latte 2% e uovo — B12 0,15µg conferma latticini). **Folato fortificato**: sì (DFE 78µg > totale 51µg).
+
+```
+npm run add-food -- --fdc-id=172764 --food-id=food_muffin_semplice_latte_magro_2pc \
+  --name-it="Muffin Semplice, Ricetta Casalinga, con Latte Parzialmente Scremato (2%)" \
+  --matrix-id=muffin_semplice_latte_magro_2pc --matrix-description-it="Muffin semplice, ricetta casalinga, con latte parzialmente scremato (2%)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172764 --food-id=food_muffin_semplice_latte_magro_2pc \
+  --name-it="Muffin Semplice, Ricetta Casalinga, con Latte Parzialmente Scremato (2%)" \
+  --matrix-id=muffin_semplice_latte_magro_2pc --matrix-description-it="Muffin semplice, ricetta casalinga, con latte parzialmente scremato (2%)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Muffin al Mais, Ricetta Casalinga, con Latte Parzialmente Scremato (2%) — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_muffin_mais_latte_magro_2pc` (nuovo, zero occorrenze). FDC ID 175005 "Muffins, corn, prepared from recipe, made with low fat (2%) milk" (**SR Legacy**, pagina `getfoodfacts.com/food/muffins-corn-prepared-from-recipe-made-with-low-fat-2-milk-175005` dedicata, FDC confermato esplicitamente). **14/17 nutrienti** (mancano fibra e zuccheri, non dichiarati sulla fonte in modo affidabile; manca vitamina A, non presente nel record): energia 316kcal/100g, proteine 7,10g, grassi 12,3g, carboidrati 44,2g, calcio 259mg, ferro 2,61mg, potassio 145mg, magnesio 23,0mg, zinco 0,61mg, vitamina C 0,30mg, folato 75,0µg, B12 0,16µg, sodio 585mg, selenio 13,4µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (verificata in `lotti_alimenti/lotto_19_applica.txt`, stesso criterio del 337° lotto). **Categoria dieta**: `egg_dairy` (muffin al mais con latte 2% e uovo — B12 0,16µg conferma latticini).
+
+```
+npm run add-food -- --fdc-id=175005 --food-id=food_muffin_mais_latte_magro_2pc \
+  --name-it="Muffin al Mais, Ricetta Casalinga, con Latte Parzialmente Scremato (2%)" \
+  --matrix-id=muffin_mais_latte_magro_2pc --matrix-description-it="Muffin al mais, ricetta casalinga, con latte parzialmente scremato (2%)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175005 --food-id=food_muffin_mais_latte_magro_2pc \
+  --name-it="Muffin al Mais, Ricetta Casalinga, con Latte Parzialmente Scremato (2%)" \
+  --matrix-id=muffin_mais_latte_magro_2pc --matrix-description-it="Muffin al mais, ricetta casalinga, con latte parzialmente scremato (2%)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Budino alla Vaniglia, Pronto da Mangiare, Senza Grassi — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_budino_vaniglia_pronto_fatfree` (nuovo, zero occorrenze). FDC ID 168797 "Puddings, vanilla, ready-to-eat, fat free" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-vanilla-ready-to-eat-fat-free-168797` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 89kcal/100g, proteine 2,02g, grassi 0g, carboidrati 20,2g, fibra 0g, zuccheri 15,1g, calcio 40,0mg, ferro 0,36mg, potassio 108mg, magnesio 7,00mg, zinco 0,23mg, vitamina C 1,20mg, folato 3,00µg, B12 0,21µg, vitamina A 1,00µg, sodio 191mg.
