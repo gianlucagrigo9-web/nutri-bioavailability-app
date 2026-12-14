@@ -323,6 +323,28 @@ npm run add-food -- --fdc-id=174653 --food-id=food_cereale_maple_pecan_crunch_po
 
 ---
 
+### DOMINO'S 14" EXTRAVAGANZZA FEAST Pizza, Classic Hand-Tossed Crust — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_dominos_extravaganzza_hand_tossed` (nuovo, zero occorrenze). FDC ID 172046 "DOMINO'S 14\" EXTRAVAGANZZA FEAST Pizza, Classic Hand-Tossed Crust" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/172046/wt1` — FDC nel path URL, nome corrispondente esatto, porzione dichiarata "151g whole recipe", convertita a 100g). **10/17 nutrienti**: energia 244kcal/100g, proteine 10,3g, grassi 11,1g, carboidrati 25,7g, fibra 2,00g, zuccheri 3,30g, calcio 113mg, ferro 2,30mg, potassio 174mg, sodio 456mg. Vitamina C esplicitamente 0mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso criterio di prodotto composito surgelato con crosta). **Categoria dieta**: `meat_fish` (topping "Extravaganzza" = pepperoni/salsiccia/manzo/prosciutto, carico di carne, non ambiguo). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172046 --food-id=food_pizza_dominos_extravaganzza_hand_tossed \
+  --name-it="Pizza Domino's 14 pollici, Extravaganzza Feast, Crosta Classica Hand-Tossed" \
+  --matrix-id=pizza_dominos_extravaganzza_hand_tossed --matrix-description-it="Pizza Domino's 14 pollici topping Extravaganzza Feast (carico di carne), crosta classica hand-tossed, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172046 --food-id=food_pizza_dominos_extravaganzza_hand_tossed \
+  --name-it="Pizza Domino's 14 pollici, Extravaganzza Feast, Crosta Classica Hand-Tossed" \
+  --matrix-id=pizza_dominos_extravaganzza_hand_tossed --matrix-description-it="Pizza Domino's 14 pollici topping Extravaganzza Feast (carico di carne), crosta classica hand-tossed, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
