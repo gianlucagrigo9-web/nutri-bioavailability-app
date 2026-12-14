@@ -147,6 +147,28 @@ npm run add-food -- --fdc-id=170364 --food-id=food_pizza_digiorno_supreme_crosta
 
 ---
 
+### CARRABBA'S ITALIAN GRILL, chicken parmesan without cavatappi pasta — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pollo_parmigiana_carrabbas` (nuovo, zero occorrenze). FDC ID 169857 "CARRABBA'S ITALIAN GRILL, chicken parmesan without cavatappi pasta" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/169857/100g` — FDC nel path URL, nome del ristorante corrispondente esatto, porzione dichiarata esplicitamente "whole recipe (100g)"). **10/17 nutrienti**: energia 206kcal/100g, proteine 19,0g, grassi 11,0g, carboidrati 7,80g, fibra 0,90g, zuccheri 2,90g, calcio 142mg, ferro 0,78mg, potassio 319mg, sodio 467mg. Mancano magnesio, zinco, vitamina C (non dichiarata), folato, B12, vitamina A, selenio.
+- **Analogia**: `food_coscia_di_pollo_cotta` (eseguita; pollo come ingrediente principale, formaggio/panatura secondari). **Categoria dieta**: `meat_fish` (petto di pollo impanato con formaggio, senza la pasta — proteine 19g/100g coerenti con carne dominante). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169857 --food-id=food_pollo_parmigiana_carrabbas \
+  --name-it="Pollo alla Parmigiana, Carrabba's Italian Grill, senza pasta cavatappi" \
+  --matrix-id=pollo_parmigiana_carrabbas --matrix-description-it="Pollo alla parmigiana con formaggio, piatto da ristorante (Carrabba's), senza il contorno di pasta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169857 --food-id=food_pollo_parmigiana_carrabbas \
+  --name-it="Pollo alla Parmigiana, Carrabba's Italian Grill, senza pasta cavatappi" \
+  --matrix-id=pollo_parmigiana_carrabbas --matrix-description-it="Pollo alla parmigiana con formaggio, piatto da ristorante (Carrabba's), senza il contorno di pasta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_coscia_di_pollo_cotta \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
