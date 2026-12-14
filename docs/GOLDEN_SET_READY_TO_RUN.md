@@ -36,6 +36,72 @@ npm run add-food -- --fdc-id=170367 --food-id=food_pizza_salsiccia_crosta_regola
 
 ---
 
+### Babyfood, dessert, dutch apple, junior — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_babyfood_mela_dutch_junior` (nuovo, zero occorrenze). FDC ID 170977 "Babyfood, dessert, dutch apple, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dessert-dutch-apple-junior-170977`, titolo + link a "USDA record" fdc.nal.usda.gov/food-details/170977/nutrients). **17/17 nutrienti**: energia 79,0kcal/100g, proteine 0,20g, grassi 0,16g, carboidrati 19,2g, fibra 1,40g, zuccheri 17,9g, calcio 3,00mg, ferro 0,11mg, potassio 67,0mg, magnesio 4,00mg, zinco 0,030mg, folato 0µg DFE, B12 0µg, vitamina C 18,0mg, vitamina A 1,00µg, selenio 0,20µg, sodio 3,00mg (pagina con lievi arrotondamenti diversi nel pannello etichetta, es. energia 80 e potassio 70 — usati i valori della tabella dettagliata).
+- **Analogia**: `food_mela_sbucciata_cotta_bollita` (eseguita; mela cotta sbucciata, stessa matrice del dessert "dutch apple" a base di mela cotta). **Categoria dieta**: `plant_non_fruit` (frutta cotta/trasformata, non "frutta fresca" nella definizione restrittiva PRD §4.9 — nessun latticino/uovo/miele nella ricetta). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170977 --food-id=food_babyfood_mela_dutch_junior \
+  --name-it="Omogeneizzato Dessert, Mela alla Dutch, Junior" \
+  --matrix-id=babyfood_mela_dutch_junior --matrix-description-it="Dessert per l'infanzia, mela cotta stile dutch apple, stadio junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mela_sbucciata_cotta_bollita \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170977 --food-id=food_babyfood_mela_dutch_junior \
+  --name-it="Omogeneizzato Dessert, Mela alla Dutch, Junior" \
+  --matrix-id=babyfood_mela_dutch_junior --matrix-description-it="Dessert per l'infanzia, mela cotta stile dutch apple, stadio junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mela_sbucciata_cotta_bollita \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Restaurant, OLIVE GARDEN, chicken parmigiana without pasta — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pollo_parmigiana_olive_garden` (nuovo, zero occorrenze). FDC ID 169858 "Restaurant, OLIVE GARDEN, chicken parmigiana without pasta" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/169858/wt1`, link esplicito a fdc.nal.usda.gov/food-details/169858/nutrients, "Data Source: USDA Standard Release"). **15/17 nutrienti** (valori per 100g derivati per conversione aritmetica dalla porzione 304g dichiarata dalla fonte, non stimati): energia 211kcal/100g, proteine 15,3g, grassi 11,2g, carboidrati 12,3g, fibra 0,90g, zuccheri 2,70g, calcio 95,0mg, ferro 0,59mg, potassio 277mg, magnesio 25,0mg, zinco 0,86mg, B12 0,33µg, vitamina A 37,0µg RAE, selenio 24,0µg, sodio 625mg. **Mancanti**: folato DFE (pagina riporta solo folato totale, non DFE), vitamina C (non dichiarata).
+- **Analogia**: `food_pollo_carne_chiara_pelle_pastellata_fritta` (eseguita; pollo impanato, stessa categoria di preparazione del "parmigiana" — carne bianca impanata). **Categoria dieta**: `meat_fish` (pollo, non ambiguo nonostante il formaggio). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169858 --food-id=food_pollo_parmigiana_olive_garden \
+  --name-it="Pollo alla Parmigiana (senza pasta), OLIVE GARDEN" \
+  --matrix-id=pollo_parmigiana_olive_garden --matrix-description-it="Petto di pollo impanato con formaggio e sugo di pomodoro, stile ristorante, senza pasta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169858 --food-id=food_pollo_parmigiana_olive_garden \
+  --name-it="Pollo alla Parmigiana (senza pasta), OLIVE GARDEN" \
+  --matrix-id=pollo_parmigiana_olive_garden --matrix-description-it="Petto di pollo impanato con formaggio e sugo di pomodoro, stile ristorante, senza pasta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, OLIVE GARDEN, spaghetti with pomodoro sauce — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_spaghetti_pomodoro_olive_garden` (nuovo, zero occorrenze). FDC ID 169852 "Restaurant, OLIVE GARDEN, spaghetti with pomodoro sauce" (**SR Legacy**, pagina `getfoodfacts.com/food/olive-garden-spaghetti-with-pomodoro-sauce-169852`, FDC confermato più volte nel testo + link a fdc.nal.usda.gov/food-details/169852/nutrients). **15/17 nutrienti**: energia 102kcal/100g, proteine 4,26g, grassi 1,85g, carboidrati 17,1g, fibra 1,70g, zuccheri 1,77g, calcio 11,0mg, ferro 0,98mg, potassio 124mg, magnesio 16,0mg, zinco 0,34mg, vitamina C 1,20mg, vitamina A 11,0µg RAE, selenio 13,3µg, sodio 183mg. **Mancanti**: folato DFE (solo folato totale 27,0µg dichiarato, non DFE), B12 (non dichiarato).
+- **Analogia**: `food_salsa_di_pomodoro_in_scatola` (eseguita; sugo di pomodoro, stessa matrice dominante del piatto "pomodoro sauce" senza carne). **Categoria dieta**: `plant_non_fruit` (pasta con sugo di pomodoro semplice, nessuna carne né formaggio dichiarati nel nome del piatto). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169852 --food-id=food_spaghetti_pomodoro_olive_garden \
+  --name-it="Spaghetti al Pomodoro, OLIVE GARDEN" \
+  --matrix-id=spaghetti_pomodoro_olive_garden --matrix-description-it="Spaghetti con sugo di pomodoro semplice, stile ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_di_pomodoro_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169852 --food-id=food_spaghetti_pomodoro_olive_garden \
+  --name-it="Spaghetti al Pomodoro, OLIVE GARDEN" \
+  --matrix-id=spaghetti_pomodoro_olive_garden --matrix-description-it="Spaghetti con sugo di pomodoro semplice, stile ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_di_pomodoro_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Fast Foods, Fried Chicken, Breast, meat and skin and breading — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_petto_pollo_fritto_pastellato_fastfood` (nuovo, zero occorrenze). FDC ID 170756 "Fast Foods, Fried Chicken, Breast, meat and skin and breading" (**SR Legacy**, pagina `getfoodfacts.com/food/fast-foods-fried-chicken-breast-meat-and-skin-and-breading-170756`, citazione esplicita "USDA FoodData Central, SR Legacy, FDC 170756" + link a fdc.nal.usda.gov/food-details/170756/nutrients). **17/17 nutrienti**: energia 230kcal/100g, proteine 23,5g, grassi 12,4g, carboidrati 6,03g, fibra 0,10g, zuccheri 0g, calcio 45,0mg, ferro 0,72mg, potassio 282mg, magnesio 26,0mg, zinco 0,92mg, folato 28,0µg DFE, B12 0,31µg, vitamina C 0mg, vitamina A 10,0µg, selenio 29,2µg, sodio 657mg.
