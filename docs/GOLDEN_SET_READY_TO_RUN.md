@@ -14,6 +14,472 @@
 
 ---
 
+### Bevanda di Succo di Frutta, >3%, Alta Vitamina C e Tiamina Aggiunta — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_succo_frutta_vitc_tiamina` (nuovo, zero occorrenze). FDC ID 171945 "Beverages, fruit juice drink, greater than 3% fruit juice, high vitamin C and added thiamin" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/171945/nutrients). **11/17 nutrienti: energia 54,0kcal/100g, proteine 0,13g, grassi 0g esplicito, carboidrati 13,2g, fibra 0,1g, calcio 3,00mg, ferro 0,25mg, sodio 61,0mg, zinco 0,040mg, folato 0µg esplicito, B12 0µg, vitC 25,0mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (eseguita; bevanda a base di succo di frutta, stessa logica usata per le altre bevande a succo del lotto). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=171945 --food-id=food_bevanda_succo_frutta_vitc_tiamina \
+  --name-it="Bevanda di Succo di Frutta, >3%, Alta Vitamina C e Tiamina Aggiunta" \
+  --matrix-id=bevanda_succo_frutta_vitc_tiamina --matrix-description-it="Bevanda a base di succo di frutta (>3%), alta vitamina C e tiamina aggiunta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171945 --food-id=food_bevanda_succo_frutta_vitc_tiamina \
+  --name-it="Bevanda di Succo di Frutta, >3%, Alta Vitamina C e Tiamina Aggiunta" \
+  --matrix-id=bevanda_succo_frutta_vitc_tiamina --matrix-description-it="Bevanda a base di succo di frutta (>3%), alta vitamina C e tiamina aggiunta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Marmellata/Confettura a Zucchero Ridotto — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_marmellata_confettura_zucchero_ridotto` (nuovo, zero occorrenze). FDC ID 167706 "Jams, preserves, marmalade, reduced sugar" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/167706/nutrients). **12/17 nutrienti: energia 151kcal/100g, proteine 0g esplicito, grassi 0,10g, carboidrati 37,6g, fibra 1,50g, calcio 0mg esplicito, ferro 0mg esplicito, sodio 0mg esplicito, zinco 0,050mg, folato totale 18,0µg (acido folico 0µg), B12 0µg, vitC 15,0mg.**
+- **Analogia**: `food_salsa_mirtilli_rossi_arancia_in_scatola` (eseguita; salsa/composta di frutta in scatola, stessa logica di frutta cotta con zucchero). **Categoria dieta**: `plant_non_fruit` (confettura di frutta mista/non specificata, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=167706 --food-id=food_marmellata_confettura_zucchero_ridotto \
+  --name-it="Marmellata/Confettura a Zucchero Ridotto" \
+  --matrix-id=marmellata_zucchero_ridotto --matrix-description-it="Marmellata/confettura a zucchero ridotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167706 --food-id=food_marmellata_confettura_zucchero_ridotto \
+  --name-it="Marmellata/Confettura a Zucchero Ridotto" \
+  --matrix-id=marmellata_zucchero_ridotto --matrix-description-it="Marmellata/confettura a zucchero ridotto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cracker Integrali di Grano (generico) — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_integrale_grano` (nuovo, zero occorrenze). FDC ID 172749 "Crackers, whole-wheat" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/172749/nutrients). **12/17 nutrienti: energia 427kcal/100g, proteine 10,6g, grassi 14,1g, carboidrati 69,6g, fibra 10,0g, calcio 36,0mg, ferro 3,30mg, sodio 704mg, zinco 2,60mg, folato totale 28,0µg, B12 0µg, vitC 0mg.**
+- **Analogia**: `food_farina_di_frumento_integrale_raw` (eseguita; cracker di farina integrale di frumento). **Categoria dieta**: `plant_non_fruit` (cracker da farina di frumento, nessun ingrediente animale). Rappresentativo del gruppo "cracker integrali"; varianti low-salt/reduced-fat non replicate (vedi coda).
+
+```
+npm run add-food -- --fdc-id=172749 --food-id=food_cracker_integrale_grano \
+  --name-it="Cracker Integrali di Grano (generico)" \
+  --matrix-id=cracker_integrale_grano --matrix-description-it="Cracker integrali di grano, generico" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172749 --food-id=food_cracker_integrale_grano \
+  --name-it="Cracker Integrali di Grano (generico)" \
+  --matrix-id=cracker_integrale_grano --matrix-description-it="Cracker integrali di grano, generico" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda di Succo di Frutta, >3%, Alta Vitamina C — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_succo_frutta_vitc_alta` (nuovo, zero occorrenze). FDC ID 171947 "Beverages, fruit juice drink, greater than 3% juice, high vitamin C" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/171947/nutrients). **11/17 nutrienti: energia 46,0kcal/100g, proteine 0,13g, grassi 0,11g, carboidrati 11,0g, fibra 0,1g, calcio 3,00mg, ferro 0,25mg, sodio 8,00mg, zinco 0,040mg, folato 0µg esplicito, B12 0µg, vitC 25,0mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (eseguita; stessa logica della bevanda con tiamina sopra (senza tiamina aggiunta)). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=171947 --food-id=food_bevanda_succo_frutta_vitc_alta \
+  --name-it="Bevanda di Succo di Frutta, >3%, Alta Vitamina C" \
+  --matrix-id=bevanda_succo_frutta_vitc_alta --matrix-description-it="Bevanda a base di succo di frutta (>3%), alta vitamina C" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171947 --food-id=food_bevanda_succo_frutta_vitc_alta \
+  --name-it="Bevanda di Succo di Frutta, >3%, Alta Vitamina C" \
+  --matrix-id=bevanda_succo_frutta_vitc_alta --matrix-description-it="Bevanda a base di succo di frutta (>3%), alta vitamina C" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Marmellata/Confettura Dolcificata con Succo di Frutta — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_marmellata_confettura_succo_frutta` (nuovo, zero occorrenze). FDC ID 170280 "Jams, preserves, marmalades, sweetened with fruit juice" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/170280/nutrients). **12/17 nutrienti: energia 212kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 52,9g, fibra 0,90g, calcio 11,0mg, ferro 0,34mg, sodio 0mg esplicito, zinco 0,20mg, folato totale 7,00µg, B12 0µg, vitC 18,0mg.**
+- **Analogia**: `food_salsa_mirtilli_rossi_arancia_in_scatola` (eseguita; stessa logica della marmellata a zucchero ridotto sopra). **Categoria dieta**: `plant_non_fruit` (confettura, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=170280 --food-id=food_marmellata_confettura_succo_frutta \
+  --name-it="Marmellata/Confettura Dolcificata con Succo di Frutta" \
+  --matrix-id=marmellata_succo_frutta --matrix-description-it="Marmellata/confettura dolcificata con succo di frutta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170280 --food-id=food_marmellata_confettura_succo_frutta \
+  --name-it="Marmellata/Confettura Dolcificata con Succo di Frutta" \
+  --matrix-id=marmellata_succo_frutta --matrix-description-it="Marmellata/confettura dolcificata con succo di frutta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda di Succo di Frutta, Zucchero Ridotto, con Vitamina E Aggiunta — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_succo_frutta_zucchero_ridotto_vite` (nuovo, zero occorrenze). FDC ID 174176 "Beverages, fruit juice drink, reduced sugar, with vitamin E added" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/174176/nutrients). **13/17 nutrienti: energia 39,0kcal/100g, proteine 0g esplicito, grassi 0,070g, carboidrati 10,0g, fibra 0g esplicito, calcio 5,00mg, ferro 0,040mg, sodio 2,00mg, zinco 0,020mg, folato totale 1,00µg (acido folico 0µg), B12 0µg, vitC 0mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (eseguita; bevanda a base di succo di frutta). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=174176 --food-id=food_bevanda_succo_frutta_zucchero_ridotto_vite \
+  --name-it="Bevanda di Succo di Frutta, Zucchero Ridotto, con Vitamina E Aggiunta" \
+  --matrix-id=bevanda_succo_frutta_zucchero_ridotto_vite --matrix-description-it="Bevanda a base di succo di frutta, zucchero ridotto, vitamina E aggiunta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174176 --food-id=food_bevanda_succo_frutta_zucchero_ridotto_vite \
+  --name-it="Bevanda di Succo di Frutta, Zucchero Ridotto, con Vitamina E Aggiunta" \
+  --matrix-id=bevanda_succo_frutta_zucchero_ridotto_vite --matrix-description-it="Bevanda a base di succo di frutta, zucchero ridotto, vitamina E aggiunta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Gelatina di Frutta (Jelly, generica) — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gelatina_frutta_jelly` (nuovo, zero occorrenze). FDC ID 169642 "Jellies" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/169642/nutrients). **13/17 nutrienti: energia 266kcal/100g, proteine 0,15g, grassi 0,020g, carboidrati 70,0g, fibra 1,00g, calcio 7,00mg, ferro 0,19mg, sodio 30,0mg, zinco 0,030mg, folato totale 2,00µg (acido folico 0µg), B12 0µg, vitC 0,90mg.**
+- **Analogia**: `food_salsa_mirtilli_rossi_arancia_in_scatola` (eseguita; stessa logica delle marmellate sopra (gelatina = succo+zucchero+pectina cotti)). **Categoria dieta**: `plant_non_fruit` (gelatina di frutta, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=169642 --food-id=food_gelatina_frutta_jelly \
+  --name-it="Gelatina di Frutta (Jelly, generica)" \
+  --matrix-id=gelatina_frutta_jelly --matrix-description-it="Gelatina di frutta (jelly), generica" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169642 --food-id=food_gelatina_frutta_jelly \
+  --name-it="Gelatina di Frutta (Jelly, generica)" \
+  --matrix-id=gelatina_frutta_jelly --matrix-description-it="Gelatina di frutta (jelly), generica" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda di Punch alla Frutta, in Scatola (senza nutrienti aggiunti) — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_punch_frutta_in_scatola` (nuovo, zero occorrenze). FDC ID 171914 "Beverages, fruit punch drink, without added nutrients, canned" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/171914/nutrients). **13/17 nutrienti: energia 48,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 12,0g, fibra 0g esplicito, calcio 8,00mg, ferro 0,090mg, sodio 10,0mg, zinco 0,010mg, folato totale 4,00µg (acido folico 0µg), B12 0µg, vitC 0,40mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (eseguita; bevanda a base di succo di frutta, in scatola). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=171914 --food-id=food_bevanda_punch_frutta_in_scatola \
+  --name-it="Bevanda di Punch alla Frutta, in Scatola (senza nutrienti aggiunti)" \
+  --matrix-id=bevanda_punch_frutta_in_scatola --matrix-description-it="Bevanda di punch alla frutta, in scatola, senza nutrienti aggiunti" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171914 --food-id=food_bevanda_punch_frutta_in_scatola \
+  --name-it="Bevanda di Punch alla Frutta, in Scatola (senza nutrienti aggiunti)" \
+  --matrix-id=bevanda_punch_frutta_in_scatola --matrix-description-it="Bevanda di punch alla frutta, in scatola, senza nutrienti aggiunti" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Gelatina di Frutta Senza Zucchero (con Saccarina Sodica) — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gelatina_frutta_senza_zucchero_saccarina` (nuovo, zero occorrenze). FDC ID 169879 "Jellies, no sugar (with sodium saccharin), any flavors" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/169879/nutrients). **13/17 nutrienti: energia 121kcal/100g, proteine 0,55g, grassi 0g esplicito, carboidrati 29,6g, fibra 2,20g, calcio 31,0mg, ferro 0,15mg, sodio 3,00mg, zinco 0,070mg, folato totale 3,00µg, B12 0µg, vitC 0mg.**
+- **Analogia**: `food_salsa_mirtilli_rossi_arancia_in_scatola` (eseguita; stessa logica delle altre gelatine del lotto). **Categoria dieta**: `plant_non_fruit` (gelatina di frutta, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=169879 --food-id=food_gelatina_frutta_senza_zucchero_saccarina \
+  --name-it="Gelatina di Frutta Senza Zucchero (con Saccarina Sodica)" \
+  --matrix-id=gelatina_frutta_senza_zucchero_saccarina --matrix-description-it="Gelatina di frutta senza zucchero, con saccarina sodica, qualsiasi gusto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169879 --food-id=food_gelatina_frutta_senza_zucchero_saccarina \
+  --name-it="Gelatina di Frutta Senza Zucchero (con Saccarina Sodica)" \
+  --matrix-id=gelatina_frutta_senza_zucchero_saccarina --matrix-description-it="Gelatina di frutta senza zucchero, con saccarina sodica, qualsiasi gusto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda di Punch alla Frutta, Concentrato Surgelato, Non Diluito — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_punch_frutta_concentrato_surgelato_non_diluito` (nuovo, zero occorrenze). FDC ID 175094 "Beverages, fruit punch juice drink, frozen concentrate" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/175094/nutrients). **11/17 nutrienti: energia 175kcal/100g, proteine 0,30g, grassi 0,70g, carboidrati 43,1g, fibra 0,20g, calcio 20,0mg, ferro 0,80mg, sodio 10,0mg, zinco 0,70mg, folato totale 7,00µg, B12 0µg, vitC 20,0mg.**
+- **Analogia**: `food_succo_di_mela_concentrato_surgelato_non_diluito_vitc` (eseguita; stesso schema concentrato surgelato non diluito). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca). Coppia con la versione diluita sotto (stesso FDC-pair già usato per il succo di mela concentrato).
+
+```
+npm run add-food -- --fdc-id=175094 --food-id=food_bevanda_punch_frutta_concentrato_surgelato_non_diluito \
+  --name-it="Bevanda di Punch alla Frutta, Concentrato Surgelato, Non Diluito" \
+  --matrix-id=bevanda_punch_frutta_concentrato_non_diluito --matrix-description-it="Bevanda di punch alla frutta, concentrato surgelato, non diluito" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_concentrato_surgelato_non_diluito_vitc \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175094 --food-id=food_bevanda_punch_frutta_concentrato_surgelato_non_diluito \
+  --name-it="Bevanda di Punch alla Frutta, Concentrato Surgelato, Non Diluito" \
+  --matrix-id=bevanda_punch_frutta_concentrato_non_diluito --matrix-description-it="Bevanda di punch alla frutta, concentrato surgelato, non diluito" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_concentrato_surgelato_non_diluito_vitc \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda di Punch alla Frutta, da Concentrato Surgelato, Diluita con Acqua — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_punch_frutta_concentrato_surgelato_diluito` (nuovo, zero occorrenze). FDC ID 175095 "Beverages, fruit punch juice drink, frozen concentrate, prepared with water" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/175095/nutrients). **13/17 nutrienti: energia 42,0kcal/100g, proteine 0,070g, grassi 0,17g, carboidrati 11,4g, fibra 0g esplicito, calcio 7,00mg, ferro 0,20mg, sodio 5,00mg, zinco 0,17mg, folato totale 2,00µg, B12 0µg, vitC 4,80mg.**
+- **Analogia**: `food_succo_di_mela_da_concentrato_surgelato` (eseguita; stesso schema succo da concentrato diluito). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=175095 --food-id=food_bevanda_punch_frutta_concentrato_surgelato_diluito \
+  --name-it="Bevanda di Punch alla Frutta, da Concentrato Surgelato, Diluita con Acqua" \
+  --matrix-id=bevanda_punch_frutta_concentrato_diluito --matrix-description-it="Bevanda di punch alla frutta, da concentrato surgelato, diluita con acqua" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_da_concentrato_surgelato \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175095 --food-id=food_bevanda_punch_frutta_concentrato_surgelato_diluito \
+  --name-it="Bevanda di Punch alla Frutta, da Concentrato Surgelato, Diluita con Acqua" \
+  --matrix-id=bevanda_punch_frutta_concentrato_diluito --matrix-description-it="Bevanda di punch alla frutta, da concentrato surgelato, diluita con acqua" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_da_concentrato_surgelato \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Gelatina di Frutta a Zucchero Ridotto, Conservazione Casalinga — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gelatina_frutta_zucchero_ridotto_casalinga` (nuovo, zero occorrenze). FDC ID 168145 "Jellies, reduced sugar, home preserved" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/168145/nutrients). **13/17 nutrienti: energia 179kcal/100g, proteine 0,30g, grassi 0,030g, carboidrati 46,1g, fibra 0,80g, calcio 5,00mg, ferro 0,18mg, sodio 2,00mg, zinco 0,030mg, folato totale 1,00µg, B12 0µg, vitC 0mg.**
+- **Analogia**: `food_salsa_mirtilli_rossi_arancia_in_scatola` (eseguita; stessa logica delle altre gelatine del lotto). **Categoria dieta**: `plant_non_fruit` (gelatina di frutta, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=168145 --food-id=food_gelatina_frutta_zucchero_ridotto_casalinga \
+  --name-it="Gelatina di Frutta a Zucchero Ridotto, Conservazione Casalinga" \
+  --matrix-id=gelatina_frutta_zucchero_ridotto_casalinga --matrix-description-it="Gelatina di frutta a zucchero ridotto, conservazione casalinga" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168145 --food-id=food_gelatina_frutta_zucchero_ridotto_casalinga \
+  --name-it="Gelatina di Frutta a Zucchero Ridotto, Conservazione Casalinga" \
+  --matrix-id=gelatina_frutta_zucchero_ridotto_casalinga --matrix-description-it="Gelatina di frutta a zucchero ridotto, conservazione casalinga" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cornetto (Croissant) alla Mela — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_croissant_mela` (nuovo, zero occorrenze). FDC ID 174988 "Croissants, apple" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/174988/nutrients). **13/17 nutrienti: energia 254kcal/100g, proteine 7,40g, grassi 8,70g, carboidrati 37,1g, fibra 2,50g, calcio 30,0mg, ferro 1,10mg, sodio 274mg, zinco 1,03mg, folato totale 57,0µg (di cui acido folico 44,0µg separato in tabella → farina arricchita), B12 0,20µg, vitC 0,50mg.**
+- **Analogia**: `food_burro` (eseguita; pasta lievitata con burro, componente grasso/lattiero caratterizzante). **Categoria dieta**: `egg_dairy` (pasta sfoglia con burro/uova, farcitura di mela, nessun ingrediente di carne/pesce). 
+
+```
+npm run add-food -- --fdc-id=174988 --food-id=food_croissant_mela \
+  --name-it="Cornetto (Croissant) alla Mela" \
+  --matrix-id=croissant_mela --matrix-description-it="Cornetto (croissant) alla mela" \
+  --baseline-cooking-state=baked --analogy-food-id=food_burro \
+  --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174988 --food-id=food_croissant_mela \
+  --name-it="Cornetto (Croissant) alla Mela" \
+  --matrix-id=croissant_mela --matrix-description-it="Cornetto (croissant) alla mela" \
+  --baseline-cooking-state=baked --analogy-food-id=food_burro \
+  --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Marmellata di Arance — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_marmellata_arancia` (nuovo, zero occorrenze). FDC ID 168819 "Marmalade, orange" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/168819/nutrients). **13/17 nutrienti: energia 246kcal/100g, proteine 0,30g, grassi 0g esplicito, carboidrati 66,3g, fibra 0,70g, calcio 38,0mg, ferro 0,15mg, sodio 56,0mg, zinco 0,040mg, folato totale 9,00µg, B12 0µg, vitC 4,80mg.**
+- **Analogia**: `food_salsa_mirtilli_rossi_arancia_in_scatola` (eseguita; stessa logica delle altre marmellate/gelatine del lotto). **Categoria dieta**: `plant_non_fruit` (marmellata, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=168819 --food-id=food_marmellata_arancia \
+  --name-it="Marmellata di Arance" \
+  --matrix-id=marmellata_arancia --matrix-description-it="Marmellata di arance" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168819 --food-id=food_marmellata_arancia \
+  --name-it="Marmellata di Arance" \
+  --matrix-id=marmellata_arancia --matrix-description-it="Marmellata di arance" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda in Polvere Sapore Punch alla Frutta, Senza Sodio Aggiunto, Preparata con Acqua — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_punch_sapore_frutta_polvere_senza_sodio` (nuovo, zero occorrenze). FDC ID 175115 "Beverages, fruit punch-flavor drink, powder, without added sodium, prepared with water" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/175115/nutrients). **13/17 nutrienti: energia 37,0kcal/100g, proteine 0g esplicito, grassi 0,010g, carboidrati 9,47g, fibra 0g esplicito, calcio 17,0mg, ferro 0,050mg, sodio 7,00mg, zinco 0,020mg, folato 0µg esplicito (acido folico 0µg), B12 0µg, vitC 11,8mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (eseguita; bevanda aromatizzata alla frutta, già preparata con acqua). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=175115 --food-id=food_bevanda_punch_sapore_frutta_polvere_senza_sodio \
+  --name-it="Bevanda in Polvere Sapore Punch alla Frutta, Senza Sodio Aggiunto, Preparata con Acqua" \
+  --matrix-id=bevanda_punch_sapore_frutta_polvere --matrix-description-it="Bevanda in polvere sapore punch alla frutta, senza sodio aggiunto, preparata con acqua" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175115 --food-id=food_bevanda_punch_sapore_frutta_polvere_senza_sodio \
+  --name-it="Bevanda in Polvere Sapore Punch alla Frutta, Senza Sodio Aggiunto, Preparata con Acqua" \
+  --matrix-id=bevanda_punch_sapore_frutta_polvere --matrix-description-it="Bevanda in polvere sapore punch alla frutta, senza sodio aggiunto, preparata con acqua" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Dessert al Latte Surgelato, Senza Grassi, al Cioccolato — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_dessert_latte_surgelato_cioccolato_senza_grassi` (nuovo, zero occorrenze). FDC ID 167686 "Milk dessert, frozen, milk-fat free, chocolate" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/167686/nutrients). **13/17 nutrienti: energia 167kcal/100g, proteine 4,30g, grassi 1,00g, carboidrati 37,7g, fibra 0g esplicito, calcio 154mg, ferro 0,040mg, sodio 97,0mg, zinco 0,47mg, folato totale 6,00µg, B12 0,55µg, vitC 0,70mg.**
+- **Analogia**: `food_latte_scremato_raw` (eseguita; dessert a base di latte scremato ("milk-fat free")). **Categoria dieta**: `egg_dairy` (dessert a base di latte, nessun ingrediente di carne/pesce).
+
+```
+npm run add-food -- --fdc-id=167686 --food-id=food_dessert_latte_surgelato_cioccolato_senza_grassi \
+  --name-it="Dessert al Latte Surgelato, Senza Grassi, al Cioccolato" \
+  --matrix-id=dessert_latte_surgelato_cioccolato_senza_grassi --matrix-description-it="Dessert al latte surgelato, senza grassi, al cioccolato" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167686 --food-id=food_dessert_latte_surgelato_cioccolato_senza_grassi \
+  --name-it="Dessert al Latte Surgelato, Senza Grassi, al Cioccolato" \
+  --matrix-id=dessert_latte_surgelato_cioccolato_senza_grassi --matrix-description-it="Dessert al latte surgelato, senza grassi, al cioccolato" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_latte_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda in Polvere Aromatizzata alla Frutta, Ipocalorica, con Aspartame — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_frutta_sapore_polvere_dietetica_aspartame` (nuovo, zero occorrenze). FDC ID 167681 "Beverages, fruit-flavored drink, dry powdered mix, low calorie, with aspartame" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/167681/nutrients). **12/17 nutrienti: energia 218kcal/100g (polvere secca, non diluita), proteine 0,45g, grassi 0,040g, carboidrati 87,4g, fibra 0,10g, calcio 1047mg, ferro 0,080mg, sodio 404mg, zinco 0mg esplicito, folato 0µg esplicito, B12 0µg, vitC 560mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (eseguita; bevanda aromatizzata alla frutta, miscela in polvere non ancora diluita). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=167681 --food-id=food_bevanda_frutta_sapore_polvere_dietetica_aspartame \
+  --name-it="Bevanda in Polvere Aromatizzata alla Frutta, Ipocalorica, con Aspartame" \
+  --matrix-id=bevanda_frutta_polvere_dietetica_aspartame --matrix-description-it="Bevanda in polvere aromatizzata alla frutta, ipocalorica, con aspartame, non diluita" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167681 --food-id=food_bevanda_frutta_sapore_polvere_dietetica_aspartame \
+  --name-it="Bevanda in Polvere Aromatizzata alla Frutta, Ipocalorica, con Aspartame" \
+  --matrix-id=bevanda_frutta_polvere_dietetica_aspartame --matrix-description-it="Bevanda in polvere aromatizzata alla frutta, ipocalorica, con aspartame, non diluita" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cornetto (Croissant) al Formaggio — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_croissant_formaggio` (nuovo, zero occorrenze). FDC ID 174989 "Croissants, cheese" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/174989/nutrients). **13/17 nutrienti: energia 414kcal/100g, proteine 9,20g, grassi 20,9g, carboidrati 47,0g, fibra 2,60g, calcio 53,0mg, ferro 2,15mg, sodio 361mg, zinco 0,94mg, folato totale 74,0µg (di cui acido folico 41,0µg separato in tabella → farina arricchita), B12 0,32µg, vitC 0,20mg.**
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguita; stessa analogia usata per il cracker sandwich al formaggio). **Categoria dieta**: `egg_dairy` (pasta sfoglia con burro/uova e farcitura di formaggio). 
+
+```
+npm run add-food -- --fdc-id=174989 --food-id=food_croissant_formaggio \
+  --name-it="Cornetto (Croissant) al Formaggio" \
+  --matrix-id=croissant_formaggio --matrix-description-it="Cornetto (croissant) al formaggio" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174989 --food-id=food_croissant_formaggio \
+  --name-it="Cornetto (Croissant) al Formaggio" \
+  --matrix-id=croissant_formaggio --matrix-description-it="Cornetto (croissant) al formaggio" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda in Polvere Aromatizzata alla Frutta, Alta Vitamina C e Multivitaminica, Ipocalorica — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_frutta_sapore_polvere_vitc_multivitaminica` (nuovo, zero occorrenze). FDC ID 167707 "Beverages, fruit-flavored drink, powder, with high vitamin C with other added vitamins, low calorie" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/167707/nutrients). **12/17 nutrienti: energia 227kcal/100g (polvere secca, non diluita), proteine 0,25g, grassi 0,16g, carboidrati 91,0g, fibra 2,20g, calcio 800mg, ferro 0,080mg, sodio 14,0mg, zinco 0,010mg, folato totale 5,00µg, B12 0µg, vitC 2400mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (eseguita; bevanda aromatizzata alla frutta, miscela in polvere non ancora diluita, stessa logica della voce aspartame sopra). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=167707 --food-id=food_bevanda_frutta_sapore_polvere_vitc_multivitaminica \
+  --name-it="Bevanda in Polvere Aromatizzata alla Frutta, Alta Vitamina C e Multivitaminica, Ipocalorica" \
+  --matrix-id=bevanda_frutta_polvere_vitc_multivitaminica --matrix-description-it="Bevanda in polvere aromatizzata alla frutta, alta vitamina C e multivitaminica, ipocalorica, non diluita" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167707 --food-id=food_bevanda_frutta_sapore_polvere_vitc_multivitaminica \
+  --name-it="Bevanda in Polvere Aromatizzata alla Frutta, Alta Vitamina C e Multivitaminica, Ipocalorica" \
+  --matrix-id=bevanda_frutta_polvere_vitc_multivitaminica --matrix-description-it="Bevanda in polvere aromatizzata alla frutta, alta vitamina C e multivitaminica, ipocalorica, non diluita" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda di Uva, in Scatola — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_uva_in_scatola` (nuovo, zero occorrenze). FDC ID 171916 "Beverages, grape drink, canned" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/171916/nutrients). **13/17 nutrienti: energia 61,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 15,7g, fibra 0g esplicito, calcio 52,0mg, ferro 0,070mg, sodio 16,0mg, zinco 0,12mg, folato 0µg esplicito, B12 0µg, vitC 31,4mg.**
+- **Analogia**: `food_succo_di_arancia_raw` (eseguita; bevanda a base di succo di frutta, in scatola). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=171916 --food-id=food_bevanda_uva_in_scatola \
+  --name-it="Bevanda di Uva, in Scatola" \
+  --matrix-id=bevanda_uva_in_scatola --matrix-description-it="Bevanda di uva, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171916 --food-id=food_bevanda_uva_in_scatola \
+  --name-it="Bevanda di Uva, in Scatola" \
+  --matrix-id=bevanda_uva_in_scatola --matrix-description-it="Bevanda di uva, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Ripieno per Torta alla Mela, in Scatola — preparato 2026-12-14 dal task (351° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_ripieno_torta_mela_in_scatola` (nuovo, zero occorrenze). FDC ID 168822 "Pie fillings, apple, canned" (**SR Legacy**, pagina con FDC confermato esplicitamente, collegamento a fdc.nal.usda.gov/food-details/168822/nutrients). **13/17 nutrienti: energia 100kcal/100g, proteine 0,10g, grassi 0,10g, carboidrati 26,1g, fibra 1,00g, calcio 4,00mg, ferro 0,29mg, sodio 47,0mg, zinco 0,040mg, folato 0µg esplicito, B12 0µg, vitC 1,70mg.**
+- **Analogia**: `food_mela_sbucciata_cotta_bollita` (eseguita; mela cotta, stesso stato di base (mela sbucciata e cotta, poi in scatola con zucchero)). **Categoria dieta**: `plant_non_fruit` (ripieno di mela cotta, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=168822 --food-id=food_ripieno_torta_mela_in_scatola \
+  --name-it="Ripieno per Torta alla Mela, in Scatola" \
+  --matrix-id=ripieno_torta_mela_in_scatola --matrix-description-it="Ripieno per torta alla mela, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mela_sbucciata_cotta_bollita \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168822 --food-id=food_ripieno_torta_mela_in_scatola \
+  --name-it="Ripieno per Torta alla Mela, in Scatola" \
+  --matrix-id=ripieno_torta_mela_in_scatola --matrix-description-it="Ripieno per torta alla mela, in scatola" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mela_sbucciata_cotta_bollita \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Cracker Saltine, Integrali (multi-cereali) — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cracker_saltine_integrale` (nuovo, zero occorrenze). FDC ID 167942 "Crackers, saltines, whole wheat (includes multi-grain)" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-saltines-whole-wheat-includes-multi-grain-167942`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 398kcal/100g, proteine 7,14g, grassi 10,7g, carboidrati 68,3g, fibra 6,70g, calcio 0mg esplicito, ferro 5,14mg, sodio 1214mg, zinco 1,46mg, folato totale 82,0µg (di cui acido folico 52,0µg separato in tabella → farina arricchita), B12 0µg, vitC 0mg. Mancano: magnesio/rame/selenio/vitK/carotenoidi (non richiesti dai 17 core).
