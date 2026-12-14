@@ -14,6 +14,117 @@
 
 ---
 
+### Zuppa di Verdure in Scatola, Povera di Sodio (Condensata) — preparato 2026-12-14 dal task (347° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_zuppa_di_verdure_poco_sodio_condensata` (nuovo, zero occorrenze). FDC ID 174538 "Soup, vegetable, canned, low sodium, condensed" (**SR Legacy**, pagina `getfoodfacts.com/food/soup-vegetable-canned-low-sodium-condensed-174538`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 65,0kcal/100g, proteine 2,20g, grassi 0,90g, carboidrati 12,1g, calcio 20,0mg, ferro 0,66mg, sodio 385mg, zinco 0,40mg, vitamina C 0,80mg, folato 12,0µg, B12 0µg (nessun ingrediente animale).
+- **Analogia**: `food_zuppa_vegetariana_di_verdure` (eseguita; stessa famiglia di zuppa di verdure vegetariana già coperta). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174538 --food-id=food_zuppa_di_verdure_poco_sodio_condensata \
+  --name-it="Zuppa di Verdure in Scatola, Povera di Sodio (Condensata)" \
+  --matrix-id=zuppa_di_verdure_poco_sodio_condensata --matrix-description-it="Zuppa di verdure in scatola, povera di sodio, condensata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_vegetariana_di_verdure \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174538 --food-id=food_zuppa_di_verdure_poco_sodio_condensata \
+  --name-it="Zuppa di Verdure in Scatola, Povera di Sodio (Condensata)" \
+  --matrix-id=zuppa_di_verdure_poco_sodio_condensata --matrix-description-it="Zuppa di verdure in scatola, povera di sodio, condensata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_vegetariana_di_verdure \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Dessert di Gelatina, Dietetico, con Aspartame — preparato 2026-12-14 dal task (347° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gelatina_dessert_dietetica_aspartame` (nuovo, zero occorrenze). FDC ID 169598 "Gelatin desserts, dry mix, reduced calorie, with aspartame, prepared with water" (**SR Legacy**, pagina `getfoodfacts.com/food/gelatin-desserts-dry-mix-reduced-calorie-with-aspartame-prepared-with-water-169598`, FDC confermato esplicitamente). **17/17 nutrienti**, quasi tutti bassi/nulli: energia 20,0kcal/100g, proteine 0,83g, carboidrati 4,22g, calcio 3,00mg, sodio 48,0mg, fosforo 68,0mg, resto esplicito a 0.
+- **Analogia**: `food_brodo_di_pollo` (eseguito; prodotto animale fortemente diluito, profilo nutrizionale minimo coerente con gelatina di collagene disciolta in acqua). **Categoria dieta**: `meat_fish` (proteine 0,83g confermano gelatina animale — a differenza delle caramelle gommose a base di amido/pectina con proteine 0g, già classificate `plant_non_fruit` nei lotti precedenti: stesso criterio, esito opposto).
+
+```
+npm run add-food -- --fdc-id=169598 --food-id=food_gelatina_dessert_dietetica_aspartame \
+  --name-it="Dessert di Gelatina, Dietetico, con Aspartame" \
+  --matrix-id=gelatina_dessert_dietetica_aspartame --matrix-description-it="Dessert di gelatina, dietetico (ridotto in calorie), con aspartame, preparato con acqua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_brodo_di_pollo \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169598 --food-id=food_gelatina_dessert_dietetica_aspartame \
+  --name-it="Dessert di Gelatina, Dietetico, con Aspartame" \
+  --matrix-id=gelatina_dessert_dietetica_aspartame --matrix-description-it="Dessert di gelatina, dietetico (ridotto in calorie), con aspartame, preparato con acqua" \
+  --baseline-cooking-state=raw --analogy-food-id=food_brodo_di_pollo \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Bevanda Root Beer, Gassata — preparato 2026-12-14 dal task (347° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_root_beer` (nuovo, zero occorrenze). FDC ID 171871 "Beverages, carbonated, root beer" (**SR Legacy**, pagina `fdc.nal.usda.gov/food-details/171871/nutrients` citata esplicitamente su foodstruct.com, FDC confermato). **17/17 nutrienti**, quasi tutti espliciti a 0: energia 41kcal/100g, carboidrati 11g, calcio 5mg, ferro 0,05mg, sodio 13mg, zinco 0,07mg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito; stessa convenzione delle altre bevande gassate dei lotti precedenti). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=171871 --food-id=food_bevanda_root_beer \
+  --name-it="Bevanda Root Beer, Gassata" \
+  --matrix-id=bevanda_root_beer --matrix-description-it="Bevanda root beer, gassata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171871 --food-id=food_bevanda_root_beer \
+  --name-it="Bevanda Root Beer, Gassata" \
+  --matrix-id=bevanda_root_beer --matrix-description-it="Bevanda root beer, gassata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Acqua Tonica, Gassata — preparato 2026-12-14 dal task (347° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_acqua_tonica` (nuovo, zero occorrenze). FDC ID 171869 "Beverages, carbonated, tonic water" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-carbonated-tonic-water-171869`, FDC confermato esplicitamente). **17/17 nutrienti**, quasi tutti espliciti a 0: energia 34,0kcal/100g, carboidrati 8,80g, calcio 1,00mg, sodio 12,0mg, zinco 0,10mg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguito). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=171869 --food-id=food_bevanda_acqua_tonica \
+  --name-it="Acqua Tonica, Gassata" \
+  --matrix-id=bevanda_acqua_tonica --matrix-description-it="Acqua tonica, gassata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171869 --food-id=food_bevanda_acqua_tonica \
+  --name-it="Acqua Tonica, Gassata" \
+  --matrix-id=bevanda_acqua_tonica --matrix-description-it="Acqua tonica, gassata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Gomme Vegetali di Semi (Carrube, Guar) — preparato 2026-12-14 dal task (347° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gomme_vegetali_semi` (nuovo, zero occorrenze). FDC ID 169045 "Gums, seed gums (includes locust bean, guar)" (**SR Legacy**, pagina `getfoodfacts.com/food/gums-seed-gums-includes-locust-bean-guar-169045`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 332kcal/100g, proteine 4,60g, grassi 0,50g, carboidrati 77,3g (fibra 77,3g, coerente con un addensante a fibra solubile pura), calcio 294mg, sodio 125mg, resto esplicito a 0.
+- **Analogia**: `food_sciroppo_di_mais_raw` (eseguito; stesso schema già usato per ingredienti vegetali semplici a bassa densità di micronutrienti). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=169045 --food-id=food_gomme_vegetali_semi \
+  --name-it="Gomme Vegetali di Semi (Carrube, Guar)" \
+  --matrix-id=gomme_vegetali_semi --matrix-description-it="Gomme vegetali di semi, addensanti (carrube, guar)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169045 --food-id=food_gomme_vegetali_semi \
+  --name-it="Gomme Vegetali di Semi (Carrube, Guar)" \
+  --matrix-id=gomme_vegetali_semi --matrix-description-it="Gomme vegetali di semi, addensanti (carrube, guar)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+
 ### Cracker al Formaggio, tipo regular — preparato 2026-12-14 dal task (346° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_cracker_al_formaggio` (nuovo, zero occorrenze — voce rappresentativa del gruppo "crackers, cheese"; le varianti di trim/sale/farcitura vanno in coda come ⚠). FDC ID 174975 "Crackers, cheese, regular" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-cheese-regular-174975`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 489kcal/100g, proteine 10,9g, grassi 22,7g, carboidrati 59,4g, fibra 2,30g, calcio 136mg, ferro 4,88mg, sodio 973mg, zinco 1,19mg, folato 152µg, B12 0,34µg (conferma presenza di formaggio/latticini).
