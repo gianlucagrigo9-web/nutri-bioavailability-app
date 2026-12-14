@@ -191,6 +191,28 @@ npm run add-food -- --fdc-id=173020 --food-id=food_cereale_honey_bunches_oats_ca
 
 ---
 
+### DOMINO'S 14" Cheese Pizza, Classic Hand-Tossed Crust — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_dominos_formaggio_hand_tossed` (nuovo, zero occorrenze). FDC ID 173282 "DOMINO'S 14\" Cheese Pizza, Classic Hand-Tossed Crust" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/173282/wt1` — FDC nel path URL, nome corrispondente esatto, porzione dichiarata "108g whole recipe", convertita a 100g). **11/17 nutrienti**: energia 257kcal/100g, proteine 10,8g, grassi 9,00g, carboidrati 33,2g, fibra 2,20g, zuccheri 4,00g, calcio 167mg, ferro 2,30mg, potassio 161mg, vitamina C 0,90mg, sodio 523mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_mozzarella` (eseguita; pizza al formaggio = impasto + mozzarella, nessuna carne). **Categoria dieta**: `egg_dairy` (solo formaggio come topping, nessuna carne — vegetariano SÌ, vegano NO). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173282 --food-id=food_pizza_dominos_formaggio_hand_tossed \
+  --name-it="Pizza al Formaggio Domino's 14 pollici, Crosta Classica Hand-Tossed" \
+  --matrix-id=pizza_dominos_formaggio_hand_tossed --matrix-description-it="Pizza al formaggio Domino's 14 pollici, crosta classica hand-tossed, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173282 --food-id=food_pizza_dominos_formaggio_hand_tossed \
+  --name-it="Pizza al Formaggio Domino's 14 pollici, Crosta Classica Hand-Tossed" \
+  --matrix-id=pizza_dominos_formaggio_hand_tossed --matrix-description-it="Pizza al formaggio Domino's 14 pollici, crosta classica hand-tossed, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
