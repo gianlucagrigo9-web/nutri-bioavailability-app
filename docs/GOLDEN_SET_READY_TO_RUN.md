@@ -168,6 +168,28 @@ npm run add-food -- --fdc-id=174859 --food-id=food_limonata_in_polvere_preparata
 
 ---
 
+### Acqua in Bottiglia, Non Gassata, EVIAN — preparato 2026-12-14 dal task (353° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_acqua_evian` (nuovo, zero occorrenze). FDC ID 171922 "Beverages, water, bottled, non-carbonated, EVIAN" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-water-bottled-non-carbonated-evian-171922` dedicata, FDC confermato esplicitamente). **11/17 nutrienti** (mancano fibra, selenio, folato, B12, vitamina C, vitamina K singolarmente — non riportati sulla pagina): energia 0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 0g esplicito, calcio 8,00mg, ferro 0mg esplicito, magnesio 2,00mg, zinco 0mg esplicito, rame 0mg esplicito, sodio 0mg esplicito.
+- **Analogia**: `food_acqua_di_cocco_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (acqua minerale naturale non gassata, nessun nutriente di origine animale).
+
+```
+npm run add-food -- --fdc-id=171922 --food-id=food_acqua_evian \
+  --name-it="Acqua in Bottiglia, Non Gassata, EVIAN" \
+  --matrix-id=acqua_evian --matrix-description-it="Acqua minerale naturale non gassata in bottiglia, marca EVIAN" \
+  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171922 --food-id=food_acqua_evian \
+  --name-it="Acqua in Bottiglia, Non Gassata, EVIAN" \
+  --matrix-id=acqua_evian --matrix-description-it="Acqua minerale naturale non gassata in bottiglia, marca EVIAN" \
+  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bevanda di Succo d'Uva, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_succo_uva` (nuovo, zero occorrenze). FDC ID 173213 "Beverages, grape juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 57,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 14,6g, fibra 0,10g, calcio 7,00mg, ferro 0,13mg, sodio 9,00mg, zinco 0,030mg, folato 1,00µg, B12 0µg esplicito, vitC 26,5mg.**
