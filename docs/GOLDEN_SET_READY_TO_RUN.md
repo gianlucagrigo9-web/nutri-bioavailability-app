@@ -14,6 +14,30 @@
 
 ---
 
+### Cereals ready-to-eat, POST, GREAT GRAINS Crunchy Pecan Cereal — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_great_grains_pecan_post` (nuovo, zero occorrenze). FDC ID 169862 "Cereals ready-to-eat, POST, GREAT GRAINS Crunchy Pecan Cereal" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-post-great-grains-crunchy-pecan-cereal-169862` dedicata, FDC confermato). **17/17 nutrienti**: energia 403kcal/100g, proteine 9,00g, grassi 10,5g, carboidrati 73,0g, fibra 9,70g, zuccheri 15,4g, calcio 39,0mg, ferro 17,3mg, potassio 337mg, magnesio 98,0mg, zinco 2,30mg, folato 192µg (314µg DFE), B12 2,90µg, vitamina C 0,20mg, vitamina A 430µg RAE, selenio 41,8µg, sodio 287mg. Ferro/B12/folato/vitamina A a dosi di fortificazione industriale tipiche dei cereali da colazione arricchiti, non da ingredienti animali (nessun latticino/uovo in ricetta — solo cereali integrali e pecan).
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito, fortificazione sintetica non implica categoria animale). **Categoria dieta**: `plant_non_fruit` (cereali integrali e noci pecan, nessun latticino/uovo/miele). `baseline-cooking-state=raw` (pronto al consumo, non richiede cottura), `botanical-family=Poaceae` (base cerealicola prevalente), `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=169862 --food-id=food_cereale_great_grains_pecan_post \
+  --name-it="Cereale da Colazione Integrale con Pecan, Great Grains Crunchy Pecan (Post)" \
+  --matrix-id=cereale_great_grains_pecan_post --matrix-description-it="Cereale da colazione integrale croccante con noci pecan, Great Grains Crunchy Pecan" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169862 --food-id=food_cereale_great_grains_pecan_post \
+  --name-it="Cereale da Colazione Integrale con Pecan, Great Grains Crunchy Pecan (Post)" \
+  --matrix-id=cereale_great_grains_pecan_post --matrix-description-it="Cereale da colazione integrale croccante con noci pecan, Great Grains Crunchy Pecan" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, cereal, rice, prepared with whole milk — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_riso_babyfood_latte_intero` (nuovo, zero occorrenze). FDC ID 172299 "Babyfood, cereal, rice, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-rice-prepared-with-whole-milk-172299` dedicata, FDC confermato). **17/17 nutrienti**: energia 85,0kcal/100g, proteine 3,45g, grassi 3,38g, carboidrati 10,3g, fibra 0g, zuccheri 4,87g, calcio 168mg, ferro 3,63mg, potassio 151mg, magnesio 25,0mg, zinco 0,49mg, folato 6,00µg, B12 0,41µg, vitamina C 0,20mg, vitamina A 42,0µg RAE, selenio 4,30µg, sodio 42,0mg. B12 e vitamina A presenti coerenti con il latte intero aggiunto nella preparazione.
