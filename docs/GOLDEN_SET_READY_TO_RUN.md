@@ -14,6 +14,28 @@
 
 ---
 
+### Babyfood, cereal, rice, with honey, prepared with whole milk — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_riso_miele_babyfood_latte` (nuovo, zero occorrenze). FDC ID 172300 "Babyfood, cereal, rice, with honey, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-rice-with-honey-prepared-with-whole-milk-172300` dedicata, FDC confermato). **14/17 nutrienti**: energia 115kcal/100g, proteine 3,90g, grassi 3,30g, carboidrati 17,1g, calcio 291mg, ferro 10,8mg, potassio 141mg, magnesio 45,0mg, zinco 0,65mg, folato 8,00µg, B12 0,30µg, vitamina C 0mg, vitamina A 21,0µg RAE, sodio 49,0mg. Mancano fibra, zuccheri, selenio (non dichiarati dalla fonte). B12 e vitamina A presenti coerenti con il latte intero aggiunto nella preparazione; contiene inoltre miele.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguita; stesso criterio già usato per ricette con latte — B12 non nullo indica latticino). **Categoria dieta**: `egg_dairy` (latte intero e miele nella preparazione, entrambi coerenti con la stessa categoria — vegetariano SÌ, vegano NO). `baseline-cooking-state=cooked` (preparato/pronto al consumo).
+
+```
+npm run add-food -- --fdc-id=172300 --food-id=food_cereale_riso_miele_babyfood_latte \
+  --name-it="Cereale per Bambini al Riso con Miele, Preparato con Latte Intero" \
+  --matrix-id=cereale_riso_miele_babyfood_latte --matrix-description-it="Cereale per bambini al riso con miele, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172300 --food-id=food_cereale_riso_miele_babyfood_latte \
+  --name-it="Cereale per Bambini al Riso con Miele, Preparato con Latte Intero" \
+  --matrix-id=cereale_riso_miele_babyfood_latte --matrix-description-it="Cereale per bambini al riso con miele, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Babyfood, cereal, whole wheat, with apples, dry fortified — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_grano_integrale_mela_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171359 "Babyfood, cereal, whole wheat, with apples, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-whole-wheat-with-apples-dry-fortified-171359` dedicata, FDC confermato). **17/17 nutrienti**: energia 402kcal/100g, proteine 6,60g, grassi 4,80g, carboidrati 83,2g, fibra 6,70g, zuccheri 26,7g, calcio 600mg, ferro 45,0mg, potassio 500mg, magnesio 140mg, zinco 2,60mg, folato 166µg (265µg DFE), B12 3,33µg, vitamina C 58,3mg, vitamina A 0µg, selenio 64,7µg, sodio 66,0mg. Ferro/calcio/B12/folato a dosi di fortificazione industriale tipiche dei cereali per l'infanzia, non da ingredienti animali (grano integrale e mela, nessun latticino/uovo).
