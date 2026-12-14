@@ -256,6 +256,28 @@ npm run add-food -- --fdc-id=174175 --food-id=food_bevanda_verdura_frutta_vitami
 
 ---
 
+### Bevanda Gassata, Cream Soda — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_gassata_cream_soda` (nuovo, zero occorrenze). FDC ID 173199 "Carbonated beverage, cream soda" (**SR Legacy**, pagina `getfoodfacts.com/food/carbonated-beverage-cream-soda-173199` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 51,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 13,3g, fibra 0g esplicito, zuccheri 13,3g, calcio 5,00mg, ferro 0,050mg, potassio 1,00mg, magnesio 1,00mg, zinco 0,070mg, vitamina C 0mg esplicito, folato 0µg esplicito, B12 0µg esplicito, vitamina A 0µg esplicito, sodio 12,0mg.
+- **Analogia**: `food_zucchero_di_canna_raw` (verificata in `lotti_alimenti/lotto_7[0-3]_applica.txt`; bevanda a base prevalentemente di acqua, zucchero e aromi, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit` (bevanda gassata zuccherata, tutti i marcatori animali esplicitamente nulli).
+
+```
+npm run add-food -- --fdc-id=173199 --food-id=food_bevanda_gassata_cream_soda \
+  --name-it="Bevanda Gassata, Cream Soda" \
+  --matrix-id=bevanda_gassata_cream_soda --matrix-description-it="Bevanda gassata aromatizzata tipo cream soda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173199 --food-id=food_bevanda_gassata_cream_soda \
+  --name-it="Bevanda Gassata, Cream Soda" \
+  --matrix-id=bevanda_gassata_cream_soda --matrix-description-it="Bevanda gassata aromatizzata tipo cream soda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
