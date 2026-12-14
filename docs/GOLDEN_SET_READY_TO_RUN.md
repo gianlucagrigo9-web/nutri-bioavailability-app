@@ -257,6 +257,28 @@ npm run add-food -- --fdc-id=172043 --food-id=food_pizza_dominos_formaggio_crost
 
 ---
 
+### Cereals ready-to-eat, POST SELECTS Blueberry Morning — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_blueberry_morning_post` (nuovo, zero occorrenze). FDC ID 173919 "Cereals ready-to-eat, POST SELECTS Blueberry Morning" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-post-selects-blueberry-morning-173919` dedicata, FDC confermato). **17/17 nutrienti**: energia 395kcal/100g, proteine 6,50g, grassi 5,30g, carboidrati 81,6g, fibra 4,70g, zuccheri 29,2g, calcio 41,0mg, ferro 3,30mg, potassio 195mg, magnesio 57,0mg, zinco 1,60mg, vitamina C 0,90mg, folato 182µg (296µg DFE), B12 2,70µg, vitamina A 400µg, sodio 341mg, selenio 16,7µg. Ferro/folato/B12/vitamina A tutti a dosi di fortificazione industriale, coerenti con cereale da colazione fortificato.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito). **Categoria dieta**: `plant_non_fruit` (cereale da colazione con mirtilli disidratati, nessun latticino/uovo). `baseline-cooking-state=raw` (secco, pronto al consumo).
+
+```
+npm run add-food -- --fdc-id=173919 --food-id=food_cereale_blueberry_morning_post \
+  --name-it="Cereale da Colazione Fortificato, Blueberry Morning (Post)" \
+  --matrix-id=cereale_blueberry_morning_post --matrix-description-it="Cereale da colazione fortificato con mirtilli, Blueberry Morning Post" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173919 --food-id=food_cereale_blueberry_morning_post \
+  --name-it="Cereale da Colazione Fortificato, Blueberry Morning (Post)" \
+  --matrix-id=cereale_blueberry_morning_post --matrix-description-it="Cereale da colazione fortificato con mirtilli, Blueberry Morning Post" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
