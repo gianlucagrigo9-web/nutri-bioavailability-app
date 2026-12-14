@@ -14,6 +14,228 @@
 
 ---
 
+### Muffin al Mais, Dry Mix, Preparato — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_muffin_mais_dry_mix_prepared` (nuovo, zero occorrenze). FDC ID 175003 "Muffins, corn, dry mix, prepared" (**SR Legacy**, pagina `getfoodfacts.com/food/muffins-corn-dry-mix-prepared-175003` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (mancano zuccheri, non dichiarati sulla fonte): energia 321kcal/100g, proteine 7,40g, grassi 10,2g, carboidrati 49,1g, fibra 2,40g, calcio 75,0mg, ferro 1,94mg, potassio 131mg, magnesio 21,0mg, zinco 0,64mg, vitamina C 0,10mg, folato 57,0µg, B12 0,16µg, vitamina A 41,0µg, sodio 795mg, selenio 15,2µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (verificata in `lotti_alimenti/lotto_19_applica.txt`, eseguito; stesso criterio già usato per il muffin al mais da ricetta nel 356° lotto). **Categoria dieta**: `egg_dairy` (muffin da dry mix con latte/uovo — B12 0,16µg conferma latticini).
+
+```
+npm run add-food -- --fdc-id=175003 --food-id=food_muffin_mais_dry_mix_prepared \
+  --name-it="Muffin al Mais, Dry Mix, Preparato" \
+  --matrix-id=muffin_mais_dry_mix_prepared --matrix-description-it="Muffin al mais, dry mix, preparato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175003 --food-id=food_muffin_mais_dry_mix_prepared \
+  --name-it="Muffin al Mais, Dry Mix, Preparato" \
+  --matrix-id=muffin_mais_dry_mix_prepared --matrix-description-it="Muffin al mais, dry mix, preparato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Budino al Rennina, Cioccolato, Dry Mix, Preparato con Latte Intero — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_rennin_cioccolato_latte_intero` (nuovo, zero occorrenze). FDC ID 169617 "Rennin, chocolate, dry mix, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/rennin-chocolate-dry-mix-prepared-with-whole-milk-169617` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (mancano zuccheri, dichiarati "non dichiarati" sulla fonte): energia 96,0kcal/100g, proteine 3,20g, grassi 3,34g, carboidrati 13,3g, fibra 0,50g, calcio 124mg, ferro 0,30mg, potassio 179mg, magnesio 20,0mg, zinco 0,50mg, vitamina C 0,80mg, folato 5,00µg, B12 0,32µg, vitamina A 27,0µg, sodio 51,0mg, selenio 2,10µg.
+- **Analogia**: `food_latte_condensato_raw` (verificata in `lotti_alimenti/lotto_15_applica.txt`, eseguito; stesso criterio già usato per il budino alla vaniglia nel 356° lotto — dessert denso a base di latte). **Categoria dieta**: `egg_dairy` (dessert al rennina con latte intero — B12 0,32µg conferma latticini).
+
+```
+npm run add-food -- --fdc-id=169617 --food-id=food_rennin_cioccolato_latte_intero \
+  --name-it="Budino al Rennina, Cioccolato, Dry Mix, Preparato con Latte Intero" \
+  --matrix-id=rennin_cioccolato_latte_intero --matrix-description-it="Budino al rennina, cioccolato, dry mix, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169617 --food-id=food_rennin_cioccolato_latte_intero \
+  --name-it="Budino al Rennina, Cioccolato, Dry Mix, Preparato con Latte Intero" \
+  --matrix-id=rennin_cioccolato_latte_intero --matrix-description-it="Budino al rennina, cioccolato, dry mix, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Budino al Rennina, Vaniglia, Dry Mix, Preparato con Latte Intero — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_rennin_vaniglia_latte_intero` (nuovo, zero occorrenze). FDC ID 168793 "Rennin, vanilla, dry mix, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/rennin-vanilla-dry-mix-prepared-with-whole-milk-168793` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (mancano zuccheri, non dichiarati sulla fonte): energia 89,0kcal/100g, proteine 3,03g, grassi 3,07g, carboidrati 12,2g, fibra 0g, calcio 119mg, ferro 0,050mg, potassio 140mg, magnesio 12,0mg, zinco 0,35mg, vitamina C 0,90mg, folato 5,00µg, B12 0,33µg, vitamina A 27,0µg, sodio 46,0mg, selenio 1,90µg.
+- **Analogia**: `food_latte_condensato_raw` (verificata in `lotti_alimenti/lotto_15_applica.txt`, eseguito; stesso criterio della voce al cioccolato sopra). **Categoria dieta**: `egg_dairy` (dessert al rennina con latte intero — B12 0,33µg conferma latticini).
+- **Variante non preparata separatamente**: FDC 168790 "Rennin, vanilla, dry mix, prepared with 2% milk" — stessa ricetta con latte parzialmente scremato, variante di questa voce.
+
+```
+npm run add-food -- --fdc-id=168793 --food-id=food_rennin_vaniglia_latte_intero \
+  --name-it="Budino al Rennina, Vaniglia, Dry Mix, Preparato con Latte Intero" \
+  --matrix-id=rennin_vaniglia_latte_intero --matrix-description-it="Budino al rennina, vaniglia, dry mix, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168793 --food-id=food_rennin_vaniglia_latte_intero \
+  --name-it="Budino al Rennina, Vaniglia, Dry Mix, Preparato con Latte Intero" \
+  --matrix-id=rennin_vaniglia_latte_intero --matrix-description-it="Budino al rennina, vaniglia, dry mix, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Pancake Semplice, Ricetta Casalinga — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pancake_semplice_ricetta` (nuovo, zero occorrenze). FDC ID 175009 "Pancakes, plain, prepared from recipe" (**SR Legacy**, pagina `getfoodfacts.com/food/pancakes-plain-prepared-from-recipe-175009` dedicata, FDC confermato esplicitamente). **15/17 nutrienti** (mancano fibra e zuccheri, dichiarati "non dichiarati" sulla fonte): energia 227kcal/100g, proteine 6,40g, grassi 9,70g, carboidrati 28,3g, calcio 219mg, ferro 1,80mg, potassio 132mg, magnesio 16,0mg, zinco 0,56mg, vitamina C 0,30mg, folato 38,0µg (56,0µg DFE), B12 0,22µg, vitamina A 54,0µg, sodio 439mg, selenio 14,9µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (verificata in `lotti_alimenti/lotto_19_applica.txt`, eseguito; stesso criterio già usato per pancake buttermilk e mirtilli nel 356° lotto). **Categoria dieta**: `egg_dairy` (pancake da ricetta con latte e uovo — B12 0,22µg conferma latticini/uovo).
+- **Variante non preparata separatamente**: FDC 174086 "Pancakes, plain, reduced fat" — stessa ricetta base, variante a ridotto contenuto di grassi, non eseguita separatamente.
+
+```
+npm run add-food -- --fdc-id=175009 --food-id=food_pancake_semplice_ricetta \
+  --name-it="Pancake Semplice, Ricetta Casalinga" \
+  --matrix-id=pancake_semplice_ricetta --matrix-description-it="Pancake semplice, ricetta casalinga" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175009 --food-id=food_pancake_semplice_ricetta \
+  --name-it="Pancake Semplice, Ricetta Casalinga" \
+  --matrix-id=pancake_semplice_ricetta --matrix-description-it="Pancake semplice, ricetta casalinga" \
+  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Sciroppo di Frutta, Aromatizzato — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sciroppo_frutta_aromatizzato` (nuovo, zero occorrenze). FDC ID 167957 "Syrup, fruit flavored" (**SR Legacy**, pagina `getfoodfacts.com/food/syrup-fruit-flavored-167957` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 261kcal/100g, proteine 0g, grassi 0,020g, carboidrati 65,1g, fibra 0g, zuccheri 65,0g, calcio 0mg, ferro 0,030mg, potassio 1,00mg, magnesio 1,00mg, zinco 0,060mg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina A 0µg, sodio 0mg, selenio 0,40µg.
+- **Analogia**: `food_sciroppo_di_mais_raw` (verificata in `lotti_alimenti/lotto_30_applica.txt`, eseguito; stessa matrice di sciroppo zuccherino liquido). **Categoria dieta**: `plant_non_fruit` (sciroppo zuccherino aromatizzato, nessun nutriente di origine animale).
+
+```
+npm run add-food -- --fdc-id=167957 --food-id=food_sciroppo_frutta_aromatizzato \
+  --name-it="Sciroppo di Frutta, Aromatizzato" \
+  --matrix-id=sciroppo_frutta_aromatizzato --matrix-description-it="Sciroppo di frutta, aromatizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167957 --food-id=food_sciroppo_frutta_aromatizzato \
+  --name-it="Sciroppo di Frutta, Aromatizzato" \
+  --matrix-id=sciroppo_frutta_aromatizzato --matrix-description-it="Sciroppo di frutta, aromatizzato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Sciroppo di Malto — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sciroppo_malto` (nuovo, zero occorrenze). FDC ID 169660 "Syrups, malt" (**SR Legacy**, pagina `getfoodfacts.com/food/syrups-malt-169660` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 318kcal/100g, proteine 6,20g, grassi 0g, carboidrati 71,3g, fibra 0g, zuccheri 71,3g, calcio 61,0mg, ferro 0,96mg, potassio 320mg, magnesio 72,0mg, zinco 0,14mg, vitamina C 0mg, folato 12,0µg, B12 0µg, vitamina A 0µg, sodio 35,0mg, selenio 12,3µg.
+- **Analogia**: `food_sciroppo_di_mais_raw` (verificata in `lotti_alimenti/lotto_30_applica.txt`, eseguito; stessa matrice di sciroppo zuccherino derivato da cereale). **Categoria dieta**: `plant_non_fruit` (sciroppo di malto d'orzo, nessun ingrediente animale, B12 0µg).
+
+```
+npm run add-food -- --fdc-id=169660 --food-id=food_sciroppo_malto \
+  --name-it="Sciroppo di Malto" \
+  --matrix-id=sciroppo_malto --matrix-description-it="Sciroppo di malto" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169660 --food-id=food_sciroppo_malto \
+  --name-it="Sciroppo di Malto" \
+  --matrix-id=sciroppo_malto --matrix-description-it="Sciroppo di malto" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Sciroppo da Tavola per Pancake — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sciroppo_tavola_pancake` (nuovo, zero occorrenze). FDC ID 169578 "Syrups, table blends, pancake" (**SR Legacy**, pagina `getfoodfacts.com/food/syrups-tableblends-pancake` dedicata — pagina foodstruct.com con riferimento FDC 169578 nella sezione fonti, confermato esplicitamente). **16/17 nutrienti** (selenio 0µg dichiarato, zuccheri riportato in modo incoerente fra tabella e etichetta ma presente): energia 234kcal/100g, proteine 0g, grassi 0g, carboidrati 61g, fibra 0g, zuccheri 21g, calcio 3mg, ferro 0,03mg, potassio 15mg, magnesio 2mg, zinco 0,08mg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina A 0µg, sodio 82mg, selenio 0µg.
+- **Analogia**: `food_sciroppo_di_mais_raw` (verificata in `lotti_alimenti/lotto_30_applica.txt`, eseguito; stessa matrice di sciroppo zuccherino misto). **Categoria dieta**: `plant_non_fruit` (sciroppo da tavola a base di zuccheri/sciroppo di mais, nessun ingrediente animale).
+- **Varianti non preparate separatamente** (stessa famiglia "table blends pancake", nutrienti sostanzialmente analoghi): FDC 169577 (reduced-calorie), FDC 168838 (con 2% sciroppo d'acero), FDC 170646 (con 2% sciroppo d'acero e potassio aggiunto), FDC 167584 (con burro), FDC 168839 (blend di mais/raffinato/zucchero, senza acero).
+
+```
+npm run add-food -- --fdc-id=169578 --food-id=food_sciroppo_tavola_pancake \
+  --name-it="Sciroppo da Tavola per Pancake" \
+  --matrix-id=sciroppo_tavola_pancake --matrix-description-it="Sciroppo da tavola per pancake" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169578 --food-id=food_sciroppo_tavola_pancake \
+  --name-it="Sciroppo da Tavola per Pancake" \
+  --matrix-id=sciroppo_tavola_pancake --matrix-description-it="Sciroppo da tavola per pancake" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Sciroppo di Cioccolato, HERSHEY'S Senza Zucchero — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sciroppo_cioccolato_hershey_sugar_free` (nuovo, zero occorrenze). FDC ID 170677 "Syrups, chocolate, HERSHEY'S Sugar free, Genuine Chocolate Flavored, Lite Syrup" (**SR Legacy**, pagina `getfoodfacts.com/food/syrups-chocolate-hersheys-sugar-free-genuine-chocolate-flavored-lite-syrup-170677` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 43,0kcal/100g, proteine 2,87g, grassi 2,03g, carboidrati 14,2g, fibra 2,90g, zuccheri 0,27g, calcio 0mg, ferro 2,06mg, potassio 388mg, magnesio 74,0mg, zinco 0,99mg, vitamina C 0mg, folato 5,00µg, B12 0µg, vitamina A 0µg, sodio 343mg, selenio 2,00µg.
+- **Analogia**: `food_cacao_amaro_raw` (verificata in `lotti_alimenti/lotto_03_applica.txt`, eseguito; stessa matrice a base di cacao, nessun latticino). **Categoria dieta**: `plant_non_fruit` (sciroppo di cacao senza zucchero, calcio 0mg e B12 0µg escludono latticini).
+
+```
+npm run add-food -- --fdc-id=170677 --food-id=food_sciroppo_cioccolato_hershey_sugar_free \
+  --name-it="Sciroppo di Cioccolato, HERSHEY'S Senza Zucchero" \
+  --matrix-id=sciroppo_cioccolato_hershey_sugar_free --matrix-description-it="Sciroppo di cioccolato, HERSHEY'S senza zucchero" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cacao_amaro_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170677 --food-id=food_sciroppo_cioccolato_hershey_sugar_free \
+  --name-it="Sciroppo di Cioccolato, HERSHEY'S Senza Zucchero" \
+  --matrix-id=sciroppo_cioccolato_hershey_sugar_free --matrix-description-it="Sciroppo di cioccolato, HERSHEY'S senza zucchero" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cacao_amaro_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Pasta Fillo (Phyllo Dough) — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pasta_fillo_phyllo` (nuovo, zero occorrenze). FDC ID 172791 "Phyllo dough" (**SR Legacy**, pagina `getfoodfacts.com/food/phyllo-dough-172791` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 299kcal/100g, proteine 7,10g, grassi 6,00g, carboidrati 52,6g, fibra 1,90g, zuccheri 0,18g, calcio 11,0mg, ferro 3,21mg, potassio 74,0mg, magnesio 15,0mg, zinco 0,49mg, vitamina C 0mg, folato 88,0µg, B12 0µg, vitamina A 0µg, sodio 483mg, selenio 23,3µg.
+- **Analogia**: `food_farina_pane_raw` (verificata in `lotti_alimenti/lotto_48_applica.txt`, eseguito; stessa matrice di impasto a base di farina di frumento). **Categoria dieta**: `plant_non_fruit` (impasto di farina/acqua/olio, B12 0µg e vitamina A 0µg escludono uovo/latticini).
+
+```
+npm run add-food -- --fdc-id=172791 --food-id=food_pasta_fillo_phyllo \
+  --name-it="Pasta Fillo (Phyllo Dough)" \
+  --matrix-id=pasta_fillo_phyllo --matrix-description-it="Pasta fillo (phyllo dough)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172791 --food-id=food_pasta_fillo_phyllo \
+  --name-it="Pasta Fillo (Phyllo Dough)" \
+  --matrix-id=pasta_fillo_phyllo --matrix-description-it="Pasta fillo (phyllo dough)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Whiskey Sour Mix, Imbottigliato (con Potassio e Sodio Aggiunti) — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_whiskey_sour_mix_imbottigliato` (nuovo, zero occorrenze). FDC ID 173661 "Whiskey sour mix, bottled, with added potassium and sodium" (**SR Legacy**, pagina `getfoodfacts.com/food/whiskey-sour-mix-bottled-with-added-potassium-and-sodium-173661` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (zuccheri non dichiarati sulla fonte): energia 84,0kcal/100g, proteine 0,10g, grassi 0,10g, carboidrati 21,4g, fibra 0g, calcio 2,00mg, ferro 0,11mg, potassio 7,00mg, magnesio 1,00mg, zinco 0,070mg, vitamina C 2,70mg, folato 0µg, B12 0µg, vitamina A 1,00µg, sodio 33,0mg, selenio 0,10µg.
+- **Analogia**: `food_succo_di_limone_raw` (verificata in `lotti_alimenti/lotto_10_applica.txt`, eseguito; mix a base di succo di limone/lime zuccherato). **Categoria dieta**: `plant_non_fruit` (mix analcolico per cocktail a base di succo di agrumi e zucchero, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=173661 --food-id=food_whiskey_sour_mix_imbottigliato \
+  --name-it="Whiskey Sour Mix, Imbottigliato (con Potassio e Sodio Aggiunti)" \
+  --matrix-id=whiskey_sour_mix_imbottigliato --matrix-description-it="Whiskey sour mix, imbottigliato, con potassio e sodio aggiunti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173661 --food-id=food_whiskey_sour_mix_imbottigliato \
+  --name-it="Whiskey Sour Mix, Imbottigliato (con Potassio e Sodio Aggiunti)" \
+  --matrix-id=whiskey_sour_mix_imbottigliato --matrix-description-it="Whiskey sour mix, imbottigliato, con potassio e sodio aggiunti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+
 ### Sciroppo di Cioccolato, HERSHEY'S Lite — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_sciroppo_cioccolato_hershey_lite` (nuovo, zero occorrenze). FDC ID 168834 "Syrups, chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup" (**SR Legacy**, pagina `getfoodfacts.com/food/syrups-chocolate-hersheys-genuine-chocolate-flavored-lite-syrup-168834` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 153kcal/100g, proteine 1,40g, grassi 0,97g, carboidrati 34,6g, fibra 0g, zuccheri 28,6g, calcio 11,0mg, ferro 0mg, potassio 187mg, magnesio 36,0mg, zinco 0,48mg, vitamina C 0mg, folato 2,00µg, B12 0µg, vitamina A 0µg, sodio 100mg, selenio 1,20µg.
