@@ -14,6 +14,292 @@
 
 ---
 
+### Toppings, Ananas (da Sciroppo) — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_topping_ananas` (nuovo, zero occorrenze). FDC ID 169665 "Toppings, pineapple" (**SR Legacy**, pagina `getfoodfacts.com/food/toppings-pineapple-169665` dedicata, FDC confermato). **17/17 nutrienti**: energia 253kcal/100g, proteine 0,10g, grassi 0,10g, carboidrati 66,4g, fibra 0,40g, zuccheri 21,0g, calcio 6,00mg, ferro 0,12mg, potassio 43,0mg, magnesio 6,00mg, zinco 0,050mg, vitamina C 3,10mg, folato 2,00µg, B12 0µg, vitamina A 1,00µg, sodio 42,0mg, selenio 0,70µg.
+- **Analogia**: `food_ananas_in_scatola` (eseguita, `esito_lotto_18_applica.txt`; stessa matrice ananas+sciroppo). **Categoria dieta**: `plant_non_fruit` (topping/conserva a base di frutta e sciroppo, non frutta fresca in senso PRD §4.9).
+
+```
+npm run add-food -- --fdc-id=169665 --food-id=food_topping_ananas \
+  --name-it="Toppings, Ananas (da Sciroppo)" \
+  --matrix-id=topping_ananas --matrix-description-it="Topping di ananas in sciroppo" \
+  --baseline-cooking-state=canned --analogy-food-id=food_ananas_in_scatola --botanical-family=Bromeliaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169665 --food-id=food_topping_ananas \
+  --name-it="Toppings, Ananas (da Sciroppo)" \
+  --matrix-id=topping_ananas --matrix-description-it="Topping di ananas in sciroppo" \
+  --baseline-cooking-state=canned --analogy-food-id=food_ananas_in_scatola --botanical-family=Bromeliaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta di Mirtilli, Commerciale — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_mirtilli_commerciale` (nuovo, zero occorrenze). FDC ID 172778 "Pie, blueberry, commercially prepared" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-blueberry-commercially-prepared-172778` dedicata, FDC confermato). **17/17 nutrienti**: energia 232kcal/100g, proteine 1,80g, grassi 10,0g, carboidrati 34,9g, fibra 1,00g, zuccheri 9,89g, calcio 8,00mg, ferro 0,30mg, potassio 50,0mg, magnesio 5,00mg, zinco 0,16mg, vitamina C 2,70mg, folato 27,0µg, B12 0,010µg, vitamina A 44,0µg, sodio 287mg, selenio 1,40µg.
+- **Analogia**: `food_mirtilli_raw` (eseguita, `esito_lotto_02_applica.txt`; ripieno di mirtilli, tratto distintivo del dolce). **Categoria dieta**: `plant_non_fruit` (torta con crosta di farina e ripieno di frutta, B12/vitA tracce da crosta, nessun custard a uovo/latte).
+
+```
+npm run add-food -- --fdc-id=172778 --food-id=food_torta_mirtilli_commerciale \
+  --name-it="Torta di Mirtilli, Commerciale" \
+  --matrix-id=torta_mirtilli_commerciale --matrix-description-it="Torta di mirtilli, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172778 --food-id=food_torta_mirtilli_commerciale \
+  --name-it="Torta di Mirtilli, Commerciale" \
+  --matrix-id=torta_mirtilli_commerciale --matrix-description-it="Torta di mirtilli, commerciale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_mirtilli_raw --botanical-family=Ericaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta di Ciliegie, da Ricetta — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_ciliegie_da_ricetta` (nuovo, zero occorrenze). FDC ID 172781 "Pie, cherry, prepared from recipe" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-cherry-prepared-from-recipe-172781` dedicata, FDC confermato). **15/17 nutrienti** (fibra e zuccheri non dichiarati nella scheda): energia 270kcal/100g, proteine 2,80g, grassi 12,2g, calcio 10,0mg, ferro 1,85mg, potassio 77,0mg, magnesio 9,00mg, zinco 0,20mg, vitamina C 1,00mg, folato 27,0µg, B12 0µg, vitamina A 29,0µg, sodio 191mg, selenio 7,80µg, carboidrati 38,5g.
+- **Analogia**: `food_ciliegie_acide_raw` (eseguita, `esito_lotto_64_applica.txt`; ciliegie acide tipiche per torta da forno). **Categoria dieta**: `plant_non_fruit` (crosta+ripieno frutta, B12 0, vitA traccia da crosta).
+
+```
+npm run add-food -- --fdc-id=172781 --food-id=food_torta_ciliegie_da_ricetta \
+  --name-it="Torta di Ciliegie, da Ricetta" \
+  --matrix-id=torta_ciliegie_da_ricetta --matrix-description-it="Torta di ciliegie, da ricetta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_ciliegie_acide_raw --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172781 --food-id=food_torta_ciliegie_da_ricetta \
+  --name-it="Torta di Ciliegie, da Ricetta" \
+  --matrix-id=torta_ciliegie_da_ricetta --matrix-description-it="Torta di ciliegie, da ricetta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_ciliegie_acide_raw --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta di Limone Meringata, da Ricetta — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_limone_meringata_da_ricetta` (nuovo, zero occorrenze — diverso da `food_torta_limone_meringata_commerciale` già pronto, FDC diverso). FDC ID 175018 "Pie, lemon meringue, prepared from recipe" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-lemon-meringue-prepared-from-recipe-175018` dedicata, FDC confermato). **15/17 nutrienti** (fibra dichiarata "not declared" sulla scheda pur mostrando 0, zuccheri non dichiarati): energia 285kcal/100g, proteine 3,80g, grassi 12,9g, carboidrati 39,1g, calcio 12,0mg, ferro 1,00mg, potassio 65,0mg, magnesio 6,00mg, zinco 0,28mg, vitamina C 3,30mg, folato 25,0µg, B12 0,12µg, vitamina A 43,0µg, sodio 242mg, selenio 11,6µg.
+- **Analogia**: `food_tuorlo_uovo_raw` (eseguita, `esito_lotto_13_applica.txt`; ripieno tipo custard al limone con tuorlo, B12 0,12µg e vitA 43µg coerenti con uovo). **Categoria dieta**: `egg_dairy` (meringa+ripieno a base di uovo).
+
+```
+npm run add-food -- --fdc-id=175018 --food-id=food_torta_limone_meringata_da_ricetta \
+  --name-it="Torta di Limone Meringata, da Ricetta" \
+  --matrix-id=torta_limone_meringata_da_ricetta --matrix-description-it="Torta di limone meringata, da ricetta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175018 --food-id=food_torta_limone_meringata_da_ricetta \
+  --name-it="Torta di Limone Meringata, da Ricetta" \
+  --matrix-id=torta_limone_meringata_da_ricetta --matrix-description-it="Torta di limone meringata, da ricetta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta di Pecan, da Ricetta — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_pecan_da_ricetta` (nuovo, zero occorrenze). FDC ID 172786 "Pie, pecan, prepared from recipe" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-pecan-prepared-from-recipe-172786` dedicata, FDC confermato). **15/17 nutrienti** (fibra e zuccheri non dichiarati): energia 412kcal/100g, proteine 4,90g, grassi 22,2g, carboidrati 52,2g, calcio 32,0mg, ferro 1,48mg, potassio 133mg, magnesio 26,0mg, zinco 1,02mg, vitamina C 0,20mg, folato 26,0µg, B12 0,17µg, vitamina A 82,0µg, sodio 262mg, selenio 12,0µg.
+- **Analogia**: `food_noci_pecan_raw` (eseguita, `esito_lotto_13_applica.txt`; noce pecan, ingrediente distintivo per metà del volume del ripieno). **Categoria dieta**: `egg_dairy` (ripieno a base di sciroppo+uova, B12 0,17µg e vitA 82µg confermano uovo).
+
+```
+npm run add-food -- --fdc-id=172786 --food-id=food_torta_pecan_da_ricetta \
+  --name-it="Torta di Pecan, da Ricetta" \
+  --matrix-id=torta_pecan_da_ricetta --matrix-description-it="Torta di pecan, da ricetta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_noci_pecan_raw --botanical-family=Juglandaceae \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172786 --food-id=food_torta_pecan_da_ricetta \
+  --name-it="Torta di Pecan, da Ricetta" \
+  --matrix-id=torta_pecan_da_ricetta --matrix-description-it="Torta di pecan, da ricetta" \
+  --baseline-cooking-state=baked --analogy-food-id=food_noci_pecan_raw --botanical-family=Juglandaceae \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Torta Fritta, Ripieno di Frutta — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_fritta_frutta` (nuovo, zero occorrenze). FDC ID 172784 "Pie, fried pies, fruit" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-fried-pies-fruit-172784` dedicata, FDC confermato). **17/17 nutrienti**: energia 316kcal/100g, proteine 3,00g, grassi 16,1g, carboidrati 42,6g, fibra 2,60g, zuccheri 21,4g, calcio 22,0mg, ferro 1,22mg, potassio 65,0mg, magnesio 10,0mg, zinco 0,23mg, vitamina C 1,30mg, folato 18,0µg, B12 0,080µg, vitamina A 5,00µg, sodio 333mg, selenio 2,40µg.
+- **Analogia**: `food_farina_pane_raw` (eseguita, `esito_lotto_48_applica.txt`; frutta non specificata nel nome FDC, matrice dominante è la pasta fritta di farina di frumento). **Categoria dieta**: `plant_non_fruit` (pasta fritta ripiena di frutta, tracce B12/vitA da impasto).
+
+```
+npm run add-food -- --fdc-id=172784 --food-id=food_torta_fritta_frutta \
+  --name-it="Torta Fritta, Ripieno di Frutta" \
+  --matrix-id=torta_fritta_frutta --matrix-description-it="Torta fritta, ripieno di frutta" \
+  --baseline-cooking-state=fried --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172784 --food-id=food_torta_fritta_frutta \
+  --name-it="Torta Fritta, Ripieno di Frutta" \
+  --matrix-id=torta_fritta_frutta --matrix-description-it="Torta fritta, ripieno di frutta" \
+  --baseline-cooking-state=fried --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta Fritta, Ripieno di Limone — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_fritta_limone` (nuovo, zero occorrenze). FDC ID 175064 "Pie, fried pies, lemon" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-fried-pies-lemon-175064` dedicata, FDC confermato). **16/17 nutrienti** (zuccheri non dichiarati): energia 316kcal/100g, proteine 3,00g, grassi 16,1g, carboidrati 42,6g, fibra 2,60g, calcio 22,0mg, ferro 1,22mg, potassio 65,0mg, magnesio 10,0mg, zinco 0,23mg, vitamina C 0mg, folato 18,0µg, B12 0,080µg, vitamina A 2,00µg, sodio 374mg, selenio 2,40µg.
+- **Analogia**: `food_succo_di_limone_raw` (eseguita, `esito_lotto_10_applica.txt`; ripieno al limone, ingrediente distintivo). **Categoria dieta**: `plant_non_fruit` (pasta fritta ripiena di limone, tracce B12/vitA da impasto).
+
+```
+npm run add-food -- --fdc-id=175064 --food-id=food_torta_fritta_limone \
+  --name-it="Torta Fritta, Ripieno di Limone" \
+  --matrix-id=torta_fritta_limone --matrix-description-it="Torta fritta, ripieno di limone" \
+  --baseline-cooking-state=fried --analogy-food-id=food_succo_di_limone_raw --botanical-family=Rutaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175064 --food-id=food_torta_fritta_limone \
+  --name-it="Torta Fritta, Ripieno di Limone" \
+  --matrix-id=torta_fritta_limone --matrix-description-it="Torta fritta, ripieno di limone" \
+  --baseline-cooking-state=fried --analogy-food-id=food_succo_di_limone_raw --botanical-family=Rutaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta di Pesche — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_pesca` (nuovo, zero occorrenze). FDC ID 175020 "Pie, peach" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-peach-175020` dedicata, FDC confermato). **17/17 nutrienti**: energia 224kcal/100g, proteine 1,90g, grassi 10,0g, carboidrati 32,9g, fibra 0,80g, zuccheri 16,2g, calcio 8,00mg, ferro 0,50mg, potassio 125mg, magnesio 6,00mg, zinco 0,090mg, vitamina C 0,90mg, folato 29,0µg, B12 0µg, vitamina A 10,0µg, sodio 217mg, selenio 1,30µg.
+- **Analogia**: `food_pesche_in_scatola` (eseguita, `esito_lotto_20_applica.txt`; pesche, ripieno distintivo). **Categoria dieta**: `plant_non_fruit` (crosta+ripieno frutta, nessun custard).
+
+```
+npm run add-food -- --fdc-id=175020 --food-id=food_torta_pesca \
+  --name-it="Torta di Pesche" \
+  --matrix-id=torta_pesca --matrix-description-it="Torta di pesche" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pesche_in_scatola --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175020 --food-id=food_torta_pesca \
+  --name-it="Torta di Pesche" \
+  --matrix-id=torta_pesca --matrix-description-it="Torta di pesche" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pesche_in_scatola --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Torta di Mele, Commerciale, Farina Non Arricchita — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_torta_mele_commerciale_farina_non_arricchita` (nuovo, zero occorrenze). FDC ID 173239 "Pie, apple, commercially prepared, unenriched flour" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-apple-commercially-prepared-unenriched-flour-173239` dedicata, FDC confermato — distinta dalla versione enriched FDC 175011, non usata qui). **15/17 nutrienti** (zuccheri e selenio non presenti in pagina): energia 237kcal/100g, proteine 1,9g, grassi 11,0g, carboidrati 34,0g, fibra 1,6g, calcio 11,0mg, ferro 1,21mg, potassio 65,0mg, magnesio 7,00mg, zinco 0,16mg, vitamina C 3,20mg, folato 4,00µg, B12 0,010µg, vitamina A 29,0µg, sodio 266mg.
+- **Analogia**: `food_mela_granny_smith_raw` (eseguita, `esito_lotto_23_applica.txt`; mela, ripieno distintivo). **Categoria dieta**: `plant_non_fruit` (crosta+ripieno di mele, farina esplicitamente non arricchita quindi niente folato sintetico — coerente col valore basso 4µg).
+
+```
+npm run add-food -- --fdc-id=173239 --food-id=food_torta_mele_commerciale_farina_non_arricchita \
+  --name-it="Torta di Mele, Commerciale, Farina Non Arricchita" \
+  --matrix-id=torta_mele_commerciale_non_arricchita --matrix-description-it="Torta di mele, commerciale, farina non arricchita" \
+  --baseline-cooking-state=baked --analogy-food-id=food_mela_granny_smith_raw --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173239 --food-id=food_torta_mele_commerciale_farina_non_arricchita \
+  --name-it="Torta di Mele, Commerciale, Farina Non Arricchita" \
+  --matrix-id=torta_mele_commerciale_non_arricchita --matrix-description-it="Torta di mele, commerciale, farina non arricchita" \
+  --baseline-cooking-state=baked --analogy-food-id=food_mela_granny_smith_raw --botanical-family=Rosaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Pane Francese, Impasto Refrigerato (Pillsbury) — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_francese_impasto_refrigerato` (nuovo, zero occorrenze). FDC ID 173261 "Pillsbury, Crusty French Loaf, refrigerated dough" (**SR Legacy**, pagina `getfoodfacts.com/food/pillsbury-crusty-french-loaf-refrigerated-dough-173261` dedicata, FDC confermato). **11/17 nutrienti** (potassio, magnesio, zinco, folato, B12, selenio assenti dalla scheda): energia 243kcal/100g, proteine 8,59g, grassi 2,88g, carboidrati 46,4g, fibra 2,60g, zuccheri 5,06g, calcio 19,0mg, ferro 2,27mg, vitamina C 0mg, vitamina A 0µg, sodio 575mg.
+- **Analogia**: `food_farina_pane_raw` (eseguita, `esito_lotto_48_applica.txt`; impasto di pane di frumento semplice, senza latte/uovo indicati — vitA 0 e vitC 0 coerenti). **Categoria dieta**: `plant_non_fruit` (pane francese semplice: farina, acqua, lievito, sale).
+
+```
+npm run add-food -- --fdc-id=173261 --food-id=food_pane_francese_impasto_refrigerato \
+  --name-it="Pane Francese, Impasto Refrigerato (Pillsbury)" \
+  --matrix-id=pane_francese_impasto_refrigerato --matrix-description-it="Pane francese, impasto refrigerato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173261 --food-id=food_pane_francese_impasto_refrigerato \
+  --name-it="Pane Francese, Impasto Refrigerato (Pillsbury)" \
+  --matrix-id=pane_francese_impasto_refrigerato --matrix-description-it="Pane francese, impasto refrigerato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Pasta Sfoglia Laminata, Surgelata, Cruda — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pasta_sfoglia_laminata_surgelata_cruda` (nuovo, zero occorrenze). FDC ID 172790 "Puff pastry, frozen, ready-to-bake" (**SR Legacy**, pagina `getfoodfacts.com/food/puff-pastry-frozen-ready-to-bake-172790` dedicata, FDC confermato). **17/17 nutrienti**: energia 551kcal/100g, proteine 7,30g, grassi 38,1g, carboidrati 45,1g, fibra 1,50g, zuccheri 0,74g, calcio 10,0mg, ferro 2,56mg, potassio 61,0mg, magnesio 16,0mg, zinco 0,53mg, vitamina C 0mg, folato 78,0µg, B12 0µg, vitamina A 0µg, sodio 249mg, selenio 24,2µg.
+- **Analogia**: `food_farina_pane_raw` (eseguita, `esito_lotto_48_applica.txt`; pasta laminata farina+grasso vegetale, vitA 0/B12 0 coerenti con assenza di burro/uovo dichiarabile). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=172790 --food-id=food_pasta_sfoglia_laminata_surgelata_cruda \
+  --name-it="Pasta Sfoglia Laminata, Surgelata, Cruda" \
+  --matrix-id=pasta_sfoglia_laminata_surgelata --matrix-description-it="Pasta sfoglia laminata, surgelata, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172790 --food-id=food_pasta_sfoglia_laminata_surgelata_cruda \
+  --name-it="Pasta Sfoglia Laminata, Surgelata, Cruda" \
+  --matrix-id=pasta_sfoglia_laminata_surgelata --matrix-description-it="Pasta sfoglia laminata, surgelata, cruda" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Panino da Cena, alla Crusca d'Avena — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_panino_cena_crusca_avena` (nuovo, zero occorrenze). FDC ID 175028 "Rolls, dinner, oat bran" (**SR Legacy**, pagina `getfoodfacts.com/food/rolls-dinner-oat-bran-175028` dedicata, FDC confermato). **16/17 nutrienti** (fibra dichiarata "not declared" pur mostrando 4,10g — valore probabilmente affidabile data la crusca, incluso comunque): energia 236kcal/100g, proteine 9,50g, grassi 4,60g, carboidrati 40,2g, fibra 4,10g, zuccheri 6,67g, calcio 85,0mg, ferro 4,14mg, potassio 121mg, magnesio 33,0mg, zinco 1,02mg, vitamina C 0mg, folato 95,0µg, B12 0µg, vitamina A 0µg, sodio 413mg, selenio 29,3µg.
+- **Analogia**: `food_farina_pane_raw` (eseguita, `esito_lotto_48_applica.txt`; panino di farina di frumento con crusca d'avena, vitA 0/B12 0 coerenti con assenza di latte/uovo). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=175028 --food-id=food_panino_cena_crusca_avena \
+  --name-it="Panino da Cena, alla Crusca d'Avena" \
+  --matrix-id=panino_cena_crusca_avena --matrix-description-it="Panino da cena, alla crusca d'avena" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175028 --food-id=food_panino_cena_crusca_avena \
+  --name-it="Panino da Cena, alla Crusca d'Avena" \
+  --matrix-id=panino_cena_crusca_avena --matrix-description-it="Panino da cena, alla crusca d'avena" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Panino da Cena, da Ricetta, con Latte Parzialmente Scremato — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_panino_cena_latte_parzialmente_scremato` (nuovo, zero occorrenze). FDC ID 172810 "Rolls, dinner, plain, prepared from recipe, made with low fat (2%) milk" (**SR Legacy**, pagina `getfoodfacts.com/food/rolls-dinner-plain-prepared-from-recipe-made-with-low-fat-2-milk-172810` dedicata, FDC confermato). **16/17 nutrienti** (zuccheri non dichiarati): energia 316kcal/100g, proteine 8,50g, grassi 7,30g, carboidrati 53,4g, fibra 1,90g, calcio 60,0mg, ferro 2,96mg, potassio 152mg, magnesio 19,0mg, zinco 0,70mg, vitamina C 0,20mg, folato 90,0µg, B12 0,14µg, vitamina A 87,0µg, sodio 415mg, selenio 22,8µg.
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (eseguita, `esito_lotto_12_applica.txt`; latte 2% dichiarato nel nome, B12 0,14µg e vitA 87µg coerenti con contenuto di latte). **Categoria dieta**: `egg_dairy` (latte esplicito nel nome).
+
+```
+npm run add-food -- --fdc-id=172810 --food-id=food_panino_cena_latte_parzialmente_scremato \
+  --name-it="Panino da Cena, da Ricetta, con Latte Parzialmente Scremato" \
+  --matrix-id=panino_cena_latte_parzialmente_scremato --matrix-description-it="Panino da cena, da ricetta, con latte parzialmente scremato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_latte_parzialmente_scremato_raw --botanical-family=Poaceae \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172810 --food-id=food_panino_cena_latte_parzialmente_scremato \
+  --name-it="Panino da Cena, da Ricetta, con Latte Parzialmente Scremato" \
+  --matrix-id=panino_cena_latte_parzialmente_scremato --matrix-description-it="Panino da cena, da ricetta, con latte parzialmente scremato" \
+  --baseline-cooking-state=baked --analogy-food-id=food_latte_parzialmente_scremato_raw --botanical-family=Poaceae \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Pasta Sfoglia per Torta, Tipo Standard, da Ricetta, Cotta — preparato 2026-12-14 dal task (357° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_pasta_sfoglia_pie_standard` (nuovo, zero occorrenze). FDC ID 175026 "Pie crust, standard-type, prepared from recipe, baked" (**SR Legacy**, pagina `getfoodfacts.com/food/pie-crust-standard-type-prepared-from-recipe-baked-175026` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 527kcal/100g, proteine 6,40g, grassi 34,6g, carboidrati 47,5g, fibra 1,70g, zuccheri 0,17g, calcio 10,0mg, ferro 2,89mg, potassio 67,0mg, magnesio 14,0mg, zinco 0,44mg, vitamina C 0mg, folato 67,0µg, B12 0µg, vitamina A 0µg, sodio 542mg, selenio 21,1µg.
