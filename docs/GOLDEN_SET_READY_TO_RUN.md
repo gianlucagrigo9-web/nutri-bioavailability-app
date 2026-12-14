@@ -14,6 +14,28 @@
 
 ---
 
+### Fast Food, Pizza Chain, 14" pizza, sausage topping, regular crust — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_salsiccia_crosta_regolare_fastfood` (nuovo, zero occorrenze). FDC ID 170367 "Fast Food, Pizza Chain, 14\" pizza, sausage topping, regular crust" (**SR Legacy**, pagina `foodstruct.com/food/fastfood-pizzachain-14pizza-sausagetopping-regularcrust`, link a FoodCentral conferma FDC 170367). **17/17 nutrienti**: energia 280kcal/100g, proteine 12,0g, grassi 12,0g, carboidrati 31,0g, fibra 2,30g, zuccheri 3,30g (lieve incoerenza interna pagina, label-box mostra 0g), calcio 144mg, ferro 2,40mg, potassio 197mg, magnesio 24,0mg, zinco 1,30mg, folato 88,0µg, B12 0,48µg, vitamina C 1,70mg, vitamina A 68,0µg, selenio 20,0µg, sodio 633mg.
+- **Analogia**: `food_wurstel_di_manzo_raw` (eseguita; salsiccia = carne processata, non ambiguo, stessa categoria del topping). **Categoria dieta**: `meat_fish` (topping di salsiccia, non vegetariano). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170367 --food-id=food_pizza_salsiccia_crosta_regolare_fastfood \
+  --name-it="Pizza Fast Food, Salsiccia, Crosta Regolare (14 pollici)" \
+  --matrix-id=pizza_salsiccia_crosta_regolare_fastfood --matrix-description-it="Pizza da catena fast food, topping salsiccia, crosta regolare, 14 pollici" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_wurstel_di_manzo_raw \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170367 --food-id=food_pizza_salsiccia_crosta_regolare_fastfood \
+  --name-it="Pizza Fast Food, Salsiccia, Crosta Regolare (14 pollici)" \
+  --matrix-id=pizza_salsiccia_crosta_regolare_fastfood --matrix-description-it="Pizza da catena fast food, topping salsiccia, crosta regolare, 14 pollici" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_wurstel_di_manzo_raw \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Cereals ready-to-eat, POST, Shredded Wheat, original big biscuit — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_post_shredded_wheat_big_biscuit` (nuovo, zero occorrenze). FDC ID 173910 "Cereals ready-to-eat, POST, Shredded Wheat, original big biscuit" (**SR Legacy**, pagina `whatyoueat.io/foods/173910` dedicata, FDC confermato). **17/17 nutrienti**: energia 337kcal/100g, proteine 11,4g, grassi 2,01g, carboidrati 79,0g, fibra 12,4g, zuccheri 0,94g, calcio 56,0mg, ferro 2,63mg, potassio 381mg, magnesio 130mg, zinco 2,89mg, folato 43,0µg DFE, B12 0µg, vitamina C 0mg, vitamina A 0µg, selenio 2,80µg, sodio 2,00mg. B12/vitamina A assenti e folato a livello naturale (non da fortificazione sintetica, come la variante "n' Bran" sopra): cereale di grano integrale puro, nessun latticino/uovo/miele.
