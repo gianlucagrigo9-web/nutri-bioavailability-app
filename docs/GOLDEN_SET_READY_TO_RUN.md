@@ -14,6 +14,28 @@
 
 ---
 
+### Babyfood, cereal, high protein, with apple and orange, prepared with whole milk — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_alta_proteina_mela_arancia_babyfood` (nuovo, zero occorrenze). FDC ID 173533 "Babyfood, cereal, high protein, with apple and orange, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-high-protein-with-apple-and-orange-prepared-with-whole-milk-173533` dedicata, FDC confermato). **12/17 nutrienti**: energia 112kcal/100g, proteine 6,90g, grassi 3,90g, carboidrati 13,4g, calcio 223mg, ferro 14,4mg, potassio 346mg, magnesio 37,0mg, zinco 0,76mg, folato 28,0µg (28,0µg DFE), B12 0,35µg, sodio 58,0mg. Mancano fibra, zuccheri, vitamina C, vitamina A, selenio (non dichiarati dalla fonte). Ferro alto coerente con fortificazione tipica dei cereali per l'infanzia; B12 presente coerente con il latte intero aggiunto nella preparazione.
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguita; stesso criterio già usato per ricette con latte — B12 non nullo indica latticino, nessun indizio di carne). **Categoria dieta**: `egg_dairy` (latte intero nella preparazione — vegetariano SÌ, vegano NO). `baseline-cooking-state=cooked` (preparato/pronto al consumo).
+
+```
+npm run add-food -- --fdc-id=173533 --food-id=food_cereale_alta_proteina_mela_arancia_babyfood \
+  --name-it="Cereale per Bambini ad Alta Proteina con Mela e Arancia, Preparato con Latte Intero" \
+  --matrix-id=cereale_alta_proteina_mela_arancia_babyfood --matrix-description-it="Cereale per bambini ad alta proteina con mela e arancia, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173533 --food-id=food_cereale_alta_proteina_mela_arancia_babyfood \
+  --name-it="Cereale per Bambini ad Alta Proteina con Mela e Arancia, Preparato con Latte Intero" \
+  --matrix-id=cereale_alta_proteina_mela_arancia_babyfood --matrix-description-it="Cereale per bambini ad alta proteina con mela e arancia, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
