@@ -213,6 +213,28 @@ npm run add-food -- --fdc-id=173282 --food-id=food_pizza_dominos_formaggio_hand_
 
 ---
 
+### CARRABBA'S ITALIAN GRILL, spaghetti with meat sauce — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_spaghetti_salsa_carne_carrabbas` (nuovo, zero occorrenze). FDC ID 168086 "CARRABBA'S ITALIAN GRILL, spaghetti with meat sauce" (**SR Legacy**, pagina `getfoodfacts.com/food/carrabbas-italian-grill-spaghetti-with-meat-sauce-168086` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (folato riportato solo come totale, senza DFE separato — non un gap, solo forma di presentazione): energia 122kcal/100g, proteine 5,87g, grassi 3,92g, carboidrati 15,7g, fibra 1,50g, zuccheri 1,96g, calcio 15,0mg, ferro 0,89mg, potassio 187mg, magnesio 15,0mg, zinco 0,70mg, vitamina C 0,80mg, folato 30,0µg, B12 0,21µg, vitamina A 14,0µg, sodio 270mg, selenio 9,50µg. B12 e vitamina A presenti confermano il sugo di carne esplicito nel nome.
+- **Analogia**: `food_beef_ground_cooked` (eseguita; carne macinata nel sugo, stessa famiglia). **Categoria dieta**: `meat_fish` (sugo di carne esplicito nel nome). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=168086 --food-id=food_spaghetti_salsa_carne_carrabbas \
+  --name-it="Spaghetti al Sugo di Carne, Carrabba's Italian Grill" \
+  --matrix-id=spaghetti_salsa_carne_carrabbas --matrix-description-it="Spaghetti con sugo di carne, piatto da ristorante (Carrabba's)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168086 --food-id=food_spaghetti_salsa_carne_carrabbas \
+  --name-it="Spaghetti al Sugo di Carne, Carrabba's Italian Grill" \
+  --matrix-id=spaghetti_salsa_carne_carrabbas --matrix-description-it="Spaghetti con sugo di carne, piatto da ristorante (Carrabba's)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
