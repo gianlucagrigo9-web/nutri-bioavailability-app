@@ -344,6 +344,28 @@ npm run add-food -- --fdc-id=172771 --food-id=food_pancake_surgelato_pronto_scal
 
 ---
 
+### Succo di Mirtillo Rosso in Scatola, Ipocalorico, con Calcio e Saccarina — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_succo_mirtillo_rosso_ipocalorico_calcio` (nuovo, zero occorrenze). FDC ID 171904 "Cranberry juice cocktail, bottled, low calorie, with calcium, saccharin and corn sweetener" (**SR Legacy**, pagina `getfoodfacts.com/food/cranberry-juice-cocktail-bottled-low-calorie-with-calcium-saccharin-and-corn-swe-171904` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 19,0kcal/100g, proteine 0,020g, grassi 0,010g, carboidrati 4,60g, fibra 0g esplicito, zuccheri 4,59g, calcio 9,00mg, ferro 0,040mg, potassio 25,0mg, magnesio 2,00mg, zinco 0,020mg, vitamina C 32,2mg, folato 0µg esplicito, B12 0µg esplicito, vitamina A 0µg esplicito, sodio 3,00mg.
+- **Analogia**: `food_succo_di_mirtillo_rosso_raw` (verificata in `lotti_alimenti/lotto_7[0-3]_applica.txt`; stesso tipo di bevanda a base di succo di mirtillo rosso). **Categoria dieta**: `plant_non_fruit` (bevanda a base di succo di frutta diluito, non frutta fresca — tutti i marcatori animali esplicitamente nulli).
+
+```
+npm run add-food -- --fdc-id=171904 --food-id=food_succo_mirtillo_rosso_ipocalorico_calcio \
+  --name-it="Succo di Mirtillo Rosso in Scatola, Ipocalorico, con Calcio e Saccarina" \
+  --matrix-id=succo_mirtillo_rosso_ipocalorico_calcio --matrix-description-it="Succo cocktail di mirtillo rosso in bottiglia, ipocalorico, con calcio, saccarina e dolcificante da mais" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mirtillo_rosso_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171904 --food-id=food_succo_mirtillo_rosso_ipocalorico_calcio \
+  --name-it="Succo di Mirtillo Rosso in Scatola, Ipocalorico, con Calcio e Saccarina" \
+  --matrix-id=succo_mirtillo_rosso_ipocalorico_calcio --matrix-description-it="Succo cocktail di mirtillo rosso in bottiglia, ipocalorico, con calcio, saccarina e dolcificante da mais" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mirtillo_rosso_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
