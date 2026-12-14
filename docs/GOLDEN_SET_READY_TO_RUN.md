@@ -14,6 +14,117 @@
 
 ---
 
+### Bevanda di Mandorla al Cioccolato, non Zuccherata, Fortificata — preparato 2026-12-14 dal task (348° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_mandorla_cioccolato_non_zuccherata` (nuovo, zero occorrenze). FDC ID 173187 "Beverages, chocolate almond milk, unsweetened, shelf-stable, fortified with vitamin D2 and E" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-chocolate-almond-milk-unsweetened-shelf-stable-fortified-with-vitamin--173187`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 21,0kcal/100g, proteine 0,83g, grassi 1,46g, carboidrati 1,25g, calcio 188mg, ferro 0,45mg, sodio 75,0mg, zinco 0,070mg, folato 1,00µg, B12 0µg (nessun latticino — vitamina D2 è di origine vegetale/fungina, coerente con bevanda vegana).
+- **Analogia**: `food_latte_di_soia_raw` (eseguita; bevanda vegetale fortificata, stesso perimetro). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=173187 --food-id=food_bevanda_mandorla_cioccolato_non_zuccherata \
+  --name-it="Bevanda di Mandorla al Cioccolato, non Zuccherata, Fortificata" \
+  --matrix-id=bevanda_mandorla_cioccolato_non_zuccherata --matrix-description-it="Bevanda di mandorla al cioccolato, non zuccherata, a lunga conservazione, fortificata con vitamina D2 ed E" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173187 --food-id=food_bevanda_mandorla_cioccolato_non_zuccherata \
+  --name-it="Bevanda di Mandorla al Cioccolato, non Zuccherata, Fortificata" \
+  --matrix-id=bevanda_mandorla_cioccolato_non_zuccherata --matrix-description-it="Bevanda di mandorla al cioccolato, non zuccherata, a lunga conservazione, fortificata con vitamina D2 ed E" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda al Cioccolato, Latte e Soia, Fortificata — preparato 2026-12-14 dal task (348° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_cioccolato_latte_soia_fortificata` (nuovo, zero occorrenze). FDC ID 171873 "Beverages, chocolate drink, milk and soy based, ready to drink, fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-chocolate-drink-milk-and-soy-based-ready-to-drink-fortified-171873`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 101kcal/100g, proteine 4,22g, grassi 1,69g, carboidrati 17,3g, calcio 127mg, ferro 1,90mg, sodio 63,0mg, zinco 1,90mg, vitamina C 25,3mg, folato 42,0µg, B12 0,89µg (conferma componente lattiero-casearia oltre alla soia).
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (eseguito). **Categoria dieta**: `egg_dairy` (latte non opzionale).
+
+```
+npm run add-food -- --fdc-id=171873 --food-id=food_bevanda_cioccolato_latte_soia_fortificata \
+  --name-it="Bevanda al Cioccolato, Latte e Soia, Fortificata" \
+  --matrix-id=bevanda_cioccolato_latte_soia_fortificata --matrix-description-it="Bevanda al cioccolato, a base di latte e soia, pronta da bere, fortificata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171873 --food-id=food_bevanda_cioccolato_latte_soia_fortificata \
+  --name-it="Bevanda al Cioccolato, Latte e Soia, Fortificata" \
+  --matrix-id=bevanda_cioccolato_latte_soia_fortificata --matrix-description-it="Bevanda al cioccolato, a base di latte e soia, pronta da bere, fortificata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda al Malto e Cioccolato, con Latte Parzialmente Scremato, Fortificata — preparato 2026-12-14 dal task (348° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_malto_cioccolato_latte_parzialmente_scremato` (nuovo, zero occorrenze — voce rappresentativa; variante di preparazione con latte scremato in coda come ⚠). FDC ID 171874 "Beverages, chocolate malt powder, prepared with 1% milk, fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-chocolate-malt-powder-prepared-with-1-milk-fortified-171874`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 57,0kcal/100g, proteine 3,32g, grassi 0,97g, carboidrati 8,81g, calcio 160mg, ferro 1,14mg, zinco 1,22mg, vitamina C 3,00mg, folato 7,00µg, B12 0,47µg (conferma latte).
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (eseguito; 1% milk corrisponde a latte parzialmente scremato). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=171874 --food-id=food_bevanda_malto_cioccolato_latte_parzialmente_scremato \
+  --name-it="Bevanda al Malto e Cioccolato, con Latte Parzialmente Scremato, Fortificata" \
+  --matrix-id=bevanda_malto_cioccolato_latte_parzialmente_scremato --matrix-description-it="Bevanda al malto e cioccolato in polvere, preparata con latte parzialmente scremato (1%), fortificata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171874 --food-id=food_bevanda_malto_cioccolato_latte_parzialmente_scremato \
+  --name-it="Bevanda al Malto e Cioccolato, con Latte Parzialmente Scremato, Fortificata" \
+  --matrix-id=bevanda_malto_cioccolato_latte_parzialmente_scremato --matrix-description-it="Bevanda al malto e cioccolato in polvere, preparata con latte parzialmente scremato (1%), fortificata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Sciroppo di Cioccolato — preparato 2026-12-14 dal task (348° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sciroppo_di_cioccolato` (nuovo, zero occorrenze — voce rappresentativa; variante preparata con latte in coda come ⚠). FDC ID 174117 "Beverages, chocolate syrup" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-chocolate-syrup-174117`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 279kcal/100g, proteine 2,10g, grassi 1,13g, carboidrati 65,1g, calcio 14,0mg, ferro 2,11mg, zinco 0,73mg, folato 2,00µg, B12 0µg (sciroppo puro, nessun latticino).
+- **Analogia**: `food_sciroppo_di_mais_raw` (eseguito; stesso schema sciroppi dolci già usato per lo sciroppo di frutta del 345° lotto). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174117 --food-id=food_sciroppo_di_cioccolato \
+  --name-it="Sciroppo di Cioccolato" \
+  --matrix-id=sciroppo_di_cioccolato --matrix-description-it="Sciroppo di cioccolato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174117 --food-id=food_sciroppo_di_cioccolato \
+  --name-it="Sciroppo di Cioccolato" \
+  --matrix-id=sciroppo_di_cioccolato --matrix-description-it="Sciroppo di cioccolato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cacao in Polvere per Bevanda, Fortificato — preparato 2026-12-14 dal task (348° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_polvere_cacao_bevanda_fortificata` (nuovo, zero occorrenze — voce rappresentativa; due varianti preparate (con/senza fortificazione) in coda come ⚠). FDC ID 174159 "Beverages, chocolate-flavor beverage mix for milk, powder, with added nutrients" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-chocolate-flavor-beverage-mix-for-milk-powder-with-added-nutrients-174159`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 400kcal/100g, proteine 4,55g, grassi 2,27g, carboidrati 90,3g, calcio 455mg, sodio 136mg, zinco 6,82mg, vitamina C 27,3mg, B6 0,91mg (zinco e B6 insolitamente alti confermano la fortificazione dichiarata nel nome), B12 0µg (nessun latticino nella polvere, da aggiungere al latte al momento del consumo).
+- **Analogia**: `food_cacao_amaro_raw` (eseguito; polvere di cacao come base, qui con nutrienti aggiunti). **Categoria dieta**: `plant_non_fruit` (polvere pre-latte, B12 0 lo conferma).
+
+```
+npm run add-food -- --fdc-id=174159 --food-id=food_polvere_cacao_bevanda_fortificata \
+  --name-it="Cacao in Polvere per Bevanda, Fortificato" \
+  --matrix-id=polvere_cacao_bevanda_fortificata --matrix-description-it="Cacao in polvere per bevanda al latte, con nutrienti aggiunti (fortificato)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cacao_amaro_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174159 --food-id=food_polvere_cacao_bevanda_fortificata \
+  --name-it="Cacao in Polvere per Bevanda, Fortificato" \
+  --matrix-id=polvere_cacao_bevanda_fortificata --matrix-description-it="Cacao in polvere per bevanda al latte, con nutrienti aggiunti (fortificato)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cacao_amaro_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+
 ### Zuppa di Verdure in Scatola, Povera di Sodio (Condensata) — preparato 2026-12-14 dal task (347° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_zuppa_di_verdure_poco_sodio_condensata` (nuovo, zero occorrenze). FDC ID 174538 "Soup, vegetable, canned, low sodium, condensed" (**SR Legacy**, pagina `getfoodfacts.com/food/soup-vegetable-canned-low-sodium-condensed-174538`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 65,0kcal/100g, proteine 2,20g, grassi 0,90g, carboidrati 12,1g, calcio 20,0mg, ferro 0,66mg, sodio 385mg, zinco 0,40mg, vitamina C 0,80mg, folato 12,0µg, B12 0µg (nessun ingrediente animale).
