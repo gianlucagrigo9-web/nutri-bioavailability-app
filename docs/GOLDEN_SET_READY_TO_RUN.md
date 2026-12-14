@@ -102,6 +102,28 @@ npm run add-food -- --fdc-id=174996 --food-id=food_muffin_inglese_multicereali \
 
 ---
 
+### Muffin al Mais, Prodotto Commercialmente — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_muffin_mais_commerciale` (nuovo, zero occorrenze). FDC ID 175002 "Muffins, corn, commercially prepared" (**SR Legacy**, pagina `getfoodfacts.com/food/muffins-corn-commercially-prepared-175002` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 305kcal/100g, proteine 5,90g, grassi 8,40g, carboidrati 51,0g, fibra 3,40g, zuccheri 17,8g, calcio 74,0mg, ferro 2,81mg, potassio 69,0mg, magnesio 32,0mg, zinco 0,54mg, vitamina C 0mg esplicito, folato 62,0µg, B12 0,090µg, vitamina A 52,0µg, sodio 385mg.
+- **Analogia**: `food_pane_azzimo` (verificata in `lotti_alimenti/lotto_12_applica.txt`; stesso tipo di prodotto da forno a base di farina di cereale, stessa famiglia botanica Poaceae per il mais). **Categoria dieta**: `egg_dairy` (B12 0,090µg/100g e vitamina A 52,0µg/100g confermano presenza di uova e/o latticini nella ricetta commerciale — non vegano, ma compatibile vegetariano).
+
+```
+npm run add-food -- --fdc-id=175002 --food-id=food_muffin_mais_commerciale \
+  --name-it="Muffin al Mais, Prodotto Commercialmente" \
+  --matrix-id=muffin_mais_commerciale --matrix-description-it="Muffin al mais, prodotto da forno commerciale (con uova/latticini)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175002 --food-id=food_muffin_mais_commerciale \
+  --name-it="Muffin al Mais, Prodotto Commercialmente" \
+  --matrix-id=muffin_mais_commerciale --matrix-description-it="Muffin al mais, prodotto da forno commerciale (con uova/latticini)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
