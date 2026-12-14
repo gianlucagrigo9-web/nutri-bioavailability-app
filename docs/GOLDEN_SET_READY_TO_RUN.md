@@ -14,6 +14,28 @@
 
 ---
 
+### DOMINO'S 14" Sausage Pizza, Classic Hand-Tossed Crust — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_dominos_salsiccia_hand_tossed` (nuovo, zero occorrenze). FDC ID 170766 "DOMINO'S 14\" Sausage Pizza, Classic Hand-Tossed Crust" (**SR Legacy**, pagina `getfoodfacts.com/food/dominos-14-sausage-pizza-classic-hand-tossed-crust-170766` dedicata, FDC confermato). **15/17 nutrienti**: energia 273kcal/100g, proteine 11,1g, grassi 11,2g, carboidrati 31,8g, fibra 2,40g, zuccheri 3,92g, calcio 137mg, ferro 2,36mg, potassio 183mg, magnesio 25,0mg, zinco 1,24mg, B12 0,48µg, vitamina C 0,60mg, selenio 22,0µg, sodio 594mg. Mancano folato e vitamina A. Profilo molto simile alla versione pepperoni hand-tossed (FDC 172044), coerente con salsiccia al posto del pepperoni come unica differenza di topping carneo.
+- **Analogia**: `food_nuggets_salmone_cotti` (eseguita; stesso criterio già usato per le varianti pepperoni dello stesso prodotto). **Categoria dieta**: `meat_fish` (salsiccia = carne, non ambiguo). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170766 --food-id=food_pizza_dominos_salsiccia_hand_tossed \
+  --name-it="Pizza alla Salsiccia Domino's 14 pollici, Crosta Classica Hand-Tossed" \
+  --matrix-id=pizza_dominos_salsiccia_hand_tossed --matrix-description-it="Pizza alla salsiccia Domino's 14 pollici, crosta classica hand-tossed, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170766 --food-id=food_pizza_dominos_salsiccia_hand_tossed \
+  --name-it="Pizza alla Salsiccia Domino's 14 pollici, Crosta Classica Hand-Tossed" \
+  --matrix-id=pizza_dominos_salsiccia_hand_tossed --matrix-description-it="Pizza alla salsiccia Domino's 14 pollici, crosta classica hand-tossed, cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### DOMINO'S 14" Pepperoni Pizza, Ultimate Deep Dish Crust — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_pizza_dominos_pepperoni_deep_dish` (nuovo, zero occorrenze). FDC ID 172045 "DOMINO'S 14\" Pepperoni Pizza, Ultimate Deep Dish Crust" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/172045/100g` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 283kcal/100g, proteine 11,5g, grassi 12,1g, carboidrati 31,9g, fibra 2,40g, zuccheri 3,90g, calcio 149mg, ferro 2,50mg, potassio 190mg, vitamina C 0,40mg, sodio 693mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Profilo intermedio fra hand-tossed (FDC 172044) e thin crust (FDC 170370), coerente con crosta più spessa/diluita rispetto al sottile ma meno grassa per 100g della thin crust.
