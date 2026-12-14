@@ -14,6 +14,120 @@
 
 ---
 
+### Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, pecan bunches — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_post_honey_bunches_oats_pecan` (nuovo, zero occorrenze). FDC ID 174663 "Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, pecan bunches" (**SR Legacy**, pagina `whatyoueat.io/foods/174663` dedicata, FDC confermato). **17/17 nutrienti**: energia 399kcal/100g, proteine 7,00g, grassi 5,40g, carboidrati 82,0g, fibra 5,20g, zuccheri 21,9g, calcio 19,0mg, ferro 15,5mg, potassio 177mg, magnesio 36,0mg, zinco 1,00mg, folato 1159µg DFE, B12 5,20µg, vitamina C 0,20mg, vitamina A 748µg RAE, selenio 17,3µg, sodio 483mg. Ferro/B12/folato/vitamina A a dosi tipiche di fortificazione sintetica dei cereali da colazione USA; contiene miele come ingrediente (da nome prodotto, marchio Post).
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito già usato per le altre varianti Honey Bunches of Oats). **Categoria dieta**: `egg_dairy` (contiene miele — per PRD §4.9 "miele → vegetariano SÌ, vegano NO", non `plant_non_fruit`). `baseline-cooking-state=raw` (pronto al consumo, secco). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (fiocchi/cluster lavorati), `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=174663 --food-id=food_cereale_post_honey_bunches_oats_pecan \
+  --name-it="Cereali POST Honey Bunches of Oats, con Noci Pecan" \
+  --matrix-id=cereale_post_honey_bunches_oats_pecan --matrix-description-it="Cereali da colazione pronti, POST Honey Bunches of Oats con noci pecan" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174663 --food-id=food_cereale_post_honey_bunches_oats_pecan \
+  --name-it="Cereali POST Honey Bunches of Oats, con Noci Pecan" \
+  --matrix-id=cereale_post_honey_bunches_oats_pecan --matrix-description-it="Cereali da colazione pronti, POST Honey Bunches of Oats con noci pecan" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS with vanilla bunches — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_post_honey_bunches_oats_vaniglia` (nuovo, zero occorrenze). FDC ID 173015 "Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS with vanilla bunches" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-post-honey-bunches-of-oats-with-vanilla-bunches-173015` dedicata, FDC confermato). **17/17 nutrienti**: energia 394kcal/100g, proteine 7,90g, grassi 5,10g, carboidrati 81,8g, fibra 7,80g, zuccheri 20,7g, calcio 33,0mg, ferro 28,9mg, potassio 262mg, magnesio 75,0mg, zinco 6,70mg, folato 357µg (594µg DFE), B12 2,70µg, vitamina C 0mg, vitamina A 527µg RAE, selenio 7,30µg, sodio 267mg. Stessa fortificazione sintetica tipica dei cereali da colazione USA; contiene miele (da nome prodotto).
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito, stessa famiglia di prodotto della voce pecan sopra). **Categoria dieta**: `egg_dairy` (contiene miele — PRD §4.9). `baseline-cooking-state=raw` (pronto al consumo, secco). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173015 --food-id=food_cereale_post_honey_bunches_oats_vaniglia \
+  --name-it="Cereali POST Honey Bunches of Oats, con Vaniglia" \
+  --matrix-id=cereale_post_honey_bunches_oats_vaniglia --matrix-description-it="Cereali da colazione pronti, POST Honey Bunches of Oats con vaniglia" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173015 --food-id=food_cereale_post_honey_bunches_oats_vaniglia \
+  --name-it="Cereali POST Honey Bunches of Oats, con Vaniglia" \
+  --matrix-id=cereale_post_honey_bunches_oats_vaniglia --matrix-description-it="Cereali da colazione pronti, POST Honey Bunches of Oats con vaniglia" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Fast Food, Pizza Chain, 14" pizza, cheese topping, stuffed crust — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_formaggio_crosta_farcita_fastfood` (nuovo, zero occorrenze). FDC ID 170773 "Fast Food, Pizza Chain, 14\" pizza, cheese topping, stuffed crust" (**SR Legacy**, pagina `foodstruct.com/food/fastfood-pizzachain-14pizza-cheesetopping-stuffedcrust` dedicata, link diretto a `fdc.nal.usda.gov/food-details/170773`, FDC confermato). **17/17 nutrienti**: energia 274kcal/100g, proteine 12,2g, grassi 11,6g, carboidrati 30,0g, fibra 1,70g, zuccheri 2,90g, calcio 238mg, ferro 2,00mg, potassio 229mg, magnesio 22,0mg, zinco 1,50mg, folato 90,0µg, B12 0,40µg, vitamina C 3,10mg, vitamina A 117µg RAE, selenio 16,0µg, sodio 615mg (pagina con lieve incoerenza interna sugli zuccheri fra due tabelle, valore riportato quello della tabella nutrienti principale).
+- **Analogia**: `food_mozzarella` (eseguita; stessa convenzione già usata per altre pizze al formaggio — impasto + mozzarella, nessuna carne). **Categoria dieta**: `egg_dairy` (solo formaggio come topping dichiarato nel nome, nessuna carne — vegetariano SÌ, vegano NO). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170773 --food-id=food_pizza_formaggio_crosta_farcita_fastfood \
+  --name-it="Pizza Fast Food, Formaggio, Crosta Farcita (14 pollici)" \
+  --matrix-id=pizza_formaggio_crosta_farcita_fastfood --matrix-description-it="Pizza da catena fast food, topping formaggio, crosta farcita, 14 pollici" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170773 --food-id=food_pizza_formaggio_crosta_farcita_fastfood \
+  --name-it="Pizza Fast Food, Formaggio, Crosta Farcita (14 pollici)" \
+  --matrix-id=pizza_formaggio_crosta_farcita_fastfood --matrix-description-it="Pizza da catena fast food, topping formaggio, crosta farcita, 14 pollici" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Fast Food, Pizza Chain, 14" pizza, cheese topping, thick crust — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_pizza_formaggio_crosta_spessa_fastfood` (nuovo, zero occorrenze). FDC ID 173293 "Fast Food, Pizza Chain, 14\" pizza, cheese topping, thick crust" (**SR Legacy**, pagina `foodstruct.com/food/fastfood-pizzachain-14pizza-cheesetopping-thickcrust` dedicata, FDC confermato). **17/17 nutrienti**: energia 271kcal/100g, proteine 11,0g, grassi 11,0g, carboidrati 33,0g, fibra 2,20g, zuccheri 3,30g, calcio 179mg, ferro 2,50mg, potassio 169mg, magnesio 23,0mg, zinco 1,30mg, folato 106µg, B12 0,35µg, vitamina C 1,20mg, vitamina A 69,0µg RAE, selenio 18,0µg, sodio 597mg (pagina con lievi incoerenze interne fra tabelle su grassi/carboidrati/zuccheri, valori riportati quelli della tabella nutrienti principale).
+- **Analogia**: `food_mozzarella` (eseguita; stessa convenzione delle altre pizze al formaggio sopra). **Categoria dieta**: `egg_dairy` (solo formaggio come topping, nessuna carne). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173293 --food-id=food_pizza_formaggio_crosta_spessa_fastfood \
+  --name-it="Pizza Fast Food, Formaggio, Crosta Spessa (14 pollici)" \
+  --matrix-id=pizza_formaggio_crosta_spessa_fastfood --matrix-description-it="Pizza da catena fast food, topping formaggio, crosta spessa, 14 pollici" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173293 --food-id=food_pizza_formaggio_crosta_spessa_fastfood \
+  --name-it="Pizza Fast Food, Formaggio, Crosta Spessa (14 pollici)" \
+  --matrix-id=pizza_formaggio_crosta_spessa_fastfood --matrix-description-it="Pizza da catena fast food, topping formaggio, crosta spessa, 14 pollici" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### CRACKER BARREL, steak fries — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_patatine_steak_fries_cracker_barrel` (nuovo, zero occorrenze). FDC ID 167669 "CRACKER BARREL, steak fries" (**SR Legacy**, pagina `getfoodfacts.com/food/cracker-barrel-steak-fries-167669` dedicata, FDC confermato). **13/17 nutrienti**: energia 255kcal/100g (nota: header della pagina riporta 260kcal, valore usato quello della tabella nutrienti), proteine 3,26g, grassi 13,2g, carboidrati 30,9g, fibra 3,50g, zuccheri 0,86g, calcio 19,0mg, ferro 0,69mg, potassio 551mg, magnesio 32,0mg, zinco 0,42mg, folato 29,0µg, vitamina C 0,90mg, sodio 43,0mg. Mancano B12, vitamina A, selenio (non dichiarati dalla fonte, coerente con prodotto vegetale).
+- **Analogia**: `food_potato_raw` (eseguito; stessa matrice botanica, patata, stessa convenzione già usata per altre patatine fritte fast food). **Categoria dieta**: `plant_non_fruit` (patata fritta, nessun ingrediente animale). `baseline-cooking-state=fried`, `botanical-family=Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=167669 --food-id=food_patatine_steak_fries_cracker_barrel \
+  --name-it="Patatine Steak Fries, Cracker Barrel" \
+  --matrix-id=patatine_steak_fries_cracker_barrel --matrix-description-it="Patatine steak fries fritte, marchio Cracker Barrel" \
+  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167669 --food-id=food_patatine_steak_fries_cracker_barrel \
+  --name-it="Patatine Steak Fries, Cracker Barrel" \
+  --matrix-id=patatine_steak_fries_cracker_barrel --matrix-description-it="Patatine steak fries fritte, marchio Cracker Barrel" \
+  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, cereal, rice, with honey, prepared with whole milk — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_riso_miele_babyfood_latte` (nuovo, zero occorrenze). FDC ID 172300 "Babyfood, cereal, rice, with honey, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-cereal-rice-with-honey-prepared-with-whole-milk-172300` dedicata, FDC confermato). **14/17 nutrienti**: energia 115kcal/100g, proteine 3,90g, grassi 3,30g, carboidrati 17,1g, calcio 291mg, ferro 10,8mg, potassio 141mg, magnesio 45,0mg, zinco 0,65mg, folato 8,00µg, B12 0,30µg, vitamina C 0mg, vitamina A 21,0µg RAE, sodio 49,0mg. Mancano fibra, zuccheri, selenio (non dichiarati dalla fonte). B12 e vitamina A presenti coerenti con il latte intero aggiunto nella preparazione; contiene inoltre miele.
