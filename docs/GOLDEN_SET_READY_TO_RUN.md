@@ -13,6 +13,303 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Cereals ready-to-eat, RALSTON Corn Biscuits — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_cereali_corn_biscuits_ralston` (nuovo, zero occorrenze). FDC ID 173003 "Cereals ready-to-eat, Ralston Corn Biscuits" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173003/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 377kcal/100g, proteine 5,7g, grassi 1,1g, carboidrati 85,7g, fibra 2,6g, zuccheri 9,7g, calcio 378mg, ferro 38,3mg, magnesio 15mg, zinco 17mg, potassio 200mg, sodio 767mg, vitamina C 18,7mg, folato 667µg, B12 5µg, vitamina A 1092µg RAE, selenio 2,2µg (valori convertiti dalla porzione 30g/1 cup dichiarata dalla fonte). Ferro/folato/B12/vitamina A molto elevati: fortificazione sintetica tipica dei cereali da colazione USA.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale di mais arricchito usato per altre varianti QUAKER/Post/Ralston). **Categoria dieta**: `plant_non_fruit` (nessun miele/latticino/uovo dichiarato). `baseline-cooking-state=raw` (pronto al consumo, secco). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate` (folato 667µg conferma fortificazione sintetica).
+
+```
+npm run add-food -- --fdc-id=173003 --food-id=food_cereali_corn_biscuits_ralston \
+  --name-it="Cereali RALSTON Corn Biscuits" \
+  --matrix-id=cereali_corn_biscuits_ralston --matrix-description-it="Cereali da colazione pronti, marchio Ralston, biscotti di mais" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173003 --food-id=food_cereali_corn_biscuits_ralston \
+  --name-it="Cereali RALSTON Corn Biscuits" \
+  --matrix-id=cereali_corn_biscuits_ralston --matrix-description-it="Cereali da colazione pronti, marchio Ralston, biscotti di mais" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, dinner, broccoli and chicken, junior — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_broccoli_pollo_babyfood_junior` (nuovo, zero occorrenze). FDC ID 172288 "Babyfood, dinner, broccoli and chicken, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dinner-broccoli-and-chicken-junior-172288`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 62,0kcal/100g, proteine 3,59g, grassi 2,48g, carboidrati 6,34g, fibra 1,40g, zuccheri 1,43g, calcio 37,0mg, ferro 0,52mg, magnesio 12,0mg, zinco 0,39mg, potassio 170mg, sodio 17,0mg, vitamina C 17,7mg, folato 69,0µg, B12 0,33µg, vitamina A 24,0µg RAE, selenio 2,20µg.
+- **Analogia**: `food_pollo_macinato_cotto` (eseguita; pollo cotto, coerente con un piatto omogeneizzato pollo+broccoli). **Categoria dieta**: `meat_fish` (pollo, ingrediente esplicito, vince su broccoli). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172288 --food-id=food_broccoli_pollo_babyfood_junior \
+  --name-it="Omogeneizzato Broccoli e Pollo, Junior" \
+  --matrix-id=broccoli_pollo_babyfood_junior --matrix-description-it="Omogeneizzato per bambini, broccoli e pollo, junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172288 --food-id=food_broccoli_pollo_babyfood_junior \
+  --name-it="Omogeneizzato Broccoli e Pollo, Junior" \
+  --matrix-id=broccoli_pollo_babyfood_junior --matrix-description-it="Omogeneizzato per bambini, broccoli e pollo, junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, Shredded Wheat, bagged cereal — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_cereali_shredded_wheat_quaker` (nuovo, zero occorrenze). FDC ID 172987 "Cereals ready-to-eat, QUAKER, Shredded Wheat, bagged cereal" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-quaker-shredded-wheat-bagged-cereal-172987`, FDC confermato esplicitamente). **16/17 nutrienti** (selenio non riportato dalla fonte): energia 348kcal/100g, proteine 11,2g, grassi 2,01g, carboidrati 81,0g, fibra 11,8g, zuccheri 0,81g, calcio 45,0mg, ferro 3,33mg, magnesio 172mg, zinco 2,54mg, potassio 358mg, sodio 4,00mg, vitamina C 0mg, folato 51,0µg, B12 0µg, vitamina A 0µg RAE. Ferro/magnesio/zinco/folato coerenti con grano integrale naturale (bran), non c'è segnale di fortificazione sintetica (B12/vitA/vitC a zero) — a differenza delle altre varianti QUAKER di questo lotto, **nessun** `--is-fortified-folate`.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale pronto usato per le altre varianti QUAKER/Ralston, qui senza il flag fortificazione). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`. `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=172987 --food-id=food_cereali_shredded_wheat_quaker \
+  --name-it="Cereali QUAKER Shredded Wheat, Confezione Sfusa" \
+  --matrix-id=cereali_shredded_wheat_quaker --matrix-description-it="Cereali da colazione pronti, marchio Quaker, grano integrale sfilacciato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172987 --food-id=food_cereali_shredded_wheat_quaker \
+  --name-it="Cereali QUAKER Shredded Wheat, Confezione Sfusa" \
+  --matrix-id=cereali_shredded_wheat_quaker --matrix-description-it="Cereali da colazione pronti, marchio Quaker, grano integrale sfilacciato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, SWEET CRUNCH/QUISP — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_cereali_quisp_quaker` (nuovo, zero occorrenze). FDC ID 171649 "Cereals ready-to-eat, QUAKER, SWEET CRUNCH/QUISP" (**SR Legacy**, pagina `tools.myfooddata.com/print/171649/wt1` — FDC confermato per corrispondenza URL). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio): energia 407kcal/100g, proteine 4,44g, grassi 5,93g, carboidrati 85,19g, fibra 2,30g, zuccheri 43,33g, calcio 8,89mg, ferro 18,52mg, potassio 187mg, sodio 740mg, vitamina C 0mg. Ferro molto elevato (coerente con cereale per bambini fortemente fortificato) ma senza dato folato dalla fonte: **nessun** `--is-fortified-folate` (non si indovina senza la cifra).
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale pronto usato per le altre varianti QUAKER/Ralston). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`. `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=171649 --food-id=food_cereali_quisp_quaker \
+  --name-it="Cereali QUAKER Sweet Crunch/Quisp" \
+  --matrix-id=cereali_quisp_quaker --matrix-description-it="Cereali da colazione pronti, marchio Quaker, Sweet Crunch/Quisp" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171649 --food-id=food_cereali_quisp_quaker \
+  --name-it="Cereali QUAKER Sweet Crunch/Quisp" \
+  --matrix-id=cereali_quisp_quaker --matrix-description-it="Cereali da colazione pronti, marchio Quaker, Sweet Crunch/Quisp" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Restaurant, Italian, spaghetti with pomodoro sauce (no meat) — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_spaghetti_pomodoro_ristorante_italiano` (nuovo, zero occorrenze). FDC ID 169033 "Restaurant, Italian, spaghetti with pomodoro sauce (no meat)" (**SR Legacy**, pagina `tools.myfooddata.com/print/169033/wt1` — FDC confermato per corrispondenza URL). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio): energia 103,9kcal/100g, proteine 3,9g, grassi 1,9g, carboidrati 17,8g, fibra 1,7g, zuccheri 1,8g, calcio 15,0mg, ferro 0,90mg, potassio 140,0mg, sodio 191,0mg, vitamina C 1,10mg (valori convertiti dalla porzione 510g/ricetta intera dichiarata dalla fonte). Calcio basso: nessun indizio di formaggio aggiunto significativo, coerente col nome "no meat" (senza carne).
+- **Analogia**: `food_pasta_alluovo_non_arricchita_cotta` (eseguita; pasta cotta semplice, coerente con la base dell'piatto). **Categoria dieta**: `plant_non_fruit` (pasta e sugo di pomodoro, nessuna carne/formaggio dichiarato). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169033 --food-id=food_spaghetti_pomodoro_ristorante_italiano \
+  --name-it="Spaghetti al Pomodoro, Ristorante Italiano (Senza Carne)" \
+  --matrix-id=spaghetti_pomodoro_ristorante_italiano --matrix-description-it="Spaghetti al sugo di pomodoro, stile ristorante italiano, senza carne" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pasta_alluovo_non_arricchita_cotta \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169033 --food-id=food_spaghetti_pomodoro_ristorante_italiano \
+  --name-it="Spaghetti al Pomodoro, Ristorante Italiano (Senza Carne)" \
+  --matrix-id=spaghetti_pomodoro_ristorante_italiano --matrix-description-it="Spaghetti al sugo di pomodoro, stile ristorante italiano, senza carne" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pasta_alluovo_non_arricchita_cotta \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, QUAKER Puffed Wheat — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_cereali_puffed_wheat_quaker` (nuovo, zero occorrenze). FDC ID 171669 "Cereals ready-to-eat, QUAKER, QUAKER Puffed Wheat" (**SR Legacy**, pagina `tools.myfooddata.com/print/171669/wt1` — FDC confermato per corrispondenza URL). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio): energia 367kcal/100g, proteine 16,0g, grassi 2,13g, carboidrati 76,7g, fibra 9,33g, zuccheri 1,4g, calcio 24mg, ferro 4,4mg, potassio 364mg, sodio 5,0mg, vitamina C 0mg (valori convertiti dalla porzione 15g dichiarata dalla fonte). Nessun dato folato/B12/vitA dalla fonte: **nessun** `--is-fortified-folate` (non si indovina senza la cifra).
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale pronto usato per le altre varianti QUAKER/Ralston). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`. `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=171669 --food-id=food_cereali_puffed_wheat_quaker \
+  --name-it="Cereali QUAKER Puffed Wheat" \
+  --matrix-id=cereali_puffed_wheat_quaker --matrix-description-it="Cereali da colazione pronti, marchio Quaker, grano soffiato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171669 --food-id=food_cereali_puffed_wheat_quaker \
+  --name-it="Cereali QUAKER Puffed Wheat" \
+  --matrix-id=cereali_puffed_wheat_quaker --matrix-description-it="Cereali da colazione pronti, marchio Quaker, grano soffiato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Restaurant, Italian, spaghetti with meat sauce — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_spaghetti_sugo_manzo_ristorante_italiano` (nuovo, zero occorrenze). FDC ID 167680 "Restaurant, Italian, spaghetti with meat sauce" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/167680/wt1` — FDC confermato per corrispondenza URL). **16/17 nutrienti**: energia 121kcal/100g, proteine 5,8g, grassi 3,6g, carboidrati 16,4g, fibra 1,6g, zuccheri 1,8g, calcio 17,0mg, ferro 0,97mg, zinco 0,69mg, potassio 172mg, sodio 230mg, vitamina C 0,70mg, folato 30,0µg, B12 0,17µg, vitamina A 12,0µg RAE, selenio 13,1µg (valori convertiti dalla porzione 554g dichiarata dalla fonte). Magnesio scartato: la fonte riportava lo stesso valore del calcio (94,2mg), probabile errore di estrazione della pagina — trattato come n.d., lo script leggerà comunque il valore vero via API FDC.
+- **Analogia**: `food_zuppa_di_manzo_con_pasta` (eseguita; manzo+pasta, stessa combinazione carne+carboidrato del piatto). **Categoria dieta**: `meat_fish` (manzo, ingrediente esplicito). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167680 --food-id=food_spaghetti_sugo_manzo_ristorante_italiano \
+  --name-it="Spaghetti al Sugo di Manzo, Ristorante Italiano" \
+  --matrix-id=spaghetti_sugo_manzo_ristorante_italiano --matrix-description-it="Spaghetti al sugo con carne di manzo, stile ristorante italiano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_manzo_con_pasta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167680 --food-id=food_spaghetti_sugo_manzo_ristorante_italiano \
+  --name-it="Spaghetti al Sugo di Manzo, Ristorante Italiano" \
+  --matrix-id=spaghetti_sugo_manzo_ristorante_italiano --matrix-description-it="Spaghetti al sugo con carne di manzo, stile ristorante italiano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_manzo_con_pasta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, QUAKER Puffed Rice — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_cereali_puffed_rice_quaker` (nuovo, zero occorrenze). FDC ID 171651 "Cereals ready-to-eat, QUAKER, QUAKER Puffed Rice" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-quaker-quaker-puffed-rice-171651`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 383kcal/100g, proteine 7,01g, grassi 0,90g, carboidrati 87,8g, fibra 1,40g, zuccheri 0g, calcio 9,00mg, ferro 2,86mg, magnesio 30,0mg, zinco 1,10mg, potassio 116mg, sodio 5,00mg, vitamina C 0mg, folato 154µg, B12 0µg, vitamina A 0µg RAE, selenio 10,5µg. Folato ben oltre il livello naturale del riso (coerente con arricchimento standard USA dei cereali), ma B12/vitA/vitC a zero: **`--is-fortified-folate`** sì, ma niente panel vitaminico completo.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale pronto usato per le altre varianti QUAKER/Ralston). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`. `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=171651 --food-id=food_cereali_puffed_rice_quaker \
+  --name-it="Cereali QUAKER Puffed Rice" \
+  --matrix-id=cereali_puffed_rice_quaker --matrix-description-it="Cereali da colazione pronti, marchio Quaker, riso soffiato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171651 --food-id=food_cereali_puffed_rice_quaker \
+  --name-it="Cereali QUAKER Puffed Rice" \
+  --matrix-id=cereali_puffed_rice_quaker --matrix-description-it="Cereali da colazione pronti, marchio Quaker, riso soffiato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, dinner, beef lasagna, toddler — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_lasagna_manzo_babyfood_toddler` (nuovo, zero occorrenze). FDC ID 173489 "Babyfood, dinner, beef lasagna, toddler" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dinner-beef-lasagna-toddler-173489`, FDC confermato esplicitamente, link a fdc.nal.usda.gov/food-details/173489). **16/17 nutrienti** (fibra incerta: la fonte la mostra a 0g ma la tabella nutrienti non la riporta esplicitamente): energia 77,0kcal/100g, proteine 4,20g, grassi 2,10g, carboidrati 10,0g, calcio 18,0mg, ferro 0,87mg, magnesio 11,0mg, zinco 0,70mg, potassio 122mg, sodio 41,0mg, vitamina C 1,90mg, folato 6,00µg, B12 0,51µg, vitamina A 58,0µg RAE, selenio 8,40µg.
+- **Analogia**: `food_zuppa_di_manzo_con_pasta` (eseguita; manzo+pasta, stessa combinazione carne+carboidrato del piatto omogeneizzato). **Categoria dieta**: `meat_fish` (manzo, ingrediente esplicito). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173489 --food-id=food_lasagna_manzo_babyfood_toddler \
+  --name-it="Omogeneizzato Lasagna al Manzo, Toddler" \
+  --matrix-id=lasagna_manzo_babyfood_toddler --matrix-description-it="Omogeneizzato per bambini, lasagna al manzo, toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_manzo_con_pasta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173489 --food-id=food_lasagna_manzo_babyfood_toddler \
+  --name-it="Omogeneizzato Lasagna al Manzo, Toddler" \
+  --matrix-id=lasagna_manzo_babyfood_toddler --matrix-description-it="Omogeneizzato per bambini, lasagna al manzo, toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_manzo_con_pasta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Italian, lasagna with meat — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_lasagna_manzo_ristorante_italiano` (nuovo, zero occorrenze). FDC ID 169850 "Restaurant, Italian, lasagna with meat" (**SR Legacy**, pagina `getfoodfacts.com/food/restaurant-italian-lasagna-with-meat-169850`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 185kcal/100g, proteine 10,8g, grassi 10,7g, carboidrati 11,4g, fibra 1,50g, zuccheri 3,15g, calcio 197mg, ferro 0,79mg, magnesio 22,0mg, zinco 1,32mg, potassio 255mg, sodio 466mg, vitamina C 0,70mg, folato 26,0µg, B12 0,66µg, vitamina A 81,0µg RAE, selenio 18,0µg.
+- **Analogia**: `food_zuppa_di_manzo_con_pasta` (eseguita; manzo+pasta, stessa combinazione carne+carboidrato+formaggio del piatto). **Categoria dieta**: `meat_fish` (manzo, ingrediente esplicito). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169850 --food-id=food_lasagna_manzo_ristorante_italiano \
+  --name-it="Lasagna al Manzo, Ristorante Italiano" \
+  --matrix-id=lasagna_manzo_ristorante_italiano --matrix-description-it="Lasagna al forno con carne di manzo, stile ristorante italiano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_manzo_con_pasta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169850 --food-id=food_lasagna_manzo_ristorante_italiano \
+  --name-it="Lasagna al Manzo, Ristorante Italiano" \
+  --matrix-id=lasagna_manzo_ristorante_italiano --matrix-description-it="Lasagna al forno con carne di manzo, stile ristorante italiano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_manzo_con_pasta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereals ready-to-eat, QUAKER, Toasted Multigrain Crisps — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_cereali_multigrain_crisps_quaker` (nuovo, zero occorrenze). FDC ID 172974 "Cereals ready-to-eat, QUAKER, Toasted Multigrain Crisps" (**SR Legacy**, pagina `tools.myfooddata.com/print/172974/100g` — FDC confermato per corrispondenza URL). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio): energia 219kcal/100g, proteine 5,5g, grassi 5,4g, carboidrati 37,1g, fibra 2,6g, zuccheri 0,87g, calcio 89mg, ferro 1,0mg, potassio 88mg, sodio 270mg (valori convertiti dalla porzione 98g dichiarata dalla fonte); vitamina C non riportata. Nessun dato folato/B12/vitA dalla fonte: **nessun** `--is-fortified-folate`.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale pronto usato per le altre varianti QUAKER/Ralston). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw`. `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=172974 --food-id=food_cereali_multigrain_crisps_quaker \
+  --name-it="Cereali QUAKER Toasted Multigrain Crisps" \
+  --matrix-id=cereali_multigrain_crisps_quaker --matrix-description-it="Cereali da colazione pronti, marchio Quaker, multicereali tostati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172974 --food-id=food_cereali_multigrain_crisps_quaker \
+  --name-it="Cereali QUAKER Toasted Multigrain Crisps" \
+  --matrix-id=cereali_multigrain_crisps_quaker --matrix-description-it="Cereali da colazione pronti, marchio Quaker, multicereali tostati" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Fast foods, cheeseburger; double, large patty; with condiments — preparato 2026-12-14 dal task (370° lotto, priorità C) — rappresentante di gruppo varianti
+
+- **food_id**: `food_cheeseburger_doppio_patty_grande_condimenti_fastfood` (nuovo, zero occorrenze). FDC ID 173320 "Fast foods, cheeseburger; double, large patty; with condiments" (**SR Legacy**, pagina `tools.myfooddata.com/print/173320/100g` — FDC confermato per corrispondenza URL). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio): energia 272kcal/100g, proteine 17g, grassi 16,2g, carboidrati 14,4g, fibra 1g, zuccheri 3,5g, calcio 106mg, ferro 2,2mg, potassio 242mg, sodio 480mg, vitamina C 0,6mg. **Rappresentante di un gruppo di 9 varianti cheeseburger fast food quasi identiche trovate in questo lotto** (patty singola/doppia, grande/regolare, con/senza condimenti/verdure/maionese) — le altre 8 sono in coda come varianti, nessuna ricerca separata per esse.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa categoria hamburger fast food con condimenti). **Categoria dieta**: `meat_fish` (manzo, formaggio). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173320 --food-id=food_cheeseburger_doppio_patty_grande_condimenti_fastfood \
+  --name-it="Cheeseburger Doppio Fast Food, Patty Grande, con Condimenti" \
+  --matrix-id=cheeseburger_doppio_patty_grande_condimenti_fastfood --matrix-description-it="Cheeseburger fast food, doppia patty grande, con condimenti" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173320 --food-id=food_cheeseburger_doppio_patty_grande_condimenti_fastfood \
+  --name-it="Cheeseburger Doppio Fast Food, Patty Grande, con Condimenti" \
+  --matrix-id=cheeseburger_doppio_patty_grande_condimenti_fastfood --matrix-description-it="Cheeseburger fast food, doppia patty grande, con condimenti" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Babyfood, dinner, beef and rice, toddler — preparato 2026-12-14 dal task (370° lotto, priorità C)
+
+- **food_id**: `food_manzo_riso_babyfood_toddler` (nuovo, zero occorrenze). FDC ID 172260 "Babyfood, dinner, beef and rice, toddler" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dinner-beef-and-rice-toddler-172260`, FDC confermato esplicitamente). **16/17 nutrienti** (fibra non riportata dalla fonte): energia 82,0kcal/100g, proteine 5,00g, grassi 2,90g, carboidrati 8,80g, zuccheri 0g, calcio 11,0mg, ferro 0,69mg, magnesio 8,00mg, zinco 0,92mg, potassio 120mg, sodio 32,0mg, vitamina C 3,90mg, folato 6,00µg, B12 0,51µg, vitamina A 25,0µg RAE, selenio 8,40µg.
+- **Analogia**: `food_zuppa_di_manzo_con_pasta` (eseguita; manzo+carboidrato, stessa combinazione del piatto omogeneizzato manzo+riso). **Categoria dieta**: `meat_fish` (manzo, ingrediente esplicito). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172260 --food-id=food_manzo_riso_babyfood_toddler \
+  --name-it="Omogeneizzato Manzo e Riso, Toddler" \
+  --matrix-id=manzo_riso_babyfood_toddler --matrix-description-it="Omogeneizzato per bambini, manzo e riso, toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_manzo_con_pasta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172260 --food-id=food_manzo_riso_babyfood_toddler \
+  --name-it="Omogeneizzato Manzo e Riso, Toddler" \
+  --matrix-id=manzo_riso_babyfood_toddler --matrix-description-it="Omogeneizzato per bambini, manzo e riso, toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_manzo_con_pasta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
 ### Fast Foods, cheeseburger doppio, patty regolare e bun, con condimenti — preparato 2026-12-14 dal task (369° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cheeseburger_doppio_patty_regolare_condimenti_fastfood` (nuovo, zero occorrenze). FDC ID 170293 "Fast foods, cheeseburger, double, regular patty and bun, with condiments" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/170293/wt1` — FDC confermato per corrispondenza URL, non da un numero esplicito nel testo estratto). **17/17 nutrienti**: energia 282kcal/100g, proteine 16,3g, grassi 16,2g, carboidrati 18,0g, fibra 1,0g, zuccheri 4,1g, calcio 150mg, ferro 2,3mg, magnesio 21,0mg, zinco 2,8mg, potassio 226mg, sodio 617mg, vitamina C 2,9mg, folato 43µg, B12 1,3µg, vitamina A 44µg RAE, selenio 17,9µg (valori convertiti dalla porzione 155g dichiarata dalla fonte).
