@@ -14,6 +14,270 @@
 
 ---
 
+### Cracker Saltine, Integrali (multi-cereali) — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_saltine_integrale` (nuovo, zero occorrenze). FDC ID 167942 "Crackers, saltines, whole wheat (includes multi-grain)" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-saltines-whole-wheat-includes-multi-grain-167942`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 398kcal/100g, proteine 7,14g, grassi 10,7g, carboidrati 68,3g, fibra 6,70g, calcio 0mg esplicito, ferro 5,14mg, sodio 1214mg, zinco 1,46mg, folato totale 82,0µg (di cui acido folico 52,0µg separato in tabella → farina arricchita), B12 0µg, vitC 0mg. Mancano: magnesio/rame/selenio/vitK/carotenoidi (non richiesti dai 17 core).
+- **Analogia**: `food_farina_di_frumento_integrale_raw` (eseguita; stesso schema del matzo integrale sopra). **Categoria dieta**: `plant_non_fruit` (cracker da farina di frumento, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=167942 --food-id=food_cracker_saltine_integrale \
+  --name-it="Cracker Saltine, Integrali (multi-cereali)" \
+  --matrix-id=cracker_saltine_integrale --matrix-description-it="Cracker saltine, integrali, multi-cereali" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167942 --food-id=food_cracker_saltine_integrale \
+  --name-it="Cracker Saltine, Integrali (multi-cereali)" \
+  --matrix-id=cracker_saltine_integrale --matrix-description-it="Cracker saltine, integrali, multi-cereali" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cracker Snack Standard (tipo Ritz) — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_snack_standard` (nuovo, zero occorrenze). FDC ID 174982 "Crackers, standard snack-type, regular" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-standard-snack-type-regular-174982`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 510kcal/100g, proteine 6,64g, grassi 26,4g, carboidrati 61,3g, fibra 2,30g, calcio 120mg, ferro 4,03mg, sodio 726mg, zinco 0,49mg, folato totale 92,0µg (150µg DFE), B12 0µg, vitC 0mg.
+- **Analogia**: `food_farina_bianca_arricchita_raw` (eseguita; cracker da farina raffinata, non integrale). **Categoria dieta**: `plant_non_fruit`. Rappresentativo del gruppo "cracker snack standard"; varianti a basso contenuto di sale/grasso non replicate (vedi coda).
+
+```
+npm run add-food -- --fdc-id=174982 --food-id=food_cracker_snack_standard \
+  --name-it="Cracker Snack Standard (tipo Ritz)" \
+  --matrix-id=cracker_snack_standard --matrix-description-it="Cracker snack standard, tipo Ritz" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_bianca_arricchita_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174982 --food-id=food_cracker_snack_standard \
+  --name-it="Cracker Snack Standard (tipo Ritz)" \
+  --matrix-id=cracker_snack_standard --matrix-description-it="Cracker snack standard, tipo Ritz" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_bianca_arricchita_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cracker Sandwich con Formaggio — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_sandwich_formaggio` (nuovo, zero occorrenze). FDC ID 174983 "Crackers, standard snack-type, sandwich, with cheese filling" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-standard-snack-type-sandwich-with-cheese-filling-174983`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 477kcal/100g, proteine 9,30g, grassi 21,1g, carboidrati 61,7g, fibra 1,90g, calcio 257mg, ferro 2,39mg, sodio 978mg, zinco 0,62mg, folato 100µg, B12 0,10µg (conferma farcitura lattiero-casearia), vitC 0,10mg.
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguito; farcitura a base di formaggio cheddar). **Categoria dieta**: `egg_dairy` (B12 presente, farcitura casearia).
+
+```
+npm run add-food -- --fdc-id=174983 --food-id=food_cracker_sandwich_formaggio \
+  --name-it="Cracker Sandwich con Formaggio" \
+  --matrix-id=cracker_sandwich_formaggio --matrix-description-it="Cracker sandwich con farcitura al formaggio" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=174983 --food-id=food_cracker_sandwich_formaggio \
+  --name-it="Cracker Sandwich con Formaggio" \
+  --matrix-id=cracker_sandwich_formaggio --matrix-description-it="Cracker sandwich con farcitura al formaggio" \
+  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Cracker Toast Sottili, a Basso Contenuto di Sodio — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_toast_sottile` (nuovo, zero occorrenze). FDC ID 171854 "Crackers, toast thins (rye, wheat, white flour), low sodium" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-toast-thins-low-sodium-171854`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 442kcal/100g, proteine 6,45g, grassi 16,1g, carboidrati 67,7g, fibra 9,70g, calcio 0mg esplicito, ferro 3,48mg, sodio 177mg, zinco 1,94mg, folato 33,0µg, B12 0µg, vitC 0mg.
+- **Analogia**: `food_farina_di_segale_raw` (eseguita; miscela segale/frumento/farina bianca, segale come ingrediente caratterizzante). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=171854 --food-id=food_cracker_toast_sottile \
+  --name-it="Cracker Toast Sottili, a Basso Contenuto di Sodio" \
+  --matrix-id=cracker_toast_sottile --matrix-description-it="Cracker toast sottili (segale, frumento, farina bianca), a basso contenuto di sodio" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171854 --food-id=food_cracker_toast_sottile \
+  --name-it="Cracker Toast Sottili, a Basso Contenuto di Sodio" \
+  --matrix-id=cracker_toast_sottile --matrix-description-it="Cracker toast sottili (segale, frumento, farina bianca), a basso contenuto di sodio" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cracker Biscotti all'Acqua (water biscuits) — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_biscotti_acqua` (nuovo, zero occorrenze). FDC ID 171856 "Crackers, water biscuits" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-water-biscuits-171856`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 384kcal/100g, proteine 7,14g, grassi 7,14g, carboidrati 72,8g, fibra 7,10g, calcio 0mg esplicito, ferro 0mg esplicito, sodio 571mg, zinco 0,65mg, folato 24,0µg, B12 0µg, vitC 0mg.
+- **Analogia**: `food_farina_bianca_arricchita_raw` (eseguita; cracker semplice da farina bianca e acqua). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=171856 --food-id=food_cracker_biscotti_acqua \
+  --name-it="Cracker Biscotti all'Acqua" \
+  --matrix-id=cracker_biscotti_acqua --matrix-description-it="Cracker biscotti all acqua (water biscuits)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_bianca_arricchita_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171856 --food-id=food_cracker_biscotti_acqua \
+  --name-it="Cracker Biscotti all'Acqua" \
+  --matrix-id=cracker_biscotti_acqua --matrix-description-it="Cracker biscotti all acqua (water biscuits)" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_bianca_arricchita_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Caffè Istantaneo, Diluito (preparato con acqua) — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caffe_solubile_diluito` (nuovo, zero occorrenze). FDC ID 174130 "Beverages, coffee, instant, regular, prepared with water" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-coffee-instant-regular-prepared-with-water-174130`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 2,00kcal/100g, proteine 0,10g, grassi 0g esplicito, carboidrati 0,34g, fibra 0g esplicito, calcio 4,00mg, ferro 0,040mg, sodio 4,00mg, zinco 0,010mg, folato 0µg esplicito, B12 0µg, vitC 0mg. Valori bassi legittimi: è caffè diluito in acqua (~98% acqua), diverso dalla polvere già eseguita (`food_caffe_solubile_raw`, FDC 171893).
+- **Analogia**: `food_caffe_solubile_raw` (eseguito; stesso prodotto, stato diluito anziché in polvere). **Categoria dieta**: `plant_non_fruit`.
+
+```
+npm run add-food -- --fdc-id=174130 --food-id=food_caffe_solubile_diluito \
+  --name-it="Caffè Istantaneo, Diluito (preparato con acqua)" \
+  --matrix-id=caffe_solubile_diluito --matrix-description-it="Caffe istantaneo, diluito in acqua" \
+  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw \
+  --botanical-family=Rubiaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174130 --food-id=food_caffe_solubile_diluito \
+  --name-it="Caffè Istantaneo, Diluito (preparato con acqua)" \
+  --matrix-id=caffe_solubile_diluito --matrix-description-it="Caffe istantaneo, diluito in acqua" \
+  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw \
+  --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Caffè Istantaneo con Cicoria — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_caffe_solubile_cicoria` (nuovo, zero occorrenze). FDC ID 171897 "Beverages, coffee, instant, with chicory" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-coffee-instant-with-chicory-171897`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 355kcal/100g, proteine 9,30g, grassi 0,20g, carboidrati 78,9g, fibra 0,50g, calcio 103mg, ferro 4,76mg, sodio 277mg, zinco 0,37mg, folato 0µg esplicito, B12 0µg, vitC 0mg.
+- **Analogia**: `food_caffe_solubile_raw` (eseguito; miscela caffè+cicoria in polvere, stesso stato). **Categoria dieta**: `plant_non_fruit`. Famiglia botanica non indicata (miscela di due piante, caffè Rubiaceae + cicoria Asteraceae).
+
+```
+npm run add-food -- --fdc-id=171897 --food-id=food_caffe_solubile_cicoria \
+  --name-it="Caffè Istantaneo con Cicoria" \
+  --matrix-id=caffe_solubile_cicoria --matrix-description-it="Caffe istantaneo in polvere, con cicoria" \
+  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171897 --food-id=food_caffe_solubile_cicoria \
+  --name-it="Caffè Istantaneo con Cicoria" \
+  --matrix-id=caffe_solubile_cicoria --matrix-description-it="Caffe istantaneo in polvere, con cicoria" \
+  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Bevanda al Caffè e Latte, Pronta da Bere, Dolcificata — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_caffe_latte_pronta` (nuovo, zero occorrenze). FDC ID 171880 "Beverages, coffee, ready to drink, milk based, sweetened" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-coffee-ready-to-drink-milk-based-sweetened-171880`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 71,0kcal/100g, proteine 1,98g, grassi 1,38g, carboidrati 12,6g, fibra 0g esplicito, calcio 74,0mg, ferro 0,040mg, sodio 26,0mg, zinco 0,26mg, folato 0µg esplicito, B12 0,51µg, vitC 0mg.
+- **Analogia**: `food_latte_parzialmente_scremato_raw` (eseguito; bevanda a base di latte, esplicito in descrizione). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=171880 --food-id=food_bevanda_caffe_latte_pronta \
+  --name-it="Bevanda al Caffè e Latte, Pronta da Bere, Dolcificata" \
+  --matrix-id=bevanda_caffe_latte_pronta --matrix-description-it="Bevanda al caffe e latte, pronta da bere, dolcificata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171880 --food-id=food_bevanda_caffe_latte_pronta \
+  --name-it="Bevanda al Caffè e Latte, Pronta da Bere, Dolcificata" \
+  --matrix-id=bevanda_caffe_latte_pronta --matrix-description-it="Bevanda al caffe e latte, pronta da bere, dolcificata" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_parzialmente_scremato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Bevanda di Mirtillo Rosso e Mela, in Bottiglia — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_mirtillo_rosso_mela` (nuovo, zero occorrenze). FDC ID 174140 "Beverages, cranberry-apple juice drink, bottled" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-cranberry-apple-juice-drink-bottled-174140`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 63,0kcal/100g, proteine 0g esplicito, grassi 0,11g, carboidrati 15,8g, fibra 0g esplicito, calcio 3,00mg, ferro 0,070mg, sodio 2,00mg, zinco 0,020mg, folato 0µg esplicito, B12 0µg, vitC 39,5mg.
+- **Analogia**: `food_succo_di_arancia_raw` (eseguito; bevanda a base di succo di frutta, stessa logica già usata per la bevanda di agrumi concentrata sopra). **Categoria dieta**: `plant_non_fruit` (bevanda, non frutta fresca).
+
+```
+npm run add-food -- --fdc-id=174140 --food-id=food_bevanda_mirtillo_rosso_mela \
+  --name-it="Bevanda di Mirtillo Rosso e Mela, in Bottiglia" \
+  --matrix-id=bevanda_mirtillo_rosso_mela --matrix-description-it="Bevanda di mirtillo rosso e mela, in bottiglia" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174140 --food-id=food_bevanda_mirtillo_rosso_mela \
+  --name-it="Bevanda di Mirtillo Rosso e Mela, in Bottiglia" \
+  --matrix-id=bevanda_mirtillo_rosso_mela --matrix-description-it="Bevanda di mirtillo rosso e mela, in bottiglia" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Gelato al Cioccolato, Ricco — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gelato_cioccolato` (nuovo, zero occorrenze). FDC ID 168136 "Ice creams, chocolate, rich" (**SR Legacy**, pagina `getfoodfacts.com/food/ice-creams-chocolate-rich-168136`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 251kcal/100g, proteine 4,72g, grassi 17,0g, carboidrati 19,8g, fibra 0,90g, calcio 142mg, ferro 1,02mg, sodio 57,0mg, zinco 0,64mg, folato 5,00µg, B12 0,18µg, vitC 0,50mg.
+- **Analogia**: `food_panna_densa_raw` (eseguita; gelato a base di panna/latte, stessa matrice calcica lattiero-casearia). **Categoria dieta**: `egg_dairy`. Rappresentativo del gruppo "gelato al cioccolato"; varianti light/senza zucchero/low-carb non replicate (vedi coda).
+
+```
+npm run add-food -- --fdc-id=168136 --food-id=food_gelato_cioccolato \
+  --name-it="Gelato al Cioccolato, Ricco" \
+  --matrix-id=gelato_cioccolato --matrix-description-it="Gelato al cioccolato, ricco" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168136 --food-id=food_gelato_cioccolato \
+  --name-it="Gelato al Cioccolato, Ricco" \
+  --matrix-id=gelato_cioccolato --matrix-description-it="Gelato al cioccolato, ricco" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Gelato alla Fragola — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gelato_fragola` (nuovo, zero occorrenze). FDC ID 168810 "Ice creams, strawberry" (**SR Legacy**, pagina `getfoodfacts.com/food/ice-creams-strawberry-168810`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 192kcal/100g, proteine 3,20g, grassi 8,40g, carboidrati 27,6g, fibra 0,90g, calcio 120mg, ferro 0,21mg, sodio 60,0mg, zinco 0,34mg, folato 12,0µg, B12 0,30µg, vitC 7,70mg.
+- **Analogia**: `food_panna_densa_raw` (eseguita; stessa logica del gelato al cioccolato sopra). **Categoria dieta**: `egg_dairy`.
+
+```
+npm run add-food -- --fdc-id=168810 --food-id=food_gelato_fragola \
+  --name-it="Gelato alla Fragola" \
+  --matrix-id=gelato_fragola --matrix-description-it="Gelato alla fragola" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168810 --food-id=food_gelato_fragola \
+  --name-it="Gelato alla Fragola" \
+  --matrix-id=gelato_fragola --matrix-description-it="Gelato alla fragola" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Gelato alla Vaniglia — preparato 2026-12-14 dal task (350° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_gelato_vaniglia` (nuovo, zero occorrenze). FDC ID 167575 "Ice creams, vanilla" (**SR Legacy**, pagina `getfoodfacts.com/food/ice-creams-vanilla-167575`, FDC confermato esplicitamente). **12/17 nutrienti**: energia 207kcal/100g, proteine 3,50g, grassi 11,0g, carboidrati 23,6g, fibra 0,70g, calcio 128mg, ferro 0,090mg, sodio 80,0mg, zinco 0,69mg, folato 5,00µg, B12 0,39µg, vitC 0,60mg.
+- **Analogia**: `food_panna_densa_raw` (eseguita; stessa logica dei gelati sopra). **Categoria dieta**: `egg_dairy`. Rappresentativo del gruppo "gelato alla vaniglia"; varianti light/fat-free/rich/senza zucchero/soft-serve non replicate (vedi coda).
+
+```
+npm run add-food -- --fdc-id=167575 --food-id=food_gelato_vaniglia \
+  --name-it="Gelato alla Vaniglia" \
+  --matrix-id=gelato_vaniglia --matrix-description-it="Gelato alla vaniglia" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167575 --food-id=food_gelato_vaniglia \
+  --name-it="Gelato alla Vaniglia" \
+  --matrix-id=gelato_vaniglia --matrix-description-it="Gelato alla vaniglia" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Cracker Matzo, Integrale — preparato 2026-12-14 dal task (349° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_matzo_integrale` (nuovo, zero occorrenze). FDC ID 172742 "Crackers, matzo, whole-wheat" (**SR Legacy**, pagina `getfoodfacts.com/food/crackers-matzo-whole-wheat-172742`, FDC confermato esplicitamente, tabella completa 72 nutrienti). **17/17 nutrienti**: energia 351kcal/100g, proteine 13,1g, grassi 1,50g, carboidrati 78,9g, fibra 11,8g, calcio 23,0mg, ferro 4,65mg, sodio 2,00mg, zinco 2,61mg, folato 35,0µg, B12 0µg, vitC 0mg (nessun ingrediente animale).
