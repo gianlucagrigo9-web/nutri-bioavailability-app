@@ -14,6 +14,182 @@
 
 ---
 
+### Sciroppo di Cioccolato, HERSHEY'S Lite — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sciroppo_cioccolato_hershey_lite` (nuovo, zero occorrenze). FDC ID 168834 "Syrups, chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup" (**SR Legacy**, pagina `getfoodfacts.com/food/syrups-chocolate-hersheys-genuine-chocolate-flavored-lite-syrup-168834` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 153kcal/100g, proteine 1,40g, grassi 0,97g, carboidrati 34,6g, fibra 0g, zuccheri 28,6g, calcio 11,0mg, ferro 0mg, potassio 187mg, magnesio 36,0mg, zinco 0,48mg, vitamina C 0mg, folato 2,00µg, B12 0µg, vitamina A 0µg, sodio 100mg, selenio 1,20µg.
+- **Analogia**: `food_sciroppo_di_mais_raw` (verificata in `lotti_alimenti/lotto_30_applica.txt`, eseguito; sciroppo liquido zuccherino a base di sciroppo di mais, stessa matrice fisica). **Categoria dieta**: `plant_non_fruit` (B12 0µg e assenza di latticini dichiarati — sciroppo a base di cacao/acqua/sciroppo di mais, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=168834 --food-id=food_sciroppo_cioccolato_hershey_lite \
+  --name-it="Sciroppo di Cioccolato, HERSHEY'S Lite" \
+  --matrix-id=sciroppo_cioccolato_hershey_lite --matrix-description-it="Sciroppo di cioccolato, HERSHEY'S Lite" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168834 --food-id=food_sciroppo_cioccolato_hershey_lite \
+  --name-it="Sciroppo di Cioccolato, HERSHEY'S Lite" \
+  --matrix-id=sciroppo_cioccolato_hershey_lite --matrix-description-it="Sciroppo di cioccolato, HERSHEY'S Lite" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Sciroppo di Canna — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_sciroppo_canna` (nuovo, zero occorrenze). FDC ID 167743 "Syrup, Cane" (**SR Legacy**, pagina `getfoodfacts.com/food/syrup-cane-167743` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 269kcal/100g, proteine 0g, grassi 0g, carboidrati 73,1g, fibra 0g, zuccheri 73,2g, calcio 13,0mg, ferro 3,60mg, potassio 63,0mg, magnesio 10,0mg, zinco 0,19mg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina A 0µg, sodio 58,0mg, selenio 0,70µg.
+- **Analogia**: `food_zucchero_di_canna_raw` (verificata in `lotti_alimenti/lotto_05_applica.txt`, eseguito; stessa origine botanica, canna da zucchero). **Categoria dieta**: `plant_non_fruit` (sciroppo di canna, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=167743 --food-id=food_sciroppo_canna \
+  --name-it="Sciroppo di Canna" \
+  --matrix-id=sciroppo_canna --matrix-description-it="Sciroppo di canna" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167743 --food-id=food_sciroppo_canna \
+  --name-it="Sciroppo di Canna" \
+  --matrix-id=sciroppo_canna --matrix-description-it="Sciroppo di canna" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Dolcificante da Tavola, Fruttosio Liquido — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_fruttosio_liquido` (nuovo, zero occorrenze). FDC ID 168142 "Sweeteners, tabletop, fructose, liquid" (**SR Legacy**, pagina `getfoodfacts.com/food/sweeteners-tabletop-fructose-liquid-168142` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 279kcal/100g, proteine 0g, grassi 0g, carboidrati 76,1g, fibra 0,10g, zuccheri 76,0g, calcio 1,00mg, ferro 0,11mg, potassio 0mg, magnesio 0mg, zinco 0,090mg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina A 0µg, sodio 2,00mg, selenio 0,50µg.
+- **Analogia**: `food_fruttosio_raw` (verificata in `lotti_alimenti/lotto_17_applica.txt`, eseguito; stesso zucchero, fruttosio cristallino vs liquido). **Categoria dieta**: `plant_non_fruit` (dolcificante a base di fruttosio, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=168142 --food-id=food_fruttosio_liquido \
+  --name-it="Dolcificante da Tavola, Fruttosio Liquido" \
+  --matrix-id=fruttosio_liquido --matrix-description-it="Dolcificante da tavola, fruttosio liquido" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fruttosio_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168142 --food-id=food_fruttosio_liquido \
+  --name-it="Dolcificante da Tavola, Fruttosio Liquido" \
+  --matrix-id=fruttosio_liquido --matrix-description-it="Dolcificante da tavola, fruttosio liquido" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fruttosio_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Dolcificante da Tavola, Saccarina (Sodica) — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_dolcificante_saccarina_bustine` (nuovo, zero occorrenze). FDC ID 169072 "Sweeteners, tabletop, saccharin (sodium saccharin)" (**SR Legacy**, pagina `getfoodfacts.com/food/sweeteners-tabletop-saccharin-sodium-saccharin-169072` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 360kcal/100g, proteine 0,94g, grassi 0g, carboidrati 89,1g, fibra 0g, zuccheri 85,2g, calcio 0mg, ferro 0,040mg, potassio 4,00mg, magnesio 0mg, zinco 0,010mg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina A 0µg, sodio 428mg, selenio 0µg.
+- **Analogia**: `food_zucchero_bianco` (usata come analogia in numerosi lotti eseguiti, es. `lotti_alimenti/lotto_05_applica.txt`; stessa categoria funzionale, dolcificante da tavola in bustine). **Categoria dieta**: `plant_non_fruit` (dolcificante sintetico, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=169072 --food-id=food_dolcificante_saccarina_bustine \
+  --name-it="Dolcificante da Tavola, Saccarina (Sodica)" \
+  --matrix-id=dolcificante_saccarina_bustine --matrix-description-it="Dolcificante da tavola, saccarina (sodica), in bustine" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169072 --food-id=food_dolcificante_saccarina_bustine \
+  --name-it="Dolcificante da Tavola, Saccarina (Sodica)" \
+  --matrix-id=dolcificante_saccarina_bustine --matrix-description-it="Dolcificante da tavola, saccarina (sodica), in bustine" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Dolcificante da Tavola, Aspartame, EQUAL, Bustine — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_dolcificante_aspartame_bustine` (nuovo, zero occorrenze). FDC ID 169657 "Sweeteners, tabletop, aspartame, EQUAL, packets" (**SR Legacy**, pagina `getfoodfacts.com/food/sweeteners-tabletop-aspartame-equal-packets-169657` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 365kcal/100g, proteine 2,17g, grassi 0g, carboidrati 89,1g, fibra 0g, zuccheri 80,7g, calcio 0mg, ferro 0,040mg, potassio 4,00mg, magnesio 0mg, zinco 0,010mg, vitamina C 0mg, folato 0µg, B12 0µg, vitamina A 0µg, sodio 0mg, selenio 0,50µg.
+- **Analogia**: `food_zucchero_bianco` (usata come analogia in numerosi lotti eseguiti; stessa categoria funzionale, dolcificante da tavola in bustine). **Categoria dieta**: `plant_non_fruit` (dolcificante sintetico, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=169657 --food-id=food_dolcificante_aspartame_bustine \
+  --name-it="Dolcificante da Tavola, Aspartame, EQUAL, Bustine" \
+  --matrix-id=dolcificante_aspartame_bustine --matrix-description-it="Dolcificante da tavola, aspartame, EQUAL, in bustine" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169657 --food-id=food_dolcificante_aspartame_bustine \
+  --name-it="Dolcificante da Tavola, Aspartame, EQUAL, Bustine" \
+  --matrix-id=dolcificante_aspartame_bustine --matrix-description-it="Dolcificante da tavola, aspartame, EQUAL, in bustine" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Budino alla Vaniglia, Dry Mix Istantaneo, Preparato con Latte Intero — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_budino_vaniglia_istantaneo_latte_intero` (nuovo, zero occorrenze). FDC ID 168785 "Puddings, vanilla, dry mix, instant, prepared with whole milk" (**SR Legacy**, pagina `getfoodfacts.com/food/puddings-vanilla-dry-mix-instant-prepared-with-whole-milk-168785` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 114kcal/100g, proteine 2,70g, grassi 2,90g, carboidrati 19,7g, fibra 0g, zuccheri 18,0g, calcio 101mg, ferro 0,070mg, potassio 128mg, magnesio 12,0mg, zinco 0,33mg, vitamina C 0,80mg, folato 4,00µg, B12 0,30µg, vitamina A 25,0µg, sodio 286mg, selenio 1,60µg.
+- **Analogia**: `food_latte_condensato_raw` (verificata in `lotti_alimenti/lotto_72_applica.txt`, eseguito; stesso tipo di dessert denso a base di latte zuccherato, già usata per il budino senza grassi nel 355° lotto). **Categoria dieta**: `egg_dairy` (budino con latte intero — B12 0,30µg conferma latticini).
+
+```
+npm run add-food -- --fdc-id=168785 --food-id=food_budino_vaniglia_istantaneo_latte_intero \
+  --name-it="Budino alla Vaniglia, Dry Mix Istantaneo, Preparato con Latte Intero" \
+  --matrix-id=budino_vaniglia_istantaneo_latte_intero --matrix-description-it="Budino alla vaniglia, dry mix istantaneo, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168785 --food-id=food_budino_vaniglia_istantaneo_latte_intero \
+  --name-it="Budino alla Vaniglia, Dry Mix Istantaneo, Preparato con Latte Intero" \
+  --matrix-id=budino_vaniglia_istantaneo_latte_intero --matrix-description-it="Budino alla vaniglia, dry mix istantaneo, preparato con latte intero" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Pancake al Mirtillo, da Ricetta Casalinga — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pancake_mirtilli_ricetta` (nuovo, zero occorrenze). FDC ID 172773 "Pancakes, blueberry, prepared from recipe" (**SR Legacy**, pagina `getfoodfacts.com/food/pancakes-blueberry-prepared-from-recipe-172773` dedicata, FDC confermato esplicitamente). **15/17 nutrienti** (mancano fibra e zuccheri, non dichiarati in modo affidabile sulla fonte): energia 222kcal/100g, proteine 6,10g, grassi 9,20g, carboidrati 29,0g, calcio 206mg, ferro 1,72mg, potassio 138mg, magnesio 16,0mg, zinco 0,54mg, vitamina C 2,20mg, folato 36,0µg (53,0µg DFE — folato sintetico), B12 0,20µg, vitamina A 50,0µg, sodio 412mg, selenio 14,0µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (verificata in `lotti_alimenti/lotto_19_applica.txt`, eseguito; stesso criterio già usato per dolci da forno con latticini). **Categoria dieta**: `egg_dairy` (pancake da ricetta con latte e uovo — B12 0,20µg e vitamina A 50µg confermano latticini/uovo). **Folato fortificato**: sì (DFE 53µg > totale 36µg).
+
+```
+npm run add-food -- --fdc-id=172773 --food-id=food_pancake_mirtilli_ricetta \
+  --name-it="Pancake al Mirtillo, da Ricetta Casalinga" \
+  --matrix-id=pancake_mirtilli_ricetta --matrix-description-it="Pancake al mirtillo, da ricetta casalinga" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172773 --food-id=food_pancake_mirtilli_ricetta \
+  --name-it="Pancake al Mirtillo, da Ricetta Casalinga" \
+  --matrix-id=pancake_mirtilli_ricetta --matrix-description-it="Pancake al mirtillo, da ricetta casalinga" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Pancake al Buttermilk, da Ricetta Casalinga — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pancake_buttermilk_ricetta` (nuovo, zero occorrenze). FDC ID 175047 "Pancakes, buttermilk, prepared from recipe" (**SR Legacy**, pagina `getfoodfacts.com/food/pancakes-buttermilk-prepared-from-recipe-175047` dedicata, FDC confermato esplicitamente). **15/17 nutrienti** (mancano fibra e zuccheri, non dichiarati in modo affidabile sulla fonte): energia 227kcal/100g, proteine 6,80g, grassi 9,30g, carboidrati 28,7g, calcio 157mg, ferro 1,70mg, potassio 145mg, magnesio 15,0mg, zinco 0,62mg, vitamina C 0,40mg, folato 38,0µg (56,0µg DFE — folato sintetico), B12 0,18µg, vitamina A 30,0µg, sodio 522mg, selenio 15,1µg.
+- **Analogia**: `food_cioccolato_al_latte_raw` (verificata in `lotti_alimenti/lotto_19_applica.txt`, eseguito; stesso criterio). **Categoria dieta**: `egg_dairy` (pancake al buttermilk — B12 0,18µg conferma latticini). **Folato fortificato**: sì (DFE 56µg > totale 38µg).
+
+```
+npm run add-food -- --fdc-id=175047 --food-id=food_pancake_buttermilk_ricetta \
+  --name-it="Pancake al Buttermilk, da Ricetta Casalinga" \
+  --matrix-id=pancake_buttermilk_ricetta --matrix-description-it="Pancake al buttermilk, da ricetta casalinga" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175047 --food-id=food_pancake_buttermilk_ricetta \
+  --name-it="Pancake al Buttermilk, da Ricetta Casalinga" \
+  --matrix-id=pancake_buttermilk_ricetta --matrix-description-it="Pancake al buttermilk, da ricetta casalinga" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Muffin alla Crusca di Frumento, Tipo da Tostapane, con Uvetta, Tostato — preparato 2026-12-14 dal task (356° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_muffin_crusca_frumento_toast_uvetta` (nuovo, zero occorrenze). FDC ID 175046 "Muffins, wheat bran, toaster-type with raisins, toasted" (**SR Legacy**, pagina `getfoodfacts.com/food/muffins-wheat-bran-toaster-type-with-raisins-toasted-175046` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 313kcal/100g, proteine 5,50g, grassi 9,40g, carboidrati 55,5g, fibra 8,20g, zuccheri 23,1g, calcio 39,0mg, ferro 2,83mg, potassio 177mg, magnesio 21,0mg, zinco 0,44mg, vitamina C 0mg, folato 30,0µg (46,0µg DFE — rapporto DFE/totale conferma folato sintetico aggiunto), B12 0,020µg, vitamina A 56,0µg, sodio 527mg, selenio 20,3µg.
