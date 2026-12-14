@@ -80,6 +80,28 @@ npm run add-food -- --fdc-id=172761 --food-id=food_muffin_inglese_grano \
 
 ---
 
+### Muffin Inglese, Multicereali (con Granola) — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_muffin_inglese_multicereali` (nuovo, zero occorrenze). FDC ID 174996 "Muffins, English, mixed-grain (includes granola)" (**SR Legacy**, pagina `getfoodfacts.com/food/muffins-english-mixed-grain-includes-granola-174996` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 235kcal/100g, proteine 9,10g, grassi 1,80g, carboidrati 46,3g, fibra 2,80g, zuccheri 0,81g, calcio 196mg, ferro 3,02mg, potassio 156mg, magnesio 41,0mg, zinco 1,39mg, vitamina C 0mg esplicito, folato 80,0µg, B12 0µg esplicito, vitamina A 0µg esplicito, sodio 298mg.
+- **Analogia**: `food_pane_azzimo` (verificata in `lotti_alimenti/lotto_12_applica.txt`; stesso prodotto da forno a base di cereali misti, stessa famiglia botanica dominante). **Categoria dieta**: `plant_non_fruit` (prodotto da forno a base di cereali — B12 e vitamina A assenti esplicitamente).
+
+```
+npm run add-food -- --fdc-id=174996 --food-id=food_muffin_inglese_multicereali \
+  --name-it="Muffin Inglese, Multicereali (con Granola)" \
+  --matrix-id=muffin_inglese_multicereali --matrix-description-it="Muffin inglese multicereali, con granola" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174996 --food-id=food_muffin_inglese_multicereali \
+  --name-it="Muffin Inglese, Multicereali (con Granola)" \
+  --matrix-id=muffin_inglese_multicereali --matrix-description-it="Muffin inglese multicereali, con granola" \
+  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
