@@ -36,6 +36,50 @@ npm run add-food -- --fdc-id=170367 --food-id=food_pizza_salsiccia_crosta_regola
 
 ---
 
+### Fast Foods, Fried Chicken, Breast, meat and skin and breading — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_petto_pollo_fritto_pastellato_fastfood` (nuovo, zero occorrenze). FDC ID 170756 "Fast Foods, Fried Chicken, Breast, meat and skin and breading" (**SR Legacy**, pagina `getfoodfacts.com/food/fast-foods-fried-chicken-breast-meat-and-skin-and-breading-170756`, citazione esplicita "USDA FoodData Central, SR Legacy, FDC 170756" + link a fdc.nal.usda.gov/food-details/170756/nutrients). **17/17 nutrienti**: energia 230kcal/100g, proteine 23,5g, grassi 12,4g, carboidrati 6,03g, fibra 0,10g, zuccheri 0g, calcio 45,0mg, ferro 0,72mg, potassio 282mg, magnesio 26,0mg, zinco 0,92mg, folato 28,0µg DFE, B12 0,31µg, vitamina C 0mg, vitamina A 10,0µg, selenio 29,2µg, sodio 657mg.
+- **Analogia**: `food_pollo_carne_chiara_pelle_pastellata_fritta` (eseguita; stesso alimento esatto — petto di pollo, carne chiara, pelle, impanato/pastellato e fritto). **Categoria dieta**: `meat_fish`. `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=170756 --food-id=food_petto_pollo_fritto_pastellato_fastfood \
+  --name-it="Petto di Pollo Fritto, Pelle e Impanatura, Fast Food" \
+  --matrix-id=petto_pollo_fritto_pastellato_fastfood --matrix-description-it="Petto di pollo fritto con pelle e impanatura, stile fast food" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170756 --food-id=food_petto_pollo_fritto_pastellato_fastfood \
+  --name-it="Petto di Pollo Fritto, Pelle e Impanatura, Fast Food" \
+  --matrix-id=petto_pollo_fritto_pastellato_fastfood --matrix-description-it="Petto di pollo fritto con pelle e impanatura, stile fast food" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, DENNY'S, top sirloin steak — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_bistecca_sirloin_denny` (nuovo, zero occorrenze). FDC ID 167673 "Restaurant, DENNY'S, top sirloin steak" (**SR Legacy**, pagina `foodstruct.com/food/dennys-topsirloinsteak`, sezione "References" con link esplicito a fdc.nal.usda.gov/food-details/167673/nutrients — nota: URL/canonical della pagina risultava per errore "mozzarella-cheese-sticks" ma contenuto e riferimento FDC confermano inequivocabilmente la bistecca). **17/17 nutrienti**: energia 182kcal/100g, proteine 29,0g, grassi 7,30g, carboidrati 0,14g, fibra 0g, zuccheri 0g, calcio 6,00mg, ferro 3,30mg, potassio 341mg, magnesio 24,0mg, zinco 5,30mg, folato 0µg DFE, B12 2,70µg, vitamina C 0mg, vitamina A 0µg, selenio 0µg (sospetto per carne, ma riportato così dalla fonte), sodio 349mg.
+- **Analogia**: `food_bistecca_di_manzo_cotta` (eseguita; stesso alimento, bistecca di manzo cotta). **Categoria dieta**: `meat_fish`. `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167673 --food-id=food_bistecca_sirloin_denny \
+  --name-it="Bistecca di Controfiletto (Sirloin), DENNY'S" \
+  --matrix-id=bistecca_sirloin_denny --matrix-description-it="Bistecca di controfiletto di manzo, cotta, ristorante Denny's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167673 --food-id=food_bistecca_sirloin_denny \
+  --name-it="Bistecca di Controfiletto (Sirloin), DENNY'S" \
+  --matrix-id=bistecca_sirloin_denny --matrix-description-it="Bistecca di controfiletto di manzo, cotta, ristorante Denny's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_cotta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
 ### Babyfood, dessert, cherry vanilla pudding, junior — preparato 2026-12-14 dal task (367° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_babyfood_budino_ciliegia_vaniglia_junior` (nuovo, zero occorrenze). FDC ID 171373 "Babyfood, dessert, cherry vanilla pudding, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dessert-cherry-vanilla-pudding-junior-171373`, FDC confermato nel titolo e nel link a FoodCentral). **17/17 nutrienti**: energia 69,0kcal/100g, proteine 0,20g, grassi 0,20g, carboidrati 18,4g, fibra 0,30g, zuccheri 17,0g, calcio 5,00mg, ferro 0,17mg, potassio 33,0mg, magnesio 2,00mg, zinco 0,030mg, folato 0µg DFE, B12 0,010µg, vitamina C 1,10mg, vitamina A 18,0µg RAE, selenio 0,60µg, sodio 0mg. Nota: la pagina mostra una lieve incoerenza interna fra la tabella "Every nutrient" e il riepilogo (energia 69 vs 70kcal, calcio 5 vs 10mg, potassio 33 vs 30mg) — usati i valori della tabella dettagliata, stesso trattamento già adottato per altre voci con incoerenza simile (es. pizza salsiccia sopra).
