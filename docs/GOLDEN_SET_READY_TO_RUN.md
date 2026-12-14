@@ -278,6 +278,28 @@ npm run add-food -- --fdc-id=173199 --food-id=food_bevanda_gassata_cream_soda \
 
 ---
 
+### Bevanda Gassata, Gusto Cioccolato — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_gassata_cioccolato` (nuovo, zero occorrenze). FDC ID 171921 "Carbonated beverage, chocolate-flavored soda" (**SR Legacy**, pagina `getfoodfacts.com/food/carbonated-beverage-chocolate-flavored-soda-171921` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 42,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 10,7g, fibra 0g esplicito, zuccheri 10,7g, calcio 4,00mg, ferro 0,10mg, potassio 50,0mg, magnesio 1,00mg, zinco 0,16mg, vitamina C 0mg esplicito, folato 0µg esplicito, B12 0µg esplicito, vitamina A 0µg esplicito, sodio 4,00mg.
+- **Analogia**: `food_zucchero_di_canna_raw` (verificata in `lotti_alimenti/lotto_7[0-3]_applica.txt`; bevanda gassata a base di acqua, zucchero e aroma di cacao, nessun ingrediente animale). **Categoria dieta**: `plant_non_fruit` (bevanda gassata zuccherata, tutti i marcatori animali esplicitamente nulli).
+
+```
+npm run add-food -- --fdc-id=171921 --food-id=food_bevanda_gassata_cioccolato \
+  --name-it="Bevanda Gassata, Gusto Cioccolato" \
+  --matrix-id=bevanda_gassata_cioccolato --matrix-description-it="Bevanda gassata aromatizzata al cioccolato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171921 --food-id=food_bevanda_gassata_cioccolato \
+  --name-it="Bevanda Gassata, Gusto Cioccolato" \
+  --matrix-id=bevanda_gassata_cioccolato --matrix-description-it="Bevanda gassata aromatizzata al cioccolato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
