@@ -14,6 +14,28 @@
 
 ---
 
+### Waffles, Plain, Prepared from Recipe — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_waffle_semplice_da_ricetta` (nuovo, zero occorrenze). FDC ID 175039 "Waffles, plain, prepared from recipe" (**SR Legacy**, pagina `getfoodfacts.com/food/waffles-plain-prepared-from-recipe-175039` dedicata, FDC confermato). **15/17 nutrienti**: energia 291kcal/100g, proteine 7,90g, grassi 14,1g, carboidrati 32,9g, calcio 255mg, ferro 2,31mg, potassio 159mg, magnesio 19,0mg, zinco 0,68mg, vitamina C 0,40mg, folato 46,0µg, B12 0,25µg, vitamina A 65,0µg, sodio 511mg, selenio 46,2µg. Fibra e zuccheri non dichiarati dalla fonte (etichetta: "not declared", restano `null`).
+- **Analogia**: `food_cioccolato_al_latte_raw` (eseguita; B12 0,25µg e vitamina A 65,0µg presenti, coerenti con una ricetta casalinga uovo+latte+farina — valori più bassi del prodotto surgelato commerciale perché non fortificato). **Categoria dieta**: `egg_dairy` (B12 e vitamina A non nulli, anche se più bassi — latte/uovo nella ricetta).
+
+```
+npm run add-food -- --fdc-id=175039 --food-id=food_waffle_semplice_da_ricetta \
+  --name-it="Waffle Semplice, Preparato da Ricetta" \
+  --matrix-id=waffle_semplice_da_ricetta --matrix-description-it="Waffle semplice, preparato in casa da ricetta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175039 --food-id=food_waffle_semplice_da_ricetta \
+  --name-it="Waffle Semplice, Preparato da Ricetta" \
+  --matrix-id=waffle_semplice_da_ricetta --matrix-description-it="Waffle semplice, preparato in casa da ricetta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Waffles, Whole Wheat, Lowfat, Frozen, Ready-to-Heat — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_waffle_integrale_lowfat_surgelato` (nuovo, zero occorrenze). FDC ID 174085 "Waffles, whole wheat, lowfat, frozen, ready-to-heat" (**SR Legacy**, pagina `getfoodfacts.com/food/waffles-whole-wheat-lowfat-frozen-ready-to-heat-174085` dedicata, FDC confermato). **17/17 nutrienti**: energia 257kcal/100g, proteine 7,14g, grassi 3,57g, carboidrati 49,2g, fibra 4,30g, zuccheri 4,29g, calcio 143mg, ferro 6,43mg, potassio 164mg, magnesio 65,0mg, zinco 1,17mg, vitamina C 0mg, folato 57,0µg, B12 1,71µg, vitamina A 155µg, sodio 557mg, selenio 30,5µg.
