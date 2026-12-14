@@ -124,6 +124,28 @@ npm run add-food -- --fdc-id=175002 --food-id=food_muffin_mais_commerciale \
 
 ---
 
+### Cracker "Original" Mary's Gone Crackers, Biologici Senza Glutine — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_cracker_marys_gone_original` (nuovo, zero occorrenze). FDC ID 168004 "Mary's Gone Crackers, Original Crackers, Organic Gluten Free" (**SR Legacy**, pagina `getfoodfacts.com/food/marys-gone-crackers-original-crackers-organic-gluten-free-168004` dedicata, FDC confermato esplicitamente). **12/17 nutrienti** (mancano vitamina C, folato, B12, vitamina A — il record non li riporta affatto, non zero): energia 446kcal/100g, proteine 12,1g, grassi 15,6g, carboidrati 64,3g, fibra 16,2g, zuccheri 1,00g, calcio 223mg, ferro 3,17mg, potassio 477mg, magnesio 198mg, zinco 2,95mg, sodio 587mg.
+- **Analogia**: `food_noci_formulate_grano_non_salate` (verificata in `lotti_alimenti/lotto_51_applica.txt`; stesso tipo di snack formulato a base di cereali/semi). **Categoria dieta**: `plant_non_fruit` (cracker a base di riso integrale, semi di lino, sesamo e quinoa — ricetta pubblica del prodotto, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=168004 --food-id=food_cracker_marys_gone_original \
+  --name-it="Cracker Original Mary's Gone Crackers, Biologici Senza Glutine" \
+  --matrix-id=cracker_marys_gone_original --matrix-description-it="Cracker a base di riso integrale, semi di lino, sesamo e quinoa, biologico senza glutine" \
+  --baseline-cooking-state=baked --analogy-food-id=food_noci_formulate_grano_non_salate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168004 --food-id=food_cracker_marys_gone_original \
+  --name-it="Cracker Original Mary's Gone Crackers, Biologici Senza Glutine" \
+  --matrix-id=cracker_marys_gone_original --matrix-description-it="Cracker a base di riso integrale, semi di lino, sesamo e quinoa, biologico senza glutine" \
+  --baseline-cooking-state=baked --analogy-food-id=food_noci_formulate_grano_non_salate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
