@@ -14,6 +14,30 @@
 
 ---
 
+### Babyfood, cereal, rice, with bananas, dry — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_riso_banana_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 170974 "Babyfood, cereal, rice, with bananas, dry" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170974/100g/1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 404kcal/100g, proteine 8,70g, grassi 4,20g, carboidrati 79,9g, fibra 1,00g, zuccheri 16,7g, calcio 691mg, ferro 47,5mg, potassio 769mg, vitamina C 2,00mg, sodio 0mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Calcio e ferro estremamente alti coerenti con fortificazione industriale tipica dei cereali per l'infanzia.
+- **Analogia**: `food_riso_bianco_arricchito_raw` (eseguito; stessa famiglia botanica Poaceae, riso arricchito). **Categoria dieta**: `plant_non_fruit` (cereale di riso con banana, nessun latticino/uovo/miele nella ricetta). `baseline-cooking-state=raw` (secco, non preparato).
+
+```
+npm run add-food -- --fdc-id=170974 --food-id=food_cereale_riso_banana_babyfood_fortificato \
+  --name-it="Cereale per Bambini al Riso con Banana, Secco, Fortificato" \
+  --matrix-id=cereale_riso_banana_babyfood_fortificato --matrix-description-it="Cereale per bambini al riso con banana, secco, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_arricchito_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170974 --food-id=food_cereale_riso_banana_babyfood_fortificato \
+  --name-it="Cereale per Bambini al Riso con Banana, Secco, Fortificato" \
+  --matrix-id=cereale_riso_banana_babyfood_fortificato --matrix-description-it="Cereale per bambini al riso con banana, secco, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_bianco_arricchito_raw \
+  --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### DOMINO'S 14" Sausage Pizza, Ultimate Deep Dish Crust — preparato 2026-12-14 dal task (365° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_pizza_dominos_salsiccia_deep_dish` (nuovo, zero occorrenze). FDC ID 170767 "DOMINO'S 14\" Sausage Pizza, Ultimate Deep Dish Crust" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/170767/wt1` — FDC nel path URL, nome corrispondente esatto). **11/17 nutrienti**: energia 277kcal/100g, proteine 11,0g, grassi 12,0g, carboidrati 31,2g, fibra 2,60g, zuccheri 3,80g, calcio 154mg, ferro 2,50mg, potassio 188mg, vitamina C 0,40mg, sodio 677mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio (non dichiarati dalla fonte). Profilo intermedio fra hand-tossed (FDC 170766) e thin crust (FDC 170371), coerente con le altre varianti di crosta dello stesso prodotto.
