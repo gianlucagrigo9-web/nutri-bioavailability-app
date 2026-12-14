@@ -80,6 +80,28 @@ npm run add-food -- --fdc-id=170363 --food-id=food_pizza_digiorno_supreme_crosta
 
 ---
 
+### CARRABBA'S ITALIAN GRILL, cheese ravioli with marinara sauce — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_ravioli_formaggio_marinara_carrabbas` (nuovo, zero occorrenze). FDC ID 169036 "CARRABBA'S ITALIAN GRILL, cheese ravioli with marinara sauce" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata (il record getfoodfacts trovato in ricerca, FDC 169038, è un alimento diverso — "Restaurant, Italian, cheese ravioli" generico — scartato), confermato via myfooddata.com `nutrition-facts/169036/wt1` — FDC nel path URL, nome del ristorante corrispondente esatto). **16/17 nutrienti**: energia 156kcal/100g, proteine 8,0g, grassi 6,0g, carboidrati 17,6g, fibra 1,4g, zuccheri 4,1g, calcio 135mg, ferro 0,52mg, potassio 195mg, magnesio 21,0mg, zinco 0,82mg, folato 11,0µg, B12 0,41µg, vitamina A 58,0µg, sodio 371mg, selenio 22,0µg. Manca solo vitamina C (non dichiarata dalla fonte). B12 e vitamina A presenti coerenti con ripieno di formaggio/pasta all'uovo, nessun indizio di carne nel nome o nei valori.
+- **Analogia**: `food_pasta_enriched_cooked` (eseguita; piatto a base di pasta con formaggio, stessa famiglia di prodotto). **Categoria dieta**: `egg_dairy` (ravioli ripieni di formaggio con sugo marinara — vegetariano SÌ, vegano NO — nessuna carne nel nome né indizio nei valori). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169036 --food-id=food_ravioli_formaggio_marinara_carrabbas \
+  --name-it="Ravioli al Formaggio con Salsa Marinara, Carrabba's Italian Grill" \
+  --matrix-id=ravioli_formaggio_marinara_carrabbas --matrix-description-it="Ravioli al formaggio con salsa marinara, piatto da ristorante (Carrabba's)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pasta_enriched_cooked \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169036 --food-id=food_ravioli_formaggio_marinara_carrabbas \
+  --name-it="Ravioli al Formaggio con Salsa Marinara, Carrabba's Italian Grill" \
+  --matrix-id=ravioli_formaggio_marinara_carrabbas --matrix-description-it="Ravioli al formaggio con salsa marinara, piatto da ristorante (Carrabba's)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pasta_enriched_cooked \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
