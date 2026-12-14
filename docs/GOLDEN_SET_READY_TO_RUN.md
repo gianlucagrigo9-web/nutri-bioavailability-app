@@ -14,6 +14,28 @@
 
 ---
 
+### Udi's, Gluten Free, Soft & Delicious White Sandwich Bread — preparato 2026-12-14 dal task (360° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_pane_sandwich_bianco_senza_glutine` (nuovo, zero occorrenze). FDC ID 167598 "Udi's, Gluten Free, Soft & Delicious White Sandwich Bread" (**SR Legacy**, pagina `getfoodfacts.com/food/udis-gluten-free-soft-delicious-white-sandwich-bread-167598` dedicata, FDC confermato). **14/17 nutrienti**: energia 298kcal/100g, proteine 5,40g, grassi 8,02g, carboidrati 51,1g, fibra 5,50g, zuccheri 11,3g, calcio 59,0mg, ferro 0,53mg, potassio 107mg, magnesio 25,0mg, zinco 0,51mg, folato 19,0µg, sodio 515mg, selenio 11,0µg. Vitamina C, B12 e vitamina A non riportate dalla fonte (restano `null`).
+- **Analogia**: `food_farina_di_riso_integrale_raw` (eseguita, `lotto_63_applica.txt`/`lotto_64_applica.txt`; stesso precedente già usato per pasta senza glutine a base di riso — ingrediente dominante dei pani gluten-free Udi's è farina di riso + amido di tapioca). **Categoria dieta**: `plant_non_fruit` (B12 e vitamina A assenti esplicitamente — nessun indizio di latticini/uova).
+
+```
+npm run add-food -- --fdc-id=167598 --food-id=food_pane_sandwich_bianco_senza_glutine \
+  --name-it="Pane per Tramezzini Bianco, Senza Glutine (Udi's)" \
+  --matrix-id=pane_sandwich_bianco_senza_glutine --matrix-description-it="Pane per tramezzini bianco, senza glutine" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167598 --food-id=food_pane_sandwich_bianco_senza_glutine \
+  --name-it="Pane per Tramezzini Bianco, Senza Glutine (Udi's)" \
+  --matrix-id=pane_sandwich_bianco_senza_glutine --matrix-description-it="Pane per tramezzini bianco, senza glutine" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Toppings, Marshmallow (Marshmallow Cream) — preparato 2026-12-14 dal task (359° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_topping_marshmallow` (nuovo, zero occorrenze). FDC ID 169664 "Toppings, marshmallow cream" (**SR Legacy**, pagina `getfoodfacts.com/food/toppings-marshmallow-cream-169664` dedicata, FDC confermato). **17/17 nutrienti**: energia 322kcal/100g, proteine 0,80g, grassi 0,30g, carboidrati 79,0g, fibra 0,10g, zuccheri 46,8g, calcio 3,00mg, ferro 0,22mg, potassio 5,00mg, magnesio 2,00mg, zinco 0,040mg, vitamina C 0mg, folato 1,00µg, B12 0µg, vitamina A 0µg, sodio 80,0mg, selenio 1,90µg.
