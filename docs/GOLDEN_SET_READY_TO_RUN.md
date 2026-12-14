@@ -14,6 +14,204 @@
 
 ---
 
+### Toppings, Marshmallow (Marshmallow Cream) — preparato 2026-12-14 dal task (359° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_topping_marshmallow` (nuovo, zero occorrenze). FDC ID 169664 "Toppings, marshmallow cream" (**SR Legacy**, pagina `getfoodfacts.com/food/toppings-marshmallow-cream-169664` dedicata, FDC confermato). **17/17 nutrienti**: energia 322kcal/100g, proteine 0,80g, grassi 0,30g, carboidrati 79,0g, fibra 0,10g, zuccheri 46,8g, calcio 3,00mg, ferro 0,22mg, potassio 5,00mg, magnesio 2,00mg, zinco 0,040mg, vitamina C 0mg, folato 1,00µg, B12 0µg, vitamina A 0µg, sodio 80,0mg, selenio 1,90µg.
+- **Analogia**: `food_sciroppo_di_mais_raw` (eseguita, `lotto_30_applica.txt`; ingrediente dominante sciroppo di mais + zucchero). **Categoria dieta**: `plant_non_fruit` (B12 e vitamina A assenti esplicitamente — nessun indizio di latticini/uova, coerente con una ricetta sciroppo-di-mais/zucchero senza albume).
+
+```
+npm run add-food -- --fdc-id=169664 --food-id=food_topping_marshmallow \
+  --name-it="Toppings, Marshmallow (Marshmallow Cream)" \
+  --matrix-id=topping_marshmallow --matrix-description-it="Crema di marshmallow (topping)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169664 --food-id=food_topping_marshmallow \
+  --name-it="Toppings, Marshmallow (Marshmallow Cream)" \
+  --matrix-id=topping_marshmallow --matrix-description-it="Crema di marshmallow (topping)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Panino da Cena, Grano — preparato 2026-12-14 dal task (359° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_panino_cena_grano` (nuovo, zero occorrenze). FDC ID 175030 "Rolls, dinner, wheat" (**SR Legacy**, pagina `getfoodfacts.com/food/rolls-dinner-wheat-175030` dedicata, FDC confermato). **17/17 nutrienti**: energia 273kcal/100g, proteine 8,60g, grassi 6,30g, carboidrati 46,0g, fibra 3,80g, zuccheri 1,63g, calcio 176mg, ferro 3,55mg, potassio 115mg, magnesio 36,0mg, zinco 0,90mg, vitamina C 0mg, folato 60,0µg, B12 0µg, vitamina A 0µg, sodio 524mg, selenio 33,0µg.
+- **Analogia**: `food_farina_frumento_per_pane_non_arricchita` (eseguita, `lotto_70_applica.txt`; stesso impasto di pane di frumento, stessa famiglia botanica). **Categoria dieta**: `plant_non_fruit` (B12 e vitamina A assenti esplicitamente — nessun indizio di latticini/uova).
+
+```
+npm run add-food -- --fdc-id=175030 --food-id=food_panino_cena_grano \
+  --name-it="Panino da Cena, Grano" \
+  --matrix-id=panino_cena_grano --matrix-description-it="Panino da cena di frumento" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175030 --food-id=food_panino_cena_grano \
+  --name-it="Panino da Cena, Grano" \
+  --matrix-id=panino_cena_grano --matrix-description-it="Panino da cena di frumento" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Panino da Cena, Integrale — preparato 2026-12-14 dal task (359° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_panino_cena_integrale` (nuovo, zero occorrenze). FDC ID 172794 "Rolls, dinner, whole-wheat" (**SR Legacy**, pagina canonica confermata su `tools.myfooddata.com`, FDC 172794 confermato). **17/17 nutrienti**: energia 264kcal/100g, proteine 8,57g, grassi 4,64g, carboidrati 51,1g, fibra 7,50g, zuccheri 8,57g, calcio 106mg, ferro 2,43mg, potassio 272mg, magnesio 85,0mg, zinco 2,00mg, vitamina C 0mg, folato 30,0µg, B12 0µg, vitamina A 0µg, sodio 521mg, selenio 49,3µg.
+- **Analogia**: `food_farina_di_frumento_integrale_raw` (eseguita, `lotto_05_applica.txt`; stessa farina integrale di frumento). **Categoria dieta**: `plant_non_fruit` (B12 e vitamina A assenti esplicitamente — nessun indizio di latticini/uova).
+
+```
+npm run add-food -- --fdc-id=172794 --food-id=food_panino_cena_integrale \
+  --name-it="Panino da Cena, Integrale" \
+  --matrix-id=panino_cena_integrale --matrix-description-it="Panino da cena di frumento integrale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172794 --food-id=food_panino_cena_integrale \
+  --name-it="Panino da Cena, Integrale" \
+  --matrix-id=panino_cena_integrale --matrix-description-it="Panino da cena di frumento integrale" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Panino per Hamburger/Hot Dog, Multicereali — preparato 2026-12-14 dal task (359° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_panino_hamburger_multicereali` (nuovo, zero occorrenze). FDC ID 172797 "Rolls, hamburger or hotdog, mixed-grain" (**SR Legacy**, pagina `getfoodfacts.com/food/rolls-hamburger-or-hotdog-mixed-grain-172797` dedicata, FDC confermato). **17/17 nutrienti**: energia 263kcal/100g, proteine 9,60g, grassi 6,00g, carboidrati 44,6g, fibra 3,80g, zuccheri 6,25g, calcio 95,0mg, ferro 3,95mg, potassio 160mg, magnesio 44,0mg, zinco 1,05mg, vitamina C 0mg, folato 111µg, B12 0,010µg (traccia), vitamina A 0µg, sodio 458mg, selenio 31,8µg.
+- **Analogia**: `food_farina_frumento_per_pane_non_arricchita` (eseguita, `lotto_70_applica.txt`; impasto a base di farina di frumento, blend multicereali con frumento dominante). **Categoria dieta**: `plant_non_fruit` (vitamina A assente; B12 traccia 0,010µg ritenuta non significativa/non indizio di latticini — soglia usata in questo turno: B12>0,05µg o vitA>5µg per "indizio" ambiguo; qui sotto soglia).
+
+```
+npm run add-food -- --fdc-id=172797 --food-id=food_panino_hamburger_multicereali \
+  --name-it="Panino per Hamburger/Hot Dog, Multicereali" \
+  --matrix-id=panino_hamburger_multicereali --matrix-description-it="Panino per hamburger o hot dog, multicereali" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172797 --food-id=food_panino_hamburger_multicereali \
+  --name-it="Panino per Hamburger/Hot Dog, Multicereali" \
+  --matrix-id=panino_hamburger_multicereali --matrix-description-it="Panino per hamburger o hot dog, multicereali" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Panino Duro (tipo Kaiser) — preparato 2026-12-14 dal task (359° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_panino_duro_kaiser` (nuovo, zero occorrenze). FDC ID 175031 "Rolls, hard (includes kaiser)" (**SR Legacy**, pagina `getfoodfacts.com` dedicata, FDC confermato). **17/17 nutrienti**: energia 293kcal/100g, proteine 9,90g, grassi 4,30g, carboidrati 52,7g, fibra 2,30g, zuccheri 1,77g, calcio 95,0mg, ferro 3,28mg, potassio 108mg, magnesio 27,0mg, zinco 0,94mg, vitamina C 0mg, folato 95,0µg (151µg DFE), B12 0µg, vitamina A 0µg, sodio 544mg, selenio 39,1µg.
+- **Analogia**: `food_farina_frumento_per_pane_non_arricchita` (eseguita, `lotto_70_applica.txt`; stesso impasto di pane di frumento, forma a panino duro). **Categoria dieta**: `plant_non_fruit` (B12 e vitamina A assenti esplicitamente — nessun indizio di latticini/uova).
+
+```
+npm run add-food -- --fdc-id=175031 --food-id=food_panino_duro_kaiser \
+  --name-it="Panino Duro (tipo Kaiser)" \
+  --matrix-id=panino_duro_kaiser --matrix-description-it="Panino duro di frumento, tipo kaiser" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175031 --food-id=food_panino_duro_kaiser \
+  --name-it="Panino Duro (tipo Kaiser)" \
+  --matrix-id=panino_duro_kaiser --matrix-description-it="Panino duro di frumento, tipo kaiser" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Panino Dolce al Formaggio — preparato 2026-12-14 dal task (359° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_panino_dolce_formaggio` (nuovo, zero occorrenze). FDC ID 175033 "Sweet rolls, cheese" (**SR Legacy**, pagina `getfoodfacts.com/food/sweet-rolls-cheese-175033` dedicata, FDC confermato). **15/17 nutrienti** (zuccheri e vitamina A non dichiarati sulla scheda): energia 360kcal/100g, proteine 7,1g, grassi 18,3g, carboidrati 43,7g, fibra 1,2g, calcio 118mg, ferro 0,76mg, potassio 137mg, magnesio 19,0mg, zinco 0,63mg, vitamina C 0,20mg, folato 43,0µg (51,0µg DFE), B12 0,30µg, sodio 357mg, selenio 11,9µg.
+- **Analogia**: `food_farina_pane_raw` (eseguita, `lotto_48_applica.txt`; impasto dolce di frumento, base dell'attributo di matrice cereali — il formaggio nel ripieno è dichiarato esplicitamente nel nome, non per analogia). **Categoria dieta**: `egg_dairy` (nome del prodotto dichiara "cheese"/formaggio — latticino esplicito, non ambiguo; coerente con B12 0,30µg, nettamente sopra soglia traccia).
+
+```
+npm run add-food -- --fdc-id=175033 --food-id=food_panino_dolce_formaggio \
+  --name-it="Panino Dolce al Formaggio" \
+  --matrix-id=panino_dolce_formaggio --matrix-description-it="Panino dolce ripieno di formaggio" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=175033 --food-id=food_panino_dolce_formaggio \
+  --name-it="Panino Dolce al Formaggio" \
+  --matrix-id=panino_dolce_formaggio --matrix-description-it="Panino dolce ripieno di formaggio" \
+  --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Guscio per Taco, Cotto al Forno — preparato 2026-12-14 dal task (359° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_guscio_taco_cotto_forno` (nuovo, zero occorrenze). FDC ID 172800 "Taco shells, baked" (**SR Legacy**, pagina `getfoodfacts.com` dedicata, FDC confermato). **17/17 nutrienti**: energia 476kcal/100g, proteine 6,41g, grassi 21,8g, carboidrati 63,5g, fibra 6,70g, zuccheri 1,50g, calcio 100mg, ferro 1,64mg, potassio 231mg, magnesio 83,0mg, zinco 1,61mg, vitamina C 0mg, folato 69,0µg (85,0µg DFE), B12 0µg, vitamina A 1,00µg (traccia, coerente con carotenoidi naturali del mais), sodio 324mg, selenio 4,80µg.
+- **Analogia**: `food_tortilla_mais_blu` (eseguita, `lotto_69_applica.txt`; stessa matrice masa di mais, prodotto da forno/fritto). **Categoria dieta**: `plant_non_fruit` (B12 assente; vitamina A 1µg coerente con carotenoidi naturali del mais, non indizio di latticini — prodotto 100% mais+olio).
+
+```
+npm run add-food -- --fdc-id=172800 --food-id=food_guscio_taco_cotto_forno \
+  --name-it="Guscio per Taco, Cotto al Forno" \
+  --matrix-id=guscio_taco_cotto_forno --matrix-description-it="Guscio per taco di mais, cotto al forno" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172800 --food-id=food_guscio_taco_cotto_forno \
+  --name-it="Guscio per Taco, Cotto al Forno" \
+  --matrix-id=guscio_taco_cotto_forno --matrix-description-it="Guscio per taco di mais, cotto al forno" \
+  --baseline-cooking-state=baked --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Tortilla di Mais, da Cuocere/Friggere — preparato 2026-12-14 dal task (359° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_tortilla_mais_raw` (nuovo, zero occorrenze — distinto da `food_tortilla_mais_blu` già in DB, qui mais giallo/bianco standard non ancora cotta). FDC ID 175036 "Tortillas, ready-to-bake or -fry, corn" (**SR Legacy**, pagina `getfoodfacts.com/food/tortillas-ready-to-bake-or-fry-corn-175036` dedicata, FDC confermato). **17/17 nutrienti**: energia 218kcal/100g, proteine 5,7g, grassi 2,85g, carboidrati 44,6g, fibra 6,3g, zuccheri 0,88g, calcio 81,0mg, ferro 1,23mg, potassio 186mg, magnesio 72,0mg, zinco 1,31mg, vitamina C 0mg, folato 5,00µg, B12 0µg, vitamina A 0µg, sodio 45,0mg, selenio 6,10µg.
+- **Analogia**: `food_tortilla_mais_blu` (eseguita, `lotto_69_applica.txt`; stessa matrice masa di mais, variante colore/grado di cottura diversi). **Categoria dieta**: `plant_non_fruit` (B12 e vitamina A assenti esplicitamente — nessun indizio di latticini/uova; prodotto 100% mais).
+
+```
+npm run add-food -- --fdc-id=175036 --food-id=food_tortilla_mais_raw \
+  --name-it="Tortilla di Mais, da Cuocere/Friggere" \
+  --matrix-id=tortilla_mais_raw --matrix-description-it="Tortilla di mais, pronta da cuocere o friggere" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=175036 --food-id=food_tortilla_mais_raw \
+  --name-it="Tortilla di Mais, da Cuocere/Friggere" \
+  --matrix-id=tortilla_mais_raw --matrix-description-it="Tortilla di mais, pronta da cuocere o friggere" \
+  --baseline-cooking-state=raw --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Guscio per Tostada, Mais — preparato 2026-12-14 dal task (359° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_guscio_tostada_mais` (nuovo, zero occorrenze). FDC ID 167525 "Tostada shells, corn" (**SR Legacy**, pagina `getfoodfacts.com/food/tostada-shells-corn-167525` dedicata, FDC confermato). **12/17 nutrienti** (zuccheri, vitamina C, folato, B12, vitamina A non dichiarati sulla scheda): energia 474kcal/100g, proteine 6,15g, grassi 23,4g, carboidrati 64,4g, fibra 5,80g, calcio 76,0mg, ferro 1,53mg, potassio 237mg, magnesio 76,0mg, zinco 1,23mg, sodio 657mg, selenio 2,20µg.
+- **Analogia**: `food_tortilla_mais_blu` (eseguita, `lotto_69_applica.txt`; stessa matrice masa di mais, fritta/cotta per renderla rigida). **Categoria dieta**: `plant_non_fruit` (per analogia diretta con tortilla/taco shell di mais già verificati 100% mais+olio; nessun dato B12/vitA in scheda per conferma diretta, ma nessun ingrediente animale nel prodotto).
+
+```
+npm run add-food -- --fdc-id=167525 --food-id=food_guscio_tostada_mais \
+  --name-it="Guscio per Tostada, Mais" \
+  --matrix-id=guscio_tostada_mais --matrix-description-it="Guscio per tostada di mais" \
+  --baseline-cooking-state=fried --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167525 --food-id=food_guscio_tostada_mais \
+  --name-it="Guscio per Tostada, Mais" \
+  --matrix-id=guscio_tostada_mais --matrix-description-it="Guscio per tostada di mais" \
+  --baseline-cooking-state=fried --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Toppings, Ananas (da Sciroppo) — preparato 2026-12-14 dal task (358° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_topping_ananas` (nuovo, zero occorrenze). FDC ID 169665 "Toppings, pineapple" (**SR Legacy**, pagina `getfoodfacts.com/food/toppings-pineapple-169665` dedicata, FDC confermato). **17/17 nutrienti**: energia 253kcal/100g, proteine 0,10g, grassi 0,10g, carboidrati 66,4g, fibra 0,40g, zuccheri 21,0g, calcio 6,00mg, ferro 0,12mg, potassio 43,0mg, magnesio 6,00mg, zinco 0,050mg, vitamina C 3,10mg, folato 2,00µg, B12 0µg, vitamina A 1,00µg, sodio 42,0mg, selenio 0,70µg.
