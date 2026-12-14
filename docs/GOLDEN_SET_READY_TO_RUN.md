@@ -10262,6 +10262,138 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Patate Hash Brown, Chick-fil-A (fast food) — preparato 2026-12-14 dal task (363° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_hashbrown_chickfila_fast_food` (nuovo, zero occorrenze). FDC ID 170304 "CHICK-FIL-A, hash browns" (**SR Legacy**, pagina freefoodlabels.com con NBD ID 170304 esplicito, formato USDA standard). **14/17 nutrienti**: energia 301kcal/100g, proteine 3,0g, grassi 18,5g, carboidrati 30,5g, fibra 3,2g, zuccheri 0,54g, calcio 22mg, ferro 0,65mg, potassio 456mg, magnesio 25mg, zinco 0,45mg, vitamina C 6,2mg, folato 13µg, vitamina A 0µg (5 IU), sodio 454mg, selenio 0,4µg. Mancano B12 e un dato secondario; nessuna firma di arricchimento anomala.
+- **Analogia**: `food_patate_hash_brown_surgelate_padella` (già eseguita, `lotti_alimenti/esito_lotto_72_applica.txt` — stesso prodotto tipo hash brown, stessa tecnica di cottura in padella/frittura). **Categoria dieta**: `plant_non_fruit` (patata fritta in olio vegetale — Chick-fil-A usa olio di arachidi, nessun ingrediente animale). `baseline-cooking-state=fried`. `botanical-family=Solanaceae`.
+
+```
+npm run add-food -- --fdc-id=170304 --food-id=food_hashbrown_chickfila_fast_food \
+  --name-it="Patate Hash Brown, Chick-fil-A (fast food)" \
+  --matrix-id=hashbrown_chickfila_fast_food --matrix-description-it="Patate hash brown fritte, fast food (Chick-fil-A)" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patate_hash_brown_surgelate_padella \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170304 --food-id=food_hashbrown_chickfila_fast_food \
+  --name-it="Patate Hash Brown, Chick-fil-A (fast food)" \
+  --matrix-id=hashbrown_chickfila_fast_food --matrix-description-it="Patate hash brown fritte, fast food (Chick-fil-A)" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patate_hash_brown_surgelate_padella \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereale per Bambini, Riso Integrale, Secco Istantaneo (babyfood) — preparato 2026-12-14 dal task (363° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_riso_integrale_babyfood` (nuovo, zero occorrenze). FDC ID 169048 "Babyfood, cereal, brown rice, dry, instant" (**SR Legacy**, pagina getfoodfacts.com dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 406kcal/100g, proteine 8,70g, grassi 3,00g, carboidrati 86,0g, fibra 6,50g, zuccheri 0,72g, calcio 55,0mg, ferro 47,6mg, potassio 386mg, magnesio 28,0mg, zinco 0mg esplicito, vitamina C 0mg esplicito, folato 15,0µg, B12 0µg esplicito, vitamina A 0µg, sodio 12,0mg, selenio 23,4µg. Ferro a dose di fortificazione industriale per cereale da svezzamento (47,6mg, in linea con altri cereali per bambini già eseguiti); zinco/vitC/B12/vitA a zero esatto confermano assenza di latte/uovo (cereale secco, non preparato con latte).
+- **Analogia**: `food_riso_integrale_raw` (eseguita, FDC 169703, stesso cereale base — riso integrale). **Categoria dieta**: `plant_non_fruit` (cereale secco, nessun latticino/uovo). `baseline-cooking-state=raw` (secco, non preparato). `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=169048 --food-id=food_cereale_riso_integrale_babyfood \
+  --name-it="Cereale per Bambini, Riso Integrale, Secco Istantaneo" \
+  --matrix-id=cereale_riso_integrale_babyfood --matrix-description-it="Cereale per bambini a base di riso integrale, secco, istantaneo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169048 --food-id=food_cereale_riso_integrale_babyfood \
+  --name-it="Cereale per Bambini, Riso Integrale, Secco Istantaneo" \
+  --matrix-id=cereale_riso_integrale_babyfood --matrix-description-it="Cereale per bambini a base di riso integrale, secco, istantaneo" \
+  --baseline-cooking-state=raw --analogy-food-id=food_riso_integrale_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Anelli di Cipolla Impanati e Fritti, Applebee's (fast food) — preparato 2026-12-14 dal task (363° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cipolla_anelli_fritti_fast_food` (nuovo, zero occorrenze). FDC ID 169840 "APPLEBEE'S, crunchy onion rings" (**SR Legacy**, pagina myfooddata.com `nutrition-facts/169840/wt1`, nome e ID corrispondenti — nessuna pagina getfoodfacts indicizzata per questo FDC). **14/17 nutrienti**: energia 356kcal/100g, proteine 4,6g, grassi 19,6g, carboidrati 40,2g, fibra 3,1g, zuccheri 4,5g, calcio 22mg, ferro 0,66mg, potassio 135mg, magnesio 17mg, zinco 0,43mg, vitamina A 0µg, sodio 833mg, selenio 6µg. Mancano vitamina C, folato, B12 (non dichiarati dalla fonte).
+- **Analogia**: `food_cipolla_gialla_raw` (eseguita, FDC 790646 — stessa cipolla base usata per anelli impanati). **Categoria dieta**: `plant_non_fruit` (cipolla e pastella di farina, nessun latticino/uovo dichiarato nella ricetta tipica). `baseline-cooking-state=fried`. `botanical-family=Amaryllidaceae`. `carotenoid-matrix-state=cooked_or_disrupted` (frittura).
+
+```
+npm run add-food -- --fdc-id=169840 --food-id=food_cipolla_anelli_fritti_fast_food \
+  --name-it="Anelli di Cipolla Impanati e Fritti, Applebee's (fast food)" \
+  --matrix-id=cipolla_anelli_fritti_fast_food --matrix-description-it="Anelli di cipolla impanati e fritti, fast food (Applebee's)" \
+  --baseline-cooking-state=fried --analogy-food-id=food_cipolla_gialla_raw \
+  --botanical-family=Amaryllidaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169840 --food-id=food_cipolla_anelli_fritti_fast_food \
+  --name-it="Anelli di Cipolla Impanati e Fritti, Applebee's (fast food)" \
+  --matrix-id=cipolla_anelli_fritti_fast_food --matrix-description-it="Anelli di cipolla impanati e fritti, fast food (Applebee's)" \
+  --baseline-cooking-state=fried --analogy-food-id=food_cipolla_gialla_raw \
+  --botanical-family=Amaryllidaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Mozzarella Sticks Fritti, Applebee's (fast food) — preparato 2026-12-14 dal task (363° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_mozzarella_sticks_fritti_fast_food` (nuovo, zero occorrenze). FDC ID 169011 "APPLEBEE'S, mozzarella sticks" (**SR Legacy**, pagina getfoodfacts.com dedicata, FDC confermato esplicitamente). **15/17 nutrienti**: energia 316kcal/100g, proteine 14,9g, grassi 18,4g, carboidrati 22,9g, fibra 2,10g, zuccheri 2,80g, calcio 319mg, ferro 0,43mg, potassio 106mg, magnesio 20,0mg, zinco 2,00mg, B12 0,99µg, vitamina A 113µg, sodio 838mg, selenio 17,6µg. Mancano vitamina C e folato. Calcio molto alto (319mg) e B12 presente confermano che il formaggio (mozzarella) è il componente dominante; la panatura è incidentale (stesso criterio già usato per il pollo fritto impanato, categoria dieta decisa dall'ingrediente principale non dalla panatura).
+- **Analogia**: `food_mozzarella_intera_bassa_umidita` (eseguita, FDC 170846 — stessa mozzarella a latte intero, bassa umidità, tipica per questo prodotto fritto). **Categoria dieta**: `egg_dairy` (formaggio componente dominante). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=169011 --food-id=food_mozzarella_sticks_fritti_fast_food \
+  --name-it="Mozzarella Sticks Fritti, Applebee's (fast food)" \
+  --matrix-id=mozzarella_sticks_fritti_fast_food --matrix-description-it="Mozzarella sticks impanati e fritti, fast food (Applebee's)" \
+  --baseline-cooking-state=fried --analogy-food-id=food_mozzarella_intera_bassa_umidita \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169011 --food-id=food_mozzarella_sticks_fritti_fast_food \
+  --name-it="Mozzarella Sticks Fritti, Applebee's (fast food)" \
+  --matrix-id=mozzarella_sticks_fritti_fast_food --matrix-description-it="Mozzarella sticks impanati e fritti, fast food (Applebee's)" \
+  --baseline-cooking-state=fried --analogy-food-id=food_mozzarella_intera_bassa_umidita \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Cereali da Colazione Banana Nut Crunch, Post Great Grains — preparato 2026-12-14 dal task (363° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_banana_nut_crunch_post` (nuovo, zero occorrenze). FDC ID 169870 "Cereals ready-to-eat, POST GREAT GRAINS Banana Nut Crunch" (**SR Legacy**, pagina getfoodfacts.com dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 390kcal/100g, proteine 9,80g, grassi 8,80g, carboidrati 70,9g, fibra 11,2g, zuccheri 17,5g, calcio 44,0mg, ferro 28,0mg, potassio 349mg, magnesio 98,0mg, zinco 2,50mg, vitamina C 0,10mg, folato 339µg (563µg DFE), B12 2,50µg, vitamina A 378µg, sodio 238mg, selenio 32,0µg. Ferro/B12/folato/vitamina A a dosi di fortificazione industriale (stesso ordine di grandezza dei cereali Malt-O-Meal già eseguiti nel 361° lotto, es. Berry Colossal Crunch: ferro 30mg, folato 667µg, B12 5µg), non da ingredienti animali — cereale a base di grano/avena, nessun latticino nell'impasto.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito, fortificazione sintetica non implica categoria animale, già usato per i cereali Malt-O-Meal nel 361°/362° lotto). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw` (pronto al consumo, non cotto). `is-fortified-folate` (folato DFE 563µg > totale 339µg, firma di acido folico sintetico aggiunto).
+
+```
+npm run add-food -- --fdc-id=169870 --food-id=food_cereale_banana_nut_crunch_post \
+  --name-it="Cereali da Colazione Banana Nut Crunch, Post Great Grains" \
+  --matrix-id=cereale_banana_nut_crunch_post --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, con banana e noci (Post Great Grains)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169870 --food-id=food_cereale_banana_nut_crunch_post \
+  --name-it="Cereali da Colazione Banana Nut Crunch, Post Great Grains" \
+  --matrix-id=cereale_banana_nut_crunch_post --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, con banana e noci (Post Great Grains)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereali da Colazione Bran Flakes, Post — preparato 2026-12-14 dal task (363° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_bran_flakes_post` (nuovo, zero occorrenze). FDC ID 173888 "Cereals ready-to-eat, POST Bran Flakes" (**SR Legacy**, pagina freefoodlabels.com con NBD ID 173888 esplicito, formato USDA standard — nessuna pagina getfoodfacts indicizzata per questo FDC). **17/17 nutrienti**: energia 328kcal/100g, proteine 9,9g, grassi 2,1g, carboidrati 80,5g, fibra 18,3g, zuccheri 18,6g, calcio 44mg, ferro 28mg, potassio 533mg, magnesio 229mg, zinco 5,0mg, vitamina C 0mg, folato 1120µg DFE, B12 5,0µg, vitamina A 749µg, sodio 540mg, selenio 52,5µg. Valori di ferro/B12 identici o dello stesso ordine di grandezza dei cereali fortificati già eseguiti (Berry Colossal Crunch: ferro 30mg, B12 5µg; Banana Nut Crunch sopra: ferro 28mg) — fortificazione industriale coerente con la categoria, non da ingredienti animali.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio già usato per gli altri cereali fortificati di questo e dei lotti precedenti). **Categoria dieta**: `plant_non_fruit` (cereale di crusca di grano, nessun latticino nell'impasto). `baseline-cooking-state=raw`. `is-fortified-folate` (folato DFE 1120µg, firma di fortificazione sintetica marcata, coerente con la linea di prodotti Post già vista).
+
+```
+npm run add-food -- --fdc-id=173888 --food-id=food_cereale_bran_flakes_post \
+  --name-it="Cereali da Colazione Bran Flakes, Post" \
+  --matrix-id=cereale_bran_flakes_post --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, crusca di grano (Post)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173888 --food-id=food_cereale_bran_flakes_post \
+  --name-it="Cereali da Colazione Bran Flakes, Post" \
+  --matrix-id=cereale_bran_flakes_post --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, crusca di grano (Post)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Hash Brown Rounds, Burger King (fast food) — preparato 2026-12-14 dal task (361° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_hash_brown_rounds_bk_fast_food` (nuovo, zero occorrenze). FDC ID 172078 "BURGER KING, Hash Brown Rounds" (**SR Legacy**, pagina getfoodfacts.com dedicata con FDC confermato esplicitamente). **16/17 nutrienti**: energia 302kcal/100g, proteine 2,80g, grassi 19,3g, carboidrati 29,4g, fibra 2,30g, zuccheri 0,63g, calcio 15,0mg, ferro 0,71mg, potassio 364mg, magnesio 20,0mg, zinco 0,37mg, vitamina C 4,30mg, folato 13,0µg, vitamina A 0µg esplicito, sodio 568mg, selenio 0,40µg. Manca solo B12 (coerente con prodotto senza ingredienti animali).
