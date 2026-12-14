@@ -146,6 +146,28 @@ npm run add-food -- --fdc-id=173233 --food-id=food_acqua_minerale_perrier \
 
 ---
 
+### Limonata in Polvere, Preparata con Acqua — preparato 2026-12-14 dal task (353° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_limonata_in_polvere_preparata` (nuovo, zero occorrenze). FDC ID 174859 "Lemonade, powder, prepared with water" (**SR Legacy**, pagina `getfoodfacts.com/food/lemonade-powder-prepared-with-water-174859` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 14,0kcal/100g, proteine 0g esplicito, grassi 0,040g, carboidrati 3,59g, fibra 0g esplicito, calcio 4,00mg, ferro 0,010mg, magnesio 10,0mg, zinco 0,010mg, rame 0,011mg, selenio 0µg esplicito, folato 0µg esplicito, B12 0µg esplicito, vitamina C 1,50mg, vitamina K 0µg esplicito, beta-carotene 0µg esplicito, sodio 6,00mg. (Nota: diverso FDC dal tentativo precedente sulla voce "Beverages, lemonade-flavor drink, powder, prepared with water" FDC174861, scartata per FDC non confermabile sulla fonte disponibile — vedi blocco ⚠ sotto.)
+- **Analogia**: `food_succo_di_limone_raw` (verificata in `lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (bevanda dolcificata al limone in polvere, non frutta fresca; proteine e B12 nulli escludono ingredienti animali).
+
+```
+npm run add-food -- --fdc-id=174859 --food-id=food_limonata_in_polvere_preparata \
+  --name-it="Limonata in Polvere, Preparata con Acqua" \
+  --matrix-id=limonata_in_polvere_preparata --matrix-description-it="Limonata da polvere solubile, preparata con acqua" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174859 --food-id=food_limonata_in_polvere_preparata \
+  --name-it="Limonata in Polvere, Preparata con Acqua" \
+  --matrix-id=limonata_in_polvere_preparata --matrix-description-it="Limonata da polvere solubile, preparata con acqua" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_limone_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bevanda di Succo d'Uva, in Scatola — preparato 2026-12-14 dal task (352° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bevanda_succo_uva` (nuovo, zero occorrenze). FDC ID 173213 "Beverages, grape juice drink, canned" (**SR Legacy**, pagina getfoodfacts.com con FDC confermato esplicitamente). **12/17 nutrienti: energia 57,0kcal/100g, proteine 0g esplicito, grassi 0g esplicito, carboidrati 14,6g, fibra 0,10g, calcio 7,00mg, ferro 0,13mg, sodio 9,00mg, zinco 0,030mg, folato 1,00µg, B12 0µg esplicito, vitC 26,5mg.**
