@@ -14,6 +14,28 @@
 
 ---
 
+### Cereals ready-to-eat, POST, Shredded Wheat n' Bran, spoon-size — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_cereale_post_shredded_wheat_bran_spoon` (nuovo, zero occorrenze). FDC ID 167715 "Cereals ready-to-eat, POST, Shredded Wheat n' Bran, spoon-size" (**SR Legacy**, pagina `foodstruct.com/food/cerealsready-to-eat-post-shreddedwheatnbran-spoon-size` dedicata, FDC confermato). **17/17 nutrienti**: energia 339kcal/100g, proteine 11,0g, grassi 2,10g, carboidrati 81,0g, fibra 15,0g, zuccheri 0,75g (pagina con lieve incoerenza interna, etichetta mostra 0g), calcio 44,0mg, ferro 3,90mg, potassio 391mg, magnesio 174mg, zinco 3,10mg, folato 30,0µg, B12 0µg, vitamina C 0mg, vitamina A 0µg, selenio 8,20µg, sodio 0mg. A differenza delle varianti Honey Bunches of Oats/Honeycomb, B12/vitamina A assenti e folato modesto: nessun indizio di fortificazione sintetica né di latticino/uovo/miele — cereale di grano integrale/crusca non zuccherato.
+- **Analogia**: `food_farina_frumento_00_arricchita_raw` (eseguita; stessa famiglia botanica Poaceae, grano, stessa analogia già usata per altri cereali di grano senza fortificazione evidente). **Categoria dieta**: `plant_non_fruit` (cereale di grano integrale e crusca, nessun latticino/uovo/miele). `baseline-cooking-state=raw` (pronto al consumo, secco). `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=167715 --food-id=food_cereale_post_shredded_wheat_bran_spoon \
+  --name-it="Cereali POST Shredded Wheat n' Bran, Formato Cucchiaio" \
+  --matrix-id=cereale_post_shredded_wheat_bran_spoon --matrix-description-it="Cereali da colazione pronti, grano integrale e crusca, marchio Post, formato cucchiaio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167715 --food-id=food_cereale_post_shredded_wheat_bran_spoon \
+  --name-it="Cereali POST Shredded Wheat n' Bran, Formato Cucchiaio" \
+  --matrix-id=cereale_post_shredded_wheat_bran_spoon --matrix-description-it="Cereali da colazione pronti, grano integrale e crusca, marchio Post, formato cucchiaio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### DENNY'S, fish fillet, battered or breaded, fried — preparato 2026-12-14 dal task (366° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_pesce_filetto_impanato_dennys` (nuovo, zero occorrenze). FDC ID 169024 "DENNY'S, fish fillet, battered or breaded, fried" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/169024/100g` dedicata, FDC confermato). **16/17 nutrienti**: energia 234kcal/100g, proteine 13,8g, grassi 12,2g, carboidrati 17,4g, fibra 1,00g, zuccheri 0,40g, calcio 14,0mg, ferro 0,41mg, potassio 261mg, magnesio 25,0mg, zinco 0,44mg, folato 17,0µg, B12 1,10µg, vitamina A 2,00µg RAE, selenio 17,2µg, sodio 516mg. Manca vitamina C (non dichiarata, coerente con prodotto di pesce impanato).
