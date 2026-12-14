@@ -390,6 +390,28 @@ npm run add-food -- --fdc-id=171641 --food-id=food_cereale_alpha_bits_post \
 
 ---
 
+### CRACKER BARREL, coleslaw — preparato 2026-12-14 dal task (364° lotto, dalla lista USDA checklist, priorità C)
+
+- **food_id**: `food_coleslaw_cracker_barrel` (nuovo, zero occorrenze). FDC ID 169843 "CRACKER BARREL, coleslaw" (**SR Legacy**; nessuna pagina getfoodfacts.com indicizzata, confermato via myfooddata.com `print/169843/100g/1` — porzione dichiarata esplicitamente "Whole Recipe, 100g", FDC nel path URL, nome del ristorante corrispondente esatto). **10/17 nutrienti**: energia 175kcal/100g, proteine 0,89g, grassi 13,2g, carboidrati 13,0g, fibra 1,60g, zuccheri 11,1g, calcio 34,0mg, ferro 0,29mg, potassio 162mg, vitamina C 14,2mg, sodio 110mg. Mancano magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_egg_hard_boiled` (eseguita; condimento coleslaw tipicamente a base di maionese/uovo, stesso criterio già usato per `food_condimento_coleslaw_grassi_ridotti`). **Categoria dieta**: `egg_dairy` (insalata di cavolo con condimento a base di maionese — vegetariano SÌ, vegano NO — nessuna carne). `baseline-cooking-state=raw` (insalata fredda, non cotta).
+
+```
+npm run add-food -- --fdc-id=169843 --food-id=food_coleslaw_cracker_barrel \
+  --name-it="Insalata di Cavolo (Coleslaw), Cracker Barrel" \
+  --matrix-id=coleslaw_cracker_barrel --matrix-description-it="Insalata di cavolo con condimento alla maionese, contorno da ristorante (Cracker Barrel)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169843 --food-id=food_coleslaw_cracker_barrel \
+  --name-it="Insalata di Cavolo (Coleslaw), Cracker Barrel" \
+  --matrix-id=coleslaw_cracker_barrel --matrix-description-it="Insalata di cavolo con condimento alla maionese, contorno da ristorante (Cracker Barrel)" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Babyfood, Multigrain whole grain cereal, dry fortified — preparato 2026-12-14 dal task (362° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_cereale_multigrain_babyfood_fortificato` (nuovo, zero occorrenze). FDC ID 171000 "Babyfood, Multigrain whole grain cereal, dry fortified" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-multigrain-whole-grain-cereal-dry-fortified-171000` dedicata, FDC confermato). **17/17 nutrienti**: energia 407kcal/100g, proteine 6,67g, grassi 6,67g, carboidrati 80,1g, fibra 6,70g, zuccheri 26,7g, calcio 800mg, ferro 30,0mg, potassio 467mg, magnesio 95,0mg, zinco 10,7mg, vitamina C 58,3mg, folato 167µg (264µg DFE), B12 4,69µg, vitamina A 0µg, sodio 33,0mg, selenio 31,7µg. Ferro/zinco/B12/folato a dosi di fortificazione industriale (coerenti con cereale per bambini arricchito), non da ingredienti animali.
