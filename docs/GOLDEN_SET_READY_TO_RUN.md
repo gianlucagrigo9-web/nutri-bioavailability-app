@@ -234,6 +234,28 @@ npm run add-food -- --fdc-id=167540 --food-id=food_snack_fruit_leather_pezzi \
 
 ---
 
+### Bevanda Mista Verdura e Frutta, 100% Succo, con Vitamine A, C, E Aggiunte — preparato 2026-12-14 dal task (355° lotto, dalla lista USDA checklist, priorità B)
+
+- **food_id**: `food_bevanda_verdura_frutta_vitaminizzata_ace` (nuovo, zero occorrenze). FDC ID 174175 "Beverages, vegetable and fruit juice blend, 100% juice, with added vitamins A, C, E" (**SR Legacy**, pagina `getfoodfacts.com/food/beverages-vegetable-and-fruit-juice-blend-100-juice-with-added-vitamins-a-c-e-174175` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca solo selenio): energia 46,0kcal/100g, proteine 0,30g, grassi 0,010g, carboidrati 11,2g, fibra 0g esplicito, zuccheri 10,4g, calcio 8,00mg, ferro 0,31mg, potassio 101mg, magnesio 7,00mg, zinco 0,010mg, vitamina C 28,5mg, folato 3,00µg, B12 0µg esplicito, vitamina A 36,0µg, sodio 29,0mg.
+- **Analogia**: `food_succo_di_carota_raw` (verificata in `lotti_alimenti/lotto_7[0-3]_applica.txt`; stesso tipo di bevanda a base di succo di verdura/frutta). **Categoria dieta**: `plant_non_fruit` (bevanda mista verdura+frutta, non frutta fresca pura — B12 assente esplicitamente).
+
+```
+npm run add-food -- --fdc-id=174175 --food-id=food_bevanda_verdura_frutta_vitaminizzata_ace \
+  --name-it="Bevanda Mista Verdura e Frutta, 100% Succo, con Vitamine A, C, E Aggiunte" \
+  --matrix-id=bevanda_verdura_frutta_vitaminizzata_ace --matrix-description-it="Bevanda a base di succo misto di verdura e frutta al 100%, con vitamine A, C, E aggiunte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_carota_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174175 --food-id=food_bevanda_verdura_frutta_vitaminizzata_ace \
+  --name-it="Bevanda Mista Verdura e Frutta, 100% Succo, con Vitamine A, C, E Aggiunte" \
+  --matrix-id=bevanda_verdura_frutta_vitaminizzata_ace --matrix-description-it="Bevanda a base di succo misto di verdura e frutta al 100%, con vitamine A, C, E aggiunte" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_carota_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Bicarbonato di Sodio (Agente Lievitante) — preparato 2026-12-14 dal task (354° lotto, dalla lista USDA checklist, priorità B)
 
 - **food_id**: `food_bicarbonato_di_sodio` (nuovo, zero occorrenze). FDC ID 175040 "Leavening agents, baking soda" (**SR Legacy**, pagina `getfoodfacts.com/food/leavening-agents-baking-soda-175040` dedicata, FDC confermato esplicitamente). **17/17 nutrienti** (quasi tutti zero): energia 0kcal/100g, proteine 0g, grassi 0g, carboidrati 0g, fibra 0g, zuccheri 0g, calcio 0mg, ferro 0mg, potassio 0mg, magnesio 0mg, zinco 0mg, selenio 0,20µg, vitamina C 0mg, folato 0µg, B12 0µg esplicito, vitamina A 0µg, sodio 27.360mg (unico valore rilevante — bicarbonato puro).
