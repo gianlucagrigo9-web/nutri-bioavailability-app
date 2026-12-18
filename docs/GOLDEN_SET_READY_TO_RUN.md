@@ -12798,6 +12798,76 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Cereali RALSTON TASTEEOS — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_cereali_tasteeos_ralston` (nuovo, zero occorrenze). FDC ID 173893 "Cereals ready-to-eat, RALSTON TASTEEOS" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173893/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 396kcal/100g, proteine 10,7g, grassi 5,4g, carboidrati 76,1g, fibra 10,7g, zuccheri 3,6g, calcio 357mg, ferro 32,1mg, magnesio 142,9mg, zinco 13,2mg, potassio 607,1mg, sodio 570,7mg, vitamina C 21,4mg, folato 713,9µg, B12 5,4µg, vitamina A 1070,4µg RAE, selenio 47,1µg (convertiti dalla porzione 28g/1 cup dichiarata). Fortificazione sintetica evidente, calcio insolitamente alto per un cereale di avena (probabile aggiunta di fosfato di calcio nel prodotto).
+- **Analogia**: `food_fiocchi_di_avena_raw` (eseguita, verificata via `grep`; cereale a base di avena integrale tostata, come dichiarato da OpenFoodFacts "toasted whole grain oat cereal"). **Categoria dieta**: `plant_non_fruit` (nessun ingrediente animale). `baseline-cooking-state=raw`, `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173893 --food-id=food_cereali_tasteeos_ralston \
+  --name-it="Cereali RALSTON TASTEEOS" \
+  --matrix-id=cereali_tasteeos_ralston --matrix-description-it="Cereali da colazione pronti, marchio Ralston, avena integrale tostata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fiocchi_di_avena_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173893 --food-id=food_cereali_tasteeos_ralston \
+  --name-it="Cereali RALSTON TASTEEOS" \
+  --matrix-id=cereali_tasteeos_ralston --matrix-description-it="Cereali da colazione pronti, marchio Ralston, avena integrale tostata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_fiocchi_di_avena_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Fast foods, croissant con uovo, formaggio e pancetta — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_croissant_uovo_formaggio_pancetta_fastfood` (nuovo, zero occorrenze). FDC ID 173269 "Fast foods, croissant, with egg, cheese, and bacon" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173269/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 289kcal/100g, proteine 12,9g, grassi 16,4g, carboidrati 22,5g, fibra 1,0g, zuccheri 4,8g, calcio 146mg, ferro 1,6mg, magnesio 17,0mg, zinco 1,3mg, potassio 160mg, sodio 602mg, vitamina C 0,10mg, folato 51µg, B12 0,64µg, vitamina A 176µg RAE, selenio 26,6µg (convertiti dalla porzione 128g dichiarata).
+- **Analogia**: `food_pancetta_cotta` (eseguita, verificata via `grep`; pancetta cotta, ingrediente di carne dominante per il ferro eme nonostante la presenza di uovo e formaggio). **Categoria dieta**: `meat_fish` (pancetta/bacon esplicito, vince su uovo e formaggio). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173269 --food-id=food_croissant_uovo_formaggio_pancetta_fastfood \
+  --name-it="Croissant con uovo, formaggio e pancetta (fast food)" \
+  --matrix-id=croissant_uovo_formaggio_pancetta_fastfood --matrix-description-it="Croissant farcito con uovo, formaggio e pancetta, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pancetta_cotta \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173269 --food-id=food_croissant_uovo_formaggio_pancetta_fastfood \
+  --name-it="Croissant con uovo, formaggio e pancetta (fast food)" \
+  --matrix-id=croissant_uovo_formaggio_pancetta_fastfood --matrix-description-it="Croissant farcito con uovo, formaggio e pancetta, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pancetta_cotta \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Babyfood, dinner, macaroni and cheese, strained — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_babyfood_macaroni_formaggio_strained` (nuovo, zero occorrenze). FDC ID 173503 "Babyfood, dinner, macaroni and cheese, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dinner-macaroni-and-cheese-strained-173503`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 67,0kcal/100g, proteine 3,14g, grassi 2,11g, carboidrati 8,95g, fibra 0,70g, zuccheri 1,27g, calcio 66,0mg, ferro 0,21mg, magnesio 8,00mg, zinco 0,40mg, potassio 67,0mg, sodio 88,0mg, vitamina C 0,10mg, folato 11,0µg (DFE 15,0µg), B12 0,27µg, vitamina A 15,0µg RAE, selenio 3,80µg.
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguita, verificata via `grep`; formaggio, ingrediente dominante per il calcio in un piatto pasta+formaggio, nessuna carne). **Categoria dieta**: `egg_dairy` (formaggio esplicito, nessun ingrediente di carne). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173503 --food-id=food_babyfood_macaroni_formaggio_strained \
+  --name-it="Maccheroni e formaggio, baby food (strained)" \
+  --matrix-id=babyfood_macaroni_formaggio_strained --matrix-description-it="Omogeneizzato per l'infanzia, maccheroni e formaggio, consistenza strained" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173503 --food-id=food_babyfood_macaroni_formaggio_strained \
+  --name-it="Maccheroni e formaggio, baby food (strained)" \
+  --matrix-id=babyfood_macaroni_formaggio_strained --matrix-description-it="Omogeneizzato per l'infanzia, maccheroni e formaggio, consistenza strained" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Cereali RALSTON Crispy Hexagons — preparato 2026-12-18 dal task (371° lotto, priorità C)
 
 - **food_id**: `food_cereali_crispy_hexagons_ralston` (nuovo, zero occorrenze). FDC ID 174649 "Cereals ready-to-eat, RALSTON Crispy Hexagons" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-ralston-crispy-hexagons-174649`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 379kcal/100g, proteine 5,94g, grassi 0,95g, carboidrati 86,8g, fibra 1,50g, zuccheri 13,8g, calcio 8,00mg, ferro 27,9mg, magnesio 16,0mg, zinco 7,43mg, potassio 224mg, sodio 517mg, vitamina C 20,7mg, folato 966µg, B12 7,24µg, vitamina A 1256µg RAE, selenio 2,20µg. Fortificazione sintetica evidente (ferro/zinco/folato/B12/vitA molto elevati), stesso pattern delle altre varianti RALSTON di questo e del 370° lotto.
