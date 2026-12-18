@@ -12798,6 +12798,261 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Cereals ready-to-eat, WEETABIX whole grain cereal — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_cereali_weetabix` (nuovo, zero occorrenze). FDC ID 169040 "Cereals ready-to-eat, WEETABIX whole grain cereal" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-weetabix-whole-grain-cereal-169040`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 371kcal/100g, proteine 11,4g, grassi 2,86g, carboidrati 81,5g, fibra 11,4g, zuccheri 5,71g, calcio 57,0mg, ferro 12,9mg, magnesio 92,0mg, zinco 1,72mg, potassio 429mg, sodio 371mg, vitamina C 0mg, folato 46,0µg, B12 0µg, vitamina A 0µg RAE, selenio 5,90µg. Ferro molto elevato (12,9mg vs ~3mg di Shredded Wheat non fortificato): fortificazione con ferro quasi certa anche se non c'è un flag dedicato; folato invece in range naturale (nessun `--is-fortified-folate`).
+- **Analogia**: `food_cereali_shredded_wheat_quaker` (eseguita; stessa categoria biscotto di grano integrale sfilacciato). **Categoria dieta**: `plant_non_fruit` (nessun miele/latticino/uovo dichiarato).
+
+```
+npm run add-food -- --fdc-id=169040 --food-id=food_cereali_weetabix \
+  --name-it="Cereali WEETABIX Integrali" \
+  --matrix-id=cereali_weetabix --matrix-description-it="Cereali da colazione pronti, marchio Weetabix, biscotti di grano integrale" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cereali_shredded_wheat_quaker \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169040 --food-id=food_cereali_weetabix \
+  --name-it="Cereali WEETABIX Integrali" \
+  --matrix-id=cereali_weetabix --matrix-description-it="Cereali da colazione pronti, marchio Weetabix, biscotti di grano integrale" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cereali_shredded_wheat_quaker \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals ready-to-eat, chocolate-flavored frosted puffed corn — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_cereali_cioccolato_mais_soffiato_glassato` (nuovo, zero occorrenze). FDC ID 172973 "Cereals ready-to-eat, chocolate-flavored frosted puffed corn" (**SR Legacy**, pagina `foodcontents.com/foods/cereals-chocolate-frosted-puffed-corn-nutrition.html`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 405kcal/100g, proteine 3,34g, grassi 3,50g, carboidrati 87,2g, fibra 3,8g, zuccheri 43,7g, calcio 70,0mg, ferro 15,87mg, magnesio 36,0mg, zinco 0,56mg, potassio 176mg, sodio 534mg, vitamina C 52,9mg, folato 353µg (DFE 587µg), B12 5,29µg, vitamina A 1324µg RAE, selenio 6,50µg. Folato/B12/vitaminaA/vitaminaC molto elevati: fortificazione sintetica tipica dei cereali da colazione USA, come altre varianti già in coda.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale di mais arricchito usato per le altre varianti QUAKER/Ralston). **Categoria dieta**: `plant_non_fruit` (nessun miele/latticino/uovo dichiarato).
+
+```
+npm run add-food -- --fdc-id=172973 --food-id=food_cereali_cioccolato_mais_soffiato_glassato \
+  --name-it="Cereali Mais Soffiato Glassato al Cioccolato" \
+  --matrix-id=cereali_cioccolato_mais_soffiato_glassato --matrix-description-it="Cereali da colazione pronti, mais soffiato glassato al cioccolato, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172973 --food-id=food_cereali_cioccolato_mais_soffiato_glassato \
+  --name-it="Cereali Mais Soffiato Glassato al Cioccolato" \
+  --matrix-id=cereali_cioccolato_mais_soffiato_glassato --matrix-description-it="Cereali da colazione pronti, mais soffiato glassato al cioccolato, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Restaurant, Latino, tripe soup — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_zuppa_trippa_ristorante_latino` (nuovo, zero occorrenze). FDC ID 168069 "Restaurant, Latino, tripe soup" (**SR Legacy**, pagina `getfoodfacts.com/food/restaurant-latino-tripe-soup-168069`, FDC confermato esplicitamente tramite link alla scheda USDA). **13/17 nutrienti** (mancano fibra dichiarata, zuccheri, vitamina C, folato): energia 74,0kcal/100g, proteine 8,61g, grassi 2,58g, carboidrati 4,07g, calcio 22,0mg, ferro 0,68mg, magnesio 10,0mg, zinco 1,06mg, potassio 81,0mg, sodio 411mg, B12 0,45µg, vitamina A 0µg RAE, selenio 5,60µg.
+- **Analogia**: `food_zuppa_di_manzo_con_pasta` (eseguita; zuppa di manzo cotta, stessa classe di matrice). **Categoria dieta**: `meat_fish` (trippa, frattaglia bovina — nessuna ambiguità). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=168069 --food-id=food_zuppa_trippa_ristorante_latino \
+  --name-it="Zuppa di Trippa, Stile Ristorante Latino-Americano" \
+  --matrix-id=zuppa_trippa_ristorante_latino --matrix-description-it="Zuppa di trippa di manzo, stile ristorante latino-americano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_manzo_con_pasta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168069 --food-id=food_zuppa_trippa_ristorante_latino \
+  --name-it="Zuppa di Trippa, Stile Ristorante Latino-Americano" \
+  --matrix-id=zuppa_trippa_ristorante_latino --matrix-description-it="Zuppa di trippa di manzo, stile ristorante latino-americano" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_manzo_con_pasta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast foods, french toast sticks (generico) — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_french_toast_sticks_generico_fastfood` (nuovo, zero occorrenze; distinto da `food_french_toast_sticks_bk_fast_food` FDC172077, già "Pronto" ma non ancora eseguito, stesso prodotto generico vs marchio BURGER KING). FDC ID 172035 "Fast foods, french toast sticks" (**SR Legacy**, pagina `foodstruct.com/food/fastfoods-frenchtoaststicks`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 340kcal/100g, proteine 6,00g, grassi 18,0g, carboidrati 41,0g, fibra 1,40g, zuccheri 9,90g (la fonte riporta anche un'etichetta contrastante "0g", scartata: il valore 9,90g è coerente con la variante BK, 9,89g), calcio 53,0mg, ferro 1,90mg, magnesio 19,0mg, zinco 0,51mg, potassio 111mg, sodio 400mg, vitamina C 0mg, folato 183µg, B12 0µg, vitamina A 0µg RAE, selenio 12,0µg.
+- **Analogia**: `food_biscuit_pollo_fast_food` (eseguita; stessa classe di matrice da colazione fast food in pastella/impasto). **Categoria dieta**: `egg_dairy` (pane e uovo in pastella, nessuna carne dichiarata). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172035 --food-id=food_french_toast_sticks_generico_fastfood \
+  --name-it="Bastoncini di French Toast, Fast Food" \
+  --matrix-id=french_toast_sticks_generico_fastfood --matrix-description-it="Bastoncini di pane dorato (french toast), fast food, generico" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172035 --food-id=food_french_toast_sticks_generico_fastfood \
+  --name-it="Bastoncini di French Toast, Fast Food" \
+  --matrix-id=french_toast_sticks_generico_fastfood --matrix-description-it="Bastoncini di pane dorato (french toast), fast food, generico" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Cereals ready-to-eat, rice, puffed, fortified — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_cereali_riso_soffiato_fortificato` (nuovo, zero occorrenze). FDC ID 173912 "Cereals ready-to-eat, rice, puffed, fortified" (**SR Legacy**, pagina `whatyoueat.io/foods/173912-puffed-rice-cereal-fortified`, FDC confermato esplicitamente). **16/17 nutrienti** (zuccheri non dichiarati dalla fonte): energia 402kcal/100g, proteine 6,30g, grassi 0,50g, carboidrati 89,8g, fibra 1,70g, calcio 6,00mg, ferro 31,7mg, magnesio 25,0mg, zinco 1,03mg, potassio 113mg, sodio 3,00mg, vitamina C 0mg, folato 19,0µg DFE, B12 0µg, vitamina A 0µg RAE, selenio 10,5µg. Ferro fortissimo (31,7mg): fortificazione dichiarata nel nome stesso, non un errore.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito). **Categoria dieta**: `plant_non_fruit` (riso soffiato, nessun miele/latticino/uovo).
+
+```
+npm run add-food -- --fdc-id=173912 --food-id=food_cereali_riso_soffiato_fortificato \
+  --name-it="Cereali Riso Soffiato Fortificato" \
+  --matrix-id=cereali_riso_soffiato_fortificato --matrix-description-it="Cereali da colazione pronti, riso soffiato, fortificato con ferro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173912 --food-id=food_cereali_riso_soffiato_fortificato \
+  --name-it="Cereali Riso Soffiato Fortificato" \
+  --matrix-id=cereali_riso_soffiato_fortificato --matrix-description-it="Cereali da colazione pronti, riso soffiato, fortificato con ferro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals ready-to-eat, wheat and bran, presweetened with nuts and fruits — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_cereali_crusca_frumento_noci_frutta` (nuovo, zero occorrenze). FDC ID 169077 "Cereals ready-to-eat, wheat and bran, presweetened with nuts and fruits" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-wheat-and-bran-presweetened-with-nuts-and-fruits-169077`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 385kcal/100g, proteine 7,10g, grassi 5,60g, carboidrati 76,2g, fibra 9,70g, zuccheri 23,6g, calcio 43,0mg, ferro 9,82mg, magnesio 120mg, zinco 2,73mg, potassio 382mg, sodio 245mg, vitamina C 0mg, folato 182µg (DFE 296µg), B12 2,73µg, vitamina A 410µg RAE, selenio 17,3µg. Folato/B12/vitaminaA elevati: fortificazione sintetica tipica dei cereali USA.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito). **Categoria dieta**: `plant_non_fruit` (crusca di frumento, noci, frutta secca — nessun miele/latticino/uovo dichiarato).
+
+```
+npm run add-food -- --fdc-id=169077 --food-id=food_cereali_crusca_frumento_noci_frutta \
+  --name-it="Cereali Crusca di Frumento con Noci e Frutta" \
+  --matrix-id=cereali_crusca_frumento_noci_frutta --matrix-description-it="Cereali da colazione pronti, crusca di frumento con noci e frutta, zuccherato, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169077 --food-id=food_cereali_crusca_frumento_noci_frutta \
+  --name-it="Cereali Crusca di Frumento con Noci e Frutta" \
+  --matrix-id=cereali_crusca_frumento_noci_frutta --matrix-description-it="Cereali da colazione pronti, crusca di frumento con noci e frutta, zuccherato, fortificato" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Restaurant, Mexican, refried beans — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_fagioli_rifritti_messicani_ristorante` (nuovo, zero occorrenze). FDC ID 167666 "Restaurant, Mexican, refried beans" (**SR Legacy**, pagina `getfoodfacts.com/food/restaurant-mexican-refried-beans-167666`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 156kcal/100g, proteine 6,91g, grassi 6,77g, carboidrati 16,8g, fibra 8,00g, zuccheri 0,78g, calcio 57,0mg, ferro 1,62mg, magnesio 44,0mg, zinco 0,88mg, potassio 402mg, sodio 376mg, vitamina C 0mg, folato 29,0µg, B12 0,080µg, vitamina A 11,0µg RAE, selenio 8,40µg.
+- **Nota diet-category**: B12 non nulla (0,08µg) è impossibile da fonte vegetale pura (fagioli = 0µg B12 intrinseco) — segnale diretto di un ingrediente animale, coerente con la preparazione tradizionale a base di strutto dei fagioli rifritti da ristorante messicano. Non un'ipotesi: è l'unico modo di spiegare il valore riportato dalla fonte.
+- **Analogia**: `food_burrito_fagioli_formaggio_fast_food` (eseguita; stessa classe fagioli/formaggio composita). **Categoria dieta**: `meat_fish` (strutto, da B12 tracciabile). Ferro non eme (da fagioli): nessun `--is-heme-iron`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167666 --food-id=food_fagioli_rifritti_messicani_ristorante \
+  --name-it="Fagioli Rifritti, Stile Ristorante Messicano" \
+  --matrix-id=fagioli_rifritti_messicani_ristorante --matrix-description-it="Fagioli rifritti (refried beans), stile ristorante messicano, tipicamente con strutto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --botanical-family=Fabaceae --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167666 --food-id=food_fagioli_rifritti_messicani_ristorante \
+  --name-it="Fagioli Rifritti, Stile Ristorante Messicano" \
+  --matrix-id=fagioli_rifritti_messicani_ristorante --matrix-description-it="Fagioli rifritti (refried beans), stile ristorante messicano, tipicamente con strutto" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --botanical-family=Fabaceae --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereals ready-to-eat, wheat germ, toasted, plain — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_germe_di_grano_tostato` (nuovo, zero occorrenze). FDC ID 173896 "Cereals ready-to-eat, wheat germ, toasted, plain" (**SR Legacy**, pagina `whatyoueat.io/foods/173896`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 382kcal/100g, proteine 29,1g, grassi 10,7g, carboidrati 49,6g, fibra 15,1g, zuccheri 7,80g, calcio 45,0mg, ferro 9,09mg, magnesio 320mg, zinco 16,67mg, potassio 947mg, sodio 4,00mg, vitamina C 6,00mg, folato 352µg DFE, B12 0µg, vitamina A 5,00µg RAE, selenio 65,0µg. Valori naturalmente molto alti (tipici del germe di grano, non fortificazione sintetica: prodotto "plain", B12 a zero).
+- **Analogia**: `food_cereali_shredded_wheat_quaker` (eseguita; stesso principio di cereale di grano non fortificato). **Categoria dieta**: `plant_non_fruit` (germe di grano puro, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=173896 --food-id=food_germe_di_grano_tostato \
+  --name-it="Germe di Grano Tostato" \
+  --matrix-id=germe_di_grano_tostato --matrix-description-it="Germe di grano tostato, naturale (plain), da consumare come cereale" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cereali_shredded_wheat_quaker \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173896 --food-id=food_germe_di_grano_tostato \
+  --name-it="Germe di Grano Tostato" \
+  --matrix-id=germe_di_grano_tostato --matrix-description-it="Germe di grano tostato, naturale (plain), da consumare come cereale" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cereali_shredded_wheat_quaker \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Fast foods, grilled chicken in tortilla, with lettuce, cheese, and ranch sauce — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_pollo_grigliato_tortilla_lattuga_formaggio_ranch_fastfood` (nuovo, zero occorrenze). FDC ID 170786 "Fast foods, grilled chicken in tortilla, with lettuce, cheese, and ranch sauce" (**SR Legacy**, pagina `getfoodfacts.com/food/fast-foods-grilled-chicken-in-tortilla-with-lettuce-cheese-and-ranch-sauce-170786`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 222kcal/100g, proteine 13,8g, grassi 10,3g, carboidrati 18,4g, fibra 0,90g, zuccheri 1,53g, calcio 93,0mg, ferro 1,45mg, magnesio 20,0mg, zinco 0,77mg, potassio 192mg, sodio 577mg, vitamina C 0,40mg, folato 45,0µg (DFE 69,0µg), B12 0,20µg, vitamina A 29,0µg RAE, selenio 23,0µg.
+- **Analogia**: `food_biscuit_pollo_fast_food` (eseguita; stessa classe fast food a base di pollo). **Categoria dieta**: `meat_fish` (pollo, ingrediente dominante). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170786 --food-id=food_pollo_grigliato_tortilla_lattuga_formaggio_ranch_fastfood \
+  --name-it="Tortilla con Pollo Grigliato, Lattuga, Formaggio e Salsa Ranch" \
+  --matrix-id=pollo_grigliato_tortilla_lattuga_formaggio_ranch_fastfood --matrix-description-it="Tortilla con pollo grigliato, lattuga, formaggio e salsa ranch, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170786 --food-id=food_pollo_grigliato_tortilla_lattuga_formaggio_ranch_fastfood \
+  --name-it="Tortilla con Pollo Grigliato, Lattuga, Formaggio e Salsa Ranch" \
+  --matrix-id=pollo_grigliato_tortilla_lattuga_formaggio_ranch_fastfood --matrix-description-it="Tortilla con pollo grigliato, lattuga, formaggio e salsa ranch, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Mexican, soft taco with ground beef, cheese and lettuce — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_taco_morbido_manzo_formaggio_lattuga_ristorante` (nuovo, zero occorrenze). FDC ID 167658 "Restaurant, Mexican, soft taco with ground beef, cheese and lettuce" (**SR Legacy**, pagina `foodcontents.com/foods/restaurant-mexican-soft-taco-ground-beef-cheese-lettuce.html`, FDC confermato esplicitamente). **16/17 nutrienti** (vitamina C non dichiarata dalla fonte): energia 219kcal/100g, proteine 12,56g, grassi 10,81g, carboidrati 17,92g, fibra 1,50g, zuccheri 2,39g, calcio 116mg, ferro 1,85mg, magnesio 27,0mg, zinco 2,15mg, potassio 244mg, sodio 509mg, folato 38,0µg, B12 1,22µg, vitamina A 49,0µg RAE, selenio 19,3µg.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa classe manzo macinato con condimenti). **Categoria dieta**: `meat_fish` (manzo macinato, ingrediente dominante). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167658 --food-id=food_taco_morbido_manzo_formaggio_lattuga_ristorante \
+  --name-it="Taco Morbido con Manzo Macinato, Formaggio e Lattuga" \
+  --matrix-id=taco_morbido_manzo_formaggio_lattuga_ristorante --matrix-description-it="Taco morbido messicano con manzo macinato, formaggio e lattuga, stile ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167658 --food-id=food_taco_morbido_manzo_formaggio_lattuga_ristorante \
+  --name-it="Taco Morbido con Manzo Macinato, Formaggio e Lattuga" \
+  --matrix-id=taco_morbido_manzo_formaggio_lattuga_ristorante --matrix-description-it="Taco morbido messicano con manzo macinato, formaggio e lattuga, stile ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereals ready-to-eat, wheat, puffed, fortified — preparato 2026-12-18 dal task (372° lotto, priorità C)
+
+- **food_id**: `food_cereali_grano_soffiato_fortificato` (nuovo, zero occorrenze). FDC ID 173913 "Cereals ready-to-eat, wheat, puffed, fortified" (**SR Legacy**, pagina `whatyoueat.io/foods/173913-puffed-wheat-cereal-fortified`, FDC confermato esplicitamente). **16/17 nutrienti** (zuccheri non dichiarati dalla fonte): energia 364kcal/100g, proteine 14,7g, grassi 1,20g, carboidrati 79,6g, fibra 4,40g, calcio 28,0mg, ferro 31,7mg, magnesio 145mg, zinco 2,36mg, potassio 348mg, sodio 4,00mg, vitamina C 0mg, folato 32,0µg DFE, B12 0µg, vitamina A 0µg RAE, selenio 123µg. Ferro fortissimo: fortificazione dichiarata nel nome stesso.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita; stesso principio di cereale arricchito). **Categoria dieta**: `plant_non_fruit` (grano soffiato, nessun miele/latticino/uovo).
+
+```
+npm run add-food -- --fdc-id=173913 --food-id=food_cereali_grano_soffiato_fortificato \
+  --name-it="Cereali Grano Soffiato Fortificato" \
+  --matrix-id=cereali_grano_soffiato_fortificato --matrix-description-it="Cereali da colazione pronti, grano soffiato, fortificato con ferro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173913 --food-id=food_cereali_grano_soffiato_fortificato \
+  --name-it="Cereali Grano Soffiato Fortificato" \
+  --matrix-id=cereali_grano_soffiato_fortificato --matrix-description-it="Cereali da colazione pronti, grano soffiato, fortificato con ferro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Fast foods, english muffin, con formaggio e salsiccia — preparato 2026-12-18 dal task (371° lotto, priorità C)
 
 - **food_id**: `food_english_muffin_formaggio_salsiccia_fastfood` (nuovo, zero occorrenze). FDC ID 172032 "Fast foods, english muffin, with cheese and sausage" (**SR Legacy**, pagina `getfoodfacts.com/food/fast-foods-english-muffin-with-cheese-and-sausage-172032`, FDC confermato esplicitamente nell'URL). **17/17 nutrienti**: energia 338kcal/100g, proteine 13,2g, grassi 20,6g, carboidrati 25,3g, fibra 0,5g, zuccheri 1,9g, calcio 210mg, ferro 3,1mg, magnesio 21,0mg, zinco 1,2mg, potassio 179mg, sodio 668mg, vitamina C 0mg, folato 51µg, B12 0,79µg, vitamina A 56µg RAE, selenio 25,3µg (convertiti dalla porzione 108g dichiarata).
