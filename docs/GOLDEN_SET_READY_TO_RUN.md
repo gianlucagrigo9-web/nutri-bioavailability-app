@@ -12798,6 +12798,102 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Fast foods, crispy chicken, bacon e pomodoro club sandwich, con formaggio, lattuga e maionese — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_sandwich_pollo_crispy_bacon_pomodoro_fastfood` (nuovo, zero occorrenze). FDC ID 170753 "Fast foods, crispy chicken, bacon, and tomato club sandwich, with cheese, lettuce, and mayonnaise" (**SR Legacy**, pagina `tools.myfooddata.com/print/170753/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio — non riportati dalla fonte): energia 257kcal/100g, proteine 15,4g, grassi 11,8g, carboidrati 22,6g, fibra 1,2g, zuccheri 5,0g, calcio 92,0mg, ferro 1,33mg, potassio 256mg, sodio 605mg, vitamina C 3,8mg (convertiti dalla porzione intera 271g dichiarata).
+- **Analogia**: `food_pollo_carne_chiara_pelle_pastellata_fritta` (eseguita, verificata via `grep`; pollo crispy, stesso principio già usato per il wrap FDC170785 di questo lotto). **Categoria dieta**: `meat_fish` (pollo e bacon, ingredienti espliciti e dominanti). `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=170753 --food-id=food_sandwich_pollo_crispy_bacon_pomodoro_fastfood \
+  --name-it="Club sandwich con pollo crispy, bacon e pomodoro, formaggio, lattuga e maionese (fast food)" \
+  --matrix-id=sandwich_pollo_crispy_bacon_pomodoro_fastfood --matrix-description-it="Club sandwich con pollo impanato fritto, bacon, pomodoro, formaggio, lattuga e maionese, fast food" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170753 --food-id=food_sandwich_pollo_crispy_bacon_pomodoro_fastfood \
+  --name-it="Club sandwich con pollo crispy, bacon e pomodoro, formaggio, lattuga e maionese (fast food)" \
+  --matrix-id=sandwich_pollo_crispy_bacon_pomodoro_fastfood --matrix-description-it="Club sandwich con pollo impanato fritto, bacon, pomodoro, formaggio, lattuga e maionese, fast food" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereali SUN COUNTRY, KRETSCHMER Honey Crunch Wheat Germ — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_cereali_honey_crunch_wheat_germ_kretschmer` (nuovo, zero occorrenze). FDC ID 171653 "Cereals ready-to-eat, SUN COUNTRY, KRETSCHMER Honey Crunch Wheat Germ" (**SR Legacy**, pagina `tools.myfooddata.com/print/171653/100g` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio — non riportati dalla fonte): energia 372kcal/100g, proteine 26,6g, grassi 7,8g, carboidrati 58,1g, fibra 10,2g, zuccheri 21,4g, calcio 50mg, ferro 8,1mg, potassio 964mg, sodio 11mg, vitamina C 5,5mg.
+- **Analogia**: `food_farina_frumento_00_arricchita_raw` (eseguita, verificata via `grep`; germe di grano arricchito, stesso principio cereale di frumento arricchito). **Categoria dieta**: `egg_dairy` (miele nel nome, "Honey Crunch" — per PRD §4.9 il miele classifica come egg_dairy anche senza altri ingredienti animali). `baseline-cooking-state=raw`, `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=171653 --food-id=food_cereali_honey_crunch_wheat_germ_kretschmer \
+  --name-it="Germe di grano KRETSCHMER Honey Crunch" \
+  --matrix-id=cereali_honey_crunch_wheat_germ_kretschmer --matrix-description-it="Germe di grano tostato con miele, marchio Kretschmer/Sun Country" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=171653 --food-id=food_cereali_honey_crunch_wheat_germ_kretschmer \
+  --name-it="Germe di grano KRETSCHMER Honey Crunch" \
+  --matrix-id=cereali_honey_crunch_wheat_germ_kretschmer --matrix-description-it="Germe di grano tostato con miele, marchio Kretschmer/Sun Country" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Fast foods, croissant con uovo, formaggio e salsiccia — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_croissant_uovo_formaggio_salsiccia_fastfood` (nuovo, zero occorrenze). FDC ID 173271 "Fast foods, croissant, with egg, cheese, and sausage" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173271/100g/1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 308kcal/100g, proteine 12,1g, grassi 21,8g, carboidrati 15,9g, fibra 1,8g, zuccheri 3,1g, calcio 90mg, ferro 1,7mg, magnesio 17mg, zinco 1,1mg, potassio 158mg, sodio 577mg, vitamina C 0,1mg, folato 50µg (DFE 74µg), B12 0,51µg, vitamina A 173µg RAE, selenio 24,8µg.
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguita, verificata via `grep`; salsiccia, ingrediente di carne dominante per il ferro eme). **Categoria dieta**: `meat_fish` (salsiccia esplicita, vince su uovo e formaggio). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173271 --food-id=food_croissant_uovo_formaggio_salsiccia_fastfood \
+  --name-it="Croissant con uovo, formaggio e salsiccia (fast food)" \
+  --matrix-id=croissant_uovo_formaggio_salsiccia_fastfood --matrix-description-it="Croissant farcito con uovo, formaggio e salsiccia, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173271 --food-id=food_croissant_uovo_formaggio_salsiccia_fastfood \
+  --name-it="Croissant con uovo, formaggio e salsiccia (fast food)" \
+  --matrix-id=croissant_uovo_formaggio_salsiccia_fastfood --matrix-description-it="Croissant farcito con uovo, formaggio e salsiccia, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Latino, empanadas, beef, prepared — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_empanada_manzo_ristorante_latino` (nuovo, zero occorrenze). FDC ID 167660 "Restaurant, Latino, empanadas, beef, prepared" (**SR Legacy**, pagina `tools.myfooddata.com/print/167660/100g/1`, FDC confermato esplicitamente nell'URL e nel link al dato USDA). **17/17 nutrienti**: energia 335kcal/100g, proteine 11,3g, grassi 18,4g, carboidrati 31,2g, fibra 2g, zuccheri 1,8g, calcio 20mg, ferro 2,7mg, magnesio 21mg, zinco 1,9mg, potassio 190mg, sodio 440mg, vitamina C 0,7mg, folato 45µg (DFE 69µg), B12 0,76µg, vitamina A 18µg RAE, selenio 24,8µg.
+- **Analogia**: `food_manzo_spezzatino_cotto` (eseguita, verificata via `grep`; manzo cotto macinato/a pezzi, coerente con il ripieno dell'empanada). **Categoria dieta**: `meat_fish` (manzo, ingrediente esplicito e dominante). `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=167660 --food-id=food_empanada_manzo_ristorante_latino \
+  --name-it="Empanada di manzo, ristorante Latino" \
+  --matrix-id=empanada_manzo_ristorante_latino --matrix-description-it="Empanada ripiena di manzo, cucina Latino-americana, ristorante" \
+  --baseline-cooking-state=fried --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167660 --food-id=food_empanada_manzo_ristorante_latino \
+  --name-it="Empanada di manzo, ristorante Latino" \
+  --matrix-id=empanada_manzo_ristorante_latino --matrix-description-it="Empanada ripiena di manzo, cucina Latino-americana, ristorante" \
+  --baseline-cooking-state=fried --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Cereali RALSTON TASTEEOS — preparato 2026-12-18 dal task (371° lotto, priorità C)
 
 - **food_id**: `food_cereali_tasteeos_ralston` (nuovo, zero occorrenze). FDC ID 173893 "Cereals ready-to-eat, RALSTON TASTEEOS" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173893/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 396kcal/100g, proteine 10,7g, grassi 5,4g, carboidrati 76,1g, fibra 10,7g, zuccheri 3,6g, calcio 357mg, ferro 32,1mg, magnesio 142,9mg, zinco 13,2mg, potassio 607,1mg, sodio 570,7mg, vitamina C 21,4mg, folato 713,9µg, B12 5,4µg, vitamina A 1070,4µg RAE, selenio 47,1µg (convertiti dalla porzione 28g/1 cup dichiarata). Fortificazione sintetica evidente, calcio insolitamente alto per un cereale di avena (probabile aggiunta di fosfato di calcio nel prodotto).
