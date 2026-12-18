@@ -12798,6 +12798,363 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Babyfood, dinner, turkey, rice, and vegetables, toddler — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_tacchino_riso_verdure_babyfood_toddler` (nuovo, zero occorrenze). FDC ID 172286 "Babyfood, dinner, turkey, rice, and vegetables, toddler" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dinner-turkey-rice-and-vegetables-toddler-172286`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 60,0kcal/100g, proteine 3,80g, grassi 1,60g, carboidrati 7,50g, fibra 0,80g, zuccheri 1,12g, calcio 11,0mg, ferro 0,40mg, magnesio 14,0mg, zinco 0,61mg, potassio 107mg, sodio 176mg, vitamina C 0,30mg, folato 3,00µg, B12 0,10µg, vitamina A 113µg RAE, selenio 3,30µg.
+- **Analogia**: `food_tacchino_macinato_cotto` (eseguita; tacchino macinato cotto, coerente con piatto omogeneizzato tacchino+riso+verdure). **Categoria dieta**: `meat_fish` (tacchino, ingrediente esplicito, vince su riso/verdure). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172286 --food-id=food_tacchino_riso_verdure_babyfood_toddler \
+  --name-it="Alimento per Bambini, Cena Tacchino Riso e Verdure, Toddler" \
+  --matrix-id=tacchino_riso_verdure_babyfood_toddler --matrix-description-it="Alimento per l'infanzia (toddler), tacchino, riso e verdure miste, omogeneizzato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tacchino_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172286 --food-id=food_tacchino_riso_verdure_babyfood_toddler \
+  --name-it="Alimento per Bambini, Cena Tacchino Riso e Verdure, Toddler" \
+  --matrix-id=tacchino_riso_verdure_babyfood_toddler --matrix-description-it="Alimento per l'infanzia (toddler), tacchino, riso e verdure miste, omogeneizzato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tacchino_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast foods, grilled chicken, bacon and tomato club sandwich, with cheese, lettuce, and mayonnaise — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_sandwich_pollo_grigliato_bacon_pomodoro_formaggio_fastfood` (nuovo, zero occorrenze). FDC ID 170752 (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/170752/wt1`, FDC confermato per corrispondenza URL/nome, non esplicito nel testo). **17/17 nutrienti** (ricalcolati da porzione 268g): energia 220kcal/100g, proteine 17,2g, grassi 8,1g, carboidrati 19,9g, fibra 1,2g, zuccheri 4,7g, calcio 95mg, ferro 1,4mg, magnesio 32mg, zinco 1,3mg, potassio 226mg, sodio 630mg, vitamina C 4,4mg, folato 31µg, B12 0,49µg, vitamina A 35µg RAE, selenio 24,8µg.
+- **Analogia**: `food_panino_pollo_crispy_lattuga_fast_food` (eseguita; sandwich pollo fast food, matrice composita simile). **Categoria dieta**: `meat_fish` (pollo+bacon espliciti nel nome, vincono su formaggio/lattuga/pomodoro). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170752 --food-id=food_sandwich_pollo_grigliato_bacon_pomodoro_formaggio_fastfood \
+  --name-it="Panino Pollo Grigliato, Bacon, Pomodoro e Formaggio Fast Food" \
+  --matrix-id=sandwich_pollo_grigliato_bacon_pomodoro_formaggio_fastfood --matrix-description-it="Club sandwich con pollo grigliato, bacon, pomodoro, formaggio, lattuga e maionese, stile fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170752 --food-id=food_sandwich_pollo_grigliato_bacon_pomodoro_formaggio_fastfood \
+  --name-it="Panino Pollo Grigliato, Bacon, Pomodoro e Formaggio Fast Food" \
+  --matrix-id=sandwich_pollo_grigliato_bacon_pomodoro_formaggio_fastfood --matrix-description-it="Club sandwich con pollo grigliato, bacon, pomodoro, formaggio, lattuga e maionese, stile fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Mexican, spanish rice — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_riso_alla_messicana_ristorante` (nuovo, zero occorrenze). FDC ID 167665 (**SR Legacy**, pagina `nutrientoptimiser.com/nutritional-value-restaurant-mexican-spanish-rice`, FDC confermato esplicitamente nel link alla fonte). **15/17 nutrienti**: energia 183kcal/100g, proteine 3g, grassi 5g, carboidrati 31g, fibra 1g, zuccheri 1g, calcio 20,0mg, ferro 1,1mg, magnesio 13,0mg, zinco 0,5mg, potassio 116mg, sodio 528mg, vitamina C 0,1mg, B12 0,1µg, selenio 7,4µg; folato non disponibile, vitamina A solo in IU (non RAE, scartata).
+- **Analogia**: `food_riso_bianco_arricchito_cotto` (eseguita; riso bianco arricchito cotto, base del piatto). **Categoria dieta**: `plant_non_fruit` (nessuna carne nominata nel piatto). `botanical-family=Poaceae`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167665 --food-id=food_riso_alla_messicana_ristorante \
+  --name-it="Riso alla Messicana, Ristorante" \
+  --matrix-id=riso_alla_messicana_ristorante --matrix-description-it="Riso condito stile ristorante messicano/Tex-Mex, con pomodoro e spezie (Spanish rice)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_riso_bianco_arricchito_cotto \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167665 --food-id=food_riso_alla_messicana_ristorante \
+  --name-it="Riso alla Messicana, Ristorante" \
+  --matrix-id=riso_alla_messicana_ristorante --matrix-description-it="Riso condito stile ristorante messicano/Tex-Mex, con pomodoro e spezie (Spanish rice)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_riso_bianco_arricchito_cotto \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Fast foods, hamburger, large, single patty, with condiments — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_hamburger_grande_patty_singola_condimenti_fastfood` (nuovo, zero occorrenze). FDC ID 170710 (**SR Legacy**, pagina `foodstruct.com/food/fastfoods-hamburger-large-singlepatty-withcondiments`, link esplicito a `fdc.nal.usda.gov/food-details/170710/nutrients`). **17/17 nutrienti**: energia 256kcal/100g, proteine 16g, grassi 12g, carboidrati 22g, fibra 1,1g, zuccheri 3,7g, calcio 87mg, ferro 1,7mg, magnesio 24mg, zinco 3mg, potassio 225mg, sodio 374mg, vitamina C 0,3mg, folato 22µg, B12 1,7µg, vitamina A 2µg (non etichettata RAE sulla pagina, valore comunque riportato), selenio 25µg.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa matrice hamburger con condimenti). **Categoria dieta**: `meat_fish` (polpetta di manzo, ingrediente esplicito). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170710 --food-id=food_hamburger_grande_patty_singola_condimenti_fastfood \
+  --name-it="Hamburger Grande, Patty Singola, con Condimenti, Fast Food" \
+  --matrix-id=hamburger_grande_patty_singola_condimenti_fastfood --matrix-description-it="Hamburger fast food, polpetta grande singola, con condimenti (ketchup, senape, sottaceti)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170710 --food-id=food_hamburger_grande_patty_singola_condimenti_fastfood \
+  --name-it="Hamburger Grande, Patty Singola, con Condimenti, Fast Food" \
+  --matrix-id=hamburger_grande_patty_singola_condimenti_fastfood --matrix-description-it="Hamburger fast food, polpetta grande singola, con condimenti (ketchup, senape, sottaceti)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, family style, chicken fingers, from kid's menu — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_pollo_impanato_fingers_ristorante_bambini` (nuovo, zero occorrenze). FDC ID 169837 (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/169837/wt1/1`, FDC confermato per corrispondenza URL/nome esatto). **16/17 nutrienti** (ricalcolati da porzione 114g): energia 307kcal/100g, proteine 18,7g, grassi 17,5g, carboidrati 18,8g, fibra 1,1g, zuccheri 0,33g, calcio 21,0mg, ferro 0,76mg, magnesio 29,0mg, zinco 0,67mg, potassio 322mg, sodio 809mg, folato 7,0µg, B12 0,13µg, vitamina A 5,0µg RAE, selenio 20,0µg; vitamina C non disponibile.
+- **Analogia**: `food_pollo_carne_chiara_pelle_pastellata_fritta` (eseguita; pollo pastellato fritto, stessa matrice dei bastoncini impanati). **Categoria dieta**: `meat_fish`. `baseline-cooking-state=fried`.
+- Variante: FDC 169847 "Restaurant, family style, chicken tenders" ha profilo nutrizionale quasi identico (stessa categoria family-style) — vedi coda, variante di questa voce.
+
+```
+npm run add-food -- --fdc-id=169837 --food-id=food_pollo_impanato_fingers_ristorante_bambini \
+  --name-it="Pollo Impanato a Bastoncini (Chicken Fingers), Menu Bambini, Ristorante" \
+  --matrix-id=pollo_impanato_fingers_ristorante_bambini --matrix-description-it="Bastoncini di pollo impanati e fritti, porzione da menu bambini, stile ristorante family-style" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169837 --food-id=food_pollo_impanato_fingers_ristorante_bambini \
+  --name-it="Pollo Impanato a Bastoncini (Chicken Fingers), Menu Bambini, Ristorante" \
+  --matrix-id=pollo_impanato_fingers_ristorante_bambini --matrix-description-it="Bastoncini di pollo impanati e fritti, porzione da menu bambini, stile ristorante family-style" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Babyfood, dinner, vegetables and beef, strained — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_manzo_verdure_babyfood_strained` (nuovo, zero occorrenze). FDC ID 173494 (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-comparison/173494/wt1/1`, nome esatto confermato, FDC da URL). **17/17 nutrienti** (ricalcolati da porzione 256g): energia 77kcal/100g, proteine 2,2g, grassi 3,6g, carboidrati 8,8g, fibra 1,3g, zuccheri 2,3g, calcio 17mg, ferro 0,35mg, magnesio 10mg, zinco 0,38mg, potassio 145mg, sodio 31mg, vitamina C 0,20mg, folato 6,0µg, B12 0,18µg, vitamina A 246µg RAE, selenio 2,2µg.
+- **Analogia**: `food_manzo_spezzatino_cotto` (eseguita; manzo in umido/stufato, coerente con babyfood manzo+verdure). **Categoria dieta**: `meat_fish` (manzo esplicito). `is-heme-iron`, `baseline-cooking-state=cooked`.
+- Variante: FDC 173495 "Babyfood, dinner, vegetables and beef, junior" è la stessa ricetta in consistenza più grossolana (junior vs strained) — vedi coda, variante di questa voce.
+
+```
+npm run add-food -- --fdc-id=173494 --food-id=food_manzo_verdure_babyfood_strained \
+  --name-it="Alimento per Bambini, Cena Verdure e Manzo, Omogeneizzato" \
+  --matrix-id=manzo_verdure_babyfood_strained --matrix-description-it="Alimento per l'infanzia omogeneizzato (strained), manzo e verdure miste" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173494 --food-id=food_manzo_verdure_babyfood_strained \
+  --name-it="Alimento per Bambini, Cena Verdure e Manzo, Omogeneizzato" \
+  --matrix-id=manzo_verdure_babyfood_strained --matrix-description-it="Alimento per l'infanzia omogeneizzato (strained), manzo e verdure miste" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereals, CREAM OF WHEAT, 1 minute cook time, dry — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_cereali_cream_of_wheat_1min_dry` (nuovo, zero occorrenze). FDC ID 173010 (**SR Legacy**, pagine `triagemethod.com/.../cereals-cream-of-wheat-1-minute-cook-time-dry.html` + `tools.myfooddata.com/print/173010/wt1`, due fonti indipendenti concordanti sullo stesso nome esatto; FDC da URL/nome, non esplicito nel testo). **11/17 nutrienti**: energia 359kcal/100g, proteine 11,8g, grassi 1,5g, carboidrati 72,6g, fibra 4,4g, zuccheri 0,51g, calcio 801mg, ferro 29,8mg, magnesio 45,0mg, zinco 1,4mg, potassio 151mg, sodio 7,0mg, vitamina C 0mg; folato, B12, vitamina A, selenio non riportati dalle fonti (probabile lacuna reale nel record SR Legacy, non uno scarto di trascrizione — due fonti indipendenti concordano sugli stessi 11 valori). Calcio e ferro fortemente elevati: fortificazione sintetica certa, ma senza dato di folato non si imposta `--is-fortified-folate` (zero dati inventati).
+- **Analogia**: `food_farina_frumento_00_arricchita_raw` (eseguita; farina di grano arricchita, stessa matrice cereale macinato). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw` (prodotto secco, non ancora cotto), `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (cereale macinato).
+- Varianti (stessa linea di prodotto, cook-time/metodo di cottura diversi, non rappresentano matrici nutrizionali distinte): FDC 173011 (1 min, fornello), FDC 173009 (2,5 min, microonde), FDC 173008 (2,5 min, fornello), FDC 174655 (2,5 min, secco) — vedi coda.
+
+```
+npm run add-food -- --fdc-id=173010 --food-id=food_cereali_cream_of_wheat_1min_dry \
+  --name-it="Cereali CREAM OF WHEAT, Cottura Rapida 1 Minuto, Secco" \
+  --matrix-id=cereali_cream_of_wheat_1min_dry --matrix-description-it="Farina di grano per cereali caldi da colazione, formulazione a cottura rapida (1 minuto), non cotta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173010 --food-id=food_cereali_cream_of_wheat_1min_dry \
+  --name-it="Cereali CREAM OF WHEAT, Cottura Rapida 1 Minuto, Secco" \
+  --matrix-id=cereali_cream_of_wheat_1min_dry --matrix-description-it="Farina di grano per cereali caldi da colazione, formulazione a cottura rapida (1 minuto), non cotta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals, CREAM OF RICE, dry — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_cereali_cream_of_rice_dry` (nuovo, zero occorrenze). FDC ID 173900 (**SR Legacy**, pagina `tools.myfooddata.com/print/173900/100g`, nome esatto confermato, FDC da URL). **11/17 nutrienti**: energia 370kcal/100g, proteine 6,3g, grassi 0,5g, carboidrati 82,4g, fibra 0,7g, zuccheri 0,3g, calcio 5mg, ferro 28,4mg, potassio 143mg, sodio 6mg, vitamina C 0mg; folato, B12, vitamina A, selenio, magnesio, zinco non riportati dalla fonte (stessa lacuna osservata per Cream of Wheat, verosimilmente reale nel record SR Legacy). Ferro fortemente elevato: fortificazione sintetica evidente.
+- **Analogia**: `food_farina_di_riso_raw` (eseguita; farina di riso, stessa matrice cereale macinato). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw` (prodotto secco), `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+- Variante: FDC 173914 "Cereals, CREAM OF RICE, cooked with water, with salt" è la stessa linea di prodotto già cotta/salata — vedi coda, variante di questa voce.
+
+```
+npm run add-food -- --fdc-id=173900 --food-id=food_cereali_cream_of_rice_dry \
+  --name-it="Cereali CREAM OF RICE, Secco" \
+  --matrix-id=cereali_cream_of_rice_dry --matrix-description-it="Farina di riso per cereali caldi da colazione, non cotta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173900 --food-id=food_cereali_cream_of_rice_dry \
+  --name-it="Cereali CREAM OF RICE, Secco" \
+  --matrix-id=cereali_cream_of_rice_dry --matrix-description-it="Farina di riso per cereali caldi da colazione, non cotta" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Fast foods, hamburger; double, large patty; with condiments, vegetables and mayonnaise — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_hamburger_doppio_grande_condimenti_verdure_maionese_fastfood` (nuovo, zero occorrenze). FDC ID 172080 (**SR Legacy**, pagina `tools.myfooddata.com/print/172080/wt1`, nome esatto confermato, FDC da URL). **11/17 nutrienti** (ricalcolati da porzione 374g): energia 252kcal/100g, proteine 13,9g, grassi 15,7g, carboidrati 13,7g, fibra 1,4g, zuccheri 3,5g, calcio 35,0mg, ferro 2,8mg, potassio 192mg, sodio 289mg, vitamina C 0,20mg; magnesio, zinco, folato, B12, vitamina A, selenio non riportati dalla fonte.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa matrice hamburger con condimenti). **Categoria dieta**: `meat_fish` (doppia polpetta di manzo). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172080 --food-id=food_hamburger_doppio_grande_condimenti_verdure_maionese_fastfood \
+  --name-it="Hamburger Doppio, Patty Grande, con Condimenti, Verdure e Maionese, Fast Food" \
+  --matrix-id=hamburger_doppio_grande_condimenti_verdure_maionese_fastfood --matrix-description-it="Hamburger fast food, doppia polpetta grande, con condimenti, verdure e maionese" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172080 --food-id=food_hamburger_doppio_grande_condimenti_verdure_maionese_fastfood \
+  --name-it="Hamburger Doppio, Patty Grande, con Condimenti, Verdure e Maionese, Fast Food" \
+  --matrix-id=hamburger_doppio_grande_condimenti_verdure_maionese_fastfood --matrix-description-it="Hamburger fast food, doppia polpetta grande, con condimenti, verdure e maionese" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Babyfood, dinner, vegetables and chicken, junior — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_verdure_pollo_babyfood_junior` (nuovo, zero occorrenze). FDC ID 173513 (**SR Legacy**, pagina `happyforks.com/food/dinner/7237`, nome esatto confermato con ordine parole invertito, FDC da corrispondenza nome). **16/17 nutrienti**: energia 53kcal/100g, proteine 2,04g, grassi 1,12g, carboidrati 8,66g, fibra 1,1g, zuccheri 1,46g, calcio 27mg, ferro 0,33mg, magnesio 8mg, zinco 0,3mg, potassio 83mg, sodio 34mg, vitamina C 0,2mg, folato 3µg, B12 0,02µg, selenio 2,1µg; vitamina A solo in IU (2612 IU), non convertita a RAE per assenza del fattore di conversione dichiarato dalla fonte.
+- **Analogia**: `food_pollo_macinato_cotto` (eseguita; pollo macinato cotto, coerente con babyfood pollo+verdure). **Categoria dieta**: `meat_fish` (pollo esplicito). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173513 --food-id=food_verdure_pollo_babyfood_junior \
+  --name-it="Alimento per Bambini, Cena Verdure e Pollo, Junior" \
+  --matrix-id=verdure_pollo_babyfood_junior --matrix-description-it="Alimento per l'infanzia (junior), pollo e verdure miste, omogeneizzato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173513 --food-id=food_verdure_pollo_babyfood_junior \
+  --name-it="Alimento per Bambini, Cena Verdure e Pollo, Junior" \
+  --matrix-id=verdure_pollo_babyfood_junior --matrix-description-it="Alimento per l'infanzia (junior), pollo e verdure miste, omogeneizzato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast foods, hamburger; single, regular patty; plain — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_hamburger_singolo_patty_regolare_semplice_fastfood` (nuovo, zero occorrenze). FDC ID 170693 (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/170693/100g/1`, nome e URL confermano l'ID). **17/17 nutrienti**: energia 297kcal/100g, proteine 16,5g, grassi 12g, carboidrati 31,5g, fibra 1,7g, zuccheri 4,9g, calcio 62mg, ferro 3,1mg, magnesio 27mg, zinco 2,5mg, potassio 197mg, sodio 331mg, vitamina C 0mg, folato 80µg (DFE 100µg), B12 0,89µg, vitamina A 9µg RAE, selenio 20,3µg.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa matrice hamburger, versione senza condimenti). **Categoria dieta**: `meat_fish`. `is-heme-iron`, `baseline-cooking-state=cooked`.
+- Varianti (stesso hamburger base, patty regolare, solo condimenti/strati di pane diversi): FDC 170694 (con condimenti), FDC 173318 (doppio strato di pane con salsa speciale) — vedi coda.
+
+```
+npm run add-food -- --fdc-id=170693 --food-id=food_hamburger_singolo_patty_regolare_semplice_fastfood \
+  --name-it="Hamburger Singolo, Patty Regolare, Semplice, Fast Food" \
+  --matrix-id=hamburger_singolo_patty_regolare_semplice_fastfood --matrix-description-it="Hamburger fast food, polpetta regolare singola, senza condimenti aggiuntivi (plain)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170693 --food-id=food_hamburger_singolo_patty_regolare_semplice_fastfood \
+  --name-it="Hamburger Singolo, Patty Regolare, Semplice, Fast Food" \
+  --matrix-id=hamburger_singolo_patty_regolare_semplice_fastfood --matrix-description-it="Hamburger fast food, polpetta regolare singola, senza condimenti aggiuntivi (plain)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, family style, chili with meat and beans — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_chili_carne_fagioli_ristorante_family_style` (nuovo, zero occorrenze). FDC ID 169028 (**SR Legacy**, pagina `tools.myfooddata.com/print/169028/wt1/1`, nome esatto confermato, FDC da URL). **11/17 nutrienti** (ricalcolati da porzione 136g): energia 157kcal/100g, proteine 12,6g, grassi 9,8g, carboidrati 4,6g, fibra 1,4g, zuccheri 2,3g, calcio 34mg, ferro 1,5mg, potassio 320mg, sodio 381mg, vitamina C 1,1mg; magnesio, zinco, folato, B12, vitamina A, selenio non riportati dalla fonte.
+- **Analogia**: `food_manzo_spezzatino_cotto` (eseguita; manzo in umido, coerente con chili con carne macinata/stufata). **Categoria dieta**: `meat_fish` (carne esplicita nel nome). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=169028 --food-id=food_chili_carne_fagioli_ristorante_family_style \
+  --name-it="Chili con Carne e Fagioli, Ristorante Family Style" \
+  --matrix-id=chili_carne_fagioli_ristorante_family_style --matrix-description-it="Chili con carne di manzo macinata e fagioli, stile ristorante family-style" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169028 --food-id=food_chili_carne_fagioli_ristorante_family_style \
+  --name-it="Chili con Carne e Fagioli, Ristorante Family Style" \
+  --matrix-id=chili_carne_fagioli_ristorante_family_style --matrix-description-it="Chili con carne di manzo macinata e fagioli, stile ristorante family-style" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, family style, fish fillet, battered or breaded, fried — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_pesce_filetto_impanato_fritto_ristorante_family_style` (nuovo, zero occorrenze). FDC ID 169846 (**SR Legacy**, pagina `tools.myfooddata.com/print/169846/100g/1`, nome esatto confermato, FDC da URL). **11/17 nutrienti**: energia 219kcal/100g, proteine 13,5g, grassi 10,8g, carboidrati 16,9g, fibra 0,9g, zuccheri 0,45g, calcio 14mg, ferro 0,38mg, potassio 251mg, sodio 561mg, vitamina C 0mg; magnesio, zinco, folato, B12, vitamina A, selenio non riportati dalla fonte.
+- **Analogia**: `food_sandwich_pesce_fast_food` (eseguita; pesce impanato fritto, stessa matrice). **Categoria dieta**: `meat_fish` (pesce esplicito). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=169846 --food-id=food_pesce_filetto_impanato_fritto_ristorante_family_style \
+  --name-it="Filetto di Pesce Impanato e Fritto, Ristorante Family Style" \
+  --matrix-id=pesce_filetto_impanato_fritto_ristorante_family_style --matrix-description-it="Filetto di pesce impanato o pastellato e fritto, stile ristorante family-style" \
+  --baseline-cooking-state=fried --analogy-food-id=food_sandwich_pesce_fast_food \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169846 --food-id=food_pesce_filetto_impanato_fritto_ristorante_family_style \
+  --name-it="Filetto di Pesce Impanato e Fritto, Ristorante Family Style" \
+  --matrix-id=pesce_filetto_impanato_fritto_ristorante_family_style --matrix-description-it="Filetto di pesce impanato o pastellato e fritto, stile ristorante family-style" \
+  --baseline-cooking-state=fried --analogy-food-id=food_sandwich_pesce_fast_food \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Babyfood, dinner, vegetables and lamb, junior — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_verdure_agnello_babyfood_junior` (nuovo, zero occorrenze). FDC ID 172262 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dinner-vegetables-and-lamb-junior-172262`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 51,0kcal/100g, proteine 2,10g, grassi 1,70g, carboidrati 7,10g, fibra 1,10g, zuccheri 0,94g, calcio 13,0mg, ferro 0,34mg, magnesio 7,00mg, zinco 0,22mg, potassio 95,0mg, sodio 13,0mg, vitamina C 1,70mg, folato 4,00µg, B12 0,16µg, vitamina A 138µg RAE, selenio 2,40µg.
+- **Analogia**: `food_agnello_macinato_cotto` (eseguita; agnello macinato cotto, coerente con babyfood agnello+verdure). **Categoria dieta**: `meat_fish` (agnello esplicito). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172262 --food-id=food_verdure_agnello_babyfood_junior \
+  --name-it="Alimento per Bambini, Cena Verdure e Agnello, Junior" \
+  --matrix-id=verdure_agnello_babyfood_junior --matrix-description-it="Alimento per l'infanzia (junior), agnello e verdure miste, omogeneizzato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_agnello_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172262 --food-id=food_verdure_agnello_babyfood_junior \
+  --name-it="Alimento per Bambini, Cena Verdure e Agnello, Junior" \
+  --matrix-id=verdure_agnello_babyfood_junior --matrix-description-it="Alimento per l'infanzia (junior), agnello e verdure miste, omogeneizzato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_agnello_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Babyfood, dinner, vegetables and noodles and turkey, junior — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_verdure_noodles_tacchino_babyfood_junior` (nuovo, zero occorrenze). FDC ID 172268 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dinner-vegetables-and-noodles-and-turkey-junior-172268`, FDC confermato esplicitamente). **16/17 nutrienti**: energia 52,0kcal/100g, proteine 1,80g, grassi 1,50g, carboidrati 7,60g, fibra 1,10g, calcio 32,0mg, ferro 0,26mg, magnesio 9,00mg, zinco 0,30mg, potassio 73,0mg, sodio 17,0mg, vitamina C 0,80mg, folato 3,00µg, B12 0,12µg, vitamina A 50,0µg RAE, selenio 2,80µg; zuccheri non dichiarati dalla fonte.
+- **Analogia**: `food_tacchino_macinato_cotto` (eseguita; tacchino macinato cotto, coerente con babyfood tacchino+noodles+verdure). **Categoria dieta**: `meat_fish` (tacchino esplicito). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172268 --food-id=food_verdure_noodles_tacchino_babyfood_junior \
+  --name-it="Alimento per Bambini, Cena Verdure, Noodles e Tacchino, Junior" \
+  --matrix-id=verdure_noodles_tacchino_babyfood_junior --matrix-description-it="Alimento per l'infanzia (junior), tacchino, noodles e verdure miste, omogeneizzato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tacchino_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172268 --food-id=food_verdure_noodles_tacchino_babyfood_junior \
+  --name-it="Alimento per Bambini, Cena Verdure, Noodles e Tacchino, Junior" \
+  --matrix-id=verdure_noodles_tacchino_babyfood_junior --matrix-description-it="Alimento per l'infanzia (junior), tacchino, noodles e verdure miste, omogeneizzato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tacchino_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, family style, french fries — preparato 2026-12-18 dal task (373° lotto, priorità C)
+
+- **food_id**: `food_patate_fritte_ristorante_family_style` (nuovo, zero occorrenze). FDC ID 169836 (**SR Legacy**, pagina `getfoodfacts.com/food/restaurant-family-style-french-fries-169836`, FDC confermato esplicitamente). **16/17 nutrienti**: energia 289kcal/100g, proteine 3,49g, grassi 14,0g, carboidrati 37,2g, fibra 3,90g, zuccheri 0,28g, calcio 17,0mg, ferro 0,91mg, magnesio 29,0mg, zinco 0,51mg, potassio 545mg, sodio 357mg, vitamina C 1,10mg, folato 15,0µg, vitamina A 0µg RAE, selenio 0,40µg; B12 non dichiarata dalla fonte (atteso per un alimento vegetale).
+- **Analogia**: `food_patatine_fritte_fast_food` (eseguita; patate fritte, stessa matrice). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `botanical-family=Solanaceae`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=169836 --food-id=food_patate_fritte_ristorante_family_style \
+  --name-it="Patate Fritte, Ristorante Family Style" \
+  --matrix-id=patate_fritte_ristorante_family_style --matrix-description-it="Patate fritte a bastoncino, stile ristorante family-style" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169836 --food-id=food_patate_fritte_ristorante_family_style \
+  --name-it="Patate Fritte, Ristorante Family Style" \
+  --matrix-id=patate_fritte_ristorante_family_style --matrix-description-it="Patate fritte a bastoncino, stile ristorante family-style" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Cereals ready-to-eat, WEETABIX whole grain cereal — preparato 2026-12-18 dal task (372° lotto, priorità C)
 
 - **food_id**: `food_cereali_weetabix` (nuovo, zero occorrenze). FDC ID 169040 "Cereals ready-to-eat, WEETABIX whole grain cereal" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-weetabix-whole-grain-cereal-169040`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 371kcal/100g, proteine 11,4g, grassi 2,86g, carboidrati 81,5g, fibra 11,4g, zuccheri 5,71g, calcio 57,0mg, ferro 12,9mg, magnesio 92,0mg, zinco 1,72mg, potassio 429mg, sodio 371mg, vitamina C 0mg, folato 46,0µg, B12 0µg, vitamina A 0µg RAE, selenio 5,90µg. Ferro molto elevato (12,9mg vs ~3mg di Shredded Wheat non fortificato): fortificazione con ferro quasi certa anche se non c'è un flag dedicato; folato invece in range naturale (nessun `--is-fortified-folate`).
