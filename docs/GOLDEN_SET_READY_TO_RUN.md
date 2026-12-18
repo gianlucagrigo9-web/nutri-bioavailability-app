@@ -12798,6 +12798,74 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Babyfood, dinner, macaroni and tomato and beef, junior — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_babyfood_macaroni_pomodoro_manzo_junior` (nuovo, zero occorrenze). FDC ID 173491 "Babyfood, dinner, macaroni and tomato and beef, junior" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173491/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 56kcal/100g, proteine 2,5g, grassi 1,1g, carboidrati 9,4g, fibra 1,1g, zuccheri 2,4g, calcio 13,8mg, ferro 0,38mg, magnesio 6,9mg, zinco 0,38mg, potassio 71,9mg, sodio 35mg, vitamina C 1,5mg, folato 8,8µg (DFE 11,3µg), B12 0,25µg, vitamina A 35µg RAE, selenio 8,1µg (convertiti dalla porzione 16g dichiarata).
+- **Analogia**: `food_manzo_spezzatino_cotto` (eseguita, verificata via `grep`; manzo cotto, coerente con sugo di pomodoro e manzo — stesso principio già usato per l'empanada di questo lotto). **Categoria dieta**: `meat_fish` (manzo, ingrediente esplicito e dominante). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173491 --food-id=food_babyfood_macaroni_pomodoro_manzo_junior \
+  --name-it="Maccheroni al pomodoro con manzo, baby food (junior)" \
+  --matrix-id=babyfood_macaroni_pomodoro_manzo_junior --matrix-description-it="Omogeneizzato per l'infanzia, maccheroni al pomodoro con manzo, consistenza junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173491 --food-id=food_babyfood_macaroni_pomodoro_manzo_junior \
+  --name-it="Maccheroni al pomodoro con manzo, baby food (junior)" \
+  --matrix-id=babyfood_macaroni_pomodoro_manzo_junior --matrix-description-it="Omogeneizzato per l'infanzia, maccheroni al pomodoro con manzo, consistenza junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast foods, egg, scrambled — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_uovo_strapazzato_fastfood` (nuovo, zero occorrenze). FDC ID 173272 "Fast foods, egg, scrambled" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173272/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 212,5kcal/100g, proteine 13,9g, grassi 16,1g, carboidrati 2,1g, fibra 0g, zuccheri 1,7g, calcio 57,0mg, ferro 2,6mg, magnesio 14,0mg, zinco 1,7mg, potassio 147,0mg, sodio 187,0mg, vitamina C 3,3mg, folato 29,0µg, B12 1,01µg, vitamina A 176,0µg RAE, selenio 22,5µg (convertiti dalla porzione 96g/2 uova dichiarata).
+- **Analogia**: `food_uovo_intero_grado_a_raw` (eseguita, verificata via `grep`; uovo intero, nessun altro ingrediente nel nome). **Categoria dieta**: `egg_dairy` (uovo, unico ingrediente, nessuna carne). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173272 --food-id=food_uovo_strapazzato_fastfood \
+  --name-it="Uova strapazzate (fast food)" \
+  --matrix-id=uovo_strapazzato_fastfood --matrix-description-it="Uova strapazzate, preparazione fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173272 --food-id=food_uovo_strapazzato_fastfood \
+  --name-it="Uova strapazzate (fast food)" \
+  --matrix-id=uovo_strapazzato_fastfood --matrix-description-it="Uova strapazzate, preparazione fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Restaurant, Latino, pupusas con queso (pupusas, cheese) — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_pupusa_formaggio_ristorante_latino` (nuovo, zero occorrenze). FDC ID 167662 "Restaurant, Latino, pupusas con queso (pupusas, cheese)" (**SR Legacy**, pagina `tools.myfooddata.com/print/167662/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio — non riportati dalla fonte): energia 256kcal/100g, proteine 11,7g, grassi 13,2g, carboidrati 22,4g, fibra 2,9g, zuccheri 1,2g, calcio 325mg, ferro 0,56mg, potassio 120mg, sodio 400mg, vitamina C 0mg (convertiti dalla porzione intera 117g dichiarata).
+- **Analogia**: `food_formaggio_messicano_misto` (eseguita, verificata via `grep`; formaggio, ingrediente dominante per il calcio — stesso principio già usato per la quesadilla al formaggio, 368° lotto). **Categoria dieta**: `egg_dairy` (formaggio esplicito, impasto di mais senza carne). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167662 --food-id=food_pupusa_formaggio_ristorante_latino \
+  --name-it="Pupusa con formaggio, ristorante Latino" \
+  --matrix-id=pupusa_formaggio_ristorante_latino --matrix-description-it="Pupusa di mais ripiena di formaggio, cucina Latino-americana, ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_messicano_misto \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=167662 --food-id=food_pupusa_formaggio_ristorante_latino \
+  --name-it="Pupusa con formaggio, ristorante Latino" \
+  --matrix-id=pupusa_formaggio_ristorante_latino --matrix-description-it="Pupusa di mais ripiena di formaggio, cucina Latino-americana, ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_messicano_misto \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Fast foods, crispy chicken, bacon e pomodoro club sandwich, con formaggio, lattuga e maionese — preparato 2026-12-18 dal task (371° lotto, priorità C)
 
 - **food_id**: `food_sandwich_pollo_crispy_bacon_pomodoro_fastfood` (nuovo, zero occorrenze). FDC ID 170753 "Fast foods, crispy chicken, bacon, and tomato club sandwich, with cheese, lettuce, and mayonnaise" (**SR Legacy**, pagina `tools.myfooddata.com/print/170753/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio — non riportati dalla fonte): energia 257kcal/100g, proteine 15,4g, grassi 11,8g, carboidrati 22,6g, fibra 1,2g, zuccheri 5,0g, calcio 92,0mg, ferro 1,33mg, potassio 256mg, sodio 605mg, vitamina C 3,8mg (convertiti dalla porzione intera 271g dichiarata).
