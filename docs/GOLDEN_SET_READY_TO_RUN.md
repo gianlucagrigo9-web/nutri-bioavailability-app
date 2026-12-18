@@ -12798,6 +12798,76 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Cereali RALSTON Corn Flakes — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_cereali_corn_flakes_ralston` (nuovo, zero occorrenze). FDC ID 174648 "Cereals ready-to-eat, RALSTON Corn Flakes" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/174648/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 386kcal/100g, proteine 6,07g, grassi 0,89g, carboidrati 87,9g, fibra 2,71g, zuccheri 7,86g, calcio 2,0mg, ferro 19,3mg, magnesio 7,1mg, zinco 0,21mg, potassio 107mg, sodio 571mg, vitamina C 65,0mg, folato 714µg, B12 5,36µg, vitamina A 980µg RAE, selenio 2,21µg (convertiti dalla porzione 28g/1 cup dichiarata). Ferro/folato/B12/vitamina A molto elevati: fortificazione sintetica tipica dei cereali da colazione USA (stesso pattern di Corn Biscuits RALSTON, 370° lotto).
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita, verificata via `grep -l -- "--food-id=food_cornmeal_degermata_gialla_arricchita_raw" lotti_alimenti/*_applica.txt`). **Categoria dieta**: `plant_non_fruit` (nessun ingrediente animale). `baseline-cooking-state=raw` (pronto al consumo, secco). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate` (folato 714µg conferma fortificazione sintetica).
+
+```
+npm run add-food -- --fdc-id=174648 --food-id=food_cereali_corn_flakes_ralston \
+  --name-it="Cereali RALSTON Corn Flakes" \
+  --matrix-id=cereali_corn_flakes_ralston --matrix-description-it="Cereali da colazione pronti, marchio Ralston, fiocchi di mais" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174648 --food-id=food_cereali_corn_flakes_ralston \
+  --name-it="Cereali RALSTON Corn Flakes" \
+  --matrix-id=cereali_corn_flakes_ralston --matrix-description-it="Cereali da colazione pronti, marchio Ralston, fiocchi di mais" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, dinner, chicken soup, strained — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_babyfood_pollo_zuppa_strained` (nuovo, zero occorrenze). FDC ID 173496 "Babyfood, dinner, chicken soup, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dinner-chicken-soup-strained-173496`, FDC confermato esplicitamente nel testo). **17/17 nutrienti**: energia 50,0kcal/100g, proteine 1,60g, grassi 1,70g, carboidrati 7,20g, fibra 1,10g, zuccheri 1,72g, calcio 37,0mg, ferro 0,27mg, magnesio 5,00mg, zinco 0,22mg, potassio 66,0mg, sodio 16,0mg, vitamina C 1,00mg, folato 5,00µg, B12 0,12µg, vitamina A 69,0µg RAE, selenio 1,40µg.
+- **Analogia**: `food_pollo_macinato_cotto` (eseguita, verificata via `grep`; pollo cotto, coerente con zuppa omogeneizzata a base di pollo — stesso principio già usato per broccoli e pollo junior, FDC172288, 370° lotto). **Categoria dieta**: `meat_fish` (pollo, ingrediente esplicito e dominante). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173496 --food-id=food_babyfood_pollo_zuppa_strained \
+  --name-it="Omogeneizzato zuppa di pollo, baby food (strained)" \
+  --matrix-id=babyfood_pollo_zuppa_strained --matrix-description-it="Omogeneizzato per l'infanzia, zuppa di pollo, consistenza strained" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173496 --food-id=food_babyfood_pollo_zuppa_strained \
+  --name-it="Omogeneizzato zuppa di pollo, baby food (strained)" \
+  --matrix-id=babyfood_pollo_zuppa_strained --matrix-description-it="Omogeneizzato per l'infanzia, zuppa di pollo, consistenza strained" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Latino, arroz con leche (rice pudding) — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_riso_latte_arroz_con_leche_ristorante_latino` (nuovo, zero occorrenze). FDC ID 168063 "Restaurant, Latino, arroz con leche (rice pudding)" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/168063/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **14/17 nutrienti** (mancano vitamina C, folato, vitamina A — non riportati dalla fonte): energia 146kcal/100g, proteine 3,2g, grassi 3,7g, carboidrati 24,9g, fibra 0,5g, zuccheri 15,3g, calcio 90mg, ferro 0,23mg, magnesio 11mg, zinco 0,49mg, potassio 142mg, sodio 106mg, B12 0,08µg, selenio 3,7µg (convertiti dalla porzione 283g dichiarata).
+- **Analogia**: `food_latte_condensato_raw` (eseguita, verificata via `grep`; dessert a base di latte, stesso principio già usato per il budino ciliegia-vaniglia baby food, 367° lotto). **Categoria dieta**: `egg_dairy` (budino di riso cotto nel latte, ricetta tradizionale sempre a base di latticino, nessuna carne — meno ambiguo dei casi "fruit pudding" generici segnalati ⚠ nei lotti 367°/369°). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=168063 --food-id=food_riso_latte_arroz_con_leche_ristorante_latino \
+  --name-it="Arroz con leche (budino di riso al latte), ristorante Latino" \
+  --matrix-id=riso_latte_arroz_con_leche_ristorante_latino --matrix-description-it="Dessert di riso cotto nel latte zuccherato, cucina Latino-americana, ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=168063 --food-id=food_riso_latte_arroz_con_leche_ristorante_latino \
+  --name-it="Arroz con leche (budino di riso al latte), ristorante Latino" \
+  --matrix-id=riso_latte_arroz_con_leche_ristorante_latino --matrix-description-it="Dessert di riso cotto nel latte zuccherato, cucina Latino-americana, ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
 ### Patate Hash Brown, Chick-fil-A (fast food) — preparato 2026-12-14 dal task (363° lotto, dalla lista USDA checklist, priorità C)
 
 - **food_id**: `food_hashbrown_chickfila_fast_food` (nuovo, zero occorrenze). FDC ID 170304 "CHICK-FIL-A, hash browns" (**SR Legacy**, pagina freefoodlabels.com con NBD ID 170304 esplicito, formato USDA standard). **14/17 nutrienti**: energia 301kcal/100g, proteine 3,0g, grassi 18,5g, carboidrati 30,5g, fibra 3,2g, zuccheri 0,54g, calcio 22mg, ferro 0,65mg, potassio 456mg, magnesio 25mg, zinco 0,45mg, vitamina C 6,2mg, folato 13µg, vitamina A 0µg (5 IU), sodio 454mg, selenio 0,4µg. Mancano B12 e un dato secondario; nessuna firma di arricchimento anomala.
