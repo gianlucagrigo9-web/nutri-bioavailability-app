@@ -12798,6 +12798,102 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Cereali RALSTON Crispy Hexagons — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_cereali_crispy_hexagons_ralston` (nuovo, zero occorrenze). FDC ID 174649 "Cereals ready-to-eat, RALSTON Crispy Hexagons" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-ralston-crispy-hexagons-174649`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 379kcal/100g, proteine 5,94g, grassi 0,95g, carboidrati 86,8g, fibra 1,50g, zuccheri 13,8g, calcio 8,00mg, ferro 27,9mg, magnesio 16,0mg, zinco 7,43mg, potassio 224mg, sodio 517mg, vitamina C 20,7mg, folato 966µg, B12 7,24µg, vitamina A 1256µg RAE, selenio 2,20µg. Fortificazione sintetica evidente (ferro/zinco/folato/B12/vitA molto elevati), stesso pattern delle altre varianti RALSTON di questo e del 370° lotto.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita, verificata via `grep`). **Categoria dieta**: `plant_non_fruit` (nessun ingrediente animale). `baseline-cooking-state=raw`, `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=174649 --food-id=food_cereali_crispy_hexagons_ralston \
+  --name-it="Cereali RALSTON Crispy Hexagons" \
+  --matrix-id=cereali_crispy_hexagons_ralston --matrix-description-it="Cereali da colazione pronti, marchio Ralston, esagoni croccanti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174649 --food-id=food_cereali_crispy_hexagons_ralston \
+  --name-it="Cereali RALSTON Crispy Hexagons" \
+  --matrix-id=cereali_crispy_hexagons_ralston --matrix-description-it="Cereali da colazione pronti, marchio Ralston, esagoni croccanti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereali RALSTON Enriched Wheat Bran flakes — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_cereali_wheat_bran_flakes_ralston` (nuovo, zero occorrenze). FDC ID 173002 "Cereals ready-to-eat, RALSTON Enriched Wheat Bran flakes" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-ready-to-eat-ralston-enriched-wheat-bran-flakes-173002`, FDC confermato esplicitamente nell'URL/titolo/link). **17/17 nutrienti**: energia 390kcal/100g, proteine 10,2g, grassi 3,36g, carboidrati 79,8g, fibra 16,9g, zuccheri 17,2g, calcio 45,0mg, ferro 67,7mg, magnesio 190mg, zinco 64,3mg, potassio 630mg, sodio 586mg, vitamina C 240mg, folato 1379µg, B12 20,7µg, vitamina A 531µg RAE, selenio 9,20µg. Valori di fortificazione estremamente elevati (ferro/zinco/vitC/folato/B12 ben oltre il livello naturale del grano): fortificazione sintetica del prodotto commerciale, riportata come da fonte senza correzioni.
+- **Analogia**: `food_cornmeal_degermata_gialla_arricchita_raw` (eseguita, verificata via `grep`; stesso principio cereale arricchito, qui a base di crusca di grano anziché mais). **Categoria dieta**: `plant_non_fruit` (nessun ingrediente animale). `baseline-cooking-state=raw`, `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173002 --food-id=food_cereali_wheat_bran_flakes_ralston \
+  --name-it="Cereali RALSTON Enriched Wheat Bran Flakes" \
+  --matrix-id=cereali_wheat_bran_flakes_ralston --matrix-description-it="Cereali da colazione pronti, marchio Ralston, fiocchi di crusca di grano arricchiti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173002 --food-id=food_cereali_wheat_bran_flakes_ralston \
+  --name-it="Cereali RALSTON Enriched Wheat Bran Flakes" \
+  --matrix-id=cereali_wheat_bran_flakes_ralston --matrix-description-it="Cereali da colazione pronti, marchio Ralston, fiocchi di crusca di grano arricchiti" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Fast foods, crispy chicken in tortilla, con lattuga, formaggio e salsa ranch — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_panino_pollo_crispy_tortilla_ranch_fastfood` (nuovo, zero occorrenze). FDC ID 170785 "Fast foods, crispy chicken in tortilla, with lettuce, cheese, and ranch sauce" (**SR Legacy**, pagina `tools.myfooddata.com/print/170785/100g` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio — non riportati dalla fonte): energia 275kcal/100g, proteine 11,5g, grassi 15,1g, carboidrati 23,2g, fibra 1,3g, zuccheri 2,5g, calcio 88mg, ferro 1,5mg, potassio 173mg, sodio 607mg, vitamina C 0,3mg.
+- **Analogia**: `food_pollo_carne_chiara_pelle_pastellata_fritta` (eseguita, verificata via `grep`; pollo pastellato fritto, coerente con "crispy chicken"). **Categoria dieta**: `meat_fish` (pollo, ingrediente esplicito e dominante nel nome; lattuga/formaggio/ranch sono condimenti accessori). `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=170785 --food-id=food_panino_pollo_crispy_tortilla_ranch_fastfood \
+  --name-it="Pollo crispy in tortilla con lattuga, formaggio e salsa ranch (fast food)" \
+  --matrix-id=panino_pollo_crispy_tortilla_ranch_fastfood --matrix-description-it="Wrap di tortilla con pollo impanato fritto, lattuga, formaggio e salsa ranch, fast food" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170785 --food-id=food_panino_pollo_crispy_tortilla_ranch_fastfood \
+  --name-it="Pollo crispy in tortilla con lattuga, formaggio e salsa ranch (fast food)" \
+  --matrix-id=panino_pollo_crispy_tortilla_ranch_fastfood --matrix-description-it="Wrap di tortilla con pollo impanato fritto, lattuga, formaggio e salsa ranch, fast food" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Babyfood, dinner, chicken stew, toddler — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_babyfood_pollo_stew_toddler` (nuovo, zero occorrenze). FDC ID 173497 "Babyfood, dinner, chicken stew, toddler" (**SR Legacy**, pagina `tools.myfooddata.com/print/173497/100g/1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio — non riportati dalla fonte): energia 78kcal/100g, proteine 5,2g, grassi 3,7g, carboidrati 6,4g, fibra 0,6g, zuccheri 1,7g, calcio 36mg, ferro 0,66mg, potassio 92mg, sodio 25mg, vitamina C 1,9mg.
+- **Analogia**: `food_pollo_macinato_cotto` (eseguita, verificata via `grep`; stesso principio già usato per le altre babyfood a base di pollo di questo lotto). **Categoria dieta**: `meat_fish` (pollo, ingrediente esplicito e dominante). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173497 --food-id=food_babyfood_pollo_stew_toddler \
+  --name-it="Spezzatino di pollo, baby food (toddler)" \
+  --matrix-id=babyfood_pollo_stew_toddler --matrix-description-it="Omogeneizzato per l'infanzia, spezzatino di pollo, consistenza toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173497 --food-id=food_babyfood_pollo_stew_toddler \
+  --name-it="Spezzatino di pollo, baby food (toddler)" \
+  --matrix-id=babyfood_pollo_stew_toddler --matrix-description-it="Omogeneizzato per l'infanzia, spezzatino di pollo, consistenza toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Cereali RALSTON Corn Flakes — preparato 2026-12-18 dal task (371° lotto, priorità C)
 
 - **food_id**: `food_cereali_corn_flakes_ralston` (nuovo, zero occorrenze). FDC ID 174648 "Cereals ready-to-eat, RALSTON Corn Flakes" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/174648/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 386kcal/100g, proteine 6,07g, grassi 0,89g, carboidrati 87,9g, fibra 2,71g, zuccheri 7,86g, calcio 2,0mg, ferro 19,3mg, magnesio 7,1mg, zinco 0,21mg, potassio 107mg, sodio 571mg, vitamina C 65,0mg, folato 714µg, B12 5,36µg, vitamina A 980µg RAE, selenio 2,21µg (convertiti dalla porzione 28g/1 cup dichiarata). Ferro/folato/B12/vitamina A molto elevati: fortificazione sintetica tipica dei cereali da colazione USA (stesso pattern di Corn Biscuits RALSTON, 370° lotto).
