@@ -12798,6 +12798,78 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Fast foods, english muffin, con formaggio e salsiccia — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_english_muffin_formaggio_salsiccia_fastfood` (nuovo, zero occorrenze). FDC ID 172032 "Fast foods, english muffin, with cheese and sausage" (**SR Legacy**, pagina `getfoodfacts.com/food/fast-foods-english-muffin-with-cheese-and-sausage-172032`, FDC confermato esplicitamente nell'URL). **17/17 nutrienti**: energia 338kcal/100g, proteine 13,2g, grassi 20,6g, carboidrati 25,3g, fibra 0,5g, zuccheri 1,9g, calcio 210mg, ferro 3,1mg, magnesio 21,0mg, zinco 1,2mg, potassio 179mg, sodio 668mg, vitamina C 0mg, folato 51µg, B12 0,79µg, vitamina A 56µg RAE, selenio 25,3µg (convertiti dalla porzione 108g dichiarata).
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguita, verificata via `grep`; salsiccia, ingrediente di carne dominante — stesso principio già usato per il croissant con salsiccia di questo lotto). **Categoria dieta**: `meat_fish` (salsiccia esplicita, vince su formaggio; nessun uovo in questa variante, a differenza di FDC172034). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172032 --food-id=food_english_muffin_formaggio_salsiccia_fastfood \
+  --name-it="English muffin con formaggio e salsiccia (fast food)" \
+  --matrix-id=english_muffin_formaggio_salsiccia_fastfood --matrix-description-it="English muffin farcito con formaggio e salsiccia, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172032 --food-id=food_english_muffin_formaggio_salsiccia_fastfood \
+  --name-it="English muffin con formaggio e salsiccia (fast food)" \
+  --matrix-id=english_muffin_formaggio_salsiccia_fastfood --matrix-description-it="English muffin farcito con formaggio e salsiccia, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Restaurant, Latino, pupusas del cerdo (pupusas, pork) — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_pupusa_maiale_ristorante_latino` (nuovo, zero occorrenze). FDC ID 167663 "Restaurant, Latino, pupusas del cerdo (pupusas, pork)" (**SR Legacy**, pagina `tools.myfooddata.com/print/167663/100g` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio — non riportati dalla fonte): energia 232kcal/100g, proteine 11,5g, grassi 10,4g, carboidrati 23g, fibra 2,6g, zuccheri 1,5g, calcio 49mg, ferro 1mg, potassio 255mg, sodio 426mg, vitamina C 0,1mg.
+- **Analogia**: `food_maiale_macinato_cotto` (eseguita, verificata via `grep`; maiale macinato cotto, coerente con il ripieno di carne della pupusa). **Categoria dieta**: `meat_fish` (maiale, ingrediente esplicito e dominante). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=167663 --food-id=food_pupusa_maiale_ristorante_latino \
+  --name-it="Pupusa con maiale, ristorante Latino" \
+  --matrix-id=pupusa_maiale_ristorante_latino --matrix-description-it="Pupusa di mais ripiena di maiale, cucina Latino-americana, ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_macinato_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167663 --food-id=food_pupusa_maiale_ristorante_latino \
+  --name-it="Pupusa con maiale, ristorante Latino" \
+  --matrix-id=pupusa_maiale_ristorante_latino --matrix-description-it="Pupusa di mais ripiena di maiale, cucina Latino-americana, ristorante" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_macinato_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
+### Babyfood, dinner, macaroni, beef and tomato sauce, toddler — preparato 2026-12-18 dal task (371° lotto, priorità C)
+
+- **food_id**: `food_babyfood_macaroni_manzo_pomodoro_toddler` (nuovo, zero occorrenze). FDC ID 168125 "Babyfood, dinner, macaroni, beef and tomato sauce, toddler" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dinner-macaroni-beef-and-tomato-sauce-toddler-168125`, FDC confermato esplicitamente nell'URL). **11/17 nutrienti** (mancano magnesio, zinco, folato, B12, vitamina A, selenio — non riportati dalla fonte): energia 82kcal/100g, proteine 4,3g, grassi 1,9g, carboidrati 11,5g, fibra 1,1g, zuccheri 0,37g, calcio 12mg, ferro 0,8mg, potassio 148mg, sodio 35mg, vitamina C 1,9mg.
+- **Analogia**: `food_manzo_spezzatino_cotto` (eseguita, verificata via `grep`; stesso principio già usato per gli altri babyfood a base di manzo di questo lotto). **Categoria dieta**: `meat_fish` (manzo, ingrediente esplicito e dominante). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=168125 --food-id=food_babyfood_macaroni_manzo_pomodoro_toddler \
+  --name-it="Maccheroni con manzo e salsa di pomodoro, baby food (toddler)" \
+  --matrix-id=babyfood_macaroni_manzo_pomodoro_toddler --matrix-description-it="Omogeneizzato per l'infanzia, maccheroni con manzo e salsa di pomodoro, consistenza toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=168125 --food-id=food_babyfood_macaroni_manzo_pomodoro_toddler \
+  --name-it="Maccheroni con manzo e salsa di pomodoro, baby food (toddler)" \
+  --matrix-id=babyfood_macaroni_manzo_pomodoro_toddler --matrix-description-it="Omogeneizzato per l'infanzia, maccheroni con manzo e salsa di pomodoro, consistenza toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+
 ### Babyfood, dinner, macaroni and tomato and beef, junior — preparato 2026-12-18 dal task (371° lotto, priorità C)
 
 - **food_id**: `food_babyfood_macaroni_pomodoro_manzo_junior` (nuovo, zero occorrenze). FDC ID 173491 "Babyfood, dinner, macaroni and tomato and beef, junior" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173491/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 56kcal/100g, proteine 2,5g, grassi 1,1g, carboidrati 9,4g, fibra 1,1g, zuccheri 2,4g, calcio 13,8mg, ferro 0,38mg, magnesio 6,9mg, zinco 0,38mg, potassio 71,9mg, sodio 35mg, vitamina C 1,5mg, folato 8,8µg (DFE 11,3µg), B12 0,25µg, vitamina A 35µg RAE, selenio 8,1µg (convertiti dalla porzione 16g dichiarata).
