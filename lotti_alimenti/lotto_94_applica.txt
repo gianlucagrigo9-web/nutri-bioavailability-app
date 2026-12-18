@@ -1,0 +1,94 @@
+﻿# LOTTO 94 (serie 7, lotto 21 di 22) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_94_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 94 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_salisbury_steak_sugo_surgelato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168965 --food-id=food_salisbury_steak_sugo_surgelato  --name-it="Salisbury steak con sugo, piatto surgelato"  --matrix-id=salisbury_steak_sugo_surgelato --matrix-description-it="Salisbury steak (polpetta di manzo) con sugo, piatto surgelato"  --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salisbury_steak_sugo_surgelato"
+"### food_biscotto_salsiccia_uovo_formaggio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169781 --food-id=food_biscotto_salsiccia_uovo_formaggio  --name-it="Biscotto da colazione con salsiccia, uovo e formaggio"  --matrix-id=biscotto_salsiccia_uovo_formaggio --matrix-description-it="Biscotto da colazione con salsiccia, uovo e formaggio"  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_biscotto_salsiccia_uovo_formaggio"
+"### food_cioccolato_twix_caramel" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168768 --food-id=food_cioccolato_twix_caramel  --name-it="Cioccolatini TWIX Caramel Cookie Bars"  --matrix-id=cioccolato_twix_caramel --matrix-description-it="Barretta di cioccolato al latte con caramello e biscotto TWIX"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_twix_caramel"
+"### food_caramelle_yogurt_vitc" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174798 --food-id=food_caramelle_yogurt_vitc  --name-it="Caramelle rivestite di yogurt, con vitamina C"  --matrix-id=caramelle_yogurt_vitc --matrix-description-it="Caramelle (bits) rivestite di yogurt, arricchite di vitamina C"  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_intero  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_yogurt_vitc"
+"### food_tortine_di_mais" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168857 --food-id=food_tortine_di_mais  --name-it="Tortine di mais (snack soffiato)"  --matrix-id=tortine_di_mais --matrix-description-it="Tortine di mais soffiato (snack)"  --baseline-cooking-state=cooked --analogy-food-id=food_popcorn_raw  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tortine_di_mais"
+"### food_bevanda_energetica_agrumi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174108 --food-id=food_bevanda_energetica_agrumi  --name-it="Bevanda energetica, agrumi"  --matrix-id=bevanda_energetica_agrumi --matrix-description-it="Bevanda energetica agli agrumi"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_energetica_agrumi"
+"### food_cioccolato_twix_peanut_butter" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168769 --food-id=food_cioccolato_twix_peanut_butter  --name-it="Cioccolatini TWIX Peanut Butter Cookie Bars"  --matrix-id=cioccolato_twix_peanut_butter --matrix-description-it="Barretta di cioccolato al latte con burro d'arachidi e biscotto TWIX"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_twix_peanut_butter"
+"### food_proteina_soia_polvere_eas" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174813 --food-id=food_proteina_soia_polvere_eas  --name-it="Proteina di soia in polvere, EAS"  --matrix-id=proteina_soia_polvere_eas --matrix-description-it="Proteina di soia in polvere (integratore, marca EAS/ABBOTT)"  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_proteina_soia_polvere_eas"
+"### food_bevanda_carob_mix_polvere" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174114 --food-id=food_bevanda_carob_mix_polvere  --name-it="Bevanda in polvere aromatizzata al carruba (carob)"  --matrix-id=bevanda_carob_mix_polvere --matrix-description-it="Bevanda in polvere aromatizzata al carruba (da preparare)"  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_carob_mix_polvere"
+"### food_bevanda_carob_mix_latte_intero" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174115 --food-id=food_bevanda_carob_mix_latte_intero  --name-it="Bevanda al carruba (carob), preparata con latte intero"  --matrix-id=bevanda_carob_mix_latte_intero --matrix-description-it="Bevanda aromatizzata al carruba, preparata con latte intero"  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_carob_mix_latte_intero"
+"### food_cioccolato_butterfinger_crisp" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170278 --food-id=food_cioccolato_butterfinger_crisp  --name-it="Cioccolatini NESTLE BUTTERFINGER Crisp"  --matrix-id=cioccolato_butterfinger_crisp --matrix-description-it="Barretta di cioccolato NESTLE BUTTERFINGER Crisp (riso soffiato e burro d'arachidi)"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_butterfinger_crisp"
+"### food_salume_lebanon_bologna_manzo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173868 --food-id=food_salume_lebanon_bologna_manzo  --name-it="Lebanon bologna, manzo"  --matrix-id=salume_lebanon_bologna_manzo --matrix-description-it="Salume affumicato fermentato di manzo (Lebanon bologna)"  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_cooked  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salume_lebanon_bologna_manzo"
+"### food_snack_mais_puffs_formaggio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167949 --food-id=food_snack_mais_puffs_formaggio  --name-it="Snack di mais estruso, puffs/twist gusto formaggio"  --matrix-id=snack_mais_puffs_formaggio --matrix-description-it="Snack di mais estruso a base di puffs o twist, gusto formaggio"  --baseline-cooking-state=raw --analogy-food-id=food_formaggio_cottage_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_snack_mais_puffs_formaggio"
+"### food_pane_proteico_glutine" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174917 --food-id=food_pane_proteico_glutine  --name-it="Pane proteico (include glutine)"  --matrix-id=pane_proteico_glutine --matrix-description-it="Pane arricchito con proteine (glutine aggiunto)"  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pane_proteico_glutine"
+"### food_bevanda_cioccolato_siero_latte" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167711 --food-id=food_bevanda_cioccolato_siero_latte  --name-it="Bevanda al gusto cioccolato, a base di siero di latte e latte"  --matrix-id=bevanda_cioccolato_siero_latte --matrix-description-it="Bevanda pronta al gusto cioccolato, a base di proteine del siero di latte e latte"  --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_cioccolato_siero_latte"
+"### food_salsa_agrodolce_pronta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174543 --food-id=food_salsa_agrodolce_pronta  --name-it="Salsa agrodolce, preparata da ricetta"  --matrix-id=salsa_agrodolce_pronta --matrix-description-it="Salsa agrodolce (sweet and sour), preparata da ricetta"  --baseline-cooking-state=raw --analogy-food-id=food_ketchup  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_agrodolce_pronta"
+"### food_bevanda_clam_pomodoro" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171882 --food-id=food_bevanda_clam_pomodoro  --name-it="Bevanda di vongole e succo di pomodoro, in scatola"  --matrix-id=bevanda_clam_pomodoro --matrix-description-it="Bevanda a base di succo di vongole e pomodoro, in scatola (tipo Clamato)"  --baseline-cooking-state=raw --analogy-food-id=food_vongole_raw  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_clam_pomodoro"
+"### food_snack_cornnuts_barbecue" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169672 --food-id=food_snack_cornnuts_barbecue  --name-it="Cornnuts (mais tostato), gusto barbecue"  --matrix-id=snack_cornnuts_barbecue --matrix-description-it="Snack di chicchi di mais tostati (cornnuts), gusto barbecue"  --baseline-cooking-state=raw --analogy-food-id=food_popcorn_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_snack_cornnuts_barbecue"
+"### food_salsa_teriyaki_ridotto_sodio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172890 --food-id=food_salsa_teriyaki_ridotto_sodio  --name-it="Salsa teriyaki, pronta, a sodio ridotto"  --matrix-id=salsa_teriyaki_ridotto_sodio --matrix-description-it="Salsa teriyaki pronta al consumo, a contenuto di sodio ridotto"  --baseline-cooking-state=raw --analogy-food-id=food_ketchup  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_teriyaki_ridotto_sodio"
+"### food_pane_pumpernickel" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174918 --food-id=food_pane_pumpernickel  --name-it="Pane pumpernickel"  --matrix-id=pane_pumpernickel --matrix-description-it="Pane di segale integrale tipo pumpernickel"  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pane_pumpernickel"
+"### food_barretta_croccante_crema_arachidi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170275 --food-id=food_barretta_croccante_crema_arachidi  --name-it="Barretta croccante con farcitura di crema di arachidi"  --matrix-id=barretta_croccante_crema_arachidi --matrix-description-it="Barretta croccante con farcitura di crema di arachidi"  --baseline-cooking-state=raw --analogy-food-id=food_crema_di_arachidi_zucchero_ridotto  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_barretta_croccante_crema_arachidi"
+"### food_caramelle_chicchi_di_caffe_cioccolato_fondente" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169634 --food-id=food_caramelle_chicchi_di_caffe_cioccolato_fondente  --name-it="Caramelle di chicchi di caffè ricoperti di cioccolato fondente"  --matrix-id=caramelle_chicchi_di_caffe_cioccolato_fondente --matrix-description-it="Caramelle di chicchi di caffè ricoperti di cioccolato fondente"  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_chicchi_di_caffe_cioccolato_fondente"
+"### food_sandwich_spread_maiale_manzo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174583 --food-id=food_sandwich_spread_maiale_manzo  --name-it="Sandwich spread, maiale e manzo"  --matrix-id=sandwich_spread_maiale_manzo --matrix-description-it="Sandwich spread, maiale e manzo"  --baseline-cooking-state=cooked --analogy-food-id=food_salame_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sandwich_spread_maiale_manzo"
+"### food_acqua_minerale_gerolsteiner_gassata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173183 --food-id=food_acqua_minerale_gerolsteiner_gassata  --name-it="Acqua minerale naturalmente gassata, Gerolsteiner"  --matrix-id=acqua_minerale_gerolsteiner_gassata --matrix-description-it="Acqua minerale naturalmente gassata, Gerolsteiner"  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_acqua_minerale_gerolsteiner_gassata"
+"### food_torta_cherry_fudge_glassa_cioccolato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174933 --food-id=food_torta_cherry_fudge_glassa_cioccolato  --name-it="Torta cherry fudge con glassa al cioccolato"  --matrix-id=torta_cherry_fudge_glassa_cioccolato --matrix-description-it="Torta cherry fudge con glassa al cioccolato"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_cherry_fudge_glassa_cioccolato"
+"### food_barretta_cocco_zuccherata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170282 --food-id=food_barretta_cocco_zuccherata  --name-it="Barretta di cocco zuccherata (non ricoperta di cioccolato)"  --matrix-id=barretta_cocco_zuccherata --matrix-description-it="Barretta di cocco zuccherata, non ricoperta di cioccolato"  --baseline-cooking-state=raw --analogy-food-id=food_cocco_zuccherato_fiocchi  --botanical-family=Arecaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_barretta_cocco_zuccherata"
+"### food_salame_cotto_manzo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172935 --food-id=food_salame_cotto_manzo  --name-it="Salame cotto, manzo"  --matrix-id=salame_cotto_manzo --matrix-description-it="Salame cotto, manzo"  --baseline-cooking-state=cooked --analogy-food-id=food_salame_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salame_cotto_manzo"
+"### food_salame_italiano_essiccato_meno_sodio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172966 --food-id=food_salame_italiano_essiccato_meno_sodio  --name-it="Salame italiano, maiale e manzo, essiccato, a ridotto contenuto di sodio"  --matrix-id=salame_italiano_essiccato_meno_sodio --matrix-description-it="Salame italiano, maiale e manzo, essiccato, affettato, a ridotto contenuto di sodio (-50%)"  --baseline-cooking-state=raw --analogy-food-id=food_salame_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salame_italiano_essiccato_meno_sodio"
+Write-Host ""
+Write-Host "Finito il lotto 94. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

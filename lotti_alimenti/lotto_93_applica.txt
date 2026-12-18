@@ -1,0 +1,94 @@
+# LOTTO 93 (serie 7, lotto 20 di 22) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_93_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 93 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_bagel_semplice_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175049 --food-id=food_bagel_semplice_raw  --name-it="Bagel, semplice, arricchito (senza calcio propionato)"  --matrix-id=bagel_semplice --matrix-description-it="Bagel semplice, farina di frumento arricchita"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bagel_semplice_raw"
+"### food_barretta_riso_frumento" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173006 --food-id=food_barretta_riso_frumento  --name-it="Barretta di cereali, riso e frumento"  --matrix-id=barretta_riso_frumento --matrix-description-it="Barretta di cereali a base di riso e frumento"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_barretta_riso_frumento"
+"### food_bockwurst_maiale_vitello_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171619 --food-id=food_bockwurst_maiale_vitello_raw  --name-it="Bockwurst, maiale e vitello, crudo"  --matrix-id=bockwurst_maiale_vitello --matrix-description-it="Bockwurst, salume misto di maiale e vitello"  --baseline-cooking-state=raw --analogy-food-id=food_bratwurst_di_vitello_cotto  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bockwurst_maiale_vitello_raw"
+"### food_cioccolato_mm_mandorla" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168108 --food-id=food_cioccolato_mm_mandorla  --name-it="Cioccolatini M&M's alla mandorla"  --matrix-id=cioccolato_mm_mandorla --matrix-description-it="Confetti di cioccolato al latte con mandorla, M&M's"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_mm_mandorla"
+"### food_cracker_riso" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168107 --food-id=food_cracker_riso  --name-it="Cracker di riso soffiato"  --matrix-id=cracker_riso --matrix-description-it="Cracker/galette di riso soffiato"  --baseline-cooking-state=puffed --analogy-food-id=food_galette_di_riso  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_riso"
+"### food_biscotto_cereali_misti_impasto_refrigerato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172671 --food-id=food_biscotto_cereali_misti_impasto_refrigerato  --name-it="Biscotti a cereali misti, impasto refrigerato"  --matrix-id=biscotto_cereali_misti_refrigerato --matrix-description-it="Biscotto da forno a cereali misti, da impasto refrigerato"  --baseline-cooking-state=raw --analogy-food-id=food_pane_azzimo  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_biscotto_cereali_misti_impasto_refrigerato"
+"### food_premiscela_biscotti_latticello" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174902 --food-id=food_premiscela_biscotti_latticello  --name-it="Premiscela secca per biscotti al latticello"  --matrix-id=premiscela_biscotti_latticello --matrix-description-it="Premiscela secca per biscotti, semplice o al latticello"  --baseline-cooking-state=dry_mix --analogy-food-id=food_cioccolato_al_latte_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_premiscela_biscotti_latticello"
+"### food_bratwurst_maiale_manzo_tacchino_lite" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172958 --food-id=food_bratwurst_maiale_manzo_tacchino_lite  --name-it="Bratwurst, maiale/manzo/tacchino, lite, affumicato"  --matrix-id=bratwurst_maiale_manzo_tacchino_lite --matrix-description-it="Bratwurst, salume misto lite affumicato"  --baseline-cooking-state=smoked --analogy-food-id=food_bratwurst_di_vitello_cotto  --diet-category=meat_fish --is-heme-iron --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bratwurst_maiale_manzo_tacchino_lite"
+"### food_patatine_chips_disidratate_semplici" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168853 --food-id=food_patatine_chips_disidratate_semplici  --name-it="Snack di patate disidratate, chips semplici"  --matrix-id=patatine_chips_disidratate_semplici --matrix-description-it="Chips da patate disidratate, semplici"  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_disidratate_semplici"
+"### food_snack_sunchips_originale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174784 --food-id=food_snack_sunchips_originale  --name-it="Snack multicereali SUNCHIPS, gusto originale"  --matrix-id=snack_sunchips_originale --matrix-description-it="Snack multicereali (mais/grano/riso), gusto originale"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_snack_sunchips_originale"
+"### food_cioccolato_milky_way_bar" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168756 --food-id=food_cioccolato_milky_way_bar  --name-it="Cioccolatini MILKY WAY Bar"  --matrix-id=cioccolato_milky_way_bar --matrix-description-it="Barretta di cioccolato al latte MILKY WAY"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_milky_way_bar"
+"### food_cioccolato_mars_almond_bar" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167994 --food-id=food_cioccolato_mars_almond_bar  --name-it="Cioccolatini MARS Almond Bar"  --matrix-id=cioccolato_mars_almond_bar --matrix-description-it="Barretta di cioccolato al latte con mandorle MARS"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_mars_almond_bar"
+"### food_chapati_roti_plain" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171844 --food-id=food_chapati_roti_plain  --name-it="Pane chapati/roti, semplice, preparazione commerciale"  --matrix-id=chapati_roti_plain --matrix-description-it="Pane chapati/roti semplice"  --baseline-cooking-state=baked --analogy-food-id=food_pasta_enriched_dry  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_chapati_roti_plain"
+"### food_granola_bar_kellogg_mandorla" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169688 --food-id=food_granola_bar_kellogg_mandorla  --name-it="Barretta granola KELLOGG's Low Fat, mandorla/zucchero di canna"  --matrix-id=granola_bar_kellogg_mandorla --matrix-description-it="Barretta di granola a basso contenuto di grassi, mandorla e zucchero di canna"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_granola_bar_kellogg_mandorla"
+"### food_mais_tostato_cornnuts_kraft" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167950 --food-id=food_mais_tostato_cornnuts_kraft  --name-it="Snack mais tostato KRAFT CORNNUTS, semplice"  --matrix-id=mais_tostato_cornnuts_kraft --matrix-description-it="Mais tostato croccante, semplice"  --baseline-cooking-state=roasted --analogy-food-id=food_popcorn_raw  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mais_tostato_cornnuts_kraft"
+"### food_pollo_petto_affettato_mesquite_senza_grassi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172962 --food-id=food_pollo_petto_affettato_mesquite_senza_grassi  --name-it="Petto di pollo affettato da deli, senza grassi, aromatizzato mesquite"  --matrix-id=pollo_petto_affettato_mesquite_senza_grassi --matrix-description-it="Petto di pollo da deli affettato, senza grassi, aroma mesquite"  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_petto_affettato_mesquite_senza_grassi"
+"### food_ravioli_carne_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173329 --food-id=food_ravioli_carne_in_scatola  --name-it="Ravioli ripieni di carne, con salsa di pomodoro o di carne, in scatola"  --matrix-id=ravioli_carne_in_scatola --matrix-description-it="Ravioli ripieni di carne, con salsa di pomodoro/carne, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_sugo_au_jus_manzo_in_scatola  --is-heme-iron --carotenoid-matrix-state=cooked_or_disrupted --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ravioli_carne_in_scatola"
+"### food_ravioli_al_formaggio_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173328 --food-id=food_ravioli_al_formaggio_in_scatola  --name-it="Ravioli ripieni di formaggio, in scatola"  --matrix-id=ravioli_formaggio_in_scatola --matrix-description-it="Ravioli ripieni di formaggio, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_maccheroni_al_formaggio_in_scatola_microonde  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ravioli_al_formaggio_in_scatola"
+"### food_manzo_jerky_tritato_formato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167536 --food-id=food_manzo_jerky_tritato_formato  --name-it="Manzo, jerky (essiccato), tritato e formato"  --matrix-id=manzo_jerky_tritato_formato --matrix-description-it="Manzo essiccato (jerky), tritato e formato"  --baseline-cooking-state=dried --analogy-food-id=food_manzo_in_scatola  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_jerky_tritato_formato"
+"### food_salsa_cocktail_pronta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174067 --food-id=food_salsa_cocktail_pronta  --name-it="Salsa cocktail, pronta all'uso"  --matrix-id=salsa_cocktail_pronta --matrix-description-it="Salsa cocktail pronta all'uso (pomodoro e rafano)"  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_cocktail_pronta"
+"### food_salsa_barbecue_sweet_baby_rays" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171827 --food-id=food_salsa_barbecue_sweet_baby_rays  --name-it="Salsa barbecue, SWEET BABY RAY'S, originale"  --matrix-id=salsa_barbecue_sweet_baby_rays --matrix-description-it="Salsa barbecue Sweet Baby Ray's, originale"  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_barbecue_sweet_baby_rays"
+"### food_salsa_barbecue_kc_masterpiece" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171829 --food-id=food_salsa_barbecue_kc_masterpiece  --name-it="Salsa barbecue, KC MASTERPIECE, originale"  --matrix-id=salsa_barbecue_kc_masterpiece --matrix-description-it="Salsa barbecue KC Masterpiece, originale"  --baseline-cooking-state=cooked --analogy-food-id=food_ketchup  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_barbecue_kc_masterpiece"
+"### food_pollo_petto_rotolo_arrosto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174608 --food-id=food_pollo_petto_rotolo_arrosto  --name-it="Petto di pollo, rotolo, arrosto in forno"  --matrix-id=pollo_petto_rotolo_arrosto --matrix-description-it="Petto di pollo in rotolo, arrosto in forno"  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_petto_rotolo_arrosto"
+"### food_wurstel_carne" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172968 --food-id=food_wurstel_carne  --name-it="Wurstel, carne (manzo e maiale)"  --matrix-id=wurstel_carne --matrix-description-it="Wurstel di carne (manzo e maiale)"  --baseline-cooking-state=cooked --analogy-food-id=food_wurstel_di_manzo_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_wurstel_carne"
+"### food_salsa_enchilada_rossa" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174074 --food-id=food_salsa_enchilada_rossa  --name-it="Salsa enchilada, rossa, delicata, pronta all'uso"  --matrix-id=salsa_enchilada_rossa --matrix-description-it="Salsa enchilada rossa, delicata"  --baseline-cooking-state=cooked --analogy-food-id=food_tomato_raw  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_enchilada_rossa"
+"### food_riso_pollo_surgelato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173339 --food-id=food_riso_pollo_surgelato  --name-it="Ciotola di riso con pollo, piatto surgelato, preparato"  --matrix-id=riso_pollo_surgelato --matrix-description-it="Ciotola di riso con pollo, piatto surgelato (fritto/teriyaki/agrodolce)"  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_riso_pollo_surgelato"
+"### food_bastoncini_manzo_affumicato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168850 --food-id=food_bastoncini_manzo_affumicato  --name-it="Bastoncini di manzo, affumicati"  --matrix-id=bastoncini_manzo_affumicato --matrix-description-it="Bastoncini di manzo affumicati (snack)"  --baseline-cooking-state=cooked --analogy-food-id=food_manzo_jerky_tritato_formato  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bastoncini_manzo_affumicato"
+"### food_caramelle_starburst_originali" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169590 --food-id=food_caramelle_starburst_originali  --name-it="Caramelle STARBURST Fruit Chews, gusti originali"  --matrix-id=caramelle_starburst_originali --matrix-description-it="Caramelle gommose STARBURST, gusti di frutta originali"  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_starburst_originali"
+Write-Host ""
+Write-Host "Finito il lotto 93. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

@@ -1,0 +1,94 @@
+# LOTTO 87 (serie 7, lotto 14 di 22) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_87_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 87 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_peperoncino_rosso_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170107 --food-id=food_peperoncino_rosso_in_scatola  --name-it="Peperoncino piccante rosso, in scatola, senza semi"  --matrix-id=peperoncino_rosso_in_scatola --matrix-description-it="Peperoncino rosso, in scatola"  --baseline-cooking-state=canned --analogy-food-id=food_peperoncino_piccante_raw  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_peperoncino_rosso_in_scatola"
+"### food_pepeao_essiccato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168418 --food-id=food_pepeao_essiccato  --name-it="Pepeao (fungo Auricularia), essiccato"  --matrix-id=pepeao_essiccato --matrix-description-it="Pepeao, essiccato"  --baseline-cooking-state=dried --analogy-food-id=food_funghi_shiitake_secchi --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pepeao_essiccato"
+"### food_tacchino_pelle_young_hen_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171499 --food-id=food_tacchino_pelle_young_hen_cotta  --name-it="Tacchino (young hen), solo pelle, cotta (arrosto)"  --matrix-id=tacchino_pelle_young_hen_cotta --matrix-description-it="Tacchino, pelle, cotta"  --baseline-cooking-state=roasted --analogy-food-id=food_grasso_di_tacchino_raw --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_pelle_young_hen_cotta"
+"### food_tacchino_ala_affumicata_con_pelle_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167709 --food-id=food_tacchino_ala_affumicata_con_pelle_cotta  --name-it="Tacchino, ala (wing), affumicata, cotta, con pelle, disossata"  --matrix-id=tacchino_ala_affumicata_con_pelle_cotta --matrix-description-it="Tacchino, ala affumicata, cotta"  --baseline-cooking-state=smoked --analogy-food-id=food_ala_di_tacchino_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_ala_affumicata_con_pelle_cotta"
+"### food_tacchino_ala_senza_pelle_con_soluzione_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171527 --food-id=food_tacchino_ala_senza_pelle_con_soluzione_cotto  --name-it="Tacchino, ala (wing), da pollo intero, solo carne, con soluzione aggiunta, cotta (arrosto)"  --matrix-id=tacchino_ala_senza_pelle_con_soluzione_cotto --matrix-description-it="Tacchino, ala, solo carne con soluzione, cotta"  --baseline-cooking-state=roasted --analogy-food-id=food_ala_di_tacchino_senza_pelle_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_ala_senza_pelle_con_soluzione_cotto"
+"### food_manzo_spalla_denver_cut_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171213 --food-id=food_manzo_spalla_denver_cut_raw  --name-it="Manzo, chuck/spalla, Denver Cut (under blade center steak), separabile magro+grasso, trim 0 pollici, all grades, cruda"  --matrix-id=manzo_spalla_denver_cut_raw --matrix-description-it="Manzo, Denver Cut, cruda"  --baseline-cooking-state=raw --analogy-food-id=food_manzo_spalla_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_spalla_denver_cut_raw"
+"### food_relish_di_cetriolini_sweet" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168561 --food-id=food_relish_di_cetriolini_sweet  --name-it="Relish di cetriolini, dolce"  --matrix-id=relish_cetriolini_sweet --matrix-description-it="Relish di cetriolini, dolce"  --baseline-cooking-state=pickled --analogy-food-id=food_cetrioli_raw  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_relish_di_cetriolini_sweet"
+"### food_relish_di_cetriolini_hot_dog" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168560 --food-id=food_relish_di_cetriolini_hot_dog  --name-it="Relish di cetriolini, per hot dog"  --matrix-id=relish_cetriolini_hot_dog --matrix-description-it="Relish di cetriolini, hot dog"  --baseline-cooking-state=pickled --analogy-food-id=food_cetrioli_raw  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_relish_di_cetriolini_hot_dog"
+"### food_cetriolini_sottaceto_agri" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169379 --food-id=food_cetriolini_sottaceto_agri  --name-it="Cetriolini, sott'aceto, agri"  --matrix-id=cetriolini_sottaceto_agri --matrix-description-it="Cetriolini, sott'aceto agri"  --baseline-cooking-state=pickled --analogy-food-id=food_cetrioli_raw  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cetriolini_sottaceto_agri"
+"### food_maiale_grasso_leaf_fat_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167861 --food-id=food_maiale_grasso_leaf_fat_raw  --name-it="Maiale, grasso omentale (leaf fat), crudo"  --matrix-id=maiale_grasso_leaf_fat_raw --matrix-description-it="Maiale, grasso omentale, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_maiale_pancia_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_grasso_leaf_fat_raw"
+"### food_maiale_carne_separata_meccanicamente_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168272 --food-id=food_maiale_carne_separata_meccanicamente_raw  --name-it="Maiale, carne separata meccanicamente, cruda"  --matrix-id=maiale_carne_separata_meccanicamente_raw --matrix-description-it="Maiale, carne separata meccanicamente, cruda"  --baseline-cooking-state=raw --analogy-food-id=food_maiale_macinato_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_carne_separata_meccanicamente_raw"
+"### food_maiale_budello_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167856 --food-id=food_maiale_budello_cotto  --name-it="Maiale, budello (chitterlings), cotto (bollito/brasato)"  --matrix-id=maiale_budello_cotto --matrix-description-it="Maiale, budello, cotto"  --baseline-cooking-state=simmered --analogy-food-id=food_maiale_spalla_boston_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_budello_cotto"
+"### food_maiale_spalla_intera_magra_grassa_cotta_arrosto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167844 --food-id=food_maiale_spalla_intera_magra_grassa_cotta_arrosto  --name-it="Maiale, spalla, intera, separabile magro+grasso, cotta (arrosto)"  --matrix-id=maiale_spalla_intera_magra_grassa_cotta_arrosto --matrix-description-it="Maiale, spalla intera, cotta"  --baseline-cooking-state=roasted --analogy-food-id=food_maiale_spalla_boston_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_spalla_intera_magra_grassa_cotta_arrosto"
+"### food_maiale_spalla_intera_magra_grassa_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167843 --food-id=food_maiale_spalla_intera_magra_grassa_raw  --name-it="Maiale, spalla, intera, separabile magro+grasso, cruda"  --matrix-id=maiale_spalla_intera_magra_grassa_raw --matrix-description-it="Maiale, spalla intera, cruda"  --baseline-cooking-state=raw --analogy-food-id=food_maiale_coscia_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_spalla_intera_magra_grassa_raw"
+"### food_agnello_fegato_cotto_padella" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172533 --food-id=food_agnello_fegato_cotto_padella  --name-it="Agnello, fegato, cotto (in padella)"  --matrix-id=agnello_fegato_cotto_padella --matrix-description-it="Agnello, fegato, cotto"  --baseline-cooking-state=pan_fried --analogy-food-id=food_beef_liver_cooked --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_fegato_cotto_padella"
+"### food_manzo_chuck_under_blade_pot_roast_lf_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170813 --food-id=food_manzo_chuck_under_blade_pot_roast_lf_raw  --name-it="Manzo, chuck/spalla, pot roast o steak (under blade), disossato, separabile magro+grasso, trim 0 pollici, all grades, crudo"  --matrix-id=manzo_chuck_pot_roast_lf_raw --matrix-description-it="Manzo, chuck pot roast, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_manzo_spalla_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_chuck_under_blade_pot_roast_lf_raw"
+"### food_patate_puffs_surgelate_crude" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170047 --food-id=food_patate_puffs_surgelate_crude  --name-it="Puff di patate, surgelati, non preparati"  --matrix-id=patate_puffs_surgelate_crude --matrix-description-it="Puff di patate surgelati, non preparati"  --baseline-cooking-state=raw --analogy-food-id=food_patate_puffs_surgelate_cotte --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patate_puffs_surgelate_crude"
+"### food_patata_russet_buccia_cotta_forno" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170030 --food-id=food_patata_russet_buccia_cotta_forno  --name-it="Patata Russet, polpa e buccia, cotta al forno"  --matrix-id=patata_russet_buccia_cotta_forno --matrix-description-it="Patata Russet con buccia, cotta al forno"  --baseline-cooking-state=baked --analogy-food-id=food_patata_russet_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patata_russet_buccia_cotta_forno"
+"### food_maiale_pancreas_cotto_brasato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168274 --food-id=food_maiale_pancreas_cotto_brasato  --name-it="Maiale, frattaglie, pancreas, cotto (brasato)"  --matrix-id=maiale_pancreas_cotto_brasato --matrix-description-it="Maiale, pancreas, cotto"  --baseline-cooking-state=braised --analogy-food-id=food_maiale_coscia_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_pancreas_cotto_brasato"
+"### food_maiale_budello_crudo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168266 --food-id=food_maiale_budello_crudo  --name-it="Maiale, frattaglie, budello (chitterlings), crudo"  --matrix-id=maiale_budello_crudo --matrix-description-it="Maiale, budello, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_milza_di_maiale_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_budello_crudo"
+"### food_maiale_macinato_84_16_cotto_padella" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168374 --food-id=food_maiale_macinato_84_16_cotto_padella  --name-it="Maiale, macinato, 84% magro / 16% grasso, cotto (in padella)"  --matrix-id=maiale_macinato_84_16_cotto_padella --matrix-description-it="Maiale macinato 84/16, cotto in padella"  --baseline-cooking-state=pan-fried --analogy-food-id=food_maiale_coscia_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_macinato_84_16_cotto_padella"
+"### food_maiale_macinato_84_16_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168372 --food-id=food_maiale_macinato_84_16_raw  --name-it="Maiale, macinato, 84% magro / 16% grasso, crudo"  --matrix-id=maiale_macinato_84_16_raw --matrix-description-it="Maiale macinato 84/16, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_maiale_coscia_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_macinato_84_16_raw"
+"### food_vitello_composito_tagli_misti_magro_grasso_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173815 --food-id=food_vitello_composito_tagli_misti_magro_grasso_raw  --name-it="Vitello, composito di tagli al dettaglio, separabile magro+grasso, crudo"  --matrix-id=vitello_composito_tagli_misti_mg_raw --matrix-description-it="Vitello, composito di tagli, magro+grasso, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_vitello_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_composito_tagli_misti_magro_grasso_raw"
+"### food_manzo_composito_tagli_misti_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174757 --food-id=food_manzo_composito_tagli_misti_raw  --name-it="Manzo, composito di tagli al dettaglio, disossato, separabile magro+grasso, trim 0 pollici, all grades, crudo"  --matrix-id=manzo_composito_tagli_misti_raw --matrix-description-it="Manzo, composito di tagli, magro+grasso, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_composito_tagli_misti_raw"
+"### food_manzo_chuck_under_blade_pot_roast_lo_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169444 --food-id=food_manzo_chuck_under_blade_pot_roast_lo_cotto  --name-it="Manzo, chuck, under blade pot roast, disossato, separabile magro, trim 0 pollici, all grades, cotto (brasato)"  --matrix-id=manzo_chuck_under_blade_pot_roast_lo_cotto --matrix-description-it="Manzo, chuck under blade pot roast, magro, cotto"  --baseline-cooking-state=braised --analogy-food-id=food_beef_ground_cooked --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_chuck_under_blade_pot_roast_lo_cotto"
+"### food_maiale_spalla_petite_tender_cotto_griglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169189 --food-id=food_maiale_spalla_petite_tender_cotto_griglia  --name-it="Maiale, spalla, petite tender, disossato, separabile magro+grasso, cotto (alla griglia)"  --matrix-id=maiale_spalla_petite_tender_cotto_griglia --matrix-description-it="Maiale, spalla petite tender, cotto"  --baseline-cooking-state=broiled --analogy-food-id=food_maiale_spalla_picnic_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_spalla_petite_tender_cotto_griglia"
+"### food_vitello_lonza_chop_cotto_griglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172644 --food-id=food_vitello_lonza_chop_cotto_griglia  --name-it="Vitello, lonza, chop (braciola), separabile magro, cotto (alla griglia)"  --matrix-id=vitello_lonza_chop_cotto_griglia --matrix-description-it="Vitello, lonza chop, magro, cotto alla griglia"  --baseline-cooking-state=grilled --analogy-food-id=food_vitello_lonza_cotta --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_lonza_chop_cotto_griglia"
+"### food_vitello_stinco_osso_buco_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172649 --food-id=food_vitello_stinco_osso_buco_cotto  --name-it="Vitello, stinco anteriore, osso buco, separabile magro+grasso, cotto (brasato)"  --matrix-id=vitello_stinco_osso_buco_cotto --matrix-description-it="Vitello, stinco anteriore osso buco, cotto"  --baseline-cooking-state=braised --analogy-food-id=food_vitello_stinco_cotto --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_stinco_osso_buco_cotto"
+Write-Host ""
+Write-Host "Finito il lotto 87. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

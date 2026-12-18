@@ -1,0 +1,94 @@
+# LOTTO 89 (serie 7, lotto 16 di 22) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_89_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 89 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_patata_purea_fiocchi_disidratata_latte_burro" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170446 --food-id=food_patata_purea_fiocchi_disidratata_latte_burro  --name-it="Patate, purea da fiocchi disidratati, con latte intero e burro"  --matrix-id=patata_purea_fiocchi_disidratata_latte_burro --matrix-description-it="Purea di patate da fiocchi disidratati, latte e burro"  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patata_purea_fiocchi_disidratata_latte_burro"
+"### food_patata_purea_disidratata_granuli_secca" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170039 --food-id=food_patata_purea_disidratata_granuli_secca  --name-it="Patate, purea disidratata, granuli senza latte, forma secca"  --matrix-id=patata_purea_disidratata_granuli_secca --matrix-description-it="Purea di patate disidratata, granuli, forma secca"  --baseline-cooking-state=dehydrated --analogy-food-id=food_potato_raw  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patata_purea_disidratata_granuli_secca"
+"### food_vitello_cervello_cotto_padella" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174353 --food-id=food_vitello_cervello_cotto_padella  --name-it="Vitello, cervello, cotto in padella"  --matrix-id=vitello_cervello_cotto_padella --matrix-description-it="Vitello, cervello, cotto in padella"  --baseline-cooking-state=pan_fried --analogy-food-id=food_beef_liver_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_vitello_cervello_cotto_padella"
+"### food_manzo_macinato_80_20_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174036 --food-id=food_manzo_macinato_80_20_raw  --name-it="Manzo, macinato 80% magro / 20% grasso, crudo"  --matrix-id=manzo_macinato_80_20_raw --matrix-description-it="Manzo macinato 80/20, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_macinato_80_20_raw"
+"### food_foglie_di_zucca_cotte_senza_sale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168447 --food-id=food_foglie_di_zucca_cotte_senza_sale  --name-it="Foglie di zucca, cotte (bollite, scolate), senza sale"  --matrix-id=foglie_di_zucca_cotte --matrix-description-it="Foglie di zucca, cotte"  --baseline-cooking-state=boiled --analogy-food-id=food_zucca_cotta  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_foglie_di_zucca_cotte_senza_sale"
+"### food_fiori_di_zucca_cotti" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169271 --food-id=food_fiori_di_zucca_cotti  --name-it="Fiori di zucca, cotti (bolliti, scolati), senza sale"  --matrix-id=fiori_di_zucca_cotti --matrix-description-it="Fiori di zucca, cotti"  --baseline-cooking-state=boiled --analogy-food-id=food_zucca_cotta  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fiori_di_zucca_cotti"
+"### food_patate_gratinate_burro" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170038 --food-id=food_patate_gratinate_burro  --name-it="Patate gratinate (scalloped), fatte in casa, con burro"  --matrix-id=patate_gratinate_burro --matrix-description-it="Patate gratinate fatte in casa, con burro"  --baseline-cooking-state=baked --analogy-food-id=food_potato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patate_gratinate_burro"
+"### food_patate_arrosto_surgelate_non_preparate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170031 --food-id=food_patate_arrosto_surgelate_non_preparate  --name-it="Patate arrosto, surgelate, sale aggiunto in lavorazione, non preparate"  --matrix-id=patate_arrosto_surgelate --matrix-description-it="Patate arrosto surgelate, non preparate"  --baseline-cooking-state=raw --analogy-food-id=food_potato_raw  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patate_arrosto_surgelate_non_preparate"
+"### food_patate_bianche_cotte_forno" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170434 --food-id=food_patate_bianche_cotte_forno  --name-it="Patate bianche, polpa e buccia, cotte al forno"  --matrix-id=patate_bianche_cotte_forno --matrix-description-it="Patate bianche, cotte al forno"  --baseline-cooking-state=baked --analogy-food-id=food_patata_bianca_raw  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patate_bianche_cotte_forno"
+"### food_patate_rosse_cotte_forno" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170435 --food-id=food_patate_rosse_cotte_forno  --name-it="Patate rosse, polpa e buccia, cotte al forno"  --matrix-id=patate_rosse_cotte_forno --matrix-description-it="Patate rosse, cotte al forno"  --baseline-cooking-state=baked --analogy-food-id=food_patate_rosse_raw  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patate_rosse_cotte_forno"
+"### food_patate_obrien_surgelate_preparate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170454 --food-id=food_patate_obrien_surgelate_preparate  --name-it="Patate o'brien (a cubetti con peperoni e cipolle), surgelate, preparate"  --matrix-id=patate_obrien_surgelate --matrix-description-it="Patate o'brien surgelate, preparate"  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patate_obrien_surgelate_preparate"
+"### food_patate_microonde_buccia_salate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170521 --food-id=food_patate_microonde_buccia_salate  --name-it="Patate, cotte al microonde in buccia, polpa e buccia, con sale"  --matrix-id=patate_microonde_buccia_salate --matrix-description-it="Patate cotte al microonde in buccia, con sale"  --baseline-cooking-state=microwaved --analogy-food-id=food_potato_boiled_in_skin  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patate_microonde_buccia_salate"
+"### food_fegato_di_vitello_cotto_padella" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174358 --food-id=food_fegato_di_vitello_cotto_padella  --name-it="Vitello, fegato, cotto in padella"  --matrix-id=fegato_di_vitello_cotto_padella --matrix-description-it="Vitello, fegato, cotto in padella"  --baseline-cooking-state=pan_fried --analogy-food-id=food_fegato_di_vitello_cotto  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fegato_di_vitello_cotto_padella"
+"### food_manzo_macinato_97_3_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173111 --food-id=food_manzo_macinato_97_3_raw  --name-it="Manzo, macinato 97% magro / 3% grasso, crudo"  --matrix-id=manzo_macinato_97_3_raw --matrix-description-it="Manzo macinato 97/3, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_macinato_97_3_raw"
+"### food_manzo_macinato_95_5_cotto_griglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171791 --food-id=food_manzo_macinato_95_5_cotto_griglia  --name-it="Manzo, macinato 95% magro / 5% grasso, hamburger cotto alla griglia"  --matrix-id=manzo_macinato_95_5_cotto_griglia --matrix-description-it="Manzo macinato 95/5, cotto alla griglia"  --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_macinato_95_5_cotto_griglia"
+"### food_manzo_macinato_95_5_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171790 --food-id=food_manzo_macinato_95_5_raw  --name-it="Manzo, macinato 95% magro / 5% grasso, crudo"  --matrix-id=manzo_macinato_95_5_raw --matrix-description-it="Manzo macinato 95/5, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_macinato_95_5_raw"
+"### food_manzo_macinato_93_7_cotto_griglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174752 --food-id=food_manzo_macinato_93_7_cotto_griglia  --name-it="Manzo, macinato 93% magro / 7% grasso, hamburger cotto alla griglia"  --matrix-id=manzo_macinato_93_7_cotto_griglia --matrix-description-it="Manzo macinato 93/7, cotto alla griglia"  --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_macinato_93_7_cotto_griglia"
+"### food_manzo_macinato_93_7_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173110 --food-id=food_manzo_macinato_93_7_raw  --name-it="Manzo, macinato 93% magro / 7% grasso, crudo"  --matrix-id=manzo_macinato_93_7_raw --matrix-description-it="Manzo macinato 93/7, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_macinato_93_7_raw"
+"### food_manzo_macinato_90_10_cotto_griglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174031 --food-id=food_manzo_macinato_90_10_cotto_griglia  --name-it="Manzo, macinato 90% magro / 10% grasso, hamburger cotto alla griglia"  --matrix-id=manzo_macinato_90_10_cotto_griglia --matrix-description-it="Manzo macinato 90/10, cotto alla griglia"  --baseline-cooking-state=broiled --analogy-food-id=food_beef_ground_cooked  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_macinato_90_10_cotto_griglia"
+"### food_manzo_macinato_90_10_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174030 --food-id=food_manzo_macinato_90_10_raw  --name-it="Manzo, macinato 90% magro / 10% grasso, crudo"  --matrix-id=manzo_macinato_90_10_raw --matrix-description-it="Manzo macinato 90/10, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_macinato_90_10_raw"
+"### food_ravanello_hawaiano_sottaceto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169889 --food-id=food_ravanello_hawaiano_sottaceto  --name-it="Ravanello in stile hawaiano, sottaceto"  --matrix-id=ravanello_hawaiano_sottaceto --matrix-description-it="Ravanello hawaiano, sottaceto"  --baseline-cooking-state=pickled --analogy-food-id=food_broccoli_raw  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ravanello_hawaiano_sottaceto"
+"### food_ravanello_orientale_essiccato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168453 --food-id=food_ravanello_orientale_essiccato  --name-it="Ravanello orientale (daikon), essiccato"  --matrix-id=ravanello_orientale_essiccato --matrix-description-it="Ravanello orientale, essiccato"  --baseline-cooking-state=dried --analogy-food-id=food_broccoli_raw  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ravanello_orientale_essiccato"
+"### food_salsefrica_bollita_senza_sale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169278 --food-id=food_salsefrica_bollita_senza_sale  --name-it="Salsefrica (scorzonera bianca), bollita, scolata, senza sale"  --matrix-id=salsefrica_bollita_senza_sale --matrix-description-it="Salsefrica, bollita, senza sale"  --baseline-cooking-state=boiled --analogy-food-id=food_carrots_boiled  --botanical-family=Asteraceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsefrica_bollita_senza_sale"
+"### food_rutabaga_bollita_salata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170528 --food-id=food_rutabaga_bollita_salata  --name-it="Rutabaga, bollita, scolata, con sale"  --matrix-id=rutabaga_bollita_salata --matrix-description-it="Rutabaga, bollita, con sale"  --baseline-cooking-state=boiled --analogy-food-id=food_carrots_boiled  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_rutabaga_bollita_salata"
+"### food_zucca_in_scatola_salata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170527 --food-id=food_zucca_in_scatola_salata  --name-it="Zucca in scatola (purea), con sale"  --matrix-id=zucca_scatola_salata --matrix-description-it="Zucca in scatola, con sale"  --baseline-cooking-state=canned --analogy-food-id=food_carrots_boiled  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zucca_in_scatola_salata"
+"### food_zucca_foglie_bollite_salate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170120 --food-id=food_zucca_foglie_bollite_salate  --name-it="Zucca, foglie, bollite, scolate, con sale"  --matrix-id=zucca_foglie_bollite_salate --matrix-description-it="Zucca, foglie, bollite, con sale"  --baseline-cooking-state=boiled --analogy-food-id=food_spinach_boiled  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Cucurbitaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zucca_foglie_bollite_salate"
+"### food_patata_gratinata_bustina_preparata_latte_burro" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170450 --food-id=food_patata_gratinata_bustina_preparata_latte_burro  --name-it="Patate gratinate (scalloped) da bustina, preparate con acqua, latte intero e burro"  --matrix-id=patata_gratinata_bustina_latte_burro --matrix-description-it="Patate gratinate da bustina, con latte e burro"  --baseline-cooking-state=cooked --analogy-food-id=food_potato_boiled_in_skin  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patata_gratinata_bustina_preparata_latte_burro"
+"### food_patata_obrien_surgelata_cruda" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170453 --food-id=food_patata_obrien_surgelata_cruda  --name-it="Patate stile O Brien (con peperoni e cipolla), surgelate, non preparate"  --matrix-id=patata_obrien_surgelata_cruda --matrix-description-it="Patate O Brien, surgelate, non preparate"  --baseline-cooking-state=raw --analogy-food-id=food_potato_raw  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patata_obrien_surgelata_cruda"
+Write-Host ""
+Write-Host "Finito il lotto 89. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

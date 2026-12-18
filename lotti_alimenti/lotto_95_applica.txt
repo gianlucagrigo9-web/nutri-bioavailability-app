@@ -1,0 +1,79 @@
+﻿# LOTTO 95 (serie 7, lotto 22 di 22) - APPLICA: SCRIVE DAVVERO sul database (23 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_95_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 95 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_bevanda_punch_alla_frutta_diluita" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174153 --food-id=food_bevanda_punch_alla_frutta_diluita  --name-it="Bevanda al punch di frutta, da concentrato surgelato, diluita con acqua"  --matrix-id=bevanda_punch_alla_frutta_diluita --matrix-description-it="Bevanda al punch di frutta, da concentrato surgelato, diluita con acqua"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_punch_alla_frutta_diluita"
+"### food_torta_boston_cream_pie" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172696 --food-id=food_torta_boston_cream_pie  --name-it="Torta Boston cream pie, prodotta commercialmente"  --matrix-id=torta_boston_cream_pie --matrix-description-it="Torta Boston cream pie, prodotta commercialmente"  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_boston_cream_pie"
+"### food_caramelle_cioccolato_dietetiche" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169881 --food-id=food_caramelle_cioccolato_dietetiche  --name-it="Caramelle di cioccolato dietetiche (a ridotto contenuto di zucchero o calorie)"  --matrix-id=caramelle_cioccolato_dietetiche --matrix-description-it="Caramelle di cioccolato dietetiche (a ridotto contenuto di zucchero o calorie)"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_cioccolato_dietetiche"
+"### food_bouillon_di_manzo_condensato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171548 --food-id=food_bouillon_di_manzo_condensato  --name-it="Bouillon di manzo, condensato, in scatola"  --matrix-id=bouillon_di_manzo_condensato --matrix-description-it="Bouillon di manzo, condensato, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bouillon_di_manzo_condensato"
+"### food_barretta_granola_morbida_mandorle_glassata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173148 --food-id=food_barretta_granola_morbida_mandorle_glassata  --name-it="Barretta di granola morbida, mandorle, con glassa di copertura"  --matrix-id=barretta_granola_morbida_mandorle_glassata --matrix-description-it="Barretta di granola morbida, mandorle, con glassa di copertura (confectioners coating)"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_barretta_granola_morbida_mandorle_glassata"
+"### food_torta_angel_food_mix_secco_preparata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172695 --food-id=food_torta_angel_food_mix_secco_preparata  --name-it="Torta Angel Food, da preparato in polvere, preparata"  --matrix-id=torta_angel_food_mix_secco_preparata --matrix-description-it="Torta Angel Food, da preparato in polvere (mix secco), preparata e cotta"  --baseline-cooking-state=baked --analogy-food-id=food_albume_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_angel_food_mix_secco_preparata"
+"### food_fudgsicle_senza_zucchero" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170258 --food-id=food_fudgsicle_senza_zucchero  --name-it="Ghiacciolo al Fudge Senza Zuccheri Aggiunti (FUDGSICLE)"  --matrix-id=fudgsicle_senza_zucchero --matrix-description-it="Ghiacciolo al fudge senza zuccheri aggiunti, tipo FUDGSICLE"  --baseline-cooking-state=frozen  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fudgsicle_senza_zucchero"
+"### food_cereale_blueberry_muffin_tops_malt_o_meal" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172997 --food-id=food_cereale_blueberry_muffin_tops_malt_o_meal  --name-it="Cereali da Colazione Blueberry Muffin Tops, Malt-O-Meal"  --matrix-id=cereale_blueberry_muffin_tops_malt_o_meal --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, gusto mirtillo (Malt-O-Meal)"  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw  --is-fortified-folate --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cereale_blueberry_muffin_tops_malt_o_meal"
+"### food_cereale_cinnamon_toasters_malt_o_meal" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174646 --food-id=food_cereale_cinnamon_toasters_malt_o_meal  --name-it="Cereali da Colazione Cinnamon Toasters, Malt-O-Meal"  --matrix-id=cereale_cinnamon_toasters_malt_o_meal --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, gusto cannella (Malt-O-Meal)"  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw  --is-fortified-folate --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cereale_cinnamon_toasters_malt_o_meal"
+"### food_cereale_berry_colossal_crunch_malt_o_meal" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172982 --food-id=food_cereale_berry_colossal_crunch_malt_o_meal  --name-it="Cereali da Colazione Berry Colossal Crunch, Malt-O-Meal"  --matrix-id=cereale_berry_colossal_crunch_malt_o_meal --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, gusto frutti di bosco (Malt-O-Meal)"  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw  --is-fortified-folate --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cereale_berry_colossal_crunch_malt_o_meal"
+"### food_double_whopper_formaggio_bk_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170730 --food-id=food_double_whopper_formaggio_bk_fast_food  --name-it="Double Whopper con Formaggio, Burger King (fast food)"  --matrix-id=double_whopper_formaggio_bk_fast_food --matrix-description-it="Panino con doppio hamburger di manzo e formaggio, fast food (Burger King)"  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_roast_beef_fast_food  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_double_whopper_formaggio_bk_fast_food"
+"### food_croissanwich_uovo_formaggio_bk_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172076 --food-id=food_croissanwich_uovo_formaggio_bk_fast_food  --name-it="Croissan'Wich con Uovo e Formaggio, Burger King (fast food)"  --matrix-id=croissanwich_uovo_formaggio_bk_fast_food --matrix-description-it="Panino croissant con uovo e formaggio, fast food (Burger King)"  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_roast_beef_fast_food  --is-fortified-folate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_croissanwich_uovo_formaggio_bk_fast_food"
+"### food_frappe_vaniglia_bk_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170700 --food-id=food_frappe_vaniglia_bk_fast_food  --name-it="Frappè alla Vaniglia, Burger King (fast food)"  --matrix-id=frappe_vaniglia_bk_fast_food --matrix-description-it="Frappè (milkshake) alla vaniglia, fast food (Burger King)"  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_frappe_vaniglia_bk_fast_food"
+"### food_panino_pollo_originale_bk_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170331 --food-id=food_panino_pollo_originale_bk_fast_food  --name-it="Panino di Pollo Originale, Burger King (fast food)"  --matrix-id=panino_pollo_originale_bk_fast_food --matrix-description-it="Panino di pollo originale, filetto impanato, fast food (Burger King)"  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_pollo_originale_bk_fast_food"
+"### food_hash_brown_rounds_bk_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172078 --food-id=food_hash_brown_rounds_bk_fast_food  --name-it="Hash Brown Rounds, Burger King (fast food)"  --matrix-id=hash_brown_rounds_bk_fast_food --matrix-description-it="Hash brown rounds fritte, fast food (Burger King)"  --baseline-cooking-state=cooked --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_hash_brown_rounds_bk_fast_food"
+"### food_cereale_bran_flakes_post" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173888 --food-id=food_cereale_bran_flakes_post  --name-it="Cereali da Colazione Bran Flakes, Post"  --matrix-id=cereale_bran_flakes_post --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, crusca di grano (Post)"  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw  --is-fortified-folate --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cereale_bran_flakes_post"
+"### food_cereale_banana_nut_crunch_post" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169870 --food-id=food_cereale_banana_nut_crunch_post  --name-it="Cereali da Colazione Banana Nut Crunch, Post Great Grains"  --matrix-id=cereale_banana_nut_crunch_post --matrix-description-it="Cereali da colazione pronti al consumo, fortificati, con banana e noci (Post Great Grains)"  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw  --is-fortified-folate --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cereale_banana_nut_crunch_post"
+"### food_mozzarella_sticks_fritti_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169011 --food-id=food_mozzarella_sticks_fritti_fast_food  --name-it="Mozzarella Sticks Fritti, Applebee's (fast food)"  --matrix-id=mozzarella_sticks_fritti_fast_food --matrix-description-it="Mozzarella sticks impanati e fritti, fast food (Applebee's)"  --baseline-cooking-state=fried --analogy-food-id=food_mozzarella_intera_bassa_umidita  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mozzarella_sticks_fritti_fast_food"
+"### food_cipolla_anelli_fritti_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169840 --food-id=food_cipolla_anelli_fritti_fast_food  --name-it="Anelli di Cipolla Impanati e Fritti, Applebee's (fast food)"  --matrix-id=cipolla_anelli_fritti_fast_food --matrix-description-it="Anelli di cipolla impanati e fritti, fast food (Applebee's)"  --baseline-cooking-state=fried --analogy-food-id=food_cipolla_gialla_raw  --botanical-family=Amaryllidaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cipolla_anelli_fritti_fast_food"
+"### food_cereale_riso_integrale_babyfood" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169048 --food-id=food_cereale_riso_integrale_babyfood  --name-it="Cereale per Bambini, Riso Integrale, Secco Istantaneo"  --matrix-id=cereale_riso_integrale_babyfood --matrix-description-it="Cereale per bambini a base di riso integrale, secco, istantaneo"  --baseline-cooking-state=raw --analogy-food-id=food_riso_integrale_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cereale_riso_integrale_babyfood"
+"### food_hashbrown_chickfila_fast_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170304 --food-id=food_hashbrown_chickfila_fast_food  --name-it="Patate Hash Brown, Chick-fil-A (fast food)"  --matrix-id=hashbrown_chickfila_fast_food --matrix-description-it="Patate hash brown fritte, fast food (Chick-fil-A)"  --baseline-cooking-state=fried --analogy-food-id=food_patate_hash_brown_surgelate_padella  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_hashbrown_chickfila_fast_food"
+"### food_manzo_flank_magro_cotto_griglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174774 --food-id=food_manzo_flank_magro_cotto_griglia  --name-it="Manzo, flank steak, separabile magro, trim 0 pollici, all grades, cotto alla griglia"  --matrix-id=manzo_flank_magro_cotto_griglia --matrix-description-it="Manzo, flank steak magro, cotto alla griglia"  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_flank_magro_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_flank_magro_cotto_griglia"
+"### food_patata_fritta_steak_fries_cotta_forno" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168445 --food-id=food_patata_fritta_steak_fries_cotta_forno  --name-it="Patate, fritte tipo steak fries, surgelate, salate in lavorazione, cotte in forno"  --matrix-id=patata_fritta_steak_fries_cotta_forno --matrix-description-it="Patate fritte steak fries, cotte in forno"  --baseline-cooking-state=baked --analogy-food-id=food_patata_fritta_steak_fries_surgelata  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patata_fritta_steak_fries_cotta_forno"
+Write-Host ""
+Write-Host "Finito il lotto 95. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

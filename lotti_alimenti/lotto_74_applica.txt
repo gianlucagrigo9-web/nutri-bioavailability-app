@@ -1,0 +1,94 @@
+# LOTTO 74 (serie 7, lotto 1 di 22) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_74_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 74 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_coscia_di_pollo_con_pelle_fritta_infarinata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173624 --food-id=food_coscia_di_pollo_con_pelle_fritta_infarinata  --name-it="Coscia di pollo, con pelle, impanata e fritta"  --matrix-id=coscia_di_pollo_pelle_fritta --matrix-description-it="Coscia di pollo con pelle, fritta (impanata nella farina)"  --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_coscia_di_pollo_con_pelle_fritta_infarinata"
+"### food_agnello_stinco_neozelandese_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174453 --food-id=food_agnello_stinco_neozelandese_cotto  --name-it="Stinco di agnello (posteriore), neozelandese, magro, cotto (brasato)"  --matrix-id=agnello_stinco_neozelandese_cotto --matrix-description-it="Stinco di agnello neozelandese, cotto (brasato)"  --baseline-cooking-state=braised --analogy-food-id=food_agnello_cotto  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_stinco_neozelandese_cotto"
+"### food_salsa_coleslaw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169056 --food-id=food_salsa_coleslaw  --name-it="Salsa per insalata di cavolo (coleslaw), pronta"  --matrix-id=salsa_coleslaw --matrix-description-it="Salsa coleslaw (condimento a base di maionese)"  --baseline-cooking-state=raw --analogy-food-id=food_egg_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsa_coleslaw"
+"### food_maiale_composito_lonza_spalla_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167908 --food-id=food_maiale_composito_lonza_spalla_cotto  --name-it="Maiale, composito di tagli al dettaglio (lonza e spalla), magro, cotto"  --matrix-id=maiale_composito_lonza_spalla_cotto --matrix-description-it="Maiale (lonza e spalla), magro, cotto"  --baseline-cooking-state=cooked --analogy-food-id=food_lonza_di_maiale_cotta  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_composito_lonza_spalla_cotto"
+"### food_giuggiola_essiccata_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168152 --food-id=food_giuggiola_essiccata_raw  --name-it="Giuggiola (jujube) cinese, essiccata"  --matrix-id=giuggiola_essiccata --matrix-description-it="Giuggiola cinese, essiccata"  --baseline-cooking-state=raw --analogy-food-id=food_datteri_deglet_noor_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_giuggiola_essiccata_raw"
+"### food_pollo_fuso_scuro_soluzione_cotto_brasato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174504 --food-id=food_pollo_fuso_scuro_soluzione_cotto_brasato  --name-it="Pollo, fuso con pelle, con soluzione aggiunta, cotto brasato"  --matrix-id=pollo_fuso_scuro_soluzione_cotto_brasato --matrix-description-it="Pollo, fuso con soluzione aggiunta, cotto"  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fuso_pelle_cotto_brasato  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_fuso_scuro_soluzione_cotto_brasato"
+"### food_agnello_nz_lombata_cotta_fritta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174461 --food-id=food_agnello_nz_lombata_cotta_fritta  --name-it="Agnello neozelandese, braciola di lombata, magra e grassa, cotta (fritta veloce)"  --matrix-id=agnello_nz_lombata_cotta_fritta --matrix-description-it="Agnello neozelandese, lombata, cotta"  --baseline-cooking-state=cooked --analogy-food-id=food_agnello_cotto  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_nz_lombata_cotta_fritta"
+"### food_latte_1_percento_senza_vitad_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173441 --food-id=food_latte_1_percento_senza_vitad_raw  --name-it="Latte fluido, 1% grassi, senza vitamina A e D aggiunte"  --matrix-id=latte_1_percento_senza_vitad --matrix-description-it="Latte fluido 1% grassi, non vitaminizzato"  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_latte_1_percento_senza_vitad_raw"
+"### food_fegato_agnello_nz_cotto_fritto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172614 --food-id=food_fegato_agnello_nz_cotto_fritto  --name-it="Fegato di agnello neozelandese, cotto (ammollato e fritto)"  --matrix-id=fegato_agnello_nz_cotto_fritto --matrix-description-it="Fegato di agnello, cotto"  --baseline-cooking-state=cooked --analogy-food-id=food_fegato_di_manzo_cotto_padella  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fegato_agnello_nz_cotto_fritto"
+"### food_succo_limone_concentrato_bottiglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167801 --food-id=food_succo_limone_concentrato_bottiglia  --name-it="Succo di limone da concentrato, in bottiglia"  --matrix-id=succo_limone_concentrato_bottiglia --matrix-description-it="Succo di limone da concentrato, in bottiglia"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_limone_concentrato_bottiglia"
+"### food_condimento_italiano_grassi_ridotti" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171405 --food-id=food_condimento_italiano_grassi_ridotti  --name-it="Condimento per insalata, stile italiano, a grassi ridotti"  --matrix-id=condimento_italiano_grassi_ridotti --matrix-description-it="Condimento italiano, grassi ridotti"  --baseline-cooking-state=raw --analogy-food-id=food_vinaigrette_olio_aceto  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_condimento_italiano_grassi_ridotti"
+"### food_succo_mela_uva_pera_vitc_calcio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168198 --food-id=food_succo_mela_uva_pera_vitc_calcio  --name-it="Succo di mela, uva e pera, con acido ascorbico e calcio aggiunti"  --matrix-id=succo_mela_uva_pera_vitc_calcio --matrix-description-it="Succo di mela, uva e pera, vitaminizzato"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_mela_uva_pera_vitc_calcio"
+"### food_condimento_miele_senape_regular" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171043 --food-id=food_condimento_miele_senape_regular  --name-it="Condimento per insalata, miele e senape, versione regolare"  --matrix-id=condimento_miele_senape_regular --matrix-description-it="Condimento miele e senape, regolare"  --baseline-cooking-state=raw --analogy-food-id=food_maionese  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_condimento_miele_senape_regular"
+"### food_latte_filled_oli_idrogenati_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170861 --food-id=food_latte_filled_oli_idrogenati_raw  --name-it="Latte filled (con miscela di oli vegetali idrogenati), fluido"  --matrix-id=latte_filled_oli_idrogenati --matrix-description-it="Latte filled, oli vegetali idrogenati"  --baseline-cooking-state=raw --analogy-food-id=food_milk_whole  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_latte_filled_oli_idrogenati_raw"
+"### food_mais_dolce_bianco_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168538 --food-id=food_mais_dolce_bianco_raw  --name-it="Mais dolce bianco, crudo"  --matrix-id=mais_dolce_bianco --matrix-description-it="Mais dolce bianco, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_mais_dolce_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mais_dolce_bianco_raw"
+"### food_maiale_coscia_intera_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168223 --food-id=food_maiale_coscia_intera_cotta  --name-it="Maiale, coscia (ham) intera, magro e grasso, cotta arrosto"  --matrix-id=maiale_coscia_intera_cotta --matrix-description-it="Maiale, coscia intera, cotta arrosto"  --baseline-cooking-state=cooked --analogy-food-id=food_maiale_coscia_cotta  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_coscia_intera_cotta"
+"### food_fagioli_fritti_vegetariani_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174296 --food-id=food_fagioli_fritti_vegetariani_in_scatola  --name-it="Fagioli fritti (refried beans), vegetariani, in scatola"  --matrix-id=fagioli_fritti_vegetariani --matrix-description-it="Fagioli fritti vegetariani, in scatola"  --baseline-cooking-state=canned --analogy-food-id=food_fagioli_pinto_in_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_fritti_vegetariani_in_scatola"
+"### food_agnello_nz_coscia_bistecca_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174342 --food-id=food_agnello_nz_coscia_bistecca_raw  --name-it="Agnello neozelandese, bistecca di coscia con osso, magro e grasso, crudo"  --matrix-id=agnello_nz_coscia_bistecca --matrix-description-it="Agnello neozelandese, coscia (bistecca), crudo"  --baseline-cooking-state=raw --analogy-food-id=food_agnello_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_nz_coscia_bistecca_raw"
+"### food_succo_mela_uva_vitc" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168197 --food-id=food_succo_mela_uva_vitc  --name-it="Succo di mela e uva, con acido ascorbico aggiunto"  --matrix-id=succo_mela_uva_vitc --matrix-description-it="Succo di mela e uva, vitaminizzato"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_mela_uva_vitc"
+"### food_condimento_francese_casalingo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171416 --food-id=food_condimento_francese_casalingo  --name-it="Condimento per insalata, stile francese, ricetta casalinga"  --matrix-id=condimento_francese_casalingo --matrix-description-it="Condimento francese, ricetta casalinga"  --baseline-cooking-state=raw --analogy-food-id=food_vinaigrette_olio_aceto  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_condimento_francese_casalingo"
+"### food_latte_evaporato_2_vitad_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171302 --food-id=food_latte_evaporato_2_vitad_raw  --name-it="Latte evaporato, 2% grassi, con vitamina A e D aggiunte"  --matrix-id=latte_evaporato_2_vitad --matrix-description-it="Latte evaporato 2% grassi, vitaminizzato"  --baseline-cooking-state=raw --analogy-food-id=food_latte_evaporato_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_latte_evaporato_2_vitad_raw"
+"### food_manzo_brisket_intero_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168664 --food-id=food_manzo_brisket_intero_raw  --name-it="Manzo, brisket intero, magro e grasso, crudo"  --matrix-id=manzo_brisket_intero --matrix-description-it="Manzo (brisket intero), magro e grasso, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_manzo_punta_di_petto_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_brisket_intero_raw"
+"### food_manzo_carcassa_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169430 --food-id=food_manzo_carcassa_raw  --name-it="Manzo, carcassa intera, magro e grasso, crudo"  --matrix-id=manzo_carcassa --matrix-description-it="Manzo (carcassa intera), magro e grasso, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_manzo_lombata_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_carcassa_raw"
+"### food_latte_basso_sodio_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170875 --food-id=food_latte_basso_sodio_raw  --name-it="Latte fluido, a basso contenuto di sodio"  --matrix-id=latte_basso_sodio --matrix-description-it="Latte fluido a basso contenuto di sodio"  --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_latte_basso_sodio_raw"
+"### food_succo_limone_concentrato_generico" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167748 --food-id=food_succo_limone_concentrato_generico  --name-it="Succo di limone da concentrato, in scatola o in bottiglia"  --matrix-id=succo_limone_concentrato_generico --matrix-description-it="Succo di limone da concentrato, generico"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_limone_concentrato_generico"
+"### food_agnello_nz_lombata_chop_crudo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172517 --food-id=food_agnello_nz_lombata_chop_crudo  --name-it="Agnello neozelandese, braciola di lombata, magra e grassa, cruda"  --matrix-id=agnello_nz_lombata_chop_crudo --matrix-description-it="Agnello neozelandese, lombata chop, cruda"  --baseline-cooking-state=raw --analogy-food-id=food_agnello_domestico_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_nz_lombata_chop_crudo"
+"### food_latte_soia_cioccolato_silk" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173770 --food-id=food_latte_soia_cioccolato_silk  --name-it="Bevanda di soia al cioccolato (marca SILK)"  --matrix-id=latte_soia_cioccolato_silk --matrix-description-it="Bevanda di soia al cioccolato, marca SILK"  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_zuccherato  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_latte_soia_cioccolato_silk"
+"### food_maiale_coscia_intera_magra_grassa_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168222 --food-id=food_maiale_coscia_intera_magra_grassa_raw  --name-it="Maiale, coscia (ham) intera, magra e grassa, cruda"  --matrix-id=maiale_coscia_intera_magra_grassa --matrix-description-it="Maiale, coscia intera, magra e grassa, cruda"  --baseline-cooking-state=raw --analogy-food-id=food_maiale_coscia_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_coscia_intera_magra_grassa_raw"
+Write-Host ""
+Write-Host "Finito il lotto 74. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

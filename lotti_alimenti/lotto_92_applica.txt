@@ -1,0 +1,94 @@
+# LOTTO 92 (serie 7, lotto 19 di 22) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_92_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 92 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_manzo_top_sirloin_steak_allgrades_magro_grasso_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168726 --food-id=food_manzo_top_sirloin_steak_allgrades_magro_grasso_raw  --name-it="Manzo, top sirloin, bistecca (non cap), magra e grassa, trim 1/8 di pollice, all grades, cruda"  --matrix-id=manzo_top_sirloin_steak_raw --matrix-description-it="Manzo, top sirloin, magro e grasso, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_top_sirloin_steak_allgrades_magro_grasso_raw"
+"### food_manzo_top_loin_corto_allgrades_magro_grasso_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169538 --food-id=food_manzo_top_loin_corto_allgrades_magro_grasso_raw  --name-it="Manzo, short loin, top loin (controfiletto), magro e grasso, trim 1/8 di pollice, all grades, crudo"  --matrix-id=manzo_top_loin_corto_raw --matrix-description-it="Manzo, top loin (controfiletto), magro e grasso, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_beef_ground_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_top_loin_corto_allgrades_magro_grasso_raw"
+"### food_torta_salata_manzo_surgelata_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172093 --food-id=food_torta_salata_manzo_surgelata_cotta  --name-it="Torta salata di manzo surgelata (beef pot pie), preparata"  --matrix-id=torta_salata_manzo_surgelata --matrix-description-it="Torta salata di manzo surgelata, preparata"  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_salata_manzo_surgelata_cotta"
+"### food_zuppa_pollo_chunky_campbells_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174548 --food-id=food_zuppa_pollo_chunky_campbells_cotta  --name-it="Zuppa di pollo CAMPBELL'S CHUNKY con pasta, in scatola (pronta da scaldare)"  --matrix-id=zuppa_pollo_chunky_campbells --matrix-description-it="Zuppa di pollo con pasta, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_pollo_raw  --is-heme-iron --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_pollo_chunky_campbells_cotta"
+"### food_zuppa_manzo_verdure_vecchio_stile_campbells_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172912 --food-id=food_zuppa_manzo_verdure_vecchio_stile_campbells_cotta  --name-it="Zuppa di manzo e verdure vecchio stile CAMPBELL'S CHUNKY, in scatola"  --matrix-id=zuppa_manzo_verdure_campbells --matrix-description-it="Zuppa di manzo e verdure, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_raw  --is-heme-iron --carotenoid-matrix-state=cooked_or_disrupted --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_manzo_verdure_vecchio_stile_campbells_cotta"
+"### food_pollo_nuggets_precotti_surgelati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172111 --food-id=food_pollo_nuggets_precotti_surgelati  --name-it="Nuggets di pollo (carne scura e chiara), precotti, surgelati"  --matrix-id=pollo_nuggets_precotti --matrix-description-it="Nuggets di pollo precotti industrialmente, surgelati"  --baseline-cooking-state=frozen --analogy-food-id=food_coscia_di_pollo_cotta  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pollo_nuggets_precotti_surgelati"
+"### food_salsiccia_colazione_manzo_precotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=746779 --food-id=food_salsiccia_colazione_manzo_precotta  --name-it="Salsiccia da colazione, di manzo, precotta (non preparata)"  --matrix-id=salsiccia_colazione_manzo --matrix-description-it="Salsiccia da colazione di manzo, precotta industrialmente"  --baseline-cooking-state=precooked --analogy-food-id=food_beef_ground_cooked  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsiccia_colazione_manzo_precotta"
+"### food_dip_tostitos_salsa_queso_medio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174069 --food-id=food_dip_tostitos_salsa_queso_medio  --name-it="Dip salsa con queso, TOSTITOS, medium"  --matrix-id=dip_queso_tostitos --matrix-description-it="Dip di salsa con formaggio tipo queso, confezionato, piccantezza media"  --baseline-cooking-state=unheated --analogy-food-id=food_salsa_al_formaggio  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_dip_tostitos_salsa_queso_medio"
+"### food_chili_senza_fagioli_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172098 --food-id=food_chili_senza_fagioli_in_scatola  --name-it="Chili senza fagioli, in scatola"  --matrix-id=chili_senza_fagioli_manzo --matrix-description-it="Chili di manzo in sugo di pomodoro speziato, senza fagioli, in scatola"  --baseline-cooking-state=canned --analogy-food-id=food_beef_ground_cooked  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_chili_senza_fagioli_in_scatola"
+"### food_chorizo_maiale_cotto_padella" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=746781 --food-id=food_chorizo_maiale_cotto_padella  --name-it="Chorizo di maiale, cotto in padella"  --matrix-id=chorizo_maiale_cotto --matrix-description-it="Chorizo di maiale (a link o sfuso), cotto in padella"  --baseline-cooking-state=pan_fried --analogy-food-id=food_salame_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_chorizo_maiale_cotto_padella"
+"### food_involtino_primavera_maiale_riscaldato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172103 --food-id=food_involtino_primavera_maiale_riscaldato  --name-it="Involtino primavera (egg roll) di maiale, refrigerato, riscaldato"  --matrix-id=involtino_primavera_maiale --matrix-description-it="Involtino primavera con ripieno di maiale e verdure, refrigerato, riscaldato"  --baseline-cooking-state=heated --analogy-food-id=food_lonza_di_maiale_cotta  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_involtino_primavera_maiale_riscaldato"
+"### food_pancetta_tacchino_basso_sodio_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171640 --food-id=food_pancetta_tacchino_basso_sodio_raw  --name-it="Pancetta di tacchino, a basso contenuto di sodio, cruda"  --matrix-id=pancetta_tacchino_basso_sodio --matrix-description-it="Pancetta di tacchino formulata, a basso contenuto di sodio, cruda/non preparata"  --baseline-cooking-state=raw --analogy-food-id=food_petto_di_tacchino_cotto  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pancetta_tacchino_basso_sodio_raw"
+"### food_pancetta_tacchino_microonde" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171639 --food-id=food_pancetta_tacchino_microonde  --name-it="Pancetta di tacchino, cotta al microonde"  --matrix-id=pancetta_tacchino_microonde --matrix-description-it="Pancetta di tacchino, cotta al microonde"  --baseline-cooking-state=microwaved --analogy-food-id=food_petto_di_tacchino_cotto  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pancetta_tacchino_microonde"
+"### food_salsiccia_tacchino_colazione_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=746783 --food-id=food_salsiccia_tacchino_colazione_raw  --name-it="Salsiccia da colazione di tacchino, delicata, cruda"  --matrix-id=salsiccia_tacchino_colazione --matrix-description-it="Salsiccia da colazione di tacchino a link, gusto delicato, cruda"  --baseline-cooking-state=raw --analogy-food-id=food_petto_di_tacchino_cotto  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsiccia_tacchino_colazione_raw"
+"### food_gravy_pollo_heinz_home_style" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174072 --food-id=food_gravy_pollo_heinz_home_style  --name-it="Gravy di pollo, HEINZ Home Style, classico"  --matrix-id=gravy_pollo_heinz --matrix-description-it="Gravy di pollo in barattolo, marca HEINZ Home Style, gusto classico"  --baseline-cooking-state=cooked --analogy-food-id=food_gravy_di_pollo  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gravy_pollo_heinz_home_style"
+"### food_gravy_manzo_heinz_home_style" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171599 --food-id=food_gravy_manzo_heinz_home_style  --name-it="Gravy di manzo, HEINZ Home Style, saporito"  --matrix-id=gravy_manzo_heinz --matrix-description-it="Gravy di manzo in barattolo, marca HEINZ Home Style, gusto saporito"  --baseline-cooking-state=cooked --analogy-food-id=food_gravy_di_manzo  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gravy_manzo_heinz_home_style"
+"### food_cioccolato_reesesticks_burro_arachidi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169628 --food-id=food_cioccolato_reesesticks_burro_arachidi  --name-it="Cioccolatini REESESTICKS, cialde croccanti al burro di arachidi e cioccolato al latte"  --matrix-id=cioccolato_reesesticks --matrix-description-it="Barretta di cialde croccanti al burro di arachidi ricoperte di cioccolato al latte, confezionata"  --baseline-cooking-state=unheated --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_reesesticks_burro_arachidi"
+"### food_panino_colazione_salsiccia_uovo_formaggio_jimmy_dean" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169784 --food-id=food_panino_colazione_salsiccia_uovo_formaggio_jimmy_dean  --name-it="Panino da colazione JIMMY DEAN, salsiccia uovo e formaggio, surgelato non preparato"  --matrix-id=panino_colazione_salsiccia_uovo_formaggio_jimmy_dean --matrix-description-it="Panino da colazione surgelato con salsiccia di maiale, uovo e formaggio, non preparato"  --baseline-cooking-state=frozen --analogy-food-id=food_salsiccia_di_maiale_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_colazione_salsiccia_uovo_formaggio_jimmy_dean"
+"### food_cioccolato_krackel_crisp_riso" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167993 --food-id=food_cioccolato_krackel_crisp_riso  --name-it="Cioccolatini KRACKEL, cioccolato al latte con riso soffiato croccante"  --matrix-id=cioccolato_krackel_crisp_riso --matrix-description-it="Barretta di cioccolato al latte con riso soffiato croccante, confezionata"  --baseline-cooking-state=unheated --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_krackel_crisp_riso"
+"### food_gravy_pollo_secco" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171567 --food-id=food_gravy_pollo_secco  --name-it="Gravy di pollo, disidratato in polvere"  --matrix-id=gravy_pollo_secco --matrix-description-it="Gravy di pollo disidratato, preparato da miscela in polvere"  --baseline-cooking-state=dried --analogy-food-id=food_gravy_di_pollo  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gravy_pollo_secco"
+"### food_popcorn_microonde_basso_grasso_sodio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168139 --food-id=food_popcorn_microonde_basso_grasso_sodio  --name-it="Popcorn da microonde, a basso contenuto di grassi e sodio"  --matrix-id=popcorn_microonde_basso_grasso_sodio --matrix-description-it="Popcorn da microonde a basso contenuto di grassi e sodio, soffiato"  --baseline-cooking-state=popped --analogy-food-id=food_popcorn_raw  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_popcorn_microonde_basso_grasso_sodio"
+"### food_bologna_manzo_sodio_ridotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168118 --food-id=food_bologna_manzo_sodio_ridotto  --name-it="Bologna di manzo, a ridotto contenuto di sodio"  --matrix-id=bologna_manzo_sodio_ridotto --matrix-description-it="Bologna di manzo a ridotto contenuto di sodio, affettata, pronta al consumo"  --baseline-cooking-state=cured_unheated --analogy-food-id=food_salame_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bologna_manzo_sodio_ridotto"
+"### food_patatine_chips_grassi_ridotti_senza_sale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170253 --food-id=food_patatine_chips_grassi_ridotti_senza_sale  --name-it="Patatine chips, a grassi ridotti, senza sale"  --matrix-id=patatine_chips_grassi_ridotti_senza_sale --matrix-description-it="Patatine chips di patata, a grassi ridotti, senza sale aggiunto"  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_grassi_ridotti_senza_sale"
+"### food_wurstel_birra_maiale_manzo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172011 --food-id=food_wurstel_birra_maiale_manzo  --name-it="Beerwurst, salame alla birra, maiale e manzo"  --matrix-id=wurstel_birra_maiale_manzo --matrix-description-it="Beerwurst (salame alla birra), maiale e manzo, affettato, pronto al consumo"  --baseline-cooking-state=cured_unheated --analogy-food-id=food_salame_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_wurstel_birra_maiale_manzo"
+"### food_cioccolato_cocoavia_mirtillo_mandorla" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169652 --food-id=food_cioccolato_cocoavia_mirtillo_mandorla  --name-it="Cioccolato COCOAVIA, mirtillo e mandorla"  --matrix-id=cioccolato_cocoavia_mirtillo_mandorla --matrix-description-it="Barretta di cioccolato COCOAVIA con mirtilli e mandorle"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_cocoavia_mirtillo_mandorla"
+"### food_pocket_prosciutto_cheddar_surgelato_microonde" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172108 --food-id=food_pocket_prosciutto_cheddar_surgelato_microonde  --name-it="Panino pocket surgelato, prosciutto e cheddar"  --matrix-id=pocket_prosciutto_cheddar_surgelato --matrix-description-it="Panino pocket surgelato farcito con prosciutto e formaggio cheddar, scaldato al microonde"  --baseline-cooking-state=microwaved --analogy-food-id=food_sandwich_sub_affettati_fast_food  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pocket_prosciutto_cheddar_surgelato_microonde"
+"### food_bagel_multicereali_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171852 --food-id=food_bagel_multicereali_raw  --name-it="Bagel, multicereali"  --matrix-id=bagel_multicereali --matrix-description-it="Bagel multicereali"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bagel_multicereali_raw"
+"### food_bagel_uovo_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174901 --food-id=food_bagel_uovo_raw  --name-it="Bagel, uovo"  --matrix-id=bagel_uovo --matrix-description-it="Bagel all'uovo"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo  --botanical-family=Poaceae --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bagel_uovo_raw"
+Write-Host ""
+Write-Host "Finito il lotto 92. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

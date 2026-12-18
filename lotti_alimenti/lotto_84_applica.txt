@@ -1,0 +1,94 @@
+# LOTTO 84 (serie 7, lotto 11 di 22) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_84_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 84 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_fagioli_asparago_cotti" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174282 --food-id=food_fagioli_asparago_cotti  --name-it="Fagioli asparago (yardlong bean), semi maturi, cotti (bolliti, senza sale)"  --matrix-id=fagioli_asparago_cotti --matrix-description-it="Fagioli asparago (yardlong bean), semi maturi, cotti (bolliti, senza sale)"  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_asparago_raw  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_asparago_cotti"
+"### food_fagioli_alati_maturi_cotti" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172453 --food-id=food_fagioli_alati_maturi_cotti  --name-it="Fagioli alati, semi maturi, cotti (bolliti, senza sale)"  --matrix-id=fagioli_alati_maturi_cotti --matrix-description-it="Fagioli alati, semi maturi, cotti (bolliti, senza sale)"  --baseline-cooking-state=boiled --analogy-food-id=food_fagioli_alati_boiled  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fagioli_alati_maturi_cotti"
+"### food_cime_di_senape_cotte" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169257 --food-id=food_cime_di_senape_cotte  --name-it="Cime di senape, cotte (bollite, senza sale)"  --matrix-id=cime_di_senape_cotte --matrix-description-it="Cime di senape, cotte (bollite, senza sale)"  --baseline-cooking-state=boiled --analogy-food-id=food_foglie_di_rapa_raw  --matrix-category-calcium=low_oxalate --carotenoid-matrix-state=cooked_or_disrupted  --botanical-family=Brassicaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cime_di_senape_cotte"
+"### food_manzo_costine_reale_disossate_cotte" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171222 --food-id=food_manzo_costine_reale_disossate_cotte  --name-it="Manzo, reale (chuck), costine disossate, separabile magro e grasso, trim 0 pollici, tutti i gradi, cotto (brasato)"  --matrix-id=manzo_costine_reale_disossate_cotte --matrix-description-it="Manzo, reale (chuck), costine disossate, cotto (brasato)"  --baseline-cooking-state=braised --analogy-food-id=food_manzo_reale_cotta --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_costine_reale_disossate_cotte"
+"### food_manzo_costine_reale_disossate_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170826 --food-id=food_manzo_costine_reale_disossate_raw  --name-it="Manzo, reale (chuck), costine disossate, separabile magro e grasso, trim 0 pollici, tutti i gradi, crudo"  --matrix-id=manzo_costine_reale_disossate_raw --matrix-description-it="Manzo, reale (chuck), costine disossate, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_manzo_reale_raw --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_costine_reale_disossate_raw"
+"### food_tacchino_macinato_senza_grassi_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172848 --food-id=food_tacchino_macinato_senza_grassi_cotto  --name-it="Tacchino, macinato, senza grassi, cotto (in padella, sbriciolato)"  --matrix-id=tacchino_macinato_senza_grassi_cotto --matrix-description-it="Tacchino, macinato, senza grassi, cotto (in padella, sbriciolato)"  --baseline-cooking-state=pan_broiled --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_macinato_senza_grassi_cotto"
+"### food_tacchino_macinato_senza_grassi_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172847 --food-id=food_tacchino_macinato_senza_grassi_raw  --name-it="Tacchino, macinato, senza grassi, crudo"  --matrix-id=tacchino_macinato_senza_grassi_raw --matrix-description-it="Tacchino, macinato, senza grassi, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_macinato_senza_grassi_raw"
+"### food_tacchino_macinato_93_7_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172851 --food-id=food_tacchino_macinato_93_7_cotto  --name-it="Tacchino, macinato, 93% magro/7% grasso, cotto (in padella, sbriciolato)"  --matrix-id=tacchino_macinato_93_7_cotto --matrix-description-it="Tacchino, macinato, 93% magro/7% grasso, cotto (in padella, sbriciolato)"  --baseline-cooking-state=pan_broiled --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_macinato_93_7_cotto"
+"### food_tacchino_macinato_93_7_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172850 --food-id=food_tacchino_macinato_93_7_raw  --name-it="Tacchino, macinato, 93% magro/7% grasso, crudo"  --matrix-id=tacchino_macinato_93_7_raw --matrix-description-it="Tacchino, macinato, 93% magro/7% grasso, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_macinato_93_7_raw"
+"### food_tacchino_macinato_85_15_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174494 --food-id=food_tacchino_macinato_85_15_cotto  --name-it="Tacchino, macinato, 85% magro/15% grasso, cotto (in padella, sbriciolato)"  --matrix-id=tacchino_macinato_85_15_cotto --matrix-description-it="Tacchino, macinato, 85% magro/15% grasso, cotto (in padella, sbriciolato)"  --baseline-cooking-state=pan_broiled --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_macinato_85_15_cotto"
+"### food_tacchino_macinato_85_15_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174493 --food-id=food_tacchino_macinato_85_15_raw  --name-it="Tacchino, macinato, 85% magro/15% grasso, crudo"  --matrix-id=tacchino_macinato_85_15_raw --matrix-description-it="Tacchino, macinato, 85% magro/15% grasso, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_macinato_85_15_raw"
+"### food_mandarini_in_scatola_con_succo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169106 --food-id=food_mandarini_in_scatola_con_succo  --name-it="Mandarini, in scatola, nel loro succo"  --matrix-id=mandarini_in_scatola_con_succo --matrix-description-it="Mandarini, in scatola, nel loro succo (non scolati)"  --baseline-cooking-state=cooked --analogy-food-id=food_mandarini_raw  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Rutaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mandarini_in_scatola_con_succo"
+"### food_annona_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168175 --food-id=food_annona_raw  --name-it="Annona (sugar-apple/sweetsop), cruda"  --matrix-id=annona --matrix-description-it="Annona (sugar-apple/sweetsop)"  --baseline-cooking-state=raw --analogy-food-id=food_guava_raw  --carotenoid-matrix-state=raw_intact --botanical-family=Annonaceae --diet-category=fresh_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_annona_raw"
+"### food_yogurt_vaniglia_lowfat_vitd" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172219 --food-id=food_yogurt_vaniglia_lowfat_vitd  --name-it="Yogurt, vaniglia, magro, fortificato con vitamina D"  --matrix-id=yogurt_vaniglia_lowfat_vitd --matrix-description-it="Yogurt, vaniglia, magro, fortificato con vitamina D"  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_yogurt_vaniglia_lowfat_vitd"
+"### food_manzo_costine_disossate_magre_cotte" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169567 --food-id=food_manzo_costine_disossate_magre_cotte  --name-it="Manzo, chuck, short ribs, disossate, magre, cotte (brasate)"  --matrix-id=manzo_costine_disossate_magre_cotte --matrix-description-it="Manzo, chuck, short ribs disossate magre, cotte brasate"  --baseline-cooking-state=braised --analogy-food-id=food_manzo_costine_cotte  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_manzo_costine_disossate_magre_cotte"
+"### food_agnello_lombo_magro_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172491 --food-id=food_agnello_lombo_magro_raw  --name-it="Agnello, lombo, magro, crudo"  --matrix-id=agnello_lombo_magro_raw --matrix-description-it="Agnello, lombo, magro, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_agnello_lombo_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_agnello_lombo_magro_raw"
+"### food_maiale_lonza_filetto_magro_cotto_griglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168313 --food-id=food_maiale_lonza_filetto_magro_cotto_griglia  --name-it="Maiale, lonza, filetto (tenderloin), magro, cotto (alla griglia)"  --matrix-id=maiale_lonza_filetto_magro_cotto_griglia --matrix-description-it="Maiale, lonza, filetto, cotto alla griglia"  --baseline-cooking-state=broiled --analogy-food-id=food_maiale_lonza_blade_cotta  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_lonza_filetto_magro_cotto_griglia"
+"### food_tacchino_disossato_meccanicamente_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171504 --food-id=food_tacchino_disossato_meccanicamente_raw  --name-it="Tacchino, disossato meccanicamente, da carcasse, crudo"  --matrix-id=tacchino_disossato_meccanicamente_raw --matrix-description-it="Tacchino, disossato meccanicamente, crudo"  --baseline-cooking-state=raw --analogy-food-id=food_tacchino_macinato_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_disossato_meccanicamente_raw"
+"### food_maiale_lonza_top_chops_magra_grassa_cotta_padella" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167887 --food-id=food_maiale_lonza_top_chops_magra_grassa_cotta_padella  --name-it="Maiale, lonza, top loin chops, disossata, magra e grassa, cotta (in padella)"  --matrix-id=maiale_lonza_top_chops_magra_grassa_cotta_padella --matrix-description-it="Maiale, lonza, top loin chops, cotta in padella"  --baseline-cooking-state=pan_fried --analogy-food-id=food_maiale_lonza_blade_cotta  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_maiale_lonza_top_chops_magra_grassa_cotta_padella"
+"### food_cipolle_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170003 --food-id=food_cipolle_in_scatola  --name-it="Cipolle, in scatola (con liquido di governo)"  --matrix-id=cipolle_in_scatola --matrix-description-it="Cipolle, in scatola"  --baseline-cooking-state=canned --analogy-food-id=food_cipolle_cotte  --botanical-family=Amaryllidaceae --carotenoid-matrix-state=cooked_or_disrupted  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cipolle_in_scatola"
+"### food_tacchino_affumicato_senza_pelle_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167713 --food-id=food_tacchino_affumicato_senza_pelle_cotto  --name-it="Tacchino, affumicato, cotto, senza pelle (osso rimosso)"  --matrix-id=tacchino_affumicato_senza_pelle_cotto --matrix-description-it="Tacchino, affumicato, cotto, senza pelle"  --baseline-cooking-state=smoked --analogy-food-id=food_tacchino_intero_con_pelle_cotto  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tacchino_affumicato_senza_pelle_cotto"
+"### food_okra_surgelata_cotta_con_sale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170099 --food-id=food_okra_surgelata_cotta_con_sale  --name-it="Okra, surgelata, cotta (bollita, sgocciolata), con sale"  --matrix-id=okra_surgelata_cotta_con_sale --matrix-description-it="Okra, surgelata, cotta, con sale"  --baseline-cooking-state=boiled --analogy-food-id=food_fagiolini_cotti  --botanical-family=Malvaceae --carotenoid-matrix-state=cooked_or_disrupted  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_okra_surgelata_cotta_con_sale"
+"### food_cipolla_fiocchi_disidratati_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170002 --food-id=food_cipolla_fiocchi_disidratati_raw  --name-it="Cipolla, fiocchi disidratati"  --matrix-id=cipolla_fiocchi_disidratati --matrix-description-it="Cipolla, fiocchi disidratati"  --baseline-cooking-state=raw --analogy-food-id=food_cipolla_polvere_raw  --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cipolla_fiocchi_disidratati_raw"
+"### food_cipolla_gialla_saltata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170004 --food-id=food_cipolla_gialla_saltata  --name-it="Cipolla gialla, saltata in padella"  --matrix-id=cipolla_gialla_saltata --matrix-description-it="Cipolla gialla, saltata"  --baseline-cooking-state=sauteed --analogy-food-id=food_cipolle_cotte  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cipolla_gialla_saltata"
+"### food_cipollotto_foglie_verdi_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170006 --food-id=food_cipollotto_foglie_verdi_raw  --name-it="Cipollotto, solo foglie verdi, crudo"  --matrix-id=cipollotto_foglie_verdi --matrix-description-it="Cipollotto, foglie verdi"  --baseline-cooking-state=raw --analogy-food-id=food_cipollotto_raw  --carotenoid-matrix-state=raw_intact --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cipollotto_foglie_verdi_raw"
+"### food_cipolle_surgelate_cotte" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170411 --food-id=food_cipolle_surgelate_cotte  --name-it="Cipolle, surgelate, tritate, cotte (bollite, sgocciolate), senza sale"  --matrix-id=cipolle_surgelate_cotte --matrix-description-it="Cipolle, surgelate, cotte, senza sale"  --baseline-cooking-state=boiled --analogy-food-id=food_cipolle_cotte  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Amaryllidaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cipolle_surgelate_cotte"
+"### food_prezzemolo_liofilizzato_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170486 --food-id=food_prezzemolo_liofilizzato_raw  --name-it="Prezzemolo, liofilizzato"  --matrix-id=prezzemolo_liofilizzato --matrix-description-it="Prezzemolo, liofilizzato"  --baseline-cooking-state=raw --analogy-food-id=food_prezzemolo_secco_raw  --carotenoid-matrix-state=raw_intact --botanical-family=Apiaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_prezzemolo_liofilizzato_raw"
+"### food_pelle_di_tacchino_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172874 --food-id=food_pelle_di_tacchino_cotta  --name-it="Tacchino, pelle (da parti al dettaglio, carne scura), cotta (arrosto)"  --matrix-id=pelle_di_tacchino_cotta --matrix-description-it="Pelle di tacchino, cotta"  --baseline-cooking-state=roasted --analogy-food-id=food_pollo_pelle_arrosto  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pelle_di_tacchino_cotta"
+Write-Host ""
+Write-Host "Finito il lotto 84. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"
