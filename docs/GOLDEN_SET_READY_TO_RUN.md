@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Cereals, farina, unenriched, dry — preparato 2026-12-19 dal task (380° lotto, priorità C)
+
+- **food_id**: `food_farina_frumento_non_arricchita_dry` (nuovo, zero occorrenze). FDC ID 173916 (confermato dal link USDA esplicito `fdc.nal.usda.gov/food-details/173916` sulla pagina `whatyoueat.io/foods/173916-unenriched-farina`, dataType non dichiarato sulla pagina ma coerente con checklist SR Legacy). **16/17 nutrienti** (manca zucchero, valore non riportato in modo affidabile — tabella "energia da zuccheri" incoerente): energia 369kcal/100g, proteine 10,6g, grassi 0,50g, carboidrati 78,0g, fibra 1,90g, calcio 14,0mg, ferro 1,50mg, magnesio 13,0mg, zinco 0,53mg, potassio 94,0mg, sodio 3,00mg, vitamina C 0mg, folato 24,0µg, acido folico 0µg (nessuna fortificazione — distinzione chiave rispetto alla versione "enriched" già nella checklist), B12 0µg, vitamina A 0µg RAE, selenio 23,5µg.
+- **Analogia**: `food_farro_raw` (eseguita; stessa famiglia botanica Triticeae/grano, cereale secco non arricchito — nessun analogo di farina di frumento già presente nel DB). **Categoria dieta**: `plant_non_fruit` (cereale). `baseline-cooking-state=raw` (secco, non cotto).
+
+```
+npm run add-food -- --fdc-id=173916 --food-id=food_farina_frumento_non_arricchita_dry \
+  --name-it="Farina di frumento macinata grossa (farina), non arricchita, secca" \
+  --matrix-id=farina_frumento_non_arricchita_dry --matrix-description-it="Cereale di frumento macinato grosso (farina), non arricchito con acido folico, secco, USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farro_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173916 --food-id=food_farina_frumento_non_arricchita_dry \
+  --name-it="Farina di frumento macinata grossa (farina), non arricchita, secca" \
+  --matrix-id=farina_frumento_non_arricchita_dry --matrix-description-it="Cereale di frumento macinato grosso (farina), non arricchito con acido folico, secco, USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farro_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Babyfood, juice, pear — preparato 2026-12-19 dal task (380° lotto, priorità C)
 
 - **food_id**: `food_babyfood_succo_pera` (nuovo, zero occorrenze). FDC ID 167718 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-juice-pear-167718`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 43,0kcal/100g, proteine 0g, grassi 0g, carboidrati 11,9g, fibra 0,10g, zuccheri 7,28g, calcio 12,0mg, ferro 0mg, magnesio 8,00mg, zinco 0,080mg, potassio 130mg, sodio 8,00mg, vitamina C 33,8mg, folato 4,00µg, acido folico 0µg (nessuna fortificazione), B12 0µg, vitamina A 0µg RAE, selenio 0,40µg.
