@@ -13,6 +13,29 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, FILET-O-FISH (without tartar sauce) — preparato 2026-12-19 dal task (380° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_filetofish_senza_salsa` (nuovo, zero occorrenze). FDC ID 173314 (**SR Legacy**, pagina `getfoodfacts.com/food/mcdonalds-filet-o-fish-without-tartar-sauce-173314`, FDC confermato esplicitamente). **14/17 nutrienti** (mancano acido folico separato, vitamina A, selenio): energia 243kcal/100g, proteine 12,5g, grassi 7,62g, carboidrati 31,1g, fibra 1,00g, zuccheri 4,27g, calcio 128mg, ferro 1,64mg, magnesio 23,0mg, zinco 0,54mg, potassio 194mg, sodio 464mg, vitamina C 0,10mg, folato 57,0µg (stesso valore già visto per pane arricchito stile USA in sandwich simili), B12 0,81µg.
+- **Analogia**: `food_merluzzo_raw` (eseguita; pesce impanato, stesso precedente di "Sandwich di pesce con salsa tartara" FDC170296). `is_fortified_folate=true` (acido folico nel pane del panino, ingrediente minoritario, identità alimento = pesce+pane, non il cereale). **Categoria dieta**: `meat_fish` (filetto di pesce, formaggio, pane — contiene pesce). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173314 --food-id=food_mcdonalds_filetofish_senza_salsa \
+  --name-it="Panino Filet-O-Fish McDonald's, senza salsa tartara (fast food)" \
+  --matrix-id=mcdonalds_filetofish_senza_salsa --matrix-description-it="Panino con filetto di pesce impanato, formaggio e pane, senza salsa tartara, fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_merluzzo_raw \
+  --is-fortified-folate=true \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173314 --food-id=food_mcdonalds_filetofish_senza_salsa \
+  --name-it="Panino Filet-O-Fish McDonald's, senza salsa tartara (fast food)" \
+  --matrix-id=mcdonalds_filetofish_senza_salsa --matrix-description-it="Panino con filetto di pesce impanato, formaggio e pane, senza salsa tartara, fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_merluzzo_raw \
+  --is-fortified-folate=true \
+  --diet-category=meat_fish --apply
+```
+
+---
 ### Babyfood, juice, orange and apple — preparato 2026-12-19 dal task (380° lotto, priorità C)
 
 - **food_id**: `food_babyfood_succo_arancia_mela` (nuovo, zero occorrenze). FDC ID 171355 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-juice-orange-and-apple-171355`, FDC confermato esplicitamente). **15/17 nutrienti** (mancano fibra e zuccheri totali, non riportati in modo affidabile sulla pagina): energia 43,0kcal/100g, proteine 0,40g, grassi 0,20g, carboidrati 10,1g, calcio 10,0mg, ferro 0,20mg, magnesio 5,00mg, zinco 0,030mg, potassio 138mg, sodio 3,00mg, vitamina C 76,9mg, folato 12,0µg, acido folico 0µg (nessuna fortificazione), B12 0µg, vitamina A 4,00µg RAE, selenio 0,10µg.
