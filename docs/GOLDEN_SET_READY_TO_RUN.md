@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, plums, bananas and rice, strained — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_babyfood_prugne_banane_riso_strained` (nuovo, zero occorrenze). FDC ID 172285 (confermato, `getfoodfacts.com/food/babyfood-plums-bananas-and-rice-strained-172285`, SR Legacy). **17/17 nutrienti**: energia 57,0kcal/100g, proteine 1,10g, grassi 0,30g, carboidrati 12,7g, fibra 1,30g, zuccheri 9,30g, calcio 3,00mg, ferro 0mg, magnesio 11,0mg, zinco 0,13mg, potassio 265mg, sodio 0mg, vitamina C 12,3mg, folato 6,00µg, acido folico 0µg, B12 0µg, vitamina A 7,00µg RAE, selenio 2,40µg.
+- **Analogia**: `food_prugne_in_scatola` (prugne conservate, frutto dominante nel nome, stessa matrice non-fresca). **Categoria dieta**: `plant_non_fruit` (purea baby food frutta+riso, non frutta fresca intera per la definizione restrittiva PRD §4.9).
+
+```
+npm run add-food -- --fdc-id=172285 --food-id=food_babyfood_prugne_banane_riso_strained \
+  --name-it="Prugne, banane e riso per bambini (baby food, omogeneizzato)" \
+  --matrix-id=babyfood_prugne_banane_riso_strained --matrix-description-it="Purea di prugne, banane e riso per alimentazione infantile, stadio strained, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172285 --food-id=food_babyfood_prugne_banane_riso_strained \
+  --name-it="Prugne, banane e riso per bambini (baby food, omogeneizzato)" \
+  --matrix-id=babyfood_prugne_banane_riso_strained --matrix-description-it="Purea di prugne, banane e riso per alimentazione infantile, stadio strained, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Babyfood, peas and brown rice — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_babyfood_piselli_riso_integrale` (nuovo, zero occorrenze). FDC ID 169865 (confermato, `getfoodfacts.com/food/babyfood-peas-and-brown-rice-169865`, SR Legacy). **17/17 nutrienti**: energia 64,0kcal/100g, proteine 3,40g, grassi 0,50g, carboidrati 11,5g, fibra 2,50g, zuccheri 2,89g, calcio 14,0mg, ferro 1,50mg, magnesio 25,0mg, zinco 0,46mg, potassio 93,0mg, sodio 6,00mg, vitamina C 3,00mg, folato 16,0µg, acido folico 0µg, B12 0µg, vitamina A 19,0µg RAE, selenio 1,20µg.
