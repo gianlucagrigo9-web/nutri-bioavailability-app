@@ -13,6 +13,29 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, Egg McMUFFIN — preparato 2026-12-19 dal task (380° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_eggmcmuffin` (nuovo, zero occorrenze). FDC ID 173307 (confermato dal link esplicito `fdc.nal.usda.gov/food-details/173307/nutrients` sulla pagina `foodstruct.com/food/egg-mcmuffin`). **16/17 nutrienti** (manca acido folico separato dal folato totale): energia 228kcal/100g, proteine 13,6g, grassi 9,70g, carboidrati 21,7g, fibra 1,10g, zuccheri 2,10g, calcio 192mg, ferro 2,30mg, magnesio 20,0mg, zinco 1,30mg, potassio 173mg, sodio 617mg, vitamina C 1,20mg, folato 79,0µg (valore elevato, coerente con pane arricchito stile USA), B12 0µg, vitamina A 0µg RAE, selenio 0µg.
+- **Analogia**: `food_prosciutto_cotto` (eseguita; stesso precedente di "Croissant con uovo, formaggio e prosciutto cotto" — muffin inglese, uovo, formaggio, bacon canadese/prosciutto). `is_fortified_folate=true` (folato 79µg, firma di pane arricchito, ingrediente minoritario). **Categoria dieta**: `meat_fish` (contiene bacon canadese/prosciutto, non solo uovo e formaggio). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173307 --food-id=food_mcdonalds_eggmcmuffin \
+  --name-it="Egg McMuffin McDonald's, uovo formaggio e prosciutto cotto (fast food)" \
+  --matrix-id=mcdonalds_eggmcmuffin --matrix-description-it="Muffin inglese con uovo, formaggio e bacon canadese/prosciutto cotto, fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-fortified-folate=true \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173307 --food-id=food_mcdonalds_eggmcmuffin \
+  --name-it="Egg McMuffin McDonald's, uovo formaggio e prosciutto cotto (fast food)" \
+  --matrix-id=mcdonalds_eggmcmuffin --matrix-description-it="Muffin inglese con uovo, formaggio e bacon canadese/prosciutto cotto, fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-fortified-folate=true \
+  --diet-category=meat_fish --apply
+```
+
+---
 ### Cereals, oats, instant, fortified, plain, dry — preparato 2026-12-19 dal task (380° lotto, priorità C)
 
 - **food_id**: `food_avena_istantanea_fortificata_dry` (nuovo, zero occorrenze). FDC ID 171661 (confermato dal link USDA esplicito `fdc.nal.usda.gov/food-details/171661` sulla pagina `whatyoueat.io/foods/171661-fortified-instant-oats`). **17/17 nutrienti**: energia 362kcal/100g, proteine 11,92g, grassi 6,90g, carboidrati 69,5g, fibra 10,0g, zuccheri 1,50g, calcio 351mg (fortificato, molto elevato), ferro 24,7mg (fortificato, molto elevato), magnesio 128mg, zinco 2,51mg, potassio 366mg, sodio 220mg, vitamina C 0mg, folato 32,0µg, acido folico 0µg (nessuna fortificazione folica, nonostante fortificazione minerale/vitamina A), B12 0µg, vitamina A 772µg RAE (fortificata, molto elevata), selenio 23,2µg.
