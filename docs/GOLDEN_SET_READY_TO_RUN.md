@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### TACO BELL, Original Taco with beef, cheese and lettuce — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_taco_originale_manzo_taco_bell` (nuovo, zero occorrenze). FDC ID 170332 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-original-taco-with-beef-cheese-and-lettuce-170332`). **17/17 nutrienti**: energia 229kcal/100g, proteine 8,86g, grassi 12,7g, carboidrati 19,9g, fibra 3,90g, zuccheri 0,90g, calcio 89,0mg, ferro 1,19mg, magnesio 32,0mg, zinco 1,75mg, potassio 209mg, sodio 397mg, vitamina C 0,40mg, folato 19,0µg, B12 0,93µg, vitamina A 4,00µg RAE, selenio 9,20µg.
+- **Analogia**: `food_taco_manzo_formaggio_fast_food` (eseguita, lotto_34; FDC170689, stessa ricetta generica "taco guscio rigido, manzo, formaggio, lattuga" — questa voce è la versione esplicitamente a marchio Taco Bell, FDC distinto). **Categoria dieta**: `meat_fish`. `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=170332 --food-id=food_taco_originale_manzo_taco_bell \
+  --name-it="Taco originale con manzo, formaggio e lattuga, Taco Bell" \
+  --matrix-id=taco_originale_manzo_taco_bell --matrix-description-it="Taco guscio rigido con manzo macinato, formaggio e lattuga, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170332 --food-id=food_taco_originale_manzo_taco_bell \
+  --name-it="Taco originale con manzo, formaggio e lattuga, Taco Bell" \
+  --matrix-id=taco_originale_manzo_taco_bell --matrix-description-it="Taco guscio rigido con manzo macinato, formaggio e lattuga, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
 ### SUBWAY, cold cut sub on white bread with lettuce and tomato — preparato 2026-12-19 dal task (385° lotto, priorità C)
 
 - **food_id**: `food_panino_sub_affettati_coldcut_subway` (nuovo, zero occorrenze). FDC ID 170315 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/subway-cold-cut-sub-on-white-bread-with-lettuce-and-tomato-170315`). **17/17 nutrienti**: energia 214kcal/100g, proteine 10,5g, grassi 10,0g, carboidrati 20,4g, fibra 1,20g, zuccheri 3,18g, calcio 171mg, ferro 1,81mg, magnesio 20,0mg, zinco 1,05mg, potassio 282mg, sodio 575mg, vitamina C 7,50mg, folato 66,0µg, B12 0,22µg, vitamina A 22,0µg RAE, selenio 19,9µg.
