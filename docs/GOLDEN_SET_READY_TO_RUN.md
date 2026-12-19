@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Cereals, corn grits, yellow, regular and quick, unenriched, dry — preparato 2026-12-19 dal task (380° lotto, priorità C)
+
+- **food_id**: `food_grits_mais_giallo_non_arricchiti_dry` (nuovo, zero occorrenze). FDC ID 171670 (confermato dal link USDA esplicito `fdc.nal.usda.gov/food-details/171670` sulla pagina `whatyoueat.io/foods/171670-yellow-corn-grits-unenriched`, categoria USDA "Breakfast Cereals" coerente con la checklist). **17/17 nutrienti**: energia 371kcal/100g, proteine 8,80g, grassi 1,20g, carboidrati 79,6g, fibra 1,60g, zuccheri 0,64g, calcio 2,00mg, ferro 1,00mg, magnesio 27,0mg, zinco 0,41mg, potassio 137mg, sodio 1,00mg, vitamina C 0mg, folato 5,00µg (livello naturale, acido folico 0µg esplicito, nessuna fortificazione), B12 0µg, vitamina A 11,0µg RAE, selenio 17,0µg.
+- **Analogia**: `food_farina_di_mais_raw` (eseguita; stesso cereale — mais macinato, secco, non arricchito). **Categoria dieta**: `plant_non_fruit` (cereale). `baseline-cooking-state=raw` (secco, non cotto).
+
+```
+npm run add-food -- --fdc-id=171670 --food-id=food_grits_mais_giallo_non_arricchiti_dry \
+  --name-it="Grits di mais giallo, non arricchiti, secchi" \
+  --matrix-id=grits_mais_giallo_non_arricchiti_dry --matrix-description-it="Mais macinato grosso (grits), giallo, non arricchito, secco, USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_mais_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171670 --food-id=food_grits_mais_giallo_non_arricchiti_dry \
+  --name-it="Grits di mais giallo, non arricchiti, secchi" \
+  --matrix-id=grits_mais_giallo_non_arricchiti_dry --matrix-description-it="Mais macinato grosso (grits), giallo, non arricchito, secco, USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_mais_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Babyfood, juice, orange and apricot — preparato 2026-12-19 dal task (380° lotto, priorità C)
 
 - **food_id**: `food_babyfood_succo_arancia_albicocca` (nuovo, zero occorrenze). FDC ID 170961 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-juice-orange-and-apricot-170961`, FDC confermato esplicitamente). **16/17 nutrienti** (manca zucchero, non dichiarato): energia 46,0kcal/100g, proteine 0,80g, grassi 0,10g, carboidrati 10,9g, fibra 0,10g, calcio 6,00mg, ferro 0,38mg, magnesio 7,00mg, zinco 0,040mg, potassio 199mg, sodio 6,00mg, vitamina C 85,9mg, folato 20,0µg, acido folico 0µg (nessuna fortificazione), B12 0µg, vitamina A 11,0µg RAE, selenio 0,10µg.
