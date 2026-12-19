@@ -13,6 +13,29 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, juice, pear — preparato 2026-12-19 dal task (380° lotto, priorità C)
+
+- **food_id**: `food_babyfood_succo_pera` (nuovo, zero occorrenze). FDC ID 167718 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-juice-pear-167718`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 43,0kcal/100g, proteine 0g, grassi 0g, carboidrati 11,9g, fibra 0,10g, zuccheri 7,28g, calcio 12,0mg, ferro 0mg, magnesio 8,00mg, zinco 0,080mg, potassio 130mg, sodio 8,00mg, vitamina C 33,8mg, folato 4,00µg, acido folico 0µg (nessuna fortificazione), B12 0µg, vitamina A 0µg RAE, selenio 0,40µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; stesso precedente per succhi baby food, stessa categoria botanica frutto a nocciolo/pomacea). **Categoria dieta**: `plant_non_fruit` (succo, non frutta fresca). `baseline-cooking-state=raw`. `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=167718 --food-id=food_babyfood_succo_pera \
+  --name-it="Succo di pera per bambini" \
+  --matrix-id=babyfood_succo_pera --matrix-description-it="Succo di pera, bevanda baby food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167718 --food-id=food_babyfood_succo_pera \
+  --name-it="Succo di pera per bambini" \
+  --matrix-id=babyfood_succo_pera --matrix-description-it="Succo di pera, bevanda baby food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Cereals, corn grits, yellow, regular, quick, enriched, cooked with water, with salt — preparato 2026-12-19 dal task (380° lotto, priorità C)
 
 - **food_id**: `food_grits_mais_giallo_arricchiti_cotto` (nuovo, zero occorrenze). FDC ID 171673 (pagina `freefoodlabels.com`, numero riportato come "NBD ID" ma mismatch col vero NDB number della checklist, 8165 — segno che la pagina etichetta male l'FDC ID come NDB, descrizione esatta identica alla checklist: match considerato valido). **17/17 nutrienti**: energia 65,0kcal/100g, proteine 1,23g, grassi 0,39g, carboidrati 13,9g, fibra 0,70g, zuccheri 0,09g, calcio 1,00mg, ferro 0,57mg, magnesio 5,00mg, zinco 0,14mg, potassio 22,0mg, sodio 223mg (con sale aggiunto), vitamina C 0mg, folato 37,0µg, acido folico 14,0µg (fortificazione esplicita), B12 0µg, vitamina A 0µg RAE, selenio 2,70µg.
