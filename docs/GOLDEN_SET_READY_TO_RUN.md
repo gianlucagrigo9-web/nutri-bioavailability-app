@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, RANCH SNACK WRAP, Grilled — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_ranch_snack_wrap_grilled` (nuovo, zero occorrenze). FDC ID 170778 (confermato, `getfoodfacts.com/food/mcdonalds-ranch-snack-wrap-grilled-170778`, SR Legacy). **16/17 nutrienti** (manca acido folico separato): energia 222kcal/100g, proteine 13,8g, grassi 10,3g, carboidrati 18,4g, fibra 0,90g, zuccheri 1,53g, calcio 93,0mg, ferro 1,45mg, magnesio 20,0mg, zinco 0,77mg, potassio 192mg, sodio 577mg, vitamina C 0,40mg, folato 45,0µg, B12 0,20µg, vitamina A 26,0µg RAE, selenio 23,0µg.
+- **Analogia**: `food_pollo_petto_senza_pelle_cotto_bollito` (petto di pollo senza pelle cotto, stessa matrice carne magra). **Categoria dieta**: `meat_fish` (pollo). `baseline-cooking-state=grilled`.
+
+```
+npm run add-food -- --fdc-id=170778 --food-id=food_mcdonalds_ranch_snack_wrap_grilled \
+  --name-it="Ranch Snack Wrap Grilled McDonald's, tortilla con pollo grigliato e salsa ranch (fast food)" \
+  --matrix-id=mcdonalds_ranch_snack_wrap_grilled --matrix-description-it="Tortilla con striscia di pollo grigliato, lattuga e salsa ranch, fast food USDA SR Legacy" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170778 --food-id=food_mcdonalds_ranch_snack_wrap_grilled \
+  --name-it="Ranch Snack Wrap Grilled McDonald's, tortilla con pollo grigliato e salsa ranch (fast food)" \
+  --matrix-id=mcdonalds_ranch_snack_wrap_grilled --matrix-description-it="Tortilla con striscia di pollo grigliato, lattuga e salsa ranch, fast food USDA SR Legacy" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --diet-category=meat_fish --apply
+```
+
+---
 ### McDONALD'S, RANCH SNACK WRAP, Crispy — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_ranch_snack_wrap_crispy` (nuovo, zero occorrenze). FDC ID 170777 (confermato, `getfoodfacts.com/food/mcdonalds-ranch-snack-wrap-crispy-170777`, SR Legacy). **15/17 nutrienti** (mancano acido folico separato, B12): energia 275kcal/100g, proteine 11,5g, grassi 15,1g, carboidrati 23,2g, fibra 1,30g, zuccheri 2,48g, calcio 88,0mg, ferro 1,47mg, magnesio 19,0mg, zinco 0,72mg, potassio 173mg, sodio 607mg, vitamina C 0,30mg, folato 36,0µg, vitamina A 24,0µg RAE, selenio 19,2µg.
