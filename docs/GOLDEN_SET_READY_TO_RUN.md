@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Cereals, oats, instant, fortified, plain, dry — preparato 2026-12-19 dal task (380° lotto, priorità C)
+
+- **food_id**: `food_avena_istantanea_fortificata_dry` (nuovo, zero occorrenze). FDC ID 171661 (confermato dal link USDA esplicito `fdc.nal.usda.gov/food-details/171661` sulla pagina `whatyoueat.io/foods/171661-fortified-instant-oats`). **17/17 nutrienti**: energia 362kcal/100g, proteine 11,92g, grassi 6,90g, carboidrati 69,5g, fibra 10,0g, zuccheri 1,50g, calcio 351mg (fortificato, molto elevato), ferro 24,7mg (fortificato, molto elevato), magnesio 128mg, zinco 2,51mg, potassio 366mg, sodio 220mg, vitamina C 0mg, folato 32,0µg, acido folico 0µg (nessuna fortificazione folica, nonostante fortificazione minerale/vitamina A), B12 0µg, vitamina A 772µg RAE (fortificata, molto elevata), selenio 23,2µg.
+- **Analogia**: `food_avena_cruda` (eseguita; stesso cereale avena, secco). `matrix-category-calcium` e attributi minerali omessi dall'analogia (valori da fortificazione sintetica dichiarata nel nome del prodotto, non dalla matrice naturale dell'avena — trasparenza coerente con lo standard già usato per cereali arricchiti in questa coda). **Categoria dieta**: `plant_non_fruit` (avena, fortificazione con minerali/vitamine sintetiche, nessun ingrediente animale nel nome). `baseline-cooking-state=raw` (secco, non cotto).
+
+```
+npm run add-food -- --fdc-id=171661 --food-id=food_avena_istantanea_fortificata_dry \
+  --name-it="Avena istantanea fortificata, semplice, secca" \
+  --matrix-id=avena_istantanea_fortificata_dry --matrix-description-it="Fiocchi d'avena istantanei fortificati con minerali e vitamina A, semplici, secchi, USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171661 --food-id=food_avena_istantanea_fortificata_dry \
+  --name-it="Avena istantanea fortificata, semplice, secca" \
+  --matrix-id=avena_istantanea_fortificata_dry --matrix-description-it="Fiocchi d'avena istantanei fortificati con minerali e vitamina A, semplici, secchi, USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Cereals, farina, unenriched, dry — preparato 2026-12-19 dal task (380° lotto, priorità C)
 
 - **food_id**: `food_farina_frumento_non_arricchita_dry` (nuovo, zero occorrenze). FDC ID 173916 (confermato dal link USDA esplicito `fdc.nal.usda.gov/food-details/173916` sulla pagina `whatyoueat.io/foods/173916-unenriched-farina`, dataType non dichiarato sulla pagina ma coerente con checklist SR Legacy). **16/17 nutrienti** (manca zucchero, valore non riportato in modo affidabile — tabella "energia da zuccheri" incoerente): energia 369kcal/100g, proteine 10,6g, grassi 0,50g, carboidrati 78,0g, fibra 1,90g, calcio 14,0mg, ferro 1,50mg, magnesio 13,0mg, zinco 0,53mg, potassio 94,0mg, sodio 3,00mg, vitamina C 0mg, folato 24,0µg, acido folico 0µg (nessuna fortificazione — distinzione chiave rispetto alla versione "enriched" già nella checklist), B12 0µg, vitamina A 0µg RAE, selenio 23,5µg.
