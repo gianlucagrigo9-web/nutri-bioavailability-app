@@ -13,6 +13,70 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### SUBWAY, cold cut sub on white bread with lettuce and tomato — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_panino_sub_affettati_coldcut_subway` (nuovo, zero occorrenze). FDC ID 170315 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/subway-cold-cut-sub-on-white-bread-with-lettuce-and-tomato-170315`). **17/17 nutrienti**: energia 214kcal/100g, proteine 10,5g, grassi 10,0g, carboidrati 20,4g, fibra 1,20g, zuccheri 3,18g, calcio 171mg, ferro 1,81mg, magnesio 20,0mg, zinco 1,05mg, potassio 282mg, sodio 575mg, vitamina C 7,50mg, folato 66,0µg, B12 0,22µg, vitamina A 22,0µg RAE, selenio 19,9µg.
+- **Analogia**: `food_sandwich_sub_affettati_fast_food` (stessa matrice, già usata sopra per le altre voci sub). **Categoria dieta**: `meat_fish`. `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=170315 --food-id=food_panino_sub_affettati_coldcut_subway \
+  --name-it="Panino sub Subway con affettati misti (cold cut), lattuga e pomodoro, pane bianco" \
+  --matrix-id=panino_sub_affettati_coldcut --matrix-description-it="Panino sub con affettati misti (cold cut), lattuga e pomodoro, pane bianco, Subway (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170315 --food-id=food_panino_sub_affettati_coldcut_subway \
+  --name-it="Panino sub Subway con affettati misti (cold cut), lattuga e pomodoro, pane bianco" \
+  --matrix-id=panino_sub_affettati_coldcut --matrix-description-it="Panino sub con affettati misti (cold cut), lattuga e pomodoro, pane bianco, Subway (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### School Lunch, pizza, BIG DADDY'S LS 16" 51% Whole Grain Rolled Edge Cheese Pizza, frozen — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_pizza_formaggio_bigdaddys_school_lunch` (nuovo, zero occorrenze). FDC ID 170305 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/school-lunch-pizza-big-daddys-ls-16-51-whole-grain-rolled-edge-cheese-pizza-froz-170305`). **14/17 nutrienti**: energia 243kcal/100g, proteine 13,9g, grassi 8,81g, carboidrati 27,1g, fibra 2,70g, zuccheri 4,77g, calcio 183mg, ferro 2,50mg, magnesio 38,0mg, zinco 1,74mg, potassio 288mg, sodio 400mg, vitamina C 0,40mg, B12 2,00µg (folato, vitamina A RAE e selenio non riportati esplicitamente: pagina dà solo retinolo 31,0µg e beta-carotene 69,0µg separati).
+- **Analogia**: `food_burrito_fagioli_formaggio_fast_food` (stessa analogia già usata per le altre voci "pizza al formaggio" di questo filone). **Categoria dieta**: `egg_dairy` (solo formaggio, nessuna carne). `baseline-cooking-state=cooked`. `is-fortified-folate` (crosta integrale, stesso precedente School Lunch).
+- **1 ⚠ variante stessa linea, non ricercata separatamente**: FDC170701 (BIG DADDY'S LS 16" 51% Whole Grain Rolled Edge Turkey Pepperoni Pizza — stessa ricetta con tacchino pepperoni, `meat_fish`).
+
+```
+npm run add-food -- --fdc-id=170305 --food-id=food_pizza_formaggio_bigdaddys_school_lunch \
+  --name-it="Pizza al formaggio, crosta integrale bordo arrotolato, BIG DADDY'S, School Lunch, surgelata" \
+  --matrix-id=pizza_formaggio_bigdaddys_school_lunch --matrix-description-it="Pizza al formaggio 16 pollici, crosta integrale 51% bordo arrotolato, BIG DADDY'S, programma mensa scolastica USA" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170305 --food-id=food_pizza_formaggio_bigdaddys_school_lunch \
+  --name-it="Pizza al formaggio, crosta integrale bordo arrotolato, BIG DADDY'S, School Lunch, surgelata" \
+  --matrix-id=pizza_formaggio_bigdaddys_school_lunch --matrix-description-it="Pizza al formaggio 16 pollici, crosta integrale 51% bordo arrotolato, BIG DADDY'S, programma mensa scolastica USA" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+### TACO BELL, Bean Burrito — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_burrito_fagioli_taco_bell` (nuovo, zero occorrenze). FDC ID 170734 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-bean-burrito-170734`). **17/17 nutrienti**: energia 209kcal/100g, proteine 7,35g, grassi 6,05g, carboidrati 31,2g, fibra 4,20g, zuccheri 1,73g, calcio 124mg, ferro 2,37mg, magnesio 34,0mg, zinco 0,86mg, potassio 261mg, sodio 563mg, vitamina C 0,40mg, folato 50,0µg (68,0µg DFE), B12 0,16µg, vitamina A 3,00µg RAE, selenio 10,4µg.
+- **Analogia**: `food_burrito_fagioli_formaggio_fast_food` (eseguita, lotto_34; stessa matrice fagioli+formaggio+tortilla). **Categoria dieta**: `egg_dairy` (fagioli e formaggio, nessuna carne; Taco Bell dichiara il Bean Burrito vegetariano dal proprio menu). `baseline-cooking-state=cooked`. `is-fortified-folate` (tortilla di farina arricchita).
+
+```
+npm run add-food -- --fdc-id=170734 --food-id=food_burrito_fagioli_taco_bell \
+  --name-it="Burrito di fagioli, Taco Bell" \
+  --matrix-id=burrito_fagioli_taco_bell --matrix-description-it="Burrito con fagioli refritos e formaggio, tortilla di farina, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170734 --food-id=food_burrito_fagioli_taco_bell \
+  --name-it="Burrito di fagioli, Taco Bell" \
+  --matrix-id=burrito_fagioli_taco_bell --matrix-description-it="Burrito con fagioli refritos e formaggio, tortilla di farina, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
 ### TACO BELL, BURRITO SUPREME with beef — preparato 2026-12-19 dal task (385° lotto, priorità C)
 
 - **food_id**: `food_burrito_supreme_manzo_taco_bell` (nuovo, zero occorrenze). FDC ID 170735 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-burrito-supreme-with-beef-170735`). **16/17 nutrienti**: energia 183kcal/100g, proteine 7,03g, grassi 6,80g, carboidrati 23,4g, fibra 3,70g, zuccheri 2,10g, calcio 90,0mg, ferro 1,82mg, magnesio 23,0mg, zinco 0,88mg, potassio 204mg, sodio 451mg, folato 45,0µg (68,0µg DFE), B12 0,27µg, vitamina A 52,0µg RAE, selenio 10,7µg (vitamina C non riportata).
