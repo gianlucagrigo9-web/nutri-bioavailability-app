@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, Side Salad — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_side_salad` (nuovo, zero occorrenze). FDC ID 172074 (confermato, `getfoodfacts.com/food/mcdonalds-side-salad-172074`, SR Legacy). **13/17 nutrienti** (mancano magnesio, zinco, acido folico separato, vitamina A, selenio): energia 20,0kcal/100g, proteine 1,03g, grassi 0,19g, carboidrati 4,30g, fibra 1,60g, zuccheri 2,24g, calcio 24,0mg, ferro 0,65mg, potassio 220mg, sodio 12,0mg, vitamina C 15,7mg, folato 57,0µg, B12 0µg.
+- **Analogia**: `food_lattuga_foglia_verde_raw` (lattuga a foglia verde cruda, componente dominante dell'insalata). **Categoria dieta**: `plant_non_fruit` (insalata mista di verdure, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=172074 --food-id=food_mcdonalds_side_salad \
+  --name-it="Side Salad McDonald's, insalata mista di contorno (fast food)" \
+  --matrix-id=mcdonalds_side_salad --matrix-description-it="Insalata mista di verdure a foglia, contorno fast food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lattuga_foglia_verde_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172074 --food-id=food_mcdonalds_side_salad \
+  --name-it="Side Salad McDonald's, insalata mista di contorno (fast food)" \
+  --matrix-id=mcdonalds_side_salad --matrix-description-it="Insalata mista di verdure a foglia, contorno fast food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_lattuga_foglia_verde_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Babyfood, plums, bananas and rice, strained — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_babyfood_prugne_banane_riso_strained` (nuovo, zero occorrenze). FDC ID 172285 (confermato, `getfoodfacts.com/food/babyfood-plums-bananas-and-rice-strained-172285`, SR Legacy). **17/17 nutrienti**: energia 57,0kcal/100g, proteine 1,10g, grassi 0,30g, carboidrati 12,7g, fibra 1,30g, zuccheri 9,30g, calcio 3,00mg, ferro 0mg, magnesio 11,0mg, zinco 0,13mg, potassio 265mg, sodio 0mg, vitamina C 12,3mg, folato 6,00µg, acido folico 0µg, B12 0µg, vitamina A 7,00µg RAE, selenio 2,40µg.
