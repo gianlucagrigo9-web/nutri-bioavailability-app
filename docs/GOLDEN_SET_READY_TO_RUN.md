@@ -13,6 +13,29 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, juice, orange and apple and banana — preparato 2026-12-19 dal task (380° lotto, priorità C)
+
+- **food_id**: `food_babyfood_succo_arancia_mela_banana` (nuovo, zero occorrenze). FDC ID 170960 (**SR Legacy**, confermato dal link USDA esplicito sulla pagina `whatyoueat.io/foods/170960`, categoria USDA "Baby Foods" coerente con la checklist). **17/17 nutrienti**: energia 47,0kcal/100g, proteine 0,40g, grassi 0,10g, carboidrati 11,5g, fibra 0,10g, zuccheri 10,0g, calcio 5,00mg, ferro 0,35mg, magnesio 6,00mg, zinco 0,030mg, potassio 134mg, sodio 0mg, vitamina C 32,1mg, folato 10,0µg, acido folico 0µg (nessuna fortificazione), B12 0µg, vitamina A 1,00µg RAE, selenio 0,10µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; stesso precedente per succhi baby food). **Categoria dieta**: `plant_non_fruit` (succo, non frutta fresca). `baseline-cooking-state=raw`. `carotenoid-matrix-state=cooked_or_disrupted` (succo, matrice disgregata).
+
+```
+npm run add-food -- --fdc-id=170960 --food-id=food_babyfood_succo_arancia_mela_banana \
+  --name-it="Succo di arancia, mela e banana per bambini" \
+  --matrix-id=babyfood_succo_arancia_mela_banana --matrix-description-it="Succo misto arancia, mela e banana, bevanda baby food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170960 --food-id=food_babyfood_succo_arancia_mela_banana \
+  --name-it="Succo di arancia, mela e banana per bambini" \
+  --matrix-id=babyfood_succo_arancia_mela_banana --matrix-description-it="Succo misto arancia, mela e banana, bevanda baby food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### McDONALD'S, FILET-O-FISH (without tartar sauce) — preparato 2026-12-19 dal task (380° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_filetofish_senza_salsa` (nuovo, zero occorrenze). FDC ID 173314 (**SR Legacy**, pagina `getfoodfacts.com/food/mcdonalds-filet-o-fish-without-tartar-sauce-173314`, FDC confermato esplicitamente). **14/17 nutrienti** (mancano acido folico separato, vitamina A, selenio): energia 243kcal/100g, proteine 12,5g, grassi 7,62g, carboidrati 31,1g, fibra 1,00g, zuccheri 4,27g, calcio 128mg, ferro 1,64mg, magnesio 23,0mg, zinco 0,54mg, potassio 194mg, sodio 464mg, vitamina C 0,10mg, folato 57,0µg (stesso valore già visto per pane arricchito stile USA in sandwich simili), B12 0,81µg.
