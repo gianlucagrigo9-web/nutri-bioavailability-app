@@ -123,8 +123,6 @@ npm run add-food -- --fdc-id=170734 --food-id=food_burrito_fagioli_taco_bell \
 
 - **food_id**: `food_burrito_supreme_manzo_taco_bell` (nuovo, zero occorrenze). FDC ID 170735 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-burrito-supreme-with-beef-170735`). **16/17 nutrienti**: energia 183kcal/100g, proteine 7,03g, grassi 6,80g, carboidrati 23,4g, fibra 3,70g, zuccheri 2,10g, calcio 90,0mg, ferro 1,82mg, magnesio 23,0mg, zinco 0,88mg, potassio 204mg, sodio 451mg, folato 45,0µg (68,0µg DFE), B12 0,27µg, vitamina A 52,0µg RAE, selenio 10,7µg (vitamina C non riportata).
 - **Analogia**: `food_taco_manzo_formaggio_fast_food` (eseguita, lotto_34; FDC170689 "taco with beef, cheese and lettuce", stessa matrice manzo macinato + formaggio + tortilla/guscio di mais fast food). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate` (tortilla di farina arricchita).
-- **Non valutate in questo turno** (lasciate per un prossimo turno, non forzate come varianti: proteina diversa, nutrienti presumibilmente diversi): FDC170334 (BURRITO SUPREME with chicken), FDC170335 (BURRITO SUPREME with steak).
-
 ```
 npm run add-food -- --fdc-id=170735 --food-id=food_burrito_supreme_manzo_taco_bell \
   --name-it="Burrito Supreme con manzo, Taco Bell" \
@@ -136,6 +134,48 @@ npm run add-food -- --fdc-id=170735 --food-id=food_burrito_supreme_manzo_taco_be
 npm run add-food -- --fdc-id=170735 --food-id=food_burrito_supreme_manzo_taco_bell \
   --name-it="Burrito Supreme con manzo, Taco Bell" \
   --matrix-id=burrito_supreme_manzo_taco_bell --matrix-description-it="Burrito con manzo macinato, formaggio, panna acida e salsa, tortilla di farina, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### TACO BELL, BURRITO SUPREME with chicken — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_burrito_supreme_pollo_taco_bell` (nuovo, zero occorrenze). FDC ID 170334 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-burrito-supreme-with-chicken-170334`). **16/17 nutrienti**: energia 179kcal/100g, proteine 9,84g, grassi 6,42g, carboidrati 20,5g, fibra 2,40g, zuccheri ~1,73g (somma zuccheri singoli), calcio 94,0mg, ferro 1,56mg, magnesio 28,0mg, zinco 0,65mg, potassio 264mg, sodio 564mg, folato 48,0µg (64,0µg DFE), B12 0,33µg, vitamina A 4,00µg RAE, selenio 9,60µg (vitamina C non riportata).
+- **Analogia**: `food_taco_manzo_formaggio_fast_food` (stessa matrice fast food messicano, qui pollo invece di manzo). **Categoria dieta**: `meat_fish`. `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=170334 --food-id=food_burrito_supreme_pollo_taco_bell \
+  --name-it="Burrito Supreme con pollo, Taco Bell" \
+  --matrix-id=burrito_supreme_pollo_taco_bell --matrix-description-it="Burrito con pollo, formaggio, panna acida e salsa, tortilla di farina, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170334 --food-id=food_burrito_supreme_pollo_taco_bell \
+  --name-it="Burrito Supreme con pollo, Taco Bell" \
+  --matrix-id=burrito_supreme_pollo_taco_bell --matrix-description-it="Burrito con pollo, formaggio, panna acida e salsa, tortilla di farina, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### TACO BELL, BURRITO SUPREME with steak — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_burrito_supreme_carne_taco_bell` (nuovo, zero occorrenze). FDC ID 170335 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-burrito-supreme-with-steak-170335`). **16/17 nutrienti**: energia 183kcal/100g, proteine 9,13g, grassi 7,27g, carboidrati 20,3g, fibra 2,40g, zuccheri ~1,35g (somma zuccheri singoli), calcio 101mg, ferro 2,00mg, magnesio 27,0mg, zinco 1,38mg, potassio 228mg, sodio 534mg, folato 39,0µg (54,0µg DFE), B12 0,60µg, vitamina A 4,00µg RAE, selenio 10,1µg (vitamina C non riportata).
+- **Analogia**: `food_taco_manzo_formaggio_fast_food` (stessa matrice, qui con carne di manzo a fette "steak" invece di manzo macinato). **Categoria dieta**: `meat_fish`. `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=170335 --food-id=food_burrito_supreme_carne_taco_bell \
+  --name-it="Burrito Supreme con carne di manzo a fette (steak), Taco Bell" \
+  --matrix-id=burrito_supreme_carne_taco_bell --matrix-description-it="Burrito con carne di manzo a fette, formaggio, panna acida e salsa, tortilla di farina, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170335 --food-id=food_burrito_supreme_carne_taco_bell \
+  --name-it="Burrito Supreme con carne di manzo a fette (steak), Taco Bell" \
+  --matrix-id=burrito_supreme_carne_taco_bell --matrix-description-it="Burrito con carne di manzo a fette, formaggio, panna acida e salsa, tortilla di farina, Taco Bell" \
   --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
   --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
 ```
