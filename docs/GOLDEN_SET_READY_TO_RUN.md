@@ -13,6 +13,29 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, juice, orange and apple — preparato 2026-12-19 dal task (380° lotto, priorità C)
+
+- **food_id**: `food_babyfood_succo_arancia_mela` (nuovo, zero occorrenze). FDC ID 171355 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-juice-orange-and-apple-171355`, FDC confermato esplicitamente). **15/17 nutrienti** (mancano fibra e zuccheri totali, non riportati in modo affidabile sulla pagina): energia 43,0kcal/100g, proteine 0,40g, grassi 0,20g, carboidrati 10,1g, calcio 10,0mg, ferro 0,20mg, magnesio 5,00mg, zinco 0,030mg, potassio 138mg, sodio 3,00mg, vitamina C 76,9mg, folato 12,0µg, acido folico 0µg (nessuna fortificazione), B12 0µg, vitamina A 4,00µg RAE, selenio 0,10µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; stesso precedente del 379° lotto per succo baby food). **Categoria dieta**: `plant_non_fruit` (succo, non frutta fresca secondo definizione PRD §4.9). `baseline-cooking-state=raw`. `carotenoid-matrix-state=cooked_or_disrupted` (succo, matrice disgregata). `matrix-category-calcium` omesso (calcio naturale basso, non da matrice vegetale solida).
+
+```
+npm run add-food -- --fdc-id=171355 --food-id=food_babyfood_succo_arancia_mela \
+  --name-it="Succo di arancia e mela per bambini" \
+  --matrix-id=babyfood_succo_arancia_mela --matrix-description-it="Succo misto arancia e mela, bevanda baby food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171355 --food-id=food_babyfood_succo_arancia_mela \
+  --name-it="Succo di arancia e mela per bambini" \
+  --matrix-id=babyfood_succo_arancia_mela --matrix-description-it="Succo misto arancia e mela, bevanda baby food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Babyfood, juice, fruit punch, with calcium — preparato 2026-12-19 dal task (379° lotto, priorità C)
 
 - **food_id**: `food_babyfood_succo_fruttipunch_calcio` (nuovo, zero occorrenze). FDC ID 170984 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-juice-fruit-punch-with-calcium-170984`, FDC confermato esplicitamente nel testo). **17/17 nutrienti**: energia 52,0kcal/100g, proteine 0,20g, grassi 0,10g, carboidrati 12,7g, fibra 0,40g, zuccheri 10,6g, calcio 64,0mg (fortificato), ferro 0,30mg, magnesio 7,00mg, zinco 0,040mg, potassio 86,0mg, sodio 4,00mg, vitamina C 21,2mg, folato 1,00µg, B12 0µg, vitamina A 0µg RAE, selenio 0,10µg. Nessuna voce "fruit punch" semplice (senza calcio) nella checklist USDA: questa è l'unica rappresentante, non una variante.
