@@ -13,6 +13,50 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### TACO BELL, BURRITO SUPREME with beef — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_burrito_supreme_manzo_taco_bell` (nuovo, zero occorrenze). FDC ID 170735 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-burrito-supreme-with-beef-170735`). **16/17 nutrienti**: energia 183kcal/100g, proteine 7,03g, grassi 6,80g, carboidrati 23,4g, fibra 3,70g, zuccheri 2,10g, calcio 90,0mg, ferro 1,82mg, magnesio 23,0mg, zinco 0,88mg, potassio 204mg, sodio 451mg, folato 45,0µg (68,0µg DFE), B12 0,27µg, vitamina A 52,0µg RAE, selenio 10,7µg (vitamina C non riportata).
+- **Analogia**: `food_taco_manzo_formaggio_fast_food` (eseguita, lotto_34; FDC170689 "taco with beef, cheese and lettuce", stessa matrice manzo macinato + formaggio + tortilla/guscio di mais fast food). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate` (tortilla di farina arricchita).
+- **Non valutate in questo turno** (lasciate per un prossimo turno, non forzate come varianti: proteina diversa, nutrienti presumibilmente diversi): FDC170334 (BURRITO SUPREME with chicken), FDC170335 (BURRITO SUPREME with steak).
+
+```
+npm run add-food -- --fdc-id=170735 --food-id=food_burrito_supreme_manzo_taco_bell \
+  --name-it="Burrito Supreme con manzo, Taco Bell" \
+  --matrix-id=burrito_supreme_manzo_taco_bell --matrix-description-it="Burrito con manzo macinato, formaggio, panna acida e salsa, tortilla di farina, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170735 --food-id=food_burrito_supreme_manzo_taco_bell \
+  --name-it="Burrito Supreme con manzo, Taco Bell" \
+  --matrix-id=burrito_supreme_manzo_taco_bell --matrix-description-it="Burrito con manzo macinato, formaggio, panna acida e salsa, tortilla di farina, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### School Lunch, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, frozen — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_pizza_formaggio_tonys_smartpizza_school_lunch` (nuovo, zero occorrenze). FDC ID 170702 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/school-lunch-pizza-tonys-smartpizza-whole-grain-4x6-cheese-pizza-5050-cheese-fro-170702`). **14/17 nutrienti**: energia 233kcal/100g, proteine 12,1g, grassi 7,51g, carboidrati 29,3g, fibra 3,80g, zuccheri 6,76g, calcio 207mg, ferro 2,40mg, magnesio 48,0mg, zinco 1,87mg, potassio 331mg, sodio 400mg, vitamina C 0mg, B12 1,42µg (folato, vitamina A RAE e selenio non riportati esplicitamente: pagina dà solo retinolo 56,0µg e beta-carotene 83,0µg separati).
+- **Analogia**: `food_burrito_fagioli_formaggio_fast_food` (stessa analogia già usata per le altre voci "pizza al formaggio" di questo filone). **Categoria dieta**: `egg_dairy` (solo formaggio, nessuna carne). `baseline-cooking-state=cooked`. `is-fortified-folate` (crosta integrale arricchita, come da precedente School Lunch pizza).
+- **1 ⚠ variante stessa linea, non ricercata separatamente**: FDC170703 (TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese — stessa ricetta con pepperoni, `meat_fish`).
+
+```
+npm run add-food -- --fdc-id=170702 --food-id=food_pizza_formaggio_tonys_smartpizza_school_lunch \
+  --name-it="Pizza al formaggio, crosta integrale, TONY'S SmartPizza, School Lunch, surgelata" \
+  --matrix-id=pizza_formaggio_tonys_smartpizza_school_lunch --matrix-description-it="Pizza al formaggio, crosta integrale 4x6, TONY'S SmartPizza, programma mensa scolastica USA" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170702 --food-id=food_pizza_formaggio_tonys_smartpizza_school_lunch \
+  --name-it="Pizza al formaggio, crosta integrale, TONY'S SmartPizza, School Lunch, surgelata" \
+  --matrix-id=pizza_formaggio_tonys_smartpizza_school_lunch --matrix-description-it="Pizza al formaggio, crosta integrale 4x6, TONY'S SmartPizza, programma mensa scolastica USA" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
 ### POPEYES, Fried Chicken, Mild, Breast, meat and skin with breading — preparato 2026-12-19 dal task (385° lotto, priorità C)
 
 - **food_id**: `food_pollo_fritto_popeyes_mild` (nuovo, zero occorrenze). FDC ID 170353 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/popeyes-fried-chicken-mild-breast-meat-and-skin-with-breading-170353`). **15/17 nutrienti**: energia 274kcal/100g, proteine 21,7g, grassi 16,5g, carboidrati 9,83g, fibra 0,40g, zuccheri 0g, calcio 23,0mg, ferro 0,74mg, magnesio 25,0mg, zinco 0,76mg, potassio 283mg, sodio 540mg, vitamina A 16,0µg RAE, B12 0,36µg, selenio 29,4µg (vitamina C e folato non riportati).
