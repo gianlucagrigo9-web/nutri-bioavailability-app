@@ -12798,6 +12798,116 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### LITTLE CAESARS 14" Original Round Pepperoni Pizza, Regular Crust — preparato 2026-12-19 dal task (378° lotto, priorità C)
+
+- **food_id**: `food_pizza_pepperoni_crosta_regolare_littlecaesars_fastfood` (nuovo, zero occorrenze). FDC ID 172048 "LITTLE CAESARS 14\" Original Round Pepperoni Pizza, Regular Crust" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/172048/wt1/1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **16/17 nutrienti**: energia 273kcal/100g (calcolato da porzione 1 slice/90g), proteine 13,6g, grassi 10,6g, carboidrati 31,0g, fibra 1,7g, zuccheri 3,8g, calcio 210mg, ferro 2,3mg, magnesio 28,0mg, zinco 1,7mg, potassio 178mg, sodio 518mg, vitamina C 0mg, B12 0,52µg, vitamina A 71,0µg RAE, selenio 32,0µg. **Manca**: folato.
+- **Analogia**: `food_salame_raw` (eseguita; pepperoni = salame piccante stagionato, stessa categoria di salume crudo). **Categoria dieta**: `meat_fish` (pepperoni, ingrediente esplicito, vince su formaggio/impasto). `is-heme-iron`, `baseline-cooking-state=cooked` (pizza cotta al forno).
+
+```
+npm run add-food -- --fdc-id=172048 --food-id=food_pizza_pepperoni_crosta_regolare_littlecaesars_fastfood \
+  --name-it="Pizza al pepperoni, crosta regolare, Little Caesars (fast food)" \
+  --matrix-id=pizza_pepperoni_crosta_regolare_littlecaesars --matrix-description-it="Pizza 14 pollici tonda, pepperoni, crosta regolare, catena Little Caesars" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172048 --food-id=food_pizza_pepperoni_crosta_regolare_littlecaesars_fastfood \
+  --name-it="Pizza al pepperoni, crosta regolare, Little Caesars (fast food)" \
+  --matrix-id=pizza_pepperoni_crosta_regolare_littlecaesars --matrix-description-it="Pizza 14 pollici tonda, pepperoni, crosta regolare, catena Little Caesars" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salame_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### LITTLE CAESARS 14" Original Round Meat and Vegetable Pizza, Regular Crust — preparato 2026-12-19 dal task (378° lotto, priorità C)
+
+- **food_id**: `food_pizza_carne_verdure_crosta_regolare_littlecaesars_fastfood` (nuovo, zero occorrenze). FDC ID 172049 "LITTLE CAESARS 14\" Original Round Meat And Vegetable Pizza, Regular Crust" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/172049/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **16/17 nutrienti**: energia 243kcal/100g (calcolato da porzione 1 slice/115g), proteine 12,1g, grassi 11,4g, carboidrati 23,1g, fibra 2,1g, zuccheri 3,7g, calcio 167mg, ferro 2,1mg, magnesio 24,0mg, zinco 1,6mg, potassio 195mg, sodio 578mg, vitamina C 0mg, B12 0,6µg, vitamina A 48µg RAE, selenio 27,1µg. **Manca**: folato.
+- **Analogia**: `food_salsiccia_di_maiale_raw` (eseguita; "meat" non specificato nella descrizione USDA, salsiccia/carne di maiale macinata è il topping più comune per questa linea di prodotto, analogia approssimata e dichiarata come tale). **Categoria dieta**: `meat_fish` (carne, ingrediente esplicito nel nome, vince su verdure/formaggio). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172049 --food-id=food_pizza_carne_verdure_crosta_regolare_littlecaesars_fastfood \
+  --name-it="Pizza con carne e verdure, crosta regolare, Little Caesars (fast food)" \
+  --matrix-id=pizza_carne_verdure_crosta_regolare_littlecaesars --matrix-description-it="Pizza 14 pollici tonda, carne e verdure miste, crosta regolare, catena Little Caesars" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172049 --food-id=food_pizza_carne_verdure_crosta_regolare_littlecaesars_fastfood \
+  --name-it="Pizza con carne e verdure, crosta regolare, Little Caesars (fast food)" \
+  --matrix-id=pizza_carne_verdure_crosta_regolare_littlecaesars --matrix-description-it="Pizza 14 pollici tonda, carne e verdure miste, crosta regolare, catena Little Caesars" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### LITTLE CAESARS 14" Original Round Cheese Pizza, Regular Crust — preparato 2026-12-19 dal task (378° lotto, priorità C)
+
+- **food_id**: `food_pizza_formaggio_crosta_regolare_littlecaesars_fastfood` (nuovo, zero occorrenze). FDC ID 172047 "LITTLE CAESARS 14\" Original Round Cheese Pizza, Regular Crust" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/172047/wt1`, FDC confermato esplicitamente nel testo). **16/17 nutrienti**: energia 265kcal/100g (calcolato da porzione 1 slice/89g), proteine 13,4g, grassi 9,6g, carboidrati 31,5g, fibra 1,7g, zuccheri 4,0g, calcio 233mg, ferro 2,4mg, magnesio 28,0mg, zinco 1,6mg, potassio 170mg, sodio 454mg, vitamina C 0mg, B12 0,4µg, vitamina A 78µg RAE, selenio 31,3µg. **Manca**: folato.
+- **Analogia**: `food_mozzarella` (eseguita; formaggio dominante sulla pizza, nessuna carne dichiarata). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172047 --food-id=food_pizza_formaggio_crosta_regolare_littlecaesars_fastfood \
+  --name-it="Pizza al formaggio, crosta regolare, Little Caesars (fast food)" \
+  --matrix-id=pizza_formaggio_crosta_regolare_littlecaesars --matrix-description-it="Pizza 14 pollici tonda, formaggio, crosta regolare, catena Little Caesars" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172047 --food-id=food_pizza_formaggio_crosta_regolare_littlecaesars_fastfood \
+  --name-it="Pizza al formaggio, crosta regolare, Little Caesars (fast food)" \
+  --matrix-id=pizza_formaggio_crosta_regolare_littlecaesars --matrix-description-it="Pizza 14 pollici tonda, formaggio, crosta regolare, catena Little Caesars" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### KFC, biscuit — preparato 2026-12-19 dal task (378° lotto, priorità C)
+
+- **food_id**: `food_biscotto_kfc_fastfood` (nuovo, zero occorrenze). FDC ID 170339 "KFC, biscuit" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/170339/wt1`, FDC confermato esplicitamente nel testo). **15/17 nutrienti**: energia 357kcal/100g (calcolato da porzione 1 biscuit/49g), proteine 7,55g, grassi 17,1g, carboidrati 43,5g, fibra 2,0g, zuccheri 4,1g, calcio 55mg, ferro 2,9mg, magnesio 15,9mg, zinco 0,51mg, potassio 115mg, sodio 1070mg, folato 81µg, vitamina A 0µg (dichiarato), selenio 15,1µg. **Mancano**: vitamina C, B12 (non riportati dalla fonte).
+- **Analogia**: `food_pane_al_formaggio` (eseguita; prodotto da forno a base di farina con grassi/latticini, analogia approssimata — KFC biscuit è un buttermilk biscuit, non pane al formaggio in senso stretto, ma è il prodotto da forno con componente lattiero-casearia più vicino già classificato). **Categoria dieta**: `egg_dairy` (burro/latticello dichiarati tipicamente in ricetta, nessuna carne). `baseline-cooking-state=cooked`, `is-fortified-folate` (folato 81µg coerente con farina arricchita USA).
+
+```
+npm run add-food -- --fdc-id=170339 --food-id=food_biscotto_kfc_fastfood \
+  --name-it="Biscotto KFC (fast food)" \
+  --matrix-id=biscotto_kfc_fastfood --matrix-description-it="Biscotto da forno tipo buttermilk, catena fast food KFC" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pane_al_formaggio \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170339 --food-id=food_biscotto_kfc_fastfood \
+  --name-it="Biscotto KFC (fast food)" \
+  --matrix-id=biscotto_kfc_fastfood --matrix-description-it="Biscotto da forno tipo buttermilk, catena fast food KFC" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pane_al_formaggio \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+
+### Babyfood, juice, apple — preparato 2026-12-19 dal task (378° lotto, priorità C)
+
+- **food_id**: `food_succo_mela_babyfood` (nuovo, zero occorrenze). FDC ID 170959 "Babyfood, juice, apple" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-juice-apple-170959`, FDC confermato esplicitamente nel testo). **17/17 nutrienti**: energia 47,0kcal/100g, proteine 0g, grassi 0,10g, carboidrati 11,7g, fibra 0,10g, zuccheri 10,7g, calcio 4,00mg, ferro 0,57mg, magnesio 3,00mg, zinco 0,030mg, potassio 91,0mg, sodio 8,00mg, vitamina C 57,9mg, folato 0µg, B12 0µg, vitamina A 1,00µg RAE, selenio 0,10µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; stesso prodotto, versione per l'infanzia). **Categoria dieta**: `plant_non_fruit` (succo, non frutta fresca secondo la definizione restrittiva PRD §4.9). `baseline-cooking-state=raw`, `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=170959 --food-id=food_succo_mela_babyfood \
+  --name-it="Succo di mela per l'infanzia (babyfood)" \
+  --matrix-id=succo_mela_babyfood --matrix-description-it="Succo di mela per bambini, bevanda baby food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170959 --food-id=food_succo_mela_babyfood \
+  --name-it="Succo di mela per l'infanzia (babyfood)" \
+  --matrix-id=succo_mela_babyfood --matrix-description-it="Succo di mela per bambini, bevanda baby food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### KFC, Popcorn Chicken — preparato 2026-12-19 dal task (377° lotto, priorità C)
 
 - **food_id**: `food_pollo_popcorn_kfc_fastfood` (nuovo, zero occorrenze). FDC ID 170737 "KFC, Popcorn Chicken" (**SR Legacy**, pagina `getfoodfacts.com/food/kfc-popcorn-chicken-170737` dedicata, FDC confermato esplicitamente). **14/17 nutrienti**: energia 351kcal/100g, proteine 17,7g, grassi 21,7g, carboidrati 21,2g, fibra 1,00g, zuccheri 0g, calcio 32,0mg, ferro 1,42mg, magnesio 28,0mg, zinco 0,98mg, potassio 288mg, sodio 1140mg, B12 0,14µg, selenio 26,1µg. **Mancanti**: vitamina C, folato DFE, vitamina A (non riportati dalla fonte).
