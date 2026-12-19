@@ -13,6 +13,29 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, juice, orange and apricot — preparato 2026-12-19 dal task (380° lotto, priorità C)
+
+- **food_id**: `food_babyfood_succo_arancia_albicocca` (nuovo, zero occorrenze). FDC ID 170961 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-juice-orange-and-apricot-170961`, FDC confermato esplicitamente). **16/17 nutrienti** (manca zucchero, non dichiarato): energia 46,0kcal/100g, proteine 0,80g, grassi 0,10g, carboidrati 10,9g, fibra 0,10g, calcio 6,00mg, ferro 0,38mg, magnesio 7,00mg, zinco 0,040mg, potassio 199mg, sodio 6,00mg, vitamina C 85,9mg, folato 20,0µg, acido folico 0µg (nessuna fortificazione), B12 0µg, vitamina A 11,0µg RAE, selenio 0,10µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; stesso precedente per succhi baby food). **Categoria dieta**: `plant_non_fruit` (succo, non frutta fresca). `baseline-cooking-state=raw`. `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=170961 --food-id=food_babyfood_succo_arancia_albicocca \
+  --name-it="Succo di arancia e albicocca per bambini" \
+  --matrix-id=babyfood_succo_arancia_albicocca --matrix-description-it="Succo misto arancia e albicocca, bevanda baby food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170961 --food-id=food_babyfood_succo_arancia_albicocca \
+  --name-it="Succo di arancia e albicocca per bambini" \
+  --matrix-id=babyfood_succo_arancia_albicocca --matrix-description-it="Succo misto arancia e albicocca, bevanda baby food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Babyfood, juice, orange and apple and banana — preparato 2026-12-19 dal task (380° lotto, priorità C)
 
 - **food_id**: `food_babyfood_succo_arancia_mela_banana` (nuovo, zero occorrenze). FDC ID 170960 (**SR Legacy**, confermato dal link USDA esplicito sulla pagina `whatyoueat.io/foods/170960`, categoria USDA "Baby Foods" coerente con la checklist). **17/17 nutrienti**: energia 47,0kcal/100g, proteine 0,40g, grassi 0,10g, carboidrati 11,5g, fibra 0,10g, zuccheri 10,0g, calcio 5,00mg, ferro 0,35mg, magnesio 6,00mg, zinco 0,030mg, potassio 134mg, sodio 0mg, vitamina C 32,1mg, folato 10,0µg, acido folico 0µg (nessuna fortificazione), B12 0µg, vitamina A 1,00µg RAE, selenio 0,10µg.
