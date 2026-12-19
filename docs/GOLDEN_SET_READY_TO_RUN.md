@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, RANCH SNACK WRAP, Crispy — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_ranch_snack_wrap_crispy` (nuovo, zero occorrenze). FDC ID 170777 (confermato, `getfoodfacts.com/food/mcdonalds-ranch-snack-wrap-crispy-170777`, SR Legacy). **15/17 nutrienti** (mancano acido folico separato, B12): energia 275kcal/100g, proteine 11,5g, grassi 15,1g, carboidrati 23,2g, fibra 1,30g, zuccheri 2,48g, calcio 88,0mg, ferro 1,47mg, magnesio 19,0mg, zinco 0,72mg, potassio 173mg, sodio 607mg, vitamina C 0,30mg, folato 36,0µg, vitamina A 24,0µg RAE, selenio 19,2µg.
+- **Analogia**: `food_pollo_fritto_fast_food` (pollo impanato e fritto fast food, stessa matrice). **Categoria dieta**: `meat_fish` (pollo). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=170777 --food-id=food_mcdonalds_ranch_snack_wrap_crispy \
+  --name-it="Ranch Snack Wrap Crispy McDonald's, tortilla con pollo croccante e salsa ranch (fast food)" \
+  --matrix-id=mcdonalds_ranch_snack_wrap_crispy --matrix-description-it="Tortilla con striscia di pollo impanata e fritta, lattuga e salsa ranch, fast food USDA SR Legacy" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_fritto_fast_food \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170777 --food-id=food_mcdonalds_ranch_snack_wrap_crispy \
+  --name-it="Ranch Snack Wrap Crispy McDonald's, tortilla con pollo croccante e salsa ranch (fast food)" \
+  --matrix-id=mcdonalds_ranch_snack_wrap_crispy --matrix-description-it="Tortilla con striscia di pollo impanata e fritta, lattuga e salsa ranch, fast food USDA SR Legacy" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_fritto_fast_food \
+  --diet-category=meat_fish --apply
+```
+
+---
 ### McDONALD'S, Hotcakes and Sausage — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_hotcakes_sausage` (nuovo, zero occorrenze — distinto da `food_mcdonalds_hotcakesplain` FDC173299 già presente). FDC ID 173310 (confermato, `getfoodfacts.com/food/mcdonalds-hotcakes-and-sausage-173310`, SR Legacy). **14/17 nutrienti** (mancano acido folico separato, vitamina A, selenio): energia 294kcal/100g, proteine 7,81g, grassi 12,5g, carboidrati 37,5g, fibra 1,60g, zuccheri 7,29g, calcio 78,0mg, ferro 1,41mg, magnesio 14,0mg, zinco 0,50mg, potassio 148mg, sodio 484mg, vitamina C 0mg, folato 54,0µg, B12 0,14µg.
