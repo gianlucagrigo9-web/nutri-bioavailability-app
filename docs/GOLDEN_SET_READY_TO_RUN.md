@@ -13,6 +13,154 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### POPEYES, Fried Chicken, Mild, Breast, meat and skin with breading — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_pollo_fritto_popeyes_mild` (nuovo, zero occorrenze). FDC ID 170353 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/popeyes-fried-chicken-mild-breast-meat-and-skin-with-breading-170353`). **15/17 nutrienti**: energia 274kcal/100g, proteine 21,7g, grassi 16,5g, carboidrati 9,83g, fibra 0,40g, zuccheri 0g, calcio 23,0mg, ferro 0,74mg, magnesio 25,0mg, zinco 0,76mg, potassio 283mg, sodio 540mg, vitamina A 16,0µg RAE, B12 0,36µg, selenio 29,4µg (vitamina C e folato non riportati).
+- **Analogia**: `food_pollo_fritto_fast_food` (eseguita, lotto_34; FDC170718 "chicken, breaded and fried, boneless pieces, plain", stessa matrice pollo impanato fritto). **Categoria dieta**: `meat_fish`. `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate` (impanatura in farina arricchita, come da precedente).
+- **Rappresenta la famiglia "Popeyes Fried Chicken Mild"**: stessa ricetta, varia solo il taglio anatomico e la frazione pelle/impanatura — **8 ⚠ varianti non ricercate separatamente**: FDC170748 (Breast, meat only), FDC170354 (Drumstick, meat+skin+breading), FDC170749 (Drumstick, meat only), FDC170350 (Skin and Breading soltanto), FDC170750 (Thigh, meat+skin+breading), FDC170351 (Thigh, meat only), FDC170751 (Wing, meat+skin+breading), FDC170352 (Wing, meat only).
+
+```
+npm run add-food -- --fdc-id=170353 --food-id=food_pollo_fritto_popeyes_mild \
+  --name-it="Pollo fritto impanato, Popeyes, gusto delicato, petto con pelle e impanatura" \
+  --matrix-id=pollo_fritto_popeyes_mild --matrix-description-it="Pollo fritto impanato fast food, Popeyes, gusto delicato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fritto_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170353 --food-id=food_pollo_fritto_popeyes_mild \
+  --name-it="Pollo fritto impanato, Popeyes, gusto delicato, petto con pelle e impanatura" \
+  --matrix-id=pollo_fritto_popeyes_mild --matrix-description-it="Pollo fritto impanato fast food, Popeyes, gusto delicato" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fritto_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### POPEYES, Coleslaw — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_insalata_coleslaw_popeyes_fast_food` (nuovo, zero occorrenze). FDC ID 172087 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/popeyes-coleslaw-172087`). **15/17 nutrienti**: energia 161kcal/100g, proteine 0,98g, grassi 11,2g, carboidrati 14,1g, fibra 1,70g, zuccheri 10,8g, calcio 31,0mg, ferro 0,23mg, magnesio 7,00mg, zinco 0,12mg, potassio 118mg, sodio 218mg, vitamina C 14,7mg, vitamina A 56,0µg RAE, B12 0µg (folato e selenio non riportati).
+- **Analogia**: `food_salsa_coleslaw` (eseguita, lotto_74; FDC169056 "Salad dressing, coleslaw", stessa matrice condimento a base di maionese). **Categoria dieta**: `egg_dairy` (maionese nel condimento, nessuna carne; vegetariano sì, vegano no). `baseline-cooking-state=raw` (insalata fredda).
+
+```
+npm run add-food -- --fdc-id=172087 --food-id=food_insalata_coleslaw_popeyes_fast_food \
+  --name-it="Insalata di cavolo (coleslaw), Popeyes" \
+  --matrix-id=insalata_coleslaw_popeyes --matrix-description-it="Insalata di cavolo cruda con condimento a base di maionese, Popeyes" \
+  --baseline-cooking-state=raw --analogy-food-id=food_salsa_coleslaw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172087 --food-id=food_insalata_coleslaw_popeyes_fast_food \
+  --name-it="Insalata di cavolo (coleslaw), Popeyes" \
+  --matrix-id=insalata_coleslaw_popeyes --matrix-description-it="Insalata di cavolo cruda con condimento a base di maionese, Popeyes" \
+  --baseline-cooking-state=raw --analogy-food-id=food_salsa_coleslaw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+### SUBWAY, SUBWAY CLUB sub on white bread with lettuce and tomato — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_panino_sub_club_misto_fast_food` (nuovo, zero occorrenze). FDC ID 170307 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/subway-subway-club-sub-on-white-bread-with-lettuce-and-tomato-170307`). **17/17 nutrienti**: energia 146kcal/100g, proteine 10,7g, grassi 2,42g, carboidrati 20,4g, fibra 1,40g, zuccheri 3,19g, calcio 153mg, ferro 1,93mg, magnesio 22,0mg, zinco 1,18mg, potassio 265mg, sodio 348mg, vitamina C 0,80mg, folato 65,0µg, B12 0,20µg, vitamina A 2,00µg RAE, selenio 16,8µg.
+- **Analogia**: `food_sandwich_sub_affettati_fast_food` (eseguita, lotto_34; FDC170696 "submarine sandwich, cold cut", stessa matrice panino sub con affettati, lattuga e pomodoro su pane bianco). **Categoria dieta**: `meat_fish` (tacchino, prosciutto, roast beef). `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate` (pane bianco arricchito).
+
+```
+npm run add-food -- --fdc-id=170307 --food-id=food_panino_sub_club_misto_fast_food \
+  --name-it="Panino sub Subway Club (tacchino, prosciutto, roast beef), lattuga e pomodoro, pane bianco" \
+  --matrix-id=panino_sub_club_misto --matrix-description-it="Panino sub con affettati misti (tacchino, prosciutto, roast beef), lattuga e pomodoro, pane bianco (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170307 --food-id=food_panino_sub_club_misto_fast_food \
+  --name-it="Panino sub Subway Club (tacchino, prosciutto, roast beef), lattuga e pomodoro, pane bianco" \
+  --matrix-id=panino_sub_club_misto --matrix-description-it="Panino sub con affettati misti (tacchino, prosciutto, roast beef), lattuga e pomodoro, pane bianco (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### SUBWAY, turkey breast sub on white bread with lettuce and tomato — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_panino_sub_tacchino_fast_food` (nuovo, zero occorrenze). FDC ID 170711 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/subway-turkey-breast-sub-on-white-bread-with-lettuce-and-tomato-170711`). **17/17 nutrienti**: energia 147kcal/100g, proteine 9,12g, grassi 2,31g, carboidrati 22,4g, fibra 1,30g, zuccheri 3,09g, calcio 169mg, ferro 1,84mg, magnesio 23,0mg, zinco 0,66mg, potassio 253mg, sodio 317mg, vitamina C 1,20mg, folato 66,0µg, B12 0,12µg, vitamina A 2,00µg RAE, selenio 17,0µg.
+- **Analogia**: `food_sandwich_sub_affettati_fast_food` (stessa matrice). **Categoria dieta**: `meat_fish`. `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=170711 --food-id=food_panino_sub_tacchino_fast_food \
+  --name-it="Panino sub Subway al petto di tacchino, lattuga e pomodoro, pane bianco" \
+  --matrix-id=panino_sub_tacchino --matrix-description-it="Panino sub con petto di tacchino affettato, lattuga e pomodoro, pane bianco (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170711 --food-id=food_panino_sub_tacchino_fast_food \
+  --name-it="Panino sub Subway al petto di tacchino, lattuga e pomodoro, pane bianco" \
+  --matrix-id=panino_sub_tacchino --matrix-description-it="Panino sub con petto di tacchino affettato, lattuga e pomodoro, pane bianco (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### SUBWAY, tuna sub on white bread with lettuce and tomato — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_panino_sub_tonno_fast_food` (nuovo, zero occorrenze). FDC ID 170316 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/subway-tuna-sub-on-white-bread-with-lettuce-and-tomato-170316`). **17/17 nutrienti**: energia 221kcal/100g, proteine 12,3g, grassi 12,0g, carboidrati 15,9g, fibra 0,70g, zuccheri 1,93g, calcio 136mg, ferro 1,57mg, magnesio 22,0mg, zinco 0,67mg, potassio 177mg, sodio 329mg, vitamina C 0mg, folato 51,0µg, B12 1,06µg, vitamina A 11,0µg RAE, selenio 39,2µg.
+- **Analogia**: `food_tonno_in_scatola_acqua` (eseguita, lotto_12; FDC171986, stessa matrice tonno, qui condito con maionese e su pane bianco arricchito). **Categoria dieta**: `meat_fish` (pesce). `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate` (pane arricchito, a differenza del solo tonno in scatola).
+
+```
+npm run add-food -- --fdc-id=170316 --food-id=food_panino_sub_tonno_fast_food \
+  --name-it="Panino sub Subway al tonno, lattuga e pomodoro, pane bianco" \
+  --matrix-id=panino_sub_tonno --matrix-description-it="Panino sub con insalata di tonno e maionese, lattuga e pomodoro, pane bianco (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tonno_in_scatola_acqua \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170316 --food-id=food_panino_sub_tonno_fast_food \
+  --name-it="Panino sub Subway al tonno, lattuga e pomodoro, pane bianco" \
+  --matrix-id=panino_sub_tonno --matrix-description-it="Panino sub con insalata di tonno e maionese, lattuga e pomodoro, pane bianco (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tonno_in_scatola_acqua \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### SUBWAY, meatball marinara sub on white bread (no toppings) — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_panino_sub_polpette_marinara_fast_food` (nuovo, zero occorrenze). FDC ID 170708 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/subway-meatball-marinara-sub-on-white-bread-no-toppings-170708`). **17/17 nutrienti**: energia 219kcal/100g, proteine 9,77g, grassi 8,45g, carboidrati 26,0g, fibra 2,10g, zuccheri 4,98g, calcio 176mg, ferro 2,32mg, magnesio 29,0mg, zinco 1,19mg, potassio 275mg, sodio 437mg, vitamina C 0,40mg, folato 79,0µg, B12 0,55µg, vitamina A 15,0µg RAE, selenio 13,8µg.
+- **Analogia**: `food_sandwich_sub_affettati_fast_food` (stessa matrice panino sub su pane bianco, qui con polpette di manzo e sugo al pomodoro invece di affettati). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=170708 --food-id=food_panino_sub_polpette_marinara_fast_food \
+  --name-it="Panino sub Subway polpette al sugo marinara, pane bianco" \
+  --matrix-id=panino_sub_polpette_marinara --matrix-description-it="Panino sub con polpette di manzo e sugo marinara, pane bianco, senza condimenti (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170708 --food-id=food_panino_sub_polpette_marinara_fast_food \
+  --name-it="Panino sub Subway polpette al sugo marinara, pane bianco" \
+  --matrix-id=panino_sub_polpette_marinara --matrix-description-it="Panino sub con polpette di manzo e sugo marinara, pane bianco, senza condimenti (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### SUBWAY, sweet onion chicken teriyaki sub on white bread with lettuce, tomato and sweet onion sauce — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_panino_sub_pollo_teriyaki_fast_food` (nuovo, zero occorrenze). FDC ID 170705 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/subway-sweet-onion-chicken-teriyaki-sub-on-white-bread-with-lettuce-tomato-and-s-170705`). **17/17 nutrienti**: energia 155kcal/100g, proteine 10,9g, grassi 2,37g, carboidrati 22,5g, fibra 1,20g, zuccheri 6,06g, calcio 142mg, ferro 1,52mg, magnesio 23,0mg, zinco 0,64mg, potassio 285mg, sodio 305mg, vitamina C 1,10mg, folato 58,0µg, B12 0,11µg, vitamina A 3,00µg RAE, selenio 15,4µg.
+- **Analogia**: `food_sandwich_sub_affettati_fast_food` (stessa matrice panino sub su pane bianco, qui con pollo teriyaki invece di affettati). **Categoria dieta**: `meat_fish` (pollo). `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=170705 --food-id=food_panino_sub_pollo_teriyaki_fast_food \
+  --name-it="Panino sub Subway pollo teriyaki, cipolla dolce, lattuga e pomodoro, pane bianco" \
+  --matrix-id=panino_sub_pollo_teriyaki --matrix-description-it="Panino sub con pollo teriyaki, salsa di cipolla dolce, lattuga e pomodoro, pane bianco (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170705 --food-id=food_panino_sub_pollo_teriyaki_fast_food \
+  --name-it="Panino sub Subway pollo teriyaki, cipolla dolce, lattuga e pomodoro, pane bianco" \
+  --matrix-id=panino_sub_pollo_teriyaki --matrix-description-it="Panino sub con pollo teriyaki, salsa di cipolla dolce, lattuga e pomodoro, pane bianco (fast food)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
 ### Pizza, cheese topping, regular crust, frozen, cooked — preparato 2026-12-19 dal task (384° lotto, priorità C, da USDA_CHECKLIST.csv)
 
 - **food_id**: `food_pizza_formaggio_surgelata_crosta_regolare` (nuovo, zero occorrenze). FDC ID 170317 (SR Legacy, confermato per corrispondenza URL `tools.myfooddata.com/nutrition-facts/170317/wt1`). **17/17 nutrienti**: energia 263kcal/100g, proteine 10,4g, grassi 12,2g, carboidrati 29,0g, fibra 2,2g, zuccheri 3,6g, calcio 179mg, ferro 2,2mg, magnesio 23,0mg, zinco 1,4mg, potassio 152mg, sodio 447mg, vitamina C 1,20mg, folato 38,0µg, B12 0,78µg, vitamina A 66,0µg RAE, selenio 21,5µg.
