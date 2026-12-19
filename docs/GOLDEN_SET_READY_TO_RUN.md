@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, ravioli, cheese filled, with tomato sauce — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_babyfood_ravioli_formaggio_pomodoro` (nuovo, zero occorrenze). FDC ID 172257 (confermato, `getfoodfacts.com/food/babyfood-ravioli-cheese-filled-with-tomato-sauce-172257`, SR Legacy). **17/17 nutrienti**: energia 99,0kcal/100g, proteine 3,60g, grassi 2,20g, carboidrati 16,3g, fibra 0,10g, zuccheri 0,59g, calcio 54,0mg, ferro 0,80mg, magnesio 7,00mg, zinco 0,35mg, potassio 32,0mg, sodio 282mg, vitamina C 0,10mg, folato 36,0µg, acido folico 0µg, B12 0,050µg, vitamina A 51,0µg RAE, selenio 13,4µg.
+- **Analogia**: `food_ravioli_al_formaggio_in_scatola` (ravioli ripieni di formaggio in scatola, stessa matrice). **Categoria dieta**: `egg_dairy` (ripieno di formaggio, nessuna carne).
+
+```
+npm run add-food -- --fdc-id=172257 --food-id=food_babyfood_ravioli_formaggio_pomodoro \
+  --name-it="Ravioli al formaggio con salsa di pomodoro per bambini (baby food)" \
+  --matrix-id=babyfood_ravioli_formaggio_pomodoro --matrix-description-it="Ravioli ripieni di formaggio con salsa di pomodoro per alimentazione infantile, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ravioli_al_formaggio_in_scatola \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172257 --food-id=food_babyfood_ravioli_formaggio_pomodoro \
+  --name-it="Ravioli al formaggio con salsa di pomodoro per bambini (baby food)" \
+  --matrix-id=babyfood_ravioli_formaggio_pomodoro --matrix-description-it="Ravioli ripieni di formaggio con salsa di pomodoro per alimentazione infantile, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_ravioli_al_formaggio_in_scatola \
+  --diet-category=egg_dairy --apply
+```
+
+---
 ### McDONALD'S, Side Salad — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_side_salad` (nuovo, zero occorrenze). FDC ID 172074 (confermato, `getfoodfacts.com/food/mcdonalds-side-salad-172074`, SR Legacy). **13/17 nutrienti** (mancano magnesio, zinco, acido folico separato, vitamina A, selenio): energia 20,0kcal/100g, proteine 1,03g, grassi 0,19g, carboidrati 4,30g, fibra 1,60g, zuccheri 2,24g, calcio 24,0mg, ferro 0,65mg, potassio 220mg, sodio 12,0mg, vitamina C 15,7mg, folato 57,0µg, B12 0µg.
