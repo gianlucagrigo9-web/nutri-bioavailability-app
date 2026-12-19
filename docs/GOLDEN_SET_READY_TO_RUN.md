@@ -13,6 +13,426 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### TACO BELL, Nachos — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_nachos_taco_bell` (nuovo, zero occorrenze). FDC ID 170336 (SR Legacy, confermato esplicitamente su `foodstruct.com/food/tacobell-nachos`, link a `fdc.nal.usda.gov/food-details/170336`). **16/17 nutrienti**: energia 350kcal/100g, proteine 4,3g, grassi 22,0g, carboidrati 35,0g, fibra 3,2g, zuccheri 2,2g, calcio 63,0mg, ferro 0,75mg, magnesio 42,0mg, zinco 0,86mg, potassio 362mg, sodio 313mg, vitamina C 0mg, folato 10,0µg, B12 0,07µg, vitamina A 5,0µg RAE, selenio 8,6µg. **Manca**: acido folico separato.
+- **Analogia**: `food_nachos_manzo_fast_food` (eseguita, lotto_34; stessa matrice nachos fast food con manzo e formaggio). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate` (chips di mais arricchite).
+
+```
+npm run add-food -- --fdc-id=170336 --food-id=food_nachos_taco_bell \
+  --name-it="Nachos, Taco Bell (fast food)" \
+  --matrix-id=nachos_taco_bell --matrix-description-it="Nachos con manzo macinato, formaggio fuso, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nachos_manzo_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170336 --food-id=food_nachos_taco_bell \
+  --name-it="Nachos, Taco Bell (fast food)" \
+  --matrix-id=nachos_taco_bell --matrix-description-it="Nachos con manzo macinato, formaggio fuso, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nachos_manzo_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### TACO BELL, Nachos Supreme — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_nachos_supreme_taco_bell` (nuovo, zero occorrenze). FDC ID 170337 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-nachos-supreme-170337`). **16/17 nutrienti**: energia 223kcal/100g, proteine 6,21g, grassi 12,5g, carboidrati 21,4g, fibra 3,70g, zuccheri 1,63g, calcio 47,0mg, ferro 1,01mg, magnesio 33,0mg, zinco 1,05mg, potassio 298mg, sodio 348mg, vitamina C 0mg, folato 14,0µg, B12 0,31µg, vitamina A 42,0µg RAE, selenio 8,10µg. **Manca**: acido folico separato.
+- **Analogia**: `food_nachos_manzo_fast_food` (eseguita, lotto_34; stessa matrice, qui con panna acida e fagioli in più). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=170337 --food-id=food_nachos_supreme_taco_bell \
+  --name-it="Nachos Supreme, Taco Bell (fast food)" \
+  --matrix-id=nachos_supreme_taco_bell --matrix-description-it="Nachos con manzo, formaggio, panna acida e fagioli, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nachos_manzo_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170337 --food-id=food_nachos_supreme_taco_bell \
+  --name-it="Nachos Supreme, Taco Bell (fast food)" \
+  --matrix-id=nachos_supreme_taco_bell --matrix-description-it="Nachos con manzo, formaggio, panna acida e fagioli, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_nachos_manzo_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### WENDY'S, CLASSIC SINGLE Hamburger, with cheese — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_hamburger_singolo_formaggio_classic_wendys` (nuovo, zero occorrenze). FDC ID 170322 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/wendys-classic-single-hamburger-with-cheese-170322`). **13/17 nutrienti**: energia 221kcal/100g, proteine 14,9g, grassi 11,6g, carboidrati 14,2g, fibra 1,40g, calcio 75,0mg, ferro 2,34mg, magnesio 19,0mg, zinco 2,58mg, potassio 187mg, sodio 476mg, vitamina C 0,50mg, B12 1,54µg, selenio 19,1µg. **Mancano**: zuccheri totali (solo zuccheri singoli), folato, acido folico, vitamina A.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa matrice hamburger fast food con condimenti, qui con formaggio). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=cooked`. `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=170322 --food-id=food_hamburger_singolo_formaggio_classic_wendys \
+  --name-it="Hamburger Classic Single con formaggio, Wendy's" \
+  --matrix-id=hamburger_singolo_formaggio_classic_wendys --matrix-description-it="Hamburger con patty singolo di manzo e formaggio, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170322 --food-id=food_hamburger_singolo_formaggio_classic_wendys \
+  --name-it="Hamburger Classic Single con formaggio, Wendy's" \
+  --matrix-id=hamburger_singolo_formaggio_classic_wendys --matrix-description-it="Hamburger con patty singolo di manzo e formaggio, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+### WENDY'S, Frosty Dairy Dessert — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_dessert_latte_frosty_wendys` (nuovo, zero occorrenze). FDC ID 170326 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/wendys-frosty-dairy-dessert-170326`). **13/17 nutrienti**: energia 132kcal/100g, proteine 3,49g, grassi 2,60g, carboidrati 23,6g, fibra 3,30g, calcio 128mg, ferro 1,04mg, magnesio 20,0mg, zinco 0,44mg, potassio 185mg, sodio 98,0mg, vitamina C 0mg, B12 0,59µg, selenio 3,30µg. **Mancano**: zuccheri totali (solo zuccheri singoli), folato, acido folico, vitamina A.
+- **Analogia**: `food_milkshake_cioccolato` (eseguita; stessa matrice dessert al latte congelato/frullato). **Categoria dieta**: `egg_dairy` (dessert lattiero-caseario, nessuna carne). `baseline-cooking-state=raw`.
+
+```
+npm run add-food -- --fdc-id=170326 --food-id=food_dessert_latte_frosty_wendys \
+  --name-it="Frosty Dairy Dessert, Wendy's" \
+  --matrix-id=dessert_latte_frosty_wendys --matrix-description-it="Dessert al latte semi-congelato, Frosty, Wendy's" \
+  --baseline-cooking-state=raw --analogy-food-id=food_milkshake_cioccolato \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170326 --food-id=food_dessert_latte_frosty_wendys \
+  --name-it="Frosty Dairy Dessert, Wendy's" \
+  --matrix-id=dessert_latte_frosty_wendys --matrix-description-it="Dessert al latte semi-congelato, Frosty, Wendy's" \
+  --baseline-cooking-state=raw --analogy-food-id=food_milkshake_cioccolato \
+  --diet-category=egg_dairy --apply
+```
+
+---
+### Yogurt parfait, lowfat, with fruit and granola — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_yogurt_parfait_frutta_granola_fastfood` (nuovo, zero occorrenze). FDC ID 170355 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/yogurt-parfait-lowfat-with-fruit-and-granola-170355`). **17/17 nutrienti**: energia 84,0kcal/100g, proteine 3,36g, grassi 1,01g, carboidrati 15,9g, fibra 1,10g, zuccheri 11,7g, calcio 105mg, ferro 0,49mg, magnesio 17,0mg, zinco 0,89mg, potassio 189mg, sodio 49,0mg, vitamina C 14,3mg, folato 51,0µg (77,0µg DFE), acido folico 38,0µg, B12 0,88µg, vitamina A 30,0µg RAE, selenio 3,90µg.
+- **Analogia**: `food_yogurt_frutta_magro` (eseguita; stessa matrice yogurt magro con frutta, qui con granola). **Categoria dieta**: `egg_dairy` (yogurt, nessuna carne). `baseline-cooking-state=raw`. `is-fortified-folate` (acido folico 38µg su 51µg totali, da cereali/granola arricchiti).
+
+```
+npm run add-food -- --fdc-id=170355 --food-id=food_yogurt_parfait_frutta_granola_fastfood \
+  --name-it="Yogurt parfait magro con frutta e granola (fast food)" \
+  --matrix-id=yogurt_parfait_frutta_granola_fastfood --matrix-description-it="Yogurt magro a strati con frutta e granola, fast food" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_frutta_magro \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170355 --food-id=food_yogurt_parfait_frutta_granola_fastfood \
+  --name-it="Yogurt parfait magro con frutta e granola (fast food)" \
+  --matrix-id=yogurt_parfait_frutta_granola_fastfood --matrix-description-it="Yogurt magro a strati con frutta e granola, fast food" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_frutta_magro \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+### WENDY'S, Ultimate Chicken Grill Sandwich — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_panino_pollo_grigliato_ultimate_wendys` (nuovo, zero occorrenze). FDC ID 170724 (SR Legacy, confermato esplicitamente su `foodstruct.com/food/wendys-ultimatechickengrillsandwich`, link a `fdc.nal.usda.gov/food-details/170724`). **16/17 nutrienti**: energia 179kcal/100g, proteine 14,7g, grassi 5,0g, carboidrati 18,9g, fibra 1,1g, zuccheri 0g, calcio 25,0mg, ferro 1,6mg, magnesio 24,0mg, zinco 0,57mg, potassio 221mg, sodio 427mg, vitamina C 1,1mg, folato 0µg, B12 0,33µg, vitamina A 0µg RAE, selenio 31,0µg. **Manca**: acido folico separato.
+- **Analogia**: `food_panino_pollo_originale_bk_fast_food` (eseguita, lotto_95; stessa matrice panino di pollo con pane fast food — nota: l'analogia è fritta/impanata, qui il pollo è grigliato, quindi grasso atteso più basso, coerente con i 5,0g trovati). **Categoria dieta**: `meat_fish` (pollo). `baseline-cooking-state=cooked`. `is-heme-iron`. Folato 0µg → nessuna fortificazione rilevabile.
+
+```
+npm run add-food -- --fdc-id=170724 --food-id=food_panino_pollo_grigliato_ultimate_wendys \
+  --name-it="Panino Ultimate Chicken Grill, Wendy's" \
+  --matrix-id=panino_pollo_grigliato_ultimate_wendys --matrix-description-it="Panino con petto di pollo grigliato, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_originale_bk_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170724 --food-id=food_panino_pollo_grigliato_ultimate_wendys \
+  --name-it="Panino Ultimate Chicken Grill, Wendy's" \
+  --matrix-id=panino_pollo_grigliato_ultimate_wendys --matrix-description-it="Panino con petto di pollo grigliato, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_originale_bk_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+### WENDY'S, Double Stack, with cheese — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_hamburger_doppio_stack_formaggio_wendys` (nuovo, zero occorrenze). FDC ID 170784 (SR Legacy, confermato esplicitamente su `foodstruct.com/food/wendys-doublestack-withcheese`, link a `fdc.nal.usda.gov/food-details/170784`). **12/17 nutrienti**: energia 285kcal/100g, proteine 18,5g, grassi 16,6g, carboidrati 15,4g, fibra 0g, zuccheri 3,9g, calcio 73,0mg, ferro 2,8mg, magnesio 21,0mg, zinco 3,4mg, potassio 258mg, sodio 477mg, selenio 0µg. **Mancano**: vitamina C, folato, acido folico, B12, vitamina A.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa matrice hamburger fast food, qui doppio patty con formaggio). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=cooked`. `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=170784 --food-id=food_hamburger_doppio_stack_formaggio_wendys \
+  --name-it="Hamburger Double Stack con formaggio, Wendy's" \
+  --matrix-id=hamburger_doppio_stack_formaggio_wendys --matrix-description-it="Hamburger con doppio patty di manzo e formaggio, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170784 --food-id=food_hamburger_doppio_stack_formaggio_wendys \
+  --name-it="Hamburger Double Stack con formaggio, Wendy's" \
+  --matrix-id=hamburger_doppio_stack_formaggio_wendys --matrix-description-it="Hamburger con doppio patty di manzo e formaggio, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+### WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, single — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_hamburger_dave_single_wendys` (nuovo, zero occorrenze). FDC ID 170772 (SR Legacy, confermato esplicitamente su `foodstruct.com/food/wendys-daveshotnjuicy1-4lb-single`, link a `fdc.nal.usda.gov/food-details/170772`). **16/17 nutrienti**: energia 268kcal/100g, proteine 13,7g, grassi 15,8g, carboidrati 17,7g, fibra 1,1g, zuccheri 4,5g, calcio 73,0mg, ferro 2,3mg, magnesio 18,0mg, zinco 2,3mg, potassio 208mg, sodio 473mg, vitamina C 1,1mg, folato 0µg, B12 0,93µg, vitamina A 50,0µg RAE, selenio 17,0µg. **Manca**: acido folico separato.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa matrice hamburger fast food con condimenti). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=cooked`. `is-heme-iron`. Folato 0µg → nessuna fortificazione rilevabile.
+
+```
+npm run add-food -- --fdc-id=170772 --food-id=food_hamburger_dave_single_wendys \
+  --name-it="Hamburger Dave's Hot 'N Juicy 1/4 libbra, singolo, Wendy's" \
+  --matrix-id=hamburger_dave_single_wendys --matrix-description-it="Hamburger con patty singolo di manzo, linea Dave's, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170772 --food-id=food_hamburger_dave_single_wendys \
+  --name-it="Hamburger Dave's Hot 'N Juicy 1/4 libbra, singolo, Wendy's" \
+  --matrix-id=hamburger_dave_single_wendys --matrix-description-it="Hamburger con patty singolo di manzo, linea Dave's, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+### WENDY'S, Jr. Hamburger, with cheese — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_hamburger_junior_formaggio_wendys` (nuovo, zero occorrenze). FDC ID 170324 (SR Legacy, confermato esplicitamente su `foodstruct.com/food/wendys-jr.hamburger-withcheese`, link a `fdc.nal.usda.gov/food-details/170324`). **16/17 nutrienti**: energia 256kcal/100g, proteine 13,0g, grassi 12,0g, carboidrati 25,0g, fibra 1,4g, zuccheri 0g, calcio 92,0mg, ferro 2,8mg, magnesio 22,0mg, zinco 2,2mg, potassio 178mg, sodio 660mg, vitamina C 0,6mg, folato 0µg, B12 1,3µg, vitamina A 0µg RAE, selenio 22,0µg. **Manca**: acido folico separato.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa matrice hamburger fast food con formaggio). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=cooked`. `is-heme-iron`. Folato 0µg → nessuna fortificazione rilevabile.
+
+```
+npm run add-food -- --fdc-id=170324 --food-id=food_hamburger_junior_formaggio_wendys \
+  --name-it="Hamburger Jr. con formaggio, Wendy's" \
+  --matrix-id=hamburger_junior_formaggio_wendys --matrix-description-it="Hamburger piccolo con patty di manzo e formaggio, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170324 --food-id=food_hamburger_junior_formaggio_wendys \
+  --name-it="Hamburger Jr. con formaggio, Wendy's" \
+  --matrix-id=hamburger_junior_formaggio_wendys --matrix-description-it="Hamburger piccolo con patty di manzo e formaggio, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+### WENDY'S, Jr. Hamburger, without cheese — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_hamburger_junior_semplice_wendys` (nuovo, zero occorrenze). FDC ID 170323 (SR Legacy, confermato esplicitamente su `foodstruct.com/food/wendys-jr.hamburger-withoutcheese`, link a `fdc.nal.usda.gov/food-details/170323`). **16/17 nutrienti**: energia 243kcal/100g, proteine 13,0g, grassi 8,8g, carboidrati 28,0g, fibra 1,7g, zuccheri 0g, calcio 45,0mg, ferro 3,4mg, magnesio 21,0mg, zinco 2,1mg, potassio 175mg, sodio 539mg, vitamina C 0,5mg, folato 0µg, B12 1,3µg, vitamina A 0µg RAE, selenio 23,0µg. **Manca**: acido folico separato.
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita; stessa matrice hamburger fast food, senza formaggio). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=cooked`. `is-heme-iron`. Folato 0µg → nessuna fortificazione rilevabile.
+
+```
+npm run add-food -- --fdc-id=170323 --food-id=food_hamburger_junior_semplice_wendys \
+  --name-it="Hamburger Jr. senza formaggio, Wendy's" \
+  --matrix-id=hamburger_junior_semplice_wendys --matrix-description-it="Hamburger piccolo con patty di manzo, senza formaggio, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170323 --food-id=food_hamburger_junior_semplice_wendys \
+  --name-it="Hamburger Jr. senza formaggio, Wendy's" \
+  --matrix-id=hamburger_junior_semplice_wendys --matrix-description-it="Hamburger piccolo con patty di manzo, senza formaggio, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+### WENDY'S, french fries — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_patatine_fritte_wendys_fastfood` (nuovo, zero occorrenze). FDC ID 170726 (SR Legacy, confermato esplicitamente su `foodstruct.com/food/wendys-frenchfries`, link a `fdc.nal.usda.gov/food-details/170726`). **16/17 nutrienti**: energia 301kcal/100g, proteine 3,7g, grassi 14,0g, carboidrati 40,0g, fibra 4,0g, zuccheri 0,4g, calcio 16,0mg, ferro 0,93mg, magnesio 33,0mg, zinco 0,54mg, potassio 625mg, sodio 219mg, vitamina C 3,8mg, folato 0µg, B12 0µg, vitamina A 0µg, selenio 0,8µg. **Manca**: acido folico separato.
+- **Analogia**: `food_patatine_fritte_fast_food` (eseguita; stessa matrice patate fritte fast food). **Categoria dieta**: `plant_non_fruit` (patata, nessun derivato animale). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170726 --food-id=food_patatine_fritte_wendys_fastfood \
+  --name-it="Patatine fritte, Wendy's (fast food)" \
+  --matrix-id=patatine_fritte_wendys_fastfood --matrix-description-it="Patate fritte, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_patatine_fritte_fast_food \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170726 --food-id=food_patatine_fritte_wendys_fastfood \
+  --name-it="Patatine fritte, Wendy's (fast food)" \
+  --matrix-id=patatine_fritte_wendys_fastfood --matrix-description-it="Patate fritte, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_patatine_fritte_fast_food \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### WENDY'S, Homestyle Chicken Fillet Sandwich — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_panino_pollo_homestyle_wendys` (nuovo, zero occorrenze). FDC ID 170723 (SR Legacy, confermato esplicitamente su `foodstruct.com/food/wendys-chicken-sandwich`, link a `fdc.nal.usda.gov/food-details/170723` — pagina generica "chicken sandwich" ma riferimento FDC esplicito a questo numero). **16/17 nutrienti**: energia 214kcal/100g, proteine 14,0g, grassi 8,1g, carboidrati 22,0g, fibra 1,3g, zuccheri 0g, calcio 23,0mg, ferro 1,5mg, magnesio 24,0mg, zinco 0,61mg, potassio 228mg, sodio 401mg, vitamina C 0,3mg, folato 0µg, B12 0,33µg, vitamina A 0µg RAE, selenio 24,0µg. **Manca**: acido folico separato.
+- **Analogia**: `food_panino_pollo_crispy_lattuga_fast_food` (eseguita, lotto_34; stessa matrice panino pollo impanato fast food). **Categoria dieta**: `meat_fish` (pollo). `baseline-cooking-state=cooked`. `is-heme-iron`. Folato 0µg → nessuna fortificazione rilevabile.
+
+```
+npm run add-food -- --fdc-id=170723 --food-id=food_panino_pollo_homestyle_wendys \
+  --name-it="Panino Homestyle Chicken Fillet, Wendy's" \
+  --matrix-id=panino_pollo_homestyle_wendys --matrix-description-it="Panino con filetto di pollo impanato, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170723 --food-id=food_panino_pollo_homestyle_wendys \
+  --name-it="Panino Homestyle Chicken Fillet, Wendy's" \
+  --matrix-id=panino_pollo_homestyle_wendys --matrix-description-it="Panino con filetto di pollo impanato, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+### Infant formula, ABBOTT NUTRITION, SIMILAC, ISOMIL, ADVANCE with iron, powder, not reconstituted — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_isomil_advance_polvere` (nuovo, zero occorrenze). FDC ID 171384 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-abbott-nutrition-similac-isomil-advance-with-iron-powder-not-reco-171384`; prodotto esplicitamente a base di soia, "Similac Soy Isomil" su fonti retail indipendenti es. heb.com). **17/17 nutrienti**: energia 517kcal/100g, proteine 12,6g, grassi 28,1g, carboidrati 53,6g, fibra 0g, zuccheri 53,0g, calcio 540mg, ferro 9,26mg (fortificato), magnesio 39,0mg, zinco 3,86mg, potassio 555mg, sodio 226mg, vitamina C 46,3mg, folato 77,0µg, acido folico 77,0µg, B12 2,31µg, vitamina A 462µg RAE, selenio 10,8µg.
+- **Analogia**: `food_latte_di_soia_raw` (eseguita, lotto_39; stessa matrice proteina di soia). **Categoria dieta**: `plant_non_fruit` (formula a base di proteina isolata di soia, nessun derivato animale). `baseline-cooking-state=dry`. Fortificazione folato esplicita (acido folico 77µg = folato totale) → `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=171384 --food-id=food_formula_infantile_isomil_advance_polvere \
+  --name-it="Formula per lattanti a base di soia Similac Isomil Advance, in polvere, con ferro" \
+  --matrix-id=formula_infantile_isomil_advance_polvere --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, Similac Isomil Advance, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171384 --food-id=food_formula_infantile_isomil_advance_polvere \
+  --name-it="Formula per lattanti a base di soia Similac Isomil Advance, in polvere, con ferro" \
+  --matrix-id=formula_infantile_isomil_advance_polvere --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, Similac Isomil Advance, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+### Infant formula, ABBOTT NUTRITION, SIMILAC, ISOMIL, with iron, powder, not reconstituted — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_isomil_polvere` (nuovo, zero occorrenze). FDC ID 173543 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-abbott-nutrition-similac-isomil-with-iron-powder-not-reconstitute-173543`). **17/17 nutrienti**: valori identici alla voce ISOMIL ADVANCE sopra (energia 517kcal/100g, proteine 12,6g, grassi 28,1g, carboidrati 53,6g, fibra 0g, zuccheri 53,0g, calcio 540mg, ferro 9,26mg, magnesio 39,0mg, zinco 3,86mg, potassio 555mg, sodio 226mg, vitamina C 46,3mg, folato 77,0µg, acido folico 77,0µg, B12 2,31µg, vitamina A 462µg RAE, selenio 10,8µg) — verificato indipendentemente sulla pagina con il proprio FDC ID, non riusato per analogia.
+- **Analogia**: `food_latte_di_soia_raw` (eseguita, lotto_39). **Categoria dieta**: `plant_non_fruit` (soia). `baseline-cooking-state=dry`. `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173543 --food-id=food_formula_infantile_isomil_polvere \
+  --name-it="Formula per lattanti a base di soia Similac Isomil, in polvere, con ferro" \
+  --matrix-id=formula_infantile_isomil_polvere --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, Similac Isomil, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173543 --food-id=food_formula_infantile_isomil_polvere \
+  --name-it="Formula per lattanti a base di soia Similac Isomil, in polvere, con ferro" \
+  --matrix-id=formula_infantile_isomil_polvere --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, Similac Isomil, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+### Infant formula, MEAD JOHNSON, ENFAMIL, AR, powder, with ARA and DHA — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_enfamil_ar_polvere` (nuovo, zero occorrenze). FDC ID 172322 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-mead-johnson-enfamil-ar-powder-with-ara-and-dha-172322`; prodotto esplicitamente "Milk-Based Powder" su fonti retail indipendenti, es. albertsons.com, per lattanti con reflusso/rigurgito). **17/17 nutrienti**: energia 504kcal/100g, proteine 12,4g, grassi 25,0g, carboidrati 57,4g, fibra 0g, zuccheri 56,0g, calcio 390mg, ferro 9,16mg (fortificato), magnesio 40,0mg, zinco 5,09mg, potassio 540mg, sodio 200mg, vitamina C 60,0mg, folato 80,0µg, acido folico 80,0µg, B12 1,53µg, vitamina A 450µg RAE, selenio 13,9µg.
+- **Analogia**: `food_latte_polvere_intero_raw` (eseguita, lotto_19; stessa matrice latte intero in polvere, qui ispessito per il reflusso ma a base di proteina del latte vaccino, non idrolizzata). **Categoria dieta**: `egg_dairy` (latte vaccino, etichetta "Milk-Based", nessuna carne). `baseline-cooking-state=dry`. `is-fortified-folate` (acido folico = folato totale).
+
+```
+npm run add-food -- --fdc-id=172322 --food-id=food_formula_infantile_enfamil_ar_polvere \
+  --name-it="Formula per lattanti Enfamil AR (anti-rigurgito, a base di latte), in polvere" \
+  --matrix-id=formula_infantile_enfamil_ar_polvere --matrix-description-it="Formula per lattanti a base di latte vaccino ispessita anti-rigurgito, Enfamil AR, in polvere non ricostituita" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172322 --food-id=food_formula_infantile_enfamil_ar_polvere \
+  --name-it="Formula per lattanti Enfamil AR (anti-rigurgito, a base di latte), in polvere" \
+  --matrix-id=formula_infantile_enfamil_ar_polvere --matrix-description-it="Formula per lattanti a base di latte vaccino ispessita anti-rigurgito, Enfamil AR, in polvere non ricostituita" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+### Infant formula, MEAD JOHNSON, ENFAMIL, Enfagrow, Soy, Toddler ready-to-feed — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_enfagrow_soy_toddler_rtf` (nuovo, zero occorrenze). FDC ID 171390 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-mead-johnson-enfamil-enfagrow-soy-toddler-ready-to-feed-171390`; linea "Simply Plant-Based"/soia su fonti retail indipendenti, es. albertsons.com). **17/17 nutrienti**: energia 65,0kcal/100g, proteine 2,17g, grassi 2,89g, carboidrati 7,64g, fibra 0g, zuccheri 7,64g, calcio 128mg, ferro 1,31mg (fortificato), magnesio 7,00mg, zinco 0,79mg, potassio 79,0mg, sodio 24,0mg, vitamina C 7,90mg, folato 11,0µg, acido folico 11,0µg, B12 0,20µg, vitamina A 60,0µg RAE, selenio 1,80µg.
+- **Analogia**: `food_latte_di_soia_raw` (eseguita, lotto_39; stessa matrice proteina di soia, qui già diluita pronta all'uso, valori più bassi per diluizione). **Categoria dieta**: `plant_non_fruit` (soia). `baseline-cooking-state=ready_to_feed` (liquido pronto all'uso, non in polvere). `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=171390 --food-id=food_formula_infantile_enfagrow_soy_toddler_rtf \
+  --name-it="Formula per bambini a base di soia Enfagrow Toddler, pronta all'uso" \
+  --matrix-id=formula_infantile_enfagrow_soy_toddler_rtf --matrix-description-it="Formula per la transizione del bambino a base di proteina isolata di soia, Enfagrow, liquida pronta all'uso" \
+  --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171390 --food-id=food_formula_infantile_enfagrow_soy_toddler_rtf \
+  --name-it="Formula per bambini a base di soia Enfagrow Toddler, pronta all'uso" \
+  --matrix-id=formula_infantile_enfagrow_soy_toddler_rtf --matrix-description-it="Formula per la transizione del bambino a base di proteina isolata di soia, Enfagrow, liquida pronta all'uso" \
+  --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+### Infant formula, ABBOTT NUTRITION, SIMILAC, SENSITIVE (LACTOSE FREE) ready-to-feed, with ARA and DHA — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_similac_sensitive_lactosefree_rtf` (nuovo, zero occorrenze). FDC ID 172325 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-abbott-nutrition-similac-sensitive-lactose-free-ready-to-feed-wit-172325`; prodotto per sensibilità al lattosio ma a base di proteina del latte vaccino (non idrolizzata), confermato su abbottnutrition.com). **17/17 nutrienti**: energia 68,0kcal/100g, proteine 1,48g, grassi 3,74g, carboidrati 7,40g, fibra 0g, zuccheri 7,40g, calcio 58,0mg, ferro 1,24mg (fortificato), magnesio 3,00mg, zinco 0,52mg, potassio 74,0mg, sodio 21,0mg, vitamina C 6,00mg, folato 10,0µg, acido folico 10,0µg, B12 0,17µg, vitamina A 62,0µg RAE, selenio 1,20µg.
+- **Analogia**: `food_latte_polvere_intero_raw` (eseguita, lotto_19; stessa matrice proteina del latte vaccino, qui senza lattosio e già diluita pronta all'uso). **Categoria dieta**: `egg_dairy` (proteina del latte vaccino, nessuna carne). `baseline-cooking-state=ready_to_feed`. `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=172325 --food-id=food_formula_infantile_similac_sensitive_lactosefree_rtf \
+  --name-it="Formula per lattanti Similac Sensitive senza lattosio, pronta all'uso" \
+  --matrix-id=formula_infantile_similac_sensitive_lactosefree_rtf --matrix-description-it="Formula per lattanti a base di latte vaccino senza lattosio, Similac Sensitive, liquida pronta all'uso" \
+  --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172325 --food-id=food_formula_infantile_similac_sensitive_lactosefree_rtf \
+  --name-it="Formula per lattanti Similac Sensitive senza lattosio, pronta all'uso" \
+  --matrix-id=formula_infantile_similac_sensitive_lactosefree_rtf --matrix-description-it="Formula per lattanti a base di latte vaccino senza lattosio, Similac Sensitive, liquida pronta all'uso" \
+  --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+### Infant formula, ABBOTT NUTRITION, SIMILAC, with iron, powder, not reconstituted — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_similac_con_ferro_polvere` (nuovo, zero occorrenze). FDC ID 173546 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-abbott-nutrition-similac-with-iron-powder-not-reconstituted-173546`). **17/17 nutrienti**: energia 522kcal/100g, proteine 10,9g, grassi 28,9g, carboidrati 54,7g, fibra 0g, zuccheri 54,7g, calcio 410mg, ferro 9,47mg (fortificato), magnesio 32,0mg, zinco 3,94mg, potassio 552mg, sodio 126mg, vitamina C 47,3mg, folato 79,0µg, acido folico 79,0µg, B12 1,32µg, vitamina A 473µg RAE, selenio 11,6µg.
+- **Analogia**: `food_latte_polvere_intero_raw` (eseguita, lotto_19; stessa matrice latte intero in polvere, formula standard a base di latte vaccino). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=dry`. `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173546 --food-id=food_formula_infantile_similac_con_ferro_polvere \
+  --name-it="Formula per lattanti Similac a base di latte, in polvere, con ferro" \
+  --matrix-id=formula_infantile_similac_con_ferro_polvere --matrix-description-it="Formula per lattanti a base di latte vaccino, Similac, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173546 --food-id=food_formula_infantile_similac_con_ferro_polvere \
+  --name-it="Formula per lattanti Similac a base di latte, in polvere, con ferro" \
+  --matrix-id=formula_infantile_similac_con_ferro_polvere --matrix-description-it="Formula per lattanti a base di latte vaccino, Similac, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+### Infant formula, MEAD JOHNSON, ENFAMIL, Infant, with iron, powder, with ARA and DHA — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_enfamil_infant_ferro_polvere` (nuovo, zero occorrenze). FDC ID 172302 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-mead-johnson-enfamil-infant-with-iron-powder-with-ara-and-dha-172302`). **17/17 nutrienti**: energia 511kcal/100g, proteine 10,8g, grassi 27,0g, carboidrati 56,2g, fibra 0g, zuccheri 56,0g, calcio 400mg, ferro 9,30mg (fortificato), magnesio 41,0mg, zinco 5,20mg, potassio 560mg, sodio 139mg, vitamina C 62,0mg, folato 83,0µg, acido folico 83,0µg, B12 1,55µg, vitamina A 470µg RAE, selenio 14,5µg.
+- **Analogia**: `food_latte_polvere_intero_raw` (eseguita, lotto_19; stessa matrice latte intero in polvere). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=dry`. `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=172302 --food-id=food_formula_infantile_enfamil_infant_ferro_polvere \
+  --name-it="Formula per lattanti Enfamil Infant a base di latte, in polvere, con ferro" \
+  --matrix-id=formula_infantile_enfamil_infant_ferro_polvere --matrix-description-it="Formula per lattanti a base di latte vaccino, Enfamil Infant, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172302 --food-id=food_formula_infantile_enfamil_infant_ferro_polvere \
+  --name-it="Formula per lattanti Enfamil Infant a base di latte, in polvere, con ferro" \
+  --matrix-id=formula_infantile_enfamil_infant_ferro_polvere --matrix-description-it="Formula per lattanti a base di latte vaccino, Enfamil Infant, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+### Infant formula, ABBOTT NUTRITION, SIMILAC, NEOSURE, powder, with ARA and DHA — preparato 2026-12-19 dal task (386° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_similac_neosure_polvere` (nuovo, zero occorrenze). FDC ID 172324 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-abbott-nutrition-similac-neosure-powder-with-ara-and-dha-172324`; prodotto per neonati pretermine/basso peso su fonti retail indipendenti, es. abbottnutrition.com). **17/17 nutrienti**: energia 520kcal/100g, proteine 14,4g, grassi 28,3g, carboidrati 51,8g, fibra 0g, zuccheri 52,0g, calcio 541mg, ferro 9,26mg (fortificato), magnesio 46,0mg, zinco 6,18mg, potassio 731mg, sodio 170mg, vitamina C 77,2mg, folato 128µg (218µg DFE), acido folico 128µg, B12 2,06µg, vitamina A 711µg RAE, selenio 11,8µg.
+- **Analogia**: `food_latte_polvere_intero_raw` (eseguita, lotto_19; stessa matrice latte intero in polvere, qui formula ad alta densità calorica per neonati pretermine, a base di latte vaccino non idrolizzato). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=dry`. `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=172324 --food-id=food_formula_infantile_similac_neosure_polvere \
+  --name-it="Formula per neonati pretermine Similac NeoSure, a base di latte, in polvere" \
+  --matrix-id=formula_infantile_similac_neosure_polvere --matrix-description-it="Formula per neonati pretermine/basso peso a base di latte vaccino, Similac NeoSure, in polvere non ricostituita" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172324 --food-id=food_formula_infantile_similac_neosure_polvere \
+  --name-it="Formula per neonati pretermine Similac NeoSure, a base di latte, in polvere" \
+  --matrix-id=formula_infantile_similac_neosure_polvere --matrix-description-it="Formula per neonati pretermine/basso peso a base di latte vaccino, Similac NeoSure, in polvere non ricostituita" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
 ### TACO BELL, Soft Taco with chicken, cheese and lettuce — preparato 2026-12-19 dal task (385° lotto, priorità C)
 
 - **food_id**: `food_taco_blando_pollo_taco_bell` (nuovo, zero occorrenze). FDC ID 170732 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-soft-taco-with-chicken-cheese-and-lettuce-170732`). **17/17 nutrienti**: energia 189kcal/100g, proteine 13,3g, grassi 6,35g, carboidrati 19,7g, fibra 1,20g, zuccheri 1,30g, calcio 122mg, ferro 1,59mg, magnesio 24,0mg, zinco 0,76mg, potassio 217mg, sodio 613mg, vitamina C 0,20mg, folato 48,0µg (69,0µg DFE), B12 0,12µg, vitamina A 1,00µg RAE, selenio 12,7µg.
