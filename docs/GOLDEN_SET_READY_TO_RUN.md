@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### TACO BELL, Soft Taco with chicken, cheese and lettuce — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_taco_blando_pollo_taco_bell` (nuovo, zero occorrenze). FDC ID 170732 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-soft-taco-with-chicken-cheese-and-lettuce-170732`). **17/17 nutrienti**: energia 189kcal/100g, proteine 13,3g, grassi 6,35g, carboidrati 19,7g, fibra 1,20g, zuccheri 1,30g, calcio 122mg, ferro 1,59mg, magnesio 24,0mg, zinco 0,76mg, potassio 217mg, sodio 613mg, vitamina C 0,20mg, folato 48,0µg (69,0µg DFE), B12 0,12µg, vitamina A 1,00µg RAE, selenio 12,7µg.
+- **Analogia**: `food_taco_manzo_formaggio_fast_food` (eseguita, lotto_34; stessa matrice taco fast food, qui pollo al posto di manzo, tortilla morbida al posto del guscio rigido). **Categoria dieta**: `meat_fish` (pollo). `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=170732 --food-id=food_taco_blando_pollo_taco_bell \
+  --name-it="Taco morbido con pollo, formaggio e lattuga, Taco Bell" \
+  --matrix-id=taco_blando_pollo_taco_bell --matrix-description-it="Taco tortilla morbida con pollo, formaggio e lattuga, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170732 --food-id=food_taco_blando_pollo_taco_bell \
+  --name-it="Taco morbido con pollo, formaggio e lattuga, Taco Bell" \
+  --matrix-id=taco_blando_pollo_taco_bell --matrix-description-it="Taco tortilla morbida con pollo, formaggio e lattuga, Taco Bell" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
 ### TACO BELL, Original Taco with beef, cheese and lettuce — preparato 2026-12-19 dal task (385° lotto, priorità C)
 
 - **food_id**: `food_taco_originale_manzo_taco_bell` (nuovo, zero occorrenze). FDC ID 170332 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/taco-bell-original-taco-with-beef-cheese-and-lettuce-170332`). **17/17 nutrienti**: energia 229kcal/100g, proteine 8,86g, grassi 12,7g, carboidrati 19,9g, fibra 3,90g, zuccheri 0,90g, calcio 89,0mg, ferro 1,19mg, magnesio 32,0mg, zinco 1,75mg, potassio 209mg, sodio 397mg, vitamina C 0,40mg, folato 19,0µg, B12 0,93µg, vitamina A 4,00µg RAE, selenio 9,20µg.
