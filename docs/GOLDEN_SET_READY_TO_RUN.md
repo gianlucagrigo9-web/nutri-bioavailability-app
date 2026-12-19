@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, pears, dices, toddler — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_babyfood_pere_dadini_toddler` (nuovo, zero occorrenze). FDC ID 171342 (confermato, `getfoodfacts.com/food/babyfood-pears-dices-toddler-171342`, SR Legacy). **17/17 nutrienti**: energia 57,0kcal/100g, proteine 0,30g, grassi 0,10g, carboidrati 13,6g, fibra 1,20g, zuccheri 8,66g, calcio 10,0mg, ferro 0,20mg, magnesio 7,00mg, zinco 0,090mg, potassio 51,0mg, sodio 6,00mg, vitamina C 31,3mg, folato 1,00µg, acido folico 0µg, B12 0µg, vitamina A 1,00µg RAE, selenio 0,40µg.
+- **Analogia**: `food_pere_in_scatola` (pere conservate solide, stessa matrice non-fresca). **Categoria dieta**: `plant_non_fruit` (prodotto baby food lavorato a dadini, non frutta fresca intera per la definizione restrittiva PRD §4.9).
+
+```
+npm run add-food -- --fdc-id=171342 --food-id=food_babyfood_pere_dadini_toddler \
+  --name-it="Pere a dadini per bambini (baby food, stadio toddler)" \
+  --matrix-id=babyfood_pere_dadini_toddler --matrix-description-it="Pere tagliate a dadini per alimentazione infantile, stadio toddler, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pere_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171342 --food-id=food_babyfood_pere_dadini_toddler \
+  --name-it="Pere a dadini per bambini (baby food, stadio toddler)" \
+  --matrix-id=babyfood_pere_dadini_toddler --matrix-description-it="Pere tagliate a dadini per alimentazione infantile, stadio toddler, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pere_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Babyfood, peaches, dices, toddler — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_babyfood_pesche_dadini_toddler` (nuovo, zero occorrenze). FDC ID 171349 (confermato, `getfoodfacts.com/food/babyfood-peaches-dices-toddler-171349`, SR Legacy). **17/17 nutrienti**: energia 51,0kcal/100g, proteine 0,50g, grassi 0,20g, carboidrati 11,8g, fibra 0,80g, zuccheri 9,49g, calcio 6,00mg, ferro 0,20mg, magnesio 8,00mg, zinco 0,12mg, potassio 83,0mg, sodio 9,00mg, vitamina C 31,3mg, folato 5,00µg, acido folico 0µg, B12 0µg, vitamina A 7,00µg RAE, selenio 0,40µg.
