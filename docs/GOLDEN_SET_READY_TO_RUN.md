@@ -13,6 +13,137 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Pizza, cheese topping, regular crust, frozen, cooked — preparato 2026-12-19 dal task (384° lotto, priorità C, da USDA_CHECKLIST.csv)
+
+- **food_id**: `food_pizza_formaggio_surgelata_crosta_regolare` (nuovo, zero occorrenze). FDC ID 170317 (SR Legacy, confermato per corrispondenza URL `tools.myfooddata.com/nutrition-facts/170317/wt1`). **17/17 nutrienti**: energia 263kcal/100g, proteine 10,4g, grassi 12,2g, carboidrati 29,0g, fibra 2,2g, zuccheri 3,6g, calcio 179mg, ferro 2,2mg, magnesio 23,0mg, zinco 1,4mg, potassio 152mg, sodio 447mg, vitamina C 1,20mg, folato 38,0µg, B12 0,78µg, vitamina A 66,0µg RAE, selenio 21,5µg.
+- **Analogia**: `food_burrito_fagioli_formaggio_fast_food` (eseguita, lotto_34; impasto cereale + formaggio, nessuna carne, stessa matrice non-heme). **Categoria dieta**: `egg_dairy` (solo formaggio come topping, nessuna carne). `baseline-cooking-state=cooked`.
+- **Varianti stessa linea "pizza surgelata", non ricercate separatamente**: ⚠ FDC 170714 (rising crust, stessa ricetta); ⚠ FDC 170373 (thin crust, stessa ricetta); ⚠ FDC 170715/170716 (meat and vegetable topping, regular/rising crust — diversa, `meat_fish`, da valutare a parte se richiesta); ⚠ FDC 172095 (meat topping, thick crust — `meat_fish`); ⚠ FDC 172096 (pepperoni topping, regular crust — `meat_fish`).
+
+```
+npm run add-food -- --fdc-id=170317 --food-id=food_pizza_formaggio_surgelata_crosta_regolare \
+  --name-it="Pizza al formaggio, crosta regolare, surgelata, cotta" \
+  --matrix-id=pizza_formaggio_surgelata_regolare --matrix-description-it="Pizza al formaggio, crosta regolare, surgelata e cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170317 --food-id=food_pizza_formaggio_surgelata_crosta_regolare \
+  --name-it="Pizza al formaggio, crosta regolare, surgelata, cotta" \
+  --matrix-id=pizza_formaggio_surgelata_regolare --matrix-description-it="Pizza al formaggio, crosta regolare, surgelata e cotta" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+### School Lunch, pizza, cheese topping, thin crust, whole grain, frozen, cooked — preparato 2026-12-19 dal task (384° lotto, priorità C)
+
+- **food_id**: `food_pizza_formaggio_integrale_school_lunch` (nuovo, zero occorrenze). FDC ID 170792 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/school-lunch-pizza-cheese-topping-thin-crust-whole-grain-frozen-cooked-170792`). **18/18 nutrienti**: energia 247kcal/100g, proteine 12,7g, grassi 7,91g, carboidrati 31,3g, fibra 4,00g, zuccheri 7,12g, calcio 218mg, ferro 2,53mg, magnesio 51,0mg, zinco 1,97mg, potassio 348mg, sodio 421mg, vitamina C 0mg, folato 54,0µg, acido folico 34,0µg, B12 1,49µg, vitamina A 66,0µg RAE, selenio 22,7µg.
+- **Analogia**: `food_burrito_fagioli_formaggio_fast_food` (eseguita, lotto_34). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=cooked`. Fortificato (acido folico 34µg su crosta integrale arricchita) → `is-fortified-folate`.
+- **Varianti stessa linea "School Lunch pizza", non ricercate separatamente**: ⚠ FDC 170779 (thick crust cheese, stessa ricetta); ⚠ FDC 170781/170780 (pepperoni thick/thin crust — `meat_fish`); ⚠ FDC 170793/170782 (sausage thick/thin crust — `meat_fish`).
+
+```
+npm run add-food -- --fdc-id=170792 --food-id=food_pizza_formaggio_integrale_school_lunch \
+  --name-it="Pizza al formaggio, crosta integrale sottile, School Lunch, surgelata e cotta" \
+  --matrix-id=pizza_formaggio_integrale_school_lunch --matrix-description-it="Pizza al formaggio, crosta integrale, programma mensa scolastica USA" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170792 --food-id=food_pizza_formaggio_integrale_school_lunch \
+  --name-it="Pizza al formaggio, crosta integrale sottile, School Lunch, surgelata e cotta" \
+  --matrix-id=pizza_formaggio_integrale_school_lunch --matrix-description-it="Pizza al formaggio, crosta integrale, programma mensa scolastica USA" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+### School Lunch, chicken nuggets, whole grain breaded — preparato 2026-12-19 dal task (384° lotto, priorità C)
+
+- **food_id**: `food_crocchette_pollo_integrale_school_lunch` (nuovo, zero occorrenze). FDC ID 170795 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/school-lunch-chicken-nuggets-whole-grain-breaded-170795`). **17/17 nutrienti**: energia 270kcal/100g, proteine 15,7g, grassi 12,9g, carboidrati 22,9g, fibra 2,20g, zuccheri 0,49g, calcio 32,0mg, ferro 1,99mg, magnesio 24,0mg, zinco 0,71mg, potassio 231mg, sodio 511mg, vitamina C 0,60mg, folato 11,0µg, acido folico 5,00µg, B12 0,24µg, vitamina A 16,0µg RAE, selenio 17,7µg.
+- **Analogia**: `food_panino_pollo_crispy_lattuga_fast_food` (eseguita, lotto_34; pollo impanato e fritto, stessa matrice carne+impanatura). **Categoria dieta**: `meat_fish` (pollo, ingrediente esplicito). `is-heme-iron`, `is-fortified-folate` (acido folico 5µg nell'impanatura integrale). `baseline-cooking-state=cooked`.
+- **Variante stessa linea, non ricercata separatamente**: ⚠ FDC 170794 (chicken patty, whole grain breaded — stessa categoria funzionale/matrice, forma diversa, non giustifica voce distinta per questa pipeline).
+
+```
+npm run add-food -- --fdc-id=170795 --food-id=food_crocchette_pollo_integrale_school_lunch \
+  --name-it="Crocchette di pollo impanate, cereale integrale, School Lunch" \
+  --matrix-id=crocchette_pollo_integrale_school_lunch --matrix-description-it="Crocchette di pollo impanate con cereale integrale, programma mensa scolastica USA" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170795 --food-id=food_crocchette_pollo_integrale_school_lunch \
+  --name-it="Crocchette di pollo impanate, cereale integrale, School Lunch" \
+  --matrix-id=crocchette_pollo_integrale_school_lunch --matrix-description-it="Crocchette di pollo impanate con cereale integrale, programma mensa scolastica USA" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
+### Babyfood, yogurt, whole milk, with fruit, multigrain cereal and added iron fortified — preparato 2026-12-19 dal task (384° lotto, priorità C)
+
+- **food_id**: `food_babyfood_yogurt_frutta_cereali_ferro` (nuovo, zero occorrenze). FDC ID 170990 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/babyfood-yogurt-whole-milk-with-fruit-multigrain-cereal-and-added-iron-fortified-170990`). **17/17 nutrienti**: energia 92,0kcal/100g, proteine 3,05g, grassi 3,08g, carboidrati 13,0g, fibra 0,60g, zuccheri 11,5g, calcio 98,0mg, ferro 4,18mg (fortificato), magnesio 15,0mg, zinco 0,54mg, potassio 143mg, sodio 38,0mg, vitamina C 3,60mg, folato 7,00µg, acido folico 0µg, B12 0,29µg, vitamina A 22,0µg RAE, selenio 2,40µg.
+- **Analogia**: `food_yogurt_frutta_magro` (eseguita, lotto_82; yogurt con frutta, stessa matrice dietetica). **Categoria dieta**: `egg_dairy` (yogurt a base di latte intero + cereale, nessuna carne). `baseline-cooking-state=raw` (convenzione già usata per yogurt pronto al consumo). Fortificato SOLO ferro (acido folico 0µg esplicito): `is-fortified-folate` NON impostato.
+- **Variante stessa linea, non ricercata separatamente**: ⚠ FDC 170987 (stessa ricetta con DHA al posto del ferro aggiunto — composizione quasi identica, non giustifica voce distinta per questa pipeline).
+
+```
+npm run add-food -- --fdc-id=170990 --food-id=food_babyfood_yogurt_frutta_cereali_ferro \
+  --name-it="Yogurt per bambini, latte intero, con frutta e cereali misti, arricchito di ferro" \
+  --matrix-id=babyfood_yogurt_frutta_cereali_ferro --matrix-description-it="Yogurt per l'infanzia con frutta e cereali multigrano, arricchito di ferro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_frutta_magro \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170990 --food-id=food_babyfood_yogurt_frutta_cereali_ferro \
+  --name-it="Yogurt per bambini, latte intero, con frutta e cereali misti, arricchito di ferro" \
+  --matrix-id=babyfood_yogurt_frutta_cereali_ferro --matrix-description-it="Yogurt per l'infanzia con frutta e cereali multigrano, arricchito di ferro" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_frutta_magro \
+  --diet-category=egg_dairy --apply
+```
+
+---
+### Infant Formula, MEAD JOHNSON, ENFAMIL, Premium, Infant, powder — preparato 2026-12-19 dal task (384° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_enfamil_premium_polvere` (nuovo, zero occorrenze). FDC ID 169791 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-mead-johnson-enfamil-premium-infant-powder-169791`; prodotto esplicitamente etichettato "Milk-Based Powder" da più fonti retail indipendenti, es. safeway.com). **17/17 nutrienti**: energia 510kcal/100g, proteine 10,8g, grassi 27,0g, carboidrati 57,0g, fibra 0g, zuccheri 57,0g, calcio 390mg, ferro 9,20mg (fortificato), magnesio 41,0mg, zinco 5,10mg, potassio 550mg, sodio 138mg, vitamina C 62,0mg, folato 81,0µg, acido folico 81,0µg, B12 1,54µg, vitamina A 458µg RAE, selenio 14,4µg.
+- **Analogia**: `food_latte_polvere_intero_raw` (eseguita, lotto_19; stessa matrice latte intero in polvere). **Categoria dieta**: `egg_dairy` (formula a base di latte vaccino, etichetta esplicita "Milk-Based", nessuna carne). `baseline-cooking-state=dry`. Fortificazione folato esplicita (acido folico 81µg = folato totale, completamente da fortificazione) → `is-fortified-folate`.
+- **Nota sul filone "formule infantili di marca" (ABBOTT/MEAD JOHNSON/GERBER/NESTLE/PBM, ~106 voci rimanenti nella checklist)**: le descrizioni si dividono in almeno 3 sotto-famiglie non intercambiabili — (1) formule standard a base di **latte vaccino** (Enfamil Premium/Infant/Newborn/Gentlease/ENFACARE/AR, Similac Advance, equivalenti Gerber/Nestle — `egg_dairy`, rappresentante preparato qui); (2) formule a base di **soia** (PROSOBEE, ENFAGROW Soy, NEXT STEP PROSOBEE — `plant_non_fruit`, rappresentante preparato sotto); (3) formule **idrolizzate/elementari** (NUTRAMIGEN, PREGESTIMIL, PurAmino, Alimentum) dove la proteina è lavorata oltre il riconoscimento (idrolizzato di caseina o aminoacidi liberi sintetici) — categoria dieta non assegnabile con sicurezza (non chiaramente "latticino" né "vegetale"), lasciata ⚠ per decisione editoriale esplicita invece di indovinare. Entro ciascuna sotto-famiglia, le voci restanti sono quasi tutte varianti di stato di preparazione della stessa ricetta (polvere/liquido concentrato/pronto all'uso, con/senza ARA-DHA) — stesso principio "una voce rappresentante, non ogni variante" già applicato sopra.
+
+```
+npm run add-food -- --fdc-id=169791 --food-id=food_formula_infantile_enfamil_premium_polvere \
+  --name-it="Formula per lattanti Enfamil Premium (a base di latte), in polvere" \
+  --matrix-id=formula_infantile_enfamil_premium_polvere --matrix-description-it="Formula per lattanti a base di latte vaccino, Enfamil Premium, in polvere non ricostituita" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169791 --food-id=food_formula_infantile_enfamil_premium_polvere \
+  --name-it="Formula per lattanti Enfamil Premium (a base di latte), in polvere" \
+  --matrix-id=formula_infantile_enfamil_premium_polvere --matrix-description-it="Formula per lattanti a base di latte vaccino, Enfamil Premium, in polvere non ricostituita" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+### Infant formula, MEAD JOHNSON, ENFAMIL, PROSOBEE, with iron, powder, not reconstituted, with ARA and DHA — preparato 2026-12-19 dal task (384° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_prosobee_polvere` (nuovo, zero occorrenze). FDC ID 173545 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-mead-johnson-enfamil-prosobee-with-iron-powder-not-reconstituted--173545`). **17/17 nutrienti**: energia 512kcal/100g, proteine 12,7g, grassi 27,0g, carboidrati 54,6g, fibra 0g, zuccheri 0,10g, calcio 530mg, ferro 9,50mg (fortificato), magnesio 41,0mg, zinco 6,10mg, potassio 610mg, sodio 183mg, vitamina C 61,0mg, folato 81,0µg, acido folico 81,0µg, B12 1,53µg, vitamina A 460µg RAE, selenio 14,2µg.
+- **Analogia**: `food_latte_di_soia_raw` (eseguita, lotto_39; stessa matrice proteina di soia). **Categoria dieta**: `plant_non_fruit` (formula a base di proteina isolata di soia, "PROSOBEE" = nome di linea esplicitamente da soia, nessun derivato animale). `baseline-cooking-state=dry`. Fortificazione folato esplicita (acido folico 81µg = folato totale) → `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173545 --food-id=food_formula_infantile_prosobee_polvere \
+  --name-it="Formula per lattanti a base di soia Prosobee, in polvere, con ferro" \
+  --matrix-id=formula_infantile_prosobee_polvere --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, Prosobee, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173545 --food-id=food_formula_infantile_prosobee_polvere \
+  --name-it="Formula per lattanti a base di soia Prosobee, in polvere, con ferro" \
+  --matrix-id=formula_infantile_prosobee_polvere --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, Prosobee, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Babyfood, rice cereal, dry, EARTH'S BEST ORGANIC whole grain (fortificato solo ferro) — preparato 2026-12-19 dal task (383° lotto, priorità C)
 
 - **food_id**: `food_babyfood_cereale_riso_earths_best_dry` (nuovo, zero occorrenze). FDC ID 168975 (confermato, `getfoodfacts.com/food/babyfood-rice-cereal-dry-earths-best-organic-whole-grain-fortified-only-with-iro-168975`, SR Legacy). **17/17 nutrienti**: energia 386kcal/100g, proteine 7,50g, grassi 4,90g, carboidrati 78,1g, fibra 0,50g, zuccheri 0,12g, calcio 15,0mg, ferro 47,5mg (fortificato), magnesio 112mg, zinco 1,84mg, potassio 184mg, sodio 7,00mg, vitamina C 2,40mg, folato 24,0µg, acido folico 0µg, B12 0µg, vitamina A 0µg RAE, selenio 11,6µg.
