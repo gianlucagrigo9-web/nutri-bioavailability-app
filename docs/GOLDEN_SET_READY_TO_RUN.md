@@ -12798,6 +12798,162 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Fast foods, submarine sandwich, ham on white bread with lettuce and tomato — preparato 2026-12-19 dal task (375° lotto, priorità C)
+
+- **food_id**: `food_sub_prosciutto_lattuga_pomodoro_fastfood` (nuovo, zero occorrenze). FDC ID 170707 "Fast foods, submarine sandwich, ham on white bread with lettuce and tomato" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/170707/wt1` — FDC confermato per corrispondenza URL/nome esatto, non esplicito nel testo). **17/17 nutrienti** (valori convertiti dalla porzione 184g/1 sub dichiarata dalla fonte): energia 151kcal/100g, proteine 9,13g, grassi 2,55g, carboidrati 22,9g, fibra 1,30g, zuccheri 3,53g, calcio 169mg, ferro 1,79mg, magnesio 20,0mg, zinco 0,87mg, potassio 367mg, sodio 396mg, vitamina C 0,92mg, folato 72,0µg, B12 0,12µg, vitamina A 2,00µg RAE, selenio 17,3µg.
+- **Analogia**: `food_prosciutto_cotto` (eseguita; prosciutto, ingrediente animale esplicito e dominante del panino, vince su pane/lattuga/pomodoro). **Categoria dieta**: `meat_fish` (prosciutto obbligatorio, non opzionale). `is-heme-iron` (carne di maiale), `baseline-cooking-state=cooked` (panino assemblato pronto al consumo, prosciutto cotto).
+
+```
+npm run add-food -- --fdc-id=170707 --food-id=food_sub_prosciutto_lattuga_pomodoro_fastfood \
+  --name-it="Panino Sub con Prosciutto, Lattuga e Pomodoro (Fast Food)" \
+  --matrix-id=sub_prosciutto_lattuga_pomodoro_fastfood --matrix-description-it="Panino tipo sub su pane bianco con prosciutto cotto, lattuga e pomodoro, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170707 --food-id=food_sub_prosciutto_lattuga_pomodoro_fastfood \
+  --name-it="Panino Sub con Prosciutto, Lattuga e Pomodoro (Fast Food)" \
+  --matrix-id=sub_prosciutto_lattuga_pomodoro_fastfood --matrix-description-it="Panino tipo sub su pane bianco con prosciutto cotto, lattuga e pomodoro, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### T.G.I. FRIDAY'S, FRIDAY'S Shrimp, breaded — preparato 2026-12-19 dal task (375° lotto, priorità C)
+
+- **food_id**: `food_gamberi_impanati_tgi_fridays` (nuovo, zero occorrenze). FDC ID 169832 "T.G.I. FRIDAY'S, FRIDAY'S Shrimp, breaded" (**SR Legacy**, pagina `getfoodfacts.com/food/tgi-fridays-fridays-shrimp-breaded-169832` dedicata, FDC confermato esplicitamente nel testo e nel link al record USDA). **12/17 nutrienti**: energia 302kcal/100g, proteine 11,9g, grassi 19,0g, carboidrati 20,9g, calcio 33,0mg, ferro 0,53mg, magnesio 16,0mg, zinco 0,73mg, potassio 122mg, sodio 1210mg, B12 0,23µg, vitamina A 7,00µg RAE. **Mancanti**: fibra (riga di riepilogo riporta 0g ma non è nella tabella dettagliata, trattata come non dichiarata), zuccheri, vitamina C, folato, selenio (non dichiarati dalla fonte).
+- **Analogia**: `food_gambero_di_fiume_cotto` (eseguita; gamberi/crostacei cotti, stesso criterio già usato per altri piatti a base di gamberi in questa pipeline). **Categoria dieta**: `meat_fish` (crostacei). `is-heme-iron`, `baseline-cooking-state=cooked` (impanato e fritto).
+
+```
+npm run add-food -- --fdc-id=169832 --food-id=food_gamberi_impanati_tgi_fridays \
+  --name-it="Gamberi Impanati T.G.I. Friday's" \
+  --matrix-id=gamberi_impanati_tgi_fridays --matrix-description-it="Gamberi impanati e fritti, ristorante T.G.I. Friday's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_gambero_di_fiume_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=169832 --food-id=food_gamberi_impanati_tgi_fridays \
+  --name-it="Gamberi Impanati T.G.I. Friday's" \
+  --matrix-id=gamberi_impanati_tgi_fridays --matrix-description-it="Gamberi impanati e fritti, ristorante T.G.I. Friday's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_gambero_di_fiume_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereals, Oat Bran, QUAKER, QUAKER/MOTHER'S Oat Bran, prepared with water, salt — preparato 2026-12-19 dal task (375° lotto, priorità C)
+
+- **food_id**: `food_cereale_oat_bran_quaker_cotto` (nuovo, zero occorrenze). FDC ID 172978 "Cereals, Oat Bran, QUAKER, QUAKER/MOTHER'S Oat Bran, prepared with water, salt" (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-oat-bran-quaker-quakermothers-oat-bran-prepared-with-water-salt-172978` dedicata, FDC confermato esplicitamente). **15/17 nutrienti**: energia 43,0kcal/100g, proteine 2,03g, grassi 0,95g, carboidrati 7,49g, fibra 1,70g, calcio 11,0mg, ferro 0,97mg, magnesio 30,0mg, zinco 0,53mg, potassio 69,0mg, sodio 46,0mg, vitamina C 0mg, folato 5,00µg, B12 0µg, vitamina A 1,00µg RAE. **Mancanti**: zuccheri, selenio (non dichiarati dalla fonte).
+- **Analogia**: `food_avena_integrale_tagliata_raw` (eseguita; stesso cereale — avena — stessa famiglia botanica). **Categoria dieta**: `plant_non_fruit` (cereale, nessun latticino/uovo/miele dichiarato; B12 0 esatto). `baseline-cooking-state=cooked` (preparato con acqua), `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=172978 --food-id=food_cereale_oat_bran_quaker_cotto \
+  --name-it="Cereale Oat Bran QUAKER, Preparato con Acqua e Sale" \
+  --matrix-id=cereale_oat_bran_quaker_cotto --matrix-description-it="Cereale caldo da colazione, crusca d'avena QUAKER/Mother's Oat Bran, preparato con acqua e sale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_avena_integrale_tagliata_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172978 --food-id=food_cereale_oat_bran_quaker_cotto \
+  --name-it="Cereale Oat Bran QUAKER, Preparato con Acqua e Sale" \
+  --matrix-id=cereale_oat_bran_quaker_cotto --matrix-description-it="Cereale caldo da colazione, crusca d'avena QUAKER/Mother's Oat Bran, preparato con acqua e sale" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_avena_integrale_tagliata_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit dessert, mango with tapioca — preparato 2026-12-19 dal task (375° lotto, priorità C)
+
+- **food_id**: `food_babyfood_mango_tapioca` (nuovo, zero occorrenze). FDC ID 171341 "Babyfood, fruit dessert, mango with tapioca" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-dessert-mango-with-tapioca-171341` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 70,0kcal/100g, proteine 0,30g, grassi 0,20g, carboidrati 19,0g, fibra 1,10g, zuccheri 13,0g, calcio 8,00mg, ferro 0,20mg, magnesio 6,00mg, zinco 0,030mg, potassio 66,0mg, sodio 4,00mg, vitamina C 15,8mg, folato 8,00µg, B12 0µg, vitamina A 23,0µg RAE, selenio 0,40µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; purea di frutta processata, stesso criterio già usato per le altre puree babyfood di questa pipeline). **Categoria dieta**: `plant_non_fruit` (dessert di frutta lavorato in barattolo con tapioca, non frutta fresca secondo la definizione restrittiva PRD §4.9; B12 0 esatto, nessun indizio di latticini/uova). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=171341 --food-id=food_babyfood_mango_tapioca \
+  --name-it="Omogeneizzato Dessert Mango e Tapioca (Baby Food)" \
+  --matrix-id=babyfood_mango_tapioca --matrix-description-it="Omogeneizzato dessert per bambini, mango con tapioca" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171341 --food-id=food_babyfood_mango_tapioca \
+  --name-it="Omogeneizzato Dessert Mango e Tapioca (Baby Food)" \
+  --matrix-id=babyfood_mango_tapioca --matrix-description-it="Omogeneizzato dessert per bambini, mango con tapioca" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit supreme dessert — preparato 2026-12-19 dal task (375° lotto, priorità C)
+
+- **food_id**: `food_babyfood_fruit_supreme_dessert` (nuovo, zero occorrenze). FDC ID 168140 "Babyfood, fruit supreme dessert" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-supreme-dessert-168140` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 73,0kcal/100g, proteine 0,50g, grassi 0,20g, carboidrati 17,2g, fibra 2,00g, zuccheri 14,9g, calcio 6,00mg, ferro 0,17mg, magnesio 7,00mg, zinco 0,080mg, potassio 129mg, sodio 1,00mg, vitamina C 12,7mg, folato 6,00µg, B12 0µg, vitamina A 3,00µg RAE, selenio 0,40µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; stesso criterio già usato per le altre puree babyfood di questa pipeline). **Categoria dieta**: `plant_non_fruit` (dessert di frutta mista lavorato in barattolo, non frutta fresca secondo PRD §4.9; B12 0 esatto, nessun indizio di latticini/uova). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=168140 --food-id=food_babyfood_fruit_supreme_dessert \
+  --name-it="Omogeneizzato Dessert Fruit Supreme (Baby Food)" \
+  --matrix-id=babyfood_fruit_supreme_dessert --matrix-description-it="Omogeneizzato dessert misto di frutta per bambini (fruit supreme)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168140 --food-id=food_babyfood_fruit_supreme_dessert \
+  --name-it="Omogeneizzato Dessert Fruit Supreme (Baby Food)" \
+  --matrix-id=babyfood_fruit_supreme_dessert --matrix-description-it="Omogeneizzato dessert misto di frutta per bambini (fruit supreme)" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit, apple and raspberry, junior — preparato 2026-12-19 dal task (375° lotto, priorità C)
+
+- **food_id**: `food_babyfood_mela_lampone_junior` (nuovo, zero occorrenze). FDC ID 171346 "Babyfood, fruit, apple and raspberry, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-apple-and-raspberry-junior-171346` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 58,0kcal/100g, proteine 0,20g, grassi 0,20g, carboidrati 15,4g, fibra 2,10g, zuccheri 13,0g, calcio 5,00mg, ferro 0,22mg, magnesio 4,00mg, zinco 0,030mg, potassio 72,0mg, sodio 0mg, vitamina C 28,9mg, folato 1,00µg, B12 0µg, vitamina A 2,00µg RAE, selenio 0,30µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; stesso criterio già usato per le altre puree babyfood di questa pipeline). **Categoria dieta**: `plant_non_fruit` (purea di frutta lavorata, non frutta fresca secondo PRD §4.9; B12 0 esatto, nessun indizio di latticini/uova). `baseline-cooking-state=cooked`.
+- **Variante non preparata**: FDC 171345 "Babyfood, fruit, apple and raspberry, strained" — stesso prodotto, consistenza più omogeneizzata, variante di `food_babyfood_mela_lampone_junior` (vedi coda).
+
+```
+npm run add-food -- --fdc-id=171346 --food-id=food_babyfood_mela_lampone_junior \
+  --name-it="Omogeneizzato Mela e Lampone, Junior (Baby Food)" \
+  --matrix-id=babyfood_mela_lampone_junior --matrix-description-it="Omogeneizzato frutta per bambini, mela e lampone, consistenza junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171346 --food-id=food_babyfood_mela_lampone_junior \
+  --name-it="Omogeneizzato Mela e Lampone, Junior (Baby Food)" \
+  --matrix-id=babyfood_mela_lampone_junior --matrix-description-it="Omogeneizzato frutta per bambini, mela e lampone, consistenza junior" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit, apple and blueberry, strained — preparato 2026-12-19 dal task (375° lotto, priorità C)
+
+- **food_id**: `food_babyfood_mela_mirtillo_strained` (nuovo, zero occorrenze). FDC ID 170957 "Babyfood, fruit, apple and blueberry, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-apple-and-blueberry-strained-170957` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 61,0kcal/100g, proteine 0,20g, grassi 0,20g, carboidrati 16,3g, fibra 1,80g, zuccheri 13,9g, calcio 4,00mg, ferro 0,20mg, magnesio 3,00mg, zinco 0,030mg, potassio 69,0mg, sodio 1,00mg, vitamina C 27,8mg, folato 4,00µg, B12 0µg, vitamina A 1,00µg RAE, selenio 0,40µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; stesso criterio già usato per le altre puree babyfood di questa pipeline). **Categoria dieta**: `plant_non_fruit` (purea di frutta lavorata, non frutta fresca secondo PRD §4.9; B12 0 esatto, nessun indizio di latticini/uova). `baseline-cooking-state=cooked`.
+- **Variante non preparata**: FDC 170958 "Babyfood, fruit, apple and blueberry, junior" — stesso prodotto, consistenza junior, variante di `food_babyfood_mela_mirtillo_strained` (vedi coda; per questa coppia il match pulito con FDC confermato era disponibile solo per la versione strained, non per junior).
+
+```
+npm run add-food -- --fdc-id=170957 --food-id=food_babyfood_mela_mirtillo_strained \
+  --name-it="Omogeneizzato Mela e Mirtillo, Strained (Baby Food)" \
+  --matrix-id=babyfood_mela_mirtillo_strained --matrix-description-it="Omogeneizzato frutta per bambini, mela e mirtillo, consistenza strained" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170957 --food-id=food_babyfood_mela_mirtillo_strained \
+  --name-it="Omogeneizzato Mela e Mirtillo, Strained (Baby Food)" \
+  --matrix-id=babyfood_mela_mirtillo_strained --matrix-description-it="Omogeneizzato frutta per bambini, mela e mirtillo, consistenza strained" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, dinner, vegetables and noodles and turkey, strained — preparato 2026-12-19 dal task (374° lotto, priorità C)
 
 - **food_id**: `food_babyfood_verdure_noodles_tacchino_strained` (nuovo, zero occorrenze). FDC ID 172267 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-dinner-vegetables-and-noodles-and-turkey-strained-172267`, FDC confermato esplicitamente). **16/17 nutrienti**: energia 44,0kcal/100g, proteine 1,20g, grassi 1,20g, carboidrati 6,80g, fibra 1,10g, zuccheri non dichiarati dalla fonte, calcio 32,0mg, ferro 0,19mg, magnesio 8,00mg, zinco 0,27mg, potassio 63,0mg, sodio 21,0mg, vitamina C 0,80mg, folato 2,00µg, B12 0,10µg, vitamina A 50,0µg RAE, selenio 2,80µg.
