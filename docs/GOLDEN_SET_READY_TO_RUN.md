@@ -14979,6 +14979,27 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Infant formula, GERBER, GOOD START, PROTECT PLUS, powder — preparato 2026-12-19 dal task (387° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_good_start_protect_plus_polvere` (nuovo, zero occorrenze). FDC ID 169785 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-gerber-good-start-protect-plus-powder-169785`). **17/17 nutrienti**: energia 512kcal/100g, proteine 11,3g, grassi 26,1g, carboidrati 57,0g, fibra 0g, zuccheri 57,0g, calcio 343mg, ferro 7,70mg (fortificato), magnesio 36,0mg, zinco 4,10mg, potassio 553mg, sodio 138mg, vitamina C 51,0mg, folato 77,0µg, acido folico 77,0µg, B12 1,70µg, vitamina A 465µg RAE, selenio 15,0µg.
+- **Analogia**: `food_latte_polvere_intero_raw` (eseguita, lotto_19; formula a base di proteina del latte vaccino — linea "Protect Plus" nota da fonti retail indipendenti come whey parzialmente idrolizzato, non estensivamente idrolizzato/elementare come la famiglia NUTRAMIGEN/PurAmino, quindi non in quella sotto-famiglia a categoria dubbia). **Categoria dieta**: `egg_dairy` (proteina del latte vaccino). `baseline-cooking-state=dry`. Fortificazione folato esplicita (acido folico 77µg = folato totale) → `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=169785 --food-id=food_formula_infantile_good_start_protect_plus_polvere \
+  --name-it="Formula per lattanti a base di latte Gerber Good Start Protect Plus, in polvere, con ferro" \
+  --matrix-id=formula_infantile_good_start_protect_plus_polvere --matrix-description-it="Formula per lattanti a base di proteina del latte vaccino, Gerber Good Start Protect Plus, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=169785 --food-id=food_formula_infantile_good_start_protect_plus_polvere \
+  --name-it="Formula per lattanti a base di latte Gerber Good Start Protect Plus, in polvere, con ferro" \
+  --matrix-id=formula_infantile_good_start_protect_plus_polvere --matrix-description-it="Formula per lattanti a base di proteina del latte vaccino, Gerber Good Start Protect Plus, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
 ### LITTLE CAESARS 14" Original Round Pepperoni Pizza, Regular Crust — preparato 2026-12-19 dal task (378° lotto, priorità C)
 
 - **food_id**: `food_pizza_pepperoni_crosta_regolare_littlecaesars_fastfood` (nuovo, zero occorrenze). FDC ID 172048 "LITTLE CAESARS 14\" Original Round Pepperoni Pizza, Regular Crust" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/172048/wt1/1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **16/17 nutrienti**: energia 273kcal/100g (calcolato da porzione 1 slice/90g), proteine 13,6g, grassi 10,6g, carboidrati 31,0g, fibra 1,7g, zuccheri 3,8g, calcio 210mg, ferro 2,3mg, magnesio 28,0mg, zinco 1,7mg, potassio 178mg, sodio 518mg, vitamina C 0mg, B12 0,52µg, vitamina A 71,0µg RAE, selenio 32,0µg. **Manca**: folato.
