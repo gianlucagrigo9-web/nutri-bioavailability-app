@@ -13,6 +13,279 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, rice cereal, dry, EARTH'S BEST ORGANIC whole grain (fortificato solo ferro) — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_babyfood_cereale_riso_earths_best_dry` (nuovo, zero occorrenze). FDC ID 168975 (confermato, `getfoodfacts.com/food/babyfood-rice-cereal-dry-earths-best-organic-whole-grain-fortified-only-with-iro-168975`, SR Legacy). **17/17 nutrienti**: energia 386kcal/100g, proteine 7,50g, grassi 4,90g, carboidrati 78,1g, fibra 0,50g, zuccheri 0,12g, calcio 15,0mg, ferro 47,5mg (fortificato), magnesio 112mg, zinco 1,84mg, potassio 184mg, sodio 7,00mg, vitamina C 2,40mg, folato 24,0µg, acido folico 0µg, B12 0µg, vitamina A 0µg RAE, selenio 11,6µg.
+- **Analogia**: `food_riso_parboiled_raw` (eseguita, lotto_55; matrice cereale a base di riso grezzo/secco, stessa famiglia botanica). **Categoria dieta**: `plant_non_fruit` (cereale di riso, nessun latticino/uovo/carne). `baseline-cooking-state=dry`. `botanical-family=Poaceae`. Fortificato SOLO ferro (etichetta "fortified only with iron"): acido folico 0 → `is-fortified-folate` NON impostato.
+
+```
+npm run add-food -- --fdc-id=168975 --food-id=food_babyfood_cereale_riso_earths_best_dry \
+  --name-it="Cereale di riso per l'infanzia, secco, EARTH'S BEST ORGANIC integrale (fortificato solo con ferro)" \
+  --matrix-id=babyfood_cereale_riso_earths_best --matrix-description-it="Cereale di riso per l'infanzia, secco, integrale biologico" \
+  --baseline-cooking-state=dry --analogy-food-id=food_riso_parboiled_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=168975 --food-id=food_babyfood_cereale_riso_earths_best_dry \
+  --name-it="Cereale di riso per l'infanzia, secco, EARTH'S BEST ORGANIC integrale (fortificato solo con ferro)" \
+  --matrix-id=babyfood_cereale_riso_earths_best --matrix-description-it="Cereale di riso per l'infanzia, secco, integrale biologico" \
+  --baseline-cooking-state=dry --analogy-food-id=food_riso_parboiled_raw \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+### McDONALD'S, french fries — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_patatine_fritte_mcdonalds_fastfood` (nuovo, zero occorrenze). FDC ID 170721 (confermato, `getfoodfacts.com/food/mcdonalds-french-fries-170721`, SR Legacy). **14/17 nutrienti** (mancano folato, acido folico, B12, non riportati dalla fonte): energia 323kcal/100g, proteine 3,41g, grassi 15,5g, carboidrati 42,6g, fibra 3,90g, zuccheri 0,21g, calcio 19,0mg, ferro 0,80mg, magnesio 37,0mg, zinco 0,51mg, potassio 596mg, sodio 189mg, vitamina C 5,60mg, vitamina A 0µg RAE, selenio 0,40µg.
+- **Analogia**: `food_patatine_fritte_fast_food` (eseguita, lotto_34; stessa categoria patate fritte in olio vegetale fast food). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale nella ricetta USDA).
+
+```
+npm run add-food -- --fdc-id=170721 --food-id=food_patatine_fritte_mcdonalds_fastfood \
+  --name-it="Patatine fritte McDonald's (fast food)" \
+  --matrix-id=patatine_fritte_mcdonalds --matrix-description-it="Patatine fritte in olio vegetale, McDonald's" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170721 --food-id=food_patatine_fritte_mcdonalds_fastfood \
+  --name-it="Patatine fritte McDonald's (fast food)" \
+  --matrix-id=patatine_fritte_mcdonalds --matrix-description-it="Patatine fritte in olio vegetale, McDonald's" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food \
+  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+### PAPA JOHN'S 14" Cheese Pizza, Original Crust — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_pizza_formaggio_papajohns_fastfood` (nuovo, zero occorrenze). FDC ID 173284 (confermato, `tools.myfooddata.com/print/173284/100g` mostra esplicitamente FDC 173284, SR Legacy). **18/18 nutrienti**: energia 260kcal/100g, proteine 11,5g, grassi 9,3g, carboidrati 32,7g, fibra 1,9g, zuccheri 5,3g, calcio 166mg, ferro 2,0mg, magnesio 24,0mg, zinco 1,2mg, potassio 138mg, sodio 578mg, vitamina C 0mg, folato 77µg (DFE 109µg), acido folico 45µg, B12 0,68µg, vitamina A 60,0µg RAE, selenio 27,6µg. Variante consistenza crosta sottile (FDC 173287) stessa linea, non ricercata separatamente.
+- **Analogia**: `food_burrito_fagioli_formaggio_fast_food` (eseguita, lotto_34; composito impasto cereale + formaggio, nessuna carne, stessa matrice non-heme). **Categoria dieta**: `egg_dairy` (mozzarella, impasto e pomodoro, nessuna carne). `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=173284 --food-id=food_pizza_formaggio_papajohns_fastfood \
+  --name-it="Pizza al formaggio Papa John's 14 pollici, crosta originale (fast food)" \
+  --matrix-id=pizza_formaggio_papajohns --matrix-description-it="Pizza al formaggio, crosta originale, Papa John's" \
+  --baseline-cooking-state=baked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173284 --food-id=food_pizza_formaggio_papajohns_fastfood \
+  --name-it="Pizza al formaggio Papa John's 14 pollici, crosta originale (fast food)" \
+  --matrix-id=pizza_formaggio_papajohns --matrix-description-it="Pizza al formaggio, crosta originale, Papa John's" \
+  --baseline-cooking-state=baked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
+### PAPA JOHN'S 14" Pepperoni Pizza, Original Crust — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_pizza_pepperoni_papajohns_fastfood` (nuovo, zero occorrenze). FDC ID 173285 (confermato, `getfoodfacts.com/food/papa-johns-14-pepperoni-pizza-original-crust-173285`, SR Legacy). **18/18 nutrienti**: energia 275kcal/100g, proteine 12,0g, grassi 11,9g, carboidrati 30,0g, fibra 1,20g, zuccheri 4,84g, calcio 152mg, ferro 1,98mg, magnesio 23,0mg, zinco 1,34mg, potassio 150mg, sodio 671mg, vitamina C 0mg, folato 72,0µg (DFE 102µg), acido folico 43,0µg, B12 0,79µg, vitamina A 58,0µg RAE, selenio 29,3µg.
+- **Analogia**: `food_taco_manzo_formaggio_fast_food` (eseguita, lotto_34; composito cereale+formaggio+carne macinata, stessa matrice ferro eme). **Categoria dieta**: `meat_fish` (pepperoni, salume di carne). `is-heme-iron` impostato. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=173285 --food-id=food_pizza_pepperoni_papajohns_fastfood \
+  --name-it="Pizza al pepperoni Papa John's 14 pollici, crosta originale (fast food)" \
+  --matrix-id=pizza_pepperoni_papajohns --matrix-description-it="Pizza al pepperoni, crosta originale, Papa John's" \
+  --baseline-cooking-state=baked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173285 --food-id=food_pizza_pepperoni_papajohns_fastfood \
+  --name-it="Pizza al pepperoni Papa John's 14 pollici, crosta originale (fast food)" \
+  --matrix-id=pizza_pepperoni_papajohns --matrix-description-it="Pizza al pepperoni, crosta originale, Papa John's" \
+  --baseline-cooking-state=baked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+### PAPA JOHN'S 14" The Works Pizza, Original Crust — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_pizza_the_works_papajohns_fastfood` (nuovo, zero occorrenze). FDC ID 173286 (confermato, `getfoodfacts.com/food/papa-johns-14-the-works-pizza-original-crust-173286`, SR Legacy). **18/18 nutrienti**: energia 240kcal/100g, proteine 10,3g, grassi 10,2g, carboidrati 26,7g, fibra 2,50g, zuccheri 4,84g, calcio 99,0mg, ferro 1,50mg, magnesio 21,0mg, zinco 0,98mg, potassio 160mg, sodio 570mg, vitamina C 0mg, folato 65,0µg (DFE 92,0µg), acido folico 38,0µg, B12 0,72µg, vitamina A 31,0µg RAE, selenio 26,8µg.
+- **Analogia**: `food_nachos_manzo_fast_food` (eseguita, lotto_34; composito multi-ingrediente cereale+formaggio+carne+verdure, stessa matrice). **Categoria dieta**: `meat_fish` (topping multipli con salumi di carne). `is-heme-iron` impostato. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=173286 --food-id=food_pizza_the_works_papajohns_fastfood \
+  --name-it="Pizza The Works Papa John's 14 pollici, crosta originale (fast food, farcitura completa)" \
+  --matrix-id=pizza_the_works_papajohns --matrix-description-it="Pizza farcitura completa, crosta originale, Papa John's" \
+  --baseline-cooking-state=baked --analogy-food-id=food_nachos_manzo_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173286 --food-id=food_pizza_the_works_papajohns_fastfood \
+  --name-it="Pizza The Works Papa John's 14 pollici, crosta originale (fast food, farcitura completa)" \
+  --matrix-id=pizza_the_works_papajohns --matrix-description-it="Pizza farcitura completa, crosta originale, Papa John's" \
+  --baseline-cooking-state=baked --analogy-food-id=food_nachos_manzo_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+### PIZZA HUT 12" Pepperoni Pizza, Hand-Tossed Crust — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_pizza_pepperoni_pizzahut_fastfood` (nuovo, zero occorrenze). FDC ID 173279 (confermato, `getfoodfacts.com/food/pizza-hut-12-pepperoni-pizza-hand-tossed-crust-173279`, SR Legacy). **16/18 nutrienti** (folato e acido folico non riportati dalla fonte): energia 280kcal/100g, proteine 12,9g, grassi 11,4g, carboidrati 31,6g, fibra 1,70g, zuccheri 3,67g, calcio 155mg, ferro 2,14mg, magnesio 23,0mg, zinco 1,68mg, potassio 207mg, sodio 801mg, vitamina C 0mg, B12 0,68µg, vitamina A 57,0µg RAE, selenio 21,3µg. Rappresenta l'intero gruppo Pizza Hut Pepperoni (12"/14", hand-tossed/pan/thin): varianti elencate in coda, nessuna ricerca separata.
+- **Analogia**: `food_taco_manzo_formaggio_fast_food` (eseguita, lotto_34; stessa matrice cereale+formaggio+carne, ferro eme). **Categoria dieta**: `meat_fish` (pepperoni). `is-heme-iron` impostato. `baseline-cooking-state=baked`.
+
+```
+npm run add-food -- --fdc-id=173279 --food-id=food_pizza_pepperoni_pizzahut_fastfood \
+  --name-it="Pizza al pepperoni Pizza Hut 12 pollici, crosta hand-tossed (fast food)" \
+  --matrix-id=pizza_pepperoni_pizzahut --matrix-description-it="Pizza al pepperoni, crosta hand-tossed, Pizza Hut" \
+  --baseline-cooking-state=baked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173279 --food-id=food_pizza_pepperoni_pizzahut_fastfood \
+  --name-it="Pizza al pepperoni Pizza Hut 12 pollici, crosta hand-tossed (fast food)" \
+  --matrix-id=pizza_pepperoni_pizzahut --matrix-description-it="Pizza al pepperoni, crosta hand-tossed, Pizza Hut" \
+  --baseline-cooking-state=baked --analogy-food-id=food_taco_manzo_formaggio_fast_food \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+### Babyfood, tropical fruit medley — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_babyfood_frutta_tropicale_mista` (nuovo, zero occorrenze). FDC ID 172255 (confermato, `getfoodfacts.com/food/babyfood-tropical-fruit-medley-172255`, SR Legacy). **18/18 nutrienti**: energia 46,0kcal/100g, proteine 0,31g, grassi 0,14g, carboidrati 12,2g, fibra 1,30g, zuccheri 9,78g, calcio 0mg, ferro 0mg, magnesio 5,00mg, zinco 0,050mg, potassio 141mg, sodio 0mg, vitamina C 15,9mg, folato 2,00µg, acido folico 0µg, B12 0µg, vitamina A 4,00µg RAE, selenio 0µg.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita, lotto_11; stesso criterio già usato per le altre puree babyfood di questa pipeline). **Categoria dieta**: `plant_non_fruit` (purea/mix di frutta lavorata, non frutta fresca secondo PRD §4.9; B12 0 esatto, nessun indizio di latticini/uova). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172255 --food-id=food_babyfood_frutta_tropicale_mista \
+  --name-it="Mix di frutta tropicale per l'infanzia (babyfood)" \
+  --matrix-id=babyfood_frutta_tropicale_mista --matrix-description-it="Mix di frutta tropicale, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172255 --food-id=food_babyfood_frutta_tropicale_mista \
+  --name-it="Mix di frutta tropicale per l'infanzia (babyfood)" \
+  --matrix-id=babyfood_frutta_tropicale_mista --matrix-description-it="Mix di frutta tropicale, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### Babyfood, vegetables, beets, strained — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_babyfood_barbabietola_strained` (nuovo, zero occorrenze). FDC ID 173505 (confermato, `getfoodfacts.com/food/babyfood-vegetables-beets-strained-173505`, SR Legacy). **18/18 nutrienti**: energia 34,0kcal/100g, proteine 1,30g, grassi 0,10g, carboidrati 7,70g, fibra 1,90g, zuccheri 6,09g, calcio 14,0mg, ferro 0,32mg, magnesio 14,0mg, zinco 0,12mg, potassio 182mg, sodio 83,0mg, vitamina C 2,40mg, folato 31,0µg, acido folico 0µg, B12 0µg, vitamina A 1,00µg RAE, selenio 0,10µg.
+- **Analogia**: `food_barbabietola_rossa_cotta` (eseguita, lotto_42; stessa radice, cotta e passata). **Categoria dieta**: `plant_non_fruit` (ortaggio a radice). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173505 --food-id=food_babyfood_barbabietola_strained \
+  --name-it="Barbabietole per l'infanzia, passate (babyfood strained)" \
+  --matrix-id=babyfood_barbabietola_strained --matrix-description-it="Barbabietole passate, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_barbabietola_rossa_cotta \
+  --botanical-family=Amaranthaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173505 --food-id=food_babyfood_barbabietola_strained \
+  --name-it="Barbabietole per l'infanzia, passate (babyfood strained)" \
+  --matrix-id=babyfood_barbabietola_strained --matrix-description-it="Barbabietole passate, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_barbabietola_rossa_cotta \
+  --botanical-family=Amaranthaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+### Babyfood, vegetables, carrots, strained — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_babyfood_carote_strained` (nuovo, zero occorrenze). FDC ID 173506 (confermato, `getfoodfacts.com/food/babyfood-vegetables-carrots-strained-173506`, SR Legacy). **18/18 nutrienti**: energia 26,0kcal/100g, proteine 0,80g, grassi 0,10g, carboidrati 6,00g, fibra 1,70g, zuccheri 3,64g, calcio 22,0mg, ferro 0,37mg, magnesio 9,00mg, zinco 0,15mg, potassio 196mg, sodio 69,0mg, vitamina C 5,70mg, folato 15,0µg, acido folico 0µg, B12 0µg, vitamina A 573µg RAE (alto, coerente con carota), selenio 0,20µg. Rappresenta il gruppo carote junior/strained: variante FDC 173507 (junior) in coda, nessuna ricerca separata.
+- **Analogia**: `food_carrots_boiled` (presente in `golden_set_foods.sql`; stessa radice, cotta/passata). **Categoria dieta**: `plant_non_fruit`. `carotenoid-matrix-state=cooked_or_disrupted` (passato cotto, carotenoidi liberati). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173506 --food-id=food_babyfood_carote_strained \
+  --name-it="Carote per l'infanzia, passate (babyfood strained)" \
+  --matrix-id=babyfood_carote_strained --matrix-description-it="Carote passate, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_carrots_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Apiaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173506 --food-id=food_babyfood_carote_strained \
+  --name-it="Carote per l'infanzia, passate (babyfood strained)" \
+  --matrix-id=babyfood_carote_strained --matrix-description-it="Carote passate, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_carrots_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Apiaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+### Babyfood, vegetables, corn, creamed, junior — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_babyfood_mais_cremoso_junior` (nuovo, zero occorrenze). FDC ID 171334 (confermato, `getfoodfacts.com/food/babyfood-vegetables-corn-creamed-junior-171334`, SR Legacy). **18/18 nutrienti**: energia 65,0kcal/100g, proteine 1,40g, grassi 0,40g, carboidrati 16,3g, fibra 2,10g, zuccheri 1,48g, calcio 4,00mg, ferro 0,27mg, magnesio 8,00mg, zinco 0,23mg, potassio 81,0mg, sodio 52,0mg, vitamina C 2,20mg, folato 20,0µg, acido folico 0µg, B12 0,020µg, vitamina A 2,00µg RAE, selenio 1,30µg. Rappresenta il gruppo mais cremoso junior/strained: variante FDC 172280 (strained) in coda, nessuna ricerca separata.
+- **Analogia**: `food_mais_dolce_cotto` (eseguita, lotto_15; stesso cereale cotto). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=171334 --food-id=food_babyfood_mais_cremoso_junior \
+  --name-it="Mais cremoso per l'infanzia, junior (babyfood)" \
+  --matrix-id=babyfood_mais_cremoso_junior --matrix-description-it="Mais cremoso, junior, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171334 --food-id=food_babyfood_mais_cremoso_junior \
+  --name-it="Mais cremoso per l'infanzia, junior (babyfood)" \
+  --matrix-id=babyfood_mais_cremoso_junior --matrix-description-it="Mais cremoso, junior, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+### Babyfood, vegetables, garden vegetable, strained — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_babyfood_verdure_miste_giardino_strained` (nuovo, zero occorrenze). FDC ID 172284 (confermato, `getfoodfacts.com/food/babyfood-vegetables-garden-vegetable-strained-172284`, SR Legacy). **18/18 nutrienti**: energia 32,0kcal/100g, proteine 2,30g, grassi 0,20g, carboidrati 6,80g, fibra 1,50g, zuccheri 2,57g, calcio 28,0mg, ferro 0,83mg, magnesio 21,0mg, zinco 0,26mg, potassio 168mg, sodio 31,0mg, vitamina C 5,70mg, folato 40,0µg, acido folico 0µg, B12 0µg, vitamina A 303µg RAE (alto, coerente con presenza di carote/verdure arancioni), selenio 0,70µg.
+- **Analogia**: `food_carrots_boiled` (presente in `golden_set_foods.sql`; mix verdure da giardino cotte/passate, vitamina A dominata da componente carota, stessa matrice carotenoidi disgregati). **Categoria dieta**: `plant_non_fruit`. `carotenoid-matrix-state=cooked_or_disrupted`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172284 --food-id=food_babyfood_verdure_miste_giardino_strained \
+  --name-it="Verdure miste da giardino per l'infanzia, passate (babyfood strained)" \
+  --matrix-id=babyfood_verdure_miste_giardino_strained --matrix-description-it="Verdure miste da giardino, passate, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_carrots_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172284 --food-id=food_babyfood_verdure_miste_giardino_strained \
+  --name-it="Verdure miste da giardino per l'infanzia, passate (babyfood strained)" \
+  --matrix-id=babyfood_verdure_miste_giardino_strained --matrix-description-it="Verdure miste da giardino, passate, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_carrots_boiled \
+  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+---
+### Babyfood, vegetables, green beans, strained — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_babyfood_fagiolini_strained` (nuovo, zero occorrenze). FDC ID 172271 (confermato, `getfoodfacts.com/food/babyfood-vegetables-green-beans-strained-172271`, SR Legacy). **18/18 nutrienti**: energia 27,0kcal/100g, proteine 1,20g, grassi 0,17g, carboidrati 6,29g, fibra 2,20g, zuccheri 1,88g, calcio 39,0mg, ferro 0,67mg, magnesio 20,0mg, zinco 0,22mg, potassio 146mg, sodio 7,00mg, vitamina C 0,30mg, folato 24,0µg, acido folico 0µg, B12 0µg, vitamina A 18,0µg RAE, selenio 0,10µg. Rappresenta il gruppo fagiolini junior/strained: variante FDC 172272 (junior) in coda, nessuna ricerca separata.
+- **Analogia**: `food_fagiolini_cotti` (eseguita, lotto_08; stesso ortaggio cotto/passato). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172271 --food-id=food_babyfood_fagiolini_strained \
+  --name-it="Fagiolini per l'infanzia, passati (babyfood strained)" \
+  --matrix-id=babyfood_fagiolini_strained --matrix-description-it="Fagiolini passati, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fagiolini_cotti \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172271 --food-id=food_babyfood_fagiolini_strained \
+  --name-it="Fagiolini per l'infanzia, passati (babyfood strained)" \
+  --matrix-id=babyfood_fagiolini_strained --matrix-description-it="Fagiolini passati, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_fagiolini_cotti \
+  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+### Babyfood, vegetables, sweet potatoes, strained — preparato 2026-12-19 dal task (383° lotto, priorità C)
+
+- **food_id**: `food_babyfood_patata_dolce_strained` (nuovo, zero occorrenze). FDC ID 172276 (confermato, `getfoodfacts.com/food/babyfood-vegetables-sweet-potatoes-strained-172276`, SR Legacy). **18/18 nutrienti**: energia 57,0kcal/100g, proteine 1,10g, grassi 0,10g, carboidrati 13,2g, fibra 1,50g, zuccheri 4,05g, calcio 16,0mg, ferro 0,37mg, magnesio 13,0mg, zinco 0,21mg, potassio 263mg, sodio 22,0mg, vitamina C 9,90mg, folato 10,0µg, acido folico 0µg, B12 0µg, vitamina A 322µg RAE (alto, coerente con patata dolce), selenio 0,70µg. Rappresenta il gruppo patate dolci junior/strained: variante FDC 172277 (junior) in coda, nessuna ricerca separata.
+- **Analogia**: `food_patata_dolce_cotta` (eseguita, lotto_08; stesso tubero cotto/passato). **Categoria dieta**: `plant_non_fruit`. `carotenoid-matrix-state=cooked_or_disrupted`. `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172276 --food-id=food_babyfood_patata_dolce_strained \
+  --name-it="Patate dolci per l'infanzia, passate (babyfood strained)" \
+  --matrix-id=babyfood_patata_dolce_strained --matrix-description-it="Patate dolci passate, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_patata_dolce_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172276 --food-id=food_babyfood_patata_dolce_strained \
+  --name-it="Patate dolci per l'infanzia, passate (babyfood strained)" \
+  --matrix-id=babyfood_patata_dolce_strained --matrix-description-it="Patate dolci passate, babyfood" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_patata_dolce_cotta \
+  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit --apply
+```
+
+---
 ### McDONALD'S, Strawberry Sundae — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_strawberry_sundae` (nuovo, zero occorrenze). FDC ID 172062 (confermato, `getfoodfacts.com/food/mcdonalds-strawberry-sundae-172062`, SR Legacy). **15/17 nutrienti** (mancano acido folico separato, selenio): energia 158kcal/100g, proteine 3,19g, grassi 3,95g, carboidrati 28,1g, fibra 0g, zuccheri 25,3g, calcio 110mg, ferro 0,10mg, magnesio 11,0mg, zinco 0,39mg, potassio 173mg, sodio 47,0mg, vitamina C 1,50mg, folato 11,0µg, B12 0,49µg, vitamina A 81,0µg RAE.
