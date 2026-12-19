@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, Sausage Biscuit with Egg — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_sausage_biscuit_con_uovo` (nuovo, zero occorrenze). FDC ID 172071 (confermato, `getfoodfacts.com/food/mcdonalds-sausage-biscuit-with-egg-172071`, SR Legacy). **15/17 nutrienti** (mancano acido folico separato, selenio): energia 311kcal/100g, proteine 11,3g, grassi 22,3g, carboidrati 19,3g, fibra 0,80g, zuccheri 1,43g, calcio 58,0mg, ferro 2,03mg, magnesio 13,0mg, zinco 1,04mg, potassio 165mg, sodio 664mg, vitamina C 0mg, folato 85,0µg, B12 0,60µg, vitamina A 64,0µg RAE.
+- **Analogia**: `food_biscotto_salsiccia_uovo_formaggio` (composito fast food pane+salsiccia+uovo, stessa matrice). **Categoria dieta**: `meat_fish` (salsiccia di maiale). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172071 --food-id=food_mcdonalds_sausage_biscuit_con_uovo \
+  --name-it="Sausage Biscuit with Egg McDonald's, panino biscotto con salsiccia e uovo (fast food)" \
+  --matrix-id=mcdonalds_sausage_biscuit_con_uovo --matrix-description-it="Biscotto salato con patty di salsiccia di maiale e uovo, colazione fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172071 --food-id=food_mcdonalds_sausage_biscuit_con_uovo \
+  --name-it="Sausage Biscuit with Egg McDonald's, panino biscotto con salsiccia e uovo (fast food)" \
+  --matrix-id=mcdonalds_sausage_biscuit_con_uovo --matrix-description-it="Biscotto salato con patty di salsiccia di maiale e uovo, colazione fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio \
+  --diet-category=meat_fish --apply
+```
+
+---
 ### McDONALD'S, Sausage Biscuit — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_sausage_biscuit` (nuovo, zero occorrenze — distinto da `food_mcdonalds_sausage_biscuit_con_uovo` FDC172071 da preparare separatamente). FDC ID 172070 (confermato via link diretto a `fdc.nal.usda.gov/food-details/172070` su `foodstruct.com/food/mcdonalds-sausagebiscuit`). **16/17 nutrienti** (manca acido folico separato): energia 376kcal/100g, proteine 9,7g, grassi 25,4g, carboidrati 27,2g, fibra 1,2g, zuccheri 2,0g, calcio 55,0mg, ferro 2,1mg, magnesio 13,0mg, zinco 0,90mg, potassio 177mg, sodio 875mg, vitamina C 0mg, folato 91,0µg, B12 0,39µg, vitamina A 8,0µg RAE.
