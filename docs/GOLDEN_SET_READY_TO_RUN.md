@@ -12798,6 +12798,187 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### KFC, Popcorn Chicken — preparato 2026-12-19 dal task (377° lotto, priorità C)
+
+- **food_id**: `food_pollo_popcorn_kfc_fastfood` (nuovo, zero occorrenze). FDC ID 170737 "KFC, Popcorn Chicken" (**SR Legacy**, pagina `getfoodfacts.com/food/kfc-popcorn-chicken-170737` dedicata, FDC confermato esplicitamente). **14/17 nutrienti**: energia 351kcal/100g, proteine 17,7g, grassi 21,7g, carboidrati 21,2g, fibra 1,00g, zuccheri 0g, calcio 32,0mg, ferro 1,42mg, magnesio 28,0mg, zinco 0,98mg, potassio 288mg, sodio 1140mg, B12 0,14µg, selenio 26,1µg. **Mancanti**: vitamina C, folato DFE, vitamina A (non riportati dalla fonte).
+- **Analogia**: `food_pollo_carne_chiara_pelle_pastellata_fritta` (eseguita; pollo fritto impanato, stessa famiglia di preparazione, pezzi piccoli ad alto rapporto panatura/carne). **Categoria dieta**: `meat_fish`. `is-heme-iron`, `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=170737 --food-id=food_pollo_popcorn_kfc_fastfood \
+  --name-it="Pollo Popcorn, KFC" \
+  --matrix-id=pollo_popcorn_kfc_fastfood --matrix-description-it="Bocconcini di pollo fritti e impanati, marchio KFC" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170737 --food-id=food_pollo_popcorn_kfc_fastfood \
+  --name-it="Pollo Popcorn, KFC" \
+  --matrix-id=pollo_popcorn_kfc_fastfood --matrix-description-it="Bocconcini di pollo fritti e impanati, marchio KFC" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Cereals, QUAKER, Oat Bran, QUAKER/MOTHER'S Oat Bran, dry — preparato 2026-12-19 dal task (377° lotto, priorità C)
+
+- **food_id**: `food_cereali_oat_bran_quaker_mothers_dry` (nuovo, zero occorrenze). FDC ID 174626 "Cereals, QUAKER, Oat Bran, QUAKER/MOTHER'S Oat Bran, dry" (**SR Legacy**, pagina `tools.myfooddata.com/print/174626/100g/1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti**: energia 364kcal/100g, proteine 17,0g, grassi 8,00g, carboidrati 62,9g, fibra 14,3g, zuccheri 1,40g, calcio 79,0mg, ferro 8,10mg, potassio 579mg, sodio 5,00mg, vitamina C 0mg. **Mancanti**: magnesio, zinco, folato, B12, vitamina A, selenio (non riportati dalla fonte).
+- **Variante accodata**: ⚠ FDC 174627 "...prepared with water, no salt" — variante di cottura dello stesso prodotto, non ricercata separatamente.
+- **Analogia**: `food_avena_cruda` (eseguita; stesso cereale di base, avena, crusca non snatura il genere botanico). **Categoria dieta**: `plant_non_fruit` (nessun latticino/uovo/miele). `baseline-cooking-state=raw` (secco, non preparato). `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=174626 --food-id=food_cereali_oat_bran_quaker_mothers_dry \
+  --name-it="Crusca d'Avena QUAKER/MOTHER'S, Secca" \
+  --matrix-id=cereali_oat_bran_quaker_mothers_dry --matrix-description-it="Crusca d'avena secca, marchio Quaker/Mother's" \
+  --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174626 --food-id=food_cereali_oat_bran_quaker_mothers_dry \
+  --name-it="Crusca d'Avena QUAKER/MOTHER'S, Secca" \
+  --matrix-id=cereali_oat_bran_quaker_mothers_dry --matrix-description-it="Crusca d'avena secca, marchio Quaker/Mother's" \
+  --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Cereals, QUAKER, QUAKER MultiGrain Oatmeal, dry — preparato 2026-12-19 dal task (377° lotto, priorità C)
+
+- **food_id**: `food_cereali_multigrain_oatmeal_quaker_dry` (nuovo, zero occorrenze). FDC ID 172972 "Cereals, QUAKER, QUAKER MultiGrain Oatmeal, dry" (**SR Legacy**, pagina `tools.myfooddata.com/print/172972/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti** (valori convertiti dalla porzione 40g "Whole Recipe" dichiarata dalla fonte): energia 335kcal/100g, proteine 12,8g, grassi 2,75g, carboidrati 72,5g, fibra 12,0g, zuccheri 2,45g, calcio 36,0mg, ferro 3,00mg, potassio 322mg, sodio 7,00mg, vitamina C 0mg. **Mancanti**: magnesio, zinco, folato, B12, vitamina A, selenio.
+- **Analogia**: `food_avena_cruda` (eseguita; avena ingrediente dominante del multigrain oatmeal). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw` (secco). `botanical-family=Poaceae`.
+
+```
+npm run add-food -- --fdc-id=172972 --food-id=food_cereali_multigrain_oatmeal_quaker_dry \
+  --name-it="Avena Multicereali QUAKER, Secca" \
+  --matrix-id=cereali_multigrain_oatmeal_quaker_dry --matrix-description-it="Fiocchi di avena multicereali secchi, marchio Quaker" \
+  --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172972 --food-id=food_cereali_multigrain_oatmeal_quaker_dry \
+  --name-it="Avena Multicereali QUAKER, Secca" \
+  --matrix-id=cereali_multigrain_oatmeal_quaker_dry --matrix-description-it="Fiocchi di avena multicereali secchi, marchio Quaker" \
+  --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda \
+  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit, pears, strained — preparato 2026-12-19 dal task (377° lotto, priorità C)
+
+- **food_id**: `food_babyfood_pera_strained` (nuovo, zero occorrenze). FDC ID 171338 "Babyfood, fruit, pears, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-pears-strained-171338` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 42,0kcal/100g, proteine 0,30g, grassi 0,20g, carboidrati 10,8g, fibra 2,80g, zuccheri 6,98g, calcio 8,00mg, ferro 0,24mg, magnesio 8,00mg, zinco 0,080mg, potassio 130mg, sodio 1,00mg, vitamina C 24,5mg, folato 4,00µg, B12 0µg, vitamina A 1,00µg RAE, selenio 0,40µg.
+- **Variante accodata**: ⚠ FDC 170943 "...junior" — variante di consistenza di `food_babyfood_pera_strained`, non ricercata separatamente.
+- **Analogia**: `food_pere_in_scatola` (eseguita; pera cotta/conservata, stessa matrice di base). **Categoria dieta**: `plant_non_fruit` (composta trasformata, non frutta fresca PRD §4.9). `baseline-cooking-state=raw` (omogeneizzato pronto al consumo). `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=171338 --food-id=food_babyfood_pera_strained \
+  --name-it="Omogeneizzato di Pera, Passato" \
+  --matrix-id=babyfood_pera_strained --matrix-description-it="Omogeneizzato per bambini, pera, consistenza passata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pere_in_scatola \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171338 --food-id=food_babyfood_pera_strained \
+  --name-it="Omogeneizzato di Pera, Passato" \
+  --matrix-id=babyfood_pera_strained --matrix-description-it="Omogeneizzato per bambini, pera, consistenza passata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pere_in_scatola \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit, peaches, junior — preparato 2026-12-19 dal task (377° lotto, priorità C)
+
+- **food_id**: `food_babyfood_pesca_junior` (nuovo, zero occorrenze). FDC ID 171337 "Babyfood, fruit, peaches, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-peaches-junior-171337` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 65,0kcal/100g, proteine 0,94g, grassi 0,33g, carboidrati 14,5g, fibra 1,30g, zuccheri 11,5g, calcio 4,00mg, ferro 0,23mg, magnesio 7,00mg, zinco 0,11mg, potassio 195mg, sodio 4,00mg, vitamina C 46,1mg, folato 21,0µg DFE, B12 0µg, vitamina A 34,0µg RAE, selenio 0,10µg.
+- **Variante accodata**: ⚠ FDC 171336 "...strained" — fonte trovata senza FDC confermato nel testo e con nutrienti incompleti (scalata da porzione 17g): non promossa a rappresentante, resta variante di consistenza di `food_babyfood_pesca_junior`.
+- **Analogia**: `food_pesche_scatola_acqua` (eseguita; pesca conservata in acqua, senza zucchero aggiunto, coerente con purea senza zuccheri aggiunti dichiarati nel nome). **Categoria dieta**: `plant_non_fruit` (composta trasformata, non frutta fresca PRD §4.9). `baseline-cooking-state=raw` (omogeneizzato pronto al consumo). `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=171337 --food-id=food_babyfood_pesca_junior \
+  --name-it="Omogeneizzato di Pesca, Junior" \
+  --matrix-id=babyfood_pesca_junior --matrix-description-it="Omogeneizzato per bambini, pesca, consistenza junior" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pesche_scatola_acqua \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171337 --food-id=food_babyfood_pesca_junior \
+  --name-it="Omogeneizzato di Pesca, Junior" \
+  --matrix-id=babyfood_pesca_junior --matrix-description-it="Omogeneizzato per bambini, pesca, consistenza junior" \
+  --baseline-cooking-state=raw --analogy-food-id=food_pesche_scatola_acqua \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit, plums with tapioca, without ascorbic acid, strained — preparato 2026-12-19 dal task (377° lotto, priorità C)
+
+- **food_id**: `food_babyfood_susina_tapioca_strained` (nuovo, zero occorrenze). FDC ID 170944 "Babyfood, fruit, plums with tapioca, without ascorbic acid, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-plums-with-tapioca-without-ascorbic-acid-strained-170944` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 71,0kcal/100g, proteine 0,10g, grassi 0g, carboidrati 19,7g, fibra 1,20g, zuccheri 13,3g, calcio 6,00mg, ferro 0,20mg, magnesio 4,00mg, zinco 0,080mg, potassio 85,0mg, sodio 0mg, vitamina C 1,10mg, folato 2,00µg DFE, B12 0µg, vitamina A 7,00µg RAE, selenio 0,40µg. Vitamina C molto bassa: coerente col nome "without ascorbic acid" (nessuna fortificazione di vitamina C, a differenza di altre varianti della stessa linea).
+- **Variante accodata**: ⚠ FDC 170945 "...junior" — variante di consistenza di `food_babyfood_susina_tapioca_strained`, non ricercata separatamente.
+- **Analogia**: `food_prugne_in_scatola` (eseguita; susina conservata/cotta, stessa matrice di base). **Categoria dieta**: `plant_non_fruit` (composta trasformata, non frutta fresca PRD §4.9). `baseline-cooking-state=raw` (omogeneizzato pronto al consumo). `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=170944 --food-id=food_babyfood_susina_tapioca_strained \
+  --name-it="Omogeneizzato di Susina con Tapioca, Senza Vitamina C Aggiunta, Passato" \
+  --matrix-id=babyfood_susina_tapioca_strained --matrix-description-it="Omogeneizzato per bambini, susina con tapioca, senza acido ascorbico aggiunto, consistenza passata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_prugne_in_scatola \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170944 --food-id=food_babyfood_susina_tapioca_strained \
+  --name-it="Omogeneizzato di Susina con Tapioca, Senza Vitamina C Aggiunta, Passato" \
+  --matrix-id=babyfood_susina_tapioca_strained --matrix-description-it="Omogeneizzato per bambini, susina con tapioca, senza acido ascorbico aggiunto, consistenza passata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_prugne_in_scatola \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit, prunes with tapioca, without ascorbic acid, strained — preparato 2026-12-19 dal task (377° lotto, priorità C)
+
+- **food_id**: `food_babyfood_prugna_secca_tapioca_strained` (nuovo, zero occorrenze). FDC ID 170946 "Babyfood, fruit, prunes with tapioca, without ascorbic acid, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-prunes-with-tapioca-without-ascorbic-acid-strained-170946` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 69,0kcal/100g, proteine 0,60g, grassi 0,10g, carboidrati 18,5g, fibra 2,70g, zuccheri 11,0g, calcio 15,0mg, ferro 0,35mg, magnesio 10,0mg, zinco 0,090mg, potassio 177mg, sodio 5,00mg, vitamina C 0,80mg, folato 1,00µg DFE, B12 0µg, vitamina A 23,0µg RAE, selenio 0,50µg.
+- **Variante accodata**: ⚠ FDC 171339 "...junior" — variante di consistenza di `food_babyfood_prugna_secca_tapioca_strained`, non ricercata separatamente.
+- **Analogia**: `food_prugne_secche_disidratate_stufate` (eseguita; prugna secca stufata, stessa matrice "prunes" dell'omogeneizzato). **Categoria dieta**: `plant_non_fruit` (composta trasformata, non frutta fresca PRD §4.9). `baseline-cooking-state=raw` (omogeneizzato pronto al consumo). `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=170946 --food-id=food_babyfood_prugna_secca_tapioca_strained \
+  --name-it="Omogeneizzato di Prugna Secca con Tapioca, Senza Vitamina C Aggiunta, Passato" \
+  --matrix-id=babyfood_prugna_secca_tapioca_strained --matrix-description-it="Omogeneizzato per bambini, prugna secca con tapioca, senza acido ascorbico aggiunto, consistenza passata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_prugne_secche_disidratate_stufate \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170946 --food-id=food_babyfood_prugna_secca_tapioca_strained \
+  --name-it="Omogeneizzato di Prugna Secca con Tapioca, Senza Vitamina C Aggiunta, Passato" \
+  --matrix-id=babyfood_prugna_secca_tapioca_strained --matrix-description-it="Omogeneizzato per bambini, prugna secca con tapioca, senza acido ascorbico aggiunto, consistenza passata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_prugne_secche_disidratate_stufate \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit, papaya and applesauce with tapioca, strained — preparato 2026-12-19 dal task (377° lotto, priorità C)
+
+- **food_id**: `food_babyfood_papaya_mela_strained` (nuovo, zero occorrenze). FDC ID 171350 "Babyfood, fruit, papaya and applesauce with tapioca, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-papaya-and-applesauce-with-tapioca-strained-171350` dedicata, FDC confermato esplicitamente). **16/17 nutrienti**: energia 70,0kcal/100g, proteine 0,20g, grassi 0,10g, carboidrati 18,9g, fibra 1,40g, calcio 7,00mg, ferro 0,44mg, magnesio 5,00mg, zinco 0,030mg, potassio 79,0mg, sodio 5,00mg, vitamina C 113mg, folato 2,00µg DFE, B12 0µg, vitamina A 4,00µg RAE, selenio 0,40µg. **Mancante**: zuccheri (non dichiarati dalla fonte).
+- **Analogia**: `food_papaya_in_scatola_sciroppo` (eseguita; papaya conservata, ingrediente citato per primo nel nome, presumibilmente dominante). **Categoria dieta**: `plant_non_fruit` (composta trasformata, non frutta fresca PRD §4.9). `baseline-cooking-state=raw` (omogeneizzato pronto al consumo). `botanical-family=Caricaceae` (papaya, componente dominante; mela secondaria).
+
+```
+npm run add-food -- --fdc-id=171350 --food-id=food_babyfood_papaya_mela_strained \
+  --name-it="Omogeneizzato di Papaya e Mela con Tapioca, Passato" \
+  --matrix-id=babyfood_papaya_mela_strained --matrix-description-it="Omogeneizzato per bambini, papaya e mela con tapioca, consistenza passata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_papaya_in_scatola_sciroppo \
+  --botanical-family=Caricaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171350 --food-id=food_babyfood_papaya_mela_strained \
+  --name-it="Omogeneizzato di Papaya e Mela con Tapioca, Passato" \
+  --matrix-id=babyfood_papaya_mela_strained --matrix-description-it="Omogeneizzato per bambini, papaya e mela con tapioca, consistenza passata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_papaya_in_scatola_sciroppo \
+  --botanical-family=Caricaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Babyfood, fruit, applesauce and cherries, junior — preparato 2026-12-19 dal task (376° lotto, priorità C)
 
 - **food_id**: `food_composta_mela_ciliegie_babyfood` (nuovo, zero occorrenze). FDC ID 170950 "Babyfood, fruit, applesauce and cherries, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-applesauce-and-cherries-junior-170950` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 51,0kcal/100g, proteine 0g, grassi 0g, carboidrati 14,1g, fibra 1,10g, zuccheri 10,6g, calcio 1,00mg, ferro 0,30mg, magnesio 4,00mg, zinco 0,030mg, potassio 132mg, sodio 1,00mg, vitamina C 42,8mg, folato 0µg, B12 0µg, vitamina A 2,00µg RAE, selenio 0,30µg.
