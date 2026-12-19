@@ -13,6 +13,327 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, FILET-O-FISH (con salsa tartara) — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_filetofish_con_salsa_tartara` (nuovo, zero occorrenze — distinto da `food_mcdonalds_filetofish_senza_salsa` FDC173314 già presente). FDC ID 170319 (confermato, `getfoodfacts.com/food/mcdonalds-filet-o-fish-170319`, pagina SR Legacy/Fast Foods). **15/17 nutrienti** (mancano acido folico separato, vitamina A): energia 282kcal/100g, proteine 11,3g, grassi 14,6g, carboidrati 26,4g, fibra 1,40g, zuccheri 3,67g, calcio 120mg, ferro 1,56mg, magnesio 27,0mg, zinco 0,58mg, potassio 220mg, sodio 434mg, vitamina C 0,30mg, folato 21,0µg, B12 1,08µg, selenio 25,5µg.
+- **Analogia**: `food_merluzzo_cotto` (pesce bianco cotto, stessa categoria del filetto). **Categoria dieta**: `meat_fish` (pesce). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=170319 --food-id=food_mcdonalds_filetofish_con_salsa_tartara \
+  --name-it="Filet-O-Fish McDonald's, filetto di pesce impanato con salsa tartara (fast food)" \
+  --matrix-id=mcdonalds_filetofish --matrix-description-it="Filetto di pesce impanato e fritto con salsa tartara, panino fast food USDA SR Legacy" \
+  --baseline-cooking-state=fried --analogy-food-id=food_merluzzo_cotto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170319 --food-id=food_mcdonalds_filetofish_con_salsa_tartara \
+  --name-it="Filet-O-Fish McDonald's, filetto di pesce impanato con salsa tartara (fast food)" \
+  --matrix-id=mcdonalds_filetofish --matrix-description-it="Filetto di pesce impanato e fritto con salsa tartara, panino fast food USDA SR Legacy" \
+  --baseline-cooking-state=fried --analogy-food-id=food_merluzzo_cotto \
+  --diet-category=meat_fish --apply
+```
+
+---
+### McDONALD'S, Hamburger — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_hamburger` (nuovo, zero occorrenze). FDC ID 170717 (confermato, `foodstruct.com/food/mcdonalds-hamburger`, link esplicito a fdc.nal.usda.gov/food-details/170717). **16/17 nutrienti** (manca acido folico separato): energia 264kcal/100g, proteine 12,9g, grassi 10,1g, carboidrati 30,3g, fibra 1,30g, zuccheri 6,0g (nota: etichetta arrotondata riporta 0g, tabella nutrienti 6g — valore di tabella usato), calcio 127mg, ferro 2,9mg, magnesio 21,0mg, zinco 2,0mg, potassio 192mg, sodio 494mg, vitamina C 0,6mg, folato 64,0µg, B12 0,83µg, vitamina A 0µg RAE, selenio 26,0µg.
+- **Analogia**: `food_manzo_macinato_70_30_patty_cotto` (patty di manzo macinato cotto, stesso taglio/preparazione fast food). **Categoria dieta**: `meat_fish` (manzo). `baseline-cooking-state=grilled`.
+
+```
+npm run add-food -- --fdc-id=170717 --food-id=food_mcdonalds_hamburger \
+  --name-it="Hamburger McDonald's, panino con patty di manzo (fast food)" \
+  --matrix-id=mcdonalds_hamburger --matrix-description-it="Panino con patty di manzo macinato alla griglia, fast food USDA SR Legacy" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_macinato_70_30_patty_cotto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170717 --food-id=food_mcdonalds_hamburger \
+  --name-it="Hamburger McDonald's, panino con patty di manzo (fast food)" \
+  --matrix-id=mcdonalds_hamburger --matrix-description-it="Panino con patty di manzo macinato alla griglia, fast food USDA SR Legacy" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_macinato_70_30_patty_cotto \
+  --diet-category=meat_fish --apply
+```
+
+---
+### McDONALD'S, QUARTER POUNDER with Cheese — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_quarterpounderconcheese` (nuovo, zero occorrenze). FDC ID 170719 (confermato, `getfoodfacts.com/food/mcdonalds-quarter-pounder-with-cheese-170719`). **15/17 nutrienti** (mancano acido folico separato, vitamina A): energia 258kcal/100g (etichetta 260), proteine 14,6g, grassi 14,2g, carboidrati 19,9g, fibra 1,40g, zuccheri 4,91g, calcio 144mg (più alto dell'hamburger semplice sopra, 127mg — coerente con l'aggiunta di cheddar), ferro 2,10mg, magnesio 22,0mg, zinco 2,63mg, potassio 219mg, sodio 579mg, vitamina C 0,80mg, folato 51,0µg, B12 1,26µg.
+- **Analogia**: `food_manzo_macinato_70_30_patty_cotto` (stesso patty dell'Hamburger sopra, con cheddar aggiunto — non rappresenta la componente formaggio separatamente). **Categoria dieta**: `meat_fish` (manzo e formaggio). `baseline-cooking-state=grilled`.
+
+```
+npm run add-food -- --fdc-id=170719 --food-id=food_mcdonalds_quarterpounderconcheese \
+  --name-it="Quarter Pounder con formaggio McDonald's, panino con patty di manzo e cheddar (fast food)" \
+  --matrix-id=mcdonalds_quarterpounderconcheese --matrix-description-it="Panino con patty di manzo alla griglia e formaggio cheddar, fast food USDA SR Legacy" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_macinato_70_30_patty_cotto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170719 --food-id=food_mcdonalds_quarterpounderconcheese \
+  --name-it="Quarter Pounder con formaggio McDonald's, panino con patty di manzo e cheddar (fast food)" \
+  --matrix-id=mcdonalds_quarterpounderconcheese --matrix-description-it="Panino con patty di manzo alla griglia e formaggio cheddar, fast food USDA SR Legacy" \
+  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_macinato_70_30_patty_cotto \
+  --diet-category=meat_fish --apply
+```
+
+---
+### McDONALD'S, McCHICKEN Sandwich — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_mcchicken` (nuovo, zero occorrenze). FDC ID 173305 (confermato, `foodstruct.com/food/mcchicken-sandwich`, link esplicito a fdc.nal.usda.gov/food-details/173305). **16/17 nutrienti** (manca acido folico separato): energia 273kcal/100g, proteine 10,4g, grassi 13,2g, carboidrati 28,0g, fibra 1,30g, zuccheri 3,6g (nota: etichetta riporta 0g, tabella nutrienti 3,6g — valore di tabella usato), calcio 88,0mg, ferro 1,70mg, magnesio 20,0mg, zinco 0,63mg, potassio 173mg, sodio 624mg, vitamina C 0µg, folato 0µg, B12 0,19µg, vitamina A 0µg RAE, selenio 0µg.
+- **Analogia**: `food_pollo_petto_pelle_fritto_farina` (petto di pollo impanato nella farina e fritto, stessa lavorazione del patty McChicken). **Categoria dieta**: `meat_fish` (pollo). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=173305 --food-id=food_mcdonalds_mcchicken \
+  --name-it="McChicken McDonald's, panino con patty di pollo impanato (fast food)" \
+  --matrix-id=mcdonalds_mcchicken --matrix-description-it="Panino con patty di petto di pollo impanato e fritto, fast food USDA SR Legacy" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_petto_pelle_fritto_farina \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173305 --food-id=food_mcdonalds_mcchicken \
+  --name-it="McChicken McDonald's, panino con patty di pollo impanato (fast food)" \
+  --matrix-id=mcdonalds_mcchicken --matrix-description-it="Panino con patty di petto di pollo impanato e fritto, fast food USDA SR Legacy" \
+  --baseline-cooking-state=fried --analogy-food-id=food_pollo_petto_pelle_fritto_farina \
+  --diet-category=meat_fish --apply
+```
+
+---
+### McDONALD'S, Hash Brown — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_hashbrown` (nuovo, zero occorrenze). FDC ID 173298 (confermato, `foodstruct.com/food/mcdonalds-hashbrown`, link esplicito a fdc.nal.usda.gov/food-details/173298; nota: il tag canonico della pagina riporta erroneamente "mcdonalds-hamburger", ma contenuto numerico — alto contenuto di grassi da frittura, basse proteine — e FDC esplicito in References corrispondono inequivocabilmente a una patata fritta, non a un hamburger). **16/17 nutrienti** (manca acido folico separato): energia 271kcal/100g, proteine 2,5g, grassi 16,0g, carboidrati 29,0g, fibra 2,80g, zuccheri 0,54g (etichetta 0g), calcio 19,0mg, ferro 0,56mg, magnesio 20,0mg, zinco 0,34mg, potassio 341mg, sodio 580mg, vitamina C 5,60mg, folato 12,0µg, B12 0µg, vitamina A 0µg RAE, selenio 0,40µg.
+- **Analogia**: `food_patatine_fritte_fast_food` (stessa categoria di patata fritta fast food, già usata come analogia in un lotto precedente). **Categoria dieta**: `plant_non_fruit` (patata, nessun ingrediente animale). `baseline-cooking-state=fried`.
+
+```
+npm run add-food -- --fdc-id=173298 --food-id=food_mcdonalds_hashbrown \
+  --name-it="Hash Brown McDonald's, patata grattugiata fritta (fast food)" \
+  --matrix-id=mcdonalds_hashbrown --matrix-description-it="Patata grattugiata e fritta a forma di tortino, fast food USDA SR Legacy" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173298 --food-id=food_mcdonalds_hashbrown \
+  --name-it="Hash Brown McDonald's, patata grattugiata fritta (fast food)" \
+  --matrix-id=mcdonalds_hashbrown --matrix-description-it="Patata grattugiata e fritta a forma di tortino, fast food USDA SR Legacy" \
+  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### McDONALD'S, Hot Caramel Sundae — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_hotcaramelsundae` (nuovo, zero occorrenze). FDC ID 173301 (confermato, `getfoodfacts.com/food/mcdonalds-hot-caramel-sundae-173301`). **15/17 nutrienti** (mancano vitamina C, acido folico separato): energia 188kcal/100g, proteine 3,58g, grassi 4,89g, carboidrati 33,4g, fibra 0g, zuccheri 23,5g, calcio 127mg, ferro 0,080mg, magnesio 12,0mg, zinco 0,45mg, potassio 186mg, sodio 80,0mg, vitamina A 92,0µg RAE, folato 2,00µg, B12 0,51µg.
+- **Analogia**: `food_yogurt_bianco_magro_raw` (proxy lattiero-caseario più vicino disponibile nel DB — gelato non presente come categoria propria; dichiarato esplicitamente come approssimazione). **Categoria dieta**: `egg_dairy` (gelato e caramello, nessun ingrediente di carne). `baseline-cooking-state=frozen`.
+
+```
+npm run add-food -- --fdc-id=173301 --food-id=food_mcdonalds_hotcaramelsundae \
+  --name-it="Sundae al caramello caldo McDonald's, gelato con topping di caramello (fast food)" \
+  --matrix-id=mcdonalds_hotcaramelsundae --matrix-description-it="Gelato soft serve con topping di caramello caldo, fast food USDA SR Legacy" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173301 --food-id=food_mcdonalds_hotcaramelsundae \
+  --name-it="Sundae al caramello caldo McDonald's, gelato con topping di caramello (fast food)" \
+  --matrix-id=mcdonalds_hotcaramelsundae --matrix-description-it="Gelato soft serve con topping di caramello caldo, fast food USDA SR Legacy" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+### McDONALD'S, Hot Fudge Sundae — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_hotfudgesundae` (nuovo, zero occorrenze). FDC ID 173302 (confermato, `getfoodfacts.com/food/mcdonalds-hot-fudge-sundae-173302`). **15/17 nutrienti** (mancano vitamina C, acido folico separato): energia 186kcal/100g, proteine 4,14g, grassi 5,91g, carboidrati 30,1g, fibra 0,40g, zuccheri 26,9g, calcio 139mg, ferro 0,83mg, magnesio 19,0mg, zinco 0,56mg, potassio 246mg, sodio 94,0mg, vitamina A 81,0µg RAE, B12 0,55µg, folato 0µg.
+- **Analogia**: `food_yogurt_bianco_magro_raw` (stesso motivo del Sundae al caramello sopra). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=frozen`.
+
+```
+npm run add-food -- --fdc-id=173302 --food-id=food_mcdonalds_hotfudgesundae \
+  --name-it="Sundae al cioccolato caldo McDonald's, gelato con topping di fudge (fast food)" \
+  --matrix-id=mcdonalds_hotfudgesundae --matrix-description-it="Gelato soft serve con topping di cioccolato fondente caldo (fudge), fast food USDA SR Legacy" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173302 --food-id=food_mcdonalds_hotfudgesundae \
+  --name-it="Sundae al cioccolato caldo McDonald's, gelato con topping di fudge (fast food)" \
+  --matrix-id=mcdonalds_hotfudgesundae --matrix-description-it="Gelato soft serve con topping di cioccolato fondente caldo (fudge), fast food USDA SR Legacy" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+### McDONALD'S, Hotcakes (plain) — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_hotcakesplain` (nuovo, zero occorrenze). FDC ID 173299 (confermato, `getfoodfacts.com/food/mcdonalds-hotcakes-plain-173299`). **14/17 nutrienti** (mancano vitamina C, acido folico separato, B12): energia 228kcal/100g, proteine 6,00g, grassi 5,84g, carboidrati 38,3g, fibra 1,40g, zuccheri 8,84g, calcio 84,0mg, ferro 1,83mg, magnesio 19,0mg, zinco 0,42mg, potassio 173mg, sodio 358mg, folato 96,0µg, vitamina A 3,00µg RAE.
+- **Analogia**: `food_uovo_intero_grado_a_raw` (pancake a base di farina, uovo e latte — uovo scelto come riferimento più vicino disponibile nel DB per questa combinazione; dichiarato come approssimazione, non rappresenta perfettamente la componente latte/farina). **Categoria dieta**: `egg_dairy` (farina, uovo, latte — nessun ingrediente di carne). `baseline-cooking-state=griddle-cooked`.
+
+```
+npm run add-food -- --fdc-id=173299 --food-id=food_mcdonalds_hotcakesplain \
+  --name-it="Hotcakes McDonald's semplici, frittelle alla piastra senza condimenti (fast food)" \
+  --matrix-id=mcdonalds_hotcakesplain --matrix-description-it="Frittelle (pancake) alla piastra a base di farina, uovo e latte, senza burro né sciroppo, fast food USDA SR Legacy" \
+  --baseline-cooking-state=griddle-cooked --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173299 --food-id=food_mcdonalds_hotcakesplain \
+  --name-it="Hotcakes McDonald's semplici, frittelle alla piastra senza condimenti (fast food)" \
+  --matrix-id=mcdonalds_hotcakesplain --matrix-description-it="Frittelle (pancake) alla piastra a base di farina, uovo e latte, senza burro né sciroppo, fast food USDA SR Legacy" \
+  --baseline-cooking-state=griddle-cooked --analogy-food-id=food_uovo_intero_grado_a_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+### McDONALD'S, Fruit 'n Yogurt Parfait — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_fruitnyogurtparfait` (nuovo, zero occorrenze). FDC ID 172075 (confermato, `getfoodfacts.com/food/mcdonalds-fruit-n-yogurt-parfait-172075`). **15/17 nutrienti** (mancano acido folico separato, vitamina A): energia 105kcal/100g, proteine 2,73g, grassi 1,30g, carboidrati 20,7g, fibra 1,00g, zuccheri 12,8g, calcio 86,0mg, ferro 0,45mg, magnesio 14,0mg, zinco 0,36mg, potassio 167mg, sodio 58,0mg, vitamina C 13,9mg, folato 13,0µg, B12 0,19µg.
+- **Analogia**: `food_yogurt_bianco_magro_raw` (componente dominante: yogurt magro con frutta e granola). **Categoria dieta**: `egg_dairy` (yogurt, nessun ingrediente di carne). `baseline-cooking-state=raw` (assemblato a freddo; la granola, componente minoritaria, è tostata).
+
+```
+npm run add-food -- --fdc-id=172075 --food-id=food_mcdonalds_fruitnyogurtparfait \
+  --name-it="Fruit and Yogurt Parfait McDonald's, yogurt con frutta e granola (fast food)" \
+  --matrix-id=mcdonalds_fruitnyogurtparfait --matrix-description-it="Coppa di yogurt magro con frutta e granola, fast food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172075 --food-id=food_mcdonalds_fruitnyogurtparfait \
+  --name-it="Fruit and Yogurt Parfait McDonald's, yogurt con frutta e granola (fast food)" \
+  --matrix-id=mcdonalds_fruitnyogurtparfait --matrix-description-it="Coppa di yogurt magro con frutta e granola, fast food USDA SR Legacy" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+### Cereali MALT-O-MEAL, Blueberry Mini Spooners — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_cereale_maltomeal_mirtillo_mini_spooners` (nuovo, zero occorrenze). FDC ID 171678 (confermato, `getfoodfacts.com/food/cereals-ready-to-eat-malt-o-meal-blueberry-mini-spooners-171678`). **15/17 nutrienti** (mancano acido folico separato, vitamina A): energia 350kcal/100g, proteine 8,81g, grassi 1,92g, carboidrati 79,4g, fibra 10,3g, zuccheri 18,4g, calcio 33,0mg, ferro 29,4mg (fortificato, molto elevato), magnesio 73,0mg, zinco 6,81mg (fortificato, molto elevato), potassio 327mg, sodio 2,00mg, vitamina C 0mg, folato (DFE) 848µg (fortemente fortificato), B12 3,05µg (fortificato).
+- **Prodotto fortemente fortificato** (ferro, zinco, folato DFE e B12 tutti fuori scala per un cereale naturale — arricchimento sintetico dichiarato, standard di trasparenza già usato per l'avena fortificata in questo lotto): attributi minerali/vitaminici omessi dall'analogia.
+- **Analogia**: `food_fiocchi_di_avena_raw` (cereale a fiocchi, categoria più vicina disponibile nel DB). **Categoria dieta**: `plant_non_fruit` (cereale con mirtillo, nessun ingrediente animale). `baseline-cooking-state=toasted` (ready-to-eat). `is_fortified_folate=true`.
+
+```
+npm run add-food -- --fdc-id=171678 --food-id=food_cereale_maltomeal_mirtillo_mini_spooners \
+  --name-it="Cereali MALT-O-MEAL Mini Spooners al mirtillo, fortificati, pronti da mangiare" \
+  --matrix-id=cereale_maltomeal_mirtillo_mini_spooners --matrix-description-it="Cereale da colazione ready-to-eat a base di grano, fortificato, gusto mirtillo, USDA SR Legacy" \
+  --baseline-cooking-state=toasted --analogy-food-id=food_fiocchi_di_avena_raw \
+  --is-fortified-folate=true \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171678 --food-id=food_cereale_maltomeal_mirtillo_mini_spooners \
+  --name-it="Cereali MALT-O-MEAL Mini Spooners al mirtillo, fortificati, pronti da mangiare" \
+  --matrix-id=cereale_maltomeal_mirtillo_mini_spooners --matrix-description-it="Cereale da colazione ready-to-eat a base di grano, fortificato, gusto mirtillo, USDA SR Legacy" \
+  --baseline-cooking-state=toasted --analogy-food-id=food_fiocchi_di_avena_raw \
+  --is-fortified-folate=true \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### Incaparina, dry mix (mais e soia) — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_incaparina_mais_soia_dry` (nuovo, zero occorrenze). FDC ID 174656 (confermato, `getfoodfacts.com/food/incaparina-dry-mix-corn-and-soy-flours-unprepared-174656`). **13/17 nutrienti** (mancano zuccheri, vitamina C, folato, acido folico): energia 379kcal/100g (etichetta 380), proteine 21,8g, grassi 5,58g, carboidrati 60,5g, fibra 9,90g, calcio 600mg (fortificato, molto elevato), ferro 22,0mg (fortificato, molto elevato), magnesio 220mg, zinco 23,0mg (fortificato, molto elevato), potassio 1030mg, sodio 4,00mg, B12 1,50µg (fortificato — insolito per un prodotto 100% vegetale, segno di arricchimento sintetico), vitamina A 1770µg RAE (fortificato, molto elevato).
+- **Prodotto storicamente concepito come integratore nutrizionale fortificato** (Incaparina, Guatemala/INCAP): valori di calcio/ferro/zinco/B12/vitamina A fuori scala per farina di mais e soia naturale, firma di arricchimento dichiarata nel nome commerciale stesso — stesso standard di trasparenza usato per cereali fortificati in questo lotto: attributi minerali/vitaminici omessi dall'analogia.
+- **Analogia**: `food_farina_di_mais_gialla_degermata_non_arricchita_raw` (farina di mais cruda NON arricchita, componente dominante — scelta deliberatamente non arricchita per non sommare due fonti di fortificazione). **Categoria dieta**: `plant_non_fruit` (mais e soia, nessun ingrediente animale nonostante B12 da arricchimento). `baseline-cooking-state=raw` (dry mix, non preparato).
+
+```
+npm run add-food -- --fdc-id=174656 --food-id=food_incaparina_mais_soia_dry \
+  --name-it="Incaparina, miscela secca di farina di mais e soia, fortificata (non preparata)" \
+  --matrix-id=incaparina_mais_soia_dry --matrix-description-it="Miscela secca di farina di mais e soia fortificata, integratore nutrizionale USDA SR Legacy, non preparata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_mais_gialla_degermata_non_arricchita_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174656 --food-id=food_incaparina_mais_soia_dry \
+  --name-it="Incaparina, miscela secca di farina di mais e soia, fortificata (non preparata)" \
+  --matrix-id=incaparina_mais_soia_dry --matrix-description-it="Miscela secca di farina di mais e soia fortificata, integratore nutrizionale USDA SR Legacy, non preparata" \
+  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_mais_gialla_degermata_non_arricchita_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### Miglio soffiato — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_miglio_soffiato` (nuovo, zero occorrenze). FDC ID 167724 (confermato, `foodstruct.com/food/millet-puffed`, link esplicito a fdc.nal.usda.gov/food-details/167724). **16/17 nutrienti** (manca acido folico separato): energia 354kcal/100g, proteine 13,0g, grassi 3,40g, carboidrati 80,0g, fibra 2,70g, zuccheri 0,55g (etichetta 0g), calcio 8,00mg, ferro 2,80mg, magnesio 106mg, zinco 1,60mg, potassio 40,0mg, sodio 5,00mg, vitamina C 0mg, folato 79,0µg, B12 0µg, vitamina A 0µg RAE, selenio 2,90µg.
+- **Analogia**: `food_miglio_raw` (stesso cereale, stato soffiato/tostato anziché crudo). **Categoria dieta**: `plant_non_fruit` (cereale, nessun ingrediente animale). `baseline-cooking-state=toasted` (soffiato).
+
+```
+npm run add-food -- --fdc-id=167724 --food-id=food_miglio_soffiato \
+  --name-it="Miglio soffiato" \
+  --matrix-id=miglio_soffiato --matrix-description-it="Chicco di miglio soffiato, cereale da colazione USDA SR Legacy" \
+  --baseline-cooking-state=toasted --analogy-food-id=food_miglio_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=167724 --food-id=food_miglio_soffiato \
+  --name-it="Miglio soffiato" \
+  --matrix-id=miglio_soffiato --matrix-description-it="Chicco di miglio soffiato, cereale da colazione USDA SR Legacy" \
+  --baseline-cooking-state=toasted --analogy-food-id=food_miglio_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### Cereali, avena istantanea fortificata, prodotta con acqua (naturale) — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_avena_istantanea_fortificata_cotta` (nuovo, zero occorrenze — variante idratata di `food_avena_istantanea_fortificata_dry` FDC171661 già preparata in questo stesso lotto odierno, 380°: stesso prodotto, stato cotto/con acqua anziché secco, non un duplicato). FDC ID 171662 (confermato, `getfoodfacts.com/food/cereals-oats-instant-fortified-plain-prepared-with-water-boiling-water-added-or--171662`). **17/17 nutrienti**: energia 68,0kcal/100g, proteine 2,37g, grassi 1,36g, carboidrati 11,7g, fibra 1,70g, zuccheri 0,46g, calcio 80,0mg (fortificato), ferro 5,96mg (fortificato), magnesio 26,0mg, zinco 0,62mg, potassio 61,0mg, sodio 49,0mg, vitamina C 0mg, folato 44,0µg, acido folico 39,0µg (fortificato), B12 0µg, vitamina A 130µg RAE (fortificato), selenio 5,00µg.
+- **Analogia**: `food_avena_cotta` (avena cotta, stesso criterio di omissione attributi minerali per fortificazione già usato per la variante secca). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=cooked`. `is_fortified_folate=true` (acido folico 39µg esplicito).
+
+```
+npm run add-food -- --fdc-id=171662 --food-id=food_avena_istantanea_fortificata_cotta \
+  --name-it="Avena istantanea fortificata, naturale, cotta con acqua" \
+  --matrix-id=avena_istantanea_fortificata_cotta --matrix-description-it="Fiocchi d'avena istantanei fortificati, naturali, preparati con acqua bollente, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_avena_cotta \
+  --is-fortified-folate=true \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171662 --food-id=food_avena_istantanea_fortificata_cotta \
+  --name-it="Avena istantanea fortificata, naturale, cotta con acqua" \
+  --matrix-id=avena_istantanea_fortificata_cotta --matrix-description-it="Fiocchi d'avena istantanei fortificati, naturali, preparati con acqua bollente, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_avena_cotta \
+  --is-fortified-folate=true \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### Babyfood, bastoncini di pollo, junior — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_babyfood_pollo_sticks_junior` (nuovo, zero occorrenze). FDC ID 172249 (confermato, `getfoodfacts.com/food/babyfood-meat-chicken-sticks-junior-172249`). **17/17 nutrienti**: energia 188kcal/100g, proteine 14,6g, grassi 14,4g, carboidrati 1,50g, fibra 0,20g, zuccheri 1,40g, calcio 73,0mg, ferro 1,56mg, magnesio 14,0mg, zinco 1,01mg, potassio 106mg, sodio 267mg, vitamina C 1,70mg, folato 11,0µg, acido folico 0µg, B12 0,40µg, vitamina A 3,00µg RAE, selenio 10,3µg.
+- **Analogia**: `food_pollo_petto_senza_pelle_cotto_bollito` (petto di pollo cotto, stessa carne; carboidrati molto bassi, 1,5g/100g, confermano scarso contenuto di farina/legante nel bastoncino). **Categoria dieta**: `meat_fish` (pollo). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172249 --food-id=food_babyfood_pollo_sticks_junior \
+  --name-it="Omogeneizzato bastoncini di pollo per bambini (junior)" \
+  --matrix-id=babyfood_pollo_sticks_junior --matrix-description-it="Bastoncini di carne di pollo per alimentazione infantile, stadio junior, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172249 --food-id=food_babyfood_pollo_sticks_junior \
+  --name-it="Omogeneizzato bastoncini di pollo per bambini (junior)" \
+  --matrix-id=babyfood_pollo_sticks_junior --matrix-description-it="Bastoncini di carne di pollo per alimentazione infantile, stadio junior, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito \
+  --diet-category=meat_fish --apply
+```
+
+---
+### Babyfood, bastoncini di tacchino, junior — preparato 2026-12-19 dal task (381° lotto, priorità C)
+
+- **food_id**: `food_babyfood_tacchino_sticks_junior` (nuovo, zero occorrenze). FDC ID 173484 (confermato, `getfoodfacts.com/food/babyfood-meat-turkey-sticks-junior-173484`). **17/17 nutrienti**: energia 188kcal/100g, proteine 13,7g, grassi 14,2g, carboidrati 1,40g, fibra 0,20g, zuccheri 1,40g, calcio 83,0mg, ferro 0,92mg, magnesio 10,0mg, zinco 2,40mg, potassio 120mg, sodio 295mg, vitamina C 1,50mg, folato 11,0µg, acido folico 0µg, B12 1,30µg, vitamina A 6,00µg RAE, selenio 13,5µg.
+- **Analogia**: `food_petto_di_tacchino_cotto` (petto di tacchino cotto, stessa carne). **Categoria dieta**: `meat_fish` (tacchino). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173484 --food-id=food_babyfood_tacchino_sticks_junior \
+  --name-it="Omogeneizzato bastoncini di tacchino per bambini (junior)" \
+  --matrix-id=babyfood_tacchino_sticks_junior --matrix-description-it="Bastoncini di carne di tacchino per alimentazione infantile, stadio junior, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_tacchino_cotto \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173484 --food-id=food_babyfood_tacchino_sticks_junior \
+  --name-it="Omogeneizzato bastoncini di tacchino per bambini (junior)" \
+  --matrix-id=babyfood_tacchino_sticks_junior --matrix-description-it="Bastoncini di carne di tacchino per alimentazione infantile, stadio junior, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_tacchino_cotto \
+  --diet-category=meat_fish --apply
+```
+
+---
 ### McDONALD'S, Egg McMUFFIN — preparato 2026-12-19 dal task (380° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_eggmcmuffin` (nuovo, zero occorrenze). FDC ID 173307 (confermato dal link esplicito `fdc.nal.usda.gov/food-details/173307/nutrients` sulla pagina `foodstruct.com/food/egg-mcmuffin`). **16/17 nutrienti** (manca acido folico separato dal folato totale): energia 228kcal/100g, proteine 13,6g, grassi 9,70g, carboidrati 21,7g, fibra 1,10g, zuccheri 2,10g, calcio 192mg, ferro 2,30mg, magnesio 20,0mg, zinco 1,30mg, potassio 173mg, sodio 617mg, vitamina C 1,20mg, folato 79,0µg (valore elevato, coerente con pane arricchito stile USA), B12 0µg, vitamina A 0µg RAE, selenio 0µg.
