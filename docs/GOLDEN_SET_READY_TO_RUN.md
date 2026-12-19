@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, Sausage McMUFFIN — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_sausage_mcmuffin` (nuovo, zero occorrenze). FDC ID 173308 (confermato via link diretto a `fdc.nal.usda.gov/food-details/173308`, su `foodstruct.com/food/mcdonalds-sausagemcmuffin`). **15/17 nutrienti** (manca acido folico separato; selenio riportato 0, incerto se dato reale o assente): energia 333kcal/100g, proteine 12,7g, grassi 21,1g, carboidrati 24,5g, fibra 1,4g, zuccheri 1,9g, calcio 224mg, ferro 2,0mg, magnesio 21,0mg, zinco 1,3mg, potassio 188mg, sodio 693mg, vitamina C 0mg, folato 69,0µg, B12 0,45µg, vitamina A 0µg RAE.
+- **Analogia**: `food_biscotto_salsiccia_uovo_formaggio` (composito fast food pane+salsiccia di maiale, stessa matrice). **Categoria dieta**: `meat_fish` (salsiccia di maiale). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173308 --food-id=food_mcdonalds_sausage_mcmuffin \
+  --name-it="Sausage McMuffin McDonald's, panino muffin inglese con salsiccia (fast food)" \
+  --matrix-id=mcdonalds_sausage_mcmuffin --matrix-description-it="Muffin inglese con patty di salsiccia di maiale, colazione fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173308 --food-id=food_mcdonalds_sausage_mcmuffin \
+  --name-it="Sausage McMuffin McDonald's, panino muffin inglese con salsiccia (fast food)" \
+  --matrix-id=mcdonalds_sausage_mcmuffin --matrix-description-it="Muffin inglese con patty di salsiccia di maiale, colazione fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio \
+  --diet-category=meat_fish --apply
+```
+
+---
 ### McDONALD'S, Sausage Biscuit with Egg — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_sausage_biscuit_con_uovo` (nuovo, zero occorrenze). FDC ID 172071 (confermato, `getfoodfacts.com/food/mcdonalds-sausage-biscuit-with-egg-172071`, SR Legacy). **15/17 nutrienti** (mancano acido folico separato, selenio): energia 311kcal/100g, proteine 11,3g, grassi 22,3g, carboidrati 19,3g, fibra 0,80g, zuccheri 1,43g, calcio 58,0mg, ferro 2,03mg, magnesio 13,0mg, zinco 1,04mg, potassio 165mg, sodio 664mg, vitamina C 0mg, folato 85,0µg, B12 0,60µg, vitamina A 64,0µg RAE.
