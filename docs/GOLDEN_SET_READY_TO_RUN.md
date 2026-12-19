@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, Sausage Biscuit — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_sausage_biscuit` (nuovo, zero occorrenze — distinto da `food_mcdonalds_sausage_biscuit_con_uovo` FDC172071 da preparare separatamente). FDC ID 172070 (confermato via link diretto a `fdc.nal.usda.gov/food-details/172070` su `foodstruct.com/food/mcdonalds-sausagebiscuit`). **16/17 nutrienti** (manca acido folico separato): energia 376kcal/100g, proteine 9,7g, grassi 25,4g, carboidrati 27,2g, fibra 1,2g, zuccheri 2,0g, calcio 55,0mg, ferro 2,1mg, magnesio 13,0mg, zinco 0,90mg, potassio 177mg, sodio 875mg, vitamina C 0mg, folato 91,0µg, B12 0,39µg, vitamina A 8,0µg RAE.
+- **Analogia**: `food_biscotto_salsiccia_uovo_formaggio` (composito fast food pane+salsiccia di maiale, stessa matrice). **Categoria dieta**: `meat_fish` (salsiccia di maiale). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172070 --food-id=food_mcdonalds_sausage_biscuit \
+  --name-it="Sausage Biscuit McDonald's, panino biscotto con salsiccia (fast food)" \
+  --matrix-id=mcdonalds_sausage_biscuit --matrix-description-it="Biscotto salato con patty di salsiccia di maiale, colazione fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172070 --food-id=food_mcdonalds_sausage_biscuit \
+  --name-it="Sausage Biscuit McDonald's, panino biscotto con salsiccia (fast food)" \
+  --matrix-id=mcdonalds_sausage_biscuit --matrix-description-it="Biscotto salato con patty di salsiccia di maiale, colazione fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio \
+  --diet-category=meat_fish --apply
+```
+
+---
 ### Babyfood, pears, dices, toddler — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_babyfood_pere_dadini_toddler` (nuovo, zero occorrenze). FDC ID 171342 (confermato, `getfoodfacts.com/food/babyfood-pears-dices-toddler-171342`, SR Legacy). **17/17 nutrienti**: energia 57,0kcal/100g, proteine 0,30g, grassi 0,10g, carboidrati 13,6g, fibra 1,20g, zuccheri 8,66g, calcio 10,0mg, ferro 0,20mg, magnesio 7,00mg, zinco 0,090mg, potassio 51,0mg, sodio 6,00mg, vitamina C 31,3mg, folato 1,00µg, acido folico 0µg, B12 0µg, vitamina A 1,00µg RAE, selenio 0,40µg.
