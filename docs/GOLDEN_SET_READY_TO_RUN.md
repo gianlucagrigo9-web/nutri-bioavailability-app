@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, Strawberry Sundae — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_strawberry_sundae` (nuovo, zero occorrenze). FDC ID 172062 (confermato, `getfoodfacts.com/food/mcdonalds-strawberry-sundae-172062`, SR Legacy). **15/17 nutrienti** (mancano acido folico separato, selenio): energia 158kcal/100g, proteine 3,19g, grassi 3,95g, carboidrati 28,1g, fibra 0g, zuccheri 25,3g, calcio 110mg, ferro 0,10mg, magnesio 11,0mg, zinco 0,39mg, potassio 173mg, sodio 47,0mg, vitamina C 1,50mg, folato 11,0µg, B12 0,49µg, vitamina A 81,0µg RAE.
+- **Analogia**: `food_frappe_vaniglia_bk_fast_food` (dessert fast food a base di latte e zucchero, stessa matrice lattiero-casearia dolce). **Categoria dieta**: `egg_dairy` (gelato e sciroppo di fragola, nessuna carne).
+
+```
+npm run add-food -- --fdc-id=172062 --food-id=food_mcdonalds_strawberry_sundae \
+  --name-it="Strawberry Sundae McDonald's, coppa gelato alla fragola (fast food)" \
+  --matrix-id=mcdonalds_strawberry_sundae --matrix-description-it="Gelato soft con sciroppo di fragola, dessert fast food USDA SR Legacy" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_frappe_vaniglia_bk_fast_food \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172062 --food-id=food_mcdonalds_strawberry_sundae \
+  --name-it="Strawberry Sundae McDonald's, coppa gelato alla fragola (fast food)" \
+  --matrix-id=mcdonalds_strawberry_sundae --matrix-description-it="Gelato soft con sciroppo di fragola, dessert fast food USDA SR Legacy" \
+  --baseline-cooking-state=frozen --analogy-food-id=food_frappe_vaniglia_bk_fast_food \
+  --diet-category=egg_dairy --apply
+```
+
+---
 ### Babyfood, ravioli, cheese filled, with tomato sauce — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_babyfood_ravioli_formaggio_pomodoro` (nuovo, zero occorrenze). FDC ID 172257 (confermato, `getfoodfacts.com/food/babyfood-ravioli-cheese-filled-with-tomato-sauce-172257`, SR Legacy). **17/17 nutrienti**: energia 99,0kcal/100g, proteine 3,60g, grassi 2,20g, carboidrati 16,3g, fibra 0,10g, zuccheri 0,59g, calcio 54,0mg, ferro 0,80mg, magnesio 7,00mg, zinco 0,35mg, potassio 32,0mg, sodio 282mg, vitamina C 0,10mg, folato 36,0µg, acido folico 0µg, B12 0,050µg, vitamina A 51,0µg RAE, selenio 13,4µg.
