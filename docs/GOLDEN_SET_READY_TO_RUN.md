@@ -13,6 +13,90 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Infant formula, NESTLE, GOOD START SOY, with DHA and ARA, ready-to-feed — preparato 2026-12-19 dal task (388° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_good_start_soy_rtf` (nuovo, zero occorrenze). FDC ID 173549 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-nestle-good-start-soy-with-dha-and-ara-ready-to-feed-173549`). **17/17 nutrienti**: energia 64,0kcal/100g, proteine 1,60g, grassi 3,28g, carboidrati 7,13g, fibra 0g, zuccheri 5,68g, calcio 67,0mg, ferro 1,15mg, magnesio 7,00mg, zinco 0,58mg, potassio 74,0mg, sodio 26,0mg, vitamina C 7,70mg, folato 10,0µg, acido folico 10,0µg, B12 0,19µg, vitamina A 58,0µg RAE, selenio 1,90µg.
+- **Analogia**: `food_latte_di_soia_raw` (eseguita, lotto_39; stessa matrice proteina di soia, qui già diluita pronta all'uso). **Categoria dieta**: `plant_non_fruit` (proteina isolata di soia, nessun derivato animale). `baseline-cooking-state=ready_to_feed`. `is-fortified-folate` (acido folico = folato totale).
+
+```
+npm run add-food -- --fdc-id=173549 --food-id=food_formula_infantile_good_start_soy_rtf \
+  --name-it="Formula per lattanti a base di soia Good Start Soy, pronta all'uso, con DHA e ARA" \
+  --matrix-id=formula_infantile_good_start_soy_rtf --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, Nestle Good Start Soy, pronta all'uso, con DHA e ARA" \
+  --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173549 --food-id=food_formula_infantile_good_start_soy_rtf \
+  --name-it="Formula per lattanti a base di soia Good Start Soy, pronta all'uso, con DHA e ARA" \
+  --matrix-id=formula_infantile_good_start_soy_rtf --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, Nestle Good Start Soy, pronta all'uso, con DHA e ARA" \
+  --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+### Infant formula, NESTLE, GOOD START SUPREME, with iron, powder — preparato 2026-12-19 dal task (388° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_good_start_supreme_polvere` (nuovo, zero occorrenze). FDC ID 173536 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-nestle-good-start-supreme-with-iron-powder-173536`). **17/17 nutrienti**: energia 509kcal/100g, proteine 11,3g, grassi 26,1g, carboidrati 57,3g, fibra 0g, zuccheri 39,3g, calcio 343mg, ferro 7,70mg, magnesio 36,0mg, zinco 4,10mg, potassio 553mg, sodio 138mg, vitamina C 46,1mg, folato 77,0µg, acido folico 77,0µg, B12 1,10µg, vitamina A 461µg RAE, selenio 10,2µg.
+- **Analogia**: `food_latte_polvere_intero_raw` (eseguita, lotto_19; stessa matrice proteina del latte vaccino). **Categoria dieta**: `egg_dairy` (proteina del latte vaccino, nessuna carne). `baseline-cooking-state=dry`. `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173536 --food-id=food_formula_infantile_good_start_supreme_polvere \
+  --name-it="Formula per lattanti a base di latte Good Start Supreme, in polvere, con ferro" \
+  --matrix-id=formula_infantile_good_start_supreme_polvere --matrix-description-it="Formula per lattanti a base di proteina del latte vaccino, Nestle Good Start Supreme, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173536 --food-id=food_formula_infantile_good_start_supreme_polvere \
+  --name-it="Formula per lattanti a base di latte Good Start Supreme, in polvere, con ferro" \
+  --matrix-id=formula_infantile_good_start_supreme_polvere --matrix-description-it="Formula per lattanti a base di proteina del latte vaccino, Nestle Good Start Supreme, in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+### Infant formula, PBM PRODUCTS, store brand, powder — preparato 2026-12-19 dal task (388° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_pbm_store_brand_polvere` (nuovo, zero occorrenze). FDC ID 173554 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-pbm-products-store-brand-powder-173554`). **17/17 nutrienti**: energia 524kcal/100g, proteine 12,0g, grassi 28,0g, carboidrati 56,0g, fibra 0g, zuccheri 56,0g, calcio 331mg, ferro 9,50mg, magnesio 36,0mg, zinco 3,90mg, potassio 441mg, sodio 118mg, vitamina C 43,3mg, folato 39,0µg, acido folico 39,0µg, B12 1,02µg, vitamina A 473µg RAE, selenio 11,0µg.
+- **Analogia**: `food_latte_polvere_intero_raw` (eseguita, lotto_19; stessa matrice proteina del latte vaccino). **Categoria dieta**: `egg_dairy` (proteina del latte vaccino, nessuna carne; marca generica da supermercato, non soia). `baseline-cooking-state=dry`. `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173554 --food-id=food_formula_infantile_pbm_store_brand_polvere \
+  --name-it="Formula per lattanti a base di latte, marca generica da supermercato (PBM Products), in polvere, con ferro" \
+  --matrix-id=formula_infantile_pbm_store_brand_polvere --matrix-description-it="Formula per lattanti a base di proteina del latte vaccino, marca generica da supermercato (PBM Products), in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173554 --food-id=food_formula_infantile_pbm_store_brand_polvere \
+  --name-it="Formula per lattanti a base di latte, marca generica da supermercato (PBM Products), in polvere, con ferro" \
+  --matrix-id=formula_infantile_pbm_store_brand_polvere --matrix-description-it="Formula per lattanti a base di proteina del latte vaccino, marca generica da supermercato (PBM Products), in polvere non ricostituita, con ferro" \
+  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw \
+  --is-fortified-folate --diet-category=egg_dairy --apply
+```
+
+---
+### Infant formula, PBM PRODUCTS, store brand, soy, ready-to-feed — preparato 2026-12-19 dal task (388° lotto, priorità C)
+
+- **food_id**: `food_formula_infantile_pbm_store_brand_soy_rtf` (nuovo, zero occorrenze). FDC ID 173555 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/infant-formula-pbm-products-store-brand-soy-ready-to-feed-173555`). **17/17 nutrienti**: energia 63,0kcal/100g, proteine 1,80g, grassi 3,50g, carboidrati 6,09g, fibra 0g, zuccheri 6,10g, calcio 59,0mg, ferro 1,18mg, magnesio 7,00mg, zinco 0,53mg, potassio 69,0mg, sodio 18,0mg, vitamina C 5,40mg, folato 5,00µg, acido folico 5,00µg, B12 0,20µg, vitamina A 59,0µg RAE, selenio 1,40µg.
+- **Analogia**: `food_latte_di_soia_raw` (eseguita, lotto_39; stessa matrice proteina di soia, qui già diluita pronta all'uso). **Categoria dieta**: `plant_non_fruit` (proteina isolata di soia, marca generica da supermercato). `baseline-cooking-state=ready_to_feed`. `is-fortified-folate`.
+
+```
+npm run add-food -- --fdc-id=173555 --food-id=food_formula_infantile_pbm_store_brand_soy_rtf \
+  --name-it="Formula per lattanti a base di soia, marca generica da supermercato (PBM Products), pronta all'uso" \
+  --matrix-id=formula_infantile_pbm_store_brand_soy_rtf --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, marca generica da supermercato (PBM Products), pronta all'uso" \
+  --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173555 --food-id=food_formula_infantile_pbm_store_brand_soy_rtf \
+  --name-it="Formula per lattanti a base di soia, marca generica da supermercato (PBM Products), pronta all'uso" \
+  --matrix-id=formula_infantile_pbm_store_brand_soy_rtf --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, marca generica da supermercato (PBM Products), pronta all'uso" \
+  --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw \
+  --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
 ### TACO BELL, Nachos — preparato 2026-12-19 dal task (386° lotto, priorità C)
 
 - **food_id**: `food_nachos_taco_bell` (nuovo, zero occorrenze). FDC ID 170336 (SR Legacy, confermato esplicitamente su `foodstruct.com/food/tacobell-nachos`, link a `fdc.nal.usda.gov/food-details/170336`). **16/17 nutrienti**: energia 350kcal/100g, proteine 4,3g, grassi 22,0g, carboidrati 35,0g, fibra 3,2g, zuccheri 2,2g, calcio 63,0mg, ferro 0,75mg, magnesio 42,0mg, zinco 0,86mg, potassio 362mg, sodio 313mg, vitamina C 0mg, folato 10,0µg, B12 0,07µg, vitamina A 5,0µg RAE, selenio 8,6µg. **Manca**: acido folico separato.
