@@ -13,6 +13,29 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Cereals, corn grits, yellow, regular, quick, enriched, cooked with water, with salt — preparato 2026-12-19 dal task (380° lotto, priorità C)
+
+- **food_id**: `food_grits_mais_giallo_arricchiti_cotto` (nuovo, zero occorrenze). FDC ID 171673 (pagina `freefoodlabels.com`, numero riportato come "NBD ID" ma mismatch col vero NDB number della checklist, 8165 — segno che la pagina etichetta male l'FDC ID come NDB, descrizione esatta identica alla checklist: match considerato valido). **17/17 nutrienti**: energia 65,0kcal/100g, proteine 1,23g, grassi 0,39g, carboidrati 13,9g, fibra 0,70g, zuccheri 0,09g, calcio 1,00mg, ferro 0,57mg, magnesio 5,00mg, zinco 0,14mg, potassio 22,0mg, sodio 223mg (con sale aggiunto), vitamina C 0mg, folato 37,0µg, acido folico 14,0µg (fortificazione esplicita), B12 0µg, vitamina A 0µg RAE, selenio 2,70µg.
+- **Analogia**: `food_pasta_enriched_cooked` (eseguita; cereale arricchito stile USA, cotto in acqua, stesso tipo di fortificazione folico). `is_fortified_folate=true`. **Categoria dieta**: `plant_non_fruit` (cereale). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=171673 --food-id=food_grits_mais_giallo_arricchiti_cotto \
+  --name-it="Grits di mais giallo, arricchiti, cotti in acqua con sale" \
+  --matrix-id=grits_mais_giallo_arricchiti_cotto --matrix-description-it="Mais macinato grosso (grits), giallo, arricchito con acido folico, cotto in acqua con sale, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pasta_enriched_cooked \
+  --is-fortified-folate=true \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171673 --food-id=food_grits_mais_giallo_arricchiti_cotto \
+  --name-it="Grits di mais giallo, arricchiti, cotti in acqua con sale" \
+  --matrix-id=grits_mais_giallo_arricchiti_cotto --matrix-description-it="Mais macinato grosso (grits), giallo, arricchito con acido folico, cotto in acqua con sale, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pasta_enriched_cooked \
+  --is-fortified-folate=true \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### Cereals, corn grits, yellow, regular and quick, unenriched, dry — preparato 2026-12-19 dal task (380° lotto, priorità C)
 
 - **food_id**: `food_grits_mais_giallo_non_arricchiti_dry` (nuovo, zero occorrenze). FDC ID 171670 (confermato dal link USDA esplicito `fdc.nal.usda.gov/food-details/171670` sulla pagina `whatyoueat.io/foods/171670-yellow-corn-grits-unenriched`, categoria USDA "Breakfast Cereals" coerente con la checklist). **17/17 nutrienti**: energia 371kcal/100g, proteine 8,80g, grassi 1,20g, carboidrati 79,6g, fibra 1,60g, zuccheri 0,64g, calcio 2,00mg, ferro 1,00mg, magnesio 27,0mg, zinco 0,41mg, potassio 137mg, sodio 1,00mg, vitamina C 0mg, folato 5,00µg (livello naturale, acido folico 0µg esplicito, nessuna fortificazione), B12 0µg, vitamina A 11,0µg RAE, selenio 17,0µg.
