@@ -13,6 +13,186 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, juice, fruit punch, with calcium — preparato 2026-12-19 dal task (379° lotto, priorità C)
+
+- **food_id**: `food_babyfood_succo_fruttipunch_calcio` (nuovo, zero occorrenze). FDC ID 170984 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-juice-fruit-punch-with-calcium-170984`, FDC confermato esplicitamente nel testo). **17/17 nutrienti**: energia 52,0kcal/100g, proteine 0,20g, grassi 0,10g, carboidrati 12,7g, fibra 0,40g, zuccheri 10,6g, calcio 64,0mg (fortificato), ferro 0,30mg, magnesio 7,00mg, zinco 0,040mg, potassio 86,0mg, sodio 4,00mg, vitamina C 21,2mg, folato 1,00µg, B12 0µg, vitamina A 0µg RAE, selenio 0,10µg. Nessuna voce "fruit punch" semplice (senza calcio) nella checklist USDA: questa è l'unica rappresentante, non una variante.
+- **Analogia**: `food_succo_di_mela_raw` (eseguita; succo di frutta, filiera simile). **Categoria dieta**: `plant_non_fruit` (succo, non frutta fresca secondo definizione PRD §4.9). `baseline-cooking-state=raw`. `carotenoid-matrix-state=cooked_or_disrupted` (succo, matrice disgregata). `matrix-category-calcium` omesso (calcio da fortificazione, non da matrice vegetale naturale).
+
+```
+npm run add-food -- --fdc-id=170984 --food-id=food_babyfood_succo_fruttipunch_calcio \
+  --name-it="Succo di frutta misto per bambini, con calcio aggiunto" \
+  --matrix-id=babyfood_succo_fruttipunch_calcio --matrix-description-it="Succo di frutta mista (fruit punch), bevanda baby food USDA SR Legacy, fortificata con calcio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170984 --food-id=food_babyfood_succo_fruttipunch_calcio \
+  --name-it="Succo di frutta misto per bambini, con calcio aggiunto" \
+  --matrix-id=babyfood_succo_fruttipunch_calcio --matrix-description-it="Succo di frutta mista (fruit punch), bevanda baby food USDA SR Legacy, fortificata con calcio" \
+  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw \
+  --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### Cereals, QUAKER, hominy grits, white, quick, dry — preparato 2026-12-19 dal task (379° lotto, priorità C)
+
+- **food_id**: `food_cereali_grits_bianchi_quaker_quick_dry` (nuovo, zero occorrenze). FDC ID 174629 (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-quaker-hominy-grits-white-quick-dry-174629`, FDC confermato esplicitamente). **15/17 nutrienti** (mancano vitamina A e selenio): energia 348kcal, proteine 8,80g, grassi 1,20g, carboidrati 79,6g, fibra 4,80g, zuccheri 0,30g, calcio 2,00mg, ferro 4,42mg, magnesio 27,0mg, zinco 0,41mg, potassio 137mg, sodio 1,00mg, vitamina C 0mg, folato 205µg (molto elevato: fortificazione sintetica), B12 0µg.
+- **Analogia**: `food_cornmeal_degermata_bianca_arricchita_raw` (eseguita; stesso prodotto macinato di mais bianco arricchito). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw` (secco). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`, `is-fortified-folate` (folato 205µg conferma arricchimento).
+
+```
+npm run add-food -- --fdc-id=174629 --food-id=food_cereali_grits_bianchi_quaker_quick_dry \
+  --name-it="Grits di mais bianco, marchio Quaker, cottura rapida, secchi" \
+  --matrix-id=cereali_grits_bianchi_quaker_quick --matrix-description-it="Grits di mais bianco macinato fine, marchio Quaker, cottura rapida, secco" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_bianca_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=174629 --food-id=food_cereali_grits_bianchi_quaker_quick_dry \
+  --name-it="Grits di mais bianco, marchio Quaker, cottura rapida, secchi" \
+  --matrix-id=cereali_grits_bianchi_quaker_quick --matrix-description-it="Grits di mais bianco macinato fine, marchio Quaker, cottura rapida, secco" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_bianca_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### Cereals, WHEATENA, cooked with water — preparato 2026-12-19 dal task (379° lotto, priorità C)
+
+- **food_id**: `food_cereali_wheatena_cotto_acqua` (nuovo, zero occorrenze). FDC ID 171666 (**SR Legacy**, pagina `getfoodfacts.com/food/cereals-wheatena-cooked-with-water-171666`, FDC confermato esplicitamente). **14/17 nutrienti** (mancano zuccheri, vitamina A, selenio): energia 56,0kcal, proteine 2,00g, grassi 0,50g, carboidrati 11,8g, fibra 2,70g, calcio 80,0mg, ferro 0,56mg, magnesio 20,0mg, zinco 0,69mg, potassio 77,0mg, sodio 2,00mg, vitamina C 0mg, folato 7,00µg (livello naturale, non fortificato), B12 0µg.
+- **Analogia**: `food_grano_rosso_invernale_crudo` (eseguita; stesso genere *Triticum*, approssimata: chicco intero crudo vs farina di grano cotta, nessuna analogia più vicina eseguita). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=boiled` (voce USDA già cotta in acqua). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`.
+
+```
+npm run add-food -- --fdc-id=171666 --food-id=food_cereali_wheatena_cotto_acqua \
+  --name-it="Cereale WHEATENA di grano, cotto in acqua" \
+  --matrix-id=cereali_wheatena_cotto_acqua --matrix-description-it="Cereale caldo di grano macinato, marchio Wheatena, cotto in acqua senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_grano_rosso_invernale_crudo \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171666 --food-id=food_cereali_wheatena_cotto_acqua \
+  --name-it="Cereale WHEATENA di grano, cotto in acqua" \
+  --matrix-id=cereali_wheatena_cotto_acqua --matrix-description-it="Cereale caldo di grano macinato, marchio Wheatena, cotto in acqua senza sale" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_grano_rosso_invernale_crudo \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### Cereals, corn grits, white, regular and quick, enriched, dry — preparato 2026-12-19 dal task (379° lotto, priorità C)
+
+- **food_id**: `food_cereali_grits_bianchi_generico_arricchiti_dry` (nuovo, distinto da `food_cereali_grits_bianchi_quaker_quick_dry` — questo è il generico non a marchio. Verificato con `grep`, zero occorrenze). FDC ID 171654 (**SR Legacy**, pagina `tools.myfooddata.com/print/171654/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti** (pavimento, mancano magnesio, zinco, folato, B12, vitamina A, selenio): energia 360kcal, proteine 7,4g, grassi 1,7g, carboidrati 77g, fibra 4,5g, zuccheri 0,6g, calcio 3,9mg, ferro 3mg, potassio 137mg, sodio 1mg, vitamina C 0mg.
+- **Analogia**: `food_cornmeal_degermata_bianca_arricchita_raw` (eseguita; stesso prodotto macinato di mais bianco arricchito). **Categoria dieta**: `plant_non_fruit`. `baseline-cooking-state=raw` (secco). `botanical-family=Poaceae`, `carotenoid-matrix-state=cooked_or_disrupted`. `is-fortified-folate` omesso: "enriched" nel nome ma nessun dato di folato disponibile nella fonte per confermarlo (nessun valore indovinato).
+
+```
+npm run add-food -- --fdc-id=171654 --food-id=food_cereali_grits_bianchi_generico_arricchiti_dry \
+  --name-it="Grits di mais bianco, arricchiti, generico, secchi" \
+  --matrix-id=cereali_grits_bianchi_generico_arricchiti --matrix-description-it="Grits di mais bianco macinato, regolari o a cottura rapida, arricchiti, secco, marca generica" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_bianca_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171654 --food-id=food_cereali_grits_bianchi_generico_arricchiti_dry \
+  --name-it="Grits di mais bianco, arricchiti, generico, secchi" \
+  --matrix-id=cereali_grits_bianchi_generico_arricchiti --matrix-description-it="Grits di mais bianco macinato, regolari o a cottura rapida, arricchiti, secco, marca generica" \
+  --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_bianca_arricchita_raw \
+  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+### Babyfood, meat, beef, junior — preparato 2026-12-19 dal task (379° lotto, priorità C)
+
+- **food_id**: `food_babyfood_manzo_junior` (nuovo, zero occorrenze). FDC ID 172244 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-meat-beef-junior-172244`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 81,0kcal, proteine 12,0g, grassi 2,52g, carboidrati 2,43g, fibra 0g, zuccheri 0g, calcio 5,00mg, ferro 0,98mg, magnesio 11,0mg, zinco 2,22mg, potassio 187mg, sodio 41,0mg, vitamina C 2,10mg, folato 8,00µg, B12 1,26µg, vitamina A 0µg RAE, selenio 2,90µg.
+- **Analogia**: `food_manzo_spezzatino_cotto` (eseguita; carne di manzo cotta, stessa matrice). **Categoria dieta**: `meat_fish`. `baseline-cooking-state=boiled` (omogeneizzato da carne cotta). `is-heme-iron` (ferro eme, carne di manzo).
+
+```
+npm run add-food -- --fdc-id=172244 --food-id=food_babyfood_manzo_junior \
+  --name-it="Manzo omogeneizzato per bambini, junior" \
+  --matrix-id=babyfood_manzo_junior --matrix-description-it="Carne di manzo omogeneizzata per l'alimentazione infantile, baby food USDA SR Legacy, junior" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=172244 --food-id=food_babyfood_manzo_junior \
+  --name-it="Manzo omogeneizzato per bambini, junior" \
+  --matrix-id=babyfood_manzo_junior --matrix-description-it="Carne di manzo omogeneizzata per l'alimentazione infantile, baby food USDA SR Legacy, junior" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+### Babyfood, meat, beef with vegetables, toddler — preparato 2026-12-19 dal task (379° lotto, priorità C)
+
+- **food_id**: `food_babyfood_manzo_verdure_toddler` (nuovo, distinto da `food_babyfood_manzo_junior` — qui composito con verdure. Verificato con `grep`, zero occorrenze). FDC ID 167720 (**SR Legacy**, pagina `tools.myfooddata.com/print/167720/wt1` — FDC confermato per corrispondenza URL). **11/17 nutrienti** (pavimento, mancano magnesio, zinco, folato, B12, vitamina A, selenio): energia 69kcal, proteine 3,5g, grassi 2,1g, carboidrati 8,7g, fibra 1,8g, zuccheri 1,2g, calcio 11,0mg, ferro 0,5mg, potassio 168mg, sodio 26mg, vitamina C 2,5mg.
+- **Analogia**: `food_manzo_spezzatino_cotto` (eseguita; carne predominante per la matrice ferro/zinco, stessa convenzione usata per altri piatti babyfood carne+verdure). **Categoria dieta**: `meat_fish` (carne presente). `baseline-cooking-state=boiled`. `is-heme-iron`.
+
+```
+npm run add-food -- --fdc-id=167720 --food-id=food_babyfood_manzo_verdure_toddler \
+  --name-it="Manzo con verdure per bambini, toddler" \
+  --matrix-id=babyfood_manzo_verdure_toddler --matrix-description-it="Piatto di manzo con verdure miste, baby food USDA SR Legacy, toddler" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=167720 --food-id=food_babyfood_manzo_verdure_toddler \
+  --name-it="Manzo con verdure per bambini, toddler" \
+  --matrix-id=babyfood_manzo_verdure_toddler --matrix-description-it="Piatto di manzo con verdure miste, baby food USDA SR Legacy, toddler" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_manzo_spezzatino_cotto \
+  --is-heme-iron \
+  --diet-category=meat_fish --apply
+```
+
+---
+### Babyfood, macaroni and cheese, toddler — preparato 2026-12-19 dal task (379° lotto, priorità C)
+
+- **food_id**: `food_babyfood_maccheroni_formaggio_toddler` (nuovo, zero occorrenze). FDC ID 172259 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-macaroni-and-cheese-toddler-172259`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 82,0kcal, proteine 3,50g, grassi 2,60g, carboidrati 11,2g, fibra 0,50g, zuccheri 0,79g, calcio 102mg, ferro 0,60mg, magnesio 9,00mg, zinco 0,43mg, potassio 18,0mg, sodio 264mg, vitamina C 0mg, folato 40,0µg, B12 0,060µg, vitamina A 19,0µg RAE, selenio 6,60µg.
+- **Analogia**: `food_formaggio_cheddar_raw` (eseguita; stessa analogia già usata per altri piatti a base di formaggio). **Categoria dieta**: `egg_dairy` (formaggio, nessuna carne). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=172259 --food-id=food_babyfood_maccheroni_formaggio_toddler \
+  --name-it="Maccheroni al formaggio per bambini, toddler" \
+  --matrix-id=babyfood_maccheroni_formaggio_toddler --matrix-description-it="Pasta corta con formaggio, baby food USDA SR Legacy, toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=172259 --food-id=food_babyfood_maccheroni_formaggio_toddler \
+  --name-it="Maccheroni al formaggio per bambini, toddler" \
+  --matrix-id=babyfood_maccheroni_formaggio_toddler --matrix-description-it="Pasta corta con formaggio, baby food USDA SR Legacy, toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw \
+  --diet-category=egg_dairy --apply
+```
+
+---
+### Babyfood, mashed cheddar potatoes and broccoli, toddlers — preparato 2026-12-19 dal task (379° lotto, priorità C)
+
+- **food_id**: `food_babyfood_patate_cheddar_broccoli_toddler` (nuovo, zero occorrenze). FDC ID 170989 (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-mashed-cheddar-potatoes-and-broccoli-toddlers-170989`, FDC confermato esplicitamente). **17/17 nutrienti**: energia 48,0kcal, proteine 1,11g, grassi 1,47g, carboidrati 7,47g, fibra 1,20g, zuccheri 1,17g, calcio 20,0mg, ferro 0,16mg, magnesio 8,00mg, zinco 0,16mg, potassio 118mg, sodio 176mg, vitamina C 1,50mg, folato 6,00µg, B12 0,010µg, vitamina A 13,0µg RAE, selenio 0,50µg.
+- **Analogia**: `food_patata_purea_casalinga_latte_burro` (eseguita; stessa matrice patata+latticino, già usata per purè di patate fast food). **Categoria dieta**: `egg_dairy` (formaggio cheddar, nessuna carne). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170989 --food-id=food_babyfood_patate_cheddar_broccoli_toddler \
+  --name-it="Patate schiacciate al cheddar con broccoli per bambini, toddler" \
+  --matrix-id=babyfood_patate_cheddar_broccoli_toddler --matrix-description-it="Patate schiacciate con formaggio cheddar e broccoli, baby food USDA SR Legacy, toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_patata_purea_casalinga_latte_burro \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170989 --food-id=food_babyfood_patate_cheddar_broccoli_toddler \
+  --name-it="Patate schiacciate al cheddar con broccoli per bambini, toddler" \
+  --matrix-id=babyfood_patate_cheddar_broccoli_toddler --matrix-description-it="Patate schiacciate con formaggio cheddar e broccoli, baby food USDA SR Legacy, toddler" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_patata_purea_casalinga_latte_burro \
+  --diet-category=egg_dairy --apply
+```
+
+---
 ### Cereals ready-to-eat, RALSTON Corn Biscuits — preparato 2026-12-14 dal task (370° lotto, priorità C)
 
 - **food_id**: `food_cereali_corn_biscuits_ralston` (nuovo, zero occorrenze). FDC ID 173003 "Cereals ready-to-eat, Ralston Corn Biscuits" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173003/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti**: energia 377kcal/100g, proteine 5,7g, grassi 1,1g, carboidrati 85,7g, fibra 2,6g, zuccheri 9,7g, calcio 378mg, ferro 38,3mg, magnesio 15mg, zinco 17mg, potassio 200mg, sodio 767mg, vitamina C 18,7mg, folato 667µg, B12 5µg, vitamina A 1092µg RAE, selenio 2,2µg (valori convertiti dalla porzione 30g/1 cup dichiarata dalla fonte). Ferro/folato/B12/vitamina A molto elevati: fortificazione sintetica tipica dei cereali da colazione USA.
