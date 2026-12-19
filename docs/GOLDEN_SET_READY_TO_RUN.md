@@ -203,6 +203,27 @@ npm run add-food -- --fdc-id=170702 --food-id=food_pizza_formaggio_tonys_smartpi
 ```
 
 ---
+### WENDY'S, CLASSIC DOUBLE, with cheese — preparato 2026-12-19 dal task (385° lotto, priorità C)
+
+- **food_id**: `food_hamburger_doppio_formaggio_wendys` (nuovo, zero occorrenze). FDC ID 170325 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/wendys-classic-double-with-cheese-170325`). **15/17 nutrienti**: energia 241kcal/100g, proteine 16,5g, grassi 14,2g, carboidrati 11,7g, fibra 1,10g, zuccheri ~1,39g (somma zuccheri singoli), calcio 58,0mg, ferro 2,94mg, magnesio 19,0mg, zinco 3,05mg, potassio 214mg, sodio 422mg, vitamina C 0,70mg, B12 1,92µg, selenio 19,9µg (folato e vitamina A non riportati).
+- **Analogia**: `food_hamburger_condimenti_fast_food` (eseguita, lotto_34; FDC173317, stessa matrice hamburger fast food). **Categoria dieta**: `meat_fish` (manzo e formaggio, ma carne presente). `baseline-cooking-state=cooked`. `is-heme-iron`, `is-fortified-folate` (panino arricchito).
+
+```
+npm run add-food -- --fdc-id=170325 --food-id=food_hamburger_doppio_formaggio_wendys \
+  --name-it="Hamburger doppio con formaggio, Wendy's Classic Double" \
+  --matrix-id=hamburger_doppio_formaggio_wendys --matrix-description-it="Hamburger doppio patty con formaggio, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170325 --food-id=food_hamburger_doppio_formaggio_wendys \
+  --name-it="Hamburger doppio con formaggio, Wendy's Classic Double" \
+  --matrix-id=hamburger_doppio_formaggio_wendys --matrix-description-it="Hamburger doppio patty con formaggio, Wendy's" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food \
+  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+```
+
+---
 ### POPEYES, Fried Chicken, Mild, Breast, meat and skin with breading — preparato 2026-12-19 dal task (385° lotto, priorità C)
 
 - **food_id**: `food_pollo_fritto_popeyes_mild` (nuovo, zero occorrenze). FDC ID 170353 (SR Legacy, confermato esplicitamente su `getfoodfacts.com/food/popeyes-fried-chicken-mild-breast-meat-and-skin-with-breading-170353`). **15/17 nutrienti**: energia 274kcal/100g, proteine 21,7g, grassi 16,5g, carboidrati 9,83g, fibra 0,40g, zuccheri 0g, calcio 23,0mg, ferro 0,74mg, magnesio 25,0mg, zinco 0,76mg, potassio 283mg, sodio 540mg, vitamina A 16,0µg RAE, B12 0,36µg, selenio 29,4µg (vitamina C e folato non riportati).
