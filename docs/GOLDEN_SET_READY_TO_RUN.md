@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, peaches, dices, toddler — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_babyfood_pesche_dadini_toddler` (nuovo, zero occorrenze). FDC ID 171349 (confermato, `getfoodfacts.com/food/babyfood-peaches-dices-toddler-171349`, SR Legacy). **17/17 nutrienti**: energia 51,0kcal/100g, proteine 0,50g, grassi 0,20g, carboidrati 11,8g, fibra 0,80g, zuccheri 9,49g, calcio 6,00mg, ferro 0,20mg, magnesio 8,00mg, zinco 0,12mg, potassio 83,0mg, sodio 9,00mg, vitamina C 31,3mg, folato 5,00µg, acido folico 0µg, B12 0µg, vitamina A 7,00µg RAE, selenio 0,40µg.
+- **Analogia**: `food_pesche_in_scatola` (pesche conservate/lavorate, stessa matrice non-fresca). **Categoria dieta**: `plant_non_fruit` (prodotto baby food lavorato a dadini, non frutta fresca intera per la definizione restrittiva PRD §4.9).
+
+```
+npm run add-food -- --fdc-id=171349 --food-id=food_babyfood_pesche_dadini_toddler \
+  --name-it="Pesche a dadini per bambini (baby food, stadio toddler)" \
+  --matrix-id=babyfood_pesche_dadini_toddler --matrix-description-it="Pesche tagliate a dadini per alimentazione infantile, stadio toddler, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pesche_in_scatola \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=171349 --food-id=food_babyfood_pesche_dadini_toddler \
+  --name-it="Pesche a dadini per bambini (baby food, stadio toddler)" \
+  --matrix-id=babyfood_pesche_dadini_toddler --matrix-description-it="Pesche tagliate a dadini per alimentazione infantile, stadio toddler, USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pesche_in_scatola \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### McDONALD'S, RANCH SNACK WRAP, Grilled — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_ranch_snack_wrap_grilled` (nuovo, zero occorrenze). FDC ID 170778 (confermato, `getfoodfacts.com/food/mcdonalds-ranch-snack-wrap-grilled-170778`, SR Legacy). **16/17 nutrienti** (manca acido folico separato): energia 222kcal/100g, proteine 13,8g, grassi 10,3g, carboidrati 18,4g, fibra 0,90g, zuccheri 1,53g, calcio 93,0mg, ferro 1,45mg, magnesio 20,0mg, zinco 0,77mg, potassio 192mg, sodio 577mg, vitamina C 0,40mg, folato 45,0µg, B12 0,20µg, vitamina A 26,0µg RAE, selenio 23,0µg.
