@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### Babyfood, peas and brown rice — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_babyfood_piselli_riso_integrale` (nuovo, zero occorrenze). FDC ID 169865 (confermato, `getfoodfacts.com/food/babyfood-peas-and-brown-rice-169865`, SR Legacy). **17/17 nutrienti**: energia 64,0kcal/100g, proteine 3,40g, grassi 0,50g, carboidrati 11,5g, fibra 2,50g, zuccheri 2,89g, calcio 14,0mg, ferro 1,50mg, magnesio 25,0mg, zinco 0,46mg, potassio 93,0mg, sodio 6,00mg, vitamina C 3,00mg, folato 16,0µg, acido folico 0µg, B12 0µg, vitamina A 19,0µg RAE, selenio 1,20µg.
+- **Analogia**: `food_piselli_bolliti_con_sale` (piselli bolliti, stessa matrice legume). **Categoria dieta**: `plant_non_fruit` (legume+cereale, nessun ingrediente animale).
+
+```
+npm run add-food -- --fdc-id=169865 --food-id=food_babyfood_piselli_riso_integrale \
+  --name-it="Piselli e riso integrale per bambini (baby food)" \
+  --matrix-id=babyfood_piselli_riso_integrale --matrix-description-it="Purea di piselli e riso integrale per alimentazione infantile, USDA SR Legacy" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_piselli_bolliti_con_sale \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=169865 --food-id=food_babyfood_piselli_riso_integrale \
+  --name-it="Piselli e riso integrale per bambini (baby food)" \
+  --matrix-id=babyfood_piselli_riso_integrale --matrix-description-it="Purea di piselli e riso integrale per alimentazione infantile, USDA SR Legacy" \
+  --baseline-cooking-state=boiled --analogy-food-id=food_piselli_bolliti_con_sale \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
 ### McDONALD'S, Sausage McMUFFIN — preparato 2026-12-19 dal task (382° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_sausage_mcmuffin` (nuovo, zero occorrenze). FDC ID 173308 (confermato via link diretto a `fdc.nal.usda.gov/food-details/173308`, su `foodstruct.com/food/mcdonalds-sausagemcmuffin`). **15/17 nutrienti** (manca acido folico separato; selenio riportato 0, incerto se dato reale o assente): energia 333kcal/100g, proteine 12,7g, grassi 21,1g, carboidrati 24,5g, fibra 1,4g, zuccheri 1,9g, calcio 224mg, ferro 2,0mg, magnesio 21,0mg, zinco 1,3mg, potassio 188mg, sodio 693mg, vitamina C 0mg, folato 69,0µg, B12 0,45µg, vitamina A 0µg RAE.
