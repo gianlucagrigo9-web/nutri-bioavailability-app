@@ -13,6 +13,27 @@
 **Per l'uso quotidiano (2026-10-12)**: l'utente non programma e trova questo file troppo denso da seguire ogni volta. Esiste quindi `docs/PROSSIMO_COMANDO.txt` — solo il comando (dry-run + apply) del PRIMO alimento in "Pronti" sotto, senza spiegazioni, mantenuto aggiornato da una sessione interattiva (non dal task pianificato, che non sa quale comando l'utente ha già in mano) ogni volta che una voce viene eseguita o aggiunta. Questo file resta la fonte di verità con tutto il ragionamento; quello è solo una vista semplificata del primo elemento della coda.
 
 ---
+### McDONALD'S, Hotcakes and Sausage — preparato 2026-12-19 dal task (382° lotto, priorità C)
+
+- **food_id**: `food_mcdonalds_hotcakes_sausage` (nuovo, zero occorrenze — distinto da `food_mcdonalds_hotcakesplain` FDC173299 già presente). FDC ID 173310 (confermato, `getfoodfacts.com/food/mcdonalds-hotcakes-and-sausage-173310`, SR Legacy). **14/17 nutrienti** (mancano acido folico separato, vitamina A, selenio): energia 294kcal/100g, proteine 7,81g, grassi 12,5g, carboidrati 37,5g, fibra 1,60g, zuccheri 7,29g, calcio 78,0mg, ferro 1,41mg, magnesio 14,0mg, zinco 0,50mg, potassio 148mg, sodio 484mg, vitamina C 0mg, folato 54,0µg, B12 0,14µg.
+- **Analogia**: `food_biscotto_salsiccia_uovo_formaggio` (composito fast food pane+salsiccia di maiale, stessa matrice di bioaccessibilità). **Categoria dieta**: `meat_fish` (contiene salsiccia di maiale). `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=173310 --food-id=food_mcdonalds_hotcakes_sausage \
+  --name-it="Hotcakes and Sausage McDonald's, frittelle con salsiccia (fast food)" \
+  --matrix-id=mcdonalds_hotcakes_sausage --matrix-description-it="Frittelle dolci con patty di salsiccia di maiale e sciroppo, colazione fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio \
+  --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=173310 --food-id=food_mcdonalds_hotcakes_sausage \
+  --name-it="Hotcakes and Sausage McDonald's, frittelle con salsiccia (fast food)" \
+  --matrix-id=mcdonalds_hotcakes_sausage --matrix-description-it="Frittelle dolci con patty di salsiccia di maiale e sciroppo, colazione fast food USDA SR Legacy" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio \
+  --diet-category=meat_fish --apply
+```
+
+---
 ### McDONALD'S, FILET-O-FISH (con salsa tartara) — preparato 2026-12-19 dal task (381° lotto, priorità C)
 
 - **food_id**: `food_mcdonalds_filetofish_con_salsa_tartara` (nuovo, zero occorrenze — distinto da `food_mcdonalds_filetofish_senza_salsa` FDC173314 già presente). FDC ID 170319 (confermato, `getfoodfacts.com/food/mcdonalds-filet-o-fish-170319`, pagina SR Legacy/Fast Foods). **15/17 nutrienti** (mancano acido folico separato, vitamina A): energia 282kcal/100g, proteine 11,3g, grassi 14,6g, carboidrati 26,4g, fibra 1,40g, zuccheri 3,67g, calcio 120mg, ferro 1,56mg, magnesio 27,0mg, zinco 0,58mg, potassio 220mg, sodio 434mg, vitamina C 0,30mg, folato 21,0µg, B12 1,08µg, selenio 25,5µg.
