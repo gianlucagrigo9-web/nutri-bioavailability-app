@@ -12798,6 +12798,252 @@ npm run add-food -- --fdc-id=167538 --food-id=food_snack_mais_barbecue \
 
 ## Pronti
 
+### Babyfood, fruit, applesauce and cherries, junior — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_composta_mela_ciliegie_babyfood` (nuovo, zero occorrenze). FDC ID 170950 "Babyfood, fruit, applesauce and cherries, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-applesauce-and-cherries-junior-170950` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 51,0kcal/100g, proteine 0g, grassi 0g, carboidrati 14,1g, fibra 1,10g, zuccheri 10,6g, calcio 1,00mg, ferro 0,30mg, magnesio 4,00mg, zinco 0,030mg, potassio 132mg, sodio 1,00mg, vitamina C 42,8mg, folato 0µg, B12 0µg, vitamina A 2,00µg RAE, selenio 0,30µg.
+- **Analogia**: `food_applesauce_canned_sweetened` (eseguita; stesso principio di composta di mela trasformata). **Categoria dieta**: `plant_non_fruit` (composta trasformata, non frutta fresca PRD §4.9; nessun latticino/uovo/miele). `baseline-cooking-state=raw` (omogeneizzato pronto al consumo). `botanical-family=Rosaceae`.
+- **Variante accodata**: ⚠ FDC 170949 "...strained" — variante di `food_composta_mela_ciliegie_babyfood` (stessa ricetta, solo consistenza diversa per età).
+
+```
+npm run add-food -- --fdc-id=170950 --food-id=food_composta_mela_ciliegie_babyfood \
+  --name-it="Composta per Bambini di Mela e Ciliegie, Junior" \
+  --matrix-id=composta_mela_ciliegie_babyfood --matrix-description-it="Omogeneizzato per bambini, composta di mela e ciliegie, junior" \
+  --baseline-cooking-state=raw --analogy-food-id=food_applesauce_canned_sweetened \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170950 --food-id=food_composta_mela_ciliegie_babyfood \
+  --name-it="Composta per Bambini di Mela e Ciliegie, Junior" \
+  --matrix-id=composta_mela_ciliegie_babyfood --matrix-description-it="Omogeneizzato per bambini, composta di mela e ciliegie, junior" \
+  --baseline-cooking-state=raw --analogy-food-id=food_applesauce_canned_sweetened \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit, applesauce with banana, junior — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_composta_mela_banana_babyfood` (nuovo, zero occorrenze). FDC ID 170951 "Babyfood, fruit, applesauce with banana, junior" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-applesauce-with-banana-junior-170951` dedicata, FDC confermato esplicitamente in più punti). **17/17 nutrienti**: energia 66,0kcal/100g, proteine 0,37g, grassi 0,10g, carboidrati 16,2g, fibra 1,60g, zuccheri 4,35g, calcio 5,00mg, ferro 0,24mg, magnesio 9,00mg, zinco 0,050mg, potassio 131mg, sodio 3,00mg, vitamina C 17,3mg, folato 3,00µg, B12 0µg, vitamina A 0µg RAE, selenio 0,40µg.
+- **Analogia**: `food_applesauce_canned_sweetened` (eseguita; stesso principio di composta di mela trasformata). **Categoria dieta**: `plant_non_fruit` (composta trasformata, non frutta fresca PRD §4.9). `baseline-cooking-state=raw`. `botanical-family=Rosaceae`.
+
+```
+npm run add-food -- --fdc-id=170951 --food-id=food_composta_mela_banana_babyfood \
+  --name-it="Composta per Bambini di Mela e Banana, Junior" \
+  --matrix-id=composta_mela_banana_babyfood --matrix-description-it="Omogeneizzato per bambini, composta di mela con banana, junior" \
+  --baseline-cooking-state=raw --analogy-food-id=food_applesauce_canned_sweetened \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170951 --food-id=food_composta_mela_banana_babyfood \
+  --name-it="Composta per Bambini di Mela e Banana, Junior" \
+  --matrix-id=composta_mela_banana_babyfood --matrix-description-it="Omogeneizzato per bambini, composta di mela con banana, junior" \
+  --baseline-cooking-state=raw --analogy-food-id=food_applesauce_canned_sweetened \
+  --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit, bananas with apples and pears, strained — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_composta_banana_mela_pera_babyfood_strained` (nuovo, zero occorrenze). FDC ID 170956 "Babyfood, fruit, bananas with apples and pears, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-bananas-with-apples-and-pears-strained-170956` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 83,0kcal/100g, proteine 0,90g, grassi 0,22g, carboidrati 19,3g, fibra 1,40g, zuccheri 12,8g, calcio 5,00mg, ferro 0,30mg, magnesio 25,0mg, zinco 0,10mg, potassio 233mg, sodio 2,00mg, vitamina C 13,9mg, folato 5,00µg, B12 0µg, vitamina A 3,00µg RAE, selenio 0,60µg.
+- **Analogia**: `food_banana_raw` (eseguita; banana ingrediente co-primario, nessun'altra analogia eseguita più specifica per il mix dei tre frutti). **Categoria dieta**: `plant_non_fruit` (composta trasformata, non frutta fresca). `baseline-cooking-state=raw`. `botanical-family` omesso (mix di tre frutti, Musaceae+Rosaceae, nessuno chiaramente prevalente).
+
+```
+npm run add-food -- --fdc-id=170956 --food-id=food_composta_banana_mela_pera_babyfood_strained \
+  --name-it="Composta per Bambini di Banana, Mela e Pera, Strained" \
+  --matrix-id=composta_banana_mela_pera_babyfood_strained --matrix-description-it="Omogeneizzato per bambini, banana con mela e pera, strained" \
+  --baseline-cooking-state=raw --analogy-food-id=food_banana_raw \
+  --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=170956 --food-id=food_composta_banana_mela_pera_babyfood_strained \
+  --name-it="Composta per Bambini di Banana, Mela e Pera, Strained" \
+  --matrix-id=composta_banana_mela_pera_babyfood_strained --matrix-description-it="Omogeneizzato per bambini, banana con mela e pera, strained" \
+  --baseline-cooking-state=raw --analogy-food-id=food_banana_raw \
+  --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Babyfood, fruit, apricot with tapioca, strained — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_albicocca_tapioca_babyfood_strained` (nuovo, zero occorrenze). FDC ID 172279 "Babyfood, fruit, apricot with tapioca, strained" (**SR Legacy**, pagina `getfoodfacts.com/food/babyfood-fruit-apricot-with-tapioca-strained-172279` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 60,0kcal/100g, proteine 0,30g, grassi 0g, carboidrati 16,3g, fibra 1,50g, zuccheri 1,41g, calcio 9,00mg, ferro 0,30mg, magnesio 4,00mg, zinco 0,050mg, potassio 121mg, sodio 0mg, vitamina C 21,6mg, folato 2,00µg, B12 0µg, vitamina A 36,0µg RAE, selenio 0,30µg.
+- **Analogia**: `food_albicocche_raw` (eseguita; stessa specie, *Prunus armeniaca*). **Categoria dieta**: `plant_non_fruit` (composta trasformata con tapioca, non frutta fresca). `baseline-cooking-state=raw`. `botanical-family=Rosaceae`, `carotenoid-matrix-state=cooked_or_disrupted` (polpa di albicocca lavorata, ricca di beta-carotene).
+- **Variante accodata**: ⚠ FDC 170942 "...junior" — variante di `food_albicocca_tapioca_babyfood_strained` (stessa ricetta, solo consistenza diversa per età).
+
+```
+npm run add-food -- --fdc-id=172279 --food-id=food_albicocca_tapioca_babyfood_strained \
+  --name-it="Composta per Bambini di Albicocca con Tapioca, Strained" \
+  --matrix-id=albicocca_tapioca_babyfood_strained --matrix-description-it="Omogeneizzato per bambini, albicocca con tapioca, strained" \
+  --baseline-cooking-state=raw --analogy-food-id=food_albicocche_raw \
+  --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=172279 --food-id=food_albicocca_tapioca_babyfood_strained \
+  --name-it="Composta per Bambini di Albicocca con Tapioca, Strained" \
+  --matrix-id=albicocca_tapioca_babyfood_strained --matrix-description-it="Omogeneizzato per bambini, albicocca con tapioca, strained" \
+  --baseline-cooking-state=raw --analogy-food-id=food_albicocche_raw \
+  --botanical-family=Rosaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+```
+
+---
+
+### Fast foods, submarine sandwich, tuna on white bread with lettuce and tomato — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_panino_sub_tonno_lattuga_pomodoro_fastfood` (nuovo, zero occorrenze). FDC ID 170299 "Fast foods, submarine sandwich, tuna on white bread with lettuce and tomato" (**SR Legacy**, pagina `getfoodfacts.com/food/fast-foods-submarine-sandwich-tuna-on-white-bread-with-lettuce-and-tomato-170299` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 218kcal/100g, proteine 12,3g, grassi 12,0g, carboidrati 15,9g, fibra 0,70g, zuccheri 1,93g, calcio 136mg, ferro 1,57mg, magnesio 22,0mg, zinco 0,67mg, potassio 177mg, sodio 329mg, vitamina C 0mg, folato (DFE) 74,0µg (totale 51,0µg), B12 1,06µg, vitamina A 11,0µg RAE, selenio 39,2µg.
+- **Analogia**: `food_tonno_in_scatola_acqua` (eseguita; tonno, ingrediente animale esplicito e dominante). **Categoria dieta**: `meat_fish` (tonno obbligatorio, non ambiguo). `is-heme-iron`, `baseline-cooking-state=cooked` (panino assemblato pronto al consumo).
+
+```
+npm run add-food -- --fdc-id=170299 --food-id=food_panino_sub_tonno_lattuga_pomodoro_fastfood \
+  --name-it="Panino Sub al Tonno con Lattuga e Pomodoro (Fast Food)" \
+  --matrix-id=panino_sub_tonno_lattuga_pomodoro_fastfood --matrix-description-it="Panino sub con tonno, lattuga e pomodoro, pane bianco, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tonno_in_scatola_acqua \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170299 --food-id=food_panino_sub_tonno_lattuga_pomodoro_fastfood \
+  --name-it="Panino Sub al Tonno con Lattuga e Pomodoro (Fast Food)" \
+  --matrix-id=panino_sub_tonno_lattuga_pomodoro_fastfood --matrix-description-it="Panino sub con tonno, lattuga e pomodoro, pane bianco, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_tonno_in_scatola_acqua \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast foods, submarine sandwich, sweet onion chicken teriyaki on white bread with lettuce, tomato and sweet onion sauce — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_panino_sub_pollo_teriyaki_cipolla_fastfood` (nuovo, zero occorrenze). FDC ID 170306 "Fast foods, submarine sandwich, sweet onion chicken teriyaki on white bread with lettuce, tomato and sweet onion sauce" (**SR Legacy**, pagina `tools.myfooddata.com/print/170306/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **11/17 nutrienti** (valori convertiti dalla porzione 228g dichiarata dalla fonte): energia 155kcal/100g, proteine 10,9g, grassi 2,4g, carboidrati 22,5g, fibra 1,2g, zuccheri 6,1g, calcio 142mg, ferro 1,5mg, potassio 285mg, sodio 305mg, vitamina C 1,1mg. Mancano: magnesio, zinco, folato, B12, vitamina A, selenio (non riportati dalla fonte, lasciati `null`).
+- **Analogia**: `food_pollo_macinato_cotto` (eseguita; pollo, ingrediente animale esplicito e dominante). **Categoria dieta**: `meat_fish` (pollo obbligatorio, non ambiguo). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170306 --food-id=food_panino_sub_pollo_teriyaki_cipolla_fastfood \
+  --name-it="Panino Sub Pollo Teriyaki con Cipolla Dolce (Fast Food)" \
+  --matrix-id=panino_sub_pollo_teriyaki_cipolla_fastfood --matrix-description-it="Panino sub con pollo teriyaki, lattuga, pomodoro e salsa di cipolla dolce, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170306 --food-id=food_panino_sub_pollo_teriyaki_cipolla_fastfood \
+  --name-it="Panino Sub Pollo Teriyaki con Cipolla Dolce (Fast Food)" \
+  --matrix-id=panino_sub_pollo_teriyaki_cipolla_fastfood --matrix-description-it="Panino sub con pollo teriyaki, lattuga, pomodoro e salsa di cipolla dolce, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast foods, taco with chicken, lettuce and cheese, soft — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_taco_morbido_pollo_formaggio_lattuga_fastfood` (nuovo, zero occorrenze). FDC ID 170764 "Fast foods, taco with chicken, lettuce and cheese, soft" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/170764/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti** (valori convertiti dalla porzione 98g dichiarata dalla fonte): energia 189kcal/100g, proteine 13,3g, grassi 6,3g, carboidrati 19,7g, fibra 1,2g, zuccheri 1,3g, calcio 122mg, ferro 1,6mg, magnesio 24,0mg, zinco 0,76mg, potassio 217mg, sodio 613mg, vitamina C 0,20mg, folato 53,0µg (DFE 80,0µg), B12 0,12µg, vitamina A 25,0µg RAE, selenio 17,3µg.
+- **Analogia**: `food_pollo_macinato_cotto` (eseguita; pollo, ingrediente animale esplicito, vince su formaggio/lattuga). **Categoria dieta**: `meat_fish` (pollo obbligatorio, non ambiguo). `is-heme-iron`, `baseline-cooking-state=cooked`.
+
+```
+npm run add-food -- --fdc-id=170764 --food-id=food_taco_morbido_pollo_formaggio_lattuga_fastfood \
+  --name-it="Taco Morbido con Pollo, Formaggio e Lattuga (Fast Food)" \
+  --matrix-id=taco_morbido_pollo_formaggio_lattuga_fastfood --matrix-description-it="Taco morbido con pollo, formaggio e lattuga, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish
+```
+```
+npm run add-food -- --fdc-id=170764 --food-id=food_taco_morbido_pollo_formaggio_lattuga_fastfood \
+  --name-it="Taco Morbido con Pollo, Formaggio e Lattuga (Fast Food)" \
+  --matrix-id=taco_morbido_pollo_formaggio_lattuga_fastfood --matrix-description-it="Taco morbido con pollo, formaggio e lattuga, fast food" \
+  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto \
+  --is-heme-iron --diet-category=meat_fish --apply
+```
+
+---
+
+### Fast foods, sundae, hot fudge — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_sundae_fudge_calda_fastfood` (nuovo, zero occorrenze). FDC ID 173276 "Fast foods, sundae, hot fudge" (**SR Legacy**, pagina `getfoodfacts.com/food/fast-foods-sundae-hot-fudge-173276` dedicata, FDC confermato esplicitamente). **16/17 nutrienti** (manca zuccheri, non riportato dalla fonte): energia 180kcal/100g, proteine 3,57g, grassi 5,46g, carboidrati 30,2g, fibra 0g, calcio 131mg, ferro 0,37mg, magnesio 21,0mg, zinco 0,60mg, potassio 250mg, sodio 115mg, vitamina C 1,50mg, folato 6,00µg, B12 0,41µg, vitamina A 37,0µg RAE, selenio 3,30µg.
+- **Analogia**: `food_yogurt_bianco_intero` (eseguita; dessert a base di latte/panna, stessa famiglia di matrice lattiero-casearia). **Categoria dieta**: `egg_dairy` (gelato, nessuna carne). `baseline-cooking-state=raw` (prodotto congelato pronto al consumo, non cotto).
+- **Varianti accodate**: ⚠ FDC 173275 "sundae, caramel" e ⚠ FDC 172036 "sundae, strawberry" — varianti di `food_sundae_fudge_calda_fastfood` (stessa base gelato soft con solo topping diverso).
+
+```
+npm run add-food -- --fdc-id=173276 --food-id=food_sundae_fudge_calda_fastfood \
+  --name-it="Sundae al Fudge Caldo (Fast Food)" \
+  --matrix-id=sundae_fudge_calda_fastfood --matrix-description-it="Gelato sundae con topping di fudge al cioccolato caldo, fast food" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_intero \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173276 --food-id=food_sundae_fudge_calda_fastfood \
+  --name-it="Sundae al Fudge Caldo (Fast Food)" \
+  --matrix-id=sundae_fudge_calda_fastfood --matrix-description-it="Gelato sundae con topping di fudge al cioccolato caldo, fast food" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_intero \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Fast foods, vanilla, light, soft-serve ice cream, with cone — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_gelato_soft_vaniglia_light_cono_fastfood` (nuovo, zero occorrenze). FDC ID 173274 "Fast foods, vanilla, light, soft-serve ice cream, with cone" (**SR Legacy**, pagina `getfoodfacts.com/food/fast-foods-vanilla-light-soft-serve-ice-cream-with-cone-173274` dedicata, FDC confermato esplicitamente). **17/17 nutrienti**: energia 163kcal/100g, proteine 4,24g, grassi 4,86g, carboidrati 26,4g, fibra 0,10g, zuccheri 19,5g, calcio 129mg, ferro 0,35mg, magnesio 13,0mg, zinco 0,50mg, potassio 193mg, sodio 81,0mg, vitamina C 0,90mg, folato 13,0µg, B12 0,58µg, vitamina A 27,0µg RAE, selenio 3,70µg.
+- **Analogia**: `food_yogurt_bianco_intero` (eseguita; stessa famiglia di matrice lattiero-casearia). **Categoria dieta**: `egg_dairy`. `baseline-cooking-state=raw` (prodotto congelato pronto al consumo).
+
+```
+npm run add-food -- --fdc-id=173274 --food-id=food_gelato_soft_vaniglia_light_cono_fastfood \
+  --name-it="Gelato Soft alla Vaniglia Light con Cono (Fast Food)" \
+  --matrix-id=gelato_soft_vaniglia_light_cono_fastfood --matrix-description-it="Gelato soft-serve alla vaniglia, versione light, con cono, fast food" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_intero \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=173274 --food-id=food_gelato_soft_vaniglia_light_cono_fastfood \
+  --name-it="Gelato Soft alla Vaniglia Light con Cono (Fast Food)" \
+  --matrix-id=gelato_soft_vaniglia_light_cono_fastfood --matrix-description-it="Gelato soft-serve alla vaniglia, versione light, con cono, fast food" \
+  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_intero \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### KFC, Coleslaw — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_coleslaw_kfc_fastfood` (nuovo, zero occorrenze). FDC ID 170340 "KFC, Coleslaw" (**SR Legacy**, pagina `getfoodfacts.com/food/kfc-coleslaw-170340` dedicata, FDC confermato esplicitamente). **15/17 nutrienti** (mancano folato e selenio, non riportati dalla fonte): energia 144kcal/100g, proteine 0,91g, grassi 8,64g, carboidrati 15,7g, fibra 2,00g, zuccheri 13,5g, calcio 28,0mg, ferro 0,21mg, magnesio 9,00mg, zinco 0,15mg, potassio 140mg, sodio 189mg, vitamina C 14,6mg, B12 0,030µg, vitamina A 1,00µg RAE.
+- **Analogia**: `food_egg_hard_boiled` (eseguita; stesso criterio già usato per `food_condimento_coleslaw_grassi_ridotti` — condimento coleslaw tipicamente a base di maionese/uovo). **Categoria dieta**: `egg_dairy` (insalata di cavolo con condimento a base di maionese — vegetariano sì, vegano no — nessuna carne). `baseline-cooking-state=raw` (insalata fredda, non cotta).
+
+```
+npm run add-food -- --fdc-id=170340 --food-id=food_coleslaw_kfc_fastfood \
+  --name-it="Insalata di Cavolo (Coleslaw) KFC" \
+  --matrix-id=coleslaw_kfc_fastfood --matrix-description-it="Insalata di cavolo con condimento a base di maionese, marchio KFC" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy
+```
+```
+npm run add-food -- --fdc-id=170340 --food-id=food_coleslaw_kfc_fastfood \
+  --name-it="Insalata di Cavolo (Coleslaw) KFC" \
+  --matrix-id=coleslaw_kfc_fastfood --matrix-description-it="Insalata di cavolo con condimento a base di maionese, marchio KFC" \
+  --baseline-cooking-state=raw --analogy-food-id=food_egg_hard_boiled \
+  --diet-category=egg_dairy --apply
+```
+
+---
+
+### Cereals, QUAKER, Instant Oatmeal, maple and brown sugar, dry — preparato 2026-12-19 dal task (376° lotto, priorità C)
+
+- **food_id**: `food_avena_istantanea_quaker_acero_zucchero` (nuovo, zero occorrenze). FDC ID 173907 "Cereals, QUAKER, Instant Oatmeal, maple and brown sugar, dry" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/173907/wt1` — FDC confermato per corrispondenza URL, non esplicito nel testo). **17/17 nutrienti** (valori convertiti dalla porzione 43g dichiarata dalla fonte): energia 367kcal/100g, proteine 9,3g, grassi 4,65g, carboidrati 77,0g, fibra 7,2g, zuccheri 30,0g, calcio 226mg, ferro 8,1mg, magnesio 87,9mg, zinco 1,70mg, potassio 424mg, sodio 506mg, vitamina C 0mg, folato (B9) 128µg, B12 0µg, vitamina A 520µg RAE, selenio 15,8µg. Ferro/folato/vitamina A molto elevati: fortificazione sintetica tipica dei cereali da colazione USA (coerente con le altre varianti QUAKER già preparate).
+- **Analogia**: `food_avena_cruda` (eseguita; stesso principio di avena usato come base del prodotto istantaneo). **Categoria dieta**: `plant_non_fruit` (nessun latticino/uovo/miele dichiarato). `baseline-cooking-state=raw` (pronto al consumo previa reidratazione, secco). `botanical-family=Poaceae`, `is-fortified-folate` (folato e vitamina A elevati confermano fortificazione).
+- **Varianti accodate** (stessa linea di prodotto QUAKER Instant Oatmeal, solo gusto diverso): ⚠ FDC 174660 "Organic, Regular", 174662 "Apple and Cinnamon reduced sugar", 174638 "Banana Bread", 173016 "Cinnamon Spice reduced sugar", 171682 "Cinnamon Swirl high fiber", 174636 "Cinnamon-Spice", 174637 "DINOSAUR EGGS Brown Sugar", 172991 "Raisin and Spice", 171663 "apples and cinnamon", 174624 "fruit and cream variety", 174661 "fruit and cream variety reduced sugar", 174625 "raisins, dates and walnuts" — tutte varianti di `food_avena_istantanea_quaker_acero_zucchero`.
+
+```
+npm run add-food -- --fdc-id=173907 --food-id=food_avena_istantanea_quaker_acero_zucchero \
+  --name-it="Avena Istantanea QUAKER, Acero e Zucchero di Canna" \
+  --matrix-id=avena_istantanea_quaker_acero_zucchero --matrix-description-it="Cereali di avena istantanei, gusto acero e zucchero di canna, marchio Quaker, secchi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit
+```
+```
+npm run add-food -- --fdc-id=173907 --food-id=food_avena_istantanea_quaker_acero_zucchero \
+  --name-it="Avena Istantanea QUAKER, Acero e Zucchero di Canna" \
+  --matrix-id=avena_istantanea_quaker_acero_zucchero --matrix-description-it="Cereali di avena istantanei, gusto acero e zucchero di canna, marchio Quaker, secchi" \
+  --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda \
+  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply
+```
+
+---
+
 ### Fast foods, submarine sandwich, ham on white bread with lettuce and tomato — preparato 2026-12-19 dal task (375° lotto, priorità C)
 
 - **food_id**: `food_sub_prosciutto_lattuga_pomodoro_fastfood` (nuovo, zero occorrenze). FDC ID 170707 "Fast foods, submarine sandwich, ham on white bread with lettuce and tomato" (**SR Legacy**, pagina `tools.myfooddata.com/nutrition-facts/170707/wt1` — FDC confermato per corrispondenza URL/nome esatto, non esplicito nel testo). **17/17 nutrienti** (valori convertiti dalla porzione 184g/1 sub dichiarata dalla fonte): energia 151kcal/100g, proteine 9,13g, grassi 2,55g, carboidrati 22,9g, fibra 1,30g, zuccheri 3,53g, calcio 169mg, ferro 1,79mg, magnesio 20,0mg, zinco 0,87mg, potassio 367mg, sodio 396mg, vitamina C 0,92mg, folato 72,0µg, B12 0,12µg, vitamina A 2,00µg RAE, selenio 17,3µg.
