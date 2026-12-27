@@ -1,0 +1,281 @@
+﻿LOTTO 112 APPLICA - 12/21/2026 13:46:58
+### food_eclair_cioccolato_surgelato_weight_watcher
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167922 --food-id=food_eclair_cioccolato_surgelato_weight_watcher --name-it=Eclair al Cioccolato, Surgelato (Weight Watchers) --matrix-id=eclair_cioccolato_surgelato --matrix-description-it=Eclair farcito e glassato al cioccolato, prodotto surgelato a marchio (Weight Watchers) --baseline-cooking-state=frozen --analogy-food-id=food_croissant_prosciutto_fast_food --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_eclair_cioccolato_surgelato_weight_watcher  fdc_id=167922  matrix_id=eclair_cioccolato_surgelato  analogia dichiarata=food_croissant_prosciutto_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 167922
+### food_keikitos_muffin_latino
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167936 --food-id=food_keikitos_muffin_latino --name-it=Keikitos (Muffin), Prodotto da Forno Tipo Panetteria Latina --matrix-id=keikitos_muffin_latino --matrix-description-it=Muffin tipo keikito, prodotto da forno di panetteria latino-americana --baseline-cooking-state=baked --analogy-food-id=food_croissant_prosciutto_fast_food --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_keikitos_muffin_latino  fdc_id=167936  matrix_id=keikitos_muffin_latino  analogia dichiarata=food_croissant_prosciutto_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 167936
+### food_cono_gelato_cialda
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175000 --food-id=food_cono_gelato_cialda --name-it=Cono per Gelato, Tipo Cialda o Cono-Torta --matrix-id=cono_gelato_cialda --matrix-description-it=Cono per gelato, impasto di cialda sottile o tipo cono-torta, cotto --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cono_gelato_cialda  fdc_id=175000  matrix_id=cono_gelato_cialda  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 175000
+### food_budino_riso_mix_secco
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168783 --food-id=food_budino_riso_mix_secco --name-it=Budino al Riso, Mix Secco (non preparato) --matrix-id=budino_riso_mix_secco --matrix-description-it=Mix secco in polvere per budino al riso, non ancora preparato con latte --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_budino_riso_mix_secco  fdc_id=168783  matrix_id=budino_riso_mix_secco  analogia dichiarata=food_amido_di_mais_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168783
+### food_budino_tapioca_mix_secco
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169606 --food-id=food_budino_tapioca_mix_secco --name-it=Budino alla Tapioca, Mix Secco (non preparato) --matrix-id=budino_tapioca_mix_secco --matrix-description-it=Mix secco in polvere per budino alla tapioca, non ancora preparato con latte --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_budino_tapioca_mix_secco  fdc_id=169606  matrix_id=budino_tapioca_mix_secco  analogia dichiarata=food_amido_di_mais_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169606
+### food_budino_limone_mix_secco_istantaneo
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169654 --food-id=food_budino_limone_mix_secco_istantaneo --name-it=Budino al Limone, Mix Secco Istantaneo (non preparato) --matrix-id=budino_limone_mix_secco_istantaneo --matrix-description-it=Mix secco in polvere istantaneo per budino al limone, non ancora preparato con latte --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_budino_limone_mix_secco_istantaneo  fdc_id=169654  matrix_id=budino_limone_mix_secco_istantaneo  analogia dichiarata=food_amido_di_mais_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169654
+### food_te_verde_rtd_diet
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171885 --food-id=food_te_verde_rtd_diet --name-it=T├¿ Verde, Pronto da Bere, Tipo Diet --matrix-id=te_verde_rtd_diet --matrix-description-it=T├¿ verde pronto da bere, versione diet (dolcificante a basso apporto calorico) --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_te_verde_rtd_diet  fdc_id=171885  matrix_id=te_verde_rtd_diet  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171885
+### food_te_verde_rtd_zuccherato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174128 --food-id=food_te_verde_rtd_zuccherato --name-it=T├¿ Verde, Pronto da Bere, Zuccherato --matrix-id=te_verde_rtd_zuccherato --matrix-description-it=T├¿ verde pronto da bere, zuccherato --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_te_verde_rtd_zuccherato  fdc_id=174128  matrix_id=te_verde_rtd_zuccherato  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174128
+### food_budino_vaniglia_mix_secco_istantaneo
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168784 --food-id=food_budino_vaniglia_mix_secco_istantaneo --name-it=Budino alla Vaniglia, Mix Secco Istantaneo (non preparato) --matrix-id=budino_vaniglia_mix_secco_istantaneo --matrix-description-it=Mix secco in polvere istantaneo per budino alla vaniglia, non ancora preparato con latte --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_budino_vaniglia_mix_secco_istantaneo  fdc_id=168784  matrix_id=budino_vaniglia_mix_secco_istantaneo  analogia dichiarata=food_amido_di_mais_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168784
+### food_budino_vaniglia_pronto
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169608 --food-id=food_budino_vaniglia_pronto --name-it=Budino alla Vaniglia, Pronto da Mangiare --matrix-id=budino_vaniglia_pronto --matrix-description-it=Budino alla vaniglia a base di latte, pronto da mangiare (confezionato) --baseline-cooking-state=cooked --analogy-food-id=food_latte_cioccolato_scremato_fortificato --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_budino_vaniglia_pronto  fdc_id=169608  matrix_id=budino_vaniglia_pronto  analogia dichiarata=food_latte_cioccolato_scremato_fortificato
+
+ERRORE: HTTP 404 da FDC per FDC ID 169608
+### food_bicarbonato_di_sodio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175040 --food-id=food_bicarbonato_di_sodio --name-it=Bicarbonato di Sodio (Agente Lievitante) --matrix-id=bicarbonato_di_sodio --matrix-description-it=Bicarbonato di sodio, agente lievitante puro --baseline-cooking-state=raw --analogy-food-id=food_sale_da_cucina --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bicarbonato_di_sodio  fdc_id=175040  matrix_id=bicarbonato_di_sodio  analogia dichiarata=food_sale_da_cucina
+
+ERRORE: HTTP 404 da FDC per FDC ID 175040
+### food_dolcificante_zucchero_bruno_sucralosio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170672 --food-id=food_dolcificante_zucchero_bruno_sucralosio --name-it=Dolcificante da Forno, Zucchero di Canna Bruno e Sucralosio --matrix-id=dolcificante_zucchero_bruno_sucralosio --matrix-description-it=Dolcificante da forno a base di zucchero di canna bruno e sucralosio --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_dolcificante_zucchero_bruno_sucralosio  fdc_id=170672  matrix_id=dolcificante_zucchero_bruno_sucralosio  analogia dichiarata=food_zucchero_di_canna_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 170672
+### food_limeade_concentrato_surgelato_preparata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174862 --food-id=food_limeade_concentrato_surgelato_preparata --name-it=Limeade da Concentrato Surgelato, Preparata con Acqua --matrix-id=limeade_concentrato_surgelato_preparata --matrix-description-it=Limeade da concentrato surgelato, preparata con acqua --baseline-cooking-state=raw --analogy-food-id=food_succo_di_lime_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_limeade_concentrato_surgelato_preparata  fdc_id=174862  matrix_id=limeade_concentrato_surgelato_preparata  analogia dichiarata=food_succo_di_lime_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174862
+### food_succo_mirtillo_rosso_ipocalorico_calcio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171904 --food-id=food_succo_mirtillo_rosso_ipocalorico_calcio --name-it=Succo di Mirtillo Rosso in Scatola, Ipocalorico, con Calcio e Saccarina --matrix-id=succo_mirtillo_rosso_ipocalorico_calcio --matrix-description-it=Succo cocktail di mirtillo rosso in bottiglia, ipocalorico, con calcio, saccarina e dolcificante da mais --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mirtillo_rosso_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_succo_mirtillo_rosso_ipocalorico_calcio  fdc_id=171904  matrix_id=succo_mirtillo_rosso_ipocalorico_calcio  analogia dichiarata=food_succo_di_mirtillo_rosso_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171904
+### food_pancake_surgelato_pronto_scaldare
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172771 --food-id=food_pancake_surgelato_pronto_scaldare --name-it=Pancake Semplice, Surgelato, Pronto da Scaldare (con Latticello) --matrix-id=pancake_surgelato_pronto_scaldare --matrix-description-it=Pancake semplice surgelato, pronto da scaldare, con latticello --baseline-cooking-state=cooked --analogy-food-id=food_uovo_intero_surgelato_salato_pastorizzato_raw --botanical-family=Poaceae --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pancake_surgelato_pronto_scaldare  fdc_id=172771  matrix_id=pancake_surgelato_pronto_scaldare  analogia dichiarata=food_uovo_intero_surgelato_salato_pastorizzato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172771
+### food_bevanda_gassata_ipocalorica_saccarina
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175113 --food-id=food_bevanda_gassata_ipocalorica_saccarina --name-it=Bevanda Gassata, Ipocalorica, Gusto non Cola, con Saccarina Sodica --matrix-id=bevanda_gassata_ipocalorica_saccarina --matrix-description-it=Bevanda gassata ipocalorica (gusto diverso da cola/pepper), con saccarina sodica, senza caffeina --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_gassata_ipocalorica_saccarina  fdc_id=175113  matrix_id=bevanda_gassata_ipocalorica_saccarina  analogia dichiarata=food_zucchero_di_canna_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 175113
+### food_bevanda_gassata_cioccolato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171921 --food-id=food_bevanda_gassata_cioccolato --name-it=Bevanda Gassata, Gusto Cioccolato --matrix-id=bevanda_gassata_cioccolato --matrix-description-it=Bevanda gassata aromatizzata al cioccolato --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_gassata_cioccolato  fdc_id=171921  matrix_id=bevanda_gassata_cioccolato  analogia dichiarata=food_zucchero_di_canna_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171921
+### food_bevanda_gassata_cream_soda
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173199 --food-id=food_bevanda_gassata_cream_soda --name-it=Bevanda Gassata, Cream Soda --matrix-id=bevanda_gassata_cream_soda --matrix-description-it=Bevanda gassata aromatizzata tipo cream soda --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_gassata_cream_soda  fdc_id=173199  matrix_id=bevanda_gassata_cream_soda  analogia dichiarata=food_zucchero_di_canna_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173199
+### food_bevanda_verdura_frutta_vitaminizzata_ace
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174175 --food-id=food_bevanda_verdura_frutta_vitaminizzata_ace --name-it=Bevanda Mista Verdura e Frutta, 100% Succo, con Vitamine A, C, E Aggiunte --matrix-id=bevanda_verdura_frutta_vitaminizzata_ace --matrix-description-it=Bevanda a base di succo misto di verdura e frutta al 100%, con vitamine A, C, E aggiunte --baseline-cooking-state=raw --analogy-food-id=food_succo_di_carota_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_verdura_frutta_vitaminizzata_ace  fdc_id=174175  matrix_id=bevanda_verdura_frutta_vitaminizzata_ace  analogia dichiarata=food_succo_di_carota_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174175
+### food_snack_fruit_leather_pezzi
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167540 --food-id=food_snack_fruit_leather_pezzi --name-it=Snack di Frutta Essiccata a Strisce (Fruit Leather), Pezzi --matrix-id=snack_fruit_leather --matrix-description-it=Snack di frutta essiccata a strisce (fruit leather), a pezzi --baseline-cooking-state=dried --analogy-food-id=food_albicocche_secche_stufate_senza_zucchero --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_snack_fruit_leather_pezzi  fdc_id=167540  matrix_id=snack_fruit_leather  analogia dichiarata=food_albicocche_secche_stufate_senza_zucchero
+
+ERRORE: HTTP 404 da FDC per FDC ID 167540
+### food_sorbetto_arancia
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167577 --food-id=food_sorbetto_arancia --name-it=Sorbetto (Sherbet) all'Arancia --matrix-id=sorbetto_arancia --matrix-description-it=Sorbetto all'arancia, dessert congelato a base di latte e succo d'arancia --baseline-cooking-state=frozen --analogy-food-id=food_latte_condensato_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_sorbetto_arancia  fdc_id=167577  matrix_id=sorbetto_arancia  analogia dichiarata=food_latte_condensato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167577
+### food_muffin_inglese_uvetta_cannella
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174997 --food-id=food_muffin_inglese_uvetta_cannella --name-it=Muffin Inglese, Uvetta e Cannella (incl. Mela-Cannella) --matrix-id=muffin_inglese_uvetta_cannella --matrix-description-it=Muffin inglese con uvetta e cannella (include varianti mela-cannella) --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_muffin_inglese_uvetta_cannella  fdc_id=174997  matrix_id=muffin_inglese_uvetta_cannella  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 174997
+### food_biscuit_mix_martha_white_buttermilk
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175081 --food-id=food_biscuit_mix_martha_white_buttermilk --name-it=Mix per Biscotti al Latticello Martha White, Secco (non preparato) --matrix-id=biscuit_mix_martha_white --matrix-description-it=Mix secco per biscotti al latticello, marca Martha White, non preparato --baseline-cooking-state=dried --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_biscuit_mix_martha_white_buttermilk  fdc_id=175081  matrix_id=biscuit_mix_martha_white  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 175081
+### food_cracker_marys_gone_original
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168004 --food-id=food_cracker_marys_gone_original --name-it=Cracker Original Mary's Gone Crackers, Biologici Senza Glutine --matrix-id=cracker_marys_gone_original --matrix-description-it=Cracker a base di riso integrale, semi di lino, sesamo e quinoa, biologico senza glutine --baseline-cooking-state=baked --analogy-food-id=food_noci_formulate_grano_non_salate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_marys_gone_original  fdc_id=168004  matrix_id=cracker_marys_gone_original  analogia dichiarata=food_noci_formulate_grano_non_salate
+
+ERRORE: HTTP 404 da FDC per FDC ID 168004
+### food_muffin_mais_commerciale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175002 --food-id=food_muffin_mais_commerciale --name-it=Muffin al Mais, Prodotto Commercialmente --matrix-id=muffin_mais_commerciale --matrix-description-it=Muffin al mais, prodotto da forno commerciale (con uova/latticini) --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_muffin_mais_commerciale  fdc_id=175002  matrix_id=muffin_mais_commerciale  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 175002
+### food_muffin_inglese_multicereali
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174996 --food-id=food_muffin_inglese_multicereali --name-it=Muffin Inglese, Multicereali (con Granola) --matrix-id=muffin_inglese_multicereali --matrix-description-it=Muffin inglese multicereali, con granola --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_muffin_inglese_multicereali  fdc_id=174996  matrix_id=muffin_inglese_multicereali  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 174996
+### food_muffin_inglese_grano
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172761 --food-id=food_muffin_inglese_grano --name-it=Muffin Inglese, di Grano (Wheat) --matrix-id=muffin_inglese_grano --matrix-description-it=Muffin inglese a base di farina di grano --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_muffin_inglese_grano  fdc_id=172761  matrix_id=muffin_inglese_grano  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 172761
+### food_budino_al_riso_pronto
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168782 --food-id=food_budino_al_riso_pronto --name-it=Budino al Riso, Pronto da Mangiare --matrix-id=budino_al_riso_pronto --matrix-description-it=Budino al riso a base di latte, pronto da mangiare (confezionato) --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_budino_al_riso_pronto  fdc_id=168782  matrix_id=budino_al_riso_pronto  analogia dichiarata=food_latte_condensato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168782

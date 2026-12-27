@@ -1,0 +1,281 @@
+﻿LOTTO 121 APPLICA - 12/21/2026 13:56:07
+### food_babyfood_pere_dadini_toddler
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171342 --food-id=food_babyfood_pere_dadini_toddler --name-it=Pere a dadini per bambini (baby food, stadio toddler) --matrix-id=babyfood_pere_dadini_toddler --matrix-description-it=Pere tagliate a dadini per alimentazione infantile, stadio toddler, USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_pere_in_scatola --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_pere_dadini_toddler  fdc_id=171342  matrix_id=babyfood_pere_dadini_toddler  analogia dichiarata=food_pere_in_scatola
+
+ERRORE: HTTP 404 da FDC per FDC ID 171342
+### food_mcdonalds_sausage_biscuit
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172070 --food-id=food_mcdonalds_sausage_biscuit --name-it=Sausage Biscuit McDonald's, panino biscotto con salsiccia (fast food) --matrix-id=mcdonalds_sausage_biscuit --matrix-description-it=Biscotto salato con patty di salsiccia di maiale, colazione fast food USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_sausage_biscuit  fdc_id=172070  matrix_id=mcdonalds_sausage_biscuit  analogia dichiarata=food_biscotto_salsiccia_uovo_formaggio
+
+ERRORE: HTTP 404 da FDC per FDC ID 172070
+### food_mcdonalds_sausage_biscuit_con_uovo
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172071 --food-id=food_mcdonalds_sausage_biscuit_con_uovo --name-it=Sausage Biscuit with Egg McDonald's, panino biscotto con salsiccia e uovo (fast food) --matrix-id=mcdonalds_sausage_biscuit_con_uovo --matrix-description-it=Biscotto salato con patty di salsiccia di maiale e uovo, colazione fast food USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_sausage_biscuit_con_uovo  fdc_id=172071  matrix_id=mcdonalds_sausage_biscuit_con_uovo  analogia dichiarata=food_biscotto_salsiccia_uovo_formaggio
+
+ERRORE: HTTP 404 da FDC per FDC ID 172071
+### food_mcdonalds_sausage_mcmuffin
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173308 --food-id=food_mcdonalds_sausage_mcmuffin --name-it=Sausage McMuffin McDonald's, panino muffin inglese con salsiccia (fast food) --matrix-id=mcdonalds_sausage_mcmuffin --matrix-description-it=Muffin inglese con patty di salsiccia di maiale, colazione fast food USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_sausage_mcmuffin  fdc_id=173308  matrix_id=mcdonalds_sausage_mcmuffin  analogia dichiarata=food_biscotto_salsiccia_uovo_formaggio
+
+ERRORE: HTTP 404 da FDC per FDC ID 173308
+### food_babyfood_piselli_riso_integrale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169865 --food-id=food_babyfood_piselli_riso_integrale --name-it=Piselli e riso integrale per bambini (baby food) --matrix-id=babyfood_piselli_riso_integrale --matrix-description-it=Purea di piselli e riso integrale per alimentazione infantile, USDA SR Legacy --baseline-cooking-state=boiled --analogy-food-id=food_piselli_bolliti_con_sale --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_piselli_riso_integrale  fdc_id=169865  matrix_id=babyfood_piselli_riso_integrale  analogia dichiarata=food_piselli_bolliti_con_sale
+
+ERRORE: HTTP 404 da FDC per FDC ID 169865
+### food_babyfood_prugne_banane_riso_strained
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172285 --food-id=food_babyfood_prugne_banane_riso_strained --name-it=Prugne, banane e riso per bambini (baby food, omogeneizzato) --matrix-id=babyfood_prugne_banane_riso_strained --matrix-description-it=Purea di prugne, banane e riso per alimentazione infantile, stadio strained, USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_prugne_in_scatola --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_prugne_banane_riso_strained  fdc_id=172285  matrix_id=babyfood_prugne_banane_riso_strained  analogia dichiarata=food_prugne_in_scatola
+
+ERRORE: HTTP 404 da FDC per FDC ID 172285
+### food_mcdonalds_side_salad
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172074 --food-id=food_mcdonalds_side_salad --name-it=Side Salad McDonald's, insalata mista di contorno (fast food) --matrix-id=mcdonalds_side_salad --matrix-description-it=Insalata mista di verdure a foglia, contorno fast food USDA SR Legacy --baseline-cooking-state=raw --analogy-food-id=food_lattuga_foglia_verde_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_side_salad  fdc_id=172074  matrix_id=mcdonalds_side_salad  analogia dichiarata=food_lattuga_foglia_verde_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172074
+### food_babyfood_ravioli_formaggio_pomodoro
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172257 --food-id=food_babyfood_ravioli_formaggio_pomodoro --name-it=Ravioli al formaggio con salsa di pomodoro per bambini (baby food) --matrix-id=babyfood_ravioli_formaggio_pomodoro --matrix-description-it=Ravioli ripieni di formaggio con salsa di pomodoro per alimentazione infantile, USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_ravioli_al_formaggio_in_scatola --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_ravioli_formaggio_pomodoro  fdc_id=172257  matrix_id=babyfood_ravioli_formaggio_pomodoro  analogia dichiarata=food_ravioli_al_formaggio_in_scatola
+
+ERRORE: HTTP 404 da FDC per FDC ID 172257
+### food_mcdonalds_strawberry_sundae
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172062 --food-id=food_mcdonalds_strawberry_sundae --name-it=Strawberry Sundae McDonald's, coppa gelato alla fragola (fast food) --matrix-id=mcdonalds_strawberry_sundae --matrix-description-it=Gelato soft con sciroppo di fragola, dessert fast food USDA SR Legacy --baseline-cooking-state=frozen --analogy-food-id=food_frappe_vaniglia_bk_fast_food --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_strawberry_sundae  fdc_id=172062  matrix_id=mcdonalds_strawberry_sundae  analogia dichiarata=food_frappe_vaniglia_bk_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 172062
+### food_babyfood_patata_dolce_strained
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172276 --food-id=food_babyfood_patata_dolce_strained --name-it=Patate dolci per l'infanzia, passate (babyfood strained) --matrix-id=babyfood_patata_dolce_strained --matrix-description-it=Patate dolci passate, babyfood --baseline-cooking-state=cooked --analogy-food-id=food_patata_dolce_cotta --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_patata_dolce_strained  fdc_id=172276  matrix_id=babyfood_patata_dolce_strained  analogia dichiarata=food_patata_dolce_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 172276
+### food_babyfood_fagiolini_strained
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172271 --food-id=food_babyfood_fagiolini_strained --name-it=Fagiolini per l'infanzia, passati (babyfood strained) --matrix-id=babyfood_fagiolini_strained --matrix-description-it=Fagiolini passati, babyfood --baseline-cooking-state=cooked --analogy-food-id=food_fagiolini_cotti --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_fagiolini_strained  fdc_id=172271  matrix_id=babyfood_fagiolini_strained  analogia dichiarata=food_fagiolini_cotti
+
+ERRORE: HTTP 404 da FDC per FDC ID 172271
+### food_babyfood_verdure_miste_giardino_strained
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172284 --food-id=food_babyfood_verdure_miste_giardino_strained --name-it=Verdure miste da giardino per l'infanzia, passate (babyfood strained) --matrix-id=babyfood_verdure_miste_giardino_strained --matrix-description-it=Verdure miste da giardino, passate, babyfood --baseline-cooking-state=cooked --analogy-food-id=food_carrots_boiled --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_verdure_miste_giardino_strained  fdc_id=172284  matrix_id=babyfood_verdure_miste_giardino_strained  analogia dichiarata=food_carrots_boiled
+
+ERRORE: HTTP 404 da FDC per FDC ID 172284
+### food_babyfood_mais_cremoso_junior
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171334 --food-id=food_babyfood_mais_cremoso_junior --name-it=Mais cremoso per l'infanzia, junior (babyfood) --matrix-id=babyfood_mais_cremoso_junior --matrix-description-it=Mais cremoso, junior, babyfood --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_mais_cremoso_junior  fdc_id=171334  matrix_id=babyfood_mais_cremoso_junior  analogia dichiarata=food_mais_dolce_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 171334
+### food_babyfood_carote_strained
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173506 --food-id=food_babyfood_carote_strained --name-it=Carote per l'infanzia, passate (babyfood strained) --matrix-id=babyfood_carote_strained --matrix-description-it=Carote passate, babyfood --baseline-cooking-state=cooked --analogy-food-id=food_carrots_boiled --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Apiaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_carote_strained  fdc_id=173506  matrix_id=babyfood_carote_strained  analogia dichiarata=food_carrots_boiled
+
+ERRORE: HTTP 404 da FDC per FDC ID 173506
+### food_babyfood_barbabietola_strained
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173505 --food-id=food_babyfood_barbabietola_strained --name-it=Barbabietole per l'infanzia, passate (babyfood strained) --matrix-id=babyfood_barbabietola_strained --matrix-description-it=Barbabietole passate, babyfood --baseline-cooking-state=cooked --analogy-food-id=food_barbabietola_rossa_cotta --botanical-family=Amaranthaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_barbabietola_strained  fdc_id=173505  matrix_id=babyfood_barbabietola_strained  analogia dichiarata=food_barbabietola_rossa_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 173505
+### food_babyfood_frutta_tropicale_mista
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172255 --food-id=food_babyfood_frutta_tropicale_mista --name-it=Mix di frutta tropicale per l'infanzia (babyfood) --matrix-id=babyfood_frutta_tropicale_mista --matrix-description-it=Mix di frutta tropicale, babyfood --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_frutta_tropicale_mista  fdc_id=172255  matrix_id=babyfood_frutta_tropicale_mista  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172255
+### food_pizza_pepperoni_pizzahut_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173279 --food-id=food_pizza_pepperoni_pizzahut_fastfood --name-it=Pizza al pepperoni Pizza Hut 12 pollici, crosta hand-tossed (fast food) --matrix-id=pizza_pepperoni_pizzahut --matrix-description-it=Pizza al pepperoni, crosta hand-tossed, Pizza Hut --baseline-cooking-state=baked --analogy-food-id=food_taco_manzo_formaggio_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_pepperoni_pizzahut_fastfood  fdc_id=173279  matrix_id=pizza_pepperoni_pizzahut  analogia dichiarata=food_taco_manzo_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 173279
+### food_pizza_the_works_papajohns_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173286 --food-id=food_pizza_the_works_papajohns_fastfood --name-it=Pizza The Works Papa John's 14 pollici, crosta originale (fast food, farcitura completa) --matrix-id=pizza_the_works_papajohns --matrix-description-it=Pizza farcitura completa, crosta originale, Papa John's --baseline-cooking-state=baked --analogy-food-id=food_nachos_manzo_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_the_works_papajohns_fastfood  fdc_id=173286  matrix_id=pizza_the_works_papajohns  analogia dichiarata=food_nachos_manzo_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 173286
+### food_pizza_pepperoni_papajohns_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173285 --food-id=food_pizza_pepperoni_papajohns_fastfood --name-it=Pizza al pepperoni Papa John's 14 pollici, crosta originale (fast food) --matrix-id=pizza_pepperoni_papajohns --matrix-description-it=Pizza al pepperoni, crosta originale, Papa John's --baseline-cooking-state=baked --analogy-food-id=food_taco_manzo_formaggio_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_pepperoni_papajohns_fastfood  fdc_id=173285  matrix_id=pizza_pepperoni_papajohns  analogia dichiarata=food_taco_manzo_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 173285
+### food_pizza_formaggio_papajohns_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173284 --food-id=food_pizza_formaggio_papajohns_fastfood --name-it=Pizza al formaggio Papa John's 14 pollici, crosta originale (fast food) --matrix-id=pizza_formaggio_papajohns --matrix-description-it=Pizza al formaggio, crosta originale, Papa John's --baseline-cooking-state=baked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_formaggio_papajohns_fastfood  fdc_id=173284  matrix_id=pizza_formaggio_papajohns  analogia dichiarata=food_burrito_fagioli_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 173284
+### food_patatine_fritte_mcdonalds_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170721 --food-id=food_patatine_fritte_mcdonalds_fastfood --name-it=Patatine fritte McDonald's (fast food) --matrix-id=patatine_fritte_mcdonalds --matrix-description-it=Patatine fritte in olio vegetale, McDonald's --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_patatine_fritte_mcdonalds_fastfood  fdc_id=170721  matrix_id=patatine_fritte_mcdonalds  analogia dichiarata=food_patatine_fritte_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170721
+### food_babyfood_cereale_riso_earths_best_dry
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168975 --food-id=food_babyfood_cereale_riso_earths_best_dry --name-it=Cereale di riso per l'infanzia, secco, EARTH'S BEST ORGANIC integrale (fortificato solo con ferro) --matrix-id=babyfood_cereale_riso_earths_best --matrix-description-it=Cereale di riso per l'infanzia, secco, integrale biologico --baseline-cooking-state=dry --analogy-food-id=food_riso_parboiled_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_cereale_riso_earths_best_dry  fdc_id=168975  matrix_id=babyfood_cereale_riso_earths_best  analogia dichiarata=food_riso_parboiled_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168975
+### food_formula_infantile_prosobee_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173545 --food-id=food_formula_infantile_prosobee_polvere --name-it=Formula per lattanti a base di soia Prosobee, in polvere, con ferro --matrix-id=formula_infantile_prosobee_polvere --matrix-description-it=Formula per lattanti a base di proteina isolata di soia, Prosobee, in polvere non ricostituita, con ferro --baseline-cooking-state=dry --analogy-food-id=food_latte_di_soia_raw --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_prosobee_polvere  fdc_id=173545  matrix_id=formula_infantile_prosobee_polvere  analogia dichiarata=food_latte_di_soia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173545
+### food_formula_infantile_enfamil_premium_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169791 --food-id=food_formula_infantile_enfamil_premium_polvere --name-it=Formula per lattanti Enfamil Premium (a base di latte), in polvere --matrix-id=formula_infantile_enfamil_premium_polvere --matrix-description-it=Formula per lattanti a base di latte vaccino, Enfamil Premium, in polvere non ricostituita --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_enfamil_premium_polvere  fdc_id=169791  matrix_id=formula_infantile_enfamil_premium_polvere  analogia dichiarata=food_latte_polvere_intero_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169791
+### food_babyfood_yogurt_frutta_cereali_ferro
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170990 --food-id=food_babyfood_yogurt_frutta_cereali_ferro --name-it=Yogurt per bambini, latte intero, con frutta e cereali misti, arricchito di ferro --matrix-id=babyfood_yogurt_frutta_cereali_ferro --matrix-description-it=Yogurt per l'infanzia con frutta e cereali multigrano, arricchito di ferro --baseline-cooking-state=raw --analogy-food-id=food_yogurt_frutta_magro --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_yogurt_frutta_cereali_ferro  fdc_id=170990  matrix_id=babyfood_yogurt_frutta_cereali_ferro  analogia dichiarata=food_yogurt_frutta_magro
+
+ERRORE: HTTP 404 da FDC per FDC ID 170990
+### food_crocchette_pollo_integrale_school_lunch
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170795 --food-id=food_crocchette_pollo_integrale_school_lunch --name-it=Crocchette di pollo impanate, cereale integrale, School Lunch --matrix-id=crocchette_pollo_integrale_school_lunch --matrix-description-it=Crocchette di pollo impanate con cereale integrale, programma mensa scolastica USA --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_crocchette_pollo_integrale_school_lunch  fdc_id=170795  matrix_id=crocchette_pollo_integrale_school_lunch  analogia dichiarata=food_panino_pollo_crispy_lattuga_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170795
+### food_pizza_formaggio_integrale_school_lunch
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170792 --food-id=food_pizza_formaggio_integrale_school_lunch --name-it=Pizza al formaggio, crosta integrale sottile, School Lunch, surgelata e cotta --matrix-id=pizza_formaggio_integrale_school_lunch --matrix-description-it=Pizza al formaggio, crosta integrale, programma mensa scolastica USA --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_formaggio_integrale_school_lunch  fdc_id=170792  matrix_id=pizza_formaggio_integrale_school_lunch  analogia dichiarata=food_burrito_fagioli_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170792
+### food_pizza_formaggio_surgelata_crosta_regolare
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170317 --food-id=food_pizza_formaggio_surgelata_crosta_regolare --name-it=Pizza al formaggio, crosta regolare, surgelata, cotta --matrix-id=pizza_formaggio_surgelata_regolare --matrix-description-it=Pizza al formaggio, crosta regolare, surgelata e cotta --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_formaggio_surgelata_crosta_regolare  fdc_id=170317  matrix_id=pizza_formaggio_surgelata_regolare  analogia dichiarata=food_burrito_fagioli_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170317

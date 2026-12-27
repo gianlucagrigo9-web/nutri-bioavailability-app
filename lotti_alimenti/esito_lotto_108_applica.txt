@@ -1,0 +1,281 @@
+﻿LOTTO 108 APPLICA - 12/21/2026 13:41:33
+### food_bevanda_cola_classica
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174852 --food-id=food_bevanda_cola_classica --name-it=Bevanda Cola, Classica --matrix-id=bevanda_cola_classica --matrix-description-it=Bevanda cola, analcolica, gassata --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_cola_classica  fdc_id=174852  matrix_id=bevanda_cola_classica  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174852
+### food_zuppa_vegetariana_verdure_scatola
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174564 --food-id=food_zuppa_vegetariana_verdure_scatola --name-it=Zuppa Vegetariana di Verdure, in Scatola --matrix-id=zuppa_vegetariana_verdure_scatola --matrix-description-it=Zuppa vegetariana di verdure, in scatola, preparata con acqua --baseline-cooking-state=boiled --analogy-food-id=food_zuppa_vegetariana_di_verdure --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_vegetariana_verdure_scatola  fdc_id=174564  matrix_id=zuppa_vegetariana_verdure_scatola  analogia dichiarata=food_zuppa_vegetariana_di_verdure
+
+ERRORE: HTTP 404 da FDC per FDC ID 174564
+### food_bevanda_cola_zucchero_ridotto
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174853 --food-id=food_bevanda_cola_zucchero_ridotto --name-it=Bevanda Cola, a Zucchero Ridotto --matrix-id=bevanda_cola_zucchero_ridotto --matrix-description-it=Bevanda cola a zucchero ridotto, con caffeina e dolcificanti --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_cola_zucchero_ridotto  fdc_id=174853  matrix_id=bevanda_cola_zucchero_ridotto  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174853
+### food_pangrattato_di_cracker
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172750 --food-id=food_pangrattato_di_cracker --name-it=Pangrattato di Cracker --matrix-id=pangrattato_di_cracker --matrix-description-it=Cracker sbriciolato/macinato, tipo pangrattato --baseline-cooking-state=baked --analogy-food-id=food_farina_bianca_arricchita_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pangrattato_di_cracker  fdc_id=172750  matrix_id=pangrattato_di_cracker  analogia dichiarata=food_farina_bianca_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172750
+### food_bevanda_pepper_caffeina
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173209 --food-id=food_bevanda_pepper_caffeina --name-it=Bevanda Gassata Tipo Pepper, con Caffeina --matrix-id=bevanda_pepper_caffeina --matrix-description-it=Bevanda gassata tipo pepper, con caffeina --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_pepper_caffeina  fdc_id=173209  matrix_id=bevanda_pepper_caffeina  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173209
+### food_aranciata_gassata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174854 --food-id=food_aranciata_gassata --name-it=Aranciata Gassata --matrix-id=aranciata_gassata --matrix-description-it=Bevanda gassata all'arancia --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_aranciata_gassata  fdc_id=174854  matrix_id=aranciata_gassata  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174854
+### food_bevanda_gassata_altro_light_caffeina
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173207 --food-id=food_bevanda_gassata_altro_light_caffeina --name-it=Bevanda Gassata Light (altro gusto), con Caffeina --matrix-id=bevanda_gassata_altro_light_caffeina --matrix-description-it=Bevanda gassata light, gusto diverso da cola/pepper, con aspartame e caffeina --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_gassata_altro_light_caffeina  fdc_id=173207  matrix_id=bevanda_gassata_altro_light_caffeina  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173207
+### food_bevanda_cola_saccarina_caffeina
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171876 --food-id=food_bevanda_cola_saccarina_caffeina --name-it=Bevanda Cola, con Saccarina e Caffeina --matrix-id=bevanda_cola_saccarina_caffeina --matrix-description-it=Bevanda cola, con saccarina sodica e caffeina, gassata --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_cola_saccarina_caffeina  fdc_id=171876  matrix_id=bevanda_cola_saccarina_caffeina  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171876
+### food_zuppa_verdura_manzo
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174565 --food-id=food_zuppa_verdura_manzo --name-it=Zuppa di Verdura e Manzo, in Scatola --matrix-id=zuppa_verdura_manzo --matrix-description-it=Zuppa di verdura e manzo, in scatola, preparata con acqua --baseline-cooking-state=boiled --analogy-food-id=food_zuppa_di_manzo_e_verdure --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_verdura_manzo  fdc_id=174565  matrix_id=zuppa_verdura_manzo  analogia dichiarata=food_zuppa_di_manzo_e_verdure
+
+ERRORE: HTTP 404 da FDC per FDC ID 174565
+### food_bevanda_cola_light_senza_caffeina
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174850 --food-id=food_bevanda_cola_light_senza_caffeina --name-it=Bevanda Cola Light, senza Caffeina --matrix-id=bevanda_cola_light_senza_caffeina --matrix-description-it=Bevanda cola, light, con aspartame, senza caffeina, gassata --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_cola_light_senza_caffeina  fdc_id=174850  matrix_id=bevanda_cola_light_senza_caffeina  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174850
+### food_sciroppo_di_frutta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167953 --food-id=food_sciroppo_di_frutta --name-it=Sciroppo di Frutta --matrix-id=sciroppo_di_frutta --matrix-description-it=Sciroppo di frutta, zuccherato --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_sciroppo_di_frutta  fdc_id=167953  matrix_id=sciroppo_di_frutta  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167953
+### food_bevanda_cola_light_caffeina
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175099 --food-id=food_bevanda_cola_light_caffeina --name-it=Bevanda Cola Light, con Caffeina --matrix-id=bevanda_cola_light_caffeina --matrix-description-it=Bevanda cola, light, con aspartame e caffeina, gassata --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_cola_light_caffeina  fdc_id=175099  matrix_id=bevanda_cola_light_caffeina  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 175099
+### food_matzo_uovo
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172741 --food-id=food_matzo_uovo --name-it=Matzo con Uovo --matrix-id=matzo_uovo --matrix-description-it=Matzo (pane azzimo) all'uovo --baseline-cooking-state=baked --analogy-food-id=food_egg_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_matzo_uovo  fdc_id=172741  matrix_id=matzo_uovo  analogia dichiarata=food_egg_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172741
+### food_cracker_al_burro_gamesa
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167530 --food-id=food_cracker_al_burro_gamesa --name-it=Cracker al Burro, Gamesa Sabrosas --matrix-id=cracker_al_burro_gamesa --matrix-description-it=Cracker al burro, tipo cream cracker (Gamesa Sabrosas) --baseline-cooking-state=baked --analogy-food-id=food_burro --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_al_burro_gamesa  fdc_id=167530  matrix_id=cracker_al_burro_gamesa  analogia dichiarata=food_burro
+
+ERRORE: HTTP 404 da FDC per FDC ID 167530
+### food_cracker_senza_glutine_multicereali
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174104 --food-id=food_cracker_senza_glutine_multicereali --name-it=Cracker senza Glutine, Multicereali e Semi --matrix-id=cracker_senza_glutine_multicereali --matrix-description-it=Cracker senza glutine, multicereali e multi-semi --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_senza_glutine_multicereali  fdc_id=174104  matrix_id=cracker_senza_glutine_multicereali  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 174104
+### food_crispbread_segale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172739 --food-id=food_crispbread_segale --name-it=Crispbread di Segale --matrix-id=crispbread_segale --matrix-description-it=Crispbread (pane croccante) di segale --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_crispbread_segale  fdc_id=172739  matrix_id=crispbread_segale  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 172739
+### food_cracker_al_formaggio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174975 --food-id=food_cracker_al_formaggio --name-it=Cracker al Formaggio, tipo regular --matrix-id=cracker_al_formaggio --matrix-description-it=Cracker al formaggio, tipo regular --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_al_formaggio  fdc_id=174975  matrix_id=cracker_al_formaggio  analogia dichiarata=food_formaggio_cheddar_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174975
+### food_gomme_vegetali_semi
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169045 --food-id=food_gomme_vegetali_semi --name-it=Gomme Vegetali di Semi (Carrube, Guar) --matrix-id=gomme_vegetali_semi --matrix-description-it=Gomme vegetali di semi, addensanti (carrube, guar) --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gomme_vegetali_semi  fdc_id=169045  matrix_id=gomme_vegetali_semi  analogia dichiarata=food_sciroppo_di_mais_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169045
+### food_bevanda_acqua_tonica
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171869 --food-id=food_bevanda_acqua_tonica --name-it=Acqua Tonica, Gassata --matrix-id=bevanda_acqua_tonica --matrix-description-it=Acqua tonica, gassata --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_acqua_tonica  fdc_id=171869  matrix_id=bevanda_acqua_tonica  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171869
+### food_bevanda_root_beer
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171871 --food-id=food_bevanda_root_beer --name-it=Bevanda Root Beer, Gassata --matrix-id=bevanda_root_beer --matrix-description-it=Bevanda root beer, gassata --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_root_beer  fdc_id=171871  matrix_id=bevanda_root_beer  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171871
+### food_gelatina_dessert_dietetica_aspartame
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169598 --food-id=food_gelatina_dessert_dietetica_aspartame --name-it=Dessert di Gelatina, Dietetico, con Aspartame --matrix-id=gelatina_dessert_dietetica_aspartame --matrix-description-it=Dessert di gelatina, dietetico (ridotto in calorie), con aspartame, preparato con acqua --baseline-cooking-state=raw --analogy-food-id=food_brodo_di_pollo --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gelatina_dessert_dietetica_aspartame  fdc_id=169598  matrix_id=gelatina_dessert_dietetica_aspartame  analogia dichiarata=food_brodo_di_pollo
+
+ERRORE: HTTP 404 da FDC per FDC ID 169598
+### food_zuppa_di_verdure_poco_sodio_condensata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174538 --food-id=food_zuppa_di_verdure_poco_sodio_condensata --name-it=Zuppa di Verdure in Scatola, Povera di Sodio (Condensata) --matrix-id=zuppa_di_verdure_poco_sodio_condensata --matrix-description-it=Zuppa di verdure in scatola, povera di sodio, condensata --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_vegetariana_di_verdure --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_di_verdure_poco_sodio_condensata  fdc_id=174538  matrix_id=zuppa_di_verdure_poco_sodio_condensata  analogia dichiarata=food_zuppa_vegetariana_di_verdure
+
+ERRORE: HTTP 404 da FDC per FDC ID 174538
+### food_polvere_cacao_bevanda_fortificata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174159 --food-id=food_polvere_cacao_bevanda_fortificata --name-it=Cacao in Polvere per Bevanda, Fortificato --matrix-id=polvere_cacao_bevanda_fortificata --matrix-description-it=Cacao in polvere per bevanda al latte, con nutrienti aggiunti (fortificato) --baseline-cooking-state=raw --analogy-food-id=food_cacao_amaro_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_polvere_cacao_bevanda_fortificata  fdc_id=174159  matrix_id=polvere_cacao_bevanda_fortificata  analogia dichiarata=food_cacao_amaro_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174159
+### food_sciroppo_di_cioccolato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174117 --food-id=food_sciroppo_di_cioccolato --name-it=Sciroppo di Cioccolato --matrix-id=sciroppo_di_cioccolato --matrix-description-it=Sciroppo di cioccolato --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_sciroppo_di_cioccolato  fdc_id=174117  matrix_id=sciroppo_di_cioccolato  analogia dichiarata=food_sciroppo_di_mais_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174117
+### food_bevanda_malto_cioccolato_latte_parzialmente_scremato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171874 --food-id=food_bevanda_malto_cioccolato_latte_parzialmente_scremato --name-it=Bevanda al Malto e Cioccolato, con Latte Parzialmente Scremato, Fortificata --matrix-id=bevanda_malto_cioccolato_latte_parzialmente_scremato --matrix-description-it=Bevanda al malto e cioccolato in polvere, preparata con latte parzialmente scremato (1%), fortificata --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_malto_cioccolato_latte_parzialmente_scremato  fdc_id=171874  matrix_id=bevanda_malto_cioccolato_latte_parzialmente_scremato  analogia dichiarata=food_latte_parzialmente_scremato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171874
+### food_bevanda_cioccolato_latte_soia_fortificata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171873 --food-id=food_bevanda_cioccolato_latte_soia_fortificata --name-it=Bevanda al Cioccolato, Latte e Soia, Fortificata --matrix-id=bevanda_cioccolato_latte_soia_fortificata --matrix-description-it=Bevanda al cioccolato, a base di latte e soia, pronta da bere, fortificata --baseline-cooking-state=raw --analogy-food-id=food_latte_parzialmente_scremato_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_cioccolato_latte_soia_fortificata  fdc_id=171873  matrix_id=bevanda_cioccolato_latte_soia_fortificata  analogia dichiarata=food_latte_parzialmente_scremato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171873
+### food_bevanda_mandorla_cioccolato_non_zuccherata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173187 --food-id=food_bevanda_mandorla_cioccolato_non_zuccherata --name-it=Bevanda di Mandorla al Cioccolato, non Zuccherata, Fortificata --matrix-id=bevanda_mandorla_cioccolato_non_zuccherata --matrix-description-it=Bevanda di mandorla al cioccolato, non zuccherata, a lunga conservazione, fortificata con vitamina D2 ed E --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_mandorla_cioccolato_non_zuccherata  fdc_id=173187  matrix_id=bevanda_mandorla_cioccolato_non_zuccherata  analogia dichiarata=food_latte_di_soia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173187
+### food_gelato_cioccolato_light
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167585 --food-id=food_gelato_cioccolato_light --name-it=Gelato al Cioccolato, Light --matrix-id=gelato_cioccolato_light --matrix-description-it=Gelato al cioccolato, versione light --baseline-cooking-state=raw --analogy-food-id=food_panna_da_montare_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gelato_cioccolato_light  fdc_id=167585  matrix_id=gelato_cioccolato_light  analogia dichiarata=food_panna_da_montare_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167585

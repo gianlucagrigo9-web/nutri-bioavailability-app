@@ -1,0 +1,151 @@
+﻿LOTTO 123 APPLICA - 12/21/2026 13:58:32
+### food_hamburger_junior_formaggio_wendys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170324 --food-id=food_hamburger_junior_formaggio_wendys --name-it=Hamburger Jr. con formaggio, Wendy's --matrix-id=hamburger_junior_formaggio_wendys --matrix-description-it=Hamburger piccolo con patty di manzo e formaggio, Wendy's --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hamburger_junior_formaggio_wendys  fdc_id=170324  matrix_id=hamburger_junior_formaggio_wendys  analogia dichiarata=food_hamburger_condimenti_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170324
+### food_hamburger_dave_single_wendys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170772 --food-id=food_hamburger_dave_single_wendys --name-it=Hamburger Dave's Hot 'N Juicy 1/4 libbra, singolo, Wendy's --matrix-id=hamburger_dave_single_wendys --matrix-description-it=Hamburger con patty singolo di manzo, linea Dave's, Wendy's --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hamburger_dave_single_wendys  fdc_id=170772  matrix_id=hamburger_dave_single_wendys  analogia dichiarata=food_hamburger_condimenti_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170772
+### food_hamburger_doppio_stack_formaggio_wendys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170784 --food-id=food_hamburger_doppio_stack_formaggio_wendys --name-it=Hamburger Double Stack con formaggio, Wendy's --matrix-id=hamburger_doppio_stack_formaggio_wendys --matrix-description-it=Hamburger con doppio patty di manzo e formaggio, Wendy's --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hamburger_doppio_stack_formaggio_wendys  fdc_id=170784  matrix_id=hamburger_doppio_stack_formaggio_wendys  analogia dichiarata=food_hamburger_condimenti_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170784
+### food_panino_pollo_grigliato_ultimate_wendys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170724 --food-id=food_panino_pollo_grigliato_ultimate_wendys --name-it=Panino Ultimate Chicken Grill, Wendy's --matrix-id=panino_pollo_grigliato_ultimate_wendys --matrix-description-it=Panino con petto di pollo grigliato, Wendy's --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_originale_bk_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_pollo_grigliato_ultimate_wendys  fdc_id=170724  matrix_id=panino_pollo_grigliato_ultimate_wendys  analogia dichiarata=food_panino_pollo_originale_bk_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170724
+### food_yogurt_parfait_frutta_granola_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170355 --food-id=food_yogurt_parfait_frutta_granola_fastfood --name-it=Yogurt parfait magro con frutta e granola (fast food) --matrix-id=yogurt_parfait_frutta_granola_fastfood --matrix-description-it=Yogurt magro a strati con frutta e granola, fast food --baseline-cooking-state=raw --analogy-food-id=food_yogurt_frutta_magro --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_yogurt_parfait_frutta_granola_fastfood  fdc_id=170355  matrix_id=yogurt_parfait_frutta_granola_fastfood  analogia dichiarata=food_yogurt_frutta_magro
+
+ERRORE: HTTP 404 da FDC per FDC ID 170355
+### food_dessert_latte_frosty_wendys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170326 --food-id=food_dessert_latte_frosty_wendys --name-it=Frosty Dairy Dessert, Wendy's --matrix-id=dessert_latte_frosty_wendys --matrix-description-it=Dessert al latte semi-congelato, Frosty, Wendy's --baseline-cooking-state=raw --analogy-food-id=food_milkshake_cioccolato --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_dessert_latte_frosty_wendys  fdc_id=170326  matrix_id=dessert_latte_frosty_wendys  analogia dichiarata=food_milkshake_cioccolato
+
+ERRORE: HTTP 404 da FDC per FDC ID 170326
+### food_hamburger_singolo_formaggio_classic_wendys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170322 --food-id=food_hamburger_singolo_formaggio_classic_wendys --name-it=Hamburger Classic Single con formaggio, Wendy's --matrix-id=hamburger_singolo_formaggio_classic_wendys --matrix-description-it=Hamburger con patty singolo di manzo e formaggio, Wendy's --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hamburger_singolo_formaggio_classic_wendys  fdc_id=170322  matrix_id=hamburger_singolo_formaggio_classic_wendys  analogia dichiarata=food_hamburger_condimenti_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170322
+### food_nachos_supreme_taco_bell
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170337 --food-id=food_nachos_supreme_taco_bell --name-it=Nachos Supreme, Taco Bell (fast food) --matrix-id=nachos_supreme_taco_bell --matrix-description-it=Nachos con manzo, formaggio, panna acida e fagioli, Taco Bell --baseline-cooking-state=cooked --analogy-food-id=food_nachos_manzo_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_nachos_supreme_taco_bell  fdc_id=170337  matrix_id=nachos_supreme_taco_bell  analogia dichiarata=food_nachos_manzo_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170337
+### food_nachos_taco_bell
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170336 --food-id=food_nachos_taco_bell --name-it=Nachos, Taco Bell (fast food) --matrix-id=nachos_taco_bell --matrix-description-it=Nachos con manzo macinato, formaggio fuso, Taco Bell --baseline-cooking-state=cooked --analogy-food-id=food_nachos_manzo_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_nachos_taco_bell  fdc_id=170336  matrix_id=nachos_taco_bell  analogia dichiarata=food_nachos_manzo_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170336
+### food_formula_infantile_pbm_store_brand_soy_rtf
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173555 --food-id=food_formula_infantile_pbm_store_brand_soy_rtf --name-it=Formula per lattanti a base di soia, marca generica da supermercato (PBM Products), pronta all'uso --matrix-id=formula_infantile_pbm_store_brand_soy_rtf --matrix-description-it=Formula per lattanti a base di proteina isolata di soia, marca generica da supermercato (PBM Products), pronta all'uso --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_pbm_store_brand_soy_rtf  fdc_id=173555  matrix_id=formula_infantile_pbm_store_brand_soy_rtf  analogia dichiarata=food_latte_di_soia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173555
+### food_formula_infantile_pbm_store_brand_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173554 --food-id=food_formula_infantile_pbm_store_brand_polvere --name-it=Formula per lattanti a base di latte, marca generica da supermercato (PBM Products), in polvere, con ferro --matrix-id=formula_infantile_pbm_store_brand_polvere --matrix-description-it=Formula per lattanti a base di proteina del latte vaccino, marca generica da supermercato (PBM Products), in polvere non ricostituita, con ferro --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_pbm_store_brand_polvere  fdc_id=173554  matrix_id=formula_infantile_pbm_store_brand_polvere  analogia dichiarata=food_latte_polvere_intero_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173554
+### food_formula_infantile_good_start_supreme_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173536 --food-id=food_formula_infantile_good_start_supreme_polvere --name-it=Formula per lattanti a base di latte Good Start Supreme, in polvere, con ferro --matrix-id=formula_infantile_good_start_supreme_polvere --matrix-description-it=Formula per lattanti a base di proteina del latte vaccino, Nestle Good Start Supreme, in polvere non ricostituita, con ferro --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_good_start_supreme_polvere  fdc_id=173536  matrix_id=formula_infantile_good_start_supreme_polvere  analogia dichiarata=food_latte_polvere_intero_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173536
+### food_formula_infantile_good_start_soy_rtf
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173549 --food-id=food_formula_infantile_good_start_soy_rtf --name-it=Formula per lattanti a base di soia Good Start Soy, pronta all'uso, con DHA e ARA --matrix-id=formula_infantile_good_start_soy_rtf --matrix-description-it=Formula per lattanti a base di proteina isolata di soia, Nestle Good Start Soy, pronta all'uso, con DHA e ARA --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_good_start_soy_rtf  fdc_id=173549  matrix_id=formula_infantile_good_start_soy_rtf  analogia dichiarata=food_latte_di_soia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173549
+### food_germe_di_grano_tostato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173896 --food-id=food_germe_di_grano_tostato --name-it=Germe di Grano Tostato --matrix-id=germe_di_grano_tostato --matrix-description-it=Germe di grano tostato, naturale (plain), da consumare come cereale --baseline-cooking-state=raw --analogy-food-id=food_cereali_shredded_wheat_quaker --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_germe_di_grano_tostato  fdc_id=173896  matrix_id=germe_di_grano_tostato  analogia dichiarata=food_cereali_shredded_wheat_quaker
+
+ERRORE: --analogy-food-id "food_cereali_shredded_wheat_quaker" non esiste in foods_raw -- l'analogia dichiarata deve riferirsi a un alimento reale gi├á presente, per audit.
+### food_cereali_weetabix
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169040 --food-id=food_cereali_weetabix --name-it=Cereali WEETABIX Integrali --matrix-id=cereali_weetabix --matrix-description-it=Cereali da colazione pronti, marchio Weetabix, biscotti di grano integrale --baseline-cooking-state=raw --analogy-food-id=food_cereali_shredded_wheat_quaker --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_weetabix  fdc_id=169040  matrix_id=cereali_weetabix  analogia dichiarata=food_cereali_shredded_wheat_quaker
+
+ERRORE: --analogy-food-id "food_cereali_shredded_wheat_quaker" non esiste in foods_raw -- l'analogia dichiarata deve riferirsi a un alimento reale gi├á presente, per audit.

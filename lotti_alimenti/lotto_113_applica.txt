@@ -1,0 +1,94 @@
+# LOTTO 113 (serie 8, lotto 18 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_113_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 113 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_budino_vaniglia_pronto_fatfree" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168797 --food-id=food_budino_vaniglia_pronto_fatfree  --name-it="Budino alla Vaniglia, Pronto da Mangiare, Senza Grassi"  --matrix-id=budino_vaniglia_pronto_fatfree --matrix-description-it="Budino alla vaniglia pronto da mangiare, senza grassi (confezionato)"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_vaniglia_pronto_fatfree"
+"### food_muffin_mais_latte_magro_2pc" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175005 --food-id=food_muffin_mais_latte_magro_2pc  --name-it="Muffin al Mais, Ricetta Casalinga, con Latte Parzialmente Scremato (2%)"  --matrix-id=muffin_mais_latte_magro_2pc --matrix-description-it="Muffin al mais, ricetta casalinga, con latte parzialmente scremato (2%)"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_muffin_mais_latte_magro_2pc"
+"### food_muffin_semplice_latte_magro_2pc" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172764 --food-id=food_muffin_semplice_latte_magro_2pc  --name-it="Muffin Semplice, Ricetta Casalinga, con Latte Parzialmente Scremato (2%)"  --matrix-id=muffin_semplice_latte_magro_2pc --matrix-description-it="Muffin semplice, ricetta casalinga, con latte parzialmente scremato (2%)"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_muffin_semplice_latte_magro_2pc"
+"### food_muffin_crusca_frumento_toast_uvetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175046 --food-id=food_muffin_crusca_frumento_toast_uvetta  --name-it="Muffin alla Crusca di Frumento, Tipo da Tostapane, con Uvetta, Tostato"  --matrix-id=muffin_crusca_frumento_toast_uvetta --matrix-description-it="Muffin alla crusca di frumento, tipo da tostapane, con uvetta, tostato"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_muffin_crusca_frumento_toast_uvetta"
+"### food_pancake_buttermilk_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175047 --food-id=food_pancake_buttermilk_ricetta  --name-it="Pancake al Buttermilk, da Ricetta Casalinga"  --matrix-id=pancake_buttermilk_ricetta --matrix-description-it="Pancake al buttermilk, da ricetta casalinga"  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pancake_buttermilk_ricetta"
+"### food_pancake_mirtilli_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172773 --food-id=food_pancake_mirtilli_ricetta  --name-it="Pancake al Mirtillo, da Ricetta Casalinga"  --matrix-id=pancake_mirtilli_ricetta --matrix-description-it="Pancake al mirtillo, da ricetta casalinga"  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw --is-fortified-folate  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pancake_mirtilli_ricetta"
+"### food_budino_vaniglia_istantaneo_latte_intero" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168785 --food-id=food_budino_vaniglia_istantaneo_latte_intero  --name-it="Budino alla Vaniglia, Dry Mix Istantaneo, Preparato con Latte Intero"  --matrix-id=budino_vaniglia_istantaneo_latte_intero --matrix-description-it="Budino alla vaniglia, dry mix istantaneo, preparato con latte intero"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_vaniglia_istantaneo_latte_intero"
+"### food_dolcificante_aspartame_bustine" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169657 --food-id=food_dolcificante_aspartame_bustine  --name-it="Dolcificante da Tavola, Aspartame, EQUAL, Bustine"  --matrix-id=dolcificante_aspartame_bustine --matrix-description-it="Dolcificante da tavola, aspartame, EQUAL, in bustine"  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_dolcificante_aspartame_bustine"
+"### food_dolcificante_saccarina_bustine" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169072 --food-id=food_dolcificante_saccarina_bustine  --name-it="Dolcificante da Tavola, Saccarina (Sodica)"  --matrix-id=dolcificante_saccarina_bustine --matrix-description-it="Dolcificante da tavola, saccarina (sodica), in bustine"  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_dolcificante_saccarina_bustine"
+"### food_fruttosio_liquido" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168142 --food-id=food_fruttosio_liquido  --name-it="Dolcificante da Tavola, Fruttosio Liquido"  --matrix-id=fruttosio_liquido --matrix-description-it="Dolcificante da tavola, fruttosio liquido"  --baseline-cooking-state=raw --analogy-food-id=food_fruttosio_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fruttosio_liquido"
+"### food_sciroppo_canna" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167743 --food-id=food_sciroppo_canna  --name-it="Sciroppo di Canna"  --matrix-id=sciroppo_canna --matrix-description-it="Sciroppo di canna"  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sciroppo_canna"
+"### food_sciroppo_cioccolato_hershey_lite" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168834 --food-id=food_sciroppo_cioccolato_hershey_lite  --name-it="Sciroppo di Cioccolato, HERSHEY'S Lite"  --matrix-id=sciroppo_cioccolato_hershey_lite --matrix-description-it="Sciroppo di cioccolato, HERSHEY'S Lite"  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sciroppo_cioccolato_hershey_lite"
+"### food_whiskey_sour_mix_imbottigliato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173661 --food-id=food_whiskey_sour_mix_imbottigliato  --name-it="Whiskey Sour Mix, Imbottigliato (con Potassio e Sodio Aggiunti)"  --matrix-id=whiskey_sour_mix_imbottigliato --matrix-description-it="Whiskey sour mix, imbottigliato, con potassio e sodio aggiunti"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_whiskey_sour_mix_imbottigliato"
+"### food_pasta_fillo_phyllo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172791 --food-id=food_pasta_fillo_phyllo  --name-it="Pasta Fillo (Phyllo Dough)"  --matrix-id=pasta_fillo_phyllo --matrix-description-it="Pasta fillo (phyllo dough)"  --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pasta_fillo_phyllo"
+"### food_sciroppo_cioccolato_hershey_sugar_free" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170677 --food-id=food_sciroppo_cioccolato_hershey_sugar_free  --name-it="Sciroppo di Cioccolato, HERSHEY'S Senza Zucchero"  --matrix-id=sciroppo_cioccolato_hershey_sugar_free --matrix-description-it="Sciroppo di cioccolato, HERSHEY'S senza zucchero"  --baseline-cooking-state=raw --analogy-food-id=food_cacao_amaro_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sciroppo_cioccolato_hershey_sugar_free"
+"### food_sciroppo_tavola_pancake" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169578 --food-id=food_sciroppo_tavola_pancake  --name-it="Sciroppo da Tavola per Pancake"  --matrix-id=sciroppo_tavola_pancake --matrix-description-it="Sciroppo da tavola per pancake"  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sciroppo_tavola_pancake"
+"### food_sciroppo_malto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169660 --food-id=food_sciroppo_malto  --name-it="Sciroppo di Malto"  --matrix-id=sciroppo_malto --matrix-description-it="Sciroppo di malto"  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sciroppo_malto"
+"### food_sciroppo_frutta_aromatizzato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167957 --food-id=food_sciroppo_frutta_aromatizzato  --name-it="Sciroppo di Frutta, Aromatizzato"  --matrix-id=sciroppo_frutta_aromatizzato --matrix-description-it="Sciroppo di frutta, aromatizzato"  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sciroppo_frutta_aromatizzato"
+"### food_pancake_semplice_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175009 --food-id=food_pancake_semplice_ricetta  --name-it="Pancake Semplice, Ricetta Casalinga"  --matrix-id=pancake_semplice_ricetta --matrix-description-it="Pancake semplice, ricetta casalinga"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pancake_semplice_ricetta"
+"### food_rennin_vaniglia_latte_intero" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168793 --food-id=food_rennin_vaniglia_latte_intero  --name-it="Budino al Rennina, Vaniglia, Dry Mix, Preparato con Latte Intero"  --matrix-id=rennin_vaniglia_latte_intero --matrix-description-it="Budino al rennina, vaniglia, dry mix, preparato con latte intero"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_rennin_vaniglia_latte_intero"
+"### food_rennin_cioccolato_latte_intero" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169617 --food-id=food_rennin_cioccolato_latte_intero  --name-it="Budino al Rennina, Cioccolato, Dry Mix, Preparato con Latte Intero"  --matrix-id=rennin_cioccolato_latte_intero --matrix-description-it="Budino al rennina, cioccolato, dry mix, preparato con latte intero"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_rennin_cioccolato_latte_intero"
+"### food_muffin_mais_dry_mix_prepared" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175003 --food-id=food_muffin_mais_dry_mix_prepared  --name-it="Muffin al Mais, Dry Mix, Preparato"  --matrix-id=muffin_mais_dry_mix_prepared --matrix-description-it="Muffin al mais, dry mix, preparato"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_muffin_mais_dry_mix_prepared"
+"### food_torta_cocco_crema_mix" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175017 --food-id=food_torta_cocco_crema_mix  --name-it="Torta di Cocco con Crema, da Mix (Senza Cottura)"  --matrix-id=torta_cocco_crema_mix --matrix-description-it="Torta di cocco con crema, da mix, senza cottura"  --baseline-cooking-state=cooked --analogy-food-id=food_tuorlo_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_cocco_crema_mix"
+"### food_torta_mousse_cioccolato_mix" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175015 --food-id=food_torta_mousse_cioccolato_mix  --name-it="Torta Mousse al Cioccolato, da Mix (Senza Cottura)"  --matrix-id=torta_mousse_cioccolato_mix --matrix-description-it="Torta mousse al cioccolato, da mix, senza cottura"  --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_mousse_cioccolato_mix"
+"### food_torta_vaniglia_crema_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172789 --food-id=food_torta_vaniglia_crema_ricetta  --name-it="Torta alla Vaniglia con Crema, da Ricetta"  --matrix-id=torta_vaniglia_crema_ricetta --matrix-description-it="Torta alla vaniglia con crema, da ricetta"  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_vaniglia_crema_ricetta"
+"### food_torta_banana_crema_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172777 --food-id=food_torta_banana_crema_ricetta  --name-it="Torta di Banana con Crema, da Ricetta"  --matrix-id=torta_banana_crema_ricetta --matrix-description-it="Torta di banana con crema, da ricetta"  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_banana_crema_ricetta"
+"### food_torta_cioccolato_crema_commerciale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175014 --food-id=food_torta_cioccolato_crema_commerciale  --name-it="Torta al Cioccolato con Crema, Commerciale"  --matrix-id=torta_cioccolato_crema_commerciale --matrix-description-it="Torta al cioccolato con crema, commerciale"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_cioccolato_crema_commerciale"
+"### food_torta_limone_meringata_commerciale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172785 --food-id=food_torta_limone_meringata_commerciale  --name-it="Torta al Limone Meringata, Commerciale"  --matrix-id=torta_limone_meringata_commerciale --matrix-description-it="Torta al limone meringata, commerciale"  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_limone_meringata_commerciale"
+Write-Host ""
+Write-Host "Finito il lotto 113. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

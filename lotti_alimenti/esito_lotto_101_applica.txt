@@ -1,0 +1,281 @@
+﻿LOTTO 101 APPLICA - 12/21/2026 13:33:16
+### food_picnic_loaf_maiale_manzo
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172933 --food-id=food_picnic_loaf_maiale_manzo --name-it=Picnic loaf, maiale e manzo --matrix-id=picnic_loaf_maiale_manzo --matrix-description-it=Picnic loaf, maiale e manzo --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_picnic_loaf_maiale_manzo  fdc_id=172933  matrix_id=picnic_loaf_maiale_manzo  analogia dichiarata=food_mortadella_manzo_maiale
+
+ERRORE: --analogy-food-id "food_mortadella_manzo_maiale" non esiste in foods_raw -- l'analogia dichiarata deve riferirsi a un alimento reale gi├á presente, per audit.
+### food_cioccolato_whatchamacallit
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168770 --food-id=food_cioccolato_whatchamacallit --name-it=Cioccolatino WHATCHAMACALLIT Candy Bar --matrix-id=cioccolato_whatchamacallit --matrix-description-it=Cioccolatino WHATCHAMACALLIT Candy Bar --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cioccolato_whatchamacallit  fdc_id=168770  matrix_id=cioccolato_whatchamacallit  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168770
+### food_granola_barretta_cocco_cioccolato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169863 --food-id=food_granola_barretta_cocco_cioccolato --name-it=Barretta ai cereali, con cocco, ricoperta di cioccolato --matrix-id=granola_barretta_cocco_cioccolato --matrix-description-it=Barretta ai cereali, con cocco, ricoperta di cioccolato --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_granola_barretta_cocco_cioccolato  fdc_id=169863  matrix_id=granola_barretta_cocco_cioccolato  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169863
+### food_pepperoni_manzo_maiale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174575 --food-id=food_pepperoni_manzo_maiale --name-it=Pepperoni, manzo e maiale, affettato --matrix-id=pepperoni_manzo_maiale --matrix-description-it=Pepperoni, manzo e maiale, affettato --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pepperoni_manzo_maiale  fdc_id=174575  matrix_id=pepperoni_manzo_maiale  analogia dichiarata=food_mortadella_manzo_maiale
+
+ERRORE: --analogy-food-id "food_mortadella_manzo_maiale" non esiste in foods_raw -- l'analogia dichiarata deve riferirsi a un alimento reale gi├á presente, per audit.
+### food_caramelle_tamarindo
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170281 --food-id=food_caramelle_tamarindo --name-it=Caramelle al tamarindo --matrix-id=caramelle_tamarindo --matrix-description-it=Caramelle al tamarindo --baseline-cooking-state=raw --analogy-food-id=food_tamarindo_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caramelle_tamarindo  fdc_id=170281  matrix_id=caramelle_tamarindo  analogia dichiarata=food_tamarindo_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 170281
+### food_zuppa_manzo_verdure_pronta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171190 --food-id=food_zuppa_manzo_verdure_pronta --name-it=Zuppa di manzo e verdure, pronta da servire (in scatola) --matrix-id=zuppa_manzo_verdure_pronta --matrix-description-it=Zuppa di manzo e verdure, pronta da servire --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_verdure_con_brodo_di_manzo --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_manzo_verdure_pronta  fdc_id=171190  matrix_id=zuppa_manzo_verdure_pronta  analogia dichiarata=food_zuppa_di_verdure_con_brodo_di_manzo
+
+ERRORE: HTTP 404 da FDC per FDC ID 171190
+### food_salume_pepato_maiale_manzo
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174574 --food-id=food_salume_pepato_maiale_manzo --name-it=Salume pepato (peppered loaf), maiale e manzo --matrix-id=salume_pepato_maiale_manzo --matrix-description-it=Salume pepato, maiale e manzo --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_salume_pepato_maiale_manzo  fdc_id=174574  matrix_id=salume_pepato_maiale_manzo  analogia dichiarata=food_mortadella_manzo_maiale
+
+ERRORE: --analogy-food-id "food_mortadella_manzo_maiale" non esiste in foods_raw -- l'analogia dichiarata deve riferirsi a un alimento reale gi├á presente, per audit.
+### food_pane_di_grano_germogliato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171850 --food-id=food_pane_di_grano_germogliato --name-it=Pane, di grano germogliato --matrix-id=pane_di_grano_germogliato --matrix-description-it=Pane, di grano germogliato --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pane_di_grano_germogliato  fdc_id=171850  matrix_id=pane_di_grano_germogliato  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 171850
+### food_caramelle_twizzlers_ciliegia
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167563 --food-id=food_caramelle_twizzlers_ciliegia --name-it=Caramelle TWIZZLERS, gusto ciliegia (bites) --matrix-id=caramelle_twizzlers_ciliegia --matrix-description-it=Caramelle TWIZZLERS, gusto ciliegia --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caramelle_twizzlers_ciliegia  fdc_id=167563  matrix_id=caramelle_twizzlers_ciliegia  analogia dichiarata=food_zucchero_bianco
+
+ERRORE: HTTP 404 da FDC per FDC ID 167563
+### food_fuze_vitalize_arancia_mango
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173173 --food-id=food_fuze_vitalize_arancia_mango --name-it=FUZE Vitalize, arancia e mango, fortificata (vitamine A, C, E, B6) --matrix-id=fuze_arancia_mango --matrix-description-it=FUZE Vitalize, arancia e mango, fortificata --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_fuze_vitalize_arancia_mango  fdc_id=173173  matrix_id=fuze_arancia_mango  analogia dichiarata=food_succo_di_arancia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173173
+### food_zuppa_di_manzo_funghi
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171611 --food-id=food_zuppa_di_manzo_funghi --name-it=Zuppa di manzo e funghi, iposodica (chunk style, in scatola) --matrix-id=zuppa_di_manzo_funghi --matrix-description-it=Zuppa di manzo e funghi, iposodica --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_verdure_con_brodo_di_manzo --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_di_manzo_funghi  fdc_id=171611  matrix_id=zuppa_di_manzo_funghi  analogia dichiarata=food_zuppa_di_verdure_con_brodo_di_manzo
+
+ERRORE: HTTP 404 da FDC per FDC ID 171611
+### food_pane_di_grano
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172686 --food-id=food_pane_di_grano --name-it=Pane, di grano --matrix-id=pane_di_grano --matrix-description-it=Pane, di grano --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pane_di_grano  fdc_id=172686  matrix_id=pane_di_grano  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 172686
+### food_torta_angel_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172694 --food-id=food_torta_angel_food --name-it=Torta Angel Food, confezionata (prodotta commercialmente) --matrix-id=torta_angel_food --matrix-description-it=Torta Angel Food, confezionata (prodotta commercialmente) --baseline-cooking-state=baked --analogy-food-id=food_albume_uovo_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_angel_food  fdc_id=172694  matrix_id=torta_angel_food  analogia dichiarata=food_albume_uovo_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172694
+### food_caramelle
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167974 --food-id=food_caramelle --name-it=Caramelle mou (caramel) --matrix-id=caramelle --matrix-description-it=Caramelle mou (caramel) --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caramelle  fdc_id=167974  matrix_id=caramelle  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167974
+### food_salsiccia_di_maiale_ridotto_grassi_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171636 --food-id=food_salsiccia_di_maiale_ridotto_grassi_cotta --name-it=Salsiccia di maiale, a ridotto contenuto di grassi, cotta in padella --matrix-id=salsiccia_di_maiale_ridotto_grassi_cotta --matrix-description-it=Salsiccia di maiale, a ridotto contenuto di grassi, cotta in padella --baseline-cooking-state=pan_fried --analogy-food-id=food_salsiccia_di_maiale_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_salsiccia_di_maiale_ridotto_grassi_cotta  fdc_id=171636  matrix_id=salsiccia_di_maiale_ridotto_grassi_cotta  analogia dichiarata=food_salsiccia_di_maiale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171636
+### food_caramelle_fondant
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167986 --food-id=food_caramelle_fondant --name-it=Caramelle fondant, preparate da ricetta --matrix-id=caramelle_fondant --matrix-description-it=Caramelle fondant, preparate da ricetta --baseline-cooking-state=raw --analogy-food-id=food_zucchero_a_velo_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caramelle_fondant  fdc_id=167986  matrix_id=caramelle_fondant  analogia dichiarata=food_zucchero_a_velo_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167986
+### food_salsiccia_italiana_dolce
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172952 --food-id=food_salsiccia_italiana_dolce --name-it=Salsiccia italiana dolce, a link, cruda --matrix-id=salsiccia_italiana_dolce --matrix-description-it=Salsiccia italiana dolce, a link, cruda --baseline-cooking-state=raw --analogy-food-id=food_salsiccia_di_maiale_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_salsiccia_italiana_dolce  fdc_id=172952  matrix_id=salsiccia_italiana_dolce  analogia dichiarata=food_salsiccia_di_maiale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172952
+### food_fudge_cioccolato_marshmallow
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169669 --food-id=food_fudge_cioccolato_marshmallow --name-it=Fudge al cioccolato con marshmallow, preparato da ricetta --matrix-id=fudge_cioccolato_marshmallow --matrix-description-it=Fudge al cioccolato con marshmallow, preparato da ricetta --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_fudge_cioccolato_marshmallow  fdc_id=169669  matrix_id=fudge_cioccolato_marshmallow  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169669
+### food_fudge_cioccolato_marshmallow_con_noci
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168817 --food-id=food_fudge_cioccolato_marshmallow_con_noci --name-it=Fudge al cioccolato con marshmallow e noci, preparato da ricetta --matrix-id=fudge_cioccolato_marshmallow_con_noci --matrix-description-it=Fudge al cioccolato con marshmallow e noci, preparato da ricetta --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_fudge_cioccolato_marshmallow_con_noci  fdc_id=168817  matrix_id=fudge_cioccolato_marshmallow_con_noci  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168817
+### food_bevanda_energetica_monster_low_carb
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173162 --food-id=food_bevanda_energetica_monster_low_carb --name-it=Bevanda energetica MONSTER, low carb --matrix-id=bevanda_energetica_monster_low_carb --matrix-description-it=Bevanda energetica MONSTER, versione low carb --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_energetica_monster_low_carb  fdc_id=173162  matrix_id=bevanda_energetica_monster_low_carb  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173162
+### food_torta_cannella_mix_secco_preparata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174938 --food-id=food_torta_cannella_mix_secco_preparata --name-it=Torta al caff├¿ alla cannella con guarnizione sbriciolata, da mix secco, preparata --matrix-id=torta_cannella_mix_secco_preparata --matrix-description-it=Coffeecake alla cannella con crumb topping, da mix secco preparata --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_cannella_mix_secco_preparata  fdc_id=174938  matrix_id=torta_cannella_mix_secco_preparata  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174938
+### food_chips_pita_salati
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173147 --food-id=food_chips_pita_salati --name-it=Chips di pita, salate --matrix-id=chips_pita_salati --matrix-description-it=Chips di pane pita, salate --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_chips_pita_salati  fdc_id=173147  matrix_id=chips_pita_salati  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 173147
+### food_torta_cafe_crema_glassa_cioccolato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174936 --food-id=food_torta_cafe_crema_glassa_cioccolato --name-it=Torta al caff├¿ ripiena di crema con glassa al cioccolato --matrix-id=torta_cafe_crema_glassa_cioccolato --matrix-description-it=Coffeecake ripiena di crema con glassa al cioccolato --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_cafe_crema_glassa_cioccolato  fdc_id=174936  matrix_id=torta_cafe_crema_glassa_cioccolato  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174936
+### food_divinity_dolce_uova_ricetta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168846 --food-id=food_divinity_dolce_uova_ricetta --name-it=Divinity (dolce a base di albume montato), preparato da ricetta --matrix-id=divinity_dolce_uova --matrix-description-it=Divinity, dolce di zucchero e albume montato, da ricetta --baseline-cooking-state=raw --analogy-food-id=food_albume_uovo_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_divinity_dolce_uova_ricetta  fdc_id=168846  matrix_id=divinity_dolce_uova  analogia dichiarata=food_albume_uovo_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168846
+### food_torta_frutta_coffeecake
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174937 --food-id=food_torta_frutta_coffeecake --name-it=Torta al caff├¿ (coffeecake) alla frutta --matrix-id=torta_frutta_coffeecake --matrix-description-it=Coffeecake alla frutta --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_frutta_coffeecake  fdc_id=174937  matrix_id=torta_frutta_coffeecake  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174937
+### food_caramelle_frutta_alta_vitamina_c
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170279 --food-id=food_caramelle_frutta_alta_vitamina_c --name-it=Caramelle di frutta, ad alto contenuto di vitamina C --matrix-id=caramelle_frutta_alta_vitc --matrix-description-it=Caramelle gommose alla frutta, arricchite di vitamina C --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caramelle_frutta_alta_vitamina_c  fdc_id=170279  matrix_id=caramelle_frutta_alta_vitc  analogia dichiarata=food_sciroppo_di_mais_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 170279
+### food_zuppa_broccoli_formaggio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171178 --food-id=food_zuppa_broccoli_formaggio --name-it=Zuppa di broccoli e formaggio, in scatola, condensata --matrix-id=zuppa_broccoli_formaggio --matrix-description-it=Zuppa di broccoli e formaggio, in scatola condensata --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_patate_crema --carotenoid-matrix-state=cooked_or_disrupted --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_broccoli_formaggio  fdc_id=171178  matrix_id=zuppa_broccoli_formaggio  analogia dichiarata=food_zuppa_di_patate_crema
+
+ERRORE: HTTP 404 da FDC per FDC ID 171178
+### food_fudge_cioccolato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167987 --food-id=food_fudge_cioccolato --name-it=Fudge al cioccolato, preparato da ricetta --matrix-id=fudge_cioccolato --matrix-description-it=Fudge al cioccolato, preparato da ricetta --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_fudge_cioccolato  fdc_id=167987  matrix_id=fudge_cioccolato  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167987

@@ -1,0 +1,94 @@
+# LOTTO 104 (serie 8, lotto 9 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_104_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 104 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_torta_pan_di_spagna_commerciale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172706 --food-id=food_torta_pan_di_spagna_commerciale  --name-it="Torta pan di spagna, prodotta commercialmente"  --matrix-id=torta_pan_di_spagna_commerciale --matrix-description-it="Torta tipo pan di spagna, prodotta commercialmente"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_pan_di_spagna_commerciale"
+"### food_torrone_mandorle" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169060 --food-id=food_torrone_mandorle  --name-it="Torrone con mandorle"  --matrix-id=torrone_mandorle --matrix-description-it="Torrone (nougat) con mandorle"  --baseline-cooking-state=raw  --analogy-food-id=food_albume_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torrone_mandorle"
+"### food_succo_light_cranberry_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174148 --food-id=food_succo_light_cranberry_ocean_spray  --name-it="Succo OCEAN SPRAY, Light Cranberry"  --matrix-id=succo_light_cranberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso, light (marca OCEAN SPRAY)"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_light_cranberry_ocean_spray"
+"### food_torta_snack_glassa_lowfat_fibra" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171839 --food-id=food_torta_snack_glassa_lowfat_fibra  --name-it="Torta snack, non al cioccolato, con glassa o ripieno, grassi ridotti, con fibra aggiunta"  --matrix-id=torta_snack_glassa_lowfat_fibra --matrix-description-it="Torta snack confezionata, non al cioccolato, con glassa o ripieno, a ridotto contenuto di grassi, con fibra aggiunta"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_snack_glassa_lowfat_fibra"
+"### food_cioccolato_al_latte_riso_soffiato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168755 --food-id=food_cioccolato_al_latte_riso_soffiato  --name-it="Cioccolato al latte con cereali soffiati"  --matrix-id=cioccolato_al_latte_riso_soffiato --matrix-description-it="Cioccolato al latte con cereali soffiati (riso), tipo candy bar"  --baseline-cooking-state=raw  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_al_latte_riso_soffiato"
+"### food_zuppa_pollo_noodle_mix_secco_acqua" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172925 --food-id=food_zuppa_pollo_noodle_mix_secco_acqua  --name-it="Zuppa di pollo con pasta, da mix secco, preparata con acqua"  --matrix-id=zuppa_pollo_noodle_mix_secco_acqua --matrix-description-it="Zuppa di pollo con pasta (noodle), da mix secco, preparata con acqua"  --baseline-cooking-state=cooked  --is-heme-iron --analogy-food-id=food_zuppa_di_pollo_crema  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_pollo_noodle_mix_secco_acqua"
+"### food_patatine_chips_multigrano" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174804 --food-id=food_patatine_chips_multigrano  --name-it="Patatine chips multicereali, da patate disidratate"  --matrix-id=patatine_chips_multigrano --matrix-description-it="Patatine chips preformate da patate disidratate, multicereali"  --baseline-cooking-state=fried  --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_multigrano"
+"### food_succo_diet_cranberry_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171896 --food-id=food_succo_diet_cranberry_ocean_spray  --name-it="Succo OCEAN SPRAY, Diet Cranberry Juice"  --matrix-id=succo_diet_cranberry_ocean_spray --matrix-description-it="Bevanda dietetica a base di succo di mirtillo rosso, a ridotto contenuto calorico (marca OCEAN SPRAY)"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_diet_cranberry_ocean_spray"
+"### food_torta_snack_crema_sponge" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174943 --food-id=food_torta_snack_crema_sponge  --name-it="Torta snack, ripiena di crema, pan di spagna"  --matrix-id=torta_snack_crema_sponge --matrix-description-it="Torta snack confezionata, tipo pan di spagna, ripiena di crema"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_snack_crema_sponge"
+"### food_patatine_stick_fritte" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168854 --food-id=food_patatine_stick_fritte  --name-it="Patatine stick (julienne), fritte"  --matrix-id=patatine_stick_fritte --matrix-description-it="Snack di patata tagliata a fiammifero/stick, fritta"  --baseline-cooking-state=fried  --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_stick_fritte"
+"### food_succo_arancia_light_senza_polpa" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173178 --food-id=food_succo_arancia_light_senza_polpa  --name-it="Succo d'arancia, light, senza polpa"  --matrix-id=succo_arancia_light_senza_polpa --matrix-description-it="Bevanda a base di succo d'arancia a ridotto contenuto calorico (light), senza polpa"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_arancia_light_senza_polpa"
+"### food_cioccolato_fondente_fondant_ricoperto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167978 --food-id=food_cioccolato_fondente_fondant_ricoperto  --name-it="Fondant ricoperto di cioccolato dolce"  --matrix-id=cioccolato_fondente_fondant_ricoperto --matrix-description-it="Ripieno di fondant (zucchero) ricoperto di cioccolato dolce"  --baseline-cooking-state=raw  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_fondente_fondant_ricoperto"
+"### food_patatine_chips_bianche_ristrutturate_forno" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169046 --food-id=food_patatine_chips_bianche_ristrutturate_forno  --name-it="Patatine chips bianche ristrutturate, cotte al forno"  --matrix-id=patatine_chips_bianche_ristrutturate_forno --matrix-description-it="Patatine chips preformate da purea di patate disidratata, cotte al forno (non fritte)"  --baseline-cooking-state=baked  --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_bianche_ristrutturate_forno"
+"### food_succo_arancia_bevanda" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169044 --food-id=food_succo_arancia_bevanda  --name-it="Bevanda a base di succo d'arancia"  --matrix-id=succo_arancia_bevanda --matrix-description-it="Bevanda a base di succo d'arancia (non succo al 100%)"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_arancia_bevanda"
+"### food_torta_gialla_senza_glassa_da_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172710 --food-id=food_torta_gialla_senza_glassa_da_ricetta  --name-it="Torta gialla, preparata da ricetta, senza glassa"  --matrix-id=torta_gialla_senza_glassa_da_ricetta --matrix-description-it="Torta gialla (con tuorlo d'uovo), preparata in casa, senza glassa"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_gialla_senza_glassa_da_ricetta"
+"### food_cioccolato_fondente_sweet" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167977 --food-id=food_cioccolato_fondente_sweet  --name-it="Cioccolato fondente dolce (sweet chocolate)"  --matrix-id=cioccolato_fondente_sweet --matrix-description-it="Cioccolato da confezione tipo tavoletta/gocce, dolce (sweet), senza latte"  --baseline-cooking-state=raw  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_fondente_sweet"
+"### food_caramelle_mandorle_zuccherate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170656 --food-id=food_caramelle_mandorle_zuccherate  --name-it="Mandorle ricoperte di zucchero (confetti)"  --matrix-id=caramelle_mandorle_zuccherate --matrix-description-it="Mandorle ricoperte da una glassa di zucchero croccante, tipo confetti"  --baseline-cooking-state=raw  --analogy-food-id=food_mandorle_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_mandorle_zuccherate"
+"### food_patatine_chips_grassi_ridotti_salate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169683 --food-id=food_patatine_chips_grassi_ridotti_salate  --name-it="Patatine chips, a ridotto contenuto di grassi, salate"  --matrix-id=patatine_chips_grassi_ridotti_salate --matrix-description-it="Patatine fritte a contenuto di grassi ridotto, salate"  --baseline-cooking-state=fried  --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_grassi_ridotti_salate"
+"### food_torta_gialla_arricchita_dry_mix" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174947 --food-id=food_torta_gialla_arricchita_dry_mix  --name-it="Torta gialla, preparato in polvere arricchito (dry mix)"  --matrix-id=torta_gialla_arricchita_dry_mix --matrix-description-it="Preparato in polvere per torta gialla, farina arricchita, non ancora cotto"  --baseline-cooking-state=raw  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_gialla_arricchita_dry_mix"
+"### food_caramelle_quadrotti_frutta_noci" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170658 --food-id=food_caramelle_quadrotti_frutta_noci  --name-it="Caramelle morbide a quadrotti, frutta e noci"  --matrix-id=caramelle_quadrotti_frutta_noci --matrix-description-it="Caramella morbida a base di frutta secca disidratata e noci"  --baseline-cooking-state=raw  --analogy-food-id=food_datteri_medjool_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_quadrotti_frutta_noci"
+"### food_caramelle_crunch_sesamo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169588 --food-id=food_caramelle_crunch_sesamo  --name-it="Caramelle croccanti ai semi di sesamo (sesame crunch)"  --matrix-id=caramelle_crunch_sesamo --matrix-description-it="Barretta/caramella croccante a base di semi di sesamo e zucchero/miele"  --baseline-cooking-state=raw  --analogy-food-id=food_semi_di_sesamo_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_crunch_sesamo"
+"### food_ovaltine_malto_classico_polvere" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174864 --food-id=food_ovaltine_malto_classico_polvere  --name-it="OVALTINE, Malto Classico, in polvere"  --matrix-id=ovaltine_malto_classico_polvere --matrix-description-it="Polvere solubile a base di malto e cacao, marca OVALTINE, da sciogliere in latte/acqua, fortificata con vitamine e minerali"  --baseline-cooking-state=raw  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ovaltine_malto_classico_polvere"
+"### food_torta_gialla_glassa_cioccolato_commerciale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174944 --food-id=food_torta_gialla_glassa_cioccolato_commerciale  --name-it="Torta gialla, confezionata, con glassa al cioccolato"  --matrix-id=torta_gialla_glassa_cioccolato_commerciale --matrix-description-it="Torta gialla da pasticceria/confezionata, con glassa al cioccolato"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_gialla_glassa_cioccolato_commerciale"
+"### food_succo_cran_strawberry_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174137 --food-id=food_succo_cran_strawberry_ocean_spray  --name-it="Succo OCEAN SPRAY, White Cran-Strawberry"  --matrix-id=succo_cran_strawberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso bianco e fragola, marca OCEAN SPRAY"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_cran_strawberry_ocean_spray"
+"### food_torta_bianca_senza_glassa_da_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172709 --food-id=food_torta_bianca_senza_glassa_da_ricetta  --name-it="Torta bianca, preparata da ricetta, senza glassa"  --matrix-id=torta_bianca_senza_glassa_da_ricetta --matrix-description-it="Torta a base di albume e tuorlo (pan di spagna bianco), preparata in casa, senza glassa"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_bianca_senza_glassa_da_ricetta"
+"### food_cioccolato_fondente_semisweet" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167976 --food-id=food_cioccolato_fondente_semisweet  --name-it="Cioccolato fondente semidolce (semisweet)"  --matrix-id=cioccolato_fondente_semisweet --matrix-description-it="Cioccolato da confezione tipo gocce/chips, semidolce (semisweet), senza latte"  --baseline-cooking-state=raw  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_fondente_semisweet"
+"### food_patatine_chips_classiche_salate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169677 --food-id=food_patatine_chips_classiche_salate  --name-it="Patatine chips, classiche, salate"  --matrix-id=patatine_chips_classiche_salate --matrix-description-it="Patatine fritte in olio, affettate sottili, salate"  --baseline-cooking-state=fried  --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_classiche_salate"
+"### food_succo_ruby_red_cranberry_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174856 --food-id=food_succo_ruby_red_cranberry_ocean_spray  --name-it="Succo OCEAN SPRAY, Ruby Red Cranberry"  --matrix-id=succo_ruby_red_cranberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e pompelmo rosa (Ruby Red), marca OCEAN SPRAY"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_ruby_red_cranberry_ocean_spray"
+Write-Host ""
+Write-Host "Finito il lotto 104. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

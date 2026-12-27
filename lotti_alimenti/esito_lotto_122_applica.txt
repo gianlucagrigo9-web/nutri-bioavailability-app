@@ -1,0 +1,281 @@
+﻿LOTTO 122 APPLICA - 12/21/2026 13:57:19
+### food_panino_sub_pollo_teriyaki_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170705 --food-id=food_panino_sub_pollo_teriyaki_fast_food --name-it=Panino sub Subway pollo teriyaki, cipolla dolce, lattuga e pomodoro, pane bianco --matrix-id=panino_sub_pollo_teriyaki --matrix-description-it=Panino sub con pollo teriyaki, salsa di cipolla dolce, lattuga e pomodoro, pane bianco (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_sub_pollo_teriyaki_fast_food  fdc_id=170705  matrix_id=panino_sub_pollo_teriyaki  analogia dichiarata=food_sandwich_sub_affettati_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170705
+### food_panino_sub_polpette_marinara_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170708 --food-id=food_panino_sub_polpette_marinara_fast_food --name-it=Panino sub Subway polpette al sugo marinara, pane bianco --matrix-id=panino_sub_polpette_marinara --matrix-description-it=Panino sub con polpette di manzo e sugo marinara, pane bianco, senza condimenti (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_sub_polpette_marinara_fast_food  fdc_id=170708  matrix_id=panino_sub_polpette_marinara  analogia dichiarata=food_sandwich_sub_affettati_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170708
+### food_panino_sub_tonno_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170316 --food-id=food_panino_sub_tonno_fast_food --name-it=Panino sub Subway al tonno, lattuga e pomodoro, pane bianco --matrix-id=panino_sub_tonno --matrix-description-it=Panino sub con insalata di tonno e maionese, lattuga e pomodoro, pane bianco (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_tonno_in_scatola_acqua --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_sub_tonno_fast_food  fdc_id=170316  matrix_id=panino_sub_tonno  analogia dichiarata=food_tonno_in_scatola_acqua
+
+ERRORE: HTTP 404 da FDC per FDC ID 170316
+### food_panino_sub_tacchino_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170711 --food-id=food_panino_sub_tacchino_fast_food --name-it=Panino sub Subway al petto di tacchino, lattuga e pomodoro, pane bianco --matrix-id=panino_sub_tacchino --matrix-description-it=Panino sub con petto di tacchino affettato, lattuga e pomodoro, pane bianco (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_sub_tacchino_fast_food  fdc_id=170711  matrix_id=panino_sub_tacchino  analogia dichiarata=food_sandwich_sub_affettati_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170711
+### food_panino_sub_club_misto_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170307 --food-id=food_panino_sub_club_misto_fast_food --name-it=Panino sub Subway Club (tacchino, prosciutto, roast beef), lattuga e pomodoro, pane bianco --matrix-id=panino_sub_club_misto --matrix-description-it=Panino sub con affettati misti (tacchino, prosciutto, roast beef), lattuga e pomodoro, pane bianco (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_sub_club_misto_fast_food  fdc_id=170307  matrix_id=panino_sub_club_misto  analogia dichiarata=food_sandwich_sub_affettati_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170307
+### food_insalata_coleslaw_popeyes_fast_food
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172087 --food-id=food_insalata_coleslaw_popeyes_fast_food --name-it=Insalata di cavolo (coleslaw), Popeyes --matrix-id=insalata_coleslaw_popeyes --matrix-description-it=Insalata di cavolo cruda con condimento a base di maionese, Popeyes --baseline-cooking-state=raw --analogy-food-id=food_salsa_coleslaw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_insalata_coleslaw_popeyes_fast_food  fdc_id=172087  matrix_id=insalata_coleslaw_popeyes  analogia dichiarata=food_salsa_coleslaw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172087
+### food_pollo_fritto_popeyes_mild
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170353 --food-id=food_pollo_fritto_popeyes_mild --name-it=Pollo fritto impanato, Popeyes, gusto delicato, petto con pelle e impanatura --matrix-id=pollo_fritto_popeyes_mild --matrix-description-it=Pollo fritto impanato fast food, Popeyes, gusto delicato --baseline-cooking-state=cooked --analogy-food-id=food_pollo_fritto_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_fritto_popeyes_mild  fdc_id=170353  matrix_id=pollo_fritto_popeyes_mild  analogia dichiarata=food_pollo_fritto_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170353
+### food_hamburger_doppio_formaggio_wendys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170325 --food-id=food_hamburger_doppio_formaggio_wendys --name-it=Hamburger doppio con formaggio, Wendy's Classic Double --matrix-id=hamburger_doppio_formaggio_wendys --matrix-description-it=Hamburger doppio patty con formaggio, Wendy's --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hamburger_doppio_formaggio_wendys  fdc_id=170325  matrix_id=hamburger_doppio_formaggio_wendys  analogia dichiarata=food_hamburger_condimenti_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170325
+### food_pizza_formaggio_tonys_smartpizza_school_lunch
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170702 --food-id=food_pizza_formaggio_tonys_smartpizza_school_lunch --name-it=Pizza al formaggio, crosta integrale, TONY'S SmartPizza, School Lunch, surgelata --matrix-id=pizza_formaggio_tonys_smartpizza_school_lunch --matrix-description-it=Pizza al formaggio, crosta integrale 4x6, TONY'S SmartPizza, programma mensa scolastica USA --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_formaggio_tonys_smartpizza_school_lunch  fdc_id=170702  matrix_id=pizza_formaggio_tonys_smartpizza_school_lunch  analogia dichiarata=food_burrito_fagioli_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170702
+### food_burrito_supreme_carne_taco_bell
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170335 --food-id=food_burrito_supreme_carne_taco_bell --name-it=Burrito Supreme con carne di manzo a fette (steak), Taco Bell --matrix-id=burrito_supreme_carne_taco_bell --matrix-description-it=Burrito con carne di manzo a fette, formaggio, panna acida e salsa, tortilla di farina, Taco Bell --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_burrito_supreme_carne_taco_bell  fdc_id=170335  matrix_id=burrito_supreme_carne_taco_bell  analogia dichiarata=food_taco_manzo_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170335
+### food_burrito_supreme_pollo_taco_bell
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170334 --food-id=food_burrito_supreme_pollo_taco_bell --name-it=Burrito Supreme con pollo, Taco Bell --matrix-id=burrito_supreme_pollo_taco_bell --matrix-description-it=Burrito con pollo, formaggio, panna acida e salsa, tortilla di farina, Taco Bell --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_burrito_supreme_pollo_taco_bell  fdc_id=170334  matrix_id=burrito_supreme_pollo_taco_bell  analogia dichiarata=food_taco_manzo_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170334
+### food_burrito_supreme_manzo_taco_bell
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170735 --food-id=food_burrito_supreme_manzo_taco_bell --name-it=Burrito Supreme con manzo, Taco Bell --matrix-id=burrito_supreme_manzo_taco_bell --matrix-description-it=Burrito con manzo macinato, formaggio, panna acida e salsa, tortilla di farina, Taco Bell --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_burrito_supreme_manzo_taco_bell  fdc_id=170735  matrix_id=burrito_supreme_manzo_taco_bell  analogia dichiarata=food_taco_manzo_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170735
+### food_burrito_fagioli_taco_bell
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170734 --food-id=food_burrito_fagioli_taco_bell --name-it=Burrito di fagioli, Taco Bell --matrix-id=burrito_fagioli_taco_bell --matrix-description-it=Burrito con fagioli refritos e formaggio, tortilla di farina, Taco Bell --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_burrito_fagioli_taco_bell  fdc_id=170734  matrix_id=burrito_fagioli_taco_bell  analogia dichiarata=food_burrito_fagioli_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170734
+### food_pizza_formaggio_bigdaddys_school_lunch
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170305 --food-id=food_pizza_formaggio_bigdaddys_school_lunch --name-it=Pizza al formaggio, crosta integrale bordo arrotolato, BIG DADDY'S, School Lunch, surgelata --matrix-id=pizza_formaggio_bigdaddys_school_lunch --matrix-description-it=Pizza al formaggio 16 pollici, crosta integrale 51% bordo arrotolato, BIG DADDY'S, programma mensa scolastica USA --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_formaggio_bigdaddys_school_lunch  fdc_id=170305  matrix_id=pizza_formaggio_bigdaddys_school_lunch  analogia dichiarata=food_burrito_fagioli_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170305
+### food_panino_sub_affettati_coldcut_subway
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170315 --food-id=food_panino_sub_affettati_coldcut_subway --name-it=Panino sub Subway con affettati misti (cold cut), lattuga e pomodoro, pane bianco --matrix-id=panino_sub_affettati_coldcut --matrix-description-it=Panino sub con affettati misti (cold cut), lattuga e pomodoro, pane bianco, Subway (fast food) --baseline-cooking-state=cooked --analogy-food-id=food_sandwich_sub_affettati_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_sub_affettati_coldcut_subway  fdc_id=170315  matrix_id=panino_sub_affettati_coldcut  analogia dichiarata=food_sandwich_sub_affettati_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170315
+### food_taco_originale_manzo_taco_bell
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170332 --food-id=food_taco_originale_manzo_taco_bell --name-it=Taco originale con manzo, formaggio e lattuga, Taco Bell --matrix-id=taco_originale_manzo_taco_bell --matrix-description-it=Taco guscio rigido con manzo macinato, formaggio e lattuga, Taco Bell --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_taco_originale_manzo_taco_bell  fdc_id=170332  matrix_id=taco_originale_manzo_taco_bell  analogia dichiarata=food_taco_manzo_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170332
+### food_taco_blando_pollo_taco_bell
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170732 --food-id=food_taco_blando_pollo_taco_bell --name-it=Taco morbido con pollo, formaggio e lattuga, Taco Bell --matrix-id=taco_blando_pollo_taco_bell --matrix-description-it=Taco tortilla morbida con pollo, formaggio e lattuga, Taco Bell --baseline-cooking-state=cooked --analogy-food-id=food_taco_manzo_formaggio_fast_food --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_taco_blando_pollo_taco_bell  fdc_id=170732  matrix_id=taco_blando_pollo_taco_bell  analogia dichiarata=food_taco_manzo_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170732
+### food_formula_infantile_similac_neosure_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172324 --food-id=food_formula_infantile_similac_neosure_polvere --name-it=Formula per neonati pretermine Similac NeoSure, a base di latte, in polvere --matrix-id=formula_infantile_similac_neosure_polvere --matrix-description-it=Formula per neonati pretermine/basso peso a base di latte vaccino, Similac NeoSure, in polvere non ricostituita --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_similac_neosure_polvere  fdc_id=172324  matrix_id=formula_infantile_similac_neosure_polvere  analogia dichiarata=food_latte_polvere_intero_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172324
+### food_formula_infantile_enfamil_infant_ferro_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172302 --food-id=food_formula_infantile_enfamil_infant_ferro_polvere --name-it=Formula per lattanti Enfamil Infant a base di latte, in polvere, con ferro --matrix-id=formula_infantile_enfamil_infant_ferro_polvere --matrix-description-it=Formula per lattanti a base di latte vaccino, Enfamil Infant, in polvere non ricostituita, con ferro --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_enfamil_infant_ferro_polvere  fdc_id=172302  matrix_id=formula_infantile_enfamil_infant_ferro_polvere  analogia dichiarata=food_latte_polvere_intero_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172302
+### food_formula_infantile_similac_con_ferro_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173546 --food-id=food_formula_infantile_similac_con_ferro_polvere --name-it=Formula per lattanti Similac a base di latte, in polvere, con ferro --matrix-id=formula_infantile_similac_con_ferro_polvere --matrix-description-it=Formula per lattanti a base di latte vaccino, Similac, in polvere non ricostituita, con ferro --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_similac_con_ferro_polvere  fdc_id=173546  matrix_id=formula_infantile_similac_con_ferro_polvere  analogia dichiarata=food_latte_polvere_intero_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173546
+### food_formula_infantile_similac_sensitive_lactosefree_rtf
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172325 --food-id=food_formula_infantile_similac_sensitive_lactosefree_rtf --name-it=Formula per lattanti Similac Sensitive senza lattosio, pronta all'uso --matrix-id=formula_infantile_similac_sensitive_lactosefree_rtf --matrix-description-it=Formula per lattanti a base di latte vaccino senza lattosio, Similac Sensitive, liquida pronta all'uso --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_polvere_intero_raw --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_similac_sensitive_lactosefree_rtf  fdc_id=172325  matrix_id=formula_infantile_similac_sensitive_lactosefree_rtf  analogia dichiarata=food_latte_polvere_intero_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172325
+### food_formula_infantile_enfagrow_soy_toddler_rtf
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171390 --food-id=food_formula_infantile_enfagrow_soy_toddler_rtf --name-it=Formula per bambini a base di soia Enfagrow Toddler, pronta all'uso --matrix-id=formula_infantile_enfagrow_soy_toddler_rtf --matrix-description-it=Formula per la transizione del bambino a base di proteina isolata di soia, Enfagrow, liquida pronta all'uso --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_enfagrow_soy_toddler_rtf  fdc_id=171390  matrix_id=formula_infantile_enfagrow_soy_toddler_rtf  analogia dichiarata=food_latte_di_soia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171390
+### food_formula_infantile_enfamil_ar_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172322 --food-id=food_formula_infantile_enfamil_ar_polvere --name-it=Formula per lattanti Enfamil AR (anti-rigurgito, a base di latte), in polvere --matrix-id=formula_infantile_enfamil_ar_polvere --matrix-description-it=Formula per lattanti a base di latte vaccino ispessita anti-rigurgito, Enfamil AR, in polvere non ricostituita --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_enfamil_ar_polvere  fdc_id=172322  matrix_id=formula_infantile_enfamil_ar_polvere  analogia dichiarata=food_latte_polvere_intero_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172322
+### food_formula_infantile_isomil_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173543 --food-id=food_formula_infantile_isomil_polvere --name-it=Formula per lattanti a base di soia Similac Isomil, in polvere, con ferro --matrix-id=formula_infantile_isomil_polvere --matrix-description-it=Formula per lattanti a base di proteina isolata di soia, Similac Isomil, in polvere non ricostituita, con ferro --baseline-cooking-state=dry --analogy-food-id=food_latte_di_soia_raw --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_isomil_polvere  fdc_id=173543  matrix_id=formula_infantile_isomil_polvere  analogia dichiarata=food_latte_di_soia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173543
+### food_formula_infantile_isomil_advance_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171384 --food-id=food_formula_infantile_isomil_advance_polvere --name-it=Formula per lattanti a base di soia Similac Isomil Advance, in polvere, con ferro --matrix-id=formula_infantile_isomil_advance_polvere --matrix-description-it=Formula per lattanti a base di proteina isolata di soia, Similac Isomil Advance, in polvere non ricostituita, con ferro --baseline-cooking-state=dry --analogy-food-id=food_latte_di_soia_raw --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_isomil_advance_polvere  fdc_id=171384  matrix_id=formula_infantile_isomil_advance_polvere  analogia dichiarata=food_latte_di_soia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171384
+### food_panino_pollo_homestyle_wendys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170723 --food-id=food_panino_pollo_homestyle_wendys --name-it=Panino Homestyle Chicken Fillet, Wendy's --matrix-id=panino_pollo_homestyle_wendys --matrix-description-it=Panino con filetto di pollo impanato, Wendy's --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_pollo_homestyle_wendys  fdc_id=170723  matrix_id=panino_pollo_homestyle_wendys  analogia dichiarata=food_panino_pollo_crispy_lattuga_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170723
+### food_patatine_fritte_wendys_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170726 --food-id=food_patatine_fritte_wendys_fastfood --name-it=Patatine fritte, Wendy's (fast food) --matrix-id=patatine_fritte_wendys_fastfood --matrix-description-it=Patate fritte, Wendy's --baseline-cooking-state=cooked --analogy-food-id=food_patatine_fritte_fast_food --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_patatine_fritte_wendys_fastfood  fdc_id=170726  matrix_id=patatine_fritte_wendys_fastfood  analogia dichiarata=food_patatine_fritte_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170726
+### food_hamburger_junior_semplice_wendys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170323 --food-id=food_hamburger_junior_semplice_wendys --name-it=Hamburger Jr. senza formaggio, Wendy's --matrix-id=hamburger_junior_semplice_wendys --matrix-description-it=Hamburger piccolo con patty di manzo, senza formaggio, Wendy's --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hamburger_junior_semplice_wendys  fdc_id=170323  matrix_id=hamburger_junior_semplice_wendys  analogia dichiarata=food_hamburger_condimenti_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170323

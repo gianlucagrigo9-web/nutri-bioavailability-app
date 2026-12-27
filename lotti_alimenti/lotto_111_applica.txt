@@ -1,0 +1,94 @@
+﻿# LOTTO 111 (serie 8, lotto 16 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_111_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 111 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_ciambella_cruller_francese_glassata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172756 --food-id=food_ciambella_cruller_francese_glassata  --name-it="Ciambella (Donut) Cruller alla Francese, Glassata"  --matrix-id=ciambella_cruller_francese_glassata --matrix-description-it="Ciambella (donut) cruller alla francese, glassata"  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ciambella_cruller_francese_glassata"
+"### food_ciambella_cioccolato_glassata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174993 --food-id=food_ciambella_cioccolato_glassata  --name-it="Ciambella (Donut) al Cioccolato, Zuccherata o Glassata"  --matrix-id=ciambella_cioccolato_glassata --matrix-description-it="Ciambella (donut) tipo torta al cioccolato, zuccherata o glassata"  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ciambella_cioccolato_glassata"
+"### food_bevanda_succo_arancia_albicocca_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173223 --food-id=food_bevanda_succo_arancia_albicocca_in_scatola  --name-it="Bevanda di Succo di Arancia e Albicocca, in Scatola"  --matrix-id=bevanda_succo_arancia_albicocca_in_scatola --matrix-description-it="Bevanda a base di succo di arancia e albicocca, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_succo_arancia_albicocca_in_scatola"
+"### food_ciambella_semplice" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174990 --food-id=food_ciambella_semplice  --name-it="Ciambella (Donut) Semplice, Tipo Torta"  --matrix-id=ciambella_semplice --matrix-description-it="Ciambella (donut) semplice, tipo torta, non zuccherata"  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ciambella_semplice"
+"### food_budino_banana_mix_secco" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169650 --food-id=food_budino_banana_mix_secco  --name-it="Budino alla Banana, Preparato in Polvere (non preparato)"  --matrix-id=budino_banana_mix_secco --matrix-description-it="Preparato in polvere per budino alla banana, non ancora preparato con latte"  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_banana_mix_secco"
+"### food_latte_aromatizzato_ridotto_grassi_pronto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174174 --food-id=food_latte_aromatizzato_ridotto_grassi_pronto  --name-it="Bevanda a Base di Latte Scremato Parziale, Aromatizzata e Zuccherata, Pronta da Bere, con Calcio Aggiunto"  --matrix-id=latte_aromatizzato_ridotto_grassi_pronto --matrix-description-it="Bevanda a base di latte a ridotto contenuto di grassi, aromatizzata e zuccherata, pronta da bere, con calcio, vitamina A e vitamina D aggiunti"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_parzialmente_scremato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_latte_aromatizzato_ridotto_grassi_pronto"
+"### food_pasta_danese_limone" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172827 --food-id=food_pasta_danese_limone  --name-it="Pasta Danese al Limone, Farina non Arricchita"  --matrix-id=pasta_danese_limone --matrix-description-it="Pasta danese al limone, farina non arricchita"  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pasta_danese_limone"
+"### food_budino_limone_mix_uovo_preparato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168832 --food-id=food_budino_limone_mix_uovo_preparato  --name-it="Budino al Limone, Preparato con Zucchero, Tuorlo d'Uovo e Acqua"  --matrix-id=budino_limone_mix_uovo_preparato --matrix-description-it="Budino al limone da mix in polvere, preparato con zucchero, tuorlo d'uovo e acqua"  --baseline-cooking-state=cooked --analogy-food-id=food_tuorlo_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_limone_mix_uovo_preparato"
+"### food_bevanda_malto_cioccolato_polvere_secca" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174866 --food-id=food_bevanda_malto_cioccolato_polvere_secca  --name-it="Bevanda in Polvere al Malto e Cioccolato"  --matrix-id=bevanda_malto_cioccolato_polvere_secca --matrix-description-it="Preparato in polvere per bevanda al malto e cioccolato, non ancora diluito"  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_polvere_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_malto_cioccolato_polvere_secca"
+"### food_pasta_danese_frutta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172755 --food-id=food_pasta_danese_frutta  --name-it="Pasta Danese alla Frutta, Farina Arricchita"  --matrix-id=pasta_danese_frutta --matrix-description-it="Pasta danese alla frutta (mela, cannella, uvetta, limone, lampone, fragola), farina arricchita"  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pasta_danese_frutta"
+"### food_ripieno_torta_ciliegia_ipocalorico" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169062 --food-id=food_ripieno_torta_ciliegia_ipocalorico  --name-it="Ripieno per Torta alle Ciliegie, Ipocalorico"  --matrix-id=ripieno_torta_ciliegia_ipocalorico --matrix-description-it="Ripieno per torta alle ciliegie, versione ipocalorica, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_ciliegie_dolci_sciroppo_pesante_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ripieno_torta_ciliegia_ipocalorico"
+"### food_bevanda_limonata_sapore_polvere" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174860 --food-id=food_bevanda_limonata_sapore_polvere  --name-it="Bevanda in Polvere Sapore Limonata"  --matrix-id=bevanda_limonata_sapore_polvere --matrix-description-it="Bevanda in polvere sapore limonata, non ancora diluita"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_limone_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_limonata_sapore_polvere"
+"### food_ripieno_torta_ciliegia_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168824 --food-id=food_ripieno_torta_ciliegia_in_scatola  --name-it="Ripieno per Torta alle Ciliegie, in Scatola"  --matrix-id=ripieno_torta_ciliegia_in_scatola --matrix-description-it="Ripieno per torta alle ciliegie, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_ciliegie_dolci_sciroppo_pesante_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ripieno_torta_ciliegia_in_scatola"
+"### food_bevanda_limonata_concentrato_surgelato_rosa" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173667 --food-id=food_bevanda_limonata_concentrato_surgelato_rosa  --name-it="Limonata Rosa da Concentrato Surgelato, Preparata con Acqua"  --matrix-id=bevanda_limonata_concentrato_surgelato_rosa --matrix-description-it="Limonata rosa da concentrato surgelato, diluita con acqua"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_limone_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_limonata_concentrato_surgelato_rosa"
+"### food_ripieno_torta_mirtillo_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167738 --food-id=food_ripieno_torta_mirtillo_in_scatola  --name-it="Ripieno per Torta ai Mirtilli, in Scatola"  --matrix-id=ripieno_torta_mirtillo_in_scatola --matrix-description-it="Ripieno per torta ai mirtilli, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_mirtilli_selvatici_sciroppo  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ripieno_torta_mirtillo_in_scatola"
+"### food_bevanda_succo_uva" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173213 --food-id=food_bevanda_succo_uva  --name-it="Bevanda di Succo d'Uva, in Scatola"  --matrix-id=bevanda_succo_uva --matrix-description-it="Bevanda a base di succo d'uva (non 100% succo), in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_uva_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_succo_uva"
+"### food_acqua_in_bottiglia_generica" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174158 --food-id=food_acqua_in_bottiglia_generica  --name-it="Acqua in Bottiglia, Generica"  --matrix-id=acqua_in_bottiglia_generica --matrix-description-it="Acqua in bottiglia, generica (non marca specifica)"  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_acqua_in_bottiglia_generica"
+"### food_acqua_evian" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171922 --food-id=food_acqua_evian  --name-it="Acqua in Bottiglia, Non Gassata, EVIAN"  --matrix-id=acqua_evian --matrix-description-it="Acqua minerale naturale non gassata in bottiglia, marca EVIAN"  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_acqua_evian"
+"### food_limonata_in_polvere_preparata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174859 --food-id=food_limonata_in_polvere_preparata  --name-it="Limonata in Polvere, Preparata con Acqua"  --matrix-id=limonata_in_polvere_preparata --matrix-description-it="Limonata da polvere solubile, preparata con acqua"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_limone_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_limonata_in_polvere_preparata"
+"### food_acqua_minerale_perrier" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173233 --food-id=food_acqua_minerale_perrier  --name-it="Acqua Minerale in Bottiglia, PERRIER"  --matrix-id=acqua_minerale_perrier --matrix-description-it="Acqua minerale naturale gassata in bottiglia, marca PERRIER"  --baseline-cooking-state=raw --analogy-food-id=food_acqua_di_cocco_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_acqua_minerale_perrier"
+"### food_te_nero_rtd_limone_zuccherato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171888 --food-id=food_te_nero_rtd_limone_zuccherato  --name-it="Tè Nero, Pronto da Bere, al Limone, Zuccherato"  --matrix-id=te_nero_rtd_limone_zuccherato --matrix-description-it="Tè nero pronto da bere, aromatizzato al limone, zuccherato"  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_te_nero_rtd_limone_zuccherato"
+"### food_budino_cocco_mix_secco_istantaneo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168826 --food-id=food_budino_cocco_mix_secco_istantaneo  --name-it="Budino al Cocco, Mix Secco, Istantaneo (non preparato)"  --matrix-id=budino_cocco_mix_secco_istantaneo --matrix-description-it="Mix secco in polvere per budino al cocco, istantaneo, non preparato"  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_cocco_mix_secco_istantaneo"
+"### food_budino_cioccolato_pronto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168778 --food-id=food_budino_cioccolato_pronto  --name-it="Budino al Cioccolato, Pronto da Mangiare"  --matrix-id=budino_cioccolato_pronto --matrix-description-it="Budino al cioccolato a base di latte, pronto da mangiare (confezionato)"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_cioccolato_scremato_fortificato  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_cioccolato_pronto"
+"### food_te_verde_infusione" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171917 --food-id=food_te_verde_infusione  --name-it="Tè Verde, in Infusione, Regolare"  --matrix-id=te_verde_infusione --matrix-description-it="Tè verde in infusione (non decaffeinato)"  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_te_verde_infusione"
+"### food_bevanda_arancia_vitc" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174868 --food-id=food_bevanda_arancia_vitc  --name-it="Bevanda all'Arancia, in Scatola, con Vitamina C Aggiunta"  --matrix-id=bevanda_arancia_vitc --matrix-description-it="Bevanda a base di succo d'arancia (non 100% succo), in scatola, con vitamina C aggiunta"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_arancia_vitc"
+"### food_french_toast_ricetta_latte_scremato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174998 --food-id=food_french_toast_ricetta_latte_scremato  --name-it="Pane Dorato (French Toast), Preparato con Latte Scremato al 2%"  --matrix-id=french_toast_latte_scremato --matrix-description-it="Pane dorato (french toast), preparato da ricetta con uova, latte scremato al 2% e pane, cotto in padella"  --baseline-cooking-state=cooked --analogy-food-id=food_croissant_prosciutto_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_french_toast_ricetta_latte_scremato"
+"### food_budino_cocco_mix_secco_regolare_latte_intero" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168829 --food-id=food_budino_cocco_mix_secco_regolare_latte_intero  --name-it="Budino al Cocco, Mix Secco Regolare, Preparato con Latte Intero"  --matrix-id=budino_cocco_mix_secco_regolare_latte_intero --matrix-description-it="Budino al cocco da mix in polvere regolare (non istantaneo), preparato con latte intero"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_cioccolato_scremato_fortificato  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_cocco_mix_secco_regolare_latte_intero"
+"### food_te_verde_rtd_ginseng_miele" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171883 --food-id=food_te_verde_rtd_ginseng_miele  --name-it="Te Verde, Pronto da Bere, al Ginseng e Miele, Zuccherato"  --matrix-id=te_verde_rtd_ginseng_miele --matrix-description-it="Te verde pronto da bere, aromatizzato al ginseng e miele, zuccherato"  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_te_verde_rtd_ginseng_miele"
+Write-Host ""
+Write-Host "Finito il lotto 111. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

@@ -1,0 +1,281 @@
+﻿LOTTO 117 APPLICA - 12/21/2026 13:52:11
+### food_cereale_grano_integrale_mela_babyfood_fortificato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171359 --food-id=food_cereale_grano_integrale_mela_babyfood_fortificato --name-it=Cereale per Bambini al Grano Integrale con Mela, Secco, Fortificato --matrix-id=cereale_grano_integrale_mela_babyfood_fortificato --matrix-description-it=Cereale per bambini al grano integrale con mela, secco, fortificato --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_grano_integrale_mela_babyfood_fortificato  fdc_id=171359  matrix_id=cereale_grano_integrale_mela_babyfood_fortificato  analogia dichiarata=food_cornmeal_degermata_gialla_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171359
+### food_cereale_riso_miele_babyfood_latte
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172300 --food-id=food_cereale_riso_miele_babyfood_latte --name-it=Cereale per Bambini al Riso con Miele, Preparato con Latte Intero --matrix-id=cereale_riso_miele_babyfood_latte --matrix-description-it=Cereale per bambini al riso con miele, preparato con latte intero --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_riso_miele_babyfood_latte  fdc_id=172300  matrix_id=cereale_riso_miele_babyfood_latte  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172300
+### food_patatine_steak_fries_cracker_barrel
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167669 --food-id=food_patatine_steak_fries_cracker_barrel --name-it=Patatine Steak Fries, Cracker Barrel --matrix-id=patatine_steak_fries_cracker_barrel --matrix-description-it=Patatine steak fries fritte, marchio Cracker Barrel --baseline-cooking-state=fried --analogy-food-id=food_potato_raw --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_patatine_steak_fries_cracker_barrel  fdc_id=167669  matrix_id=patatine_steak_fries_cracker_barrel  analogia dichiarata=food_potato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167669
+### food_pizza_formaggio_crosta_spessa_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173293 --food-id=food_pizza_formaggio_crosta_spessa_fastfood --name-it=Pizza Fast Food, Formaggio, Crosta Spessa (14 pollici) --matrix-id=pizza_formaggio_crosta_spessa_fastfood --matrix-description-it=Pizza da catena fast food, topping formaggio, crosta spessa, 14 pollici --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_formaggio_crosta_spessa_fastfood  fdc_id=173293  matrix_id=pizza_formaggio_crosta_spessa_fastfood  analogia dichiarata=food_mozzarella
+
+ERRORE: HTTP 404 da FDC per FDC ID 173293
+### food_pizza_formaggio_crosta_farcita_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170773 --food-id=food_pizza_formaggio_crosta_farcita_fastfood --name-it=Pizza Fast Food, Formaggio, Crosta Farcita (14 pollici) --matrix-id=pizza_formaggio_crosta_farcita_fastfood --matrix-description-it=Pizza da catena fast food, topping formaggio, crosta farcita, 14 pollici --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_formaggio_crosta_farcita_fastfood  fdc_id=170773  matrix_id=pizza_formaggio_crosta_farcita_fastfood  analogia dichiarata=food_mozzarella
+
+ERRORE: HTTP 404 da FDC per FDC ID 170773
+### food_cereale_post_honey_bunches_oats_vaniglia
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173015 --food-id=food_cereale_post_honey_bunches_oats_vaniglia --name-it=Cereali POST Honey Bunches of Oats, con Vaniglia --matrix-id=cereale_post_honey_bunches_oats_vaniglia --matrix-description-it=Cereali da colazione pronti, POST Honey Bunches of Oats con vaniglia --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_post_honey_bunches_oats_vaniglia  fdc_id=173015  matrix_id=cereale_post_honey_bunches_oats_vaniglia  analogia dichiarata=food_cornmeal_degermata_gialla_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173015
+### food_cereale_post_honey_bunches_oats_pecan
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174663 --food-id=food_cereale_post_honey_bunches_oats_pecan --name-it=Cereali POST Honey Bunches of Oats, con Noci Pecan --matrix-id=cereale_post_honey_bunches_oats_pecan --matrix-description-it=Cereali da colazione pronti, POST Honey Bunches of Oats con noci pecan --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_post_honey_bunches_oats_pecan  fdc_id=174663  matrix_id=cereale_post_honey_bunches_oats_pecan  analogia dichiarata=food_cornmeal_degermata_gialla_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174663
+### food_cereale_post_honey_bunches_oats_mandorle
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169859 --food-id=food_cereale_post_honey_bunches_oats_mandorle --name-it=Cereali POST Honey Bunches of Oats, con Mandorle --matrix-id=cereale_post_honey_bunches_oats_mandorle --matrix-description-it=Cereali da colazione pronti, POST Honey Bunches of Oats con mandorle --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_post_honey_bunches_oats_mandorle  fdc_id=169859  matrix_id=cereale_post_honey_bunches_oats_mandorle  analogia dichiarata=food_cornmeal_degermata_gialla_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169859
+### food_pollo_strisce_impanate_dennys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169022 --food-id=food_pollo_strisce_impanate_dennys --name-it=Striscioline di Pollo Impanate, Denny's --matrix-id=pollo_strisce_impanate_dennys --matrix-description-it=Striscioline di pollo impanate e fritte, marchio Denny's --baseline-cooking-state=fried --analogy-food-id=food_coscia_di_pollo_cotta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_strisce_impanate_dennys  fdc_id=169022  matrix_id=pollo_strisce_impanate_dennys  analogia dichiarata=food_coscia_di_pollo_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 169022
+### food_pizza_carne_verdure_crosta_regolare_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172055 --food-id=food_pizza_carne_verdure_crosta_regolare_fastfood --name-it=Pizza Fast Food, Carne e Verdure, Crosta Regolare (14 pollici) --matrix-id=pizza_carne_verdure_crosta_regolare_fastfood --matrix-description-it=Pizza da catena fast food, topping carne e verdure, crosta regolare, 14 pollici --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_carne_verdure_crosta_regolare_fastfood  fdc_id=172055  matrix_id=pizza_carne_verdure_crosta_regolare_fastfood  analogia dichiarata=food_nuggets_salmone_cotti
+
+ERRORE: HTTP 404 da FDC per FDC ID 172055
+### food_babyfood_biscotti
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170975 --food-id=food_babyfood_biscotti --name-it=Biscotti per Bambini --matrix-id=babyfood_biscotti --matrix-description-it=Biscotti per l'infanzia, pronti al consumo --baseline-cooking-state=cooked --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_biscotti  fdc_id=170975  matrix_id=babyfood_biscotti  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 170975
+### food_cereale_post_honeycomb
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173889 --food-id=food_cereale_post_honeycomb --name-it=Cereali POST Honeycomb --matrix-id=cereale_post_honeycomb --matrix-description-it=Cereali da colazione pronti, marchio Post Honeycomb, al miele --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_post_honeycomb  fdc_id=173889  matrix_id=cereale_post_honeycomb  analogia dichiarata=food_cornmeal_degermata_gialla_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173889
+### food_pizza_pepperoni_crosta_regolare_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173295 --food-id=food_pizza_pepperoni_crosta_regolare_fastfood --name-it=Pizza Fast Food, Pepperoni, Crosta Regolare (14 pollici) --matrix-id=pizza_pepperoni_crosta_regolare_fastfood --matrix-description-it=Pizza da catena fast food, topping pepperoni, crosta regolare, 14 pollici --baseline-cooking-state=cooked --analogy-food-id=food_nuggets_salmone_cotti --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_pepperoni_crosta_regolare_fastfood  fdc_id=173295  matrix_id=pizza_pepperoni_crosta_regolare_fastfood  analogia dichiarata=food_nuggets_salmone_cotti
+
+ERRORE: HTTP 404 da FDC per FDC ID 173295
+### food_pesce_filetto_impanato_dennys
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169024 --food-id=food_pesce_filetto_impanato_dennys --name-it=Filetto di Pesce Impanato e Fritto, Denny's --matrix-id=pesce_filetto_impanato_dennys --matrix-description-it=Filetto di pesce impanato, fritto, marchio Denny's --baseline-cooking-state=fried --analogy-food-id=food_nuggets_salmone_cotti --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pesce_filetto_impanato_dennys  fdc_id=169024  matrix_id=pesce_filetto_impanato_dennys  analogia dichiarata=food_nuggets_salmone_cotti
+
+ERRORE: Nessuna risposta valida da FDC per FDC ID 169024 entro 60 secondi (fetch failed) -- non scrivo nulla, riprova piu' tardi.
+### food_cereale_post_shredded_wheat_bran_spoon
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167715 --food-id=food_cereale_post_shredded_wheat_bran_spoon --name-it=Cereali POST Shredded Wheat n' Bran, Formato Cucchiaio --matrix-id=cereale_post_shredded_wheat_bran_spoon --matrix-description-it=Cereali da colazione pronti, grano integrale e crusca, marchio Post, formato cucchiaio --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_post_shredded_wheat_bran_spoon  fdc_id=167715  matrix_id=cereale_post_shredded_wheat_bran_spoon  analogia dichiarata=food_farina_frumento_00_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167715
+### food_cereale_post_shredded_wheat_frosted_spoon
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173918 --food-id=food_cereale_post_shredded_wheat_frosted_spoon --name-it=Cereali POST Shredded Wheat, Leggermente Zuccherati, Formato Cucchiaio --matrix-id=cereale_post_shredded_wheat_frosted_spoon --matrix-description-it=Cereali da colazione pronti, grano con leggera glassatura zuccherina, marchio Post, formato cucchiaio --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_post_shredded_wheat_frosted_spoon  fdc_id=173918  matrix_id=cereale_post_shredded_wheat_frosted_spoon  analogia dichiarata=food_farina_frumento_00_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173918
+### food_cereale_post_shredded_wheat_big_biscuit
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173910 --food-id=food_cereale_post_shredded_wheat_big_biscuit --name-it=Cereali POST Shredded Wheat, Original Big Biscuit --matrix-id=cereale_post_shredded_wheat_big_biscuit --matrix-description-it=Cereali da colazione pronti, grano integrale, marchio Post, formato big biscuit --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_post_shredded_wheat_big_biscuit  fdc_id=173910  matrix_id=cereale_post_shredded_wheat_big_biscuit  analogia dichiarata=food_farina_frumento_00_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173910
+### food_cereale_quaker_whole_hearts
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173921 --food-id=food_cereale_quaker_whole_hearts --name-it=Cereali QUAKER WHOLE HEARTS, Avena --matrix-id=cereale_quaker_whole_hearts --matrix-description-it=Cereali da colazione pronti, avena, marchio Quaker Whole Hearts --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --is-fortified-folate --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_quaker_whole_hearts  fdc_id=173921  matrix_id=cereale_quaker_whole_hearts  analogia dichiarata=food_farina_frumento_00_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173921
+### food_babyfood_budino_ciliegia_vaniglia_junior
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171373 --food-id=food_babyfood_budino_ciliegia_vaniglia_junior --name-it=Omogeneizzato Dessert, Budino Ciliegia e Vaniglia, Junior --matrix-id=babyfood_budino_ciliegia_vaniglia_junior --matrix-description-it=Dessert per l'infanzia, budino ciliegia e vaniglia, stadio junior --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_budino_ciliegia_vaniglia_junior  fdc_id=171373  matrix_id=babyfood_budino_ciliegia_vaniglia_junior  analogia dichiarata=food_latte_condensato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171373
+### food_bistecca_sirloin_denny
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167673 --food-id=food_bistecca_sirloin_denny --name-it=Bistecca di Controfiletto (Sirloin), DENNY'S --matrix-id=bistecca_sirloin_denny --matrix-description-it=Bistecca di controfiletto di manzo, cotta, ristorante Denny's --baseline-cooking-state=cooked --analogy-food-id=food_bistecca_di_manzo_cotta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bistecca_sirloin_denny  fdc_id=167673  matrix_id=bistecca_sirloin_denny  analogia dichiarata=food_bistecca_di_manzo_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 167673
+### food_petto_pollo_fritto_pastellato_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170756 --food-id=food_petto_pollo_fritto_pastellato_fastfood --name-it=Petto di Pollo Fritto, Pelle e Impanatura, Fast Food --matrix-id=petto_pollo_fritto_pastellato_fastfood --matrix-description-it=Petto di pollo fritto con pelle e impanatura, stile fast food --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_petto_pollo_fritto_pastellato_fastfood  fdc_id=170756  matrix_id=petto_pollo_fritto_pastellato_fastfood  analogia dichiarata=food_pollo_carne_chiara_pelle_pastellata_fritta
+
+ERRORE: HTTP 404 da FDC per FDC ID 170756
+### food_spaghetti_pomodoro_olive_garden
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169852 --food-id=food_spaghetti_pomodoro_olive_garden --name-it=Spaghetti al Pomodoro, OLIVE GARDEN --matrix-id=spaghetti_pomodoro_olive_garden --matrix-description-it=Spaghetti con sugo di pomodoro semplice, stile ristorante --baseline-cooking-state=cooked --analogy-food-id=food_salsa_di_pomodoro_in_scatola --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_spaghetti_pomodoro_olive_garden  fdc_id=169852  matrix_id=spaghetti_pomodoro_olive_garden  analogia dichiarata=food_salsa_di_pomodoro_in_scatola
+
+ERRORE: HTTP 404 da FDC per FDC ID 169852
+### food_pollo_parmigiana_olive_garden
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169858 --food-id=food_pollo_parmigiana_olive_garden --name-it=Pollo alla Parmigiana (senza pasta), OLIVE GARDEN --matrix-id=pollo_parmigiana_olive_garden --matrix-description-it=Petto di pollo impanato con formaggio e sugo di pomodoro, stile ristorante, senza pasta --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_parmigiana_olive_garden  fdc_id=169858  matrix_id=pollo_parmigiana_olive_garden  analogia dichiarata=food_pollo_carne_chiara_pelle_pastellata_fritta
+
+ERRORE: HTTP 404 da FDC per FDC ID 169858
+### food_babyfood_mela_dutch_junior
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170977 --food-id=food_babyfood_mela_dutch_junior --name-it=Omogeneizzato Dessert, Mela alla Dutch, Junior --matrix-id=babyfood_mela_dutch_junior --matrix-description-it=Dessert per l'infanzia, mela cotta stile dutch apple, stadio junior --baseline-cooking-state=cooked --analogy-food-id=food_mela_sbucciata_cotta_bollita --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_mela_dutch_junior  fdc_id=170977  matrix_id=babyfood_mela_dutch_junior  analogia dichiarata=food_mela_sbucciata_cotta_bollita
+
+ERRORE: HTTP 404 da FDC per FDC ID 170977
+### food_pizza_salsiccia_crosta_regolare_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170367 --food-id=food_pizza_salsiccia_crosta_regolare_fastfood --name-it=Pizza Fast Food, Salsiccia, Crosta Regolare (14 pollici) --matrix-id=pizza_salsiccia_crosta_regolare_fastfood --matrix-description-it=Pizza da catena fast food, topping salsiccia, crosta regolare, 14 pollici --baseline-cooking-state=cooked --analogy-food-id=food_wurstel_di_manzo_raw --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_salsiccia_crosta_regolare_fastfood  fdc_id=170367  matrix_id=pizza_salsiccia_crosta_regolare_fastfood  analogia dichiarata=food_wurstel_di_manzo_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 170367
+### food_pollo_limone_ristorante_cinese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167674 --food-id=food_pollo_limone_ristorante_cinese --name-it=Pollo al Limone, Ristorante Cinese --matrix-id=pollo_limone_ristorante_cinese --matrix-description-it=Pollo pastellato fritto in salsa al limone, stile ristorante cinese --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_limone_ristorante_cinese  fdc_id=167674  matrix_id=pollo_limone_ristorante_cinese  analogia dichiarata=food_pollo_carne_chiara_pelle_pastellata_fritta
+
+ERRORE: HTTP 404 da FDC per FDC ID 167674
+### food_bagel_uovo_salsiccia_formaggio_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173322 --food-id=food_bagel_uovo_salsiccia_formaggio_fastfood --name-it=Bagel Fast Food con Uovo, Salsiccia e Formaggio --matrix-id=bagel_uovo_salsiccia_formaggio_fastfood --matrix-description-it=Bagel da colazione fast food con uovo, salsiccia e formaggio --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bagel_uovo_salsiccia_formaggio_fastfood  fdc_id=173322  matrix_id=bagel_uovo_salsiccia_formaggio_fastfood  analogia dichiarata=food_biscuit_pollo_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 173322
+### food_pollo_kung_pao_ristorante_cinese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167676 --food-id=food_pollo_kung_pao_ristorante_cinese --name-it=Pollo Kung Pao, Ristorante Cinese --matrix-id=pollo_kung_pao_ristorante_cinese --matrix-description-it=Pollo saltato in wok con arachidi e peperoncino, stile ristorante cinese (kung pao) --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_senza_pelle_fritta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_kung_pao_ristorante_cinese  fdc_id=167676  matrix_id=pollo_kung_pao_ristorante_cinese  analogia dichiarata=food_pollo_carne_chiara_senza_pelle_fritta
+
+ERRORE: HTTP 404 da FDC per FDC ID 167676

@@ -1,0 +1,94 @@
+# LOTTO 110 (serie 8, lotto 15 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_110_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 110 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_cracker_sandwich_formaggio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174983 --food-id=food_cracker_sandwich_formaggio  --name-it="Cracker Sandwich con Formaggio"  --matrix-id=cracker_sandwich_formaggio --matrix-description-it="Cracker sandwich con farcitura al formaggio"  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_sandwich_formaggio"
+"### food_cracker_snack_standard" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174982 --food-id=food_cracker_snack_standard  --name-it="Cracker Snack Standard (tipo Ritz)"  --matrix-id=cracker_snack_standard --matrix-description-it="Cracker snack standard, tipo Ritz"  --baseline-cooking-state=baked --analogy-food-id=food_farina_bianca_arricchita_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_snack_standard"
+"### food_cracker_saltine_integrale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167942 --food-id=food_cracker_saltine_integrale  --name-it="Cracker Saltine, Integrali (multi-cereali)"  --matrix-id=cracker_saltine_integrale --matrix-description-it="Cracker saltine, integrali, multi-cereali"  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw  --botanical-family=Poaceae --is-fortified-folate --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_saltine_integrale"
+"### food_ripieno_torta_mela_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168822 --food-id=food_ripieno_torta_mela_in_scatola  --name-it="Ripieno per Torta alla Mela, in Scatola"  --matrix-id=ripieno_torta_mela_in_scatola --matrix-description-it="Ripieno per torta alla mela, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_mela_sbucciata_cotta_bollita  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ripieno_torta_mela_in_scatola"
+"### food_bevanda_uva_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171916 --food-id=food_bevanda_uva_in_scatola  --name-it="Bevanda di Uva, in Scatola"  --matrix-id=bevanda_uva_in_scatola --matrix-description-it="Bevanda di uva, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_uva_in_scatola"
+"### food_bevanda_frutta_sapore_polvere_vitc_multivitaminica" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167707 --food-id=food_bevanda_frutta_sapore_polvere_vitc_multivitaminica  --name-it="Bevanda in Polvere Aromatizzata alla Frutta, Alta Vitamina C e Multivitaminica, Ipocalorica"  --matrix-id=bevanda_frutta_polvere_vitc_multivitaminica --matrix-description-it="Bevanda in polvere aromatizzata alla frutta, alta vitamina C e multivitaminica, ipocalorica, non diluita"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_frutta_sapore_polvere_vitc_multivitaminica"
+"### food_croissant_formaggio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174989 --food-id=food_croissant_formaggio  --name-it="Cornetto (Croissant) al Formaggio"  --matrix-id=croissant_formaggio --matrix-description-it="Cornetto (croissant) al formaggio"  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw  --is-fortified-folate  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_croissant_formaggio"
+"### food_bevanda_frutta_sapore_polvere_dietetica_aspartame" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167681 --food-id=food_bevanda_frutta_sapore_polvere_dietetica_aspartame  --name-it="Bevanda in Polvere Aromatizzata alla Frutta, Ipocalorica, con Aspartame"  --matrix-id=bevanda_frutta_polvere_dietetica_aspartame --matrix-description-it="Bevanda in polvere aromatizzata alla frutta, ipocalorica, con aspartame, non diluita"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_frutta_sapore_polvere_dietetica_aspartame"
+"### food_dessert_latte_surgelato_cioccolato_senza_grassi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167686 --food-id=food_dessert_latte_surgelato_cioccolato_senza_grassi  --name-it="Dessert al Latte Surgelato, Senza Grassi, al Cioccolato"  --matrix-id=dessert_latte_surgelato_cioccolato_senza_grassi --matrix-description-it="Dessert al latte surgelato, senza grassi, al cioccolato"  --baseline-cooking-state=frozen --analogy-food-id=food_latte_scremato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_dessert_latte_surgelato_cioccolato_senza_grassi"
+"### food_bevanda_punch_sapore_frutta_polvere_senza_sodio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175115 --food-id=food_bevanda_punch_sapore_frutta_polvere_senza_sodio  --name-it="Bevanda in Polvere Sapore Punch alla Frutta, Senza Sodio Aggiunto, Preparata con Acqua"  --matrix-id=bevanda_punch_sapore_frutta_polvere --matrix-description-it="Bevanda in polvere sapore punch alla frutta, senza sodio aggiunto, preparata con acqua"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_punch_sapore_frutta_polvere_senza_sodio"
+"### food_marmellata_arancia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168819 --food-id=food_marmellata_arancia  --name-it="Marmellata di Arance"  --matrix-id=marmellata_arancia --matrix-description-it="Marmellata di arance"  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_marmellata_arancia"
+"### food_croissant_mela" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174988 --food-id=food_croissant_mela  --name-it="Cornetto (Croissant) alla Mela"  --matrix-id=croissant_mela --matrix-description-it="Cornetto (croissant) alla mela"  --baseline-cooking-state=baked --analogy-food-id=food_burro  --is-fortified-folate  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_croissant_mela"
+"### food_gelatina_frutta_zucchero_ridotto_casalinga" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168145 --food-id=food_gelatina_frutta_zucchero_ridotto_casalinga  --name-it="Gelatina di Frutta a Zucchero Ridotto, Conservazione Casalinga"  --matrix-id=gelatina_frutta_zucchero_ridotto_casalinga --matrix-description-it="Gelatina di frutta a zucchero ridotto, conservazione casalinga"  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gelatina_frutta_zucchero_ridotto_casalinga"
+"### food_bevanda_punch_frutta_concentrato_surgelato_diluito" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175095 --food-id=food_bevanda_punch_frutta_concentrato_surgelato_diluito  --name-it="Bevanda di Punch alla Frutta, da Concentrato Surgelato, Diluita con Acqua"  --matrix-id=bevanda_punch_frutta_concentrato_diluito --matrix-description-it="Bevanda di punch alla frutta, da concentrato surgelato, diluita con acqua"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_da_concentrato_surgelato  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_punch_frutta_concentrato_surgelato_diluito"
+"### food_bevanda_punch_frutta_concentrato_surgelato_non_diluito" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175094 --food-id=food_bevanda_punch_frutta_concentrato_surgelato_non_diluito  --name-it="Bevanda di Punch alla Frutta, Concentrato Surgelato, Non Diluito"  --matrix-id=bevanda_punch_frutta_concentrato_non_diluito --matrix-description-it="Bevanda di punch alla frutta, concentrato surgelato, non diluito"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_concentrato_surgelato_non_diluito_vitc  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_punch_frutta_concentrato_surgelato_non_diluito"
+"### food_gelatina_frutta_senza_zucchero_saccarina" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169879 --food-id=food_gelatina_frutta_senza_zucchero_saccarina  --name-it="Gelatina di Frutta Senza Zucchero (con Saccarina Sodica)"  --matrix-id=gelatina_frutta_senza_zucchero_saccarina --matrix-description-it="Gelatina di frutta senza zucchero, con saccarina sodica, qualsiasi gusto"  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gelatina_frutta_senza_zucchero_saccarina"
+"### food_bevanda_punch_frutta_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171914 --food-id=food_bevanda_punch_frutta_in_scatola  --name-it="Bevanda di Punch alla Frutta, in Scatola (senza nutrienti aggiunti)"  --matrix-id=bevanda_punch_frutta_in_scatola --matrix-description-it="Bevanda di punch alla frutta, in scatola, senza nutrienti aggiunti"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_punch_frutta_in_scatola"
+"### food_gelatina_frutta_jelly" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169642 --food-id=food_gelatina_frutta_jelly  --name-it="Gelatina di Frutta (Jelly, generica)"  --matrix-id=gelatina_frutta_jelly --matrix-description-it="Gelatina di frutta (jelly), generica"  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gelatina_frutta_jelly"
+"### food_bevanda_succo_frutta_zucchero_ridotto_vite" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174176 --food-id=food_bevanda_succo_frutta_zucchero_ridotto_vite  --name-it="Bevanda di Succo di Frutta, Zucchero Ridotto, con Vitamina E Aggiunta"  --matrix-id=bevanda_succo_frutta_zucchero_ridotto_vite --matrix-description-it="Bevanda a base di succo di frutta, zucchero ridotto, vitamina E aggiunta"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_succo_frutta_zucchero_ridotto_vite"
+"### food_marmellata_confettura_succo_frutta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170280 --food-id=food_marmellata_confettura_succo_frutta  --name-it="Marmellata/Confettura Dolcificata con Succo di Frutta"  --matrix-id=marmellata_succo_frutta --matrix-description-it="Marmellata/confettura dolcificata con succo di frutta"  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_marmellata_confettura_succo_frutta"
+"### food_bevanda_succo_frutta_vitc_alta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171947 --food-id=food_bevanda_succo_frutta_vitc_alta  --name-it="Bevanda di Succo di Frutta, >3%, Alta Vitamina C"  --matrix-id=bevanda_succo_frutta_vitc_alta --matrix-description-it="Bevanda a base di succo di frutta (>3%), alta vitamina C"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_succo_frutta_vitc_alta"
+"### food_cracker_integrale_grano" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172749 --food-id=food_cracker_integrale_grano  --name-it="Cracker Integrali di Grano (generico)"  --matrix-id=cracker_integrale_grano --matrix-description-it="Cracker integrali di grano, generico"  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_integrale_grano"
+"### food_marmellata_confettura_zucchero_ridotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167706 --food-id=food_marmellata_confettura_zucchero_ridotto  --name-it="Marmellata/Confettura a Zucchero Ridotto"  --matrix-id=marmellata_zucchero_ridotto --matrix-description-it="Marmellata/confettura a zucchero ridotto"  --baseline-cooking-state=cooked --analogy-food-id=food_salsa_mirtilli_rossi_arancia_in_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_marmellata_confettura_zucchero_ridotto"
+"### food_bevanda_succo_frutta_vitc_tiamina" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171945 --food-id=food_bevanda_succo_frutta_vitc_tiamina  --name-it="Bevanda di Succo di Frutta, >3%, Alta Vitamina C e Tiamina Aggiunta"  --matrix-id=bevanda_succo_frutta_vitc_tiamina --matrix-description-it="Bevanda a base di succo di frutta (>3%), alta vitamina C e tiamina aggiunta"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_succo_frutta_vitc_tiamina"
+"### food_budino_cioccolato_mix_secco_ipocalorico" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168143 --food-id=food_budino_cioccolato_mix_secco_ipocalorico  --name-it="Budino al Cioccolato, Preparato in Polvere Istantaneo, Ipocalorico (non preparato)"  --matrix-id=budino_cioccolato_mix_secco_ipocalorico --matrix-description-it="Preparato in polvere istantaneo per budino al cioccolato, ipocalorico, non ancora preparato con latte"  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_cioccolato_mix_secco_ipocalorico"
+"### food_bevanda_colazione_arancia_fortificata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175105 --food-id=food_bevanda_colazione_arancia_fortificata  --name-it="Bevanda da Colazione all'Arancia, Pronta da Bere, con Nutrienti Aggiunti"  --matrix-id=bevanda_colazione_arancia_fortificata --matrix-description-it="Bevanda da colazione all'arancia, pronta da bere, con nutrienti aggiunti (calcio e altri)"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_colazione_arancia_fortificata"
+"### food_bevanda_succo_ananas_arancia_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173225 --food-id=food_bevanda_succo_ananas_arancia_in_scatola  --name-it="Bevanda di Succo di Ananas e Arancia, in Scatola"  --matrix-id=bevanda_succo_ananas_arancia_in_scatola --matrix-description-it="Bevanda a base di succo di ananas e arancia, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_succo_ananas_arancia_in_scatola"
+"### food_bevanda_succo_ananas_pompelmo_in_scatola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173224 --food-id=food_bevanda_succo_ananas_pompelmo_in_scatola  --name-it="Bevanda di Succo di Ananas e Pompelmo, in Scatola"  --matrix-id=bevanda_succo_ananas_pompelmo_in_scatola --matrix-description-it="Bevanda a base di succo di ananas e pompelmo, in scatola"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_succo_ananas_pompelmo_in_scatola"
+Write-Host ""
+Write-Host "Finito il lotto 110. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

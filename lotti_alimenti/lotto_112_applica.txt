@@ -1,0 +1,94 @@
+﻿# LOTTO 112 (serie 8, lotto 17 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_112_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 112 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_eclair_cioccolato_surgelato_weight_watcher" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167922 --food-id=food_eclair_cioccolato_surgelato_weight_watcher  --name-it="Eclair al Cioccolato, Surgelato (Weight Watchers)"  --matrix-id=eclair_cioccolato_surgelato --matrix-description-it="Eclair farcito e glassato al cioccolato, prodotto surgelato a marchio (Weight Watchers)"  --baseline-cooking-state=frozen --analogy-food-id=food_croissant_prosciutto_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_eclair_cioccolato_surgelato_weight_watcher"
+"### food_keikitos_muffin_latino" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167936 --food-id=food_keikitos_muffin_latino  --name-it="Keikitos (Muffin), Prodotto da Forno Tipo Panetteria Latina"  --matrix-id=keikitos_muffin_latino --matrix-description-it="Muffin tipo keikito, prodotto da forno di panetteria latino-americana"  --baseline-cooking-state=baked --analogy-food-id=food_croissant_prosciutto_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_keikitos_muffin_latino"
+"### food_cono_gelato_cialda" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175000 --food-id=food_cono_gelato_cialda  --name-it="Cono per Gelato, Tipo Cialda o Cono-Torta"  --matrix-id=cono_gelato_cialda --matrix-description-it="Cono per gelato, impasto di cialda sottile o tipo cono-torta, cotto"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cono_gelato_cialda"
+"### food_budino_riso_mix_secco" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168783 --food-id=food_budino_riso_mix_secco  --name-it="Budino al Riso, Mix Secco (non preparato)"  --matrix-id=budino_riso_mix_secco --matrix-description-it="Mix secco in polvere per budino al riso, non ancora preparato con latte"  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_riso_mix_secco"
+"### food_budino_tapioca_mix_secco" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169606 --food-id=food_budino_tapioca_mix_secco  --name-it="Budino alla Tapioca, Mix Secco (non preparato)"  --matrix-id=budino_tapioca_mix_secco --matrix-description-it="Mix secco in polvere per budino alla tapioca, non ancora preparato con latte"  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_tapioca_mix_secco"
+"### food_budino_limone_mix_secco_istantaneo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169654 --food-id=food_budino_limone_mix_secco_istantaneo  --name-it="Budino al Limone, Mix Secco Istantaneo (non preparato)"  --matrix-id=budino_limone_mix_secco_istantaneo --matrix-description-it="Mix secco in polvere istantaneo per budino al limone, non ancora preparato con latte"  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_limone_mix_secco_istantaneo"
+"### food_te_verde_rtd_diet" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171885 --food-id=food_te_verde_rtd_diet  --name-it="Tè Verde, Pronto da Bere, Tipo Diet"  --matrix-id=te_verde_rtd_diet --matrix-description-it="Tè verde pronto da bere, versione diet (dolcificante a basso apporto calorico)"  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_te_verde_rtd_diet"
+"### food_te_verde_rtd_zuccherato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174128 --food-id=food_te_verde_rtd_zuccherato  --name-it="Tè Verde, Pronto da Bere, Zuccherato"  --matrix-id=te_verde_rtd_zuccherato --matrix-description-it="Tè verde pronto da bere, zuccherato"  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_te_verde_rtd_zuccherato"
+"### food_budino_vaniglia_mix_secco_istantaneo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168784 --food-id=food_budino_vaniglia_mix_secco_istantaneo  --name-it="Budino alla Vaniglia, Mix Secco Istantaneo (non preparato)"  --matrix-id=budino_vaniglia_mix_secco_istantaneo --matrix-description-it="Mix secco in polvere istantaneo per budino alla vaniglia, non ancora preparato con latte"  --baseline-cooking-state=raw --analogy-food-id=food_amido_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_vaniglia_mix_secco_istantaneo"
+"### food_budino_vaniglia_pronto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169608 --food-id=food_budino_vaniglia_pronto  --name-it="Budino alla Vaniglia, Pronto da Mangiare"  --matrix-id=budino_vaniglia_pronto --matrix-description-it="Budino alla vaniglia a base di latte, pronto da mangiare (confezionato)"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_cioccolato_scremato_fortificato  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_vaniglia_pronto"
+"### food_bicarbonato_di_sodio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175040 --food-id=food_bicarbonato_di_sodio  --name-it="Bicarbonato di Sodio (Agente Lievitante)"  --matrix-id=bicarbonato_di_sodio --matrix-description-it="Bicarbonato di sodio, agente lievitante puro"  --baseline-cooking-state=raw --analogy-food-id=food_sale_da_cucina  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bicarbonato_di_sodio"
+"### food_dolcificante_zucchero_bruno_sucralosio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170672 --food-id=food_dolcificante_zucchero_bruno_sucralosio  --name-it="Dolcificante da Forno, Zucchero di Canna Bruno e Sucralosio"  --matrix-id=dolcificante_zucchero_bruno_sucralosio --matrix-description-it="Dolcificante da forno a base di zucchero di canna bruno e sucralosio"  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_dolcificante_zucchero_bruno_sucralosio"
+"### food_limeade_concentrato_surgelato_preparata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174862 --food-id=food_limeade_concentrato_surgelato_preparata  --name-it="Limeade da Concentrato Surgelato, Preparata con Acqua"  --matrix-id=limeade_concentrato_surgelato_preparata --matrix-description-it="Limeade da concentrato surgelato, preparata con acqua"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_lime_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_limeade_concentrato_surgelato_preparata"
+"### food_succo_mirtillo_rosso_ipocalorico_calcio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171904 --food-id=food_succo_mirtillo_rosso_ipocalorico_calcio  --name-it="Succo di Mirtillo Rosso in Scatola, Ipocalorico, con Calcio e Saccarina"  --matrix-id=succo_mirtillo_rosso_ipocalorico_calcio --matrix-description-it="Succo cocktail di mirtillo rosso in bottiglia, ipocalorico, con calcio, saccarina e dolcificante da mais"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mirtillo_rosso_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_mirtillo_rosso_ipocalorico_calcio"
+"### food_pancake_surgelato_pronto_scaldare" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172771 --food-id=food_pancake_surgelato_pronto_scaldare  --name-it="Pancake Semplice, Surgelato, Pronto da Scaldare (con Latticello)"  --matrix-id=pancake_surgelato_pronto_scaldare --matrix-description-it="Pancake semplice surgelato, pronto da scaldare, con latticello"  --baseline-cooking-state=cooked --analogy-food-id=food_uovo_intero_surgelato_salato_pastorizzato_raw --botanical-family=Poaceae  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pancake_surgelato_pronto_scaldare"
+"### food_bevanda_gassata_ipocalorica_saccarina" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175113 --food-id=food_bevanda_gassata_ipocalorica_saccarina  --name-it="Bevanda Gassata, Ipocalorica, Gusto non Cola, con Saccarina Sodica"  --matrix-id=bevanda_gassata_ipocalorica_saccarina --matrix-description-it="Bevanda gassata ipocalorica (gusto diverso da cola/pepper), con saccarina sodica, senza caffeina"  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_gassata_ipocalorica_saccarina"
+"### food_bevanda_gassata_cioccolato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171921 --food-id=food_bevanda_gassata_cioccolato  --name-it="Bevanda Gassata, Gusto Cioccolato"  --matrix-id=bevanda_gassata_cioccolato --matrix-description-it="Bevanda gassata aromatizzata al cioccolato"  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_gassata_cioccolato"
+"### food_bevanda_gassata_cream_soda" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173199 --food-id=food_bevanda_gassata_cream_soda  --name-it="Bevanda Gassata, Cream Soda"  --matrix-id=bevanda_gassata_cream_soda --matrix-description-it="Bevanda gassata aromatizzata tipo cream soda"  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_di_canna_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_gassata_cream_soda"
+"### food_bevanda_verdura_frutta_vitaminizzata_ace" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174175 --food-id=food_bevanda_verdura_frutta_vitaminizzata_ace  --name-it="Bevanda Mista Verdura e Frutta, 100% Succo, con Vitamine A, C, E Aggiunte"  --matrix-id=bevanda_verdura_frutta_vitaminizzata_ace --matrix-description-it="Bevanda a base di succo misto di verdura e frutta al 100%, con vitamine A, C, E aggiunte"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_carota_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_verdura_frutta_vitaminizzata_ace"
+"### food_snack_fruit_leather_pezzi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167540 --food-id=food_snack_fruit_leather_pezzi  --name-it="Snack di Frutta Essiccata a Strisce (Fruit Leather), Pezzi"  --matrix-id=snack_fruit_leather --matrix-description-it="Snack di frutta essiccata a strisce (fruit leather), a pezzi"  --baseline-cooking-state=dried --analogy-food-id=food_albicocche_secche_stufate_senza_zucchero  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_snack_fruit_leather_pezzi"
+"### food_sorbetto_arancia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167577 --food-id=food_sorbetto_arancia  --name-it="Sorbetto (Sherbet) all'Arancia"  --matrix-id=sorbetto_arancia --matrix-description-it="Sorbetto all'arancia, dessert congelato a base di latte e succo d'arancia"  --baseline-cooking-state=frozen --analogy-food-id=food_latte_condensato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_sorbetto_arancia"
+"### food_muffin_inglese_uvetta_cannella" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174997 --food-id=food_muffin_inglese_uvetta_cannella  --name-it="Muffin Inglese, Uvetta e Cannella (incl. Mela-Cannella)"  --matrix-id=muffin_inglese_uvetta_cannella --matrix-description-it="Muffin inglese con uvetta e cannella (include varianti mela-cannella)"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_muffin_inglese_uvetta_cannella"
+"### food_biscuit_mix_martha_white_buttermilk" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175081 --food-id=food_biscuit_mix_martha_white_buttermilk  --name-it="Mix per Biscotti al Latticello Martha White, Secco (non preparato)"  --matrix-id=biscuit_mix_martha_white --matrix-description-it="Mix secco per biscotti al latticello, marca Martha White, non preparato"  --baseline-cooking-state=dried --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_biscuit_mix_martha_white_buttermilk"
+"### food_cracker_marys_gone_original" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168004 --food-id=food_cracker_marys_gone_original  --name-it="Cracker Original Mary's Gone Crackers, Biologici Senza Glutine"  --matrix-id=cracker_marys_gone_original --matrix-description-it="Cracker a base di riso integrale, semi di lino, sesamo e quinoa, biologico senza glutine"  --baseline-cooking-state=baked --analogy-food-id=food_noci_formulate_grano_non_salate  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_marys_gone_original"
+"### food_muffin_mais_commerciale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175002 --food-id=food_muffin_mais_commerciale  --name-it="Muffin al Mais, Prodotto Commercialmente"  --matrix-id=muffin_mais_commerciale --matrix-description-it="Muffin al mais, prodotto da forno commerciale (con uova/latticini)"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_muffin_mais_commerciale"
+"### food_muffin_inglese_multicereali" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174996 --food-id=food_muffin_inglese_multicereali  --name-it="Muffin Inglese, Multicereali (con Granola)"  --matrix-id=muffin_inglese_multicereali --matrix-description-it="Muffin inglese multicereali, con granola"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_muffin_inglese_multicereali"
+"### food_muffin_inglese_grano" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172761 --food-id=food_muffin_inglese_grano  --name-it="Muffin Inglese, di Grano (Wheat)"  --matrix-id=muffin_inglese_grano --matrix-description-it="Muffin inglese a base di farina di grano"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_muffin_inglese_grano"
+"### food_budino_al_riso_pronto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168782 --food-id=food_budino_al_riso_pronto  --name-it="Budino al Riso, Pronto da Mangiare"  --matrix-id=budino_al_riso_pronto --matrix-description-it="Budino al riso a base di latte, pronto da mangiare (confezionato)"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_budino_al_riso_pronto"
+Write-Host ""
+Write-Host "Finito il lotto 112. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

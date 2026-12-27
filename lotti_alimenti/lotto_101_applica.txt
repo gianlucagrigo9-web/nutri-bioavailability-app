@@ -1,0 +1,94 @@
+﻿# LOTTO 101 (serie 8, lotto 6 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_101_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 101 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_picnic_loaf_maiale_manzo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172933 --food-id=food_picnic_loaf_maiale_manzo  --name-it="Picnic loaf, maiale e manzo"  --matrix-id=picnic_loaf_maiale_manzo --matrix-description-it="Picnic loaf, maiale e manzo"  --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_picnic_loaf_maiale_manzo"
+"### food_cioccolato_whatchamacallit" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168770 --food-id=food_cioccolato_whatchamacallit  --name-it="Cioccolatino WHATCHAMACALLIT Candy Bar"  --matrix-id=cioccolato_whatchamacallit --matrix-description-it="Cioccolatino WHATCHAMACALLIT Candy Bar"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cioccolato_whatchamacallit"
+"### food_granola_barretta_cocco_cioccolato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169863 --food-id=food_granola_barretta_cocco_cioccolato  --name-it="Barretta ai cereali, con cocco, ricoperta di cioccolato"  --matrix-id=granola_barretta_cocco_cioccolato --matrix-description-it="Barretta ai cereali, con cocco, ricoperta di cioccolato"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_granola_barretta_cocco_cioccolato"
+"### food_pepperoni_manzo_maiale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174575 --food-id=food_pepperoni_manzo_maiale  --name-it="Pepperoni, manzo e maiale, affettato"  --matrix-id=pepperoni_manzo_maiale --matrix-description-it="Pepperoni, manzo e maiale, affettato"  --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pepperoni_manzo_maiale"
+"### food_caramelle_tamarindo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170281 --food-id=food_caramelle_tamarindo  --name-it="Caramelle al tamarindo"  --matrix-id=caramelle_tamarindo --matrix-description-it="Caramelle al tamarindo"  --baseline-cooking-state=raw --analogy-food-id=food_tamarindo_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_tamarindo"
+"### food_zuppa_manzo_verdure_pronta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171190 --food-id=food_zuppa_manzo_verdure_pronta  --name-it="Zuppa di manzo e verdure, pronta da servire (in scatola)"  --matrix-id=zuppa_manzo_verdure_pronta --matrix-description-it="Zuppa di manzo e verdure, pronta da servire"  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_verdure_con_brodo_di_manzo  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_manzo_verdure_pronta"
+"### food_salume_pepato_maiale_manzo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174574 --food-id=food_salume_pepato_maiale_manzo  --name-it="Salume pepato (peppered loaf), maiale e manzo"  --matrix-id=salume_pepato_maiale_manzo --matrix-description-it="Salume pepato, maiale e manzo"  --baseline-cooking-state=cooked --analogy-food-id=food_mortadella_manzo_maiale  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salume_pepato_maiale_manzo"
+"### food_pane_di_grano_germogliato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171850 --food-id=food_pane_di_grano_germogliato  --name-it="Pane, di grano germogliato"  --matrix-id=pane_di_grano_germogliato --matrix-description-it="Pane, di grano germogliato"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pane_di_grano_germogliato"
+"### food_caramelle_twizzlers_ciliegia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167563 --food-id=food_caramelle_twizzlers_ciliegia  --name-it="Caramelle TWIZZLERS, gusto ciliegia (bites)"  --matrix-id=caramelle_twizzlers_ciliegia --matrix-description-it="Caramelle TWIZZLERS, gusto ciliegia"  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_twizzlers_ciliegia"
+"### food_fuze_vitalize_arancia_mango" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173173 --food-id=food_fuze_vitalize_arancia_mango  --name-it="FUZE Vitalize, arancia e mango, fortificata (vitamine A, C, E, B6)"  --matrix-id=fuze_arancia_mango --matrix-description-it="FUZE Vitalize, arancia e mango, fortificata"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fuze_vitalize_arancia_mango"
+"### food_zuppa_di_manzo_funghi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171611 --food-id=food_zuppa_di_manzo_funghi  --name-it="Zuppa di manzo e funghi, iposodica (chunk style, in scatola)"  --matrix-id=zuppa_di_manzo_funghi --matrix-description-it="Zuppa di manzo e funghi, iposodica"  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_verdure_con_brodo_di_manzo  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_di_manzo_funghi"
+"### food_pane_di_grano" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172686 --food-id=food_pane_di_grano  --name-it="Pane, di grano"  --matrix-id=pane_di_grano --matrix-description-it="Pane, di grano"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pane_di_grano"
+"### food_torta_angel_food" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172694 --food-id=food_torta_angel_food  --name-it="Torta Angel Food, confezionata (prodotta commercialmente)"  --matrix-id=torta_angel_food --matrix-description-it="Torta Angel Food, confezionata (prodotta commercialmente)"  --baseline-cooking-state=baked --analogy-food-id=food_albume_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_angel_food"
+"### food_caramelle" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167974 --food-id=food_caramelle  --name-it="Caramelle mou (caramel)"  --matrix-id=caramelle --matrix-description-it="Caramelle mou (caramel)"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle"
+"### food_salsiccia_di_maiale_ridotto_grassi_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171636 --food-id=food_salsiccia_di_maiale_ridotto_grassi_cotta  --name-it="Salsiccia di maiale, a ridotto contenuto di grassi, cotta in padella"  --matrix-id=salsiccia_di_maiale_ridotto_grassi_cotta --matrix-description-it="Salsiccia di maiale, a ridotto contenuto di grassi, cotta in padella"  --baseline-cooking-state=pan_fried --analogy-food-id=food_salsiccia_di_maiale_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsiccia_di_maiale_ridotto_grassi_cotta"
+"### food_caramelle_fondant" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167986 --food-id=food_caramelle_fondant  --name-it="Caramelle fondant, preparate da ricetta"  --matrix-id=caramelle_fondant --matrix-description-it="Caramelle fondant, preparate da ricetta"  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_a_velo_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_fondant"
+"### food_salsiccia_italiana_dolce" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172952 --food-id=food_salsiccia_italiana_dolce  --name-it="Salsiccia italiana dolce, a link, cruda"  --matrix-id=salsiccia_italiana_dolce --matrix-description-it="Salsiccia italiana dolce, a link, cruda"  --baseline-cooking-state=raw --analogy-food-id=food_salsiccia_di_maiale_raw  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsiccia_italiana_dolce"
+"### food_fudge_cioccolato_marshmallow" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169669 --food-id=food_fudge_cioccolato_marshmallow  --name-it="Fudge al cioccolato con marshmallow, preparato da ricetta"  --matrix-id=fudge_cioccolato_marshmallow --matrix-description-it="Fudge al cioccolato con marshmallow, preparato da ricetta"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fudge_cioccolato_marshmallow"
+"### food_fudge_cioccolato_marshmallow_con_noci" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168817 --food-id=food_fudge_cioccolato_marshmallow_con_noci  --name-it="Fudge al cioccolato con marshmallow e noci, preparato da ricetta"  --matrix-id=fudge_cioccolato_marshmallow_con_noci --matrix-description-it="Fudge al cioccolato con marshmallow e noci, preparato da ricetta"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fudge_cioccolato_marshmallow_con_noci"
+"### food_bevanda_energetica_monster_low_carb" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173162 --food-id=food_bevanda_energetica_monster_low_carb  --name-it="Bevanda energetica MONSTER, low carb"  --matrix-id=bevanda_energetica_monster_low_carb --matrix-description-it="Bevanda energetica MONSTER, versione low carb"  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_energetica_monster_low_carb"
+"### food_torta_cannella_mix_secco_preparata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174938 --food-id=food_torta_cannella_mix_secco_preparata  --name-it="Torta al caffè alla cannella con guarnizione sbriciolata, da mix secco, preparata"  --matrix-id=torta_cannella_mix_secco_preparata --matrix-description-it="Coffeecake alla cannella con crumb topping, da mix secco preparata"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_cannella_mix_secco_preparata"
+"### food_chips_pita_salati" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173147 --food-id=food_chips_pita_salati  --name-it="Chips di pita, salate"  --matrix-id=chips_pita_salati --matrix-description-it="Chips di pane pita, salate"  --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_chips_pita_salati"
+"### food_torta_cafe_crema_glassa_cioccolato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174936 --food-id=food_torta_cafe_crema_glassa_cioccolato  --name-it="Torta al caffè ripiena di crema con glassa al cioccolato"  --matrix-id=torta_cafe_crema_glassa_cioccolato --matrix-description-it="Coffeecake ripiena di crema con glassa al cioccolato"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_cafe_crema_glassa_cioccolato"
+"### food_divinity_dolce_uova_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168846 --food-id=food_divinity_dolce_uova_ricetta  --name-it="Divinity (dolce a base di albume montato), preparato da ricetta"  --matrix-id=divinity_dolce_uova --matrix-description-it="Divinity, dolce di zucchero e albume montato, da ricetta"  --baseline-cooking-state=raw --analogy-food-id=food_albume_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_divinity_dolce_uova_ricetta"
+"### food_torta_frutta_coffeecake" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174937 --food-id=food_torta_frutta_coffeecake  --name-it="Torta al caffè (coffeecake) alla frutta"  --matrix-id=torta_frutta_coffeecake --matrix-description-it="Coffeecake alla frutta"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_frutta_coffeecake"
+"### food_caramelle_frutta_alta_vitamina_c" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170279 --food-id=food_caramelle_frutta_alta_vitamina_c  --name-it="Caramelle di frutta, ad alto contenuto di vitamina C"  --matrix-id=caramelle_frutta_alta_vitc --matrix-description-it="Caramelle gommose alla frutta, arricchite di vitamina C"  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_frutta_alta_vitamina_c"
+"### food_zuppa_broccoli_formaggio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171178 --food-id=food_zuppa_broccoli_formaggio  --name-it="Zuppa di broccoli e formaggio, in scatola, condensata"  --matrix-id=zuppa_broccoli_formaggio --matrix-description-it="Zuppa di broccoli e formaggio, in scatola condensata"  --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_patate_crema  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_broccoli_formaggio"
+"### food_fudge_cioccolato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167987 --food-id=food_fudge_cioccolato  --name-it="Fudge al cioccolato, preparato da ricetta"  --matrix-id=fudge_cioccolato --matrix-description-it="Fudge al cioccolato, preparato da ricetta"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fudge_cioccolato"
+Write-Host ""
+Write-Host "Finito il lotto 101. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

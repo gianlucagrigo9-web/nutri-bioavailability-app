@@ -1,0 +1,281 @@
+﻿LOTTO 99 APPLICA - 12/21/2026 13:31:13
+### food_cereali_multigrain_oatmeal_quaker_dry
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172972 --food-id=food_cereali_multigrain_oatmeal_quaker_dry --name-it=Avena Multicereali QUAKER, Secca --matrix-id=cereali_multigrain_oatmeal_quaker_dry --matrix-description-it=Fiocchi di avena multicereali secchi, marchio Quaker --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_multigrain_oatmeal_quaker_dry  fdc_id=172972  matrix_id=cereali_multigrain_oatmeal_quaker_dry  analogia dichiarata=food_avena_cruda
+
+ERRORE: HTTP 404 da FDC per FDC ID 172972
+### food_cereali_oat_bran_quaker_mothers_dry
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174626 --food-id=food_cereali_oat_bran_quaker_mothers_dry --name-it=Crusca d'Avena QUAKER/MOTHER'S, Secca --matrix-id=cereali_oat_bran_quaker_mothers_dry --matrix-description-it=Crusca d'avena secca, marchio Quaker/Mother's --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_oat_bran_quaker_mothers_dry  fdc_id=174626  matrix_id=cereali_oat_bran_quaker_mothers_dry  analogia dichiarata=food_avena_cruda
+
+ERRORE: HTTP 404 da FDC per FDC ID 174626
+### food_pollo_popcorn_kfc_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170737 --food-id=food_pollo_popcorn_kfc_fastfood --name-it=Pollo Popcorn, KFC --matrix-id=pollo_popcorn_kfc_fastfood --matrix-description-it=Bocconcini di pollo fritti e impanati, marchio KFC --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_popcorn_kfc_fastfood  fdc_id=170737  matrix_id=pollo_popcorn_kfc_fastfood  analogia dichiarata=food_pollo_carne_chiara_pelle_pastellata_fritta
+
+ERRORE: HTTP 404 da FDC per FDC ID 170737
+### food_succo_mela_babyfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170959 --food-id=food_succo_mela_babyfood --name-it=Succo di mela per l'infanzia (babyfood) --matrix-id=succo_mela_babyfood --matrix-description-it=Succo di mela per bambini, bevanda baby food USDA SR Legacy --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_succo_mela_babyfood  fdc_id=170959  matrix_id=succo_mela_babyfood  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 170959
+### food_biscotto_kfc_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170339 --food-id=food_biscotto_kfc_fastfood --name-it=Biscotto KFC (fast food) --matrix-id=biscotto_kfc_fastfood --matrix-description-it=Biscotto da forno tipo buttermilk, catena fast food KFC --baseline-cooking-state=cooked --analogy-food-id=food_pane_al_formaggio --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_biscotto_kfc_fastfood  fdc_id=170339  matrix_id=biscotto_kfc_fastfood  analogia dichiarata=food_pane_al_formaggio
+
+ERRORE: HTTP 404 da FDC per FDC ID 170339
+### food_pizza_formaggio_crosta_regolare_littlecaesars_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172047 --food-id=food_pizza_formaggio_crosta_regolare_littlecaesars_fastfood --name-it=Pizza al formaggio, crosta regolare, Little Caesars (fast food) --matrix-id=pizza_formaggio_crosta_regolare_littlecaesars --matrix-description-it=Pizza 14 pollici tonda, formaggio, crosta regolare, catena Little Caesars --baseline-cooking-state=cooked --analogy-food-id=food_mozzarella --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_formaggio_crosta_regolare_littlecaesars_fastfood  fdc_id=172047  matrix_id=pizza_formaggio_crosta_regolare_littlecaesars  analogia dichiarata=food_mozzarella
+
+ERRORE: HTTP 404 da FDC per FDC ID 172047
+### food_pizza_carne_verdure_crosta_regolare_littlecaesars_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172049 --food-id=food_pizza_carne_verdure_crosta_regolare_littlecaesars_fastfood --name-it=Pizza con carne e verdure, crosta regolare, Little Caesars (fast food) --matrix-id=pizza_carne_verdure_crosta_regolare_littlecaesars --matrix-description-it=Pizza 14 pollici tonda, carne e verdure miste, crosta regolare, catena Little Caesars --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_carne_verdure_crosta_regolare_littlecaesars_fastfood  fdc_id=172049  matrix_id=pizza_carne_verdure_crosta_regolare_littlecaesars  analogia dichiarata=food_salsiccia_di_maiale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172049
+### food_pizza_pepperoni_crosta_regolare_littlecaesars_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172048 --food-id=food_pizza_pepperoni_crosta_regolare_littlecaesars_fastfood --name-it=Pizza al pepperoni, crosta regolare, Little Caesars (fast food) --matrix-id=pizza_pepperoni_crosta_regolare_littlecaesars --matrix-description-it=Pizza 14 pollici tonda, pepperoni, crosta regolare, catena Little Caesars --baseline-cooking-state=cooked --analogy-food-id=food_salame_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pizza_pepperoni_crosta_regolare_littlecaesars_fastfood  fdc_id=172048  matrix_id=pizza_pepperoni_crosta_regolare_littlecaesars  analogia dichiarata=food_salame_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172048
+### food_formula_infantile_good_start_protect_plus_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169785 --food-id=food_formula_infantile_good_start_protect_plus_polvere --name-it=Formula per lattanti a base di latte Gerber Good Start Protect Plus, in polvere, con ferro --matrix-id=formula_infantile_good_start_protect_plus_polvere --matrix-description-it=Formula per lattanti a base di proteina del latte vaccino, Gerber Good Start Protect Plus, in polvere non ricostituita, con ferro --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw --is-fortified-folate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_formula_infantile_good_start_protect_plus_polvere  fdc_id=169785  matrix_id=formula_infantile_good_start_protect_plus_polvere  analogia dichiarata=food_latte_polvere_intero_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169785
+### food_snack_mais_barbecue
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167538 --food-id=food_snack_mais_barbecue --name-it=Snack di mais estruso, gusto barbecue --matrix-id=snack_mais_barbecue --matrix-description-it=Snack di mais estruso, gusto barbecue --baseline-cooking-state=cooked --analogy-food-id=food_tortine_di_mais --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_snack_mais_barbecue  fdc_id=167538  matrix_id=snack_mais_barbecue  analogia dichiarata=food_tortine_di_mais
+
+ERRORE: HTTP 404 da FDC per FDC ID 167538
+### food_pane_naan_integrale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174077 --food-id=food_pane_naan_integrale --name-it=Pane naan integrale, preparato commercialmente, refrigerato --matrix-id=pane_naan_integrale --matrix-description-it=Pane naan integrale, preparato commercialmente, refrigerato --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pane_naan_integrale  fdc_id=174077  matrix_id=pane_naan_integrale  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 174077
+### food_te_freddo_arizona_limone
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175110 --food-id=food_te_freddo_arizona_limone --name-it=Te freddo al limone, ARIZONA, pronto al consumo --matrix-id=te_freddo_arizona_limone --matrix-description-it=Te freddo al limone (bevanda pronta al consumo, marca ARIZONA) --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_te_freddo_arizona_limone  fdc_id=175110  matrix_id=te_freddo_arizona_limone  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 175110
+### food_sidro_alcolico_ambrato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174146 --food-id=food_sidro_alcolico_ambrato --name-it=Sidro di mele alcolico, ambrato --matrix-id=sidro_alcolico_ambrato --matrix-description-it=Sidro di mele alcolico, ambrato --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_sidro_alcolico_ambrato  fdc_id=174146  matrix_id=sidro_alcolico_ambrato  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174146
+### food_cioccolato_twix_fudge
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168102 --food-id=food_cioccolato_twix_fudge --name-it=Cioccolatini TWIX chocolate fudge cookie bars --matrix-id=cioccolato_twix_fudge --matrix-description-it=Barretta di cioccolato al latte con fudge e biscotto TWIX --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw --matrix-category-calcium=medium_oxalate --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cioccolato_twix_fudge  fdc_id=168102  matrix_id=cioccolato_twix_fudge  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168102
+### food_taquitos_manzo_formaggio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169772 --food-id=food_taquitos_manzo_formaggio --name-it=Taquitos surgelati, manzo e formaggio, scaldati al forno --matrix-id=taquitos_manzo_formaggio --matrix-description-it=Taquitos surgelati, manzo e formaggio, scaldati al forno --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_taquitos_manzo_formaggio  fdc_id=169772  matrix_id=taquitos_manzo_formaggio  analogia dichiarata=food_beef_ground_cooked
+
+ERRORE: HTTP 404 da FDC per FDC ID 169772
+### food_pane_crusca_avena
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172676 --food-id=food_pane_crusca_avena --name-it=Pane di crusca d'avena --matrix-id=pane_crusca_avena --matrix-description-it=Pane di crusca d'avena --baseline-cooking-state=baked --analogy-food-id=food_pane_azzimo --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pane_crusca_avena  fdc_id=172676  matrix_id=pane_crusca_avena  analogia dichiarata=food_pane_azzimo
+
+ERRORE: HTTP 404 da FDC per FDC ID 172676
+### food_taquitos_pollo_formaggio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169771 --food-id=food_taquitos_pollo_formaggio --name-it=Taquitos surgelati, pollo e formaggio, scaldati al forno --matrix-id=taquitos_pollo_formaggio --matrix-description-it=Taquitos surgelati, pollo e formaggio, scaldati al forno --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_scura_cotta --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_taquitos_pollo_formaggio  fdc_id=169771  matrix_id=taquitos_pollo_formaggio  analogia dichiarata=food_pollo_carne_scura_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 169771
+### food_turnover_uovo_carne_formaggio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168963 --food-id=food_turnover_uovo_carne_formaggio --name-it=Turnover ripieno di uovo, carne e formaggio, surgelato --matrix-id=turnover_uovo_carne_formaggio --matrix-description-it=Turnover surgelato ripieno di uovo, carne e formaggio --baseline-cooking-state=cooked --analogy-food-id=food_beef_ground_cooked --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_turnover_uovo_carne_formaggio  fdc_id=168963  matrix_id=turnover_uovo_carne_formaggio  analogia dichiarata=food_beef_ground_cooked
+
+ERRORE: HTTP 404 da FDC per FDC ID 168963
+### food_muscle_milk_cytosport
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174814 --food-id=food_muscle_milk_cytosport --name-it=Bevanda proteica CYTOSPORT Muscle Milk, pronta da bere --matrix-id=muscle_milk_cytosport --matrix-description-it=Bevanda proteica a base di latte CYTOSPORT Muscle Milk, pronta da bere --baseline-cooking-state=raw --analogy-food-id=food_latte_cioccolato_scremato_fortificato --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_muscle_milk_cytosport  fdc_id=174814  matrix_id=muscle_milk_cytosport  analogia dichiarata=food_latte_cioccolato_scremato_fortificato
+
+ERRORE: HTTP 404 da FDC per FDC ID 174814
+### food_cioccolato_butterfinger_bar
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167565 --food-id=food_cioccolato_butterfinger_bar --name-it=Cioccolatini NESTLE BUTTERFINGER Bar --matrix-id=cioccolato_butterfinger_bar --matrix-description-it=Barretta croccante al burro di arachidi ricoperta di cioccolato, NESTLE BUTTERFINGER --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cioccolato_butterfinger_bar  fdc_id=167565  matrix_id=cioccolato_butterfinger_bar  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167565
+### food_salsa_verde_pronta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171824 --food-id=food_salsa_verde_pronta --name-it=Salsa verde messicana, pronta --matrix-id=salsa_verde_pronta --matrix-description-it=Salsa verde messicana a base di pomodorillo/peperoncino verde, pronta da servire --baseline-cooking-state=cooked --analogy-food-id=food_ketchup --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_salsa_verde_pronta  fdc_id=171824  matrix_id=salsa_verde_pronta  analogia dichiarata=food_ketchup
+
+ERRORE: HTTP 404 da FDC per FDC ID 171824
+### food_kielbasa_polacca_cotta_grigliata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173877 --food-id=food_kielbasa_polacca_cotta_grigliata --name-it=Kielbasa polacca, cotta, grigliata --matrix-id=kielbasa_polacca_cotta_grigliata --matrix-description-it=Salsiccia Kielbasa polacca, affumicata, grigliata --baseline-cooking-state=cooked --analogy-food-id=food_salsiccia_di_maiale_raw --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_kielbasa_polacca_cotta_grigliata  fdc_id=173877  matrix_id=kielbasa_polacca_cotta_grigliata  analogia dichiarata=food_salsiccia_di_maiale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173877
+### food_turnover_pollo_tacchino_verdure_light
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169780 --food-id=food_turnover_pollo_tacchino_verdure_light --name-it=Turnover ripieno di pollo o tacchino e verdure, a ridotto contenuto di grassi, surgelato --matrix-id=turnover_pollo_tacchino_verdure_light --matrix-description-it=Turnover surgelato ripieno di pollo o tacchino e verdure, light --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_turnover_pollo_tacchino_verdure_light  fdc_id=169780  matrix_id=turnover_pollo_tacchino_verdure_light  analogia dichiarata=food_pollo_petto_senza_pelle_cotto_bollito
+
+ERRORE: HTTP 404 da FDC per FDC ID 169780
+### food_powerade_limone_lime_cocacola
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175108 --food-id=food_powerade_limone_lime_cocacola --name-it=Bevanda sportiva POWERADE COCA-COLA, gusto limone e lime --matrix-id=powerade_limone_lime_cocacola --matrix-description-it=Bevanda sportiva POWERADE, gusto limone e lime, pronta da bere --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_powerade_limone_lime_cocacola  fdc_id=175108  matrix_id=powerade_limone_lime_cocacola  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 175108
+### food_caramelle_bitohoney_nestle
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167564 --food-id=food_caramelle_bitohoney_nestle --name-it=Caramelle NESTLE BIT-O-HONEY --matrix-id=caramelle_bitohoney_nestle --matrix-description-it=Caramelle morbide al miele NESTLE BIT-O-HONEY --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caramelle_bitohoney_nestle  fdc_id=167564  matrix_id=caramelle_bitohoney_nestle  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167564
+### food_bevanda_mela_light_vitc
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174112 --food-id=food_bevanda_mela_light_vitc --name-it=Bevanda di mela, light, fortificata con vitamina C --matrix-id=bevanda_mela_light_vitc --matrix-description-it=Bevanda a base di succo di mela, light, con vitamina C aggiunta --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_mela_light_vitc  fdc_id=174112  matrix_id=bevanda_mela_light_vitc  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174112
+### food_salsa_peperoncino_piccante_pronta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174527 --food-id=food_salsa_peperoncino_piccante_pronta --name-it=Salsa al peperoncino piccante, pronta --matrix-id=salsa_peperoncino_piccante_pronta --matrix-description-it=Salsa piccante di peperoncino, pronta da servire --baseline-cooking-state=cooked --analogy-food-id=food_ketchup --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_salsa_peperoncino_piccante_pronta  fdc_id=174527  matrix_id=salsa_peperoncino_piccante_pronta  analogia dichiarata=food_ketchup
+
+ERRORE: HTTP 404 da FDC per FDC ID 174527
+### food_snack_mais_estruso_chips_semplici
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167537 --food-id=food_snack_mais_estruso_chips_semplici --name-it=Snack di mais estruso, chips semplici --matrix-id=snack_mais_estruso_chips_semplici --matrix-description-it=Chips di mais estruso, semplici --baseline-cooking-state=fried --analogy-food-id=food_popcorn_raw --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_snack_mais_estruso_chips_semplici  fdc_id=167537  matrix_id=snack_mais_estruso_chips_semplici  analogia dichiarata=food_popcorn_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167537

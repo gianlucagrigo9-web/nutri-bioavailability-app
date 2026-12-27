@@ -1,0 +1,94 @@
+# LOTTO 121 (serie 8, lotto 26 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_121_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 121 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_babyfood_pere_dadini_toddler" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171342 --food-id=food_babyfood_pere_dadini_toddler  --name-it="Pere a dadini per bambini (baby food, stadio toddler)"  --matrix-id=babyfood_pere_dadini_toddler --matrix-description-it="Pere tagliate a dadini per alimentazione infantile, stadio toddler, USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_pere_in_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_pere_dadini_toddler"
+"### food_mcdonalds_sausage_biscuit" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172070 --food-id=food_mcdonalds_sausage_biscuit  --name-it="Sausage Biscuit McDonald's, panino biscotto con salsiccia (fast food)"  --matrix-id=mcdonalds_sausage_biscuit --matrix-description-it="Biscotto salato con patty di salsiccia di maiale, colazione fast food USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_sausage_biscuit"
+"### food_mcdonalds_sausage_biscuit_con_uovo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172071 --food-id=food_mcdonalds_sausage_biscuit_con_uovo  --name-it="Sausage Biscuit with Egg McDonald's, panino biscotto con salsiccia e uovo (fast food)"  --matrix-id=mcdonalds_sausage_biscuit_con_uovo --matrix-description-it="Biscotto salato con patty di salsiccia di maiale e uovo, colazione fast food USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_sausage_biscuit_con_uovo"
+"### food_mcdonalds_sausage_mcmuffin" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173308 --food-id=food_mcdonalds_sausage_mcmuffin  --name-it="Sausage McMuffin McDonald's, panino muffin inglese con salsiccia (fast food)"  --matrix-id=mcdonalds_sausage_mcmuffin --matrix-description-it="Muffin inglese con patty di salsiccia di maiale, colazione fast food USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_sausage_mcmuffin"
+"### food_babyfood_piselli_riso_integrale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169865 --food-id=food_babyfood_piselli_riso_integrale  --name-it="Piselli e riso integrale per bambini (baby food)"  --matrix-id=babyfood_piselli_riso_integrale --matrix-description-it="Purea di piselli e riso integrale per alimentazione infantile, USDA SR Legacy"  --baseline-cooking-state=boiled --analogy-food-id=food_piselli_bolliti_con_sale  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_piselli_riso_integrale"
+"### food_babyfood_prugne_banane_riso_strained" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172285 --food-id=food_babyfood_prugne_banane_riso_strained  --name-it="Prugne, banane e riso per bambini (baby food, omogeneizzato)"  --matrix-id=babyfood_prugne_banane_riso_strained --matrix-description-it="Purea di prugne, banane e riso per alimentazione infantile, stadio strained, USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_prugne_in_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_prugne_banane_riso_strained"
+"### food_mcdonalds_side_salad" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172074 --food-id=food_mcdonalds_side_salad  --name-it="Side Salad McDonald's, insalata mista di contorno (fast food)"  --matrix-id=mcdonalds_side_salad --matrix-description-it="Insalata mista di verdure a foglia, contorno fast food USDA SR Legacy"  --baseline-cooking-state=raw --analogy-food-id=food_lattuga_foglia_verde_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_side_salad"
+"### food_babyfood_ravioli_formaggio_pomodoro" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172257 --food-id=food_babyfood_ravioli_formaggio_pomodoro  --name-it="Ravioli al formaggio con salsa di pomodoro per bambini (baby food)"  --matrix-id=babyfood_ravioli_formaggio_pomodoro --matrix-description-it="Ravioli ripieni di formaggio con salsa di pomodoro per alimentazione infantile, USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_ravioli_al_formaggio_in_scatola  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_ravioli_formaggio_pomodoro"
+"### food_mcdonalds_strawberry_sundae" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172062 --food-id=food_mcdonalds_strawberry_sundae  --name-it="Strawberry Sundae McDonald's, coppa gelato alla fragola (fast food)"  --matrix-id=mcdonalds_strawberry_sundae --matrix-description-it="Gelato soft con sciroppo di fragola, dessert fast food USDA SR Legacy"  --baseline-cooking-state=frozen --analogy-food-id=food_frappe_vaniglia_bk_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_strawberry_sundae"
+"### food_babyfood_patata_dolce_strained" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172276 --food-id=food_babyfood_patata_dolce_strained  --name-it="Patate dolci per l'infanzia, passate (babyfood strained)"  --matrix-id=babyfood_patata_dolce_strained --matrix-description-it="Patate dolci passate, babyfood"  --baseline-cooking-state=cooked --analogy-food-id=food_patata_dolce_cotta  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Convolvulaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_patata_dolce_strained"
+"### food_babyfood_fagiolini_strained" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172271 --food-id=food_babyfood_fagiolini_strained  --name-it="Fagiolini per l'infanzia, passati (babyfood strained)"  --matrix-id=babyfood_fagiolini_strained --matrix-description-it="Fagiolini passati, babyfood"  --baseline-cooking-state=cooked --analogy-food-id=food_fagiolini_cotti  --botanical-family=Fabaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_fagiolini_strained"
+"### food_babyfood_verdure_miste_giardino_strained" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172284 --food-id=food_babyfood_verdure_miste_giardino_strained  --name-it="Verdure miste da giardino per l'infanzia, passate (babyfood strained)"  --matrix-id=babyfood_verdure_miste_giardino_strained --matrix-description-it="Verdure miste da giardino, passate, babyfood"  --baseline-cooking-state=cooked --analogy-food-id=food_carrots_boiled  --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_verdure_miste_giardino_strained"
+"### food_babyfood_mais_cremoso_junior" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171334 --food-id=food_babyfood_mais_cremoso_junior  --name-it="Mais cremoso per l'infanzia, junior (babyfood)"  --matrix-id=babyfood_mais_cremoso_junior --matrix-description-it="Mais cremoso, junior, babyfood"  --baseline-cooking-state=cooked --analogy-food-id=food_mais_dolce_cotto  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_mais_cremoso_junior"
+"### food_babyfood_carote_strained" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173506 --food-id=food_babyfood_carote_strained  --name-it="Carote per l'infanzia, passate (babyfood strained)"  --matrix-id=babyfood_carote_strained --matrix-description-it="Carote passate, babyfood"  --baseline-cooking-state=cooked --analogy-food-id=food_carrots_boiled  --carotenoid-matrix-state=cooked_or_disrupted --botanical-family=Apiaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_carote_strained"
+"### food_babyfood_barbabietola_strained" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173505 --food-id=food_babyfood_barbabietola_strained  --name-it="Barbabietole per l'infanzia, passate (babyfood strained)"  --matrix-id=babyfood_barbabietola_strained --matrix-description-it="Barbabietole passate, babyfood"  --baseline-cooking-state=cooked --analogy-food-id=food_barbabietola_rossa_cotta  --botanical-family=Amaranthaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_barbabietola_strained"
+"### food_babyfood_frutta_tropicale_mista" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172255 --food-id=food_babyfood_frutta_tropicale_mista  --name-it="Mix di frutta tropicale per l'infanzia (babyfood)"  --matrix-id=babyfood_frutta_tropicale_mista --matrix-description-it="Mix di frutta tropicale, babyfood"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_frutta_tropicale_mista"
+"### food_pizza_pepperoni_pizzahut_fastfood" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173279 --food-id=food_pizza_pepperoni_pizzahut_fastfood  --name-it="Pizza al pepperoni Pizza Hut 12 pollici, crosta hand-tossed (fast food)"  --matrix-id=pizza_pepperoni_pizzahut --matrix-description-it="Pizza al pepperoni, crosta hand-tossed, Pizza Hut"  --baseline-cooking-state=baked --analogy-food-id=food_taco_manzo_formaggio_fast_food  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pizza_pepperoni_pizzahut_fastfood"
+"### food_pizza_the_works_papajohns_fastfood" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173286 --food-id=food_pizza_the_works_papajohns_fastfood  --name-it="Pizza The Works Papa John's 14 pollici, crosta originale (fast food, farcitura completa)"  --matrix-id=pizza_the_works_papajohns --matrix-description-it="Pizza farcitura completa, crosta originale, Papa John's"  --baseline-cooking-state=baked --analogy-food-id=food_nachos_manzo_fast_food  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pizza_the_works_papajohns_fastfood"
+"### food_pizza_pepperoni_papajohns_fastfood" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173285 --food-id=food_pizza_pepperoni_papajohns_fastfood  --name-it="Pizza al pepperoni Papa John's 14 pollici, crosta originale (fast food)"  --matrix-id=pizza_pepperoni_papajohns --matrix-description-it="Pizza al pepperoni, crosta originale, Papa John's"  --baseline-cooking-state=baked --analogy-food-id=food_taco_manzo_formaggio_fast_food  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pizza_pepperoni_papajohns_fastfood"
+"### food_pizza_formaggio_papajohns_fastfood" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173284 --food-id=food_pizza_formaggio_papajohns_fastfood  --name-it="Pizza al formaggio Papa John's 14 pollici, crosta originale (fast food)"  --matrix-id=pizza_formaggio_papajohns --matrix-description-it="Pizza al formaggio, crosta originale, Papa John's"  --baseline-cooking-state=baked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pizza_formaggio_papajohns_fastfood"
+"### food_patatine_fritte_mcdonalds_fastfood" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170721 --food-id=food_patatine_fritte_mcdonalds_fastfood  --name-it="Patatine fritte McDonald's (fast food)"  --matrix-id=patatine_fritte_mcdonalds --matrix-description-it="Patatine fritte in olio vegetale, McDonald's"  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food  --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_fritte_mcdonalds_fastfood"
+"### food_babyfood_cereale_riso_earths_best_dry" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168975 --food-id=food_babyfood_cereale_riso_earths_best_dry  --name-it="Cereale di riso per l'infanzia, secco, EARTH'S BEST ORGANIC integrale (fortificato solo con ferro)"  --matrix-id=babyfood_cereale_riso_earths_best --matrix-description-it="Cereale di riso per l'infanzia, secco, integrale biologico"  --baseline-cooking-state=dry --analogy-food-id=food_riso_parboiled_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_cereale_riso_earths_best_dry"
+"### food_formula_infantile_prosobee_polvere" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173545 --food-id=food_formula_infantile_prosobee_polvere  --name-it="Formula per lattanti a base di soia Prosobee, in polvere, con ferro"  --matrix-id=formula_infantile_prosobee_polvere --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, Prosobee, in polvere non ricostituita, con ferro"  --baseline-cooking-state=dry --analogy-food-id=food_latte_di_soia_raw  --is-fortified-folate --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formula_infantile_prosobee_polvere"
+"### food_formula_infantile_enfamil_premium_polvere" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169791 --food-id=food_formula_infantile_enfamil_premium_polvere  --name-it="Formula per lattanti Enfamil Premium (a base di latte), in polvere"  --matrix-id=formula_infantile_enfamil_premium_polvere --matrix-description-it="Formula per lattanti a base di latte vaccino, Enfamil Premium, in polvere non ricostituita"  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw  --is-fortified-folate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formula_infantile_enfamil_premium_polvere"
+"### food_babyfood_yogurt_frutta_cereali_ferro" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170990 --food-id=food_babyfood_yogurt_frutta_cereali_ferro  --name-it="Yogurt per bambini, latte intero, con frutta e cereali misti, arricchito di ferro"  --matrix-id=babyfood_yogurt_frutta_cereali_ferro --matrix-description-it="Yogurt per l'infanzia con frutta e cereali multigrano, arricchito di ferro"  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_frutta_magro  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_yogurt_frutta_cereali_ferro"
+"### food_crocchette_pollo_integrale_school_lunch" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170795 --food-id=food_crocchette_pollo_integrale_school_lunch  --name-it="Crocchette di pollo impanate, cereale integrale, School Lunch"  --matrix-id=crocchette_pollo_integrale_school_lunch --matrix-description-it="Crocchette di pollo impanate con cereale integrale, programma mensa scolastica USA"  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_crocchette_pollo_integrale_school_lunch"
+"### food_pizza_formaggio_integrale_school_lunch" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170792 --food-id=food_pizza_formaggio_integrale_school_lunch  --name-it="Pizza al formaggio, crosta integrale sottile, School Lunch, surgelata e cotta"  --matrix-id=pizza_formaggio_integrale_school_lunch --matrix-description-it="Pizza al formaggio, crosta integrale, programma mensa scolastica USA"  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food  --is-fortified-folate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pizza_formaggio_integrale_school_lunch"
+"### food_pizza_formaggio_surgelata_crosta_regolare" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170317 --food-id=food_pizza_formaggio_surgelata_crosta_regolare  --name-it="Pizza al formaggio, crosta regolare, surgelata, cotta"  --matrix-id=pizza_formaggio_surgelata_regolare --matrix-description-it="Pizza al formaggio, crosta regolare, surgelata e cotta"  --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pizza_formaggio_surgelata_crosta_regolare"
+Write-Host ""
+Write-Host "Finito il lotto 121. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

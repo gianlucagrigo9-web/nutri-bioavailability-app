@@ -1,0 +1,281 @@
+﻿LOTTO 97 APPLICA - 12/21/2026 13:28:57
+### food_cereali_cioccolato_mais_soffiato_glassato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172973 --food-id=food_cereali_cioccolato_mais_soffiato_glassato --name-it=Cereali Mais Soffiato Glassato al Cioccolato --matrix-id=cereali_cioccolato_mais_soffiato_glassato --matrix-description-it=Cereali da colazione pronti, mais soffiato glassato al cioccolato, fortificato --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_cioccolato_mais_soffiato_glassato  fdc_id=172973  matrix_id=cereali_cioccolato_mais_soffiato_glassato  analogia dichiarata=food_cornmeal_degermata_gialla_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172973
+### food_patate_fritte_ristorante_family_style
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169836 --food-id=food_patate_fritte_ristorante_family_style --name-it=Patate Fritte, Ristorante Family Style --matrix-id=patate_fritte_ristorante_family_style --matrix-description-it=Patate fritte a bastoncino, stile ristorante family-style --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food --botanical-family=Solanaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_patate_fritte_ristorante_family_style  fdc_id=169836  matrix_id=patate_fritte_ristorante_family_style  analogia dichiarata=food_patatine_fritte_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 169836
+### food_verdure_noodles_tacchino_babyfood_junior
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172268 --food-id=food_verdure_noodles_tacchino_babyfood_junior --name-it=Alimento per Bambini, Cena Verdure, Noodles e Tacchino, Junior --matrix-id=verdure_noodles_tacchino_babyfood_junior --matrix-description-it=Alimento per l'infanzia (junior), tacchino, noodles e verdure miste, omogeneizzato --baseline-cooking-state=cooked --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_verdure_noodles_tacchino_babyfood_junior  fdc_id=172268  matrix_id=verdure_noodles_tacchino_babyfood_junior  analogia dichiarata=food_tacchino_macinato_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 172268
+### food_verdure_agnello_babyfood_junior
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172262 --food-id=food_verdure_agnello_babyfood_junior --name-it=Alimento per Bambini, Cena Verdure e Agnello, Junior --matrix-id=verdure_agnello_babyfood_junior --matrix-description-it=Alimento per l'infanzia (junior), agnello e verdure miste, omogeneizzato --baseline-cooking-state=cooked --analogy-food-id=food_agnello_macinato_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_verdure_agnello_babyfood_junior  fdc_id=172262  matrix_id=verdure_agnello_babyfood_junior  analogia dichiarata=food_agnello_macinato_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 172262
+### food_pesce_filetto_impanato_fritto_ristorante_family_style
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169846 --food-id=food_pesce_filetto_impanato_fritto_ristorante_family_style --name-it=Filetto di Pesce Impanato e Fritto, Ristorante Family Style --matrix-id=pesce_filetto_impanato_fritto_ristorante_family_style --matrix-description-it=Filetto di pesce impanato o pastellato e fritto, stile ristorante family-style --baseline-cooking-state=fried --analogy-food-id=food_sandwich_pesce_fast_food --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pesce_filetto_impanato_fritto_ristorante_family_style  fdc_id=169846  matrix_id=pesce_filetto_impanato_fritto_ristorante_family_style  analogia dichiarata=food_sandwich_pesce_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 169846
+### food_chili_carne_fagioli_ristorante_family_style
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169028 --food-id=food_chili_carne_fagioli_ristorante_family_style --name-it=Chili con Carne e Fagioli, Ristorante Family Style --matrix-id=chili_carne_fagioli_ristorante_family_style --matrix-description-it=Chili con carne di manzo macinata e fagioli, stile ristorante family-style --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_chili_carne_fagioli_ristorante_family_style  fdc_id=169028  matrix_id=chili_carne_fagioli_ristorante_family_style  analogia dichiarata=food_manzo_spezzatino_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 169028
+### food_hamburger_singolo_patty_regolare_semplice_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170693 --food-id=food_hamburger_singolo_patty_regolare_semplice_fastfood --name-it=Hamburger Singolo, Patty Regolare, Semplice, Fast Food --matrix-id=hamburger_singolo_patty_regolare_semplice_fastfood --matrix-description-it=Hamburger fast food, polpetta regolare singola, senza condimenti aggiuntivi (plain) --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hamburger_singolo_patty_regolare_semplice_fastfood  fdc_id=170693  matrix_id=hamburger_singolo_patty_regolare_semplice_fastfood  analogia dichiarata=food_hamburger_condimenti_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170693
+### food_verdure_pollo_babyfood_junior
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173513 --food-id=food_verdure_pollo_babyfood_junior --name-it=Alimento per Bambini, Cena Verdure e Pollo, Junior --matrix-id=verdure_pollo_babyfood_junior --matrix-description-it=Alimento per l'infanzia (junior), pollo e verdure miste, omogeneizzato --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_verdure_pollo_babyfood_junior  fdc_id=173513  matrix_id=verdure_pollo_babyfood_junior  analogia dichiarata=food_pollo_macinato_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 173513
+### food_hamburger_doppio_grande_condimenti_verdure_maionese_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172080 --food-id=food_hamburger_doppio_grande_condimenti_verdure_maionese_fastfood --name-it=Hamburger Doppio, Patty Grande, con Condimenti, Verdure e Maionese, Fast Food --matrix-id=hamburger_doppio_grande_condimenti_verdure_maionese_fastfood --matrix-description-it=Hamburger fast food, doppia polpetta grande, con condimenti, verdure e maionese --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hamburger_doppio_grande_condimenti_verdure_maionese_fastfood  fdc_id=172080  matrix_id=hamburger_doppio_grande_condimenti_verdure_maionese_fastfood  analogia dichiarata=food_hamburger_condimenti_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 172080
+### food_cereali_cream_of_rice_dry
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173900 --food-id=food_cereali_cream_of_rice_dry --name-it=Cereali CREAM OF RICE, Secco --matrix-id=cereali_cream_of_rice_dry --matrix-description-it=Farina di riso per cereali caldi da colazione, non cotta --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_cream_of_rice_dry  fdc_id=173900  matrix_id=cereali_cream_of_rice_dry  analogia dichiarata=food_farina_di_riso_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173900
+### food_cereali_cream_of_wheat_1min_dry
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173010 --food-id=food_cereali_cream_of_wheat_1min_dry --name-it=Cereali CREAM OF WHEAT, Cottura Rapida 1 Minuto, Secco --matrix-id=cereali_cream_of_wheat_1min_dry --matrix-description-it=Farina di grano per cereali caldi da colazione, formulazione a cottura rapida (1 minuto), non cotta --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_cream_of_wheat_1min_dry  fdc_id=173010  matrix_id=cereali_cream_of_wheat_1min_dry  analogia dichiarata=food_farina_frumento_00_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173010
+### food_manzo_verdure_babyfood_strained
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173494 --food-id=food_manzo_verdure_babyfood_strained --name-it=Alimento per Bambini, Cena Verdure e Manzo, Omogeneizzato --matrix-id=manzo_verdure_babyfood_strained --matrix-description-it=Alimento per l'infanzia omogeneizzato (strained), manzo e verdure miste --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_manzo_verdure_babyfood_strained  fdc_id=173494  matrix_id=manzo_verdure_babyfood_strained  analogia dichiarata=food_manzo_spezzatino_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 173494
+### food_pollo_impanato_fingers_ristorante_bambini
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169837 --food-id=food_pollo_impanato_fingers_ristorante_bambini --name-it=Pollo Impanato a Bastoncini (Chicken Fingers), Menu Bambini, Ristorante --matrix-id=pollo_impanato_fingers_ristorante_bambini --matrix-description-it=Bastoncini di pollo impanati e fritti, porzione da menu bambini, stile ristorante family-style --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_impanato_fingers_ristorante_bambini  fdc_id=169837  matrix_id=pollo_impanato_fingers_ristorante_bambini  analogia dichiarata=food_pollo_carne_chiara_pelle_pastellata_fritta
+
+ERRORE: HTTP 404 da FDC per FDC ID 169837
+### food_hamburger_grande_patty_singola_condimenti_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170710 --food-id=food_hamburger_grande_patty_singola_condimenti_fastfood --name-it=Hamburger Grande, Patty Singola, con Condimenti, Fast Food --matrix-id=hamburger_grande_patty_singola_condimenti_fastfood --matrix-description-it=Hamburger fast food, polpetta grande singola, con condimenti (ketchup, senape, sottaceti) --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_hamburger_grande_patty_singola_condimenti_fastfood  fdc_id=170710  matrix_id=hamburger_grande_patty_singola_condimenti_fastfood  analogia dichiarata=food_hamburger_condimenti_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170710
+### food_riso_alla_messicana_ristorante
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167665 --food-id=food_riso_alla_messicana_ristorante --name-it=Riso alla Messicana, Ristorante --matrix-id=riso_alla_messicana_ristorante --matrix-description-it=Riso condito stile ristorante messicano/Tex-Mex, con pomodoro e spezie (Spanish rice) --baseline-cooking-state=cooked --analogy-food-id=food_riso_bianco_arricchito_cotto --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_riso_alla_messicana_ristorante  fdc_id=167665  matrix_id=riso_alla_messicana_ristorante  analogia dichiarata=food_riso_bianco_arricchito_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 167665
+### food_sandwich_pollo_grigliato_bacon_pomodoro_formaggio_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170752 --food-id=food_sandwich_pollo_grigliato_bacon_pomodoro_formaggio_fastfood --name-it=Panino Pollo Grigliato, Bacon, Pomodoro e Formaggio Fast Food --matrix-id=sandwich_pollo_grigliato_bacon_pomodoro_formaggio_fastfood --matrix-description-it=Club sandwich con pollo grigliato, bacon, pomodoro, formaggio, lattuga e maionese, stile fast food --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_sandwich_pollo_grigliato_bacon_pomodoro_formaggio_fastfood  fdc_id=170752  matrix_id=sandwich_pollo_grigliato_bacon_pomodoro_formaggio_fastfood  analogia dichiarata=food_panino_pollo_crispy_lattuga_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170752
+### food_tacchino_riso_verdure_babyfood_toddler
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172286 --food-id=food_tacchino_riso_verdure_babyfood_toddler --name-it=Alimento per Bambini, Cena Tacchino Riso e Verdure, Toddler --matrix-id=tacchino_riso_verdure_babyfood_toddler --matrix-description-it=Alimento per l'infanzia (toddler), tacchino, riso e verdure miste, omogeneizzato --baseline-cooking-state=cooked --analogy-food-id=food_tacchino_macinato_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_tacchino_riso_verdure_babyfood_toddler  fdc_id=172286  matrix_id=tacchino_riso_verdure_babyfood_toddler  analogia dichiarata=food_tacchino_macinato_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 172286
+### food_cereali_malt_o_meal_maple_brown_sugar_dry
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172999 --food-id=food_cereali_malt_o_meal_maple_brown_sugar_dry --name-it=Cereali MALT-O-MEAL, Zucchero d'Acero e Zucchero di Canna, Secco --matrix-id=cereali_malt_o_meal_maple_brown_sugar_dry --matrix-description-it=Cereale caldo da colazione a base di farina di grano, aromatizzato zucchero d'acero e zucchero di canna, marchio Malt-O-Meal, non cotto --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_malt_o_meal_maple_brown_sugar_dry  fdc_id=172999  matrix_id=cereali_malt_o_meal_maple_brown_sugar_dry  analogia dichiarata=food_farina_frumento_00_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172999
+### food_mela_patata_dolce_babyfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170952 --food-id=food_mela_patata_dolce_babyfood --name-it=Babyfood, Frutta e Verdura, Mela e Patata Dolce --matrix-id=mela_patata_dolce_babyfood --matrix-description-it=Omogeneizzato per bambini, frutta e verdura, mela e patata dolce --baseline-cooking-state=cooked --analogy-food-id=food_patata_dolce_cotta --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mela_patata_dolce_babyfood  fdc_id=170952  matrix_id=mela_patata_dolce_babyfood  analogia dichiarata=food_patata_dolce_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 170952
+### food_spaghetti_polpette_ristorante_family_style
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169029 --food-id=food_spaghetti_polpette_ristorante_family_style --name-it=Spaghetti con Polpette, Ristorante Family Style --matrix-id=spaghetti_polpette_ristorante_family_style --matrix-description-it=Spaghetti al pomodoro con polpette di carne, ristorante in stile familiare --baseline-cooking-state=cooked --analogy-food-id=food_manzo_spezzatino_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_spaghetti_polpette_ristorante_family_style  fdc_id=169029  matrix_id=spaghetti_polpette_ristorante_family_style  analogia dichiarata=food_manzo_spezzatino_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 169029
+### food_gamberi_impanati_fritti_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172037 --food-id=food_gamberi_impanati_fritti_fastfood --name-it=Gamberi Impanati e Fritti, Fast Food --matrix-id=gamberi_impanati_fritti_fastfood --matrix-description-it=Gamberi impanati e fritti, voce generica fast food USDA --baseline-cooking-state=fried --analogy-food-id=food_gamberi_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gamberi_impanati_fritti_fastfood  fdc_id=172037  matrix_id=gamberi_impanati_fritti_fastfood  analogia dichiarata=food_gamberi_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172037
+### food_barretta_cereali_fortificata_frutta_babyfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171388 --food-id=food_barretta_cereali_fortificata_frutta_babyfood --name-it=Babyfood, Barretta di Cereali Fortificata, Ripieno di Frutta --matrix-id=barretta_cereali_fortificata_frutta_babyfood --matrix-description-it=Barretta di cereali fortificata per bambini, con ripieno di frutta --baseline-cooking-state=raw --analogy-food-id=food_farina_frumento_00_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_barretta_cereali_fortificata_frutta_babyfood  fdc_id=171388  matrix_id=barretta_cereali_fortificata_frutta_babyfood  analogia dichiarata=food_farina_frumento_00_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171388
+### food_gamberi_impanati_fritti_ristorante_family_style
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169838 --food-id=food_gamberi_impanati_fritti_ristorante_family_style --name-it=Gamberi Impanati e Fritti, Ristorante Family Style --matrix-id=gamberi_impanati_fritti_ristorante_family_style --matrix-description-it=Gamberi impanati e fritti, ristorante in stile familiare --baseline-cooking-state=fried --analogy-food-id=food_gamberi_raw --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gamberi_impanati_fritti_ristorante_family_style  fdc_id=169838  matrix_id=gamberi_impanati_fritti_ristorante_family_style  analogia dichiarata=food_gamberi_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169838
+### food_patate_hashbrown_tonde_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173273 --food-id=food_patate_hashbrown_tonde_fastfood --name-it=Patate Hash Brown, Pezzi Tondi o Polpetta, Fast Food --matrix-id=patate_hashbrown_tonde_fastfood --matrix-description-it=Patate grattugiate e fritte in pezzi tondi o a forma di polpetta (hash browns), fast food --baseline-cooking-state=fried --analogy-food-id=food_patate_hash_brown_surgelate_padella --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_patate_hashbrown_tonde_fastfood  fdc_id=173273  matrix_id=patate_hashbrown_tonde_fastfood  analogia dichiarata=food_patate_hash_brown_surgelate_padella
+
+ERRORE: HTTP 404 da FDC per FDC ID 173273
+### food_cereali_cream_of_wheat_regular_10min_cotto_salato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173915 --food-id=food_cereali_cream_of_wheat_regular_10min_cotto_salato --name-it=Cereali CREAM OF WHEAT, Cottura Regolare 10 Minuti, Cotto con Acqua e Sale --matrix-id=cereali_cream_of_wheat_regular_10min_cotto_salato --matrix-description-it=Farina di grano per cereali caldi da colazione, formulazione a cottura regolare (10 minuti), cotta con acqua e sale --baseline-cooking-state=cooked --analogy-food-id=food_farina_frumento_00_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_cream_of_wheat_regular_10min_cotto_salato  fdc_id=173915  matrix_id=cereali_cream_of_wheat_regular_10min_cotto_salato  analogia dichiarata=food_farina_frumento_00_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173915
+### food_verdure_noodles_pollo_babyfood_strained
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173499 --food-id=food_verdure_noodles_pollo_babyfood_strained --name-it=Babyfood, Cena Verdure Noodles e Pollo, Omogeneizzato --matrix-id=verdure_noodles_pollo_babyfood_strained --matrix-description-it=Omogeneizzato per bambini, cena a base di verdure, pasta e pollo, consistenza omogeneizzata --baseline-cooking-state=cooked --analogy-food-id=food_pollo_macinato_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_verdure_noodles_pollo_babyfood_strained  fdc_id=173499  matrix_id=verdure_noodles_pollo_babyfood_strained  analogia dichiarata=food_pollo_macinato_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 173499
+### food_patata_purea_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170699 --food-id=food_patata_purea_fastfood --name-it=Patate, Pur├¿, Fast Food --matrix-id=patata_purea_fastfood --matrix-description-it=Patate schiacciate a pur├¿, preparazione fast food --baseline-cooking-state=cooked --analogy-food-id=food_patata_purea_casalinga_latte_burro --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_patata_purea_fastfood  fdc_id=170699  matrix_id=patata_purea_fastfood  analogia dichiarata=food_patata_purea_casalinga_latte_burro
+
+ERRORE: HTTP 404 da FDC per FDC ID 170699
+### food_maccheroni_formaggio_ristorante_bambini
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169839 --food-id=food_maccheroni_formaggio_ristorante_bambini --name-it=Maccheroni al Formaggio, Ristorante Family Style, Menu Bambini --matrix-id=maccheroni_formaggio_ristorante_bambini --matrix-description-it=Maccheroni al formaggio, ristorante in stile familiare, porzione menu bambini --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_maccheroni_formaggio_ristorante_bambini  fdc_id=169839  matrix_id=maccheroni_formaggio_ristorante_bambini  analogia dichiarata=food_formaggio_cheddar_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169839

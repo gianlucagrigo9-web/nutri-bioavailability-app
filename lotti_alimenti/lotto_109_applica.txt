@@ -1,0 +1,94 @@
+﻿# LOTTO 109 (serie 8, lotto 14 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_109_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 109 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_caffe_filtro_decaffeinato_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171889 --food-id=food_caffe_filtro_decaffeinato_raw  --name-it="Caffè Filtro Decaffeinato"  --matrix-id=caffe_filtro_decaffeinato --matrix-description-it="Caffè filtro, preparato con acqua di rubinetto, decaffeinato"  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw  --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caffe_filtro_decaffeinato_raw"
+"### food_caffe_decaffeinato_istantaneo_polvere" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174133 --food-id=food_caffe_decaffeinato_istantaneo_polvere  --name-it="Caffè Istantaneo Decaffeinato, in Polvere"  --matrix-id=caffe_decaffeinato_istantaneo_polvere --matrix-description-it="Caffè istantaneo decaffeinato, in polvere"  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caffe_decaffeinato_istantaneo_polvere"
+"### food_caffe_cicoria_istantaneo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174134 --food-id=food_caffe_cicoria_istantaneo  --name-it="Caffè Istantaneo con Cicoria"  --matrix-id=caffe_cicoria_istantaneo --matrix-description-it="Caffè istantaneo con cicoria"  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caffe_cicoria_istantaneo"
+"### food_cracker_salino_saltine" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172746 --food-id=food_cracker_salino_saltine  --name-it="Cracker Salati tipo Saltine (incl. Oyster/Soda)"  --matrix-id=cracker_salino_saltine --matrix-description-it="Cracker salati tipo saltine (incl. oyster, soda, soup)"  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_salino_saltine"
+"### food_caffe_espresso_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171891 --food-id=food_caffe_espresso_raw  --name-it="Caffè Espresso (preparazione da bar)"  --matrix-id=caffe_espresso --matrix-description-it="Caffè espresso, preparazione da bar"  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw  --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caffe_espresso_raw"
+"### food_cracker_segale_wafer" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172744 --food-id=food_cracker_segale_wafer  --name-it="Cracker Wafer di Segale, Semplice"  --matrix-id=cracker_segale_wafer --matrix-description-it="Cracker wafer di segale, semplice"  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_integrale_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_segale_wafer"
+"### food_caffe_filtro_breakfast_blend_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171881 --food-id=food_caffe_filtro_breakfast_blend_raw  --name-it="Caffè Filtro, Tostatura Breakfast Blend"  --matrix-id=caffe_filtro_breakfast_blend --matrix-description-it="Caffè filtro, tostatura breakfast blend"  --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw  --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caffe_filtro_breakfast_blend_raw"
+"### food_cracker_segale_farcito_formaggio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172743 --food-id=food_cracker_segale_farcito_formaggio  --name-it="Cracker Sandwich al Formaggio, tipo Segale"  --matrix-id=cracker_segale_farcito_formaggio --matrix-description-it="Cracker sandwich con farcitura al formaggio, tipo segale"  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_segale_farcito_formaggio"
+"### food_fetta_biscottata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174981 --food-id=food_fetta_biscottata  --name-it="Fetta Biscottata (Rusk Toast)"  --matrix-id=fetta_biscottata --matrix-description-it="Fetta biscottata (rusk toast)"  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_fetta_biscottata"
+"### food_cracker_multicereali_classico" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171838 --food-id=food_cracker_multicereali_classico  --name-it="Cracker Multicereali, Classico"  --matrix-id=cracker_multicereali_classico --matrix-description-it="Cracker multicereali, classico (con glutine)"  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_multicereali_classico"
+"### food_bevanda_cereali_orzo_polvere" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174138 --food-id=food_bevanda_cereali_orzo_polvere  --name-it="Surrogato di Caffè, Bevanda di Cereali, in Polvere"  --matrix-id=bevanda_cereali_orzo_polvere --matrix-description-it="Surrogato di caffè, bevanda di cereali tostati, in polvere"  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_cereali_orzo_polvere"
+"### food_cracker_al_latte" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174980 --food-id=food_cracker_al_latte  --name-it="Cracker al Latte"  --matrix-id=cracker_al_latte --matrix-description-it="Cracker al latte"  --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_al_latte"
+"### food_bevanda_cocco_zuccherata_fortificata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174116 --food-id=food_bevanda_cocco_zuccherata_fortificata  --name-it="Bevanda di Cocco, Zuccherata, Fortificata con Calcio e Vitamine A/B12/D2"  --matrix-id=bevanda_cocco_zuccherata_fortificata --matrix-description-it="Bevanda di cocco, zuccherata, fortificata con calcio e vitamine A, B12, D2"  --baseline-cooking-state=raw --analogy-food-id=food_latte_di_cocco_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_cocco_zuccherata_fortificata"
+"### food_cacao_aspartame_senza_zucchero_bevanda" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175092 --food-id=food_cacao_aspartame_senza_zucchero_bevanda  --name-it="Cacao in Polvere con Aspartame, Senza Zucchero, Bevanda Pronta"  --matrix-id=cacao_aspartame_senza_zucchero_bevanda --matrix-description-it="Cacao in polvere con aspartame, senza zucchero, bevanda pronta preparata con acqua"  --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_polvere_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cacao_aspartame_senza_zucchero_bevanda"
+"### food_melba_toast_grano" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174979 --food-id=food_melba_toast_grano  --name-it="Melba Toast, Grano"  --matrix-id=melba_toast_grano --matrix-description-it="Melba toast, grano"  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_melba_toast_grano"
+"### food_melba_toast_segale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174978 --food-id=food_melba_toast_segale  --name-it="Melba Toast, Segale (incl. Pumpernickel)"  --matrix-id=melba_toast_segale --matrix-description-it="Melba toast, segale (incl. pumpernickel)"  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_integrale_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_melba_toast_segale"
+"### food_bevanda_agrumi_diluita_pronta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171913 --food-id=food_bevanda_agrumi_diluita_pronta  --name-it="Bevanda di Agrumi, Pronta da Bere (diluita con acqua)"  --matrix-id=bevanda_agrumi_diluita_pronta --matrix-description-it="Bevanda di agrumi, concentrato congelato diluito con acqua, pronto da bere"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw  --botanical-family=Rutaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_agrumi_diluita_pronta"
+"### food_bevanda_agrumi_concentrata_congelata" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171912 --food-id=food_bevanda_agrumi_concentrata_congelata  --name-it="Bevanda di Agrumi, Concentrato Congelato (da diluire)"  --matrix-id=bevanda_agrumi_concentrata_congelata --matrix-description-it="Bevanda di agrumi, concentrato congelato, da diluire con acqua"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw  --botanical-family=Rutaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_agrumi_concentrata_congelata"
+"### food_matzo_integrale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172742 --food-id=food_matzo_integrale  --name-it="Cracker Matzo, Integrale"  --matrix-id=matzo_integrale --matrix-description-it="Cracker matzo, integrale"  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_matzo_integrale"
+"### food_gelato_vaniglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167575 --food-id=food_gelato_vaniglia  --name-it="Gelato alla Vaniglia"  --matrix-id=gelato_vaniglia --matrix-description-it="Gelato alla vaniglia"  --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gelato_vaniglia"
+"### food_gelato_fragola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168810 --food-id=food_gelato_fragola  --name-it="Gelato alla Fragola"  --matrix-id=gelato_fragola --matrix-description-it="Gelato alla fragola"  --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gelato_fragola"
+"### food_gelato_cioccolato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168136 --food-id=food_gelato_cioccolato  --name-it="Gelato al Cioccolato, Ricco"  --matrix-id=gelato_cioccolato --matrix-description-it="Gelato al cioccolato, ricco"  --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gelato_cioccolato"
+"### food_bevanda_mirtillo_rosso_mela" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174140 --food-id=food_bevanda_mirtillo_rosso_mela  --name-it="Bevanda di Mirtillo Rosso e Mela, in Bottiglia"  --matrix-id=bevanda_mirtillo_rosso_mela --matrix-description-it="Bevanda di mirtillo rosso e mela, in bottiglia"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_mirtillo_rosso_mela"
+"### food_bevanda_caffe_latte_pronta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171880 --food-id=food_bevanda_caffe_latte_pronta  --name-it="Bevanda al Caffè e Latte, Pronta da Bere, Dolcificata"  --matrix-id=bevanda_caffe_latte_pronta --matrix-description-it="Bevanda al caffe e latte, pronta da bere, dolcificata"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_parzialmente_scremato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_caffe_latte_pronta"
+"### food_caffe_solubile_cicoria" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171897 --food-id=food_caffe_solubile_cicoria  --name-it="Caffè Istantaneo con Cicoria"  --matrix-id=caffe_solubile_cicoria --matrix-description-it="Caffe istantaneo in polvere, con cicoria"  --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caffe_solubile_cicoria"
+"### food_caffe_solubile_diluito" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174130 --food-id=food_caffe_solubile_diluito  --name-it="Caffè Istantaneo, Diluito (preparato con acqua)"  --matrix-id=caffe_solubile_diluito --matrix-description-it="Caffe istantaneo, diluito in acqua"  --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw  --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caffe_solubile_diluito"
+"### food_cracker_biscotti_acqua" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171856 --food-id=food_cracker_biscotti_acqua  --name-it="Cracker Biscotti all'Acqua"  --matrix-id=cracker_biscotti_acqua --matrix-description-it="Cracker biscotti all acqua (water biscuits)"  --baseline-cooking-state=baked --analogy-food-id=food_farina_bianca_arricchita_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_biscotti_acqua"
+"### food_cracker_toast_sottile" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171854 --food-id=food_cracker_toast_sottile  --name-it="Cracker Toast Sottili, a Basso Contenuto di Sodio"  --matrix-id=cracker_toast_sottile --matrix-description-it="Cracker toast sottili (segale, frumento, farina bianca), a basso contenuto di sodio"  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_raw  --botanical-family=Poaceae --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cracker_toast_sottile"
+Write-Host ""
+Write-Host "Finito il lotto 109. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

@@ -1,0 +1,281 @@
+﻿LOTTO 118 APPLICA - 12/21/2026 13:53:14
+### food_pollo_arancia_ristorante_cinese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167679 --food-id=food_pollo_arancia_ristorante_cinese --name-it=Pollo all'Arancia, Ristorante Cinese --matrix-id=pollo_arancia_ristorante_cinese --matrix-description-it=Pollo pastellato fritto in salsa all'arancia, stile ristorante cinese --baseline-cooking-state=fried --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_arancia_ristorante_cinese  fdc_id=167679  matrix_id=pollo_arancia_ristorante_cinese  analogia dichiarata=food_pollo_carne_chiara_pelle_pastellata_fritta
+
+ERRORE: HTTP 404 da FDC per FDC ID 167679
+### food_cereali_cocoa_bumpers_quaker
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174634 --food-id=food_cereali_cocoa_bumpers_quaker --name-it=Cereali QUAKER MOTHER'S Cocoa Bumpers --matrix-id=cereali_cocoa_bumpers_quaker --matrix-description-it=Cereali da colazione pronti, QUAKER MOTHER'S Cocoa Bumpers --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_cocoa_bumpers_quaker  fdc_id=174634  matrix_id=cereali_cocoa_bumpers_quaker  analogia dichiarata=food_fiocchi_di_avena_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174634
+### food_cereali_peanut_butter_bumpers_quaker
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172985 --food-id=food_cereali_peanut_butter_bumpers_quaker --name-it=Cereali QUAKER MOTHER'S Peanut Butter Bumpers --matrix-id=cereali_peanut_butter_bumpers_quaker --matrix-description-it=Cereali da colazione pronti, QUAKER MOTHER'S Peanut Butter Bumpers --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_peanut_butter_bumpers_quaker  fdc_id=172985  matrix_id=cereali_peanut_butter_bumpers_quaker  analogia dichiarata=food_fiocchi_di_avena_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172985
+### food_cereali_life_maple_brown_sugar_quaker
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174659 --food-id=food_cereali_life_maple_brown_sugar_quaker --name-it=Cereali QUAKER LIFE, Acero e Zucchero di Canna --matrix-id=cereali_life_maple_brown_sugar_quaker --matrix-description-it=Cereali da colazione pronti, QUAKER LIFE gusto Maple Brown Sugar, fortificati --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_life_maple_brown_sugar_quaker  fdc_id=174659  matrix_id=cereali_life_maple_brown_sugar_quaker  analogia dichiarata=food_fiocchi_di_avena_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174659
+### food_cereali_toasted_oat_bran_quaker
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172986 --food-id=food_cereali_toasted_oat_bran_quaker --name-it=Cereali QUAKER MOTHER'S Toasted Oat Bran --matrix-id=cereali_toasted_oat_bran_quaker --matrix-description-it=Cereali da colazione pronti, QUAKER MOTHER'S Toasted Oat Bran --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_toasted_oat_bran_quaker  fdc_id=172986  matrix_id=cereali_toasted_oat_bran_quaker  analogia dichiarata=food_fiocchi_di_avena_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172986
+### food_cereali_graham_bumpers_quaker
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174633 --food-id=food_cereali_graham_bumpers_quaker --name-it=Cereali QUAKER MOTHER'S Graham Bumpers --matrix-id=cereali_graham_bumpers_quaker --matrix-description-it=Cereali da colazione pronti, QUAKER MOTHER'S Graham Bumpers --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_graham_bumpers_quaker  fdc_id=174633  matrix_id=cereali_graham_bumpers_quaker  analogia dichiarata=food_fiocchi_di_avena_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174633
+### food_cereali_cinnamon_oat_crunch_quaker
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174632 --food-id=food_cereali_cinnamon_oat_crunch_quaker --name-it=Cereali QUAKER MOTHER'S Cinnamon Oat Crunch --matrix-id=cereali_cinnamon_oat_crunch_quaker --matrix-description-it=Cereali da colazione pronti, QUAKER MOTHER'S Cinnamon Oat Crunch --baseline-cooking-state=cooked --analogy-food-id=food_fiocchi_di_avena_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_cinnamon_oat_crunch_quaker  fdc_id=174632  matrix_id=cereali_cinnamon_oat_crunch_quaker  analogia dichiarata=food_fiocchi_di_avena_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174632
+### food_quesadilla_formaggio_ontheborder
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169034 --food-id=food_quesadilla_formaggio_ontheborder --name-it=Quesadilla al Formaggio, ON THE BORDER --matrix-id=quesadilla_formaggio_ontheborder --matrix-description-it=Quesadilla di formaggio, catena ristorante ON THE BORDER --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_messicano_misto --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_quesadilla_formaggio_ontheborder  fdc_id=169034  matrix_id=quesadilla_formaggio_ontheborder  analogia dichiarata=food_formaggio_messicano_misto
+
+ERRORE: HTTP 404 da FDC per FDC ID 169034
+### food_grissino_morbido_aglio_parmigiano_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170788 --food-id=food_grissino_morbido_aglio_parmigiano_fastfood --name-it=Grissino Morbido Fast Food, Aglio e Parmigiano --matrix-id=grissino_morbido_aglio_parmigiano_fastfood --matrix-description-it=Grissino morbido da fast food, preparato con aglio e formaggio parmigiano --baseline-cooking-state=cooked --analogy-food-id=food_formaggio_parmesan_grattugiato_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_grissino_morbido_aglio_parmigiano_fastfood  fdc_id=170788  matrix_id=grissino_morbido_aglio_parmigiano_fastfood  analogia dichiarata=food_formaggio_parmesan_grattugiato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 170788
+### food_pollo_chow_mein_ristorante_cinese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168083 --food-id=food_pollo_chow_mein_ristorante_cinese --name-it=Pollo Chow Mein, Ristorante Cinese --matrix-id=pollo_chow_mein_ristorante_cinese --matrix-description-it=Pollo con noodles e verdure saltati, stile ristorante cinese (chow mein) --baseline-cooking-state=cooked --analogy-food-id=food_pollo_tipo_stewing_carne_cotta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_chow_mein_ristorante_cinese  fdc_id=168083  matrix_id=pollo_chow_mein_ristorante_cinese  analogia dichiarata=food_pollo_tipo_stewing_carne_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 168083
+### food_biscuit_uovo_salsiccia_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172028 --food-id=food_biscuit_uovo_salsiccia_fastfood --name-it=Biscuit Fast Food con Uovo e Salsiccia --matrix-id=biscuit_uovo_salsiccia_fastfood --matrix-description-it=Biscuit da colazione fast food con uovo e salsiccia --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_biscuit_uovo_salsiccia_fastfood  fdc_id=172028  matrix_id=biscuit_uovo_salsiccia_fastfood  analogia dichiarata=food_biscuit_pollo_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 172028
+### food_pollo_verdure_ristorante_cinese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167678 --food-id=food_pollo_verdure_ristorante_cinese --name-it=Pollo e Verdure, Ristorante Cinese --matrix-id=pollo_verdure_ristorante_cinese --matrix-description-it=Pollo saltato con verdure miste, stile ristorante cinese --baseline-cooking-state=cooked --analogy-food-id=food_pollo_tipo_stewing_carne_cotta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_verdure_ristorante_cinese  fdc_id=167678  matrix_id=pollo_verdure_ristorante_cinese  analogia dichiarata=food_pollo_tipo_stewing_carne_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 167678
+### food_panino_pollo_grigliato_lattuga_pomodoro_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170368 --food-id=food_panino_pollo_grigliato_lattuga_pomodoro_fastfood --name-it=Panino Pollo Grigliato Fast Food, Lattuga e Pomodoro --matrix-id=panino_pollo_grigliato_lattuga_pomodoro_fastfood --matrix-description-it=Panino con filetto di pollo grigliato, lattuga, pomodoro e salsa, stile fast food --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_crispy_lattuga_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_pollo_grigliato_lattuga_pomodoro_fastfood  fdc_id=170368  matrix_id=panino_pollo_grigliato_lattuga_pomodoro_fastfood  analogia dichiarata=food_panino_pollo_crispy_lattuga_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170368
+### food_cheeseburger_doppio_condimenti_mayo_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172083 --food-id=food_cheeseburger_doppio_condimenti_mayo_fastfood --name-it=Cheeseburger Doppio Fast Food, Condimenti e Maionese --matrix-id=cheeseburger_doppio_condimenti_mayo_fastfood --matrix-description-it=Cheeseburger fast food, doppia patty grande, con condimenti, verdure e maionese --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cheeseburger_doppio_condimenti_mayo_fastfood  fdc_id=172083  matrix_id=cheeseburger_doppio_condimenti_mayo_fastfood  analogia dichiarata=food_hamburger_condimenti_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 172083
+### food_cereali_king_vitaman_quaker
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173890 --food-id=food_cereali_king_vitaman_quaker --name-it=Cereali QUAKER King Vitaman --matrix-id=cereali_king_vitaman_quaker --matrix-description-it=Cereali da colazione pronti, marchio Quaker King Vitaman, fortificati --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_king_vitaman_quaker  fdc_id=173890  matrix_id=cereali_king_vitaman_quaker  analogia dichiarata=food_cornmeal_degermata_gialla_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173890
+### food_involtini_primavera_ristorante_cinese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167667 --food-id=food_involtini_primavera_ristorante_cinese --name-it=Involtini Primavera Assortiti, Ristorante Cinese --matrix-id=involtini_primavera_ristorante_cinese --matrix-description-it=Involtini primavera (egg rolls) assortiti da ristorante cinese, fritti --baseline-cooking-state=cooked --analogy-food-id=food_pollo_carne_chiara_pelle_pastellata_fritta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_involtini_primavera_ristorante_cinese  fdc_id=167667  matrix_id=involtini_primavera_ristorante_cinese  analogia dichiarata=food_pollo_carne_chiara_pelle_pastellata_fritta
+
+ERRORE: HTTP 404 da FDC per FDC ID 167667
+### food_biscuit_fastfood_semplice
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170302 --food-id=food_biscuit_fastfood_semplice --name-it=Biscuit Fast Food Semplice --matrix-id=biscuit_fastfood_semplice --matrix-description-it=Biscuit da colazione fast food, semplice, senza farcitura --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_biscuit_fastfood_semplice  fdc_id=170302  matrix_id=biscuit_fastfood_semplice  analogia dichiarata=food_biscuit_pollo_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170302
+### food_pollo_sesamo_ristorante_cinese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168087 --food-id=food_pollo_sesamo_ristorante_cinese --name-it=Pollo al Sesamo, Ristorante Cinese --matrix-id=pollo_sesamo_ristorante_cinese --matrix-description-it=Pollo al sesamo da ristorante cinese --baseline-cooking-state=cooked --analogy-food-id=food_pollo_tipo_stewing_carne_chiara_cotta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_sesamo_ristorante_cinese  fdc_id=168087  matrix_id=pollo_sesamo_ristorante_cinese  analogia dichiarata=food_pollo_tipo_stewing_carne_chiara_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 168087
+### food_biscuit_uovo_prosciutto_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173267 --food-id=food_biscuit_uovo_prosciutto_fastfood --name-it=Biscuit Fast Food con Uovo e Prosciutto --matrix-id=biscuit_uovo_prosciutto_fastfood --matrix-description-it=Biscuit da colazione fast food con uovo e prosciutto --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_biscuit_uovo_prosciutto_fastfood  fdc_id=173267  matrix_id=biscuit_uovo_prosciutto_fastfood  analogia dichiarata=food_biscuit_pollo_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 173267
+### food_cereali_oatmeal_squares_quaker
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174622 --food-id=food_cereali_oatmeal_squares_quaker --name-it=Cereali QUAKER Oatmeal Squares --matrix-id=cereali_oatmeal_squares_quaker --matrix-description-it=Cereali da colazione pronti, marchio Quaker, quadrotti di avena --baseline-cooking-state=raw --analogy-food-id=food_cornmeal_degermata_gialla_arricchita_raw --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_oatmeal_squares_quaker  fdc_id=174622  matrix_id=cereali_oatmeal_squares_quaker  analogia dichiarata=food_cornmeal_degermata_gialla_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174622
+### food_biscuit_uovo_formaggio_pancetta_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172029 --food-id=food_biscuit_uovo_formaggio_pancetta_fastfood --name-it=Biscuit Fast Food con Uovo, Formaggio e Pancetta --matrix-id=biscuit_uovo_formaggio_pancetta_fastfood --matrix-description-it=Biscuit da colazione fast food con uovo, formaggio e pancetta --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_biscuit_uovo_formaggio_pancetta_fastfood  fdc_id=172029  matrix_id=biscuit_uovo_formaggio_pancetta_fastfood  analogia dichiarata=food_biscuit_pollo_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 172029
+### food_gamberi_verdure_ristorante_cinese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168080 --food-id=food_gamberi_verdure_ristorante_cinese --name-it=Gamberi e Verdure, Ristorante Cinese --matrix-id=gamberi_verdure_ristorante_cinese --matrix-description-it=Gamberi e verdure da ristorante cinese --baseline-cooking-state=cooked --analogy-food-id=food_gambero_di_fiume_cotto --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gamberi_verdure_ristorante_cinese  fdc_id=168080  matrix_id=gamberi_verdure_ristorante_cinese  analogia dichiarata=food_gambero_di_fiume_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 168080
+### food_pollo_agrodolce_ristorante_cinese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168081 --food-id=food_pollo_agrodolce_ristorante_cinese --name-it=Pollo in Agrodolce, Ristorante Cinese --matrix-id=pollo_agrodolce_ristorante_cinese --matrix-description-it=Pollo in agrodolce da ristorante cinese --baseline-cooking-state=cooked --analogy-food-id=food_pollo_tipo_stewing_carne_chiara_cotta --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pollo_agrodolce_ristorante_cinese  fdc_id=168081  matrix_id=pollo_agrodolce_ristorante_cinese  analogia dichiarata=food_pollo_tipo_stewing_carne_chiara_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 168081
+### food_cereali_granola_naturale_miele_uvetta_quaker
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172975 --food-id=food_cereali_granola_naturale_miele_uvetta_quaker --name-it=Granola QUAKER 100% Naturale, Avena, Grano, Miele e Uvetta --matrix-id=cereali_granola_naturale_miele_uvetta_quaker --matrix-description-it=Granola da colazione pronta, marchio Quaker, avena/grano/miele/uvetta --baseline-cooking-state=raw --analogy-food-id=food_farina_di_avena_raw --botanical-family=Poaceae --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereali_granola_naturale_miele_uvetta_quaker  fdc_id=172975  matrix_id=cereali_granola_naturale_miele_uvetta_quaker  analogia dichiarata=food_farina_di_avena_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172975
+### food_burrito_colazione_uovo_formaggio_salsiccia_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170787 --food-id=food_burrito_colazione_uovo_formaggio_salsiccia_fastfood --name-it=Burrito da Colazione Fast Food, Uovo, Formaggio e Salsiccia --matrix-id=burrito_colazione_uovo_formaggio_salsiccia_fastfood --matrix-description-it=Burrito da colazione fast food con uovo, formaggio e salsiccia --baseline-cooking-state=cooked --analogy-food-id=food_biscuit_pollo_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_burrito_colazione_uovo_formaggio_salsiccia_fastfood  fdc_id=170787  matrix_id=burrito_colazione_uovo_formaggio_salsiccia_fastfood  analogia dichiarata=food_biscuit_pollo_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170787
+### food_chow_mein_verdure_senza_carne_ristorante_cinese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168084 --food-id=food_chow_mein_verdure_senza_carne_ristorante_cinese --name-it=Chow Mein di Sole Verdure, Ristorante Cinese --matrix-id=chow_mein_verdure_senza_carne_ristorante_cinese --matrix-description-it=Chow mein da ristorante cinese, sole verdure, senza carne ne noodle --baseline-cooking-state=cooked --analogy-food-id=food_cavolo_cinese_cotto --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_chow_mein_verdure_senza_carne_ristorante_cinese  fdc_id=168084  matrix_id=chow_mein_verdure_senza_carne_ristorante_cinese  analogia dichiarata=food_cavolo_cinese_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 168084
+### food_babyfood_yogurt_pesca
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168133 --food-id=food_babyfood_yogurt_pesca --name-it=Omogeneizzato Yogurt alla Pesca, Dessert --matrix-id=babyfood_yogurt_pesca --matrix-description-it=Omogeneizzato per bambini, dessert a base di yogurt e pesca --baseline-cooking-state=cooked --analogy-food-id=food_yogurt_bianco_magro_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_yogurt_pesca  fdc_id=168133  matrix_id=babyfood_yogurt_pesca  analogia dichiarata=food_yogurt_bianco_magro_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168133
+### food_burrito_fagioli_manzo_fastfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173277 --food-id=food_burrito_fagioli_manzo_fastfood --name-it=Burrito Fast Food con Fagioli e Manzo --matrix-id=burrito_fagioli_manzo_fastfood --matrix-description-it=Burrito fast food con fagioli e manzo, senza formaggio --baseline-cooking-state=cooked --analogy-food-id=food_burrito_fagioli_formaggio_fast_food --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_burrito_fagioli_manzo_fastfood  fdc_id=173277  matrix_id=burrito_fagioli_manzo_fastfood  analogia dichiarata=food_burrito_fagioli_formaggio_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 173277

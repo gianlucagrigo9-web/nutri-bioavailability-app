@@ -1,0 +1,281 @@
+﻿LOTTO 120 APPLICA - 12/21/2026 13:55:10
+### food_mcdonalds_filetofish_senza_salsa
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173314 --food-id=food_mcdonalds_filetofish_senza_salsa --name-it=Panino Filet-O-Fish McDonald's, senza salsa tartara (fast food) --matrix-id=mcdonalds_filetofish_senza_salsa --matrix-description-it=Panino con filetto di pesce impanato, formaggio e pane, senza salsa tartara, fast food USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_merluzzo_raw --is-fortified-folate=true --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_filetofish_senza_salsa  fdc_id=173314  matrix_id=mcdonalds_filetofish_senza_salsa  analogia dichiarata=food_merluzzo_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173314
+### food_babyfood_succo_arancia_mela_banana
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170960 --food-id=food_babyfood_succo_arancia_mela_banana --name-it=Succo di arancia, mela e banana per bambini --matrix-id=babyfood_succo_arancia_mela_banana --matrix-description-it=Succo misto arancia, mela e banana, bevanda baby food USDA SR Legacy --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_succo_arancia_mela_banana  fdc_id=170960  matrix_id=babyfood_succo_arancia_mela_banana  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 170960
+### food_babyfood_succo_arancia_albicocca
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170961 --food-id=food_babyfood_succo_arancia_albicocca --name-it=Succo di arancia e albicocca per bambini --matrix-id=babyfood_succo_arancia_albicocca --matrix-description-it=Succo misto arancia e albicocca, bevanda baby food USDA SR Legacy --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_succo_arancia_albicocca  fdc_id=170961  matrix_id=babyfood_succo_arancia_albicocca  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 170961
+### food_grits_mais_giallo_non_arricchiti_dry
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171670 --food-id=food_grits_mais_giallo_non_arricchiti_dry --name-it=Grits di mais giallo, non arricchiti, secchi --matrix-id=grits_mais_giallo_non_arricchiti_dry --matrix-description-it=Mais macinato grosso (grits), giallo, non arricchito, secco, USDA SR Legacy --baseline-cooking-state=raw --analogy-food-id=food_farina_di_mais_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_grits_mais_giallo_non_arricchiti_dry  fdc_id=171670  matrix_id=grits_mais_giallo_non_arricchiti_dry  analogia dichiarata=food_farina_di_mais_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171670
+### food_grits_mais_giallo_arricchiti_cotto
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171673 --food-id=food_grits_mais_giallo_arricchiti_cotto --name-it=Grits di mais giallo, arricchiti, cotti in acqua con sale --matrix-id=grits_mais_giallo_arricchiti_cotto --matrix-description-it=Mais macinato grosso (grits), giallo, arricchito con acido folico, cotto in acqua con sale, USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_pasta_enriched_cooked --is-fortified-folate=true --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_grits_mais_giallo_arricchiti_cotto  fdc_id=171673  matrix_id=grits_mais_giallo_arricchiti_cotto  analogia dichiarata=food_pasta_enriched_cooked
+
+ERRORE: HTTP 404 da FDC per FDC ID 171673
+### food_babyfood_succo_pera
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167718 --food-id=food_babyfood_succo_pera --name-it=Succo di pera per bambini --matrix-id=babyfood_succo_pera --matrix-description-it=Succo di pera, bevanda baby food USDA SR Legacy --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --carotenoid-matrix-state=cooked_or_disrupted --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_succo_pera  fdc_id=167718  matrix_id=babyfood_succo_pera  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167718
+### food_farina_frumento_non_arricchita_dry
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173916 --food-id=food_farina_frumento_non_arricchita_dry --name-it=Farina di frumento macinata grossa (farina), non arricchita, secca --matrix-id=farina_frumento_non_arricchita_dry --matrix-description-it=Cereale di frumento macinato grosso (farina), non arricchito con acido folico, secco, USDA SR Legacy --baseline-cooking-state=raw --analogy-food-id=food_farro_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_farina_frumento_non_arricchita_dry  fdc_id=173916  matrix_id=farina_frumento_non_arricchita_dry  analogia dichiarata=food_farro_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173916
+### food_avena_istantanea_fortificata_dry
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171661 --food-id=food_avena_istantanea_fortificata_dry --name-it=Avena istantanea fortificata, semplice, secca --matrix-id=avena_istantanea_fortificata_dry --matrix-description-it=Fiocchi d'avena istantanei fortificati con minerali e vitamina A, semplici, secchi, USDA SR Legacy --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_avena_istantanea_fortificata_dry  fdc_id=171661  matrix_id=avena_istantanea_fortificata_dry  analogia dichiarata=food_avena_cruda
+
+ERRORE: HTTP 404 da FDC per FDC ID 171661
+### food_mcdonalds_eggmcmuffin
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173307 --food-id=food_mcdonalds_eggmcmuffin --name-it=Egg McMuffin McDonald's, uovo formaggio e prosciutto cotto (fast food) --matrix-id=mcdonalds_eggmcmuffin --matrix-description-it=Muffin inglese con uovo, formaggio e bacon canadese/prosciutto cotto, fast food USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto --is-fortified-folate=true --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_eggmcmuffin  fdc_id=173307  matrix_id=mcdonalds_eggmcmuffin  analogia dichiarata=food_prosciutto_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 173307
+### food_babyfood_tacchino_sticks_junior
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173484 --food-id=food_babyfood_tacchino_sticks_junior --name-it=Omogeneizzato bastoncini di tacchino per bambini (junior) --matrix-id=babyfood_tacchino_sticks_junior --matrix-description-it=Bastoncini di carne di tacchino per alimentazione infantile, stadio junior, USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_tacchino_cotto --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_tacchino_sticks_junior  fdc_id=173484  matrix_id=babyfood_tacchino_sticks_junior  analogia dichiarata=food_petto_di_tacchino_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 173484
+### food_babyfood_pollo_sticks_junior
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172249 --food-id=food_babyfood_pollo_sticks_junior --name-it=Omogeneizzato bastoncini di pollo per bambini (junior) --matrix-id=babyfood_pollo_sticks_junior --matrix-description-it=Bastoncini di carne di pollo per alimentazione infantile, stadio junior, USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_pollo_sticks_junior  fdc_id=172249  matrix_id=babyfood_pollo_sticks_junior  analogia dichiarata=food_pollo_petto_senza_pelle_cotto_bollito
+
+ERRORE: HTTP 404 da FDC per FDC ID 172249
+### food_avena_istantanea_fortificata_cotta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171662 --food-id=food_avena_istantanea_fortificata_cotta --name-it=Avena istantanea fortificata, naturale, cotta con acqua --matrix-id=avena_istantanea_fortificata_cotta --matrix-description-it=Fiocchi d'avena istantanei fortificati, naturali, preparati con acqua bollente, USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_avena_cotta --is-fortified-folate=true --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_avena_istantanea_fortificata_cotta  fdc_id=171662  matrix_id=avena_istantanea_fortificata_cotta  analogia dichiarata=food_avena_cotta
+
+ERRORE: HTTP 404 da FDC per FDC ID 171662
+### food_miglio_soffiato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167724 --food-id=food_miglio_soffiato --name-it=Miglio soffiato --matrix-id=miglio_soffiato --matrix-description-it=Chicco di miglio soffiato, cereale da colazione USDA SR Legacy --baseline-cooking-state=toasted --analogy-food-id=food_miglio_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_miglio_soffiato  fdc_id=167724  matrix_id=miglio_soffiato  analogia dichiarata=food_miglio_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167724
+### food_incaparina_mais_soia_dry
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174656 --food-id=food_incaparina_mais_soia_dry --name-it=Incaparina, miscela secca di farina di mais e soia, fortificata (non preparata) --matrix-id=incaparina_mais_soia_dry --matrix-description-it=Miscela secca di farina di mais e soia fortificata, integratore nutrizionale USDA SR Legacy, non preparata --baseline-cooking-state=raw --analogy-food-id=food_farina_di_mais_gialla_degermata_non_arricchita_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_incaparina_mais_soia_dry  fdc_id=174656  matrix_id=incaparina_mais_soia_dry  analogia dichiarata=food_farina_di_mais_gialla_degermata_non_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174656
+### food_cereale_maltomeal_mirtillo_mini_spooners
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171678 --food-id=food_cereale_maltomeal_mirtillo_mini_spooners --name-it=Cereali MALT-O-MEAL Mini Spooners al mirtillo, fortificati, pronti da mangiare --matrix-id=cereale_maltomeal_mirtillo_mini_spooners --matrix-description-it=Cereale da colazione ready-to-eat a base di grano, fortificato, gusto mirtillo, USDA SR Legacy --baseline-cooking-state=toasted --analogy-food-id=food_fiocchi_di_avena_raw --is-fortified-folate=true --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cereale_maltomeal_mirtillo_mini_spooners  fdc_id=171678  matrix_id=cereale_maltomeal_mirtillo_mini_spooners  analogia dichiarata=food_fiocchi_di_avena_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171678
+### food_mcdonalds_fruitnyogurtparfait
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172075 --food-id=food_mcdonalds_fruitnyogurtparfait --name-it=Fruit and Yogurt Parfait McDonald's, yogurt con frutta e granola (fast food) --matrix-id=mcdonalds_fruitnyogurtparfait --matrix-description-it=Coppa di yogurt magro con frutta e granola, fast food USDA SR Legacy --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_fruitnyogurtparfait  fdc_id=172075  matrix_id=mcdonalds_fruitnyogurtparfait  analogia dichiarata=food_yogurt_bianco_magro_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172075
+### food_mcdonalds_hotcakesplain
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173299 --food-id=food_mcdonalds_hotcakesplain --name-it=Hotcakes McDonald's semplici, frittelle alla piastra senza condimenti (fast food) --matrix-id=mcdonalds_hotcakesplain --matrix-description-it=Frittelle (pancake) alla piastra a base di farina, uovo e latte, senza burro n├® sciroppo, fast food USDA SR Legacy --baseline-cooking-state=griddle-cooked --analogy-food-id=food_uovo_intero_grado_a_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_hotcakesplain  fdc_id=173299  matrix_id=mcdonalds_hotcakesplain  analogia dichiarata=food_uovo_intero_grado_a_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173299
+### food_mcdonalds_hotfudgesundae
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173302 --food-id=food_mcdonalds_hotfudgesundae --name-it=Sundae al cioccolato caldo McDonald's, gelato con topping di fudge (fast food) --matrix-id=mcdonalds_hotfudgesundae --matrix-description-it=Gelato soft serve con topping di cioccolato fondente caldo (fudge), fast food USDA SR Legacy --baseline-cooking-state=frozen --analogy-food-id=food_yogurt_bianco_magro_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_hotfudgesundae  fdc_id=173302  matrix_id=mcdonalds_hotfudgesundae  analogia dichiarata=food_yogurt_bianco_magro_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173302
+### food_mcdonalds_hotcaramelsundae
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173301 --food-id=food_mcdonalds_hotcaramelsundae --name-it=Sundae al caramello caldo McDonald's, gelato con topping di caramello (fast food) --matrix-id=mcdonalds_hotcaramelsundae --matrix-description-it=Gelato soft serve con topping di caramello caldo, fast food USDA SR Legacy --baseline-cooking-state=frozen --analogy-food-id=food_yogurt_bianco_magro_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_hotcaramelsundae  fdc_id=173301  matrix_id=mcdonalds_hotcaramelsundae  analogia dichiarata=food_yogurt_bianco_magro_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173301
+### food_mcdonalds_hashbrown
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173298 --food-id=food_mcdonalds_hashbrown --name-it=Hash Brown McDonald's, patata grattugiata fritta (fast food) --matrix-id=mcdonalds_hashbrown --matrix-description-it=Patata grattugiata e fritta a forma di tortino, fast food USDA SR Legacy --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_hashbrown  fdc_id=173298  matrix_id=mcdonalds_hashbrown  analogia dichiarata=food_patatine_fritte_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 173298
+### food_mcdonalds_mcchicken
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173305 --food-id=food_mcdonalds_mcchicken --name-it=McChicken McDonald's, panino con patty di pollo impanato (fast food) --matrix-id=mcdonalds_mcchicken --matrix-description-it=Panino con patty di petto di pollo impanato e fritto, fast food USDA SR Legacy --baseline-cooking-state=fried --analogy-food-id=food_pollo_petto_pelle_fritto_farina --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_mcchicken  fdc_id=173305  matrix_id=mcdonalds_mcchicken  analogia dichiarata=food_pollo_petto_pelle_fritto_farina
+
+ERRORE: HTTP 404 da FDC per FDC ID 173305
+### food_mcdonalds_quarterpounderconcheese
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170719 --food-id=food_mcdonalds_quarterpounderconcheese --name-it=Quarter Pounder con formaggio McDonald's, panino con patty di manzo e cheddar (fast food) --matrix-id=mcdonalds_quarterpounderconcheese --matrix-description-it=Panino con patty di manzo alla griglia e formaggio cheddar, fast food USDA SR Legacy --baseline-cooking-state=grilled --analogy-food-id=food_manzo_macinato_70_30_patty_cotto --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_quarterpounderconcheese  fdc_id=170719  matrix_id=mcdonalds_quarterpounderconcheese  analogia dichiarata=food_manzo_macinato_70_30_patty_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 170719
+### food_mcdonalds_hamburger
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170717 --food-id=food_mcdonalds_hamburger --name-it=Hamburger McDonald's, panino con patty di manzo (fast food) --matrix-id=mcdonalds_hamburger --matrix-description-it=Panino con patty di manzo macinato alla griglia, fast food USDA SR Legacy --baseline-cooking-state=grilled --analogy-food-id=food_manzo_macinato_70_30_patty_cotto --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_hamburger  fdc_id=170717  matrix_id=mcdonalds_hamburger  analogia dichiarata=food_manzo_macinato_70_30_patty_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 170717
+### food_mcdonalds_filetofish_con_salsa_tartara
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170319 --food-id=food_mcdonalds_filetofish_con_salsa_tartara --name-it=Filet-O-Fish McDonald's, filetto di pesce impanato con salsa tartara (fast food) --matrix-id=mcdonalds_filetofish --matrix-description-it=Filetto di pesce impanato e fritto con salsa tartara, panino fast food USDA SR Legacy --baseline-cooking-state=fried --analogy-food-id=food_merluzzo_cotto --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_filetofish_con_salsa_tartara  fdc_id=170319  matrix_id=mcdonalds_filetofish  analogia dichiarata=food_merluzzo_cotto
+
+ERRORE: HTTP 404 da FDC per FDC ID 170319
+### food_mcdonalds_hotcakes_sausage
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173310 --food-id=food_mcdonalds_hotcakes_sausage --name-it=Hotcakes and Sausage McDonald's, frittelle con salsiccia (fast food) --matrix-id=mcdonalds_hotcakes_sausage --matrix-description-it=Frittelle dolci con patty di salsiccia di maiale e sciroppo, colazione fast food USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_hotcakes_sausage  fdc_id=173310  matrix_id=mcdonalds_hotcakes_sausage  analogia dichiarata=food_biscotto_salsiccia_uovo_formaggio
+
+ERRORE: HTTP 404 da FDC per FDC ID 173310
+### food_mcdonalds_ranch_snack_wrap_crispy
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170777 --food-id=food_mcdonalds_ranch_snack_wrap_crispy --name-it=Ranch Snack Wrap Crispy McDonald's, tortilla con pollo croccante e salsa ranch (fast food) --matrix-id=mcdonalds_ranch_snack_wrap_crispy --matrix-description-it=Tortilla con striscia di pollo impanata e fritta, lattuga e salsa ranch, fast food USDA SR Legacy --baseline-cooking-state=fried --analogy-food-id=food_pollo_fritto_fast_food --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_ranch_snack_wrap_crispy  fdc_id=170777  matrix_id=mcdonalds_ranch_snack_wrap_crispy  analogia dichiarata=food_pollo_fritto_fast_food
+
+ERRORE: HTTP 404 da FDC per FDC ID 170777
+### food_mcdonalds_ranch_snack_wrap_grilled
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=170778 --food-id=food_mcdonalds_ranch_snack_wrap_grilled --name-it=Ranch Snack Wrap Grilled McDonald's, tortilla con pollo grigliato e salsa ranch (fast food) --matrix-id=mcdonalds_ranch_snack_wrap_grilled --matrix-description-it=Tortilla con striscia di pollo grigliato, lattuga e salsa ranch, fast food USDA SR Legacy --baseline-cooking-state=grilled --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mcdonalds_ranch_snack_wrap_grilled  fdc_id=170778  matrix_id=mcdonalds_ranch_snack_wrap_grilled  analogia dichiarata=food_pollo_petto_senza_pelle_cotto_bollito
+
+ERRORE: HTTP 404 da FDC per FDC ID 170778
+### food_babyfood_pesche_dadini_toddler
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171349 --food-id=food_babyfood_pesche_dadini_toddler --name-it=Pesche a dadini per bambini (baby food, stadio toddler) --matrix-id=babyfood_pesche_dadini_toddler --matrix-description-it=Pesche tagliate a dadini per alimentazione infantile, stadio toddler, USDA SR Legacy --baseline-cooking-state=cooked --analogy-food-id=food_pesche_in_scatola --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_babyfood_pesche_dadini_toddler  fdc_id=171349  matrix_id=babyfood_pesche_dadini_toddler  analogia dichiarata=food_pesche_in_scatola
+
+ERRORE: HTTP 404 da FDC per FDC ID 171349

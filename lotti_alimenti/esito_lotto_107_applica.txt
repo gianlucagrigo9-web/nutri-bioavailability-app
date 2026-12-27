@@ -1,0 +1,281 @@
+﻿LOTTO 107 APPLICA - 12/21/2026 13:40:12
+### food_gelato_yogurt_cioccolato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168104 --food-id=food_gelato_yogurt_cioccolato --name-it=Gelato allo Yogurt al Cioccolato --matrix-id=gelato_yogurt_cioccolato --matrix-description-it=Gelato allo yogurt al cioccolato --baseline-cooking-state=frozen --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gelato_yogurt_cioccolato  fdc_id=168104  matrix_id=gelato_yogurt_cioccolato  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168104
+### food_zuppa_vellutata_pomodoro
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172881 --food-id=food_zuppa_vellutata_pomodoro --name-it=Vellutata di Pomodoro, in Scatola (Condensata) --matrix-id=zuppa_vellutata_pomodoro --matrix-description-it=Vellutata di pomodoro, condensata --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_pomodoro --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_vellutata_pomodoro  fdc_id=172881  matrix_id=zuppa_vellutata_pomodoro  analogia dichiarata=food_zuppa_di_pomodoro
+
+ERRORE: HTTP 404 da FDC per FDC ID 172881
+### food_zuppa_pomodoro_manzo_pasta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171160 --food-id=food_zuppa_pomodoro_manzo_pasta --name-it=Zuppa di Pomodoro e Manzo con Pasta, in Scatola (Condensata) --matrix-id=zuppa_pomodoro_manzo_pasta --matrix-description-it=Zuppa di pomodoro e manzo con pasta, condensata --baseline-cooking-state=cooked --analogy-food-id=food_brodo_di_manzo --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_pomodoro_manzo_pasta  fdc_id=171160  matrix_id=zuppa_pomodoro_manzo_pasta  analogia dichiarata=food_brodo_di_manzo
+
+ERRORE: HTTP 404 da FDC per FDC ID 171160
+### food_brodo_di_pesce
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172885 --food-id=food_brodo_di_pesce --name-it=Brodo di Pesce, Fatto in Casa --matrix-id=brodo_di_pesce --matrix-description-it=Brodo di pesce, fatto in casa --baseline-cooking-state=cooked --analogy-food-id=food_brodo_di_pollo --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_brodo_di_pesce  fdc_id=172885  matrix_id=brodo_di_pesce  analogia dichiarata=food_brodo_di_pollo
+
+ERRORE: HTTP 404 da FDC per FDC ID 172885
+### food_succo_aloe_vera_vitc
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174131 --food-id=food_succo_aloe_vera_vitc --name-it=Succo di Aloe Vera, Fortificato con Vitamina C --matrix-id=succo_aloe_vera_vitc --matrix-description-it=Succo di aloe vera, fortificato con vitamina C --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_succo_aloe_vera_vitc  fdc_id=174131  matrix_id=succo_aloe_vera_vitc  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174131
+### food_latte_mandorla_non_zuccherato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174832 --food-id=food_latte_mandorla_non_zuccherato --name-it=Latte di Mandorla Non Zuccherato, a Lunga Conservazione --matrix-id=latte_mandorla_non_zuccherato --matrix-description-it=Latte di mandorla non zuccherato, a lunga conservazione --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_latte_mandorla_non_zuccherato  fdc_id=174832  matrix_id=latte_mandorla_non_zuccherato  analogia dichiarata=food_latte_di_soia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174832
+### food_latte_mandorla_cioccolato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174820 --food-id=food_latte_mandorla_cioccolato --name-it=Latte di Mandorla al Cioccolato, Pronto da Bere --matrix-id=latte_mandorla_cioccolato --matrix-description-it=Latte di mandorla al cioccolato, pronto da bere --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_latte_mandorla_cioccolato  fdc_id=174820  matrix_id=latte_mandorla_cioccolato  analogia dichiarata=food_latte_di_soia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174820
+### food_bevanda_zevia_cola
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174825 --food-id=food_bevanda_zevia_cola --name-it=Bevanda ZEVIA, Cola --matrix-id=bevanda_zevia_cola --matrix-description-it=Bevanda cola ZEVIA (dolcificata con stevia) --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_zevia_cola  fdc_id=174825  matrix_id=bevanda_zevia_cola  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174825
+### food_proteine_siero_latte_isolate_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173177 --food-id=food_proteine_siero_latte_isolate_polvere --name-it=Proteine Isolate del Siero del Latte, in Polvere --matrix-id=proteine_siero_latte_isolate --matrix-description-it=Proteine isolate del siero del latte, in polvere --baseline-cooking-state=raw --analogy-food-id=food_siero_di_latte_dolce_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_proteine_siero_latte_isolate_polvere  fdc_id=173177  matrix_id=proteine_siero_latte_isolate  analogia dichiarata=food_siero_di_latte_dolce_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173177
+### food_acqua_vitaminizzata_zuccherata_frutta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174161 --food-id=food_acqua_vitaminizzata_zuccherata_frutta --name-it=Acqua con Vitamine e Minerali Aggiunti, Zuccherata, Gusto Frutta --matrix-id=acqua_vitaminizzata_frutta --matrix-description-it=Acqua vitaminizzata, zuccherata, gusto frutta --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --is-fortified-folate --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_acqua_vitaminizzata_zuccherata_frutta  fdc_id=174161  matrix_id=acqua_vitaminizzata_frutta  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174161
+### food_te_wendys_non_zuccherato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171924 --food-id=food_te_wendys_non_zuccherato --name-it=T├¿ Freddo WENDY'S, Pronto da Bere, Non Zuccherato --matrix-id=te_wendys_non_zuccherato --matrix-description-it=T├¿ freddo, pronto da bere, non zuccherato --baseline-cooking-state=brewed --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_te_wendys_non_zuccherato  fdc_id=171924  matrix_id=te_wendys_non_zuccherato  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171924
+### food_ghiacciolo_frutta_senza_zucchero
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169613 --food-id=food_ghiacciolo_frutta_senza_zucchero --name-it=Ghiacciolo alla Frutta, Senza Zucchero Aggiunto --matrix-id=ghiacciolo_frutta_no_zucchero --matrix-description-it=Ghiacciolo alla frutta, senza zucchero aggiunto --baseline-cooking-state=frozen --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_ghiacciolo_frutta_senza_zucchero  fdc_id=169613  matrix_id=ghiacciolo_frutta_no_zucchero  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169613
+### food_zuppa_ramen_pollo_secca
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171615 --food-id=food_zuppa_ramen_pollo_secca --name-it=Zuppa Ramen Istantanea, Gusto Pollo (Secca) --matrix-id=zuppa_ramen_pollo_secca --matrix-description-it=Zuppa ramen istantanea, gusto pollo, secca --baseline-cooking-state=raw --analogy-food-id=food_zuppa_di_pollo_crema --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_ramen_pollo_secca  fdc_id=171615  matrix_id=zuppa_ramen_pollo_secca  analogia dichiarata=food_zuppa_di_pollo_crema
+
+ERRORE: HTTP 404 da FDC per FDC ID 171615
+### food_zuppa_ramen_manzo_secca
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171614 --food-id=food_zuppa_ramen_manzo_secca --name-it=Zuppa Ramen Istantanea, Gusto Manzo (Secca) --matrix-id=zuppa_ramen_manzo_secca --matrix-description-it=Zuppa ramen istantanea, gusto manzo, secca --baseline-cooking-state=raw --analogy-food-id=food_zuppa_di_pollo_crema --is-heme-iron --diet-category=meat_fish --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_ramen_manzo_secca  fdc_id=171614  matrix_id=zuppa_ramen_manzo_secca  analogia dichiarata=food_zuppa_di_pollo_crema
+
+ERRORE: HTTP 404 da FDC per FDC ID 171614
+### food_biscotto_avena_uvetta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174963 --food-id=food_biscotto_avena_uvetta --name-it=Biscotti all'Avena con Uvetta --matrix-id=biscotto_avena_uvetta --matrix-description-it=Biscotti all'avena con uvetta --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_biscotto_avena_uvetta  fdc_id=174963  matrix_id=biscotto_avena_uvetta  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174963
+### food_ghiacciolo_crema_succo
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167721 --food-id=food_ghiacciolo_crema_succo --name-it=Ghiacciolo alla Frutta con Crema (Juice with Cream) --matrix-id=ghiacciolo_crema_succo --matrix-description-it=Ghiacciolo surgelato alla frutta con crema --baseline-cooking-state=frozen --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_ghiacciolo_crema_succo  fdc_id=167721  matrix_id=ghiacciolo_crema_succo  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167721
+### food_ghiacciolo_ananas_cocco
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168847 --food-id=food_ghiacciolo_ananas_cocco --name-it=Ghiacciolo all'Ananas e Cocco --matrix-id=ghiacciolo_ananas_cocco --matrix-description-it=Ghiacciolo surgelato all'ananas e cocco --baseline-cooking-state=frozen --analogy-food-id=food_latte_di_cocco_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_ghiacciolo_ananas_cocco  fdc_id=168847  matrix_id=ghiacciolo_ananas_cocco  analogia dichiarata=food_latte_di_cocco_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168847
+### food_burro_di_mele
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168816 --food-id=food_burro_di_mele --name-it=Burro di Mele (Apple Butter) --matrix-id=burro_di_mele --matrix-description-it=Burro di mele, spalmabile di mele cotte e concentrate --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_burro_di_mele  fdc_id=168816  matrix_id=burro_di_mele  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168816
+### food_gelato_yogurt_vaniglia
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168815 --food-id=food_gelato_yogurt_vaniglia --name-it=Gelato allo Yogurt alla Vaniglia, Soft-Serve --matrix-id=gelato_yogurt_vaniglia --matrix-description-it=Gelato allo yogurt alla vaniglia, soft-serve --baseline-cooking-state=frozen --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gelato_yogurt_vaniglia  fdc_id=168815  matrix_id=gelato_yogurt_vaniglia  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168815
+### food_ghiacciolo_arancia
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168113 --food-id=food_ghiacciolo_arancia --name-it=Ghiacciolo al Gusto Arancia (Juice Type) --matrix-id=ghiacciolo_arancia --matrix-description-it=Ghiacciolo a base di succo di frutta, gusto arancia --baseline-cooking-state=frozen --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_ghiacciolo_arancia  fdc_id=168113  matrix_id=ghiacciolo_arancia  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168113
+### food_zuppa_pomodoro_commerciale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171176 --food-id=food_zuppa_pomodoro_commerciale --name-it=Zuppa di Pomodoro, Pronta (Preparata con Acqua), Commerciale --matrix-id=zuppa_pomodoro_commerciale --matrix-description-it=Zuppa di pomodoro commerciale, pronta, preparata con acqua --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_pomodoro --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_pomodoro_commerciale  fdc_id=171176  matrix_id=zuppa_pomodoro_commerciale  analogia dichiarata=food_zuppa_di_pomodoro
+
+ERRORE: HTTP 404 da FDC per FDC ID 171176
+### food_zuppa_pomodoro_riso
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171557 --food-id=food_zuppa_pomodoro_riso --name-it=Zuppa di Pomodoro e Riso, in Scatola (Condensata) --matrix-id=zuppa_pomodoro_riso --matrix-description-it=Zuppa di pomodoro e riso, condensata --baseline-cooking-state=cooked --analogy-food-id=food_zuppa_di_pomodoro --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_zuppa_pomodoro_riso  fdc_id=171557  matrix_id=zuppa_pomodoro_riso  analogia dichiarata=food_zuppa_di_pomodoro
+
+ERRORE: HTTP 404 da FDC per FDC ID 171557
+### food_biscotto_cialda_zucchero_crema
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172736 --food-id=food_biscotto_cialda_zucchero_crema --name-it=Biscotti Cialda allo Zucchero con Crema, Classici --matrix-id=biscotto_cialda_zucchero_crema --matrix-description-it=Biscotti cialda allo zucchero con crema, classici --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_biscotto_cialda_zucchero_crema  fdc_id=172736  matrix_id=biscotto_cialda_zucchero_crema  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172736
+### food_biscotto_frolla_pecan
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174968 --food-id=food_biscotto_frolla_pecan --name-it=Biscotti di Pasta Frolla al Burro, con Pecan, Commerciali --matrix-id=biscotto_frolla_pecan --matrix-description-it=Biscotti di pasta frolla al burro con pecan, commerciali --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_biscotto_frolla_pecan  fdc_id=174968  matrix_id=biscotto_frolla_pecan  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174968
+### food_latte_mandorla_vaniglia_zuccherato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168751 --food-id=food_latte_mandorla_vaniglia_zuccherato --name-it=Latte di Mandorla, Dolcificato, Gusto Vaniglia, Pronto da Bere --matrix-id=latte_mandorla_vaniglia_zuccherato --matrix-description-it=Latte di mandorla dolcificato, gusto vaniglia, pronto da bere --baseline-cooking-state=raw --analogy-food-id=food_latte_di_soia_raw --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_latte_mandorla_vaniglia_zuccherato  fdc_id=168751  matrix_id=latte_mandorla_vaniglia_zuccherato  analogia dichiarata=food_latte_di_soia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168751
+### food_bevanda_limeade_alta_caffeina
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171875 --food-id=food_bevanda_limeade_alta_caffeina --name-it=Bevanda Gassata Limeade, Alta Caffeina --matrix-id=bevanda_limeade_alta_caffeina --matrix-description-it=Bevanda gassata al lime, alta caffeina (tipo soft drink energizzante) --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_limeade_alta_caffeina  fdc_id=171875  matrix_id=bevanda_limeade_alta_caffeina  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171875
+### food_bevanda_soda_uva
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173203 --food-id=food_bevanda_soda_uva --name-it=Bevanda Gassata all'Uva (Grape Soda) --matrix-id=bevanda_soda_uva --matrix-description-it=Bevanda gassata al gusto d'uva --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_soda_uva  fdc_id=173203  matrix_id=bevanda_soda_uva  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173203
+### food_bevanda_ginger_ale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174846 --food-id=food_bevanda_ginger_ale --name-it=Bevanda Ginger Ale --matrix-id=bevanda_ginger_ale --matrix-description-it=Bevanda gassata allo zenzero --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_ginger_ale  fdc_id=174846  matrix_id=bevanda_ginger_ale  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174846

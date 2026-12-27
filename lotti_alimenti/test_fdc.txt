@@ -1,0 +1,16 @@
+# TEST FDC - non scrive nulla sul database. Incolla in PowerShell nella cartella del progetto.
+$riga = Get-Content ".env.local" -Encoding UTF8 | Where-Object { $_ -match '^\s*USDA_FDC_API_KEY\s*=' } | Select-Object -First 1
+if (-not $riga) { Write-Host "Chiave USDA_FDC_API_KEY NON trovata in .env.local"; return }
+$k = ($riga -replace '^\s*USDA_FDC_API_KEY\s*=\s*', '').Trim().Trim('"').Trim("'")
+Write-Host ("Chiave trovata, lunghezza: " + $k.Length + " caratteri (il valore non viene mostrato)")
+foreach ($id in 173624, 174453, 168063, 173496) {
+  try {
+    $r = Invoke-RestMethod -Uri "https://api.nal.usda.gov/fdc/v1/food/${id}?api_key=$k" -TimeoutSec 60
+    Write-Host ("ID $id -> OK: " + $r.description)
+  } catch {
+    $code = ""
+    if ($_.Exception.Response) { $code = [int]$_.Exception.Response.StatusCode }
+    Write-Host ("ID $id -> ERRORE HTTP $code")
+  }
+}
+Write-Host "Fine test."

@@ -1,0 +1,18 @@
+SERIE 8 - 771 alimenti preparati dagli agenti diurni (lotti da 96 a 123)
+
+Sono gli alimenti "Pronti" che NON erano ancora nel database (controllati con l'elenco del database e la serie 7: stesso food_id o stesso numero FDC).
+Esclusi 3 perche' l'alimento usato come analogia non esiste nel database: food_manzo_flank_cotto_griglia, food_manzo_skirt_esterno_raw, food_galette_riso_integrale_sesamo.
+Come nelle serie precedenti si applica direttamente: lo script si ferma da solo PRIMA di scrivere se qualcosa non va, e gli alimenti entrano come "bozza".
+
+PRIMA DI INIZIARE
+In PowerShell, nella cartella del progetto (C:\Users\inggr\Desktop\nutri-bioavailability-app):  git pull --rebase
+
+OPZIONE A - TUTTO IN UNA VOLTA (consigliata)
+1. Apri serie8_ESEGUI_TUTTO.txt (cartella lotti_alimenti) con il Blocco note, Ctrl+A, Ctrl+C.
+2. Incolla in PowerShell. Fa i lotti 96-123 uno dopo l'altro, circa 5 minuti l'uno: in tutto circa 2 ore e mezza.
+   NON chiudere la finestra e non mettere il PC in stand-by. Alla fine scrive il numero totale di righe con ERRORE.
+
+OPZIONE B - UN LOTTO ALLA VOLTA, nell'ordine (96, 97, ... 123). L'ORDINE CONTA: alcuni alimenti usano come analogia un alimento inserito poco prima.
+
+DOPO
+Scrivimi "fatto" (anche a meta'): leggo gli esiti nei file esito_lotto_NN_applica.txt.

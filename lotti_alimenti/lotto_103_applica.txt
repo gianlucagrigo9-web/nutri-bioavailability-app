@@ -1,0 +1,94 @@
+# LOTTO 103 (serie 8, lotto 8 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_103_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 103 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_te_nestea_nero_limone" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174847 --food-id=food_te_nestea_nero_limone  --name-it="Te nero NESTEA, pronto al consumo, al limone"  --matrix-id=te_nestea_nero_limone --matrix-description-it="Te nero pronto al consumo al limone (marca NESTEA)"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_te_nestea_nero_limone"
+"### food_succo_cran_pomegranate_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171909 --food-id=food_succo_cran_pomegranate_ocean_spray  --name-it="Succo OCEAN SPRAY, Cran Pomegranate"  --matrix-id=succo_cran_pomegranate_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e melograno (marca OCEAN SPRAY)"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_cran_pomegranate_ocean_spray"
+"### food_salsiccia_affumicata_link_maiale_manzo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172939 --food-id=food_salsiccia_affumicata_link_maiale_manzo  --name-it="Salsiccia affumicata a link, maiale e manzo (con latte scremato in polvere)"  --matrix-id=salsiccia_affumicata_link_maiale_manzo --matrix-description-it="Salsiccia affumicata a link di maiale e manzo con latte scremato in polvere aggiunto"  --baseline-cooking-state=raw --is-heme-iron --analogy-food-id=food_salsiccia_di_maiale_raw  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsiccia_affumicata_link_maiale_manzo"
+"### food_caramelle_dure_dietetiche_sorbitolo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169880 --food-id=food_caramelle_dure_dietetiche_sorbitolo  --name-it="Caramelle dure, dietetiche o ipocaloriche (sorbitolo)"  --matrix-id=caramelle_dure_dietetiche_sorbitolo --matrix-description-it="Caramelle dure dietetiche/ipocaloriche dolcificate con sorbitolo"  --baseline-cooking-state=raw --analogy-food-id=food_zucchero_bianco  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_dure_dietetiche_sorbitolo"
+"### food_succo_cran_raspberry_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171899 --food-id=food_succo_cran_raspberry_ocean_spray  --name-it="Succo OCEAN SPRAY, Cran Raspberry Juice Drink"  --matrix-id=succo_cran_raspberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e lampone (marca OCEAN SPRAY)"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_cran_raspberry_ocean_spray"
+"### food_torta_shortcake_biscotto_da_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174941 --food-id=food_torta_shortcake_biscotto_da_ricetta  --name-it="Torta shortcake tipo biscotto, preparata da ricetta"  --matrix-id=torta_shortcake_biscotto_da_ricetta --matrix-description-it="Torta shortcake tipo biscotto, preparata da ricetta casalinga"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_shortcake_biscotto_da_ricetta"
+"### food_succo_cran_energy_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174816 --food-id=food_succo_cran_energy_ocean_spray  --name-it="Succo OCEAN SPRAY, Cran-Energy, bevanda energetica al mirtillo rosso"  --matrix-id=succo_cran_energy_ocean_spray --matrix-description-it="Bevanda energetica a base di succo di mirtillo rosso, con vitamine aggiunte (marca OCEAN SPRAY)"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_cran_energy_ocean_spray"
+"### food_salsiccia_tacchino_maiale_fresca_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167694 --food-id=food_salsiccia_tacchino_maiale_fresca_cotta  --name-it="Salsiccia di tacchino e maiale, fresca, sfusa, a patty o link, cotta"  --matrix-id=salsiccia_tacchino_maiale_fresca_cotta --matrix-description-it="Salsiccia fresca di tacchino e maiale, sfusa, a patty o link, cotta"  --baseline-cooking-state=cooked --is-heme-iron --analogy-food-id=food_salsiccia_polacca_cotta  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_salsiccia_tacchino_maiale_fresca_cotta"
+"### food_patatine_chips_senza_grassi_salate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169686 --food-id=food_patatine_chips_senza_grassi_salate  --name-it="Patatine fritte in sacchetto, senza grassi, salate"  --matrix-id=patatine_chips_senza_grassi_salate --matrix-description-it="Patatine fritte in sacchetto (chips), senza grassi, salate"  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_senza_grassi_salate"
+"### food_zuppa_pollo_funghi_in_scatola_acqua" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171573 --food-id=food_zuppa_pollo_funghi_in_scatola_acqua  --name-it="Zuppa di pollo e funghi, in scatola, preparata con pari volume d'acqua"  --matrix-id=zuppa_pollo_funghi_in_scatola_acqua --matrix-description-it="Zuppa di pollo e funghi, in scatola, preparata con pari volume d'acqua"  --baseline-cooking-state=cooked --is-heme-iron --analogy-food-id=food_zuppa_di_pollo_crema  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_pollo_funghi_in_scatola_acqua"
+"### food_torta_snack_ripiena_crema_cioccolato_glassa" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174942 --food-id=food_torta_snack_ripiena_crema_cioccolato_glassa  --name-it="Torta snack, ripiena di crema, cioccolato con glassa"  --matrix-id=torta_snack_ripiena_crema_cioccolato_glassa --matrix-description-it="Torta snack confezionata, ripiena di crema, al cioccolato con glassa"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_snack_ripiena_crema_cioccolato_glassa"
+"### food_succo_cran_apple_ocean_spray_bottiglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171895 --food-id=food_succo_cran_apple_ocean_spray_bottiglia  --name-it="Succo OCEAN SPRAY, Cranberry-Apple Juice Drink, in bottiglia"  --matrix-id=succo_cran_apple_ocean_spray_bottiglia --matrix-description-it="Bevanda a base di succo di mirtillo rosso e mela, in bottiglia (marca OCEAN SPRAY)"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_cran_apple_ocean_spray_bottiglia"
+"### food_patatine_chips_senza_grassi_olestra" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169684 --food-id=food_patatine_chips_senza_grassi_olestra  --name-it="Patatine fritte in sacchetto, senza grassi, con olestra"  --matrix-id=patatine_chips_senza_grassi_olestra --matrix-description-it="Patatine fritte in sacchetto (chips), senza grassi, prodotte con olestra"  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_senza_grassi_olestra"
+"### food_torta_snack_crema_cioccolato_lowfat_fibra" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174082 --food-id=food_torta_snack_crema_cioccolato_lowfat_fibra  --name-it="Torta snack, ripiena di crema, cioccolato con glassa, grassi ridotti, con fibra aggiunta"  --matrix-id=torta_snack_crema_cioccolato_lowfat_fibra --matrix-description-it="Torta snack confezionata, ripiena di crema, al cioccolato con glassa, a ridotto contenuto di grassi, con fibra aggiunta"  --baseline-cooking-state=baked --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_snack_crema_cioccolato_lowfat_fibra"
+"### food_succo_diet_cran_cherry_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171901 --food-id=food_succo_diet_cran_cherry_ocean_spray  --name-it="Succo OCEAN SPRAY, Diet Cran Cherry"  --matrix-id=succo_diet_cran_cherry_ocean_spray --matrix-description-it="Bevanda dietetica a base di succo di mirtillo rosso e ciliegia (marca OCEAN SPRAY)"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_diet_cran_cherry_ocean_spray"
+"### food_patatine_chips_leggermente_salate" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174805 --food-id=food_patatine_chips_leggermente_salate  --name-it="Patatine fritte in sacchetto, leggermente salate"  --matrix-id=patatine_chips_leggermente_salate --matrix-description-it="Patatine fritte in sacchetto (chips), leggermente salate"  --baseline-cooking-state=fried --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_leggermente_salate"
+"### food_succo_white_cranberry_peach_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174149 --food-id=food_succo_white_cranberry_peach_ocean_spray  --name-it="Succo OCEAN SPRAY, White Cranberry Peach"  --matrix-id=succo_white_cranberry_peach_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso bianco e pesca (marca OCEAN SPRAY)"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_white_cranberry_peach_ocean_spray"
+"### food_torta_bianca_glassa_cocco_da_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172698 --food-id=food_torta_bianca_glassa_cocco_da_ricetta  --name-it="Torta bianca da ricetta con glassa al cocco"  --matrix-id=torta_bianca_glassa_cocco_da_ricetta --matrix-description-it="Torta bianca, preparata da ricetta, con glassa al cocco"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_bianca_glassa_cocco_da_ricetta"
+"### food_praline_pecan_da_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168791 --food-id=food_praline_pecan_da_ricetta  --name-it="Praline di noci pecan, da ricetta"  --matrix-id=praline_pecan_da_ricetta --matrix-description-it="Praline (dolce a base di noci pecan e zucchero), preparate da ricetta"  --baseline-cooking-state=raw  --analogy-food-id=food_noci_pecan_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_praline_pecan_da_ricetta"
+"### food_zuppa_pollo_verdura_patata_formaggio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172892 --food-id=food_zuppa_pollo_verdura_patata_formaggio  --name-it="Zuppa di pollo con verdure, patate e formaggio"  --matrix-id=zuppa_pollo_verdura_patata_formaggio --matrix-description-it="Zuppa di pollo con verdure, patate e formaggio, pronta da consumare"  --baseline-cooking-state=cooked  --is-heme-iron --analogy-food-id=food_zuppa_di_pollo_crema  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_pollo_verdura_patata_formaggio"
+"### food_scrapple_di_maiale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172969 --food-id=food_scrapple_di_maiale  --name-it="Scrapple di maiale"  --matrix-id=scrapple_di_maiale --matrix-description-it="Scrapple (pasticcio di maiale e farina di mais), tipico della cucina Pennsylvania Dutch"  --baseline-cooking-state=cooked  --is-heme-iron --analogy-food-id=food_salsiccia_di_maiale_raw  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_scrapple_di_maiale"
+"### food_caramelle_peanut_brittle_da_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169586 --food-id=food_caramelle_peanut_brittle_da_ricetta  --name-it="Croccante di arachidi (peanut brittle), da ricetta"  --matrix-id=caramelle_peanut_brittle_da_ricetta --matrix-description-it="Croccante di arachidi (peanut brittle), preparato da ricetta"  --baseline-cooking-state=raw  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_peanut_brittle_da_ricetta"
+"### food_patatine_chips_disidratate_grassi_ridotti" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167553 --food-id=food_patatine_chips_disidratate_grassi_ridotti  --name-it="Patatine chips a ridotto contenuto di grassi, da patate disidratate"  --matrix-id=patatine_chips_disidratate_grassi_ridotti --matrix-description-it="Patatine chips preformate da patate disidratate, a ridotto contenuto di grassi"  --baseline-cooking-state=fried  --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_disidratate_grassi_ridotti"
+"### food_succo_light_cranberry_concord_grape_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174150 --food-id=food_succo_light_cranberry_concord_grape_ocean_spray  --name-it="Succo OCEAN SPRAY, Light Cranberry Concord Grape"  --matrix-id=succo_light_cranberry_concord_grape_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e uva Concord, light (marca OCEAN SPRAY)"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_light_cranberry_concord_grape_ocean_spray"
+"### food_torta_pan_di_spagna_da_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172707 --food-id=food_torta_pan_di_spagna_da_ricetta  --name-it="Torta pan di spagna, preparata da ricetta"  --matrix-id=torta_pan_di_spagna_da_ricetta --matrix-description-it="Torta tipo pan di spagna, preparata da ricetta"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_pan_di_spagna_da_ricetta"
+"### food_caramelle_barretta_arachidi" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169585 --food-id=food_caramelle_barretta_arachidi  --name-it="Caramella barretta alle arachidi"  --matrix-id=caramelle_barretta_arachidi --matrix-description-it="Barretta di caramella alle arachidi"  --baseline-cooking-state=raw  --analogy-food-id=food_arachidi_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_caramelle_barretta_arachidi"
+"### food_patatine_chips_disidratate_senza_grassi_olestra" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168864 --food-id=food_patatine_chips_disidratate_senza_grassi_olestra  --name-it="Patatine chips senza grassi con olestra, da patate disidratate"  --matrix-id=patatine_chips_disidratate_senza_grassi_olestra --matrix-description-it="Patatine chips preformate da patate disidratate, senza grassi, prodotte con olestra"  --baseline-cooking-state=fried  --analogy-food-id=food_potato_raw  --diet-category=plant_non_fruit --botanical-family=Solanaceae --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_patatine_chips_disidratate_senza_grassi_olestra"
+"### food_succo_light_cranberry_raspberry_ocean_spray" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174136 --food-id=food_succo_light_cranberry_raspberry_ocean_spray  --name-it="Succo OCEAN SPRAY, Light Cranberry Raspberry"  --matrix-id=succo_light_cranberry_raspberry_ocean_spray --matrix-description-it="Bevanda a base di succo di mirtillo rosso e lampone, light (marca OCEAN SPRAY)"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_light_cranberry_raspberry_ocean_spray"
+Write-Host ""
+Write-Host "Finito il lotto 103. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

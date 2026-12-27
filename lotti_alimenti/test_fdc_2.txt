@@ -1,0 +1,20 @@
+# TEST FDC 2 - non scrive nulla sul database. Incolla in PowerShell nella cartella del progetto.
+$riga = Get-Content ".env.local" -Encoding UTF8 | Where-Object { $_ -match '^\s*USDA_FDC_API_KEY\s*=' } | Select-Object -First 1
+$k = ($riga -replace '^\s*USDA_FDC_API_KEY\s*=\s*', '').Trim().Trim('"').Trim("'")
+function Prova($nome, $url) {
+  try {
+    $r = Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 60
+    Write-Host ($nome + " -> HTTP " + [int]$r.StatusCode + " (" + $r.Content.Length + " caratteri)")
+  } catch {
+    $code = ""
+    if ($_.Exception.Response) { $code = [int]$_.Exception.Response.StatusCode }
+    Write-Host ($nome + " -> ERRORE HTTP " + $code + " " + $_.Exception.Message)
+  }
+}
+Prova "1) Sito web USDA" "https://fdc.nal.usda.gov/"
+Prova "2) Ricerca lenticchie con la tua chiave" "https://api.nal.usda.gov/fdc/v1/foods/search?query=lentils&pageSize=1&api_key=$k"
+Prova "3) Ricerca lenticchie con chiave di prova" "https://api.nal.usda.gov/fdc/v1/foods/search?query=lentils&pageSize=1&api_key=DEMO_KEY"
+Prova "4) Alimento 173624 con chiave di prova" "https://api.nal.usda.gov/fdc/v1/food/173624?api_key=DEMO_KEY"
+Prova "5) Alimento 173624 formato abbreviato" "https://api.nal.usda.gov/fdc/v1/food/173624?format=abridged&api_key=$k"
+Prova "6) Alimento 170304 con la tua chiave" "https://api.nal.usda.gov/fdc/v1/food/170304?api_key=$k"
+Write-Host "Fine test 2."

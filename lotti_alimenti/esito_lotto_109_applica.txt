@@ -1,0 +1,281 @@
+﻿LOTTO 109 APPLICA - 12/21/2026 13:42:53
+### food_caffe_filtro_decaffeinato_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171889 --food-id=food_caffe_filtro_decaffeinato_raw --name-it=Caff├¿ Filtro Decaffeinato --matrix-id=caffe_filtro_decaffeinato --matrix-description-it=Caff├¿ filtro, preparato con acqua di rubinetto, decaffeinato --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caffe_filtro_decaffeinato_raw  fdc_id=171889  matrix_id=caffe_filtro_decaffeinato  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171889
+### food_caffe_decaffeinato_istantaneo_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174133 --food-id=food_caffe_decaffeinato_istantaneo_polvere --name-it=Caff├¿ Istantaneo Decaffeinato, in Polvere --matrix-id=caffe_decaffeinato_istantaneo_polvere --matrix-description-it=Caff├¿ istantaneo decaffeinato, in polvere --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caffe_decaffeinato_istantaneo_polvere  fdc_id=174133  matrix_id=caffe_decaffeinato_istantaneo_polvere  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174133
+### food_caffe_cicoria_istantaneo
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174134 --food-id=food_caffe_cicoria_istantaneo --name-it=Caff├¿ Istantaneo con Cicoria --matrix-id=caffe_cicoria_istantaneo --matrix-description-it=Caff├¿ istantaneo con cicoria --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caffe_cicoria_istantaneo  fdc_id=174134  matrix_id=caffe_cicoria_istantaneo  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174134
+### food_cracker_salino_saltine
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172746 --food-id=food_cracker_salino_saltine --name-it=Cracker Salati tipo Saltine (incl. Oyster/Soda) --matrix-id=cracker_salino_saltine --matrix-description-it=Cracker salati tipo saltine (incl. oyster, soda, soup) --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_salino_saltine  fdc_id=172746  matrix_id=cracker_salino_saltine  analogia dichiarata=food_formaggio_cheddar_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172746
+### food_caffe_espresso_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171891 --food-id=food_caffe_espresso_raw --name-it=Caff├¿ Espresso (preparazione da bar) --matrix-id=caffe_espresso --matrix-description-it=Caff├¿ espresso, preparazione da bar --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caffe_espresso_raw  fdc_id=171891  matrix_id=caffe_espresso  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171891
+### food_cracker_segale_wafer
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172744 --food-id=food_cracker_segale_wafer --name-it=Cracker Wafer di Segale, Semplice --matrix-id=cracker_segale_wafer --matrix-description-it=Cracker wafer di segale, semplice --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_segale_wafer  fdc_id=172744  matrix_id=cracker_segale_wafer  analogia dichiarata=food_farina_di_segale_integrale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172744
+### food_caffe_filtro_breakfast_blend_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171881 --food-id=food_caffe_filtro_breakfast_blend_raw --name-it=Caff├¿ Filtro, Tostatura Breakfast Blend --matrix-id=caffe_filtro_breakfast_blend --matrix-description-it=Caff├¿ filtro, tostatura breakfast blend --baseline-cooking-state=raw --analogy-food-id=food_caffe_solubile_raw --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caffe_filtro_breakfast_blend_raw  fdc_id=171881  matrix_id=caffe_filtro_breakfast_blend  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171881
+### food_cracker_segale_farcito_formaggio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172743 --food-id=food_cracker_segale_farcito_formaggio --name-it=Cracker Sandwich al Formaggio, tipo Segale --matrix-id=cracker_segale_farcito_formaggio --matrix-description-it=Cracker sandwich con farcitura al formaggio, tipo segale --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_segale_farcito_formaggio  fdc_id=172743  matrix_id=cracker_segale_farcito_formaggio  analogia dichiarata=food_formaggio_cheddar_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172743
+### food_fetta_biscottata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174981 --food-id=food_fetta_biscottata --name-it=Fetta Biscottata (Rusk Toast) --matrix-id=fetta_biscottata --matrix-description-it=Fetta biscottata (rusk toast) --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_fetta_biscottata  fdc_id=174981  matrix_id=fetta_biscottata  analogia dichiarata=food_formaggio_cheddar_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174981
+### food_cracker_multicereali_classico
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171838 --food-id=food_cracker_multicereali_classico --name-it=Cracker Multicereali, Classico --matrix-id=cracker_multicereali_classico --matrix-description-it=Cracker multicereali, classico (con glutine) --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_multicereali_classico  fdc_id=171838  matrix_id=cracker_multicereali_classico  analogia dichiarata=food_farina_di_frumento_integrale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171838
+### food_bevanda_cereali_orzo_polvere
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174138 --food-id=food_bevanda_cereali_orzo_polvere --name-it=Surrogato di Caff├¿, Bevanda di Cereali, in Polvere --matrix-id=bevanda_cereali_orzo_polvere --matrix-description-it=Surrogato di caff├¿, bevanda di cereali tostati, in polvere --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_cereali_orzo_polvere  fdc_id=174138  matrix_id=bevanda_cereali_orzo_polvere  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174138
+### food_cracker_al_latte
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174980 --food-id=food_cracker_al_latte --name-it=Cracker al Latte --matrix-id=cracker_al_latte --matrix-description-it=Cracker al latte --baseline-cooking-state=baked --analogy-food-id=food_formaggio_cheddar_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_al_latte  fdc_id=174980  matrix_id=cracker_al_latte  analogia dichiarata=food_formaggio_cheddar_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174980
+### food_bevanda_cocco_zuccherata_fortificata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174116 --food-id=food_bevanda_cocco_zuccherata_fortificata --name-it=Bevanda di Cocco, Zuccherata, Fortificata con Calcio e Vitamine A/B12/D2 --matrix-id=bevanda_cocco_zuccherata_fortificata --matrix-description-it=Bevanda di cocco, zuccherata, fortificata con calcio e vitamine A, B12, D2 --baseline-cooking-state=raw --analogy-food-id=food_latte_di_cocco_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_cocco_zuccherata_fortificata  fdc_id=174116  matrix_id=bevanda_cocco_zuccherata_fortificata  analogia dichiarata=food_latte_di_cocco_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174116
+### food_cacao_aspartame_senza_zucchero_bevanda
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175092 --food-id=food_cacao_aspartame_senza_zucchero_bevanda --name-it=Cacao in Polvere con Aspartame, Senza Zucchero, Bevanda Pronta --matrix-id=cacao_aspartame_senza_zucchero_bevanda --matrix-description-it=Cacao in polvere con aspartame, senza zucchero, bevanda pronta preparata con acqua --baseline-cooking-state=raw --analogy-food-id=food_latte_scremato_polvere_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cacao_aspartame_senza_zucchero_bevanda  fdc_id=175092  matrix_id=cacao_aspartame_senza_zucchero_bevanda  analogia dichiarata=food_latte_scremato_polvere_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 175092
+### food_melba_toast_grano
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174979 --food-id=food_melba_toast_grano --name-it=Melba Toast, Grano --matrix-id=melba_toast_grano --matrix-description-it=Melba toast, grano --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_melba_toast_grano  fdc_id=174979  matrix_id=melba_toast_grano  analogia dichiarata=food_farina_di_frumento_integrale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174979
+### food_melba_toast_segale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174978 --food-id=food_melba_toast_segale --name-it=Melba Toast, Segale (incl. Pumpernickel) --matrix-id=melba_toast_segale --matrix-description-it=Melba toast, segale (incl. pumpernickel) --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_melba_toast_segale  fdc_id=174978  matrix_id=melba_toast_segale  analogia dichiarata=food_farina_di_segale_integrale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174978
+### food_bevanda_agrumi_diluita_pronta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171913 --food-id=food_bevanda_agrumi_diluita_pronta --name-it=Bevanda di Agrumi, Pronta da Bere (diluita con acqua) --matrix-id=bevanda_agrumi_diluita_pronta --matrix-description-it=Bevanda di agrumi, concentrato congelato diluito con acqua, pronto da bere --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw --botanical-family=Rutaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_agrumi_diluita_pronta  fdc_id=171913  matrix_id=bevanda_agrumi_diluita_pronta  analogia dichiarata=food_succo_di_arancia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171913
+### food_bevanda_agrumi_concentrata_congelata
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171912 --food-id=food_bevanda_agrumi_concentrata_congelata --name-it=Bevanda di Agrumi, Concentrato Congelato (da diluire) --matrix-id=bevanda_agrumi_concentrata_congelata --matrix-description-it=Bevanda di agrumi, concentrato congelato, da diluire con acqua --baseline-cooking-state=raw --analogy-food-id=food_succo_di_arancia_raw --botanical-family=Rutaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_agrumi_concentrata_congelata  fdc_id=171912  matrix_id=bevanda_agrumi_concentrata_congelata  analogia dichiarata=food_succo_di_arancia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171912
+### food_matzo_integrale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172742 --food-id=food_matzo_integrale --name-it=Cracker Matzo, Integrale --matrix-id=matzo_integrale --matrix-description-it=Cracker matzo, integrale --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_matzo_integrale  fdc_id=172742  matrix_id=matzo_integrale  analogia dichiarata=food_farina_di_frumento_integrale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172742
+### food_gelato_vaniglia
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167575 --food-id=food_gelato_vaniglia --name-it=Gelato alla Vaniglia --matrix-id=gelato_vaniglia --matrix-description-it=Gelato alla vaniglia --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gelato_vaniglia  fdc_id=167575  matrix_id=gelato_vaniglia  analogia dichiarata=food_panna_densa_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167575
+### food_gelato_fragola
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168810 --food-id=food_gelato_fragola --name-it=Gelato alla Fragola --matrix-id=gelato_fragola --matrix-description-it=Gelato alla fragola --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gelato_fragola  fdc_id=168810  matrix_id=gelato_fragola  analogia dichiarata=food_panna_densa_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168810
+### food_gelato_cioccolato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=168136 --food-id=food_gelato_cioccolato --name-it=Gelato al Cioccolato, Ricco --matrix-id=gelato_cioccolato --matrix-description-it=Gelato al cioccolato, ricco --baseline-cooking-state=frozen --analogy-food-id=food_panna_densa_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_gelato_cioccolato  fdc_id=168136  matrix_id=gelato_cioccolato  analogia dichiarata=food_panna_densa_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 168136
+### food_bevanda_mirtillo_rosso_mela
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174140 --food-id=food_bevanda_mirtillo_rosso_mela --name-it=Bevanda di Mirtillo Rosso e Mela, in Bottiglia --matrix-id=bevanda_mirtillo_rosso_mela --matrix-description-it=Bevanda di mirtillo rosso e mela, in bottiglia --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_arancia_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_mirtillo_rosso_mela  fdc_id=174140  matrix_id=bevanda_mirtillo_rosso_mela  analogia dichiarata=food_succo_di_arancia_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174140
+### food_bevanda_caffe_latte_pronta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171880 --food-id=food_bevanda_caffe_latte_pronta --name-it=Bevanda al Caff├¿ e Latte, Pronta da Bere, Dolcificata --matrix-id=bevanda_caffe_latte_pronta --matrix-description-it=Bevanda al caffe e latte, pronta da bere, dolcificata --baseline-cooking-state=cooked --analogy-food-id=food_latte_parzialmente_scremato_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_bevanda_caffe_latte_pronta  fdc_id=171880  matrix_id=bevanda_caffe_latte_pronta  analogia dichiarata=food_latte_parzialmente_scremato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171880
+### food_caffe_solubile_cicoria
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171897 --food-id=food_caffe_solubile_cicoria --name-it=Caff├¿ Istantaneo con Cicoria --matrix-id=caffe_solubile_cicoria --matrix-description-it=Caffe istantaneo in polvere, con cicoria --baseline-cooking-state=dried --analogy-food-id=food_caffe_solubile_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caffe_solubile_cicoria  fdc_id=171897  matrix_id=caffe_solubile_cicoria  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171897
+### food_caffe_solubile_diluito
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=174130 --food-id=food_caffe_solubile_diluito --name-it=Caff├¿ Istantaneo, Diluito (preparato con acqua) --matrix-id=caffe_solubile_diluito --matrix-description-it=Caffe istantaneo, diluito in acqua --baseline-cooking-state=brewed --analogy-food-id=food_caffe_solubile_raw --botanical-family=Rubiaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_caffe_solubile_diluito  fdc_id=174130  matrix_id=caffe_solubile_diluito  analogia dichiarata=food_caffe_solubile_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 174130
+### food_cracker_biscotti_acqua
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171856 --food-id=food_cracker_biscotti_acqua --name-it=Cracker Biscotti all'Acqua --matrix-id=cracker_biscotti_acqua --matrix-description-it=Cracker biscotti all acqua (water biscuits) --baseline-cooking-state=baked --analogy-food-id=food_farina_bianca_arricchita_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_biscotti_acqua  fdc_id=171856  matrix_id=cracker_biscotti_acqua  analogia dichiarata=food_farina_bianca_arricchita_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171856
+### food_cracker_toast_sottile
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=171854 --food-id=food_cracker_toast_sottile --name-it=Cracker Toast Sottili, a Basso Contenuto di Sodio --matrix-id=cracker_toast_sottile --matrix-description-it=Cracker toast sottili (segale, frumento, farina bianca), a basso contenuto di sodio --baseline-cooking-state=baked --analogy-food-id=food_farina_di_segale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_cracker_toast_sottile  fdc_id=171854  matrix_id=cracker_toast_sottile  analogia dichiarata=food_farina_di_segale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 171854

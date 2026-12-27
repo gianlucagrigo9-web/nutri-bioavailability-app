@@ -1,0 +1,94 @@
+# LOTTO 114 (serie 8, lotto 19 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_114_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 114 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_torta_custard_uovo_commerciale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172783 --food-id=food_torta_custard_uovo_commerciale  --name-it="Torta Custard all'Uovo, Commerciale"  --matrix-id=torta_custard_uovo_commerciale --matrix-description-it="Torta custard all'uovo, commerciale"  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_custard_uovo_commerciale"
+"### food_torta_cocco_custard_commerciale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172782 --food-id=food_torta_cocco_custard_commerciale  --name-it="Torta di Cocco con Custard, Commerciale"  --matrix-id=torta_cocco_custard_commerciale --matrix-description-it="Torta di cocco con custard, commerciale"  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_cocco_custard_commerciale"
+"### food_torta_zucca_commerciale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172787 --food-id=food_torta_zucca_commerciale  --name-it="Torta di Zucca, Commerciale"  --matrix-id=torta_zucca_commerciale --matrix-description-it="Torta di zucca, commerciale"  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_zucca_commerciale"
+"### food_pasta_sfoglia_pie_standard" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175026 --food-id=food_pasta_sfoglia_pie_standard  --name-it="Pasta Sfoglia per Torta, Tipo Standard, da Ricetta, Cotta"  --matrix-id=pasta_sfoglia_pie_standard --matrix-description-it="Pasta sfoglia per torta, tipo standard, da ricetta, cotta"  --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pasta_sfoglia_pie_standard"
+"### food_panino_cena_latte_parzialmente_scremato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172810 --food-id=food_panino_cena_latte_parzialmente_scremato  --name-it="Panino da Cena, da Ricetta, con Latte Parzialmente Scremato"  --matrix-id=panino_cena_latte_parzialmente_scremato --matrix-description-it="Panino da cena, da ricetta, con latte parzialmente scremato"  --baseline-cooking-state=baked --analogy-food-id=food_latte_parzialmente_scremato_raw --botanical-family=Poaceae  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_cena_latte_parzialmente_scremato"
+"### food_panino_cena_crusca_avena" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175028 --food-id=food_panino_cena_crusca_avena  --name-it="Panino da Cena, alla Crusca d'Avena"  --matrix-id=panino_cena_crusca_avena --matrix-description-it="Panino da cena, alla crusca d'avena"  --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_cena_crusca_avena"
+"### food_pasta_sfoglia_laminata_surgelata_cruda" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172790 --food-id=food_pasta_sfoglia_laminata_surgelata_cruda  --name-it="Pasta Sfoglia Laminata, Surgelata, Cruda"  --matrix-id=pasta_sfoglia_laminata_surgelata --matrix-description-it="Pasta sfoglia laminata, surgelata, cruda"  --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pasta_sfoglia_laminata_surgelata_cruda"
+"### food_pane_francese_impasto_refrigerato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173261 --food-id=food_pane_francese_impasto_refrigerato  --name-it="Pane Francese, Impasto Refrigerato (Pillsbury)"  --matrix-id=pane_francese_impasto_refrigerato --matrix-description-it="Pane francese, impasto refrigerato"  --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pane_francese_impasto_refrigerato"
+"### food_torta_pesca" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175020 --food-id=food_torta_pesca  --name-it="Torta di Pesche"  --matrix-id=torta_pesca --matrix-description-it="Torta di pesche"  --baseline-cooking-state=baked --analogy-food-id=food_pesche_in_scatola --botanical-family=Rosaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_pesca"
+"### food_torta_pecan_da_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172786 --food-id=food_torta_pecan_da_ricetta  --name-it="Torta di Pecan, da Ricetta"  --matrix-id=torta_pecan_da_ricetta --matrix-description-it="Torta di pecan, da ricetta"  --baseline-cooking-state=baked --analogy-food-id=food_noci_pecan_raw --botanical-family=Juglandaceae  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_pecan_da_ricetta"
+"### food_torta_limone_meringata_da_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175018 --food-id=food_torta_limone_meringata_da_ricetta  --name-it="Torta di Limone Meringata, da Ricetta"  --matrix-id=torta_limone_meringata_da_ricetta --matrix-description-it="Torta di limone meringata, da ricetta"  --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_limone_meringata_da_ricetta"
+"### food_torta_ciliegie_da_ricetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172781 --food-id=food_torta_ciliegie_da_ricetta  --name-it="Torta di Ciliegie, da Ricetta"  --matrix-id=torta_ciliegie_da_ricetta --matrix-description-it="Torta di ciliegie, da ricetta"  --baseline-cooking-state=baked --analogy-food-id=food_ciliegie_acide_raw --botanical-family=Rosaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_torta_ciliegie_da_ricetta"
+"### food_topping_ananas" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169665 --food-id=food_topping_ananas  --name-it="Toppings, Ananas (da Sciroppo)"  --matrix-id=topping_ananas --matrix-description-it="Topping di ananas in sciroppo"  --baseline-cooking-state=canned --analogy-food-id=food_ananas_in_scatola --botanical-family=Bromeliaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_topping_ananas"
+"### food_guscio_tostada_mais" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167525 --food-id=food_guscio_tostada_mais  --name-it="Guscio per Tostada, Mais"  --matrix-id=guscio_tostada_mais --matrix-description-it="Guscio per tostada di mais"  --baseline-cooking-state=fried --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_guscio_tostada_mais"
+"### food_tortilla_mais_raw" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175036 --food-id=food_tortilla_mais_raw  --name-it="Tortilla di Mais, da Cuocere/Friggere"  --matrix-id=tortilla_mais_raw --matrix-description-it="Tortilla di mais, pronta da cuocere o friggere"  --baseline-cooking-state=raw --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_tortilla_mais_raw"
+"### food_guscio_taco_cotto_forno" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172800 --food-id=food_guscio_taco_cotto_forno  --name-it="Guscio per Taco, Cotto al Forno"  --matrix-id=guscio_taco_cotto_forno --matrix-description-it="Guscio per taco di mais, cotto al forno"  --baseline-cooking-state=baked --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_guscio_taco_cotto_forno"
+"### food_panino_dolce_formaggio" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175033 --food-id=food_panino_dolce_formaggio  --name-it="Panino Dolce al Formaggio"  --matrix-id=panino_dolce_formaggio --matrix-description-it="Panino dolce ripieno di formaggio"  --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_dolce_formaggio"
+"### food_panino_duro_kaiser" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175031 --food-id=food_panino_duro_kaiser  --name-it="Panino Duro (tipo Kaiser)"  --matrix-id=panino_duro_kaiser --matrix-description-it="Panino duro di frumento, tipo kaiser"  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_duro_kaiser"
+"### food_panino_hamburger_multicereali" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172797 --food-id=food_panino_hamburger_multicereali  --name-it="Panino per Hamburger/Hot Dog, Multicereali"  --matrix-id=panino_hamburger_multicereali --matrix-description-it="Panino per hamburger o hot dog, multicereali"  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_hamburger_multicereali"
+"### food_panino_cena_integrale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172794 --food-id=food_panino_cena_integrale  --name-it="Panino da Cena, Integrale"  --matrix-id=panino_cena_integrale --matrix-description-it="Panino da cena di frumento integrale"  --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_cena_integrale"
+"### food_panino_cena_grano" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175030 --food-id=food_panino_cena_grano  --name-it="Panino da Cena, Grano"  --matrix-id=panino_cena_grano --matrix-description-it="Panino da cena di frumento"  --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_cena_grano"
+"### food_topping_marshmallow" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169664 --food-id=food_topping_marshmallow  --name-it="Toppings, Marshmallow (Marshmallow Cream)"  --matrix-id=topping_marshmallow --matrix-description-it="Crema di marshmallow (topping)"  --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_topping_marshmallow"
+"### food_pane_sandwich_bianco_senza_glutine" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167598 --food-id=food_pane_sandwich_bianco_senza_glutine  --name-it="Pane per Tramezzini Bianco, Senza Glutine (Udi's)"  --matrix-id=pane_sandwich_bianco_senza_glutine --matrix-description-it="Pane per tramezzini bianco, senza glutine"  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pane_sandwich_bianco_senza_glutine"
+"### food_pane_integrale_senza_glutine" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167599 --food-id=food_pane_integrale_senza_glutine  --name-it="Pane Integrale, Senza Glutine (Udi's)"  --matrix-id=pane_integrale_senza_glutine --matrix-description-it="Pane integrale, senza glutine"  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pane_integrale_senza_glutine"
+"### food_pancake_senza_glutine_surgelato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167601 --food-id=food_pancake_senza_glutine_surgelato  --name-it="Pancake Surgelato, Senza Glutine (Van's)"  --matrix-id=pancake_senza_glutine_surgelato --matrix-description-it="Pancake surgelato, senza glutine"  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_pancake_senza_glutine_surgelato"
+"### food_waffle_semplice_surgelato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=175038 --food-id=food_waffle_semplice_surgelato  --name-it="Waffle Surgelato, Semplice"  --matrix-id=waffle_semplice_surgelato --matrix-description-it="Waffle surgelato, semplice, pronto da scaldare"  --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_waffle_semplice_surgelato"
+"### food_dessert_yogurt_mela_babyfood" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167690 --food-id=food_dessert_yogurt_mela_babyfood  --name-it="Dessert allo Yogurt e Mela, Omogeneizzato (Baby Food)"  --matrix-id=dessert_yogurt_mela_babyfood --matrix-description-it="Dessert allo yogurt e mela, omogeneizzato per bambini"  --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_dessert_yogurt_mela_babyfood"
+"### food_mela_a_dadini_babyfood" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173511 --food-id=food_mela_a_dadini_babyfood  --name-it="Mela a Dadini per Bambini (Baby Food)"  --matrix-id=mela_a_dadini_babyfood --matrix-description-it="Mela a dadini, in barattolo, per bambini"  --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mela_a_dadini_babyfood"
+Write-Host ""
+Write-Host "Finito il lotto 114. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

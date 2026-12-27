@@ -1,0 +1,94 @@
+﻿# LOTTO 107 (serie 8, lotto 12 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_107_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 107 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_gelato_yogurt_cioccolato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168104 --food-id=food_gelato_yogurt_cioccolato  --name-it="Gelato allo Yogurt al Cioccolato"  --matrix-id=gelato_yogurt_cioccolato --matrix-description-it="Gelato allo yogurt al cioccolato"  --baseline-cooking-state=frozen  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gelato_yogurt_cioccolato"
+"### food_zuppa_vellutata_pomodoro" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172881 --food-id=food_zuppa_vellutata_pomodoro  --name-it="Vellutata di Pomodoro, in Scatola (Condensata)"  --matrix-id=zuppa_vellutata_pomodoro --matrix-description-it="Vellutata di pomodoro, condensata"  --baseline-cooking-state=cooked  --analogy-food-id=food_zuppa_di_pomodoro  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_vellutata_pomodoro"
+"### food_zuppa_pomodoro_manzo_pasta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171160 --food-id=food_zuppa_pomodoro_manzo_pasta  --name-it="Zuppa di Pomodoro e Manzo con Pasta, in Scatola (Condensata)"  --matrix-id=zuppa_pomodoro_manzo_pasta --matrix-description-it="Zuppa di pomodoro e manzo con pasta, condensata"  --baseline-cooking-state=cooked  --analogy-food-id=food_brodo_di_manzo  --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_pomodoro_manzo_pasta"
+"### food_brodo_di_pesce" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172885 --food-id=food_brodo_di_pesce  --name-it="Brodo di Pesce, Fatto in Casa"  --matrix-id=brodo_di_pesce --matrix-description-it="Brodo di pesce, fatto in casa"  --baseline-cooking-state=cooked  --analogy-food-id=food_brodo_di_pollo  --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_brodo_di_pesce"
+"### food_succo_aloe_vera_vitc" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174131 --food-id=food_succo_aloe_vera_vitc  --name-it="Succo di Aloe Vera, Fortificato con Vitamina C"  --matrix-id=succo_aloe_vera_vitc --matrix-description-it="Succo di aloe vera, fortificato con vitamina C"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_succo_aloe_vera_vitc"
+"### food_latte_mandorla_non_zuccherato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174832 --food-id=food_latte_mandorla_non_zuccherato  --name-it="Latte di Mandorla Non Zuccherato, a Lunga Conservazione"  --matrix-id=latte_mandorla_non_zuccherato --matrix-description-it="Latte di mandorla non zuccherato, a lunga conservazione"  --baseline-cooking-state=raw  --analogy-food-id=food_latte_di_soia_raw  --botanical-family=Rosaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_latte_mandorla_non_zuccherato"
+"### food_latte_mandorla_cioccolato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174820 --food-id=food_latte_mandorla_cioccolato  --name-it="Latte di Mandorla al Cioccolato, Pronto da Bere"  --matrix-id=latte_mandorla_cioccolato --matrix-description-it="Latte di mandorla al cioccolato, pronto da bere"  --baseline-cooking-state=raw  --analogy-food-id=food_latte_di_soia_raw  --botanical-family=Rosaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_latte_mandorla_cioccolato"
+"### food_bevanda_zevia_cola" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174825 --food-id=food_bevanda_zevia_cola  --name-it="Bevanda ZEVIA, Cola"  --matrix-id=bevanda_zevia_cola --matrix-description-it="Bevanda cola ZEVIA (dolcificata con stevia)"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_zevia_cola"
+"### food_proteine_siero_latte_isolate_polvere" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173177 --food-id=food_proteine_siero_latte_isolate_polvere  --name-it="Proteine Isolate del Siero del Latte, in Polvere"  --matrix-id=proteine_siero_latte_isolate --matrix-description-it="Proteine isolate del siero del latte, in polvere"  --baseline-cooking-state=raw  --analogy-food-id=food_siero_di_latte_dolce_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_proteine_siero_latte_isolate_polvere"
+"### food_acqua_vitaminizzata_zuccherata_frutta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174161 --food-id=food_acqua_vitaminizzata_zuccherata_frutta  --name-it="Acqua con Vitamine e Minerali Aggiunti, Zuccherata, Gusto Frutta"  --matrix-id=acqua_vitaminizzata_frutta --matrix-description-it="Acqua vitaminizzata, zuccherata, gusto frutta"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --is-fortified-folate  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_acqua_vitaminizzata_zuccherata_frutta"
+"### food_te_wendys_non_zuccherato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171924 --food-id=food_te_wendys_non_zuccherato  --name-it="Tè Freddo WENDY'S, Pronto da Bere, Non Zuccherato"  --matrix-id=te_wendys_non_zuccherato --matrix-description-it="Tè freddo, pronto da bere, non zuccherato"  --baseline-cooking-state=brewed  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_te_wendys_non_zuccherato"
+"### food_ghiacciolo_frutta_senza_zucchero" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169613 --food-id=food_ghiacciolo_frutta_senza_zucchero  --name-it="Ghiacciolo alla Frutta, Senza Zucchero Aggiunto"  --matrix-id=ghiacciolo_frutta_no_zucchero --matrix-description-it="Ghiacciolo alla frutta, senza zucchero aggiunto"  --baseline-cooking-state=frozen  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ghiacciolo_frutta_senza_zucchero"
+"### food_zuppa_ramen_pollo_secca" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171615 --food-id=food_zuppa_ramen_pollo_secca  --name-it="Zuppa Ramen Istantanea, Gusto Pollo (Secca)"  --matrix-id=zuppa_ramen_pollo_secca --matrix-description-it="Zuppa ramen istantanea, gusto pollo, secca"  --baseline-cooking-state=raw  --analogy-food-id=food_zuppa_di_pollo_crema  --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_ramen_pollo_secca"
+"### food_zuppa_ramen_manzo_secca" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171614 --food-id=food_zuppa_ramen_manzo_secca  --name-it="Zuppa Ramen Istantanea, Gusto Manzo (Secca)"  --matrix-id=zuppa_ramen_manzo_secca --matrix-description-it="Zuppa ramen istantanea, gusto manzo, secca"  --baseline-cooking-state=raw  --analogy-food-id=food_zuppa_di_pollo_crema  --is-heme-iron  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_ramen_manzo_secca"
+"### food_biscotto_avena_uvetta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174963 --food-id=food_biscotto_avena_uvetta  --name-it="Biscotti all'Avena con Uvetta"  --matrix-id=biscotto_avena_uvetta --matrix-description-it="Biscotti all'avena con uvetta"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_biscotto_avena_uvetta"
+"### food_ghiacciolo_crema_succo" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167721 --food-id=food_ghiacciolo_crema_succo  --name-it="Ghiacciolo alla Frutta con Crema (Juice with Cream)"  --matrix-id=ghiacciolo_crema_succo --matrix-description-it="Ghiacciolo surgelato alla frutta con crema"  --baseline-cooking-state=frozen  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ghiacciolo_crema_succo"
+"### food_ghiacciolo_ananas_cocco" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168847 --food-id=food_ghiacciolo_ananas_cocco  --name-it="Ghiacciolo all'Ananas e Cocco"  --matrix-id=ghiacciolo_ananas_cocco --matrix-description-it="Ghiacciolo surgelato all'ananas e cocco"  --baseline-cooking-state=frozen  --analogy-food-id=food_latte_di_cocco_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ghiacciolo_ananas_cocco"
+"### food_burro_di_mele" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168816 --food-id=food_burro_di_mele  --name-it="Burro di Mele (Apple Butter)"  --matrix-id=burro_di_mele --matrix-description-it="Burro di mele, spalmabile di mele cotte e concentrate"  --baseline-cooking-state=cooked  --analogy-food-id=food_succo_di_mela_raw  --botanical-family=Rosaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_burro_di_mele"
+"### food_gelato_yogurt_vaniglia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168815 --food-id=food_gelato_yogurt_vaniglia  --name-it="Gelato allo Yogurt alla Vaniglia, Soft-Serve"  --matrix-id=gelato_yogurt_vaniglia --matrix-description-it="Gelato allo yogurt alla vaniglia, soft-serve"  --baseline-cooking-state=frozen  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_gelato_yogurt_vaniglia"
+"### food_ghiacciolo_arancia" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168113 --food-id=food_ghiacciolo_arancia  --name-it="Ghiacciolo al Gusto Arancia (Juice Type)"  --matrix-id=ghiacciolo_arancia --matrix-description-it="Ghiacciolo a base di succo di frutta, gusto arancia"  --baseline-cooking-state=frozen  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_ghiacciolo_arancia"
+"### food_zuppa_pomodoro_commerciale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171176 --food-id=food_zuppa_pomodoro_commerciale  --name-it="Zuppa di Pomodoro, Pronta (Preparata con Acqua), Commerciale"  --matrix-id=zuppa_pomodoro_commerciale --matrix-description-it="Zuppa di pomodoro commerciale, pronta, preparata con acqua"  --baseline-cooking-state=cooked  --analogy-food-id=food_zuppa_di_pomodoro  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_pomodoro_commerciale"
+"### food_zuppa_pomodoro_riso" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171557 --food-id=food_zuppa_pomodoro_riso  --name-it="Zuppa di Pomodoro e Riso, in Scatola (Condensata)"  --matrix-id=zuppa_pomodoro_riso --matrix-description-it="Zuppa di pomodoro e riso, condensata"  --baseline-cooking-state=cooked  --analogy-food-id=food_zuppa_di_pomodoro  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_zuppa_pomodoro_riso"
+"### food_biscotto_cialda_zucchero_crema" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172736 --food-id=food_biscotto_cialda_zucchero_crema  --name-it="Biscotti Cialda allo Zucchero con Crema, Classici"  --matrix-id=biscotto_cialda_zucchero_crema --matrix-description-it="Biscotti cialda allo zucchero con crema, classici"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_biscotto_cialda_zucchero_crema"
+"### food_biscotto_frolla_pecan" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174968 --food-id=food_biscotto_frolla_pecan  --name-it="Biscotti di Pasta Frolla al Burro, con Pecan, Commerciali"  --matrix-id=biscotto_frolla_pecan --matrix-description-it="Biscotti di pasta frolla al burro con pecan, commerciali"  --baseline-cooking-state=baked  --analogy-food-id=food_cioccolato_al_latte_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_biscotto_frolla_pecan"
+"### food_latte_mandorla_vaniglia_zuccherato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=168751 --food-id=food_latte_mandorla_vaniglia_zuccherato  --name-it="Latte di Mandorla, Dolcificato, Gusto Vaniglia, Pronto da Bere"  --matrix-id=latte_mandorla_vaniglia_zuccherato --matrix-description-it="Latte di mandorla dolcificato, gusto vaniglia, pronto da bere"  --baseline-cooking-state=raw  --analogy-food-id=food_latte_di_soia_raw  --botanical-family=Rosaceae  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_latte_mandorla_vaniglia_zuccherato"
+"### food_bevanda_limeade_alta_caffeina" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171875 --food-id=food_bevanda_limeade_alta_caffeina  --name-it="Bevanda Gassata Limeade, Alta Caffeina"  --matrix-id=bevanda_limeade_alta_caffeina --matrix-description-it="Bevanda gassata al lime, alta caffeina (tipo soft drink energizzante)"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_limeade_alta_caffeina"
+"### food_bevanda_soda_uva" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173203 --food-id=food_bevanda_soda_uva  --name-it="Bevanda Gassata all'Uva (Grape Soda)"  --matrix-id=bevanda_soda_uva --matrix-description-it="Bevanda gassata al gusto d'uva"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_soda_uva"
+"### food_bevanda_ginger_ale" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174846 --food-id=food_bevanda_ginger_ale  --name-it="Bevanda Ginger Ale"  --matrix-id=bevanda_ginger_ale --matrix-description-it="Bevanda gassata allo zenzero"  --baseline-cooking-state=raw  --analogy-food-id=food_succo_di_mela_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_bevanda_ginger_ale"
+Write-Host ""
+Write-Host "Finito il lotto 107. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

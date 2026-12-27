@@ -1,0 +1,94 @@
+﻿# LOTTO 120 (serie 8, lotto 25 di 28) - APPLICA: SCRIVE DAVVERO sul database (28 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_120_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 120 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_mcdonalds_filetofish_senza_salsa" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173314 --food-id=food_mcdonalds_filetofish_senza_salsa  --name-it="Panino Filet-O-Fish McDonald's, senza salsa tartara (fast food)"  --matrix-id=mcdonalds_filetofish_senza_salsa --matrix-description-it="Panino con filetto di pesce impanato, formaggio e pane, senza salsa tartara, fast food USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_merluzzo_raw  --is-fortified-folate=true  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_filetofish_senza_salsa"
+"### food_babyfood_succo_arancia_mela_banana" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170960 --food-id=food_babyfood_succo_arancia_mela_banana  --name-it="Succo di arancia, mela e banana per bambini"  --matrix-id=babyfood_succo_arancia_mela_banana --matrix-description-it="Succo misto arancia, mela e banana, bevanda baby food USDA SR Legacy"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --carotenoid-matrix-state=cooked_or_disrupted  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_succo_arancia_mela_banana"
+"### food_babyfood_succo_arancia_albicocca" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170961 --food-id=food_babyfood_succo_arancia_albicocca  --name-it="Succo di arancia e albicocca per bambini"  --matrix-id=babyfood_succo_arancia_albicocca --matrix-description-it="Succo misto arancia e albicocca, bevanda baby food USDA SR Legacy"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --carotenoid-matrix-state=cooked_or_disrupted  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_succo_arancia_albicocca"
+"### food_grits_mais_giallo_non_arricchiti_dry" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171670 --food-id=food_grits_mais_giallo_non_arricchiti_dry  --name-it="Grits di mais giallo, non arricchiti, secchi"  --matrix-id=grits_mais_giallo_non_arricchiti_dry --matrix-description-it="Mais macinato grosso (grits), giallo, non arricchito, secco, USDA SR Legacy"  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_mais_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_grits_mais_giallo_non_arricchiti_dry"
+"### food_grits_mais_giallo_arricchiti_cotto" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171673 --food-id=food_grits_mais_giallo_arricchiti_cotto  --name-it="Grits di mais giallo, arricchiti, cotti in acqua con sale"  --matrix-id=grits_mais_giallo_arricchiti_cotto --matrix-description-it="Mais macinato grosso (grits), giallo, arricchito con acido folico, cotto in acqua con sale, USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_pasta_enriched_cooked  --is-fortified-folate=true  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_grits_mais_giallo_arricchiti_cotto"
+"### food_babyfood_succo_pera" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167718 --food-id=food_babyfood_succo_pera  --name-it="Succo di pera per bambini"  --matrix-id=babyfood_succo_pera --matrix-description-it="Succo di pera, bevanda baby food USDA SR Legacy"  --baseline-cooking-state=raw --analogy-food-id=food_succo_di_mela_raw  --carotenoid-matrix-state=cooked_or_disrupted  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_succo_pera"
+"### food_farina_frumento_non_arricchita_dry" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173916 --food-id=food_farina_frumento_non_arricchita_dry  --name-it="Farina di frumento macinata grossa (farina), non arricchita, secca"  --matrix-id=farina_frumento_non_arricchita_dry --matrix-description-it="Cereale di frumento macinato grosso (farina), non arricchito con acido folico, secco, USDA SR Legacy"  --baseline-cooking-state=raw --analogy-food-id=food_farro_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_farina_frumento_non_arricchita_dry"
+"### food_avena_istantanea_fortificata_dry" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171661 --food-id=food_avena_istantanea_fortificata_dry  --name-it="Avena istantanea fortificata, semplice, secca"  --matrix-id=avena_istantanea_fortificata_dry --matrix-description-it="Fiocchi d'avena istantanei fortificati con minerali e vitamina A, semplici, secchi, USDA SR Legacy"  --baseline-cooking-state=raw --analogy-food-id=food_avena_cruda  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_avena_istantanea_fortificata_dry"
+"### food_mcdonalds_eggmcmuffin" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173307 --food-id=food_mcdonalds_eggmcmuffin  --name-it="Egg McMuffin McDonald's, uovo formaggio e prosciutto cotto (fast food)"  --matrix-id=mcdonalds_eggmcmuffin --matrix-description-it="Muffin inglese con uovo, formaggio e bacon canadese/prosciutto cotto, fast food USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_prosciutto_cotto  --is-fortified-folate=true  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_eggmcmuffin"
+"### food_babyfood_tacchino_sticks_junior" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173484 --food-id=food_babyfood_tacchino_sticks_junior  --name-it="Omogeneizzato bastoncini di tacchino per bambini (junior)"  --matrix-id=babyfood_tacchino_sticks_junior --matrix-description-it="Bastoncini di carne di tacchino per alimentazione infantile, stadio junior, USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_petto_di_tacchino_cotto  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_tacchino_sticks_junior"
+"### food_babyfood_pollo_sticks_junior" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172249 --food-id=food_babyfood_pollo_sticks_junior  --name-it="Omogeneizzato bastoncini di pollo per bambini (junior)"  --matrix-id=babyfood_pollo_sticks_junior --matrix-description-it="Bastoncini di carne di pollo per alimentazione infantile, stadio junior, USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_pollo_sticks_junior"
+"### food_avena_istantanea_fortificata_cotta" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171662 --food-id=food_avena_istantanea_fortificata_cotta  --name-it="Avena istantanea fortificata, naturale, cotta con acqua"  --matrix-id=avena_istantanea_fortificata_cotta --matrix-description-it="Fiocchi d'avena istantanei fortificati, naturali, preparati con acqua bollente, USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_avena_cotta  --is-fortified-folate=true  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_avena_istantanea_fortificata_cotta"
+"### food_miglio_soffiato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=167724 --food-id=food_miglio_soffiato  --name-it="Miglio soffiato"  --matrix-id=miglio_soffiato --matrix-description-it="Chicco di miglio soffiato, cereale da colazione USDA SR Legacy"  --baseline-cooking-state=toasted --analogy-food-id=food_miglio_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_miglio_soffiato"
+"### food_incaparina_mais_soia_dry" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=174656 --food-id=food_incaparina_mais_soia_dry  --name-it="Incaparina, miscela secca di farina di mais e soia, fortificata (non preparata)"  --matrix-id=incaparina_mais_soia_dry --matrix-description-it="Miscela secca di farina di mais e soia fortificata, integratore nutrizionale USDA SR Legacy, non preparata"  --baseline-cooking-state=raw --analogy-food-id=food_farina_di_mais_gialla_degermata_non_arricchita_raw  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_incaparina_mais_soia_dry"
+"### food_cereale_maltomeal_mirtillo_mini_spooners" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171678 --food-id=food_cereale_maltomeal_mirtillo_mini_spooners  --name-it="Cereali MALT-O-MEAL Mini Spooners al mirtillo, fortificati, pronti da mangiare"  --matrix-id=cereale_maltomeal_mirtillo_mini_spooners --matrix-description-it="Cereale da colazione ready-to-eat a base di grano, fortificato, gusto mirtillo, USDA SR Legacy"  --baseline-cooking-state=toasted --analogy-food-id=food_fiocchi_di_avena_raw  --is-fortified-folate=true  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cereale_maltomeal_mirtillo_mini_spooners"
+"### food_mcdonalds_fruitnyogurtparfait" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=172075 --food-id=food_mcdonalds_fruitnyogurtparfait  --name-it="Fruit and Yogurt Parfait McDonald's, yogurt con frutta e granola (fast food)"  --matrix-id=mcdonalds_fruitnyogurtparfait --matrix-description-it="Coppa di yogurt magro con frutta e granola, fast food USDA SR Legacy"  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_bianco_magro_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_fruitnyogurtparfait"
+"### food_mcdonalds_hotcakesplain" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173299 --food-id=food_mcdonalds_hotcakesplain  --name-it="Hotcakes McDonald's semplici, frittelle alla piastra senza condimenti (fast food)"  --matrix-id=mcdonalds_hotcakesplain --matrix-description-it="Frittelle (pancake) alla piastra a base di farina, uovo e latte, senza burro né sciroppo, fast food USDA SR Legacy"  --baseline-cooking-state=griddle-cooked --analogy-food-id=food_uovo_intero_grado_a_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_hotcakesplain"
+"### food_mcdonalds_hotfudgesundae" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173302 --food-id=food_mcdonalds_hotfudgesundae  --name-it="Sundae al cioccolato caldo McDonald's, gelato con topping di fudge (fast food)"  --matrix-id=mcdonalds_hotfudgesundae --matrix-description-it="Gelato soft serve con topping di cioccolato fondente caldo (fudge), fast food USDA SR Legacy"  --baseline-cooking-state=frozen --analogy-food-id=food_yogurt_bianco_magro_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_hotfudgesundae"
+"### food_mcdonalds_hotcaramelsundae" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173301 --food-id=food_mcdonalds_hotcaramelsundae  --name-it="Sundae al caramello caldo McDonald's, gelato con topping di caramello (fast food)"  --matrix-id=mcdonalds_hotcaramelsundae --matrix-description-it="Gelato soft serve con topping di caramello caldo, fast food USDA SR Legacy"  --baseline-cooking-state=frozen --analogy-food-id=food_yogurt_bianco_magro_raw  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_hotcaramelsundae"
+"### food_mcdonalds_hashbrown" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173298 --food-id=food_mcdonalds_hashbrown  --name-it="Hash Brown McDonald's, patata grattugiata fritta (fast food)"  --matrix-id=mcdonalds_hashbrown --matrix-description-it="Patata grattugiata e fritta a forma di tortino, fast food USDA SR Legacy"  --baseline-cooking-state=fried --analogy-food-id=food_patatine_fritte_fast_food  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_hashbrown"
+"### food_mcdonalds_mcchicken" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173305 --food-id=food_mcdonalds_mcchicken  --name-it="McChicken McDonald's, panino con patty di pollo impanato (fast food)"  --matrix-id=mcdonalds_mcchicken --matrix-description-it="Panino con patty di petto di pollo impanato e fritto, fast food USDA SR Legacy"  --baseline-cooking-state=fried --analogy-food-id=food_pollo_petto_pelle_fritto_farina  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_mcchicken"
+"### food_mcdonalds_quarterpounderconcheese" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170719 --food-id=food_mcdonalds_quarterpounderconcheese  --name-it="Quarter Pounder con formaggio McDonald's, panino con patty di manzo e cheddar (fast food)"  --matrix-id=mcdonalds_quarterpounderconcheese --matrix-description-it="Panino con patty di manzo alla griglia e formaggio cheddar, fast food USDA SR Legacy"  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_macinato_70_30_patty_cotto  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_quarterpounderconcheese"
+"### food_mcdonalds_hamburger" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170717 --food-id=food_mcdonalds_hamburger  --name-it="Hamburger McDonald's, panino con patty di manzo (fast food)"  --matrix-id=mcdonalds_hamburger --matrix-description-it="Panino con patty di manzo macinato alla griglia, fast food USDA SR Legacy"  --baseline-cooking-state=grilled --analogy-food-id=food_manzo_macinato_70_30_patty_cotto  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_hamburger"
+"### food_mcdonalds_filetofish_con_salsa_tartara" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170319 --food-id=food_mcdonalds_filetofish_con_salsa_tartara  --name-it="Filet-O-Fish McDonald's, filetto di pesce impanato con salsa tartara (fast food)"  --matrix-id=mcdonalds_filetofish --matrix-description-it="Filetto di pesce impanato e fritto con salsa tartara, panino fast food USDA SR Legacy"  --baseline-cooking-state=fried --analogy-food-id=food_merluzzo_cotto  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_filetofish_con_salsa_tartara"
+"### food_mcdonalds_hotcakes_sausage" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173310 --food-id=food_mcdonalds_hotcakes_sausage  --name-it="Hotcakes and Sausage McDonald's, frittelle con salsiccia (fast food)"  --matrix-id=mcdonalds_hotcakes_sausage --matrix-description-it="Frittelle dolci con patty di salsiccia di maiale e sciroppo, colazione fast food USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_biscotto_salsiccia_uovo_formaggio  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_hotcakes_sausage"
+"### food_mcdonalds_ranch_snack_wrap_crispy" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170777 --food-id=food_mcdonalds_ranch_snack_wrap_crispy  --name-it="Ranch Snack Wrap Crispy McDonald's, tortilla con pollo croccante e salsa ranch (fast food)"  --matrix-id=mcdonalds_ranch_snack_wrap_crispy --matrix-description-it="Tortilla con striscia di pollo impanata e fritta, lattuga e salsa ranch, fast food USDA SR Legacy"  --baseline-cooking-state=fried --analogy-food-id=food_pollo_fritto_fast_food  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_ranch_snack_wrap_crispy"
+"### food_mcdonalds_ranch_snack_wrap_grilled" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170778 --food-id=food_mcdonalds_ranch_snack_wrap_grilled  --name-it="Ranch Snack Wrap Grilled McDonald's, tortilla con pollo grigliato e salsa ranch (fast food)"  --matrix-id=mcdonalds_ranch_snack_wrap_grilled --matrix-description-it="Tortilla con striscia di pollo grigliato, lattuga e salsa ranch, fast food USDA SR Legacy"  --baseline-cooking-state=grilled --analogy-food-id=food_pollo_petto_senza_pelle_cotto_bollito  --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_mcdonalds_ranch_snack_wrap_grilled"
+"### food_babyfood_pesche_dadini_toddler" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=171349 --food-id=food_babyfood_pesche_dadini_toddler  --name-it="Pesche a dadini per bambini (baby food, stadio toddler)"  --matrix-id=babyfood_pesche_dadini_toddler --matrix-description-it="Pesche tagliate a dadini per alimentazione infantile, stadio toddler, USDA SR Legacy"  --baseline-cooking-state=cooked --analogy-food-id=food_pesche_in_scatola  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_babyfood_pesche_dadini_toddler"
+Write-Host ""
+Write-Host "Finito il lotto 120. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

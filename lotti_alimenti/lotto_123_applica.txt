@@ -1,0 +1,55 @@
+# LOTTO 123 (serie 8, lotto 28 di 28) - APPLICA: SCRIVE DAVVERO sul database (15 alimenti, tutti salvati come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell aperto nella cartella del progetto, aspetta "Finito".
+# Se lo incolli due volte non succede nulla di male: gli alimenti gia presenti vengono rifiutati.
+New-Item -ItemType Directory -Force lotti_alimenti | Out-Null
+$f = "lotti_alimenti\esito_lotto_123_applica.txt"
+Remove-Item $f -ErrorAction SilentlyContinue
+"LOTTO 123 APPLICA - " + (Get-Date) | Out-File $f -Encoding utf8
+"### food_hamburger_junior_formaggio_wendys" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170324 --food-id=food_hamburger_junior_formaggio_wendys  --name-it="Hamburger Jr. con formaggio, Wendy's"  --matrix-id=hamburger_junior_formaggio_wendys --matrix-description-it="Hamburger piccolo con patty di manzo e formaggio, Wendy's"  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_hamburger_junior_formaggio_wendys"
+"### food_hamburger_dave_single_wendys" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170772 --food-id=food_hamburger_dave_single_wendys  --name-it="Hamburger Dave's Hot 'N Juicy 1/4 libbra, singolo, Wendy's"  --matrix-id=hamburger_dave_single_wendys --matrix-description-it="Hamburger con patty singolo di manzo, linea Dave's, Wendy's"  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_hamburger_dave_single_wendys"
+"### food_hamburger_doppio_stack_formaggio_wendys" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170784 --food-id=food_hamburger_doppio_stack_formaggio_wendys  --name-it="Hamburger Double Stack con formaggio, Wendy's"  --matrix-id=hamburger_doppio_stack_formaggio_wendys --matrix-description-it="Hamburger con doppio patty di manzo e formaggio, Wendy's"  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_hamburger_doppio_stack_formaggio_wendys"
+"### food_panino_pollo_grigliato_ultimate_wendys" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170724 --food-id=food_panino_pollo_grigliato_ultimate_wendys  --name-it="Panino Ultimate Chicken Grill, Wendy's"  --matrix-id=panino_pollo_grigliato_ultimate_wendys --matrix-description-it="Panino con petto di pollo grigliato, Wendy's"  --baseline-cooking-state=cooked --analogy-food-id=food_panino_pollo_originale_bk_fast_food  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_panino_pollo_grigliato_ultimate_wendys"
+"### food_yogurt_parfait_frutta_granola_fastfood" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170355 --food-id=food_yogurt_parfait_frutta_granola_fastfood  --name-it="Yogurt parfait magro con frutta e granola (fast food)"  --matrix-id=yogurt_parfait_frutta_granola_fastfood --matrix-description-it="Yogurt magro a strati con frutta e granola, fast food"  --baseline-cooking-state=raw --analogy-food-id=food_yogurt_frutta_magro  --is-fortified-folate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_yogurt_parfait_frutta_granola_fastfood"
+"### food_dessert_latte_frosty_wendys" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170326 --food-id=food_dessert_latte_frosty_wendys  --name-it="Frosty Dairy Dessert, Wendy's"  --matrix-id=dessert_latte_frosty_wendys --matrix-description-it="Dessert al latte semi-congelato, Frosty, Wendy's"  --baseline-cooking-state=raw --analogy-food-id=food_milkshake_cioccolato  --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_dessert_latte_frosty_wendys"
+"### food_hamburger_singolo_formaggio_classic_wendys" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170322 --food-id=food_hamburger_singolo_formaggio_classic_wendys  --name-it="Hamburger Classic Single con formaggio, Wendy's"  --matrix-id=hamburger_singolo_formaggio_classic_wendys --matrix-description-it="Hamburger con patty singolo di manzo e formaggio, Wendy's"  --baseline-cooking-state=cooked --analogy-food-id=food_hamburger_condimenti_fast_food  --is-heme-iron --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_hamburger_singolo_formaggio_classic_wendys"
+"### food_nachos_supreme_taco_bell" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170337 --food-id=food_nachos_supreme_taco_bell  --name-it="Nachos Supreme, Taco Bell (fast food)"  --matrix-id=nachos_supreme_taco_bell --matrix-description-it="Nachos con manzo, formaggio, panna acida e fagioli, Taco Bell"  --baseline-cooking-state=cooked --analogy-food-id=food_nachos_manzo_fast_food  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_nachos_supreme_taco_bell"
+"### food_nachos_taco_bell" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=170336 --food-id=food_nachos_taco_bell  --name-it="Nachos, Taco Bell (fast food)"  --matrix-id=nachos_taco_bell --matrix-description-it="Nachos con manzo macinato, formaggio fuso, Taco Bell"  --baseline-cooking-state=cooked --analogy-food-id=food_nachos_manzo_fast_food  --is-heme-iron --is-fortified-folate --diet-category=meat_fish --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_nachos_taco_bell"
+"### food_formula_infantile_pbm_store_brand_soy_rtf" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173555 --food-id=food_formula_infantile_pbm_store_brand_soy_rtf  --name-it="Formula per lattanti a base di soia, marca generica da supermercato (PBM Products), pronta all'uso"  --matrix-id=formula_infantile_pbm_store_brand_soy_rtf --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, marca generica da supermercato (PBM Products), pronta all'uso"  --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw  --is-fortified-folate --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formula_infantile_pbm_store_brand_soy_rtf"
+"### food_formula_infantile_pbm_store_brand_polvere" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173554 --food-id=food_formula_infantile_pbm_store_brand_polvere  --name-it="Formula per lattanti a base di latte, marca generica da supermercato (PBM Products), in polvere, con ferro"  --matrix-id=formula_infantile_pbm_store_brand_polvere --matrix-description-it="Formula per lattanti a base di proteina del latte vaccino, marca generica da supermercato (PBM Products), in polvere non ricostituita, con ferro"  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw  --is-fortified-folate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formula_infantile_pbm_store_brand_polvere"
+"### food_formula_infantile_good_start_supreme_polvere" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173536 --food-id=food_formula_infantile_good_start_supreme_polvere  --name-it="Formula per lattanti a base di latte Good Start Supreme, in polvere, con ferro"  --matrix-id=formula_infantile_good_start_supreme_polvere --matrix-description-it="Formula per lattanti a base di proteina del latte vaccino, Nestle Good Start Supreme, in polvere non ricostituita, con ferro"  --baseline-cooking-state=dry --analogy-food-id=food_latte_polvere_intero_raw  --is-fortified-folate --diet-category=egg_dairy --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formula_infantile_good_start_supreme_polvere"
+"### food_formula_infantile_good_start_soy_rtf" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173549 --food-id=food_formula_infantile_good_start_soy_rtf  --name-it="Formula per lattanti a base di soia Good Start Soy, pronta all'uso, con DHA e ARA"  --matrix-id=formula_infantile_good_start_soy_rtf --matrix-description-it="Formula per lattanti a base di proteina isolata di soia, Nestle Good Start Soy, pronta all'uso, con DHA e ARA"  --baseline-cooking-state=ready_to_feed --analogy-food-id=food_latte_di_soia_raw  --is-fortified-folate --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_formula_infantile_good_start_soy_rtf"
+"### food_germe_di_grano_tostato" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=173896 --food-id=food_germe_di_grano_tostato  --name-it="Germe di Grano Tostato"  --matrix-id=germe_di_grano_tostato --matrix-description-it="Germe di grano tostato, naturale (plain), da consumare come cereale"  --baseline-cooking-state=raw --analogy-food-id=food_cereali_shredded_wheat_quaker  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_germe_di_grano_tostato"
+"### food_cereali_weetabix" | Out-File $f -Append -Encoding utf8
+npm run add-food -- --fdc-id=169040 --food-id=food_cereali_weetabix  --name-it="Cereali WEETABIX Integrali"  --matrix-id=cereali_weetabix --matrix-description-it="Cereali da colazione pronti, marchio Weetabix, biscotti di grano integrale"  --baseline-cooking-state=raw --analogy-food-id=food_cereali_shredded_wheat_quaker  --botanical-family=Poaceae --carotenoid-matrix-state=cooked_or_disrupted  --diet-category=plant_non_fruit --apply 2>&1 | ForEach-Object { "$_" } | Out-File $f -Append -Encoding utf8
+Write-Host "fatto: food_cereali_weetabix"
+Write-Host ""
+Write-Host "Finito il lotto 123. Righe con ERRORE:" (Select-String -Path $f -Pattern "ERRORE|Errore" | Measure-Object).Count
+Get-Content $f | Select-String -Pattern "###|creat|inserit|erifica|ERRORE|Errore"

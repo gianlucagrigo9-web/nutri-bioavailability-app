@@ -1,0 +1,21 @@
+# SERIE 8 - ESEGUE TUTTI I LOTTI di fila (dal 96 al 123, 771 alimenti). Scrive davvero sul database (alimenti come "bozza").
+# Copia TUTTO il file (Ctrl+A, Ctrl+C), incollalo in PowerShell nella cartella del progetto. NON chiudere la finestra e non mettere il PC in stand-by.
+# Se si interrompe, rincolla: gli alimenti gia presenti vengono rifiutati e gli altri completati.
+# NOVITA: prima di partire controlla che il servizio USDA risponda. Se non risponde, si ferma subito (non spreca 2 ore).
+$riga = Get-Content ".env.local" -Encoding UTF8 | Where-Object { $_ -match '^\s*USDA_FDC_API_KEY\s*=' } | Select-Object -First 1
+$k = ($riga -replace '^\s*USDA_FDC_API_KEY\s*=\s*', '').Trim().Trim('"').Trim("'")
+$ok = $false
+try { $r = Invoke-RestMethod -Uri "https://api.nal.usda.gov/fdc/v1/food/173624?api_key=$k" -TimeoutSec 60; $ok = $true } catch { }
+if (-not $ok) {
+  Write-Host "STOP: il servizio USDA non risponde ancora (controllo su un alimento che prima funzionava). Non parto. Riprova piu tardi."
+  return
+}
+Write-Host "Servizio USDA OK, parto."
+foreach ($n in 96..123) {
+  $p = "lotti_alimenti\lotto_${n}_applica.txt"
+  Write-Host ""
+  Write-Host "===== LOTTO $n ====="
+  Invoke-Expression (Get-Content $p -Raw -Encoding UTF8)
+}
+Write-Host ""
+Write-Host "===== SERIE 8 FINITA. Righe con ERRORE nei lotti 96-123:" (Select-String -Path "lotti_alimenti\esito_lotto_*_applica.txt" -Pattern "ERRORE|Errore" | Where-Object { $_.Filename -match "esito_lotto_(\d+)_" -and [int]$Matches[1] -ge 96 } | Measure-Object).Count

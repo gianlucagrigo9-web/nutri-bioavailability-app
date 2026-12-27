@@ -1,0 +1,281 @@
+﻿LOTTO 114 APPLICA - 12/21/2026 13:48:56
+### food_torta_custard_uovo_commerciale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172783 --food-id=food_torta_custard_uovo_commerciale --name-it=Torta Custard all'Uovo, Commerciale --matrix-id=torta_custard_uovo_commerciale --matrix-description-it=Torta custard all'uovo, commerciale --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_custard_uovo_commerciale  fdc_id=172783  matrix_id=torta_custard_uovo_commerciale  analogia dichiarata=food_tuorlo_uovo_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172783
+### food_torta_cocco_custard_commerciale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172782 --food-id=food_torta_cocco_custard_commerciale --name-it=Torta di Cocco con Custard, Commerciale --matrix-id=torta_cocco_custard_commerciale --matrix-description-it=Torta di cocco con custard, commerciale --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_cocco_custard_commerciale  fdc_id=172782  matrix_id=torta_cocco_custard_commerciale  analogia dichiarata=food_tuorlo_uovo_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172782
+### food_torta_zucca_commerciale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172787 --food-id=food_torta_zucca_commerciale --name-it=Torta di Zucca, Commerciale --matrix-id=torta_zucca_commerciale --matrix-description-it=Torta di zucca, commerciale --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_zucca_commerciale  fdc_id=172787  matrix_id=torta_zucca_commerciale  analogia dichiarata=food_tuorlo_uovo_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172787
+### food_pasta_sfoglia_pie_standard
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175026 --food-id=food_pasta_sfoglia_pie_standard --name-it=Pasta Sfoglia per Torta, Tipo Standard, da Ricetta, Cotta --matrix-id=pasta_sfoglia_pie_standard --matrix-description-it=Pasta sfoglia per torta, tipo standard, da ricetta, cotta --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pasta_sfoglia_pie_standard  fdc_id=175026  matrix_id=pasta_sfoglia_pie_standard  analogia dichiarata=food_farina_pane_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 175026
+### food_panino_cena_latte_parzialmente_scremato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172810 --food-id=food_panino_cena_latte_parzialmente_scremato --name-it=Panino da Cena, da Ricetta, con Latte Parzialmente Scremato --matrix-id=panino_cena_latte_parzialmente_scremato --matrix-description-it=Panino da cena, da ricetta, con latte parzialmente scremato --baseline-cooking-state=baked --analogy-food-id=food_latte_parzialmente_scremato_raw --botanical-family=Poaceae --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_cena_latte_parzialmente_scremato  fdc_id=172810  matrix_id=panino_cena_latte_parzialmente_scremato  analogia dichiarata=food_latte_parzialmente_scremato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172810
+### food_panino_cena_crusca_avena
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175028 --food-id=food_panino_cena_crusca_avena --name-it=Panino da Cena, alla Crusca d'Avena --matrix-id=panino_cena_crusca_avena --matrix-description-it=Panino da cena, alla crusca d'avena --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_cena_crusca_avena  fdc_id=175028  matrix_id=panino_cena_crusca_avena  analogia dichiarata=food_farina_pane_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 175028
+### food_pasta_sfoglia_laminata_surgelata_cruda
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172790 --food-id=food_pasta_sfoglia_laminata_surgelata_cruda --name-it=Pasta Sfoglia Laminata, Surgelata, Cruda --matrix-id=pasta_sfoglia_laminata_surgelata --matrix-description-it=Pasta sfoglia laminata, surgelata, cruda --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pasta_sfoglia_laminata_surgelata_cruda  fdc_id=172790  matrix_id=pasta_sfoglia_laminata_surgelata  analogia dichiarata=food_farina_pane_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172790
+### food_pane_francese_impasto_refrigerato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173261 --food-id=food_pane_francese_impasto_refrigerato --name-it=Pane Francese, Impasto Refrigerato (Pillsbury) --matrix-id=pane_francese_impasto_refrigerato --matrix-description-it=Pane francese, impasto refrigerato --baseline-cooking-state=raw --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pane_francese_impasto_refrigerato  fdc_id=173261  matrix_id=pane_francese_impasto_refrigerato  analogia dichiarata=food_farina_pane_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173261
+### food_torta_pesca
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175020 --food-id=food_torta_pesca --name-it=Torta di Pesche --matrix-id=torta_pesca --matrix-description-it=Torta di pesche --baseline-cooking-state=baked --analogy-food-id=food_pesche_in_scatola --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_pesca  fdc_id=175020  matrix_id=torta_pesca  analogia dichiarata=food_pesche_in_scatola
+
+ERRORE: HTTP 404 da FDC per FDC ID 175020
+### food_torta_pecan_da_ricetta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172786 --food-id=food_torta_pecan_da_ricetta --name-it=Torta di Pecan, da Ricetta --matrix-id=torta_pecan_da_ricetta --matrix-description-it=Torta di pecan, da ricetta --baseline-cooking-state=baked --analogy-food-id=food_noci_pecan_raw --botanical-family=Juglandaceae --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_pecan_da_ricetta  fdc_id=172786  matrix_id=torta_pecan_da_ricetta  analogia dichiarata=food_noci_pecan_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172786
+### food_torta_limone_meringata_da_ricetta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175018 --food-id=food_torta_limone_meringata_da_ricetta --name-it=Torta di Limone Meringata, da Ricetta --matrix-id=torta_limone_meringata_da_ricetta --matrix-description-it=Torta di limone meringata, da ricetta --baseline-cooking-state=baked --analogy-food-id=food_tuorlo_uovo_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_limone_meringata_da_ricetta  fdc_id=175018  matrix_id=torta_limone_meringata_da_ricetta  analogia dichiarata=food_tuorlo_uovo_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 175018
+### food_torta_ciliegie_da_ricetta
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172781 --food-id=food_torta_ciliegie_da_ricetta --name-it=Torta di Ciliegie, da Ricetta --matrix-id=torta_ciliegie_da_ricetta --matrix-description-it=Torta di ciliegie, da ricetta --baseline-cooking-state=baked --analogy-food-id=food_ciliegie_acide_raw --botanical-family=Rosaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_torta_ciliegie_da_ricetta  fdc_id=172781  matrix_id=torta_ciliegie_da_ricetta  analogia dichiarata=food_ciliegie_acide_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172781
+### food_topping_ananas
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169665 --food-id=food_topping_ananas --name-it=Toppings, Ananas (da Sciroppo) --matrix-id=topping_ananas --matrix-description-it=Topping di ananas in sciroppo --baseline-cooking-state=canned --analogy-food-id=food_ananas_in_scatola --botanical-family=Bromeliaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_topping_ananas  fdc_id=169665  matrix_id=topping_ananas  analogia dichiarata=food_ananas_in_scatola
+
+ERRORE: HTTP 404 da FDC per FDC ID 169665
+### food_guscio_tostada_mais
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167525 --food-id=food_guscio_tostada_mais --name-it=Guscio per Tostada, Mais --matrix-id=guscio_tostada_mais --matrix-description-it=Guscio per tostada di mais --baseline-cooking-state=fried --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_guscio_tostada_mais  fdc_id=167525  matrix_id=guscio_tostada_mais  analogia dichiarata=food_tortilla_mais_blu
+
+ERRORE: HTTP 404 da FDC per FDC ID 167525
+### food_tortilla_mais_raw
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175036 --food-id=food_tortilla_mais_raw --name-it=Tortilla di Mais, da Cuocere/Friggere --matrix-id=tortilla_mais_raw --matrix-description-it=Tortilla di mais, pronta da cuocere o friggere --baseline-cooking-state=raw --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_tortilla_mais_raw  fdc_id=175036  matrix_id=tortilla_mais_raw  analogia dichiarata=food_tortilla_mais_blu
+
+ERRORE: HTTP 404 da FDC per FDC ID 175036
+### food_guscio_taco_cotto_forno
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172800 --food-id=food_guscio_taco_cotto_forno --name-it=Guscio per Taco, Cotto al Forno --matrix-id=guscio_taco_cotto_forno --matrix-description-it=Guscio per taco di mais, cotto al forno --baseline-cooking-state=baked --analogy-food-id=food_tortilla_mais_blu --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_guscio_taco_cotto_forno  fdc_id=172800  matrix_id=guscio_taco_cotto_forno  analogia dichiarata=food_tortilla_mais_blu
+
+ERRORE: HTTP 404 da FDC per FDC ID 172800
+### food_panino_dolce_formaggio
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175033 --food-id=food_panino_dolce_formaggio --name-it=Panino Dolce al Formaggio --matrix-id=panino_dolce_formaggio --matrix-description-it=Panino dolce ripieno di formaggio --baseline-cooking-state=baked --analogy-food-id=food_farina_pane_raw --botanical-family=Poaceae --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_dolce_formaggio  fdc_id=175033  matrix_id=panino_dolce_formaggio  analogia dichiarata=food_farina_pane_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 175033
+### food_panino_duro_kaiser
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175031 --food-id=food_panino_duro_kaiser --name-it=Panino Duro (tipo Kaiser) --matrix-id=panino_duro_kaiser --matrix-description-it=Panino duro di frumento, tipo kaiser --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_duro_kaiser  fdc_id=175031  matrix_id=panino_duro_kaiser  analogia dichiarata=food_farina_frumento_per_pane_non_arricchita
+
+ERRORE: HTTP 404 da FDC per FDC ID 175031
+### food_panino_hamburger_multicereali
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172797 --food-id=food_panino_hamburger_multicereali --name-it=Panino per Hamburger/Hot Dog, Multicereali --matrix-id=panino_hamburger_multicereali --matrix-description-it=Panino per hamburger o hot dog, multicereali --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_hamburger_multicereali  fdc_id=172797  matrix_id=panino_hamburger_multicereali  analogia dichiarata=food_farina_frumento_per_pane_non_arricchita
+
+ERRORE: HTTP 404 da FDC per FDC ID 172797
+### food_panino_cena_integrale
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=172794 --food-id=food_panino_cena_integrale --name-it=Panino da Cena, Integrale --matrix-id=panino_cena_integrale --matrix-description-it=Panino da cena di frumento integrale --baseline-cooking-state=baked --analogy-food-id=food_farina_di_frumento_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_cena_integrale  fdc_id=172794  matrix_id=panino_cena_integrale  analogia dichiarata=food_farina_di_frumento_integrale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 172794
+### food_panino_cena_grano
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175030 --food-id=food_panino_cena_grano --name-it=Panino da Cena, Grano --matrix-id=panino_cena_grano --matrix-description-it=Panino da cena di frumento --baseline-cooking-state=baked --analogy-food-id=food_farina_frumento_per_pane_non_arricchita --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_panino_cena_grano  fdc_id=175030  matrix_id=panino_cena_grano  analogia dichiarata=food_farina_frumento_per_pane_non_arricchita
+
+ERRORE: HTTP 404 da FDC per FDC ID 175030
+### food_topping_marshmallow
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=169664 --food-id=food_topping_marshmallow --name-it=Toppings, Marshmallow (Marshmallow Cream) --matrix-id=topping_marshmallow --matrix-description-it=Crema di marshmallow (topping) --baseline-cooking-state=raw --analogy-food-id=food_sciroppo_di_mais_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_topping_marshmallow  fdc_id=169664  matrix_id=topping_marshmallow  analogia dichiarata=food_sciroppo_di_mais_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 169664
+### food_pane_sandwich_bianco_senza_glutine
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167598 --food-id=food_pane_sandwich_bianco_senza_glutine --name-it=Pane per Tramezzini Bianco, Senza Glutine (Udi's) --matrix-id=pane_sandwich_bianco_senza_glutine --matrix-description-it=Pane per tramezzini bianco, senza glutine --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pane_sandwich_bianco_senza_glutine  fdc_id=167598  matrix_id=pane_sandwich_bianco_senza_glutine  analogia dichiarata=food_farina_di_riso_integrale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167598
+### food_pane_integrale_senza_glutine
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167599 --food-id=food_pane_integrale_senza_glutine --name-it=Pane Integrale, Senza Glutine (Udi's) --matrix-id=pane_integrale_senza_glutine --matrix-description-it=Pane integrale, senza glutine --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pane_integrale_senza_glutine  fdc_id=167599  matrix_id=pane_integrale_senza_glutine  analogia dichiarata=food_farina_di_riso_integrale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167599
+### food_pancake_senza_glutine_surgelato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167601 --food-id=food_pancake_senza_glutine_surgelato --name-it=Pancake Surgelato, Senza Glutine (Van's) --matrix-id=pancake_senza_glutine_surgelato --matrix-description-it=Pancake surgelato, senza glutine --baseline-cooking-state=raw --analogy-food-id=food_farina_di_riso_integrale_raw --botanical-family=Poaceae --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_pancake_senza_glutine_surgelato  fdc_id=167601  matrix_id=pancake_senza_glutine_surgelato  analogia dichiarata=food_farina_di_riso_integrale_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167601
+### food_waffle_semplice_surgelato
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=175038 --food-id=food_waffle_semplice_surgelato --name-it=Waffle Surgelato, Semplice --matrix-id=waffle_semplice_surgelato --matrix-description-it=Waffle surgelato, semplice, pronto da scaldare --baseline-cooking-state=raw --analogy-food-id=food_cioccolato_al_latte_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_waffle_semplice_surgelato  fdc_id=175038  matrix_id=waffle_semplice_surgelato  analogia dichiarata=food_cioccolato_al_latte_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 175038
+### food_dessert_yogurt_mela_babyfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=167690 --food-id=food_dessert_yogurt_mela_babyfood --name-it=Dessert allo Yogurt e Mela, Omogeneizzato (Baby Food) --matrix-id=dessert_yogurt_mela_babyfood --matrix-description-it=Dessert allo yogurt e mela, omogeneizzato per bambini --baseline-cooking-state=cooked --analogy-food-id=food_latte_condensato_raw --diet-category=egg_dairy --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_dessert_yogurt_mela_babyfood  fdc_id=167690  matrix_id=dessert_yogurt_mela_babyfood  analogia dichiarata=food_latte_condensato_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 167690
+### food_mela_a_dadini_babyfood
+
+> nutri-bioavailability-app@0.1.0 add-food
+> tsx scripts/add_food_from_fdc.ts --fdc-id=173511 --food-id=food_mela_a_dadini_babyfood --name-it=Mela a Dadini per Bambini (Baby Food) --matrix-id=mela_a_dadini_babyfood --matrix-description-it=Mela a dadini, in barattolo, per bambini --baseline-cooking-state=cooked --analogy-food-id=food_succo_di_mela_raw --diet-category=plant_non_fruit --apply
+
+=== Aggiunta alimento da FDC (Fase 4 punto 16) ===
+Modalit├á: APPLY (scrive sul DB)
+food_id=food_mela_a_dadini_babyfood  fdc_id=173511  matrix_id=mela_a_dadini_babyfood  analogia dichiarata=food_succo_di_mela_raw
+
+ERRORE: HTTP 404 da FDC per FDC ID 173511

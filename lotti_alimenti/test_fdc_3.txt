@@ -1,0 +1,28 @@
+# TEST FDC 3 - non scrive nulla sul database. Mostra il messaggio d'errore completo di USDA.
+$riga = Get-Content ".env.local" -Encoding UTF8 | Where-Object { $_ -match '^\s*USDA_FDC_API_KEY\s*=' } | Select-Object -First 1
+$k = ($riga -replace '^\s*USDA_FDC_API_KEY\s*=\s*', '').Trim().Trim('"').Trim("'")
+function Prova($nome, $url, $chiaveInHeader) {
+  Write-Host ""
+  Write-Host ("--- " + $nome)
+  try {
+    if ($chiaveInHeader) { $r = Invoke-WebRequest -Uri $url -Headers @{ "X-Api-Key" = $k } -UseBasicParsing -TimeoutSec 60 }
+    else { $r = Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 60 }
+    $t = $r.Content; if ($t.Length -gt 300) { $t = $t.Substring(0,300) }
+    Write-Host ("HTTP " + [int]$r.StatusCode + ": " + $t)
+  } catch {
+    $code = ""; $corpo = ""
+    if ($_.Exception.Response) {
+      $code = [int]$_.Exception.Response.StatusCode
+      try { $sr = New-Object System.IO.StreamReader($_.Exception.Response.GetResponseStream()); $corpo = $sr.ReadToEnd() } catch {}
+    }
+    if ($corpo.Length -gt 400) { $corpo = $corpo.Substring(0,400) }
+    Write-Host ("ERRORE HTTP " + $code + ": " + $corpo)
+  }
+}
+Prova "A) ricerca, chiave nell'intestazione" "https://api.nal.usda.gov/fdc/v1/foods/search?query=lentils&pageSize=1" $true
+Prova "B) ricerca, chiave nell'indirizzo" "https://api.nal.usda.gov/fdc/v1/foods/search?query=lentils&api_key=$k" $false
+Prova "C) alimento 173624, chiave nell'intestazione" "https://api.nal.usda.gov/fdc/v1/food/173624" $true
+Prova "D) alimento 1105904 (Foundation Foods)" "https://api.nal.usda.gov/fdc/v1/food/1105904" $true
+Prova "E) elenco alimenti" "https://api.nal.usda.gov/fdc/v1/foods/list?pageSize=1" $true
+Write-Host ""
+Write-Host "Fine test 3."
